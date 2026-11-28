@@ -75,6 +75,27 @@
     <string name="item_about">Informazioni</string>
 
     <string name="section_layout">Layout</string>
+    <string name="accent_color">Colore di accento</string>
+    <string name="accent_blue">Blu</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_yellow">Giallo</string>
+    <string name="accent_red">Rosso</string>
+    <string name="accent_purple">Viola</string>
+    <string name="accent_cyan">Ciano</string>
+    <string name="accent_orange">Arancione</string>
+    <string name="accent_peach">Pesca</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Indaco</string>
+    <string name="accent_lavender">Lavanda</string>
+    <string name="accent_teal">Verde petrolio</string>
+    <string name="accent_mint">Menta</string>
+    <string name="accent_lime">Verde lime</string>
+    <string name="accent_slate">Ardesia</string>
+    <string name="accent_silver">Argento</string>
+    <string name="accent_white">Bianco</string>
+    <string name="focus_ring_width">Spessore del bordo di selezione</string>
+    <string name="size_medium">Medio</string>
     <string name="glass_style">Stile del vetro</string>
     <string name="glass_liquid">Vetro liquido</string>
     <string name="glass_transparent">Vetro trasparente</string>

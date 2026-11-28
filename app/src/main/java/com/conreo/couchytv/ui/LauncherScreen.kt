@@ -364,7 +364,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     }
     if (!config.setupDone) {
         ScaledUi(uiScale) {
-            LiteTvTheme(accent = ACCENTS[0]) {
+            LiteTvTheme(accent = ACCENTS.first().color) {
                 SetupWizard(
                     config = config,
                     saving = savingSetup,
@@ -611,7 +611,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     val dockApps = remember(categorized, config.dockOrder) {
         appsInDockOrder(categorized, config.dockOrder)
     }
-    val accent = ACCENTS[config.accent.coerceIn(0, ACCENTS.size - 1)]
+    val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
 
     // ----- display dimensions: size + spacing drive everything, columns
     // are always derived from available width (never a fixed count) -----
@@ -654,7 +654,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     for (photo in ordered) {
                         val next = try {
                             withContext(Dispatchers.IO) {
-                                context.withWallpaperPhotoFile(photo, config.smbSetup, ::decodeWallpaperPhoto)
+                                context.withWallpaperPhotoFile(photo, config.smbSetup, read = ::decodeWallpaperPhoto)
                             }
                         } catch (cancelled: kotlinx.coroutines.CancellationException) {
                             throw cancelled
@@ -1578,6 +1578,7 @@ private fun CarouselSection(
                     isMoving = false,
                     isHidden = app.pkg in config.hidden,
                     accent = accent,
+                    focusRingWidth = config.focusRingWidth,
                     cardWidth = cardWidth,
                     showLabel = config.showAppLabels,
                     modifier = if (i == 0) firstAppModifier else Modifier,
@@ -1641,6 +1642,7 @@ private fun GridSection(
                             isMoving = false,
                             isHidden = app.pkg in config.hidden,
                             accent = accent,
+                            focusRingWidth = config.focusRingWidth,
                             cardWidth = cardWidth,
                             showLabel = config.showAppLabels,
                             modifier = (if (r == 0 && c == 0) firstAppModifier else Modifier).graphicsLayer {
@@ -1716,6 +1718,10 @@ private fun DockArea(
         val (cols, gapUsed) = fitDockRow(maxWidth, cardWidth, gap)
         val cardHeight = cardWidth * 9f / 16f
         val rows = apps.chunked(cols)
+        val hasOverflow = rows.size > 1
+        LaunchedEffect(hasOverflow, expanded) {
+            if (!hasOverflow && expanded) onExpandChange(false)
+        }
         // The grid opens focused on row 0, same column as the dock icon we came
         // from (row 0 is those same icons) — focus stays put, it doesn't jump down.
         val targetRow = 0
@@ -1756,7 +1762,12 @@ private fun DockArea(
                     cardWidth = cardWidth,
                     gapUsed = gapUsed,
                     innerPadding = DockPanelPadding,
-                    onExpandFrom = { i -> expandFromCol = i; onExpandChange(true) },
+                    onExpandFrom = { column ->
+                        if (hasOverflow) {
+                            expandFromCol = column
+                            onExpandChange(true)
+                        }
+                    },
                     onLaunch = onLaunch,
                     onMenu = onMenu,
                 )
@@ -1765,7 +1776,7 @@ private fun DockArea(
             // Fades in in SYNC with the dock icons (same delay), so the peek never
             // appears before row 0 on collapse.
             AnimatedVisibility(
-                visible = intro && !expanded && rows.size > 1,
+                visible = intro && !expanded && hasOverflow,
                 enter = fadeIn(tween(200, delayMillis = 220)),
                 exit = fadeOut(tween(200)),
             ) {
@@ -1808,6 +1819,7 @@ private fun DockArea(
                                         isMoving = false,
                                         isHidden = app.pkg in config.hidden,
                                         accent = accent,
+                                        focusRingWidth = config.focusRingWidth,
                                         cardWidth = cardWidth,
                                         showLabel = config.showAppLabels,
                                         // At the top boundary, Up mirrors Back: the
@@ -1897,6 +1909,7 @@ private fun DockGlassPanel(
                         isMoving = false,
                         isHidden = app.pkg in config.hidden,
                         accent = accent,
+                        focusRingWidth = config.focusRingWidth,
                         cardWidth = cardWidth,
                         showLabel = config.showAppLabels,
                         modifier = (if (i == 0) firstAppModifier else Modifier).onPreviewKeyEvent { e ->

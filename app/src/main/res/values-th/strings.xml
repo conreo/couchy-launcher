@@ -75,6 +75,27 @@
     <string name="item_about">เกี่ยวกับ</string>
 
     <string name="section_layout">เค้าโครง</string>
+    <string name="accent_color">สีเน้น</string>
+    <string name="accent_blue">สีน้ำเงิน</string>
+    <string name="accent_green">สีเขียว</string>
+    <string name="accent_yellow">สีเหลือง</string>
+    <string name="accent_red">สีแดง</string>
+    <string name="accent_purple">สีม่วง</string>
+    <string name="accent_cyan">สีฟ้าอมเขียว</string>
+    <string name="accent_orange">สีส้ม</string>
+    <string name="accent_peach">สีพีช</string>
+    <string name="accent_rose">สีชมพู</string>
+    <string name="accent_magenta">สีม่วงแดง</string>
+    <string name="accent_indigo">สีคราม</string>
+    <string name="accent_lavender">สีลาเวนเดอร์</string>
+    <string name="accent_teal">สีน้ำเงินอมเขียว</string>
+    <string name="accent_mint">สีเขียวมิ้นต์</string>
+    <string name="accent_lime">สีเขียวมะนาว</string>
+    <string name="accent_slate">สีเทาอมฟ้า</string>
+    <string name="accent_silver">สีเงิน</string>
+    <string name="accent_white">สีขาว</string>
+    <string name="focus_ring_width">ความหนาของกรอบโฟกัส</string>
+    <string name="size_medium">ปานกลาง</string>
     <string name="glass_style">รูปแบบกระจก</string>
     <string name="glass_liquid">กระจกเหลว</string>
     <string name="glass_transparent">กระจกใส</string>

@@ -75,6 +75,27 @@
     <string name="item_about">के बारे में</string>
 
     <string name="section_layout">लेआउट</string>
+    <string name="accent_color">एक्सेंट रंग</string>
+    <string name="accent_blue">नीला</string>
+    <string name="accent_green">हरा</string>
+    <string name="accent_yellow">पीला</string>
+    <string name="accent_red">लाल</string>
+    <string name="accent_purple">बैंगनी</string>
+    <string name="accent_cyan">सियान</string>
+    <string name="accent_orange">नारंगी</string>
+    <string name="accent_peach">आड़ू</string>
+    <string name="accent_rose">गुलाबी</string>
+    <string name="accent_magenta">मैजेंटा</string>
+    <string name="accent_indigo">जामुनी नीला</string>
+    <string name="accent_lavender">लैवेंडर</string>
+    <string name="accent_teal">नीला हरा</string>
+    <string name="accent_mint">पुदीना हरा</string>
+    <string name="accent_lime">नींबू हरा</string>
+    <string name="accent_slate">स्लेटी नीला</string>
+    <string name="accent_silver">चाँदी</string>
+    <string name="accent_white">सफ़ेद</string>
+    <string name="focus_ring_width">फ़ोकस बॉर्डर की मोटाई</string>
+    <string name="size_medium">मध्यम</string>
     <string name="glass_style">काँच की शैली</string>
     <string name="glass_liquid">तरल काँच</string>
     <string name="glass_transparent">पारदर्शी काँच</string>

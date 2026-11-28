@@ -218,6 +218,14 @@ Optional custom path: add `--es path /sdcard/Download/my-backup.json` to either 
 - **Aerials:** In **Settings → Wallpaper**, select **Aerial videos** to see **Video quality**. **1080p** offers the regular collections. **720p** uses lower-resolution Amazon Fire TV clips and keeps your regular collection selection for when you switch back. The quality choice is included in backups. Played bytes use a disposable LRU disk cache: up to 128 MiB on constrained TVs or 256 MiB otherwise, additionally limited by free storage. Caching is skipped below 512 MiB of free space; cache errors fall back to streaming. The next clip is queued, failures back off to a gradient, and the decoder is released when a full-screen app hides Home. Up from the expanded grid’s top row collapses it back into the dock.
 - **Backups:** Local, document-picker, Telegram and ADB routes use the same flat JSON format. Old backups receive safe defaults for new features. Downloads writes are atomic; if that location is unavailable, the in-app Save locally action opens the system document picker. New weather settings, app names and the selected icon pack are included. **Custom images, wallpaper/video files, URI grants, installed icon-pack apps and Telegram sessions are not included**; reselect media and install the same packs on another TV. ADB keeps its direct-file behavior and requires shell privileges.
 
+### SMB wallpapers
+
+1. Open **Settings → Launcher settings → SMB setup**. Enter the server's IP address or hostname, a name for the connection, and the share's username and password. If share discovery is unavailable, enter the server as `hostname/share`.
+2. Choose **Save and test connection**. Couchy keeps your entries if the test fails, so you can correct a field and retry.
+3. Open **Settings → Wallpaper** and choose **Pick a photo**, **Pick a video**, or the **Pick a folder** option beneath either one. Select **SMB storage**, then your connection name. Browse the thumbnails and check the files you want, or open a folder and choose **Use this folder**. Couchy shuffles the selected media and plays video wallpapers muted.
+
+Local and Telegram backups remember the SMB setup and wallpaper selection. The password stays on the TV. After restoring on another device, re-enter the password in **SMB setup** and test the connection to resume playback. Couchy connects to SMB 2.0.2 or 2.1 shares.
+
 ## Android shortcuts
 
 **Settings → Android shortcuts** sits below **Launcher settings**. **Screen resize** opens the TV’s system display settings. On supported Amlogic devices such as the MECOOL, choose **Display → Screen position**, then **Zoom in screen** or **Zoom out screen**. This changes the TV’s output for all apps. Available controls vary by firmware.

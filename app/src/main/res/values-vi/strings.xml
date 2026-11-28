@@ -75,6 +75,27 @@
     <string name="item_about">Thông tin</string>
 
     <string name="section_layout">Bố cục</string>
+    <string name="accent_color">Màu nhấn</string>
+    <string name="accent_blue">Xanh dương</string>
+    <string name="accent_green">Xanh lá</string>
+    <string name="accent_yellow">Vàng</string>
+    <string name="accent_red">Đỏ</string>
+    <string name="accent_purple">Tím</string>
+    <string name="accent_cyan">Xanh lơ</string>
+    <string name="accent_orange">Cam</string>
+    <string name="accent_peach">Màu đào</string>
+    <string name="accent_rose">Hồng</string>
+    <string name="accent_magenta">Hồng tím</string>
+    <string name="accent_indigo">Chàm</string>
+    <string name="accent_lavender">Tím oải hương</string>
+    <string name="accent_teal">Xanh cổ vịt</string>
+    <string name="accent_mint">Xanh bạc hà</string>
+    <string name="accent_lime">Xanh chanh</string>
+    <string name="accent_slate">Xám xanh</string>
+    <string name="accent_silver">Bạc</string>
+    <string name="accent_white">Trắng</string>
+    <string name="focus_ring_width">Độ dày viền tiêu điểm</string>
+    <string name="size_medium">Vừa</string>
     <string name="glass_style">Kiểu kính</string>
     <string name="glass_liquid">Kính lỏng</string>
     <string name="glass_transparent">Kính trong suốt</string>

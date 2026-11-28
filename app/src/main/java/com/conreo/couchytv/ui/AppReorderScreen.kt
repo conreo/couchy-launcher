@@ -119,6 +119,7 @@ internal fun AppReorderScreen(
                 isMoving = selected,
                 isHidden = app.pkg in config.hidden,
                 accent = accent,
+                focusRingWidth = config.focusRingWidth,
                 cardWidth = cardWidth,
                 showLabel = config.showAppLabels,
                 modifier = (if (placement == target) Modifier.focusRequester(focus) else Modifier)
@@ -210,7 +211,8 @@ internal fun AppReorderScreen(
                     .align(if (dockMode) Alignment.CenterHorizontally else Alignment.Start)
                     .weight(1f),
                 state = grid,
-                contentPadding = PaddingValues(top = if (dockMode) 0.dp else 8.dp, bottom = 28.dp),
+                // Leave room inside the viewport for the focused banner to grow above its row.
+                contentPadding = PaddingValues(top = 8.dp, bottom = 28.dp),
                 verticalArrangement = Arrangement.spacedBy(gap),
                 horizontalArrangement = Arrangement.spacedBy(columnGap),
             ) {

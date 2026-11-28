@@ -67,12 +67,15 @@ private val AppCardSheen = Brush.verticalGradient(
     )
 )
 
+internal val APP_FOCUS_RING_WIDTHS = listOf(2.dp, 3.dp, 4.dp)
+
 @Composable
 fun AppCard(
     app: AppEntry,
     isMoving: Boolean,
     isHidden: Boolean,
     accent: Color,
+    focusRingWidth: Int,
     cardWidth: androidx.compose.ui.unit.Dp = 190.dp,
     showLabel: Boolean = true,
     modifier: Modifier = Modifier,
@@ -106,9 +109,10 @@ fun AppCard(
             )
         )
     }
+    val ringWidth = APP_FOCUS_RING_WIDTHS[focusRingWidth.coerceIn(APP_FOCUS_RING_WIDTHS.indices)]
     val cardBorder = ClickableSurfaceDefaults.border(
         focusedBorder = Border(
-            BorderStroke(if (isMoving) 3.dp else 2.dp, accent),
+            BorderStroke(if (isMoving) ringWidth + 1.dp else ringWidth, accent),
             shape = cardShape,
         )
     )

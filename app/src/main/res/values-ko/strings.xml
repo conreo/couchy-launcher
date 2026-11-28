@@ -75,6 +75,27 @@
     <string name="item_about">정보</string>
 
     <string name="section_layout">레이아웃</string>
+    <string name="accent_color">강조 색상</string>
+    <string name="accent_blue">파란색</string>
+    <string name="accent_green">초록색</string>
+    <string name="accent_yellow">노란색</string>
+    <string name="accent_red">빨간색</string>
+    <string name="accent_purple">보라색</string>
+    <string name="accent_cyan">청록색</string>
+    <string name="accent_orange">주황색</string>
+    <string name="accent_peach">복숭아색</string>
+    <string name="accent_rose">장밋빛</string>
+    <string name="accent_magenta">마젠타</string>
+    <string name="accent_indigo">남색</string>
+    <string name="accent_lavender">라벤더</string>
+    <string name="accent_teal">청록</string>
+    <string name="accent_mint">민트</string>
+    <string name="accent_lime">라임</string>
+    <string name="accent_slate">회청색</string>
+    <string name="accent_silver">은색</string>
+    <string name="accent_white">흰색</string>
+    <string name="focus_ring_width">포커스 테두리 두께</string>
+    <string name="size_medium">중간</string>
     <string name="glass_style">유리 스타일</string>
     <string name="glass_liquid">리퀴드 글래스</string>
     <string name="glass_transparent">투명 유리</string>

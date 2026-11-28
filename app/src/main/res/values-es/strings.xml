@@ -83,6 +83,27 @@
 
     <!-- Ajustes: pantalla -->
     <string name="section_layout">Diseño</string>
+    <string name="accent_color">Color de acento</string>
+    <string name="accent_blue">Azul</string>
+    <string name="accent_green">Verde</string>
+    <string name="accent_yellow">Amarillo</string>
+    <string name="accent_red">Rojo</string>
+    <string name="accent_purple">Morado</string>
+    <string name="accent_cyan">Cian</string>
+    <string name="accent_orange">Naranja</string>
+    <string name="accent_peach">Melocotón</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Índigo</string>
+    <string name="accent_lavender">Lavanda</string>
+    <string name="accent_teal">Verde azulado</string>
+    <string name="accent_mint">Menta</string>
+    <string name="accent_lime">Lima</string>
+    <string name="accent_slate">Gris pizarra</string>
+    <string name="accent_silver">Plateado</string>
+    <string name="accent_white">Blanco</string>
+    <string name="focus_ring_width">Grosor del borde de enfoque</string>
+    <string name="size_medium">Mediano</string>
     <string name="glass_style">Estilo de cristal</string>
     <string name="glass_liquid">Cristal líquido</string>
     <string name="glass_transparent">Cristal transparente</string>

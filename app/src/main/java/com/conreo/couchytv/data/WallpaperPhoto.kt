@@ -38,7 +38,12 @@ internal suspend fun LauncherConfig.localWallpaperPhotos(context: Context): List
 }
 
 /** Stage one slide at a time to bound storage for large folders and remote sources. */
-internal suspend fun <T> Context.withWallpaperPhotoFile(source: String, setup: SmbSetup?, read: (File) -> T): T {
+internal suspend fun <T> Context.withWallpaperPhotoFile(
+    source: String,
+    setup: SmbSetup?,
+    maxBytes: Long = MAX_PHOTO_BYTES,
+    read: (File) -> T,
+): T {
     val staging = File.createTempFile("wallpaper", ".image", cacheDir)
     try {
         suspend fun copyPhoto(input: InputStream) {
@@ -51,7 +56,7 @@ internal suspend fun <T> Context.withWallpaperPhotoFile(source: String, setup: S
                     val count = input.read(buffer)
                     if (count < 0) break
                     total += count
-                    if (total > MAX_PHOTO_BYTES) throw IOException("Wallpaper photo exceeds size limit")
+                    if (total > maxBytes) throw IOException("Wallpaper photo exceeds size limit")
                     output.write(buffer, 0, count)
                 }
             }

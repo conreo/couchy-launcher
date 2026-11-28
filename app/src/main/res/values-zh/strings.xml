@@ -115,6 +115,27 @@
 
     <!-- 设置：显示 -->
     <string name="section_layout">布局</string>
+    <string name="accent_color">强调色</string>
+    <string name="accent_blue">蓝色</string>
+    <string name="accent_green">绿色</string>
+    <string name="accent_yellow">黄色</string>
+    <string name="accent_red">红色</string>
+    <string name="accent_purple">紫色</string>
+    <string name="accent_cyan">青色</string>
+    <string name="accent_orange">橙色</string>
+    <string name="accent_peach">蜜桃色</string>
+    <string name="accent_rose">玫瑰粉</string>
+    <string name="accent_magenta">品红色</string>
+    <string name="accent_indigo">靛蓝色</string>
+    <string name="accent_lavender">薰衣草紫</string>
+    <string name="accent_teal">蓝绿色</string>
+    <string name="accent_mint">薄荷绿</string>
+    <string name="accent_lime">青柠绿</string>
+    <string name="accent_slate">板岩灰</string>
+    <string name="accent_silver">银色</string>
+    <string name="accent_white">白色</string>
+    <string name="focus_ring_width">焦点边框粗细</string>
+    <string name="size_medium">中</string>
     <string name="glass_style">玻璃样式</string>
     <string name="glass_liquid">液态玻璃</string>
     <string name="glass_transparent">透明玻璃</string>

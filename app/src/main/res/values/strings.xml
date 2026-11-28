@@ -126,6 +126,27 @@
 
     <!-- Settings: display -->
     <string name="section_layout">Layout</string>
+    <string name="accent_color">Accent color</string>
+    <string name="accent_blue">Blue</string>
+    <string name="accent_green">Green</string>
+    <string name="accent_yellow">Yellow</string>
+    <string name="accent_red">Red</string>
+    <string name="accent_purple">Purple</string>
+    <string name="accent_cyan">Cyan</string>
+    <string name="accent_orange">Orange</string>
+    <string name="accent_peach">Peach</string>
+    <string name="accent_rose">Rose</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Indigo</string>
+    <string name="accent_lavender">Lavender</string>
+    <string name="accent_teal">Teal</string>
+    <string name="accent_mint">Mint</string>
+    <string name="accent_lime">Lime</string>
+    <string name="accent_slate">Slate</string>
+    <string name="accent_silver">Silver</string>
+    <string name="accent_white">White</string>
+    <string name="focus_ring_width">Focus ring width</string>
+    <string name="size_medium">Medium</string>
     <string name="glass_style">Glass style</string>
     <string name="glass_liquid">Liquid glass</string>
     <string name="glass_transparent">Transparent glass</string>

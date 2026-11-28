@@ -75,6 +75,27 @@
     <string name="item_about">حول</string>
 
     <string name="section_layout">التخطيط</string>
+    <string name="accent_color">لون التمييز</string>
+    <string name="accent_blue">أزرق</string>
+    <string name="accent_green">أخضر</string>
+    <string name="accent_yellow">أصفر</string>
+    <string name="accent_red">أحمر</string>
+    <string name="accent_purple">أرجواني</string>
+    <string name="accent_cyan">سماوي</string>
+    <string name="accent_orange">برتقالي</string>
+    <string name="accent_peach">خوخي</string>
+    <string name="accent_rose">وردي</string>
+    <string name="accent_magenta">أرجواني فاقع</string>
+    <string name="accent_indigo">نيلي</string>
+    <string name="accent_lavender">خزامي</string>
+    <string name="accent_teal">أخضر مزرق</string>
+    <string name="accent_mint">نعناعي</string>
+    <string name="accent_lime">أخضر ليموني</string>
+    <string name="accent_slate">رمادي مزرق</string>
+    <string name="accent_silver">فضي</string>
+    <string name="accent_white">أبيض</string>
+    <string name="focus_ring_width">سُمك إطار التركيز</string>
+    <string name="size_medium">متوسط</string>
     <string name="glass_style">نمط الزجاج</string>
     <string name="glass_liquid">الزجاج السائل</string>
     <string name="glass_transparent">الزجاج الشفاف</string>

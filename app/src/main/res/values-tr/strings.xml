@@ -75,6 +75,27 @@
     <string name="item_about">Hakkında</string>
 
     <string name="section_layout">Düzen</string>
+    <string name="accent_color">Vurgu rengi</string>
+    <string name="accent_blue">Mavi</string>
+    <string name="accent_green">Yeşil</string>
+    <string name="accent_yellow">Sarı</string>
+    <string name="accent_red">Kırmızı</string>
+    <string name="accent_purple">Mor</string>
+    <string name="accent_cyan">Camgöbeği</string>
+    <string name="accent_orange">Turuncu</string>
+    <string name="accent_peach">Şeftali</string>
+    <string name="accent_rose">Gül pembesi</string>
+    <string name="accent_magenta">Macenta</string>
+    <string name="accent_indigo">Çivit mavisi</string>
+    <string name="accent_lavender">Lavanta</string>
+    <string name="accent_teal">Petrol yeşili</string>
+    <string name="accent_mint">Nane yeşili</string>
+    <string name="accent_lime">Limon yeşili</string>
+    <string name="accent_slate">Mavimsi gri</string>
+    <string name="accent_silver">Gümüş</string>
+    <string name="accent_white">Beyaz</string>
+    <string name="focus_ring_width">Odak çerçevesi kalınlığı</string>
+    <string name="size_medium">Orta</string>
     <string name="glass_style">Cam stili</string>
     <string name="glass_liquid">Sıvı cam</string>
     <string name="glass_transparent">Saydam cam</string>

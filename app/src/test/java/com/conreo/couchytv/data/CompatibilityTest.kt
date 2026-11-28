@@ -64,6 +64,8 @@ class CompatibilityTest {
         assertTrue(config.setupDone); assertEquals(2, config.layout)
         assertFalse(config.recommendedAppsEnabled); assertEquals("", config.recommendedAppsUrl)
         assertEquals(GLASS_STYLE_AUTOMATIC, config.glassStyle)
+        assertEquals(0, config.accent)
+        assertEquals(0, config.focusRingWidth)
     }
 
     @Test fun glassDefaultsMatchShaderSupportAndExplicitChoicesOverrideThem() {
@@ -83,7 +85,7 @@ class CompatibilityTest {
             knownApps = setOf("test.app"),
             wallpaper = 2, useCustomWallpaper = true, videoUri = "content://test/video",
             useVideoWallpaper = true, useBuiltinAerials = true, builtinSource = 1,
-            videoSpeed = 2, accent = 1, h24 = false, showHidden = true, setupDone = true,
+            videoSpeed = 2, accent = 1, focusRingWidth = 2, h24 = false, showHidden = true, setupDone = true,
             showStatusBar = false, vpnApp = "test.vpn", showVpnButton = false,
             statusBarGlass = false, dateFormat = 2, scrimMode = 2, showCategoryNames = false,
             showAppLabels = false, spacing = 3, iconScale = 2, cornerRadius = 1,

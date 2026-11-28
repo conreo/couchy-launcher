@@ -3,16 +3,26 @@ package com.conreo.couchytv.ui
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
@@ -20,20 +30,30 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import androidx.tv.material3.Icon
+import androidx.tv.material3.MaterialTheme
+import androidx.tv.material3.LocalContentColor
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.SmbConnection
 import com.conreo.couchytv.data.SmbProfile
+import com.conreo.couchytv.data.WallpaperThumbnails
 import com.conreo.couchytv.data.hasFullWallpaperMediaAccess
 import com.conreo.couchytv.data.hasWallpaperMediaAccess
 import com.conreo.couchytv.data.indexedWallpaperFiles
@@ -50,7 +70,7 @@ internal enum class WallpaperPickerMode(val photo: Boolean, val folder: Boolean,
     Folder(false, true, R.string.pick_video_folder),
 }
 
-private data class WallpaperPickerEntry(val source: String, val name: String, val folder: Boolean)
+private data class WallpaperPickerEntry(val source: String, val name: String, val folder: Boolean, val uri: Uri? = null)
 
 @Composable
 internal fun WallpaperFilePicker(
@@ -64,6 +84,8 @@ internal fun WallpaperFilePicker(
     onDismiss: () -> Unit,
 ) {
     val context = LocalContext.current
+    val thumbnails = remember { WallpaperThumbnails() }
+    var inspecting by remember { mutableStateOf<WallpaperPickerEntry?>(null) }
     var checked by remember { mutableStateOf(selectedFiles.toSet()) }
     var localPath by remember { mutableStateOf<List<String>?>(null) }
     var showSmbStorage by remember { mutableStateOf(false) }
@@ -106,13 +128,12 @@ internal fun WallpaperFilePicker(
     val localHere = remember(local, localFiles) {
         if (local == null) emptyList() else localFiles.filter { it.path.take(local.size) == local }
     }
-    val entries = remember(local, localHere, remoteResult, mode) {
-        val listed = if (local == null) remoteResult?.getOrNull().orEmpty() else {
+    val entries = remember(local, localHere, remoteResult) {
+        if (local == null) remoteResult?.getOrNull().orEmpty() else {
             val folders = localHere.mapNotNull { it.path.getOrNull(local.size) }.distinct().sortedBy { it.lowercase() }
             folders.map { WallpaperPickerEntry(it, it, true) } +
-                localHere.filter { it.path == local }.map { WallpaperPickerEntry(it.source, it.name, false) }
+                localHere.filter { it.path == local }.map { WallpaperPickerEntry(it.source, it.name, false, it.uri) }
         }
-        if (mode.folder) listed.filter { it.folder } else listed
     }
     val selection = if (remote != null) {
         checked.filter { isSmbWallpaper(it) && Uri.parse(it).authority == smbProfile?.id }
@@ -135,10 +156,13 @@ internal fun WallpaperFilePicker(
         }
     }
 
-    Dialog(onDismissRequest = ::back) {
-        Surface(shape = RoundedCornerShape(20.dp)) {
+    val browsing = local != null || remote != null
+    Dialog(onDismissRequest = ::back, properties = DialogProperties(usePlatformDefaultWidth = !browsing)) {
+        val panelSize = if (browsing) Modifier.fillMaxWidth(0.92f).fillMaxHeight(0.88f)
+            else Modifier.widthIn(min = 420.dp, max = 500.dp).heightIn(max = 420.dp)
+        Surface(shape = RoundedCornerShape(20.dp), modifier = panelSize) {
             Column(
-                Modifier.widthIn(min = 420.dp, max = 500.dp).heightIn(max = 420.dp).padding(20.dp),
+                Modifier.padding(horizontal = if (browsing) 32.dp else 20.dp, vertical = 20.dp),
                 verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
             ) {
                 val title = when {
@@ -218,31 +242,127 @@ internal fun WallpaperFilePicker(
                             }))
                         }
                         key(local, remote) {
-                            LazyColumn(verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
+                            LazyVerticalGrid(
+                                columns = GridCells.Adaptive(minSize = 145.dp),
+                                modifier = Modifier.weight(1f),
+                                verticalArrangement = Arrangement.spacedBy(12.dp),
+                                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                            ) {
                                 itemsIndexed(entries, key = { _, entry -> "${entry.folder}:${entry.source}" }) { index, entry ->
-                                    SettingsItem(
+                                    WallpaperTile(
+                                        entry = entry,
+                                        photo = mode.photo,
+                                        profile = smbProfile,
+                                        thumbnails = thumbnails,
+                                        checked = if (mode.folder || entry.folder) null else entry.source in checked,
                                         modifier = if (index == 0) Modifier.focusRequester(initialFocus()) else Modifier,
                                         onClick = {
                                             when {
                                                 entry.folder && local != null -> localPath = local + entry.name
                                                 entry.folder -> smbPath = smbPath + entry.source
+                                                mode.folder -> inspecting = entry
                                                 entry.source in checked -> checked = checked - entry.source
                                                 else -> checked = checked + entry.source
                                             }
                                         },
-                                        headlineContent = { Text(entry.name, maxLines = 2, overflow = TextOverflow.Ellipsis) },
-                                        leadingContent = { Icon(when {
-                                            entry.folder -> AppIcons.Folder
-                                            mode.photo -> AppIcons.Image
-                                            else -> AppIcons.Play
-                                        }, contentDescription = null) },
-                                        trailingContent = if (entry.folder) null else { { CheckMark(entry.source in checked) } },
                                     )
                                 }
                             }
                         }
                     }
                 }
+            }
+        }
+    }
+    inspecting?.let { entry ->
+        Dialog(onDismissRequest = { inspecting = null }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+            Surface(shape = RoundedCornerShape(20.dp), modifier = Modifier.fillMaxWidth(0.65f)) {
+                Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
+                    SettingsTitle(entry.name)
+                    WallpaperThumbnail(entry, mode.photo, smbProfile, thumbnails)
+                    SettingsButton(
+                        onClick = { inspecting = null },
+                        modifier = Modifier.focusRequester(initialFocus()),
+                    ) { Text(stringResource(R.string.back)) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun WallpaperTile(
+    entry: WallpaperPickerEntry,
+    photo: Boolean,
+    profile: SmbProfile?,
+    thumbnails: WallpaperThumbnails,
+    checked: Boolean?,
+    modifier: Modifier,
+    onClick: () -> Unit,
+) {
+    SettingsControl(onClick = onClick, modifier = modifier, filled = true) {
+        Column(Modifier.fillMaxWidth().padding(10.dp)) {
+            WallpaperThumbnail(entry, photo, profile, thumbnails, checked)
+            Text(
+                entry.name,
+                modifier = Modifier.heightIn(min = 30.dp).padding(top = 6.dp),
+                style = MaterialTheme.typography.labelMedium,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+            )
+        }
+    }
+}
+
+@Composable
+private fun WallpaperThumbnail(
+    entry: WallpaperPickerEntry,
+    photo: Boolean,
+    profile: SmbProfile?,
+    thumbnails: WallpaperThumbnails,
+    checked: Boolean? = null,
+) {
+    val context = LocalContext.current
+    val bitmap by produceState<ImageBitmap?>(null, entry, photo, profile) {
+        if (!entry.folder) value = thumbnails.load(context, entry.source, entry.uri, photo, profile)?.asImageBitmap()
+    }
+    Box(
+        Modifier.fillMaxWidth().aspectRatio(16f / 9f)
+            .clip(RoundedCornerShape(8.dp))
+            .background(Color.Black.copy(alpha = 0.13f)),
+        contentAlignment = Alignment.Center,
+    ) {
+        val image = bitmap
+        if (image != null) {
+            Image(image, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+            if (!photo) {
+                Icon(
+                    AppIcons.Play,
+                    contentDescription = null,
+                    tint = Color.White,
+                    modifier = Modifier.align(Alignment.BottomEnd).padding(8.dp)
+                        .background(Color.Black.copy(alpha = 0.65f), RoundedCornerShape(4.dp))
+                        .padding(3.dp).size(14.dp),
+                )
+            }
+        } else {
+            Icon(
+                when {
+                    entry.folder -> AppIcons.Folder
+                    photo -> AppIcons.Image
+                    else -> AppIcons.Play
+                },
+                contentDescription = null,
+                modifier = Modifier.size(38.dp),
+            )
+        }
+        if (checked != null) {
+            Box(
+                Modifier.align(Alignment.TopEnd).padding(6.dp)
+                    .background(Color.Black.copy(alpha = 0.75f), RoundedCornerShape(6.dp))
+                    .padding(3.dp),
+            ) {
+                CompositionLocalProvider(LocalContentColor provides Color.White) { CheckMark(checked) }
             }
         }
     }

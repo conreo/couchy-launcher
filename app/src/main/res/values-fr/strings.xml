@@ -118,6 +118,27 @@
 
     <!-- Paramètres : affichage -->
     <string name="section_layout">Disposition</string>
+    <string name="accent_color">Couleur d’accentuation</string>
+    <string name="accent_blue">Bleu</string>
+    <string name="accent_green">Vert</string>
+    <string name="accent_yellow">Jaune</string>
+    <string name="accent_red">Rouge</string>
+    <string name="accent_purple">Violet</string>
+    <string name="accent_cyan">Cyan</string>
+    <string name="accent_orange">Orange</string>
+    <string name="accent_peach">Pêche</string>
+    <string name="accent_rose">Rose</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Indigo</string>
+    <string name="accent_lavender">Lavande</string>
+    <string name="accent_teal">Bleu canard</string>
+    <string name="accent_mint">Vert menthe</string>
+    <string name="accent_lime">Vert citron</string>
+    <string name="accent_slate">Ardoise</string>
+    <string name="accent_silver">Argent</string>
+    <string name="accent_white">Blanc</string>
+    <string name="focus_ring_width">Épaisseur du contour de sélection</string>
+    <string name="size_medium">Moyen</string>
     <string name="glass_style">Style de verre</string>
     <string name="glass_liquid">Verre liquide</string>
     <string name="glass_transparent">Verre transparent</string>

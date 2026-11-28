@@ -75,6 +75,27 @@
     <string name="item_about">Über</string>
 
     <string name="section_layout">Layout</string>
+    <string name="accent_color">Akzentfarbe</string>
+    <string name="accent_blue">Blau</string>
+    <string name="accent_green">Grün</string>
+    <string name="accent_yellow">Gelb</string>
+    <string name="accent_red">Rot</string>
+    <string name="accent_purple">Violett</string>
+    <string name="accent_cyan">Cyan</string>
+    <string name="accent_orange">Orange</string>
+    <string name="accent_peach">Pfirsich</string>
+    <string name="accent_rose">Rosa</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Indigo</string>
+    <string name="accent_lavender">Lavendel</string>
+    <string name="accent_teal">Petrol</string>
+    <string name="accent_mint">Minze</string>
+    <string name="accent_lime">Limette</string>
+    <string name="accent_slate">Schiefergrau</string>
+    <string name="accent_silver">Silber</string>
+    <string name="accent_white">Weiß</string>
+    <string name="focus_ring_width">Breite des Fokusrands</string>
+    <string name="size_medium">Mittel</string>
     <string name="glass_style">Glasstil</string>
     <string name="glass_liquid">Flüssiges Glas</string>
     <string name="glass_transparent">Transparentes Glas</string>

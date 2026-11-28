@@ -72,6 +72,9 @@ class AppUpdatesTest {
         assertEquals("1.10.0", parseAppUpdate(release(), "1.10.0-beta.3")?.version)
         assertEquals("1.10.0-beta.3", parseAppUpdate(release("v1.9.9"), "1.9.9", "[$beta]")?.version)
         assertNull(parseAppUpdate(release("v1.9.9"), "1.10.0-beta.3"))
+
+        val nextBeta = release("v1.10.1-beta.1", prerelease = true, target = "Development")
+        assertEquals("1.10.1-beta.1", parseAppUpdate(release(), "1.10.0", "[$beta,$nextBeta]")?.version)
     }
 
     @Test

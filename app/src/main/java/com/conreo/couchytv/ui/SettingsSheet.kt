@@ -7,6 +7,7 @@ import androidx.compose.animation.togetherWith
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.Box
@@ -21,6 +22,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
@@ -832,6 +834,25 @@ private fun DisplayScreen(
             current = glassStyle,
             onSelect = { style -> update { it.copy(glassStyle = style) } },
         )
+        val accentIndex = config.accent.coerceIn(ACCENTS.indices)
+        val accent = ACCENTS[accentIndex]
+        SelectorRow(
+            label = stringResource(R.string.accent_color),
+            value = stringResource(accent.label),
+            steps = ACCENTS.size,
+            current = accentIndex,
+            onSelect = { index -> update { it.copy(accent = index) } },
+            swatch = accent.color,
+        )
+        val ringWidthLabels = listOf(R.string.size_s, R.string.size_medium, R.string.size_l)
+        val ringWidthIndex = config.focusRingWidth.coerceIn(ringWidthLabels.indices)
+        SelectorRow(
+            label = stringResource(R.string.focus_ring_width),
+            value = stringResource(ringWidthLabels[ringWidthIndex]),
+            steps = ringWidthLabels.size,
+            current = ringWidthIndex,
+            onSelect = { index -> update { it.copy(focusRingWidth = index) } },
+        )
         // Section names are only drawn in carousel/grid — hide the toggle in dock.
         if (config.layout != LAYOUT_DOCK) {
             SettingsSectionLabel(stringResource(R.string.section_elements).uppercase())
@@ -890,7 +911,6 @@ private fun DisplayScreen(
 
 /**
  * D-pad selector row: Left/Right changes the value directly, OK cycles.
- * The dots show the position within the available steps.
  */
 @Composable
 private fun SelectorRow(
@@ -901,6 +921,7 @@ private fun SelectorRow(
     onSelect: (Int) -> Unit,
     description: String? = null,
     modifier: Modifier = Modifier,
+    swatch: Color? = null,
 ) {
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val towardEnd = if (rtl) -1 else 1
@@ -915,6 +936,13 @@ private fun SelectorRow(
                 horizontalArrangement = Arrangement.spacedBy(SettingsRowGap),
             ) {
                 Text(if (rtl) "►" else "◄")
+                if (swatch != null) {
+                    Box(
+                        Modifier.size(14.dp)
+                            .background(swatch, CircleShape)
+                            .border(1.dp, LocalContentColor.current.copy(alpha = 0.55f), CircleShape),
+                    )
+                }
                 Text(value, Modifier.weight(1f, fill = false), textAlign = TextAlign.Center)
                 Text(if (rtl) "◄" else "►")
             }

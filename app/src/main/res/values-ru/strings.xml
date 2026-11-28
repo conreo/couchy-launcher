@@ -75,6 +75,27 @@
     <string name="item_about">О программе</string>
 
     <string name="section_layout">Раскладка</string>
+    <string name="accent_color">Цвет акцента</string>
+    <string name="accent_blue">Синий</string>
+    <string name="accent_green">Зелёный</string>
+    <string name="accent_yellow">Жёлтый</string>
+    <string name="accent_red">Красный</string>
+    <string name="accent_purple">Фиолетовый</string>
+    <string name="accent_cyan">Циан</string>
+    <string name="accent_orange">Оранжевый</string>
+    <string name="accent_peach">Персиковый</string>
+    <string name="accent_rose">Розовый</string>
+    <string name="accent_magenta">Маджента</string>
+    <string name="accent_indigo">Индиго</string>
+    <string name="accent_lavender">Лавандовый</string>
+    <string name="accent_teal">Сине-зелёный</string>
+    <string name="accent_mint">Мятный</string>
+    <string name="accent_lime">Лаймовый</string>
+    <string name="accent_slate">Серо-синий</string>
+    <string name="accent_silver">Серебристый</string>
+    <string name="accent_white">Белый</string>
+    <string name="focus_ring_width">Толщина рамки выделения</string>
+    <string name="size_medium">Средний</string>
     <string name="glass_style">Стиль стекла</string>
     <string name="glass_liquid">Жидкое стекло</string>
     <string name="glass_transparent">Прозрачное стекло</string>

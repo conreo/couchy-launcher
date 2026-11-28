@@ -75,6 +75,27 @@
     <string name="item_about">について</string>
 
     <string name="section_layout">レイアウト</string>
+    <string name="accent_color">アクセントカラー</string>
+    <string name="accent_blue">青</string>
+    <string name="accent_green">緑</string>
+    <string name="accent_yellow">黄</string>
+    <string name="accent_red">赤</string>
+    <string name="accent_purple">紫</string>
+    <string name="accent_cyan">シアン</string>
+    <string name="accent_orange">オレンジ</string>
+    <string name="accent_peach">ピーチ</string>
+    <string name="accent_rose">ローズ</string>
+    <string name="accent_magenta">マゼンタ</string>
+    <string name="accent_indigo">インディゴ</string>
+    <string name="accent_lavender">ラベンダー</string>
+    <string name="accent_teal">青緑</string>
+    <string name="accent_mint">ミント</string>
+    <string name="accent_lime">ライム</string>
+    <string name="accent_slate">青灰色</string>
+    <string name="accent_silver">シルバー</string>
+    <string name="accent_white">白</string>
+    <string name="focus_ring_width">フォーカス枠の太さ</string>
+    <string name="size_medium">中</string>
     <string name="glass_style">ガラスのスタイル</string>
     <string name="glass_liquid">リキッドガラス</string>
     <string name="glass_transparent">透明ガラス</string>

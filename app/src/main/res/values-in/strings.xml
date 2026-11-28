@@ -75,6 +75,27 @@
     <string name="item_about">Tentang</string>
 
     <string name="section_layout">Tata letak</string>
+    <string name="accent_color">Warna aksen</string>
+    <string name="accent_blue">Biru</string>
+    <string name="accent_green">Hijau</string>
+    <string name="accent_yellow">Kuning</string>
+    <string name="accent_red">Merah</string>
+    <string name="accent_purple">Ungu</string>
+    <string name="accent_cyan">Sian</string>
+    <string name="accent_orange">Jingga</string>
+    <string name="accent_peach">Persik</string>
+    <string name="accent_rose">Merah muda</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Nila</string>
+    <string name="accent_lavender">Lavender</string>
+    <string name="accent_teal">Hijau kebiruan</string>
+    <string name="accent_mint">Mint</string>
+    <string name="accent_lime">Hijau limau</string>
+    <string name="accent_slate">Abu-abu kebiruan</string>
+    <string name="accent_silver">Perak</string>
+    <string name="accent_white">Putih</string>
+    <string name="focus_ring_width">Ketebalan garis fokus</string>
+    <string name="size_medium">Sedang</string>
     <string name="glass_style">Gaya kaca</string>
     <string name="glass_liquid">Kaca cair</string>
     <string name="glass_transparent">Kaca transparan</string>

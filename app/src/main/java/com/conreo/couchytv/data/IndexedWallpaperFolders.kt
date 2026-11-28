@@ -14,7 +14,7 @@ import kotlinx.coroutines.ensureActive
 private const val INDEXED_FOLDER = "couchy-video-folder"
 private val videos: Uri get() = MediaStore.Video.Media.EXTERNAL_CONTENT_URI
 
-internal data class IndexedWallpaperEntry(val source: String, val name: String, val path: List<String>, val folder: String)
+internal data class IndexedWallpaperEntry(val source: String, val name: String, val path: List<String>, val folder: String, val uri: Uri)
 
 internal fun isIndexedWallpaperFolder(source: String): Boolean = source.startsWith("$INDEXED_FOLDER://")
 
@@ -70,10 +70,10 @@ internal suspend fun Context.indexedWallpaperFolderUris(source: String, photo: B
 }
 
 internal suspend fun Context.indexedWallpaperFiles(photo: Boolean): List<IndexedWallpaperEntry> =
-    indexedWallpaperFilesBySource(photo).keys.sortedWith(compareBy({ it.name.lowercase() }, { it.source }))
+    readIndexedWallpaperFiles(photo).sortedWith(compareBy({ it.name.lowercase() }, { it.source }))
 
 internal suspend fun Context.indexedWallpaperFileUris(sources: List<String>, photo: Boolean = false): List<String> {
-    val media = indexedWallpaperFilesBySource(photo).mapKeys { (entry, _) -> entry.source }
+    val media = readIndexedWallpaperFiles(photo).associate { it.source to it.uri.toString() }
     return sources.distinct().mapNotNull(media::get)
 }
 
@@ -81,8 +81,8 @@ private fun mediaCollection(volume: String, photo: Boolean): Uri =
     if (photo) MediaStore.Images.Media.getContentUri(volume) else MediaStore.Video.Media.getContentUri(volume)
 
 @Suppress("DEPRECATION") // Android 9 has no RELATIVE_PATH column.
-private suspend fun Context.indexedWallpaperFilesBySource(photo: Boolean): Map<IndexedWallpaperEntry, String> {
-    if (!hasWallpaperMediaAccess(photo)) return emptyMap()
+private suspend fun Context.readIndexedWallpaperFiles(photo: Boolean): List<IndexedWallpaperEntry> {
+    if (!hasWallpaperMediaAccess(photo)) return emptyList()
     val collection = if (photo) MediaStore.Images.Media.EXTERNAL_CONTENT_URI else videos
     val hasRelativePath = Build.VERSION.SDK_INT >= 29
     val columns = arrayOf(
@@ -92,7 +92,7 @@ private suspend fun Context.indexedWallpaperFilesBySource(photo: Boolean): Map<I
         if (hasRelativePath) MediaStore.Video.Media.VOLUME_NAME else MediaStore.MediaColumns.DATA,
     )
     val job = currentCoroutineContext()
-    return buildMap {
+    return buildList {
         contentResolver.query(collection, columns, null, null, null)?.use { cursor ->
             while (cursor.moveToNext()) {
                 job.ensureActive()
@@ -106,11 +106,11 @@ private suspend fun Context.indexedWallpaperFilesBySource(photo: Boolean): Map<I
                     cursor.getString(3).orEmpty().substringBeforeLast('/', "")
                         .removePrefix(Environment.getExternalStorageDirectory().path).split('/').filter(String::isNotEmpty)
                 }
-                val uri = ContentUris.withAppendedId(mediaCollection(volume, photo), cursor.getLong(0)).toString()
+                val uri = ContentUris.withAppendedId(mediaCollection(volume, photo), cursor.getLong(0))
                 val source = Uri.Builder().scheme(if (photo) "couchy-photo-file" else "couchy-video-file").authority(volume)
                     .appendPath(directory).appendPath(name).build().toString()
                 val folder = Uri.Builder().scheme(INDEXED_FOLDER).authority(volume).appendPath(directory).build().toString()
-                put(IndexedWallpaperEntry(source, name, path, folder), uri)
+                add(IndexedWallpaperEntry(source, name, path, folder, uri))
             }
         }
     }

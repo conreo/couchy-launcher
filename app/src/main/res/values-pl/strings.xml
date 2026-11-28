@@ -75,6 +75,27 @@
     <string name="item_about">O aplikacji</string>
 
     <string name="section_layout">Układ</string>
+    <string name="accent_color">Kolor akcentu</string>
+    <string name="accent_blue">Niebieski</string>
+    <string name="accent_green">Zielony</string>
+    <string name="accent_yellow">Żółty</string>
+    <string name="accent_red">Czerwony</string>
+    <string name="accent_purple">Fioletowy</string>
+    <string name="accent_cyan">Cyjan</string>
+    <string name="accent_orange">Pomarańczowy</string>
+    <string name="accent_peach">Brzoskwiniowy</string>
+    <string name="accent_rose">Różowy</string>
+    <string name="accent_magenta">Magenta</string>
+    <string name="accent_indigo">Indygo</string>
+    <string name="accent_lavender">Lawendowy</string>
+    <string name="accent_teal">Morski</string>
+    <string name="accent_mint">Miętowy</string>
+    <string name="accent_lime">Limonkowy</string>
+    <string name="accent_slate">Łupkowy</string>
+    <string name="accent_silver">Srebrny</string>
+    <string name="accent_white">Biały</string>
+    <string name="focus_ring_width">Grubość obramowania zaznaczenia</string>
+    <string name="size_medium">Średni</string>
     <string name="glass_style">Styl szkła</string>
     <string name="glass_liquid">Płynne szkło</string>
     <string name="glass_transparent">Przezroczyste szkło</string>
