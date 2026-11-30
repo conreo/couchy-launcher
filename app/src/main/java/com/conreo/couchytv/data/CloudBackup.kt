@@ -148,18 +148,18 @@ class TelegramCloudBackup private constructor(private val app: Context) {
         _authUi.value = TelegramAuthUi.Idle
     }
 
-    suspend fun saveConfig(config: LauncherConfig) = uploadMutex.withLock {
-        withContext(Dispatchers.IO) { BetaDiagnostics.operation("Telegram backup upload") { upload(config) } }
+    internal suspend fun saveConfig(backup: BackupDocument) = uploadMutex.withLock {
+        withContext(Dispatchers.IO) { BetaDiagnostics.operation("Telegram backup upload") { upload(backup) } }
     }
 
-    private suspend fun upload(config: LauncherConfig) {
+    private suspend fun upload(backup: BackupDocument) {
         ensureReady()
         val stamp = SimpleDateFormat("yyyy-MM-dd_HHmm", Locale.US).format(Date())
         val timeLabel = SimpleDateFormat("HH:mm yyyy-MM-dd", Locale.US).format(Date())
         val chatId = savedMessagesChatId()
         val file = File.createTempFile("CouchyBackup_${stamp}_", ".$EXT", app.cacheDir)
         val caption = "$TAG\nname=$timeLabel Couchy backup"
-        file.writeText(ConfigBackup.encode(config))
+        file.writeText(ConfigBackup.encode(backup))
         uploadDocument(chatId, file, caption)
         // TDLib may reuse the uploaded local file for a restore on this TV.
     }
@@ -167,7 +167,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     internal suspend fun submitDiagnostics() = uploadMutex.withLock {
         withContext(Dispatchers.IO) {
             BetaDiagnostics.operation("Telegram diagnostics submission") {
-                check(isBetaBuild)
+                check(BetaDiagnostics.enabled)
                 ensureReady()
                 val chat = sendAwait(buildJsonObject {
                     put("@type", JsonPrimitive("searchPublicChat"))
@@ -214,7 +214,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     }
 
     /** Validated settings from the newest sent Couchy backup in Saved Messages. */
-    suspend fun loadConfig(): LauncherConfig? = withContext(Dispatchers.IO) {
+    internal suspend fun loadConfig(): BackupDocument? = withContext(Dispatchers.IO) {
         BetaDiagnostics.event("Telegram backup lookup started")
         ensureReady()
         val chatId = savedMessagesChatId()
@@ -241,7 +241,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
         val local = fileObj["local"]?.jsonObject
         val existing = local?.str("path")?.takeIf(String::isNotBlank)?.let(::File)
         if (local?.str("is_downloading_completed") == "true" && existing?.isFile == true) {
-            return@withContext existing.inputStream().use(ConfigBackup::read)
+            return@withContext existing.inputStream().use(ConfigBackup::readDocument)
         }
         val fileId = fileObj.int("id")
         if (fileId == 0) return@withContext null
@@ -260,7 +260,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
         check(downloadedLocal.str("is_downloading_completed") == "true") { "Backup download did not complete" }
         val path = downloadedLocal.str("path")
         check(path.isNotBlank()) { "Missing backup download" }
-        File(path).inputStream().use(ConfigBackup::read)
+        File(path).inputStream().use(ConfigBackup::readDocument)
     }
 
     private suspend fun ensureReady() {
@@ -357,7 +357,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     private fun handleAuth(state: JsonObject) {
         val type = state.str("@type")
         lastAuthType = type
-        if (isBetaBuild && type.startsWith("authorizationState") && type.length <= 66 && type.all(Char::isLetter)) {
+        if (BetaDiagnostics.enabled && type.startsWith("authorizationState") && type.length <= 66 && type.all(Char::isLetter)) {
             BetaDiagnostics.event("Telegram authentication state=$type")
         }
         when (type) {

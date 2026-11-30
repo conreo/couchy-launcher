@@ -12,11 +12,15 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.setValue
+import androidx.lifecycle.lifecycleScope
 import com.conreo.couchytv.data.BetaDiagnostics
+import com.conreo.couchytv.data.ConfigStore
 import com.conreo.couchytv.data.HomeDiagnostics
-import com.conreo.couchytv.data.isBetaBuild
 import com.conreo.couchytv.ui.LauncherApp
 import java.util.Locale
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
 
@@ -71,9 +75,13 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        BetaDiagnostics.begin(this)
-        if (isBetaBuild) BetaDiagnostics.resetDrawSamples()
-        BetaDiagnostics.event("Activity created restoring=${savedInstanceState != null}")
+        lifecycleScope.launch {
+            ConfigStore(applicationContext).flow.map { it.updateChannel }.distinctUntilChanged().collect { channel ->
+                BetaDiagnostics.setChannel(this@MainActivity, channel)
+                if (BetaDiagnostics.enabled) BetaDiagnostics.resetDrawSamples()
+                BetaDiagnostics.event("Activity diagnostics active; resumed=${lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)}")
+            }
+        }
         HomeDiagnostics.beginLaunch(this, restoringActivity = savedInstanceState != null)
 
         // A home screen never exits on Back
@@ -97,7 +105,7 @@ class MainActivity : ComponentActivity() {
             this,
             screensaverReceiver,
             IntentFilter(Intent.ACTION_DREAMING_STOPPED).apply {
-                if (isBetaBuild) addAction(Intent.ACTION_DREAMING_STARTED)
+                addAction(Intent.ACTION_DREAMING_STARTED)
             },
             androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED,
         )
@@ -121,7 +129,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        if (isBetaBuild) {
+        if (BetaDiagnostics.enabled) {
             val runtime = Runtime.getRuntime()
             BetaDiagnostics.event("Activity resumed artworkGeneration=$artworkGeneration " +
                 "accelerated=${window.decorView.isHardwareAccelerated} " +

@@ -97,6 +97,7 @@ internal fun WallpaperFilePicker(
 
     val remote = smbPath.lastOrNull()
     val local = localPath
+    val needsFileAccess = local != null && deviceMediaEnabled && !fullAccess
     val localFiles by produceState(emptyList(), local != null, hasAccess, refresh) {
         value = if (local == null || !hasAccess) emptyList() else try {
             withContext(Dispatchers.IO) { context.indexedWallpaperFiles(mode.photo) }
@@ -198,7 +199,9 @@ internal fun WallpaperFilePicker(
                     }
                     else -> {
                         Row(horizontalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
-                            val focus = if (entries.isEmpty()) Modifier.focusRequester(initialFocus()) else Modifier
+                            val focus = if (!needsFileAccess && entries.isEmpty()) {
+                                Modifier.focusRequester(initialFocus())
+                            } else Modifier
                             SettingsButton(onClick = ::back, modifier = focus) { Text(stringResource(R.string.back)) }
                             if (mode.folder) {
                                 SettingsButton(onClick = { folder?.let { onSelect(listOf(it)) } }, enabled = folder != null) {
@@ -210,8 +213,9 @@ internal fun WallpaperFilePicker(
                                 }
                             }
                         }
-                        if (local != null && deviceMediaEnabled && !fullAccess) {
+                        if (needsFileAccess) {
                             SettingsItem(
+                                modifier = Modifier.focusRequester(initialFocus()),
                                 onClick = { permissions.launch(wallpaperMediaPermissions(mode.photo)) },
                                 headlineContent = {
                                     Text(stringResource(if (mode.photo) R.string.wallpaper_photo_access else R.string.wallpaper_folder_access))
@@ -255,7 +259,9 @@ internal fun WallpaperFilePicker(
                                         profile = smbProfile,
                                         thumbnails = thumbnails,
                                         checked = if (mode.folder || entry.folder) null else entry.source in checked,
-                                        modifier = if (index == 0) Modifier.focusRequester(initialFocus()) else Modifier,
+                                        modifier = if (index == 0 && !needsFileAccess) {
+                                            Modifier.focusRequester(initialFocus())
+                                        } else Modifier,
                                         onClick = {
                                             when {
                                                 entry.folder && local != null -> localPath = local + entry.name

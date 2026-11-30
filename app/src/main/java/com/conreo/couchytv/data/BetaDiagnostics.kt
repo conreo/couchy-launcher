@@ -9,6 +9,7 @@ import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
 import android.util.Log
+import androidx.compose.runtime.mutableStateOf
 import com.conreo.couchytv.BuildConfig
 import java.io.File
 import java.time.Instant
@@ -20,18 +21,29 @@ import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
-/** Beta-only local log. Callers supply diagnostic fields, never URLs, credentials or user content. */
+/** Beta-channel local log. Callers supply diagnostic fields, never URLs, credentials or user content. */
 internal object BetaDiagnostics {
     const val FILE_NAME = "CouchyLauncher-beta-debug.txt"
     private const val LIMIT = 384 * 1024
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val events = Channel<String>(64, BufferOverflow.DROP_OLDEST)
     private val lock = Any()
+    private val recording = mutableStateOf(false)
+    val enabled: Boolean get() = recording.value
     private var started = false
     private val drawnGenerations = mutableMapOf<String, Int>()
 
-    fun begin(context: Context) {
-        if (!isBetaBuild || started) return
+    // Called on the main thread when the stored update channel changes.
+    fun setChannel(context: Context, channel: UpdateChannel) {
+        val enable = channel == UpdateChannel.Beta
+        if (enable == enabled) return
+        recording.value = enable
+        if (!enable) return
+        resetDrawSamples()
+        if (started) {
+            event("Beta diagnostics enabled")
+            return
+        }
         started = true
         val app = context.applicationContext
         scope.launch {
@@ -50,6 +62,7 @@ internal object BetaDiagnostics {
                 }
                 runCatching {
                     synchronized(lock) {
+                        if (!enabled) return@synchronized
                         file.appendText(batch)
                         if (file.length() > LIMIT) {
                             val bytes = file.readBytes()
@@ -67,17 +80,17 @@ internal object BetaDiagnostics {
     private fun monotonicMillis() = System.nanoTime() / 1_000_000L
 
     fun event(message: String) {
-        if (isBetaBuild) events.trySend("${Instant.now()} monotonicMs=${monotonicMillis()}  $message")
+        if (enabled) events.trySend("${Instant.now()} monotonicMs=${monotonicMillis()}  $message")
     }
 
     fun failure(operation: String, error: Throwable) {
-        if (!isBetaBuild) return
+        if (!enabled) return
         val frames = error.stackTrace.take(6).joinToString(" <- ")
         event("$operation failed type=${error.javaClass.simpleName} cause=${error.cause?.javaClass?.simpleName} at=$frames")
     }
 
     inline fun <T> operation(name: String, block: () -> T): T {
-        if (!isBetaBuild) return block()
+        if (!enabled) return block()
         val startedAt = monotonicMillis()
         event("$name started")
         return try {
@@ -93,7 +106,7 @@ internal object BetaDiagnostics {
 
     /** Called on the UI thread. One sample per layer and artwork generation. */
     fun artworkDrawn(layer: String, generation: Int, width: Int, height: Int) {
-        if (drawnGenerations[layer] == generation) return
+        if (!enabled || drawnGenerations[layer] == generation) return
         drawnGenerations[layer] = generation
         event("Artwork draw submitted layer=$layer generation=$generation size=${width}x$height")
     }
@@ -101,7 +114,7 @@ internal object BetaDiagnostics {
     fun resetDrawSamples() = drawnGenerations.clear()
 
     fun appendTo(context: Context, writer: java.io.Writer) {
-        if (!isBetaBuild) return
+        if (!enabled) return
         synchronized(lock) {
             val file = logFile(context)
             if (file.isFile) {

@@ -344,7 +344,7 @@
     <string name="trailer_fallback">Rechercher les bandes-annonces manquantes</string>
     <string name="trailer_fallback_desc">Utilise TMDB et YouTube quand une application ne propose pas de bande-annonce.</string>
     <string name="trailer_fallback_credential">Clé API de TMDB</string>
-    <string name="trailer_fallback_credential_desc">Copiez la valeur API Key dans les paramètres API de TMDB. Utilisez le champ API Key plutôt que API Read Access Token. Les sauvegardes incluent la clé. Enregistrez le champ vide pour la supprimer.</string>
+    <string name="trailer_fallback_credential_desc">Copiez la clé API Key (et non le jeton API Read Access Token) depuis vos paramètres TMDB. Pour supprimer la clé, laissez le champ vide et enregistrez.</string>
     <string name="tmdb_phone_setup">Configurer TMDB avec votre téléphone</string>
     <string name="tmdb_phone_setup_steps">Scannez le code pour ouvrir TMDB et copiez API Key plutôt que API Read Access Token. Ouvrez ensuite le champ de la clé sur le téléviseur et collez-la avec la télécommande Google TV de votre téléphone associé.</string>
     <string name="trailer_fallback_credential_failed">Impossible de vérifier l’identifiant auprès de TMDB. Vérifiez la valeur et la connexion.</string>

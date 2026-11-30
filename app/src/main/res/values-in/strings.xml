@@ -296,7 +296,7 @@
     <string name="trailer_fallback">Cari trailer yang tidak tersedia</string>
     <string name="trailer_fallback_desc">Gunakan TMDB dan YouTube jika aplikasi tidak menyediakan trailer.</string>
     <string name="trailer_fallback_credential">Kunci API TMDB</string>
-    <string name="trailer_fallback_credential_desc">Salin API Key dari setelan API TMDB. Gunakan kolom API Key, bukan API Read Access Token. Kunci disertakan dalam cadangan. Simpan kolom kosong untuk menghapusnya.</string>
+    <string name="trailer_fallback_credential_desc">Salin API Key (bukan API Read Access Token) dari setelan TMDB Anda. Untuk menghapus kunci, kosongkan kolom lalu simpan.</string>
     <string name="tmdb_phone_setup">Siapkan TMDB dengan ponsel</string>
     <string name="tmdb_phone_setup_steps">Pindai untuk membuka TMDB dan salin API Key, bukan API Read Access Token. Buka kolom kunci di TV dan tempelkan melalui remote Google TV di ponsel yang tersambung.</string>
     <string name="trailer_fallback_credential_failed">Kredensial tidak dapat diverifikasi di TMDB. Periksa nilai dan koneksi.</string>

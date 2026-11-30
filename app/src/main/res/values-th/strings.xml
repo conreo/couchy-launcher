@@ -296,7 +296,7 @@
     <string name="trailer_fallback">ค้นหาตัวอย่างที่ไม่มี</string>
     <string name="trailer_fallback_desc">ใช้ TMDB และ YouTube เมื่อแอปไม่มีตัวอย่างให้</string>
     <string name="trailer_fallback_credential">คีย์ API ของ TMDB</string>
-    <string name="trailer_fallback_credential_desc">คัดลอก API Key จากการตั้งค่า API ของ TMDB ใช้ช่อง API Key แทน API Read Access Token ข้อมูลสำรองจะรวมคีย์นี้ หากต้องการลบ ให้บันทึกช่องว่าง</string>
+    <string name="trailer_fallback_credential_desc">คัดลอก API Key (ไม่ใช่ API Read Access Token) จากการตั้งค่า TMDB ของคุณ หากต้องการลบคีย์ ให้เว้นช่องว่างไว้แล้วบันทึก</string>
     <string name="tmdb_phone_setup">ตั้งค่า TMDB ด้วยโทรศัพท์</string>
     <string name="tmdb_phone_setup_steps">สแกนเพื่อเปิด TMDB แล้วคัดลอก API Key แทน API Read Access Token จากนั้นเปิดช่องคีย์บนทีวีและวางโดยใช้รีโมต Google TV บนโทรศัพท์ที่จับคู่ไว้</string>
     <string name="trailer_fallback_credential_failed">ยืนยันข้อมูลรับรองกับ TMDB ไม่ได้ ตรวจสอบค่าและการเชื่อมต่อ</string>

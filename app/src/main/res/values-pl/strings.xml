@@ -296,7 +296,7 @@
     <string name="trailer_fallback">Szukaj brakujących zwiastunów</string>
     <string name="trailer_fallback_desc">Używaj TMDB i YouTube, gdy aplikacja nie udostępnia zwiastuna.</string>
     <string name="trailer_fallback_credential">Klucz API TMDB</string>
-    <string name="trailer_fallback_credential_desc">Skopiuj API Key z ustawień API w TMDB. Użyj pola API Key zamiast API Read Access Token. Klucz jest uwzględniany w kopiach zapasowych. Zapisz puste pole, aby go usunąć.</string>
+    <string name="trailer_fallback_credential_desc">Skopiuj klucz API Key (nie token API Read Access Token) z ustawień TMDB. Aby usunąć klucz, zostaw pole puste i zapisz.</string>
     <string name="tmdb_phone_setup">Skonfiguruj TMDB telefonem</string>
     <string name="tmdb_phone_setup_steps">Zeskanuj kod, aby otworzyć TMDB, i skopiuj API Key zamiast API Read Access Token. Otwórz pole klucza na telewizorze i wklej go za pomocą pilota Google TV na sparowanym telefonie.</string>
     <string name="trailer_fallback_credential_failed">Nie udało się zweryfikować danych w TMDB. Sprawdź wartość i połączenie.</string>

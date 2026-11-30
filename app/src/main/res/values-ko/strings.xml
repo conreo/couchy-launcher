@@ -296,7 +296,7 @@
     <string name="trailer_fallback">없는 예고편 찾기</string>
     <string name="trailer_fallback_desc">앱이 예고편을 제공하지 않으면 TMDB와 YouTube를 사용합니다.</string>
     <string name="trailer_fallback_credential">TMDB API 키</string>
-    <string name="trailer_fallback_credential_desc">TMDB의 API 설정에서 API Key를 복사하세요. API Read Access Token 대신 API Key 항목을 사용하세요. 키는 백업에 포함됩니다. 삭제하려면 입력란을 비우고 저장하세요.</string>
+    <string name="trailer_fallback_credential_desc">TMDB 설정에서 API Key(API Read Access Token이 아님)를 복사하세요. 키를 삭제하려면 입력란을 비운 뒤 저장하세요.</string>
     <string name="tmdb_phone_setup">휴대전화로 TMDB 설정</string>
     <string name="tmdb_phone_setup_steps">코드를 스캔해 TMDB를 열고 API Read Access Token 대신 API Key를 복사하세요. TV에서 키 입력란을 열고 연결된 휴대전화의 Google TV 리모컨으로 붙여넣으세요.</string>
     <string name="trailer_fallback_credential_failed">TMDB에서 인증 정보를 확인하지 못했습니다. 입력값과 연결을 확인하세요.</string>

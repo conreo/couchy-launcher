@@ -292,7 +292,7 @@ class ConfigStore(private val context: Context) {
             if (updated.weatherUnit != current.weatherUnit) prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
             val encoded = json.encodeToString(updated)
             prefs[KEY_CONFIG] = encoded
-            if (isBetaBuild && updated != current) {
+            if (BetaDiagnostics.enabled && updated != current) {
                 val before = json.encodeToJsonElement(LauncherConfig.serializer(), current).jsonObject
                 val after = json.parseToJsonElement(encoded).jsonObject
                 changed = (before.keys + after.keys).filter { before[it] != after[it] }
@@ -313,10 +313,34 @@ class ConfigStore(private val context: Context) {
 
     suspend fun snapshot(): LauncherConfig = flow.first()
 
-    /** Apply portable settings atomically while keeping destination scan state. */
-    suspend fun restore(loaded: LauncherConfig) = BetaDiagnostics.operation("Backup apply") {
+    internal suspend fun portableBackup(): BackupDocument = withContext(Dispatchers.IO) {
+        val config = flow.first()
+        val setup = config.smbSetup?.takeIf { it.isValid() }
+        val profile = SmbProfiles.matching(context, setup)
+        BackupDocument(config, profile?.password)
+    }
+
+    /** Apply portable settings while keeping destination scan state. */
+    internal suspend fun restore(backup: BackupDocument) = BetaDiagnostics.operation("Backup apply") {
+        val loaded = backup.config
+        val profile = backup.smbPassword?.let { password ->
+            val setup = requireNotNull(loaded.smbSetup)
+            withContext(Dispatchers.IO) {
+                val candidate = SmbProfile(setup, password, verified = false)
+                try {
+                    SmbConnection(candidate).use { it.validate() }
+                    SmbProfile(setup, password, verified = true)
+                } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    BetaDiagnostics.failure("Restored SMB validation", error)
+                    candidate
+                }
+            }
+        }
         context.dataStore.edit { prefs ->
             val current = decodeConfig(prefs[KEY_CONFIG])
+            if (profile != null) withContext(Dispatchers.IO) { SmbProfiles.save(context, profile) }
             prefs[KEY_CONFIG] = json.encodeToString(loaded.copy(knownApps = current.knownApps, setupDone = true))
             prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
             prefs.remove(KEY_INITIAL_WEATHER_LOCATION_PENDING)
@@ -338,10 +362,10 @@ class ConfigStore(private val context: Context) {
 
     /** Same JSON the settings Save locally button writes. */
     suspend fun exportTo(file: File) = BetaDiagnostics.operation("Local backup save") {
-        val cfg = flow.first()
+        val backup = portableBackup()
         withContext(Dispatchers.IO) {
             file.parentFile?.mkdirs()
-            val bytes = ConfigBackup.encode(cfg).toByteArray(Charsets.UTF_8)
+            val bytes = ConfigBackup.encode(backup).toByteArray(Charsets.UTF_8)
             val target = android.util.AtomicFile(file)
             val output = target.startWrite()
             try { output.write(bytes); target.finishWrite(output) }
@@ -357,7 +381,7 @@ class ConfigStore(private val context: Context) {
     suspend fun importFrom(file: File): Boolean {
         val loaded = withContext(Dispatchers.IO) {
             runCatching {
-                file.inputStream().use(ConfigBackup::read)
+                file.inputStream().use(ConfigBackup::readDocument)
             }.getOrNull()
         } ?: return false
         restore(loaded)

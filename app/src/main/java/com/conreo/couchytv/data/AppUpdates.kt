@@ -73,8 +73,6 @@ private fun updateVersion(value: String): UpdateVersion? {
     return UpdateVersion(parts[1].toInt(), parts[2].toInt(), parts[3].toInt(), parts[4].toIntOrNull())
 }
 
-internal val isBetaBuild = updateVersion(com.conreo.couchytv.BuildConfig.VERSION_NAME)?.beta != null
-
 internal fun parseAppUpdate(
     stableJson: String?,
     installed: String,

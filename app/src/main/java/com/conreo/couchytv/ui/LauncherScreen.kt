@@ -114,7 +114,6 @@ import com.conreo.couchytv.data.withWallpaperPhotoFile
 import com.conreo.couchytv.data.WALLPAPER_PHOTO_INTERVAL_MS
 import com.conreo.couchytv.data.SmbVideoDataSource
 import com.conreo.couchytv.data.localWallpaperVideos
-import com.conreo.couchytv.data.isBetaBuild
 import com.conreo.couchytv.data.BuiltinAerials
 import com.conreo.couchytv.data.StoredConfig
 import com.conreo.couchytv.data.ConfigStore
@@ -301,7 +300,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
         }
         value = entries
         loadedArtworkGeneration = artworkGeneration
-        if (isBetaBuild) {
+        if (BetaDiagnostics.enabled) {
             BetaDiagnostics.event("Artwork scan completed generation=$artworkGeneration apps=${entries.size} " +
                 "banners=${entries.count { it.banner != null }} icons=${entries.count { it.icon != null }} " +
                 "elapsedMs=${android.os.SystemClock.elapsedRealtime() - start}")
@@ -837,7 +836,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     val videoGlassActive = liquidGlass && videoBackdropVisible && reorderFrom == null && LocalWindowInfo.current.isWindowFocused &&
         (config.statusBarGlass || (config.layout == LAYOUT_DOCK && !dockExpanded))
 
-    if (isBetaBuild) {
+    if (BetaDiagnostics.enabled) {
         val wallpaperKind = when {
             trailerVisible -> "trailer"
             previewArtwork != null -> "preview"
@@ -1498,6 +1497,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 key(pendingRestorePermissionReview) {
                     RestorePermissionReview(
                         config = config,
+                        onSmbChanged = { profile ->
+                            store.update { it.copy(smbSetup = profile?.setup) }
+                            if (profile == null || profile.verified) wallpaperVersion++
+                        },
                         onFinished = { store.finishRestorePermissionReview(pendingRestorePermissionReview) },
                     )
                 }
@@ -2122,7 +2125,7 @@ internal fun VideoWallpaper(
                 }
             }
             override fun onPlaybackStateChanged(state: Int) {
-                if (isBetaBuild) {
+                if (BetaDiagnostics.enabled) {
                     val name = when (state) {
                         androidx.media3.common.Player.STATE_IDLE -> "idle"
                         androidx.media3.common.Player.STATE_BUFFERING -> "buffering"

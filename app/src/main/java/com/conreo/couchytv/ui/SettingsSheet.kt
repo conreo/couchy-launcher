@@ -90,9 +90,9 @@ import com.conreo.couchytv.data.CategoryCfg
 import com.conreo.couchytv.data.CloudNotConfigured
 import com.conreo.couchytv.data.CloudSession
 import com.conreo.couchytv.data.UpdateChannel
+import com.conreo.couchytv.data.BackupDocument
 import com.conreo.couchytv.data.ConfigBackup
 import com.conreo.couchytv.data.BetaDiagnostics
-import com.conreo.couchytv.data.isBetaBuild
 import com.conreo.couchytv.data.indexedWallpaperFolderUris
 import com.conreo.couchytv.data.keepWallpaperAccess
 import com.conreo.couchytv.data.wallpaperFolderMedia
@@ -741,7 +741,7 @@ private fun AboutScreen(
             )
         }
 
-        if (isBetaBuild) {
+        if (updateChannel == UpdateChannel.Beta) {
             SettingsItem(
                 onClick = {
                     val cloud = TelegramCloudBackup.get(context)
@@ -1087,7 +1087,7 @@ private fun LauncherSettingsSubscreen(
         if (uri != null) scope.launch {
             val saved = withContext(Dispatchers.IO) {
                 runCatching {
-                    val text = ConfigBackup.encode(store.snapshot())
+                    val text = ConfigBackup.encode(store.portableBackup())
                     val output = context.contentResolver.openOutputStream(uri, "wt") ?: error("No output stream")
                     output.bufferedWriter().use { it.write(text) }
                 }.isSuccess
@@ -1105,7 +1105,7 @@ private fun LauncherSettingsSubscreen(
         }
     }
 
-    fun applyLoaded(loaded: LauncherConfig?) {
+    fun applyLoaded(loaded: BackupDocument?) {
         scope.launch {
             if (loaded != null) {
                 val saved = runCatching { store.restore(loaded) }.isSuccess
@@ -1122,7 +1122,7 @@ private fun LauncherSettingsSubscreen(
 
     fun saveCloud() {
         scope.launch {
-            val result = runCatching { cloud.saveConfig(store.snapshot()) }
+            val result = runCatching { cloud.saveConfig(store.portableBackup()) }
             when (val error = result.exceptionOrNull()) {
                 is NeedTelegramLogin, is CloudNotConfigured -> {
                     if (!cloud.isConfigured()) {
@@ -1207,7 +1207,7 @@ private fun LauncherSettingsSubscreen(
                 val loaded = withContext(Dispatchers.IO) {
                     runCatching {
                         context.contentResolver.openInputStream(uri)?.use { input ->
-                            ConfigBackup.read(input)
+                            ConfigBackup.readDocument(input)
                         }
                     }.getOrNull()
                 }

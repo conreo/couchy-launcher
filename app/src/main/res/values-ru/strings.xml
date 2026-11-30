@@ -296,7 +296,7 @@
     <string name="trailer_fallback">Искать недостающие трейлеры</string>
     <string name="trailer_fallback_desc">Использовать TMDB и YouTube, если приложение не предоставляет трейлер.</string>
     <string name="trailer_fallback_credential">Ключ API TMDB</string>
-    <string name="trailer_fallback_credential_desc">Скопируйте API Key из настроек API в TMDB. Используйте поле API Key вместо API Read Access Token. Ключ входит в резервные копии. Чтобы удалить ключ, сохраните пустое поле.</string>
+    <string name="trailer_fallback_credential_desc">Скопируйте ключ API Key (не API Read Access Token) из настроек TMDB. Чтобы удалить ключ, оставьте поле пустым и сохраните.</string>
     <string name="tmdb_phone_setup">Настроить TMDB с телефона</string>
     <string name="tmdb_phone_setup_steps">Отсканируйте код, чтобы открыть TMDB, и скопируйте API Key вместо API Read Access Token. Откройте поле ключа на телевизоре и вставьте его с помощью пульта Google TV на сопряжённом телефоне.</string>
     <string name="trailer_fallback_credential_failed">Не удалось проверить данные в TMDB. Проверьте значение и подключение.</string>

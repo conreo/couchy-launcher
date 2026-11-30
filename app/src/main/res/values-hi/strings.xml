@@ -296,7 +296,7 @@
     <string name="trailer_fallback">गुम ट्रेलर खोजें</string>
     <string name="trailer_fallback_desc">ऐप में ट्रेलर न मिलने पर TMDB और YouTube का उपयोग करें।</string>
     <string name="trailer_fallback_credential">TMDB API कुंजी</string>
-    <string name="trailer_fallback_credential_desc">TMDB की API सेटिंग से API Key कॉपी करें। API Read Access Token की जगह API Key फ़ील्ड का उपयोग करें। कुंजी बैकअप में शामिल होती है। हटाने के लिए फ़ील्ड खाली करके सहेजें।</string>
+    <string name="trailer_fallback_credential_desc">अपनी TMDB सेटिंग से API Key (API Read Access Token नहीं) कॉपी करें। कुंजी हटाने के लिए फ़ील्ड खाली छोड़कर सहेजें।</string>
     <string name="tmdb_phone_setup">फ़ोन से TMDB सेट करें</string>
     <string name="tmdb_phone_setup_steps">TMDB खोलने के लिए स्कैन करें और API Read Access Token की जगह API Key कॉपी करें। फिर टीवी पर कुंजी का फ़ील्ड खोलें और जोड़े गए फ़ोन के Google TV रिमोट से पेस्ट करें।</string>
     <string name="trailer_fallback_credential_failed">TMDB से क्रेडेंशियल की पुष्टि नहीं हो सकी। मान और कनेक्शन जाँचें।</string>

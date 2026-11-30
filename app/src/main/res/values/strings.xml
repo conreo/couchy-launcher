@@ -409,7 +409,7 @@
     <string name="trailer_fallback">Find missing trailers</string>
     <string name="trailer_fallback_desc">Use TMDB and YouTube when an app supplies no trailer.</string>
     <string name="trailer_fallback_credential">TMDB API key</string>
-    <string name="trailer_fallback_credential_desc">Copy the API Key from your TMDB API settings. The API Read Access Token is a separate field. Backups include the key. Save an empty field to remove it.</string>
+    <string name="trailer_fallback_credential_desc">Copy the API Key (not the API Read Access Token) from your TMDB settings. Save an empty field to remove it.</string>
     <string name="tmdb_phone_setup">Set up TMDB with your phone</string>
     <string name="tmdb_phone_setup_steps">Scan to open TMDB and copy the value labeled API Key. The API Read Access Token is a separate field. Then open the TMDB API key field on the TV and paste using the paired Google TV phone remote.</string>
     <string name="trailer_fallback_credential_failed">Could not verify the credential with TMDB. Check the value and your connection.</string>

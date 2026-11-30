@@ -296,7 +296,7 @@
     <string name="trailer_fallback">Fehlende Trailer suchen</string>
     <string name="trailer_fallback_desc">TMDB und YouTube verwenden, wenn eine App keinen Trailer bereitstellt.</string>
     <string name="trailer_fallback_credential">TMDB-API-Schlüssel</string>
-    <string name="trailer_fallback_credential_desc">Kopiere den API Key aus den API-Einstellungen von TMDB. Verwende das Feld API Key statt API Read Access Token. Der Schlüssel ist in Sicherungen enthalten. Speichere ein leeres Feld, um ihn zu entfernen.</string>
+    <string name="trailer_fallback_credential_desc">Kopiere den API Key (nicht den API Read Access Token) aus deinen TMDB-Einstellungen. Speichere das Feld leer, um den Schlüssel zu entfernen.</string>
     <string name="tmdb_phone_setup">TMDB mit dem Smartphone einrichten</string>
     <string name="tmdb_phone_setup_steps">Scanne den Code, öffne TMDB und kopiere den API Key statt des API Read Access Token. Öffne dann das Schlüsselfeld am Fernseher und füge den Schlüssel über die gekoppelte Google-TV-Fernbedienung auf deinem Handy ein.</string>
     <string name="trailer_fallback_credential_failed">Die Zugangsdaten konnten bei TMDB nicht geprüft werden. Prüfe den Wert und die Verbindung.</string>

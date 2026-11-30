@@ -378,7 +378,7 @@
     <string name="trailer_fallback">חיפוש קדימונים חסרים</string>
     <string name="trailer_fallback_desc">שימוש ב־TMDB וב־YouTube כשהאפליקציה אינה מספקת קדימון.</string>
     <string name="trailer_fallback_credential">מפתח API של TMDB</string>
-    <string name="trailer_fallback_credential_desc">יש להעתיק את API Key מהגדרות ה־API של TMDB. יש להשתמש בשדה API Key במקום API Read Access Token. המפתח נכלל בגיבויים. להסרה, יש לשמור את השדה ריק.</string>
+    <string name="trailer_fallback_credential_desc">יש להעתיק את API Key (ולא את API Read Access Token) מהגדרות TMDB. כדי להסיר את המפתח, יש לשמור את השדה ריק.</string>
     <string name="tmdb_phone_setup">הגדרת TMDB בעזרת הטלפון</string>
     <string name="tmdb_phone_setup_steps">יש לסרוק את הקוד כדי לפתוח את TMDB ולהעתיק את API Key במקום API Read Access Token. לאחר מכן יש לפתוח את שדה המפתח בטלוויזיה ולהדביק באמצעות שלט Google TV בטלפון המקושר.</string>
     <string name="trailer_fallback_credential_failed">לא ניתן לאמת את פרטי הגישה מול TMDB. בדקו את הערך ואת החיבור.</string>

@@ -344,7 +344,7 @@
     <string name="trailer_fallback">查找缺失的预告片</string>
     <string name="trailer_fallback_desc">应用未提供预告片时，使用 TMDB 和 YouTube 查找。</string>
     <string name="trailer_fallback_credential">TMDB API 密钥</string>
-    <string name="trailer_fallback_credential_desc">从 TMDB 的 API 设置中复制 API Key。请使用 API Key 字段，而非 API Read Access Token。备份中包含此密钥。清空字段并保存即可删除。</string>
+    <string name="trailer_fallback_credential_desc">从 TMDB 设置中复制 API Key（不是 API Read Access Token）。要移除密钥，请清空该字段并保存。</string>
     <string name="tmdb_phone_setup">使用手机设置 TMDB</string>
     <string name="tmdb_phone_setup_steps">扫码打开 TMDB，复制 API Key，而非 API Read Access Token。然后在电视上打开密钥输入框，使用已配对手机上的 Google TV 遥控器粘贴。</string>
     <string name="trailer_fallback_credential_failed">无法向 TMDB 验证凭据。请检查输入内容和网络连接。</string>

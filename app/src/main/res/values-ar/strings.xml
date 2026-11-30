@@ -296,7 +296,7 @@
     <string name="trailer_fallback">العثور على المقاطع الدعائية الناقصة</string>
     <string name="trailer_fallback_desc">استخدام TMDB وYouTube عندما لا يوفر التطبيق مقطعًا دعائيًا.</string>
     <string name="trailer_fallback_credential">مفتاح TMDB API</string>
-    <string name="trailer_fallback_credential_desc">انسخ API Key من إعدادات TMDB API. استخدم حقل API Key بدلًا من API Read Access Token. تتضمن النسخ الاحتياطية المفتاح. احفظ الحقل فارغًا لإزالته.</string>
+    <string name="trailer_fallback_credential_desc">انسخ API Key (وليس API Read Access Token) من إعدادات TMDB. احفظ الحقل فارغًا لإزالة المفتاح.</string>
     <string name="tmdb_phone_setup">إعداد TMDB باستخدام الهاتف</string>
     <string name="tmdb_phone_setup_steps">امسح الرمز لفتح TMDB وانسخ API Key بدلًا من API Read Access Token. ثم افتح حقل المفتاح على التلفاز والصقه باستخدام جهاز التحكم في Google TV على هاتفك المقترن.</string>
     <string name="trailer_fallback_credential_failed">تعذر التحقق من بيانات الاعتماد لدى TMDB. تحقق من القيمة والاتصال.</string>

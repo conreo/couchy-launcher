@@ -51,7 +51,7 @@ import com.conreo.couchytv.data.AppEntry
 // Recreate the artwork draw nodes after Android dismisses a screensaver.
 // Keep focusable controls and cached bitmaps outside the keyed content.
 internal fun Modifier.trackBetaArtworkDraw(layer: String, generation: Int): Modifier =
-    if (!com.conreo.couchytv.data.isBetaBuild) this else drawWithContent {
+    if (!com.conreo.couchytv.data.BetaDiagnostics.enabled) this else drawWithContent {
         drawContent()
         com.conreo.couchytv.data.BetaDiagnostics.artworkDrawn(layer, generation, size.width.toInt(), size.height.toInt())
     }
