@@ -22,7 +22,7 @@ import androidx.media3.common.Player
 import androidx.media3.common.VideoSize
 import androidx.media3.exoplayer.ExoPlayer
 
-internal enum class GlassPanel { Status, Dock, PreviewDots, PreviewHint }
+internal enum class GlassPanel { Status, Dock, Widgets, PreviewDots, PreviewHint }
 
 internal data class GlassLens(val bounds: Rect, val radius: Float, val falloff: Float, val displacement: Float)
 
@@ -66,13 +66,14 @@ private fun FilteredVideoSurface(player: ExoPlayer?, active: Boolean): Boolean {
     val showLens = active && (backdrop?.overlayAlpha?.value ?: 0f) < 0.98f
     val status = if (showLens) backdrop?.videoLens(GlassPanel.Status) else null
     val dock = if (showLens) backdrop?.videoLens(GlassPanel.Dock) else null
+    val widgets = if (showLens) backdrop?.videoLens(GlassPanel.Widgets) else null
     AndroidView(
         factory = { FilteredVideoView(it, shader) },
         modifier = Modifier.fillMaxSize(),
         onRelease = { it.bind(null) },
         update = { view ->
             view.bind(player)
-            view.updateLens(status, dock)
+            view.updateLenses(status, dock, widgets)
         },
     )
     return true
@@ -86,6 +87,7 @@ private class FilteredVideoView(context: Context, private val shader: RuntimeSha
     private var player: ExoPlayer? = null
     private var status: GlassLens? = null
     private var dock: GlassLens? = null
+    private var widgets: GlassLens? = null
 
     init {
         addView(texture, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
@@ -109,10 +111,11 @@ private class FilteredVideoView(context: Context, private val shader: RuntimeSha
         updateCrop(videoSize)
     }
 
-    fun updateLens(status: GlassLens?, dock: GlassLens?) {
-        if (this.status == status && this.dock == dock) return
+    fun updateLenses(status: GlassLens?, dock: GlassLens?, widgets: GlassLens?) {
+        if (this.status == status && this.dock == dock && this.widgets == widgets) return
         this.status = status
         this.dock = dock
+        this.widgets = widgets
         applyFilter()
     }
 
@@ -134,13 +137,14 @@ private class FilteredVideoView(context: Context, private val shader: RuntimeSha
     }
 
     private fun applyFilter() {
-        if (width <= 0 || height <= 0 || (status == null && dock == null)) {
+        if (width <= 0 || height <= 0 || (status == null && dock == null && widgets == null)) {
             setRenderEffect(null)
             return
         }
         shader.setFloatUniform("viewport", width.toFloat(), height.toFloat())
         setLens("status", status)
         setLens("dock", dock)
+        setLens("widgets", widgets)
         setRenderEffect(RenderEffect.createRuntimeShaderEffect(shader, "video"))
     }
 
@@ -151,7 +155,7 @@ private class FilteredVideoView(context: Context, private val shader: RuntimeSha
     }
 }
 
-// Refract the GPU video texture near the two bevels. The original frame is sampled
+// Refract the GPU video texture near the panel edges. The original frame is sampled
 // once per output pixel; there are no CPU reads, bitmap copies or per-frame Compose updates.
 private const val VIDEO_GLASS_SHADER = """
 uniform shader video;
@@ -160,6 +164,8 @@ uniform float4 statusBounds;
 uniform float3 statusOptics;
 uniform float4 dockBounds;
 uniform float3 dockOptics;
+uniform float4 widgetsBounds;
+uniform float3 widgetsOptics;
 
 float2 refractAt(float2 point, float4 bounds, float3 optics) {
     if (optics.z <= 0.0 || point.x < bounds.x || point.y < bounds.y ||
@@ -178,6 +184,7 @@ float2 refractAt(float2 point, float4 bounds, float3 optics) {
 half4 main(float2 point) {
     float2 source = refractAt(point, statusBounds, statusOptics);
     source = refractAt(source, dockBounds, dockOptics);
+    source = refractAt(source, widgetsBounds, widgetsOptics);
     return video.eval(clamp(source, float2(0.5), viewport - 0.5));
 }
 """

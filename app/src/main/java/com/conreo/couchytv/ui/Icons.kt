@@ -23,6 +23,9 @@ private fun icon(name: String, d: String): ImageVector =
     ).build()
 
 object AppIcons {
+    val Home by lazy {
+        icon("Home", "M12 3 2 11h3v9h5v-6h4v6h5v-9h3L12 3z")
+    }
     val Bell by lazy {
         icon("Bell", "M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5a6 6 0 0 0-4.5-5.81V4a1.5 1.5 0 0 0-3 0v1.19A6 6 0 0 0 6 11v5l-2 2v1h16v-1l-2-2z")
     }

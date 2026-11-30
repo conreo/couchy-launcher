@@ -5,6 +5,89 @@ import org.junit.Assert.*
 import org.junit.Test
 
 class CompatibilityTest {
+    @Test fun widgetSlotsKeepTheirPositionsAcrossResizeAndRestore() {
+        val tile = WidgetSpec(WidgetKind.TopShelf, "org.example.streaming")
+        val widgets = HomeWidgetConfig(rows = 2, columns = 3, height = 2, belowTray = true, slots = mapOf(6 to tile),
+            background = WidgetBackground.Transparent, glassTintPercent = 70, textColor = 4, textSize = WidgetTextSize.Large)
+        val homeAssistant = HomeAssistantConfig("https://home.example/", true, setOf("light.living_room"))
+        val original = LauncherConfig(widgets = widgets, homeAssistant = homeAssistant, glassTintPercent = 30)
+        val encoded = ConfigBackup.encode(original)
+        val restored = ConfigBackup.decode(encoded)
+        assertEquals(widgets, restored.widgets)
+        assertEquals(30, restored.glassTintPercent)
+        val legacyWidgets = ConfigBackup.decode("""{"categories":[{"id":"apps","name":"Apps"}],"widgets":{"dimming":3}}""").widgets
+        assertEquals(WidgetBackground.Display, legacyWidgets.background)
+        assertEquals(10, legacyWidgets.glassTintPercent)
+        assertEquals(10, LauncherConfig().glassTintPercent)
+        assertEquals(0, legacyWidgets.textColor)
+        assertEquals(WidgetTextSize.Medium, legacyWidgets.textSize)
+        assertEquals(homeAssistant, restored.homeAssistant)
+        assertFalse(encoded.contains("refreshToken"))
+        val smaller = restored.widgets.copy(columns = 2)
+        assertFalse(smaller.hasWidgets)
+        assertEquals(tile, smaller.copy(columns = 4).visibleSlots[6])
+    }
+
+    @Test fun widgetGlassCanFollowOrOverrideLauncherGlass() {
+        for (launcherLiquid in listOf(false, true)) {
+            assertEquals(launcherLiquid, WidgetBackground.Display.usesLiquidGlass(launcherLiquid))
+            assertTrue(WidgetBackground.Liquid.usesLiquidGlass(launcherLiquid))
+            assertFalse(WidgetBackground.Transparent.usesLiquidGlass(launcherLiquid))
+        }
+    }
+
+    @Test fun glassTintIsClampedToTenPercentSteps() {
+        assertEquals(0f, glassTintAlpha(-20), 0.001f)
+        assertEquals(0.1f, glassTintAlpha(DEFAULT_GLASS_TINT_PERCENT), 0.001f)
+        assertEquals(0.3f, glassTintAlpha(27), 0.001f)
+        assertEquals(1f, glassTintAlpha(110), 0.001f)
+    }
+
+    @Test fun backupsKeepWidgetFoldersAndIndependentVpnActions() {
+        val folder = WidgetSpec(WidgetKind.Photos, "couchy-video-folder://external_primary/Pictures%2FFamily%2F")
+        val networkFolder = WidgetSpec(WidgetKind.Photos, "couchy-smb://profile/photos")
+        val systemVpn = WidgetSpec(WidgetKind.Vpn, VPN_WIDGET_SYSTEM)
+        val appVpn = WidgetSpec(WidgetKind.Vpn, "org.example.wireguard")
+        val original = LauncherConfig(
+            vpnApp = "org.example.statusvpn",
+            widgets = HomeWidgetConfig(rows = 2, slots = mapOf(0 to folder, 1 to networkFolder, 4 to systemVpn, 5 to appVpn)),
+        )
+        val restored = ConfigBackup.decode(ConfigBackup.encode(original))
+        assertEquals(original.widgets, restored.widgets)
+        assertTrue(restored.widgets.needsIndexedPhotoAccess)
+        assertFalse(restored.widgets.copy(slots = mapOf(0 to networkFolder)).needsIndexedPhotoAccess)
+        assertEquals("", systemVpn.vpnPackage(restored.vpnApp))
+        assertEquals(appVpn.target, appVpn.vpnPackage(restored.vpnApp))
+        assertEquals(restored.vpnApp, WidgetSpec(WidgetKind.Vpn).vpnPackage(restored.vpnApp))
+    }
+
+    @Test fun sceneWidgetBackupPreservesTheSceneAndItsServer() {
+        val scene = WidgetScene("scene.movie_night", "Movie night", "https://home.example/")
+        val widget = WidgetSpec(WidgetKind.HomeScene, scene = scene)
+        val config = LauncherConfig(widgets = HomeWidgetConfig(slots = mapOf(0 to widget)))
+        assertEquals(config.widgets, ConfigBackup.decode(ConfigBackup.encode(config)).widgets)
+        assertTrue(HomeEntity(scene.entityId, "unknown").available)
+        assertFalse(HomeEntity(scene.entityId, "unavailable").available)
+        assertFalse(scene.copy(entityId = "switch.movie_night").isValid())
+        assertFalse(scene.copy(server = "http://home.example/").isValid())
+    }
+
+    @Test fun homeAssistantUsesHttpsAndRestrictsControllableEntityDomains() {
+        assertNull(homeAssistantUrl("http://home.example/"))
+        assertNull(homeAssistantUrl("https://user:secret@home.example/"))
+        assertNull(homeAssistantUrl("https://home.example/?token=value"))
+        val root = requireNotNull(homeAssistantUrl("https://home.example/"))
+        assertEquals("https://home.example/auth/token", HomeAssistant.endpoint(root, "auth", "token").toString())
+        val subpath = requireNotNull(homeAssistantUrl("https://home.example/ha/"))
+        assertEquals("https://home.example/ha/api/states", HomeAssistant.endpoint(subpath, "api", "states").toString())
+        for (id in listOf("light.living_room", "switch.office", "fan.bedroom", "scene.movie_night")) {
+            assertTrue(supportedHomeEntity(id))
+        }
+        for (id in listOf("lock.front_door", "cover.garage", "light.living/room", "light.")) {
+            assertFalse(supportedHomeEntity(id))
+        }
+    }
+
     @Test
     fun appContentPreviewAndWallpaperAreBackedUpIndependently() {
         val chosenWallpaper = LauncherConfig(useBuiltinAerials = true, builtinSource = 2)

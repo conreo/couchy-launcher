@@ -73,6 +73,14 @@ object ConfigBackup {
             require(config.appContentPreviewSubtitleLanguage in LANGUAGES)
             require(!config.appContentPreviewFallback || config.appContentPreviewTmdbCredential.isNotEmpty())
             require(config.smbSetup?.isStorable() != false)
+            require(config.homeAssistant.server.isEmpty() || homeAssistantUrl(config.homeAssistant.server) != null)
+            require(!config.homeAssistant.enabled || config.homeAssistant.server.isNotEmpty())
+            require(config.homeAssistant.favorites.size <= MAX_HOME_FAVORITES &&
+                config.homeAssistant.favorites.all(::supportedHomeEntity))
+            require(config.widgets.slots.all { (slot, spec) ->
+                slot in 0 until MAX_WIDGET_ROWS * MAX_WIDGET_COLUMNS && spec.target.length <= 2048 &&
+                    (spec.kind != WidgetKind.HomeScene || spec.scene?.isValid() == true)
+            })
             require(config.weatherLat.isFinite() && config.weatherLon.isFinite())
         }
         val password = fields["smbPassword"]?.takeUnless { it is JsonNull }?.let {

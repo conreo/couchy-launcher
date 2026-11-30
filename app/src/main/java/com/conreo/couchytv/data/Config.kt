@@ -70,6 +70,8 @@ data class LauncherConfig(
     val videoFolderUri: String = "",
     val indexedVideoFiles: List<String> = emptyList(),
     val smbSetup: SmbSetup? = null,
+    val homeAssistant: HomeAssistantConfig = HomeAssistantConfig(),
+    val widgets: HomeWidgetConfig = HomeWidgetConfig(),
     /** built-in aerials source */
     val useBuiltinAerials: Boolean = false,
     /** which built-in collection (index into BuiltinAerials.SOURCES; 0 = all) */
@@ -95,7 +97,7 @@ data class LauncherConfig(
     /** index into DATE_FORMATS; 0 = no date shown */
     val dateFormat: Int = 0,
     // ----- display options -----
-    /** wallpaper dimming: 0 = top & bottom, 1 = top, 2 = bottom, 3 = full, 4 = off */
+    /** Display dimming area: 0 = top & bottom, 1 = top, 2 = bottom, 3 = full, 4 = off */
     val scrimMode: Int = 1, // Top
     val showCategoryNames: Boolean = true,
     val showAppLabels: Boolean = true,
@@ -113,6 +115,7 @@ data class LauncherConfig(
     /** 0 = carousel (fixed selection), 1 = grid, 2 = dock */
     val layout: Int = 2, // Dock
     val glassStyle: Int = GLASS_STYLE_AUTOMATIC,
+    val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
     // ----- weather -----
     val weatherEnabled: Boolean = false,
     // Forecasts use IP-based location only when the user opts into that source.
@@ -181,6 +184,8 @@ internal fun LauncherConfig.reconcileInstalledApps(installed: Set<String>): Laun
 
 internal const val ICON_SCALE_EXTRA_SMALL = 5
 
+internal const val DIMMING_OFF = 4
+
 const val LAYOUT_CAROUSEL = 0
 const val LAYOUT_GRID = 1
 const val LAYOUT_DOCK = 2
@@ -188,6 +193,16 @@ const val LAYOUT_DOCK = 2
 const val GLASS_STYLE_AUTOMATIC = -1
 const val GLASS_STYLE_LIQUID = 0
 const val GLASS_STYLE_TRANSPARENT = 1
+
+internal const val GLASS_TINT_STEP_PERCENT = 10
+internal const val DEFAULT_GLASS_TINT_PERCENT = 10
+internal const val GLASS_TINT_STEPS = 100 / GLASS_TINT_STEP_PERCENT + 1
+
+internal fun glassTintStep(percent: Int): Int =
+    (percent.coerceIn(0, 100) + GLASS_TINT_STEP_PERCENT / 2) / GLASS_TINT_STEP_PERCENT
+
+internal fun glassTintAlpha(percent: Int): Float =
+    glassTintStep(percent) * GLASS_TINT_STEP_PERCENT / 100f
 
 internal fun resolveGlassStyle(savedStyle: Int, sdk: Int = Build.VERSION.SDK_INT): Int =
     when (savedStyle) {

@@ -50,6 +50,7 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
@@ -61,6 +62,9 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.text.style.TextAlign
 import com.conreo.couchytv.BuildConfig
+import com.conreo.couchytv.data.HomeAssistant
+import com.conreo.couchytv.data.WidgetKind
+import com.conreo.couchytv.data.WidgetSpec
 import com.conreo.couchytv.data.SmbProfile
 import com.conreo.couchytv.data.SmbProfiles
 import com.conreo.couchytv.data.isSmbWallpaper
@@ -102,6 +106,9 @@ import com.conreo.couchytv.data.IconPack
 import com.conreo.couchytv.data.IconPackInfo
 import com.conreo.couchytv.data.ICON_SCALE_EXTRA_SMALL
 import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
+import com.conreo.couchytv.data.GLASS_TINT_STEP_PERCENT
+import com.conreo.couchytv.data.GLASS_TINT_STEPS
+import com.conreo.couchytv.data.glassTintStep
 import com.conreo.couchytv.data.LAYOUT_DOCK
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
@@ -126,7 +133,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-private enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display, StatusBar, Weather, Apps, RecommendedApps, Categories, IconPack, Parental, Launcher, AndroidShortcuts, About }
+internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display, StatusBar, Weather, Apps, RecommendedApps, Categories, IconPack, Parental, Launcher, SmartHome, Widgets, AndroidShortcuts, About }
 
 /**
  * Settings panel built entirely from focusable rows and buttons — every
@@ -150,7 +157,10 @@ internal fun SettingsSheet(
     onRerunWizard: () -> Unit,
     onHomeSetupComplete: () -> Unit,
     updatePrompt: AppUpdatePrompt?,
-    startAtWeather: Boolean = false,
+    initialScreen: SettingsScreen = SettingsScreen.Main,
+    initialPhotoWidgetSlot: Int? = null,
+    homeAssistant: HomeAssistant?,
+    onHomeCredentialsChanged: () -> Unit,
     weatherStatus: Int? = null,
     weatherLocationName: String? = null,
     canRetryWeather: Boolean = false,
@@ -162,15 +172,22 @@ internal fun SettingsSheet(
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    var photoWidgetSlot by remember { mutableStateOf(initialPhotoWidgetSlot) }
+    suspend fun savePhotoWidget(slot: Int, source: String) {
+        store.update { current ->
+            val pin = WidgetSpec(WidgetKind.Photos, source)
+            current.copy(widgets = current.widgets.copy(slots = current.widgets.slots + (slot to pin)))
+        }
+    }
     var smbProfile by remember { mutableStateOf<SmbProfile?>(null) }
     LaunchedEffect(context, config.smbSetup) {
         smbProfile = withContext(Dispatchers.IO) {
             runCatching { SmbProfiles.matching(context, config.smbSetup) }.getOrNull()
         }
     }
-    var screen by remember { mutableStateOf(if (startAtWeather) SettingsScreen.Weather else SettingsScreen.Main) }
+    var screen by remember { mutableStateOf(initialScreen) }
     LaunchedEffect(screen) { BetaDiagnostics.event("Settings page=$screen") }
-    var settingsReturnTo by remember { mutableStateOf(if (startAtWeather) SettingsScreen.Weather else SettingsScreen.Apps) }
+    var settingsReturnTo by remember { mutableStateOf(if (initialScreen == SettingsScreen.Main) SettingsScreen.Apps else initialScreen) }
     val mainMenuScroll = rememberScrollState()
     fun openSettings(target: SettingsScreen) {
         settingsReturnTo = target
@@ -235,7 +252,26 @@ internal fun SettingsSheet(
         setPhotos(documents = it)
     }
     val photoFolderPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { folder ->
-        if (folder != null) setPhotos(folder = folder.toString(), documents = listOf(folder))
+        val slot = photoWidgetSlot
+        photoWidgetSlot = null
+        if (folder != null) {
+            if (slot == null) setPhotos(folder = folder.toString(), documents = listOf(folder))
+            else scope.launch {
+                try {
+                    val hasPhotos = withContext(Dispatchers.IO) {
+                        context.wallpaperFolderMedia(folder, photo = true).isNotEmpty().also {
+                            if (it) context.keepWallpaperAccess(folder)
+                        }
+                    }
+                    if (hasPhotos) savePhotoWidget(slot, folder.toString())
+                    else Actions.toast(context, context.getString(R.string.wallpaper_photos_empty))
+                } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                    throw cancelled
+                } catch (_: Exception) {
+                    Actions.toast(context, context.getString(R.string.wallpaper_photo_failed))
+                }
+            }
+        }
     }
 
     fun setLocalVideos(
@@ -298,43 +334,14 @@ internal fun SettingsSheet(
         }
     }.onFailure { Actions.toast(context, context.getString(R.string.toast_no_picker)) }.isSuccess
 
-    var wallpaperPicker by remember { mutableStateOf<WallpaperPickerMode?>(null) }
+    var wallpaperPicker by remember {
+        mutableStateOf<WallpaperPickerMode?>(if (initialPhotoWidgetSlot != null) WallpaperPickerMode.PhotoFolder else null)
+    }
     var smbSetupFromPicker by remember { mutableStateOf<WallpaperPickerMode?>(null) }
     fun returnToWallpaperPicker() {
         wallpaperPicker = smbSetupFromPicker
         smbSetupFromPicker = null
-        screen = SettingsScreen.Wallpaper
-    }
-    wallpaperPicker?.let { mode ->
-        val pickFolder = mode.folder
-        WallpaperFilePicker(
-            mode = mode,
-            deviceMediaEnabled = BuildConfig.GITHUB_UPDATES,
-            smbProfile = smbProfile?.takeIf { it.verified },
-            selectedFiles = if (mode.photo) config.photoFiles
-                else config.indexedVideoFiles + config.videoUris.filter(::isSmbWallpaper),
-            onSelect = { sources ->
-                val smb = isSmbWallpaper(sources.first())
-                when {
-                    mode.photo && pickFolder -> setPhotos(folder = sources.single())
-                    mode.photo -> setPhotos(files = sources)
-                    pickFolder && smb -> setLocalVideos(smbFolder = sources.single())
-                    pickFolder -> setLocalVideos(indexedFolder = sources.single())
-                    smb -> setLocalVideos(smbFiles = sources)
-                    else -> setLocalVideos(indexedFiles = sources)
-                }
-                wallpaperPicker = null
-            },
-            onAndroidBrowse = if (!BuildConfig.GITHUB_UPDATES) {
-                { if (browseWithAndroid(mode)) wallpaperPicker = null }
-            } else null,
-            onConfigureSmb = {
-                smbSetupFromPicker = mode
-                wallpaperPicker = null
-                screen = SettingsScreen.Launcher
-            },
-            onDismiss = { wallpaperPicker = null },
-        )
+        screen = if (photoWidgetSlot == null) SettingsScreen.Wallpaper else SettingsScreen.Widgets
     }
 
     Dialog(
@@ -403,6 +410,8 @@ internal fun SettingsSheet(
                         onIconPack = { openSettings(SettingsScreen.IconPack) },
                         onParental = { openSettings(SettingsScreen.Parental) },
                         onLauncher = { openSettings(SettingsScreen.Launcher) },
+                        onSmartHome = { openSettings(SettingsScreen.SmartHome) },
+                        onWidgets = { openSettings(SettingsScreen.Widgets) },
                         onAndroidShortcuts = { openSettings(SettingsScreen.AndroidShortcuts) },
                         updatePrompt = updatePrompt,
                         onAbout = { openSettings(SettingsScreen.About) },
@@ -426,9 +435,6 @@ internal fun SettingsSheet(
                         onRestartAerials = onRestartAerials,
                         onSelectAerialQuality = { quality ->
                             scope.launch { store.update { it.copy(aerialQuality = quality) } }
-                        },
-                        onSetScrim = { v ->
-                            scope.launch { store.update { it.copy(scrimMode = v) } }
                         },
                         onSetSpeed = { v ->
                             scope.launch { store.update { it.copy(videoSpeed = v) } }
@@ -514,6 +520,14 @@ internal fun SettingsSheet(
                         },
                     )
                     SettingsScreen.Categories -> CategoriesScreen(config = config, store = store)
+                    SettingsScreen.SmartHome -> SmartHomeSettings(config.homeAssistant, store, onHomeCredentialsChanged)
+                    SettingsScreen.Widgets -> WidgetsSettings(
+                        config.widgets, apps, store, config.vpnApp, homeAssistant,
+                        onOpenSmartHomeSettings = { openSettings(SettingsScreen.SmartHome) },
+                    ) { slot ->
+                        photoWidgetSlot = slot
+                        wallpaperPicker = WallpaperPickerMode.PhotoFolder
+                    }
                     SettingsScreen.AndroidShortcuts -> AndroidShortcutsScreen()
                     SettingsScreen.About -> AboutScreen(
                         updateChannel = config.updateChannel.takeIf { BuildConfig.GITHUB_UPDATES },
@@ -543,6 +557,45 @@ internal fun SettingsSheet(
         }
         }
     }
+    wallpaperPicker?.let { mode ->
+        val pickFolder = mode.folder
+        WallpaperFilePicker(
+            mode = mode,
+            deviceMediaEnabled = BuildConfig.GITHUB_UPDATES,
+            smbProfile = smbProfile?.takeIf { it.verified },
+            selectedFiles = if (mode.photo) config.photoFiles
+                else config.indexedVideoFiles + config.videoUris.filter(::isSmbWallpaper),
+            onSelect = { sources ->
+                val smb = isSmbWallpaper(sources.first())
+                when {
+                    mode.photo && pickFolder -> {
+                        val slot = photoWidgetSlot
+                        photoWidgetSlot = null
+                        if (slot == null) setPhotos(folder = sources.single())
+                        else scope.launch { savePhotoWidget(slot, sources.single()) }
+                    }
+                    mode.photo -> setPhotos(files = sources)
+                    pickFolder && smb -> setLocalVideos(smbFolder = sources.single())
+                    pickFolder -> setLocalVideos(indexedFolder = sources.single())
+                    smb -> setLocalVideos(smbFiles = sources)
+                    else -> setLocalVideos(indexedFiles = sources)
+                }
+                wallpaperPicker = null
+            },
+            onAndroidBrowse = if (!BuildConfig.GITHUB_UPDATES) {
+                { if (browseWithAndroid(mode)) wallpaperPicker = null }
+            } else null,
+            onConfigureSmb = {
+                smbSetupFromPicker = mode
+                wallpaperPicker = null
+                screen = SettingsScreen.Launcher
+            },
+            onDismiss = {
+                wallpaperPicker = null
+                photoWidgetSlot = null
+            },
+        )
+    }
 }
 
 /* ------------------------------ main menu ------------------------------ */
@@ -562,6 +615,8 @@ private fun MainScreen(
     onIconPack: () -> Unit,
     onParental: () -> Unit,
     onLauncher: () -> Unit,
+    onSmartHome: () -> Unit,
+    onWidgets: () -> Unit,
     onAndroidShortcuts: () -> Unit,
     updatePrompt: AppUpdatePrompt?,
     onAbout: () -> Unit,
@@ -650,6 +705,12 @@ private fun MainScreen(
             supportingContent = { Text(stringResource(R.string.item_weather_sub)) },
             leadingContent = { Icon(AppIcons.WeatherPartlyCloudy, contentDescription = null) },
         )
+        SettingsItem(
+            onClick = onSmartHome,
+            modifier = focusFor(SettingsScreen.SmartHome),
+            headlineContent = { Text(stringResource(R.string.smart_home)) },
+            leadingContent = { Icon(AppIcons.Home, null) },
+        )
 
         // ---- System ----
         SettingsSectionLabel(stringResource(R.string.group_system).uppercase())
@@ -661,6 +722,12 @@ private fun MainScreen(
             leadingContent = {
                 Icon(painterResource(R.drawable.brand_silhouette), contentDescription = null, modifier = Modifier.size(24.dp))
             },
+        )
+        SettingsItem(
+            onClick = onWidgets,
+            modifier = focusFor(SettingsScreen.Widgets),
+            headlineContent = { Text(stringResource(R.string.widgets)) },
+            leadingContent = { Icon(AppIcons.Apps, null) },
         )
         SettingsItem(
             onClick = onAndroidShortcuts,
@@ -823,6 +890,7 @@ private fun DisplayScreen(
             current = config.layout.coerceIn(0, 2),
             onSelect = { v -> update { it.copy(layout = v) } },
         )
+        DimmingSelector(config.scrimMode) { mode -> update { it.copy(scrimMode = mode) } }
         val glassStyle = resolveGlassStyle(config.glassStyle)
         SelectorRow(
             label = stringResource(R.string.glass_style),
@@ -834,6 +902,7 @@ private fun DisplayScreen(
             current = glassStyle,
             onSelect = { style -> update { it.copy(glassStyle = style) } },
         )
+        GlassTintSelector(config.glassTintPercent) { percent -> update { it.copy(glassTintPercent = percent) } }
         val accentIndex = config.accent.coerceIn(ACCENTS.indices)
         val accent = ACCENTS[accentIndex]
         SelectorRow(
@@ -913,7 +982,7 @@ private fun DisplayScreen(
  * D-pad selector row: Left/Right changes the value directly, OK cycles.
  */
 @Composable
-private fun SelectorRow(
+internal fun SelectorRow(
     label: String,
     value: String,
     steps: Int,
@@ -955,6 +1024,36 @@ private fun SelectorRow(
                 else -> false
             }
         },
+    )
+}
+
+@Composable
+private fun DimmingSelector(
+    mode: Int,
+    onSelect: (Int) -> Unit,
+) {
+    val options = listOf(R.string.dim_top_bottom, R.string.dim_top, R.string.dim_bottom, R.string.dim_full, R.string.dim_off)
+    val current = mode.coerceIn(options.indices)
+    SelectorRow(
+        label = stringResource(R.string.dim_label),
+        value = stringResource(options[current]),
+        steps = options.size,
+        current = current,
+        onSelect = onSelect,
+    )
+}
+
+@Composable
+internal fun GlassTintSelector(percent: Int, onSelect: (Int) -> Unit) {
+    val step = glassTintStep(percent)
+    val locale = LocalConfiguration.current.locales[0]
+    val formatter = remember(locale) { java.text.NumberFormat.getPercentInstance(locale) }
+    SelectorRow(
+        label = stringResource(R.string.glass_tint),
+        value = formatter.format(step * GLASS_TINT_STEP_PERCENT / 100.0),
+        steps = GLASS_TINT_STEPS,
+        current = step,
+        onSelect = { onSelect(it * GLASS_TINT_STEP_PERCENT) },
     )
 }
 
@@ -1509,34 +1608,36 @@ private fun StatusBarScreen(
                         style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.padding(start = 8.dp, bottom = 10.dp),
                     )
-                    val fv = initialFocus()
-                    LazyColumn(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
-                        item {
-                            SettingsItem(
-                                onClick = {
-                                    scope.launch { store.update { it.copy(vpnApp = "") } }
-                                    pickVpn = false
-                                },
-                                headlineContent = { Text(stringResource(R.string.vpn_system)) },
-                                trailingContent = { CheckMark(checked = config.vpnApp.isEmpty()) },
-                                modifier = Modifier.focusRequester(fv),
-                            )
-                        }
-                        items(apps.size, key = { apps[it].pkg }) { i ->
-                            val app = apps[i]
-                            SettingsItem(
-                                onClick = {
-                                    scope.launch { store.update { it.copy(vpnApp = app.pkg) } }
-                                    pickVpn = false
-                                },
-                                headlineContent = { Text(app.label) },
-                                leadingContent = { AppThumb(app) },
-                                trailingContent = { CheckMark(checked = config.vpnApp == app.pkg) },
-                            )
-                        }
+                    VpnDestinationList(apps, config.vpnApp) { destination ->
+                        scope.launch { store.update { it.copy(vpnApp = destination) } }
+                        pickVpn = false
                     }
                 }
             }
+        }
+    }
+}
+
+@Composable
+internal fun VpnDestinationList(apps: List<AppEntry>, selected: String, onSelect: (String) -> Unit) {
+    val focus = initialFocus()
+    LazyColumn(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
+        item {
+            SettingsItem(
+                onClick = { onSelect("") },
+                headlineContent = { Text(stringResource(R.string.vpn_system)) },
+                trailingContent = { CheckMark(checked = selected.isEmpty()) },
+                modifier = Modifier.focusRequester(focus),
+            )
+        }
+        items(apps.size, key = { apps[it].pkg }) { index ->
+            val app = apps[index]
+            SettingsItem(
+                onClick = { onSelect(app.pkg) },
+                headlineContent = { Text(app.label) },
+                leadingContent = { AppThumb(app) },
+                trailingContent = { CheckMark(checked = selected == app.pkg) },
+            )
         }
     }
 }
@@ -2312,7 +2413,6 @@ private fun WallpaperScreen(
     onSelectBuiltinSource: (Int) -> Unit,
     onSelectAerialQuality: (Int) -> Unit,
     onRestartAerials: () -> Unit,
-    onSetScrim: (Int) -> Unit,
     onSetSpeed: (Int) -> Unit,
     onPreset: (Int) -> Unit,
     onPickPhoto: () -> Unit,
@@ -2326,27 +2426,6 @@ private fun WallpaperScreen(
         val staticActive = !config.useBuiltinAerials &&
             !config.useVideoWallpaper && !config.useCustomWallpaper
 
-        // Dimming — how much the wallpaper is darkened for icon readability.
-        // Applies to any background; "Top & bottom" keeps the centre clear.
-        run {
-            val names = listOf(
-                stringResource(R.string.dim_top_bottom),
-                stringResource(R.string.dim_top),
-                stringResource(R.string.dim_bottom),
-                stringResource(R.string.dim_full),
-                stringResource(R.string.dim_off),
-            )
-            val idx = config.scrimMode.coerceIn(0, names.size - 1)
-            SelectorRow(
-                modifier = Modifier.focusRequester(f),
-                label = stringResource(R.string.dim_label),
-                value = names[idx],
-                steps = names.size,
-                current = idx,
-                onSelect = { v -> onSetScrim(v) },
-            )
-        }
-
         /* ---------------- STATIC: color gradient + your own photo ---------------- */
         SettingsSectionLabel(stringResource(R.string.wp_section_static).uppercase())
 
@@ -2354,6 +2433,7 @@ private fun WallpaperScreen(
         // below appears once it's active (mirrors the aerial collection row).
         val presetIdx = config.wallpaper.coerceIn(0, WALLPAPERS.size - 1)
         SettingsItem(
+            modifier = Modifier.focusRequester(f),
             onClick = { onPreset(presetIdx) },
             headlineContent = { Text(stringResource(R.string.color_gradient)) },
             leadingContent = { Icon(AppIcons.Palette, contentDescription = null) },

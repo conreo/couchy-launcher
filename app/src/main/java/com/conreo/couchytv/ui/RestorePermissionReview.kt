@@ -42,6 +42,7 @@ import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfile
 import com.conreo.couchytv.data.SmbProfiles
 import com.conreo.couchytv.data.SmbSetup
+import com.conreo.couchytv.data.WidgetKind
 import com.conreo.couchytv.data.hasWallpaperVideoAccess
 import com.conreo.couchytv.data.hasWallpaperMediaAccess
 import com.conreo.couchytv.data.needsIndexedPhotoAccess
@@ -69,7 +70,7 @@ private val restoredRuntimePermissions = listOf(
     RestoredRuntimePermission(
         READ_TV_LISTINGS,
         R.string.restore_permission_tv_listings,
-        LauncherConfig::appContentPreviewEnabled,
+        { it.appContentPreviewEnabled || it.widgets.visibleSlots.any { widget -> widget?.kind == WidgetKind.TopShelf } },
     ),
     RestoredRuntimePermission(
         wallpaperVideoPermission,
@@ -81,7 +82,7 @@ private val restoredRuntimePermissions = listOf(
     RestoredRuntimePermission(
         wallpaperMediaPermission(photo = true),
         R.string.wallpaper_photo_access,
-        { BuildConfig.GITHUB_UPDATES && it.needsIndexedPhotoAccess },
+        { BuildConfig.GITHUB_UPDATES && (it.needsIndexedPhotoAccess || it.widgets.needsIndexedPhotoAccess) },
         request = { wallpaperMediaPermissions(photo = true) },
         granted = { it.hasWallpaperMediaAccess(photo = true) },
     ),

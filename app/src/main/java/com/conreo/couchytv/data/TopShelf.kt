@@ -8,6 +8,7 @@ import android.media.tv.TvContract.PreviewPrograms
 import android.media.tv.TvContract.WatchNextPrograms
 import android.media.tv.TvInputManager
 import android.net.Uri
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
 import java.io.ByteArrayOutputStream
@@ -47,7 +48,21 @@ internal object TopShelf {
     fun hasPermission(context: Context): Boolean =
         context.checkSelfPermission(READ_TV_LISTINGS) == PackageManager.PERMISSION_GRANTED
 
-    suspend fun programs(context: Context, packageName: String, includeTrailers: Boolean, includeFallback: Boolean): List<AppPreviewProgram> {
+    suspend fun hasPreview(context: Context, packageName: String): Boolean = try {
+        programs(context, packageName, includeTrailers = false, includeFallback = false, maxSlides = 1).isNotEmpty()
+    } catch (cancelled: CancellationException) {
+        throw cancelled
+    } catch (_: RuntimeException) {
+        false // A malformed or restricted provider row cannot qualify the app.
+    }
+
+    suspend fun programs(
+        context: Context,
+        packageName: String,
+        includeTrailers: Boolean,
+        includeFallback: Boolean,
+        maxSlides: Int = MAX_SLIDES,
+    ): List<AppPreviewProgram> {
         val job = currentCoroutineContext()
         if (!hasPermission(context)) return emptyList()
         // Let the system launcher handle ratings on devices with parental controls.
@@ -86,7 +101,7 @@ internal object TopShelf {
                     isSupported(context, it, packageName)
                 }
                 var scanned = 0
-                while (art.size < MAX_SLIDES && scanned++ < 80 && rows.moveToNext()) {
+                while (art.size < maxSlides && scanned++ < 80 && rows.moveToNext()) {
                     job.ensureActive()
                     if (rows.getString(0) != packageName || !isMovieOrShow(rows.getInt(1)) ||
                         rows.getInt(2) != 1 || rows.getInt(3) != 1
@@ -108,7 +123,7 @@ internal object TopShelf {
                     art[primary] = AppPreviewProgram(images, media(trailerColumn), fallback)
                 }
             }
-            if (art.size >= MAX_SLIDES) break
+            if (art.size >= maxSlides) break
         }
         return art.values.toList()
     }

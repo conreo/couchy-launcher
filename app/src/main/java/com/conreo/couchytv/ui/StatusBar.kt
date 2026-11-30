@@ -89,6 +89,8 @@ fun StatusBar(
     onWeatherLongClick: () -> Unit,
     onUpdateClick: (() -> Unit)? = null,
     settingsFocus: FocusRequester? = null,
+    smartHomeFocus: FocusRequester? = null,
+    onSmartHomeClick: (() -> Unit)? = null,
 ) {
     // Optional glass panel behind the icon cluster — same look as the dock
     // panel, corners follow the roundness setting.
@@ -138,6 +140,13 @@ fun StatusBar(
             onClick = onSettingsClick,
             modifier = settingsFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
         )
+        if (onSmartHomeClick != null) {
+            StatusIcon(
+                icon = AppIcons.Home, active = true, contentDescription = stringResource(R.string.smart_home),
+                onClick = onSmartHomeClick,
+                modifier = smartHomeFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
+            )
+        }
         if (onUpdateClick != null) UpdateBell(onUpdateClick)
         if (date.isNotEmpty()) {
             Text(

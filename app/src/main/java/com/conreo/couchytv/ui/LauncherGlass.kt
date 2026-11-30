@@ -36,6 +36,8 @@ import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import com.conreo.couchytv.data.DEFAULT_GLASS_TINT_PERCENT
+import com.conreo.couchytv.data.glassTintAlpha
 import kotlin.math.abs
 import kotlin.math.ceil
 import kotlin.math.roundToInt
@@ -47,6 +49,7 @@ internal class LauncherBackdrop(
     val scrim: Brush?,
     val isVideo: Boolean,
     val liquidGlass: Boolean,
+    val glassTintPercent: Int,
     val overlayAlpha: State<Float>,
     val fitPhoto: Boolean = false,
 ) {
@@ -68,11 +71,17 @@ internal val LocalLauncherBackdrop = compositionLocalOf<LauncherBackdrop?> { nul
 private data class GlassPosition(val origin: Offset, val viewport: Size)
 
 @Composable
-internal fun Modifier.launcherGlass(radius: Dp, panel: GlassPanel): Modifier {
+internal fun Modifier.launcherGlass(
+    radius: Dp,
+    panel: GlassPanel,
+    liquidGlass: Boolean? = null,
+    tintPercent: Int? = null,
+): Modifier {
     val backdrop = LocalLauncherBackdrop.current
     val shape = remember(radius) { SmoothCornerShape(radius) }
-    if (backdrop?.liquidGlass == false) {
-        return clip(shape).background(Color.Black.copy(alpha = 0.10f))
+    if ((liquidGlass ?: backdrop?.liquidGlass) == false) {
+        val tint = tintPercent ?: backdrop?.glassTintPercent ?: DEFAULT_GLASS_TINT_PERCENT
+        return clip(shape).background(Color.Black.copy(alpha = glassTintAlpha(tint)))
     }
     val density = LocalDensity.current
     val owner = remember { Any() }

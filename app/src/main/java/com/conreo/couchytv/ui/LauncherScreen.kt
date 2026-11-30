@@ -93,6 +93,7 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.R
+import com.conreo.couchytv.data.DIMMING_OFF
 import com.conreo.couchytv.data.reconcileInstalledApps
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppPlacement
@@ -123,6 +124,11 @@ import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
 import com.conreo.couchytv.data.LAYOUT_DOCK
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
+import com.conreo.couchytv.data.HomeAssistantAuthException
+import com.conreo.couchytv.data.WidgetKind
+import com.conreo.couchytv.data.WidgetScene
+import com.conreo.couchytv.data.homeAssistantUrl
+import com.conreo.couchytv.data.vpnPackage
 import com.conreo.couchytv.data.NetStatus
 import com.conreo.couchytv.data.ParentalControls
 import com.conreo.couchytv.data.ParentalState
@@ -133,6 +139,7 @@ import com.conreo.couchytv.data.WeatherFailure
 import com.conreo.couchytv.data.WeatherResult
 import com.conreo.couchytv.data.WeatherRepository
 import com.conreo.couchytv.data.networkStatusFlow
+import com.conreo.couchytv.data.glassTintAlpha
 import com.conreo.couchytv.data.resolveGlassStyle
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -148,35 +155,24 @@ import java.util.Locale
 /** Fixed card widths retained for existing settings and backups. */
 val ICON_SIZES = listOf(120.dp, 150.dp, 190.dp, 230.dp, 270.dp)
 
-/** Allocated ONCE — recomposition never rebuilds the scrim brushes. */
-// Full: darkens the whole wallpaper evenly.
-private val ScrimFull = Brush.verticalGradient(
-    listOf(
-        Color.Black.copy(alpha = 0.55f),
-        Color.Black.copy(alpha = 0.25f),
-        Color.Black.copy(alpha = 0.45f),
-    )
-)
-// Top & bottom: dark bands only where the status bar and dock/labels sit; the
-// middle of the wallpaper stays fully clear (video/aerials keep their punch).
-private val ScrimTopBottom = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0.6f),
-    0.16f to Color.Black.copy(alpha = 0f),
-    0.82f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0.5f),
-)
-// Top only — dark band under the status bar, rest clear.
-private val ScrimTop = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0.6f),
-    0.20f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0f),
-)
-// Bottom only — dark band under the dock/labels, rest clear.
-private val ScrimBottom = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0f),
-    0.80f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0.5f),
-)
+private fun dimmingBrush(mode: Int, tintPercent: Int): Brush? {
+    val alpha = glassTintAlpha(tintPercent)
+    if (alpha == 0f) return null
+    val tint = Color.Black.copy(alpha = alpha)
+    return when (mode.coerceIn(0, DIMMING_OFF)) {
+        0 -> Brush.verticalGradient(
+            0f to tint,
+            0.16f to Color.Transparent,
+            0.82f to Color.Transparent,
+            1f to tint,
+        )
+        1 -> Brush.verticalGradient(0f to tint, 0.20f to Color.Transparent)
+        2 -> Brush.verticalGradient(0.80f to Color.Transparent, 1f to tint)
+        3 -> Brush.verticalGradient(listOf(tint, tint))
+        else -> null
+    }
+}
+
 /** Spacing steps between cards — 5 levels. */
 val GAP_SIZES = listOf(4.dp, 10.dp, 16.dp, 24.dp, 32.dp)
 /** Video wallpaper playback speeds (index stored in config.videoSpeed). */
@@ -509,7 +505,57 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
         menuFor = app
     }
     var showSettings by remember { mutableStateOf(false) }
-    var settingsStartAtWeather by remember { mutableStateOf(false) }
+    var settingsStartScreen by remember { mutableStateOf(SettingsScreen.Main) }
+    var settingsPhotoWidgetSlot by remember { mutableStateOf<Int?>(null) }
+    var smartHomeRevision by remember { mutableIntStateOf(0) }
+    val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
+    var pendingScene by remember { mutableStateOf<WidgetScene?>(null) }
+    var showSmartHome by remember { mutableStateOf(false) }
+    var openedSmartHomeFromTray by remember { mutableStateOf(false) }
+    val smartHomeFocus = remember { FocusRequester() }
+    LaunchedEffect(smartHome) {
+        if (smartHome == null) showSmartHome = false
+    }
+    fun openSettings(screen: SettingsScreen = SettingsScreen.Main, photoWidgetSlot: Int? = null) {
+        settingsStartScreen = screen
+        settingsPhotoWidgetSlot = photoWidgetSlot
+        showSettings = true
+    }
+    fun runScene(scene: WidgetScene?) {
+        val client = smartHome
+        when {
+            pendingScene != null -> return
+            client == null -> openSettings(SettingsScreen.SmartHome)
+            scene == null || homeAssistantUrl(scene.server) != client.server -> {
+                Actions.toast(context, context.getString(R.string.widget_choose_scene))
+                openSettings(SettingsScreen.Widgets)
+            }
+            else -> {
+                pendingScene = scene
+                scope.launch {
+                    try {
+                        client.activateScene(scene.entityId)
+                        Actions.toast(context, context.getString(R.string.widget_scene_activated))
+                    } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                        throw cancelled
+                    } catch (_: HomeAssistantAuthException) {
+                        Actions.toast(context, context.getString(R.string.smart_home_auth_expired))
+                    } catch (_: Exception) {
+                        Actions.toast(context, context.getString(R.string.smart_home_action_failed))
+                    } finally {
+                        pendingScene = null
+                    }
+                }
+            }
+        }
+    }
+    fun openSmartHome(fromTray: Boolean) {
+        if (smartHome == null) openSettings(SettingsScreen.SmartHome)
+        else {
+            openedSmartHomeFromTray = fromTray
+            showSmartHome = true
+        }
+    }
     // Only true when Settings was opened by a still-held long-press (the
     // weather chip): the eventual key-up of that hold must not fall through
     // to whatever is focused first once the sheet appears (see SettingsSheet).
@@ -554,9 +600,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     }
 
     fun openWeatherSettings(suppressRelease: Boolean = false) {
-        settingsStartAtWeather = true
         settingsSuppressRelease = suppressRelease
-        showSettings = true
+        openSettings(SettingsScreen.Weather)
     }
     fun onWeatherClick() {
         when (config.weatherClickAction) {
@@ -757,7 +802,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             else if (previewFocus?.first == token) previewFocus = null
         }
     }
-    val previewAllowed = config.appContentPreviewEnabled && !showSettings && reorderFrom == null &&
+    val previewAllowed = config.appContentPreviewEnabled && !showSettings && !showSmartHome && reorderFrom == null &&
         LocalWindowInfo.current.isWindowFocused
     var immersivePreviewApp by remember { mutableStateOf<String?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
@@ -813,12 +858,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
         label = "previewDockSlide",
     )
     val videoBackdropVisible = previewArtwork == null && playsWallpaperVideo
-    val wallpaperScrim = when (config.scrimMode) {
-        4 -> null
-        3 -> ScrimFull
-        2 -> ScrimBottom
-        1 -> ScrimTop
-        else -> ScrimTopBottom
+    val wallpaperScrim = remember(config.scrimMode, config.glassTintPercent) {
+        dimmingBrush(config.scrimMode, config.glassTintPercent)
     }
     val overlayAlpha = animateFloatAsState(
         targetValue = if (dockExpanded || reorderFrom != null) 1f else 0f,
@@ -827,14 +868,21 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     )
     val backdropPhoto = previewArtwork ?: wallpaperSharp.takeUnless { videoBackdropVisible }
     val liquidGlass = resolveGlassStyle(config.glassStyle) == GLASS_STYLE_LIQUID
-    val glassBackdrop = remember(backdropPhoto, presetBrush, wallpaperScrim, videoBackdropVisible, trailerVisible, liquidGlass, previewArtwork != null) {
+    val glassBackdrop = remember(
+        backdropPhoto, presetBrush, wallpaperScrim, videoBackdropVisible, trailerVisible,
+        liquidGlass, config.glassTintPercent, previewArtwork != null,
+    ) {
         LauncherBackdrop(
             backdropPhoto, presetBrush, wallpaperScrim, videoBackdropVisible || trailerVisible,
-            liquidGlass, overlayAlpha, fitPhoto = previewArtwork != null,
+            liquidGlass, config.glassTintPercent, overlayAlpha, fitPhoto = previewArtwork != null,
         )
     }
-    val videoGlassActive = liquidGlass && videoBackdropVisible && reorderFrom == null && LocalWindowInfo.current.isWindowFocused &&
-        (config.statusBarGlass || (config.layout == LAYOUT_DOCK && !dockExpanded))
+    val widgetLiquidGlass = config.widgets.background.usesLiquidGlass(liquidGlass)
+    val hasWidgetLens = widgetLiquidGlass && config.widgets.hasWidgets
+    val hasStatusLens = liquidGlass && config.statusBarGlass
+    val hasDockLens = liquidGlass && config.layout == LAYOUT_DOCK
+    val videoGlassActive = videoBackdropVisible && reorderFrom == null && LocalWindowInfo.current.isWindowFocused &&
+        (hasStatusLens || (hasDockLens && !dockExpanded) || (hasWidgetLens && !immersivePreview))
 
     if (BetaDiagnostics.enabled) {
         val wallpaperKind = when {
@@ -865,7 +913,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 .fillMaxSize()
                 .onPreviewKeyEvent { event ->
                     if (reorderFrom == null && event.type == KeyEventType.KeyDown && event.key == Key.Menu) {
-                        showSettings = true
+                        settingsSuppressRelease = false
+                        openSettings()
                         return@onPreviewKeyEvent true
                     }
                     if (immersivePreview) {
@@ -902,6 +951,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     false
                 }
         ) {
+            val widgetHeight = maxHeight * .42f
             val cardWidth = iconCardWidth(config.iconScale, config.layout, maxWidth, gap)
             // Wallpaper + readability scrim.
             val videoSpeed = VIDEO_SPEEDS[config.videoSpeed.coerceIn(0, VIDEO_SPEEDS.size - 1)]
@@ -924,8 +974,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     loop = nextWallpaperVideo == null && !config.useBuiltinAerials,
                     coverBrush = presetBrush,
                     glassActive = videoGlassActive,
-                    useGpuGlass = config.useBuiltinAerials && liquidGlass &&
-                        (config.statusBarGlass || config.layout == LAYOUT_DOCK),
+                    useGpuGlass = config.useBuiltinAerials && (hasStatusLens || hasDockLens || hasWidgetLens),
                     remoteCache = config.useBuiltinAerials,
                     onAdvanced = ::advanceWallpaperVideo,
                     onEnded = {
@@ -1092,13 +1141,43 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                             else Actions.openVpnSettings(context)
                         },
                         onNetworkClick = { Actions.openNetworkSettings(context) },
-                        onSettingsClick = { settingsStartAtWeather = false; settingsSuppressRelease = false; showSettings = true },
+                        onSettingsClick = { settingsSuppressRelease = false; openSettings() },
                         onWeatherClick = { if (weather != null) onWeatherClick() else openWeatherSettings() },
                         onWeatherLongClick = { openWeatherSettings(suppressRelease = true) },
                         onUpdateClick = updatePrompt?.takeIf { it.available != null }?.let { it::open },
                         settingsFocus = trayFocus,
+                        smartHomeFocus = smartHomeFocus,
+                        onSmartHomeClick = if (config.homeAssistant.enabled && smartHome != null) ({ openSmartHome(true) }) else null,
                     )
                 }
+                val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
+                val widgetContent: @Composable () -> Unit = {
+                    HomeWidgets(
+                        config.widgets, widgetHeight, net, weather,
+                        config.weatherCityLabel.ifBlank { weatherResult?.ipLocationLabel.orEmpty() },
+                        config.h24, displayApps, smartHome != null, parentalState::isLocked,
+                        liquidGlass = widgetLiquidGlass,
+                        smbSetup = config.smbSetup,
+                        pendingScene = pendingScene,
+                    ) { slot, widget ->
+                        when (widget.kind) {
+                            WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily ->
+                                if (weather != null) showForecast = true else openWeatherSettings()
+                            WidgetKind.Network -> Actions.openNetworkSettings(context)
+                            WidgetKind.Vpn -> {
+                                val destination = widget.vpnPackage(config.vpnApp)
+                                if (destination.isNotEmpty() && displayApps.any { it.pkg == destination }) launchApp(destination)
+                                else Actions.openVpnSettings(context)
+                            }
+                            WidgetKind.SmartHome -> openSmartHome(false)
+                            WidgetKind.HomeScene -> runScene(widget.scene)
+                            WidgetKind.TopShelf -> if (displayApps.any { it.pkg == widget.target }) launchApp(widget.target)
+                                else openSettings(SettingsScreen.Widgets)
+                            WidgetKind.Photos -> openSettings(SettingsScreen.Widgets, photoWidgetSlot = slot)
+                        }
+                    }
+                }
+                if (showWidgets && (!isDock || dockExpanded || config.widgets.belowTray)) widgetContent()
                 when (config.layout) {
                     LAYOUT_DOCK -> DockArea(
                         modifier = Modifier.weight(1f).fillMaxWidth()
@@ -1117,6 +1196,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                         expanded = dockExpanded,
                         dockFocus = firstAppFocus,
                         firstAppModifier = firstAppModifier,
+                        widgets = widgetContent.takeIf { showWidgets && !dockExpanded && !config.widgets.belowTray },
                         onExpandChange = { dockExpanded = it },
                         onLaunch = { app -> launchApp(app.pkg) },
                         onMenu = { app -> openAppMenu(app) },
@@ -1441,7 +1521,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     onLaunchApp = ::launchApp,
                     onAppInfo = ::appInfo,
                     onUninstallApp = ::uninstallApp,
-                    onDismiss = { showSettings = false },
+                    onDismiss = {
+                        showSettings = false
+                        settingsSuppressRelease = false
+                    },
                     onWallpaperChanged = { wallpaperVersion++ },
                     onRestartAerials = {
                         aerialHttpClient.connectionPool.evictAll()
@@ -1458,7 +1541,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                         pressHomeAtTick = homeIntentTick
                     },
                     updatePrompt = updatePrompt,
-                    startAtWeather = settingsStartAtWeather,
+                    initialScreen = settingsStartScreen,
+                    initialPhotoWidgetSlot = settingsPhotoWidgetSlot,
+                    homeAssistant = smartHome,
+                    onHomeCredentialsChanged = { smartHomeRevision++ },
                     weatherStatus = weatherStatus,
                     weatherLocationName = weatherResult?.ipLocationLabel,
                     canRetryWeather = weatherRequest != null && weatherResult != null &&
@@ -1467,6 +1553,16 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     onRetryWeather = { weatherRetryTick++ },
                     suppressInitialRelease = settingsSuppressRelease,
                 )
+            }
+
+            if (showSmartHome && smartHome != null) {
+                HomeDevicesDialog(smartHome, config.homeAssistant.favorites, onDismiss = {
+                    showSmartHome = false
+                    if (openedSmartHomeFromTray) scope.launch {
+                        withFrameNanos { }
+                        runCatching { smartHomeFocus.requestFocus() }
+                    }
+                })
             }
 
             closeFailure?.let { (pkg, message) ->
@@ -1694,6 +1790,7 @@ private fun DockArea(
     expanded: Boolean,
     dockFocus: FocusRequester,
     firstAppModifier: Modifier,
+    widgets: (@Composable () -> Unit)?,
     onExpandChange: (Boolean) -> Unit,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
@@ -1748,7 +1845,8 @@ private fun DockArea(
             label = "rowGap",
         )
         Column(Modifier.fillMaxSize()) {
-            Spacer(Modifier.weight(1f))
+            if (widgets == null) Spacer(Modifier.weight(1f))
+            else Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) { widgets() }
             // Glass panel + row-0 icons, DISSOCIATED so they animate apart: the
             // frosted panel slides DOWN and fades out; the icons fade and drift
             // UP (toward the grid), while the grid rises them into position.
