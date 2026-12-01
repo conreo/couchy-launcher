@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Цоллецтион</string>
     <string name="aerial_restart_playback">Поново покрените репродукцију из ваздуха</string>
     <string name="speed_label">Брзина репродукције</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">Све</string>
+    <string name="aerial_src_apple">јабука</string>
+    <string name="aerial_src_amazon">Амазон</string>
+    <string name="aerial_src_community">Заједница %1$d</string>
     <string name="color_gradient">Градијент боје</string>
     <string name="preset_label">Пресет боја</string>
     <string name="pick_video">Изаберите видео…</string>
