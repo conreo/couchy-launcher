@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">স্ট্রিমিং ভিডিও</string>
     <string name="cat_games">গেমস</string>
@@ -21,7 +20,6 @@
     <string name="off">বন্ধ</string>
     <string name="minutes_short">%1$d মিনিট</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">নেটওয়ার্ক</string>
     <string name="cd_settings">সেটিংস</string>
     <string name="cd_weather">আবহাওয়া</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">সংগ্রহ</string>
     <string name="aerial_restart_playback">বায়বীয় প্লেব্যাক পুনরায় চালু করুন</string>
     <string name="speed_label">প্লেব্যাক গতি</string>
-    <string name="aerial_src_all">সব (289)</string>
-    <string name="aerial_src_apple">আপেল (139)</string>
-    <string name="aerial_src_amazon">আমাজন (112)</string>
-    <string name="aerial_src_comm1">সম্প্রদায় 1 (20)</string>
-    <string name="aerial_src_comm2">সম্প্রদায় 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">রঙের গ্রেডিয়েন্ট</string>
     <string name="preset_label">রঙ প্রিসেট</string>
     <string name="pick_video">একটি ভিডিও বেছে নিন...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">এলোমেলো প্লেব্যাকের জন্য এক বা একাধিক ফটো বেছে নিন।</string>
     <string name="pick_photo_folder_sub">এলোমেলো ক্রমে এই ফোল্ডার থেকে ফটো দেখান.</string>
     <string name="screensaver_section">স্ক্রিনসেভার</string>
-    <string name="aerial_title">এরিয়ালভিউ</string>
     <string name="aerial_install_sub">ইনস্টল করা হয়নি — এটি প্লে স্টোর থেকে পান</string>
     <string name="aerial_open_sub">এর ভিডিও এবং সেটিংস পরিচালনা করতে অ্যাপটি খুলুন</string>
     <!-- Settings: status bar -->
