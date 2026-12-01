@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">शफल प्लेबॅकसाठी एक किंवा अधिक फोटो निवडा.</string>
     <string name="pick_photo_folder_sub">या फोल्डरमधील फोटो शफल क्रमाने दाखवा.</string>
     <string name="screensaver_section">स्क्रीनसेव्हर</string>
-    <string name="aerial_title">एरियल व्ह्यूज</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">इंस्टॉल केलेले नाही — ते प्ले स्टोअरवरून मिळवा</string>
     <string name="aerial_open_sub">त्याचे व्हिडिओ आणि सेटिंग्ज व्यवस्थापित करण्यासाठी ॲप उघडा</string>
     <!-- Settings: status bar -->
