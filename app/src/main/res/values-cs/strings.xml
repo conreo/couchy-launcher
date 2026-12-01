@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Vyberte jednu nebo více fotografií pro náhodné přehrávání.</string>
     <string name="pick_photo_folder_sub">Zobrazit fotografie z této složky v náhodném pořadí.</string>
     <string name="screensaver_section">Spořič obrazovky</string>
-    <string name="aerial_title">Letecké pohledy</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Není nainstalováno – stáhněte si jej z Obchodu Play</string>
     <string name="aerial_open_sub">Otevřete aplikaci a spravujte její videa a nastavení</string>
     <!-- Settings: status bar -->
