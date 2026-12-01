@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">ለተደባለቀ መልሶ ማጫወት አንድ ወይም ተጨማሪ ፎቶዎችን ይምረጡ።</string>
     <string name="pick_photo_folder_sub">ፎቶዎችን በተዘበራረቀ ቅደም ተከተል ከዚህ አቃፊ አሳይ።</string>
     <string name="screensaver_section">ስክሪን ቆጣቢ</string>
-    <string name="aerial_title">የአየር እይታዎች</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">አልተጫነም - ከፕሌይ ስቶር ያግኙት።</string>
     <string name="aerial_open_sub">ቪዲዮዎቹን እና ቅንብሮቹን ለማስተዳደር መተግበሪያውን ይክፈቱ</string>
     <!-- Settings: status bar -->
