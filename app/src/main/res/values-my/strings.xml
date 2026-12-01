@@ -186,10 +186,10 @@
     <string name="aerial_src_label">စုစည်းမှု</string>
     <string name="aerial_restart_playback">ဝေဟင်မှ ပြန်ဖွင့်ခြင်းကို ပြန်လည်စတင်ပါ။</string>
     <string name="speed_label">ပြန်ဖွင့်နှုန်း</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">အားလုံး</string>
     <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_amazon">အမေဇုန်</string>
+    <string name="aerial_src_community">အဝန်း %1$d</string>
     <string name="color_gradient">အရောင်ခြယ်မှု</string>
     <string name="preset_label">အရောင် ကြိုတင်သတ်မှတ်ထားသည်။</string>
     <string name="pick_video">ဗီဒီယိုကို ရွေးပါ...</string>
