@@ -186,10 +186,10 @@
     <string name="aerial_src_label">المجموعة</string>
     <string name="aerial_restart_playback">إعادة تشغيل مقاطع الفيديو الجوية</string>
     <string name="speed_label">سرعة التشغيل</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">الكل</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">المجتمع %1$d</string>
     <string name="color_gradient">تدرج لوني</string>
     <string name="preset_label">إعداد مسبق للون</string>
     <string name="pick_video">اختيار فيديو…</string>
