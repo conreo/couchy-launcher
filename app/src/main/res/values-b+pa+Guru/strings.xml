@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ਸਟ੍ਰੀਮਿੰਗ ਵੀਡੀਓ</string>
     <string name="cat_games">ਖੇਡਾਂ</string>
@@ -21,7 +20,6 @@
     <string name="off">ਬੰਦ</string>
     <string name="minutes_short">%1$d ਮਿੰਟ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ਨੈੱਟਵਰਕ</string>
     <string name="cd_settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="cd_weather">ਮੌਸਮ</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">ਸੰਗ੍ਰਹਿ</string>
     <string name="aerial_restart_playback">ਏਰੀਅਲ ਪਲੇਬੈਕ ਰੀਸਟਾਰਟ ਕਰੋ</string>
     <string name="speed_label">ਪਲੇਬੈਕ ਗਤੀ</string>
-    <string name="aerial_src_all">ਸਾਰੇ (289)</string>
-    <string name="aerial_src_apple">ਐਪਲ (139)</string>
-    <string name="aerial_src_amazon">ਐਮਾਜ਼ਾਨ (112)</string>
-    <string name="aerial_src_comm1">ਭਾਈਚਾਰਾ 1 (20)</string>
-    <string name="aerial_src_comm2">ਭਾਈਚਾਰਾ 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">ਰੰਗ ਗਰੇਡੀਐਂਟ</string>
     <string name="preset_label">ਰੰਗ ਪ੍ਰੀਸੈਟ</string>
     <string name="pick_video">ਇੱਕ ਵੀਡੀਓ ਚੁਣੋ...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ਸ਼ਫਲਡ ਪਲੇਬੈਕ ਲਈ ਇੱਕ ਜਾਂ ਇੱਕ ਤੋਂ ਵੱਧ ਫੋਟੋਆਂ ਚੁਣੋ।</string>
     <string name="pick_photo_folder_sub">ਇਸ ਫੋਲਡਰ ਤੋਂ ਸ਼ਫਲ ਕੀਤੇ ਕ੍ਰਮ ਵਿੱਚ ਫੋਟੋਆਂ ਦਿਖਾਓ।</string>
     <string name="screensaver_section">ਸਕਰੀਨਸੇਵਰ</string>
-    <string name="aerial_title">ਏਰੀਅਲ ਵਿਊਜ਼</string>
     <string name="aerial_install_sub">ਇੰਸਟੌਲ ਨਹੀਂ ਕੀਤਾ — ਇਸਨੂੰ ਪਲੇ ਸਟੋਰ ਤੋਂ ਪ੍ਰਾਪਤ ਕਰੋ</string>
     <string name="aerial_open_sub">ਇਸਦੇ ਵੀਡੀਓ ਅਤੇ ਸੈਟਿੰਗਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰਨ ਲਈ ਐਪ ਨੂੰ ਖੋਲ੍ਹੋ</string>
     <!-- Settings: status bar -->
