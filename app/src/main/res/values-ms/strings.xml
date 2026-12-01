@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Menstrim video</string>
     <string name="cat_games">Permainan</string>
@@ -21,7 +20,6 @@
     <string name="off">Mati</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Rangkaian</string>
     <string name="cd_settings">tetapan</string>
     <string name="cd_weather">Cuaca</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Koleksi</string>
     <string name="aerial_restart_playback">Mulakan semula main balik udara</string>
     <string name="speed_label">Kelajuan main balik</string>
-    <string name="aerial_src_all">Semua (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komuniti 1 (20)</string>
-    <string name="aerial_src_comm2">Komuniti 2 (18)</string>
+    <string name="aerial_src_all">Semua</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Komuniti %1$d</string>
     <string name="color_gradient">Kecerunan warna</string>
     <string name="preset_label">Pratetap warna</string>
     <string name="pick_video">Pilih video…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Pilih satu atau lebih foto untuk main balik yang dikocok.</string>
     <string name="pick_photo_folder_sub">Tunjukkan foto dari folder ini dalam susunan kocok.</string>
     <string name="screensaver_section">Penjimat skrin</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Tidak dipasang — dapatkannya daripada Gedung Play</string>
     <string name="aerial_open_sub">Buka apl untuk mengurus video dan tetapannya</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">7 hari seterusnya</string>
     <string name="weather_forecast_no_data">Ramalan tidak tersedia</string>
     <string name="weather_forecast_view">Pandangan ramalan</string>
-    <string name="weather_forecast_both">Kedua-duanya</string>
+    <string name="weather_forecast_both">Setiap jam dan setiap hari</string>
     <string name="weather_forecast_hours_only">Setiap jam sahaja</string>
     <string name="weather_forecast_days_only">Harian sahaja</string>
     <string name="weather_forecast_icons">Ikon ramalan</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Tiada adegan tersedia.</string>
     <string name="widget_scene_connect">Sambungkan Home Assistant untuk memilih pemandangan.</string>
     <string name="widget_scene_activated">Adegan diaktifkan.</string>
+    <string name="fire_tv_shortcuts">pintasan Fire TV.</string>
+    <string name="fire_tv_calibrate_display">Kalibrasi paparan</string>
+    <string name="fire_tv_calibrate_path">Dalam tetapan Fire TV, pilih Paparan &amp; Bunyi → Paparan → Kalibrasi Paparan.</string>
+    <string name="fire_tv_keyboard_unavailable">Tetapan bahasa yang berasingan untuk papan kekunci terbina dalam tidak tersedia pada Fire TV ini.</string>
+    <string name="fire_tv_screensaver_path">Dalam tetapan Fire TV, pilih Paparan &amp; Bunyi untuk pilihan penyelamat skrin.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">tamat masa persekitaran</string>
+    <string name="fire_tv_ambient_timeout_path">Pilih Tetapan Lanjutan → Tamat Masa Pengalaman Ambien untuk ditetapkan apabila Fire TV memasuki Mod Kuasa Rendah.</string>
+    <string name="fire_tv_timeout_unavailable">Fire TV ini tidak mendedahkan halaman tetapan tamat masa kuasa.</string>
+    <string name="fire_tv_restart_path">Dalam Fire TV Saya, pilih Mulakan semula.</string>
+    <string name="item_fire_tv_settings">tetapan Fire TV.</string>
+    <string name="fire_home_developer_steps">Jika Pilihan Pembangun disembunyikan, buka Fire TV Saya → Perihal, pilih nama peranti dan tekan OK tujuh kali.</string>
+    <string name="fire_home_enable_adb">Dayakan ADB Nyahpepijat</string>
+    <string name="fire_home_adb_steps">Dalam Fire TV Saya → Pilihan Pembangun, hidupkan Penyahpepijatan ADB, kemudian tekan Kembali.</string>
+    <string name="fire_home_install">Muat turun dan pasang Home on Fire</string>
+    <string name="fire_home_download">Muat turun Home on Fire</string>
+    <string name="fire_home_allow_install">Dalam tetapan Fire TV, benarkan Couchy memasang apl yang tidak diketahui, kemudian kembali ke sini.</string>
+    <string name="fire_home_downloading">Memuat turun Home on Fire…</string>
+    <string name="fire_home_handoff">Dayakan perkhidmatan kebolehaksesan, pilih Couchy Launcher sebagai apl sasaran dan hidupkan Ganti Rumah.</string>
+    <string name="fire_home_unverified">Couchy tidak dapat mengesahkan salinan Home on Fire ini. Pasang keluaran rasmi untuk meneruskan.</string>
+    <string name="fire_home_grant_failed">Fire TV tidak memberikan kebenaran yang diperlukan Home on Fire.</string>
+    <string name="fire_home_adb_external">Fire TV ini tidak menerima sambungan ADB tempatan. Gunakan panduan telefon atau jalankan arahan daripada komputer yang disambungkan melalui ADB.</string>
+    <string name="fire_home_installer_done">Selepas memasang, pilih Selesai dalam pemasang untuk kembali ke wizard.</string>
+    <string name="fire_home_phone_title">Berikan kebenaran dengan telefon anda</string>
+    <string name="fire_home_phone_instructions">Imbas kod dengan telefon pada rangkaian yang sama. Ikuti panduan untuk menjalankan arahan, kemudian pilih Selesai di sini.</string>
+    <string name="fire_home_phone_unavailable">Panduan telefon memerlukan sambungan Wi-Fi atau Ethernet setempat. Anda boleh menjalankan arahan ini daripada komputer yang disambungkan melalui ADB, kemudian pilih Selesai.</string>
+    <string name="fire_home_phone_qr">Kod QR untuk panduan telefon Home on Fire.</string>
+    <string name="fire_home_grant_pending">Keizinan masih tiada. Jalankan arahan pada Fire TV ini, kemudian pilih Selesai sekali lagi.</string>
+    <string name="fire_home_try_on_tv">Cuba pada TV ini</string>
+    <string name="fire_home_open">Buka Home on Fire</string>
+    <string name="fire_home_guide_title">Sediakan Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Sediakan Home on Fire</string>
+    <string name="fire_home_guide_intro">Simpan telefon anda dan Fire TV pada rangkaian yang sama. Biarkan wizard Couchy terbuka dan pastikan Home on Fire dipasang dan ADB Nyahpepijat dihidupkan.</string>
+    <string name="fire_home_guide_install">Pasang atvTools pada telefon anda.</string>
+    <string name="fire_home_guide_connect">Buka atvTools dan pilih Fire TV anda. Jika ia tidak muncul, tambahkannya menggunakan alamat ini:</string>
+    <string name="fire_home_guide_address">Gunakan alamat IP yang ditunjukkan dalam tetapan Fire TV dan port 5555.</string>
+    <string name="fire_home_guide_authorize">Pada TV, pilih Benarkan jika Fire TV meminta untuk membenarkan penyahpepijatan. Pada iPhone, benarkan atvTools mengakses rangkaian tempatan jika digesa.</string>
+    <string name="fire_home_guide_run">Dalam atvTools, buka Shell, tampal arahan ini dan jalankannya.</string>
+    <string name="fire_home_guide_copy">Salin arahan</string>
+    <string name="fire_home_guide_copied">disalin.</string>
+    <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
+    <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
 </resources>
