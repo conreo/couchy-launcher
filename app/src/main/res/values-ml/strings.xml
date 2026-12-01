@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">ഷഫിൾ ചെയ്‌ത പ്ലേബാക്കിനായി ഒന്നോ അതിലധികമോ ഫോട്ടോകൾ തിരഞ്ഞെടുക്കുക.</string>
     <string name="pick_photo_folder_sub">ഈ ഫോൾഡറിൽ നിന്നുള്ള ഫോട്ടോകൾ ഷഫിൾ ചെയ്ത ക്രമത്തിൽ കാണിക്കുക.</string>
     <string name="screensaver_section">സ്ക്രീൻസേവർ</string>
-    <string name="aerial_title">ഏരിയൽ വ്യൂസ്</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല - പ്ലേ സ്റ്റോറിൽ നിന്ന് ഇത് നേടുക</string>
     <string name="aerial_open_sub">വീഡിയോകളും ക്രമീകരണങ്ങളും മാനേജ് ചെയ്യാൻ ആപ്പ് തുറക്കുക</string>
     <!-- Settings: status bar -->
