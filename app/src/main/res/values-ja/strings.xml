@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ストリーミング</string>
     <string name="cat_games">ゲーム</string>
@@ -21,7 +20,6 @@
     <string name="off">オフ</string>
     <string name="minutes_short">%1$d分</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ネットワーク</string>
     <string name="cd_settings">設定</string>
     <string name="cd_weather">天気</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">コレクション</string>
     <string name="aerial_restart_playback">空撮動画を再開する</string>
     <string name="speed_label">再生速度</string>
-    <string name="aerial_src_all">すべて（289）</string>
-    <string name="aerial_src_apple">Apple（139）</string>
-    <string name="aerial_src_amazon">Amazon（112）</string>
-    <string name="aerial_src_comm1">コミュニティ1（20）</string>
-    <string name="aerial_src_comm2">コミュニティ2（18）</string>
+    <string name="aerial_src_all">すべて</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">コミュニティ%1$d</string>
     <string name="color_gradient">カラーグラデーション</string>
     <string name="preset_label">カラープリセット</string>
     <string name="pick_video">動画を選択…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ランダム表示する写真を 1 枚以上選びます。</string>
     <string name="pick_photo_folder_sub">このフォルダーの写真をランダムな順序で表示します。</string>
     <string name="screensaver_section">スクリーンセーバー</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">未インストール — Playストアから入手</string>
     <string name="aerial_open_sub">アプリを開いて動画と設定を管理</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">これから7日間</string>
     <string name="weather_forecast_no_data">予報を取得できません</string>
     <string name="weather_forecast_view">予報の表示</string>
-    <string name="weather_forecast_both">両方</string>
+    <string name="weather_forecast_both">時間ごとと日ごと</string>
     <string name="weather_forecast_hours_only">時間ごとのみ</string>
     <string name="weather_forecast_days_only">日ごとのみ</string>
     <string name="weather_forecast_icons">予報アイコン</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">利用できるシーンはありません。</string>
     <string name="widget_scene_connect">シーンを選ぶには Home Assistant に接続してください。</string>
     <string name="widget_scene_activated">シーンを実行しました。</string>
+    <string name="fire_tv_shortcuts">Fire TV ショートカット</string>
+    <string name="fire_tv_calibrate_display">ディスプレイの調整</string>
+    <string name="fire_tv_calibrate_path">Fire TV 設定で、[ディスプレイとサウンド] → [ディスプレイ] → [ディスプレイの調整] を選択します。</string>
+    <string name="fire_tv_keyboard_unavailable">このFire TVでは、内蔵キーボードの個別の言語設定は利用できません。</string>
+    <string name="fire_tv_screensaver_path">Fire TV 設定で、スクリーンセーバー オプションの [ディスプレイとサウンド] を選択します。</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">アンビエントタイムアウト</string>
+    <string name="fire_tv_ambient_timeout_path">[詳細設定] → [アンビエント エクスペリエンス タイムアウト] を選択して、Fire TV が低電力モードに入るときに設定します。</string>
+    <string name="fire_tv_timeout_unavailable">この Fire TV では、電源タイムアウト設定ページは公開されていません。</string>
+    <string name="fire_tv_restart_path">[私の Fire TV] で、[再起動] を選択します。</string>
+    <string name="item_fire_tv_settings">Fire TV設定</string>
+    <string name="fire_home_developer_steps">開発者向けオプションが非表示になっている場合は、「My Fire TV」→「About」を開き、デバイス名を選択してOKを7回押します。</string>
+    <string name="fire_home_enable_adb">ADB デバッグを有効にする</string>
+    <string name="fire_home_adb_steps">[私の Fire TV → 開発者向けオプション] で、ADB デバッグをオンにして、[戻る] を押します。</string>
+    <string name="fire_home_install">Home on Fireをダウンロードしてインストールします</string>
+    <string name="fire_home_download">Home on Fireをダウンロード</string>
+    <string name="fire_home_allow_install">Fire TV設定で、Couchyに不明なアプリのインストールを許可してから、ここに戻ります。</string>
+    <string name="fire_home_downloading">Home on Fireをダウンロード中…</string>
+    <string name="fire_home_handoff">ユーザー補助サービスを有効にし、ターゲット アプリとして Couchy Launcher を選択し、[ホームの置き換え] をオンにします。</string>
+    <string name="fire_home_unverified">Couchy は Home on Fire のこのコピーを検証できませんでした。続行するには、正式リリースをインストールしてください。</string>
+    <string name="fire_home_grant_failed">Fire TV は Home on Fire が必要とする権限を付与していません。</string>
+    <string name="fire_home_adb_external">この Fire TV はローカル ADB 接続を受け入れませんでした。電話ガイドを使用するか、ADB 経由で接続されたコンピューターからコマンドを実行します。</string>
+    <string name="fire_home_installer_done">インストール後、インストーラーで [完了] を選択してウィザードに戻ります。</string>
+    <string name="fire_home_phone_title">携帯電話で許可を与える</string>
+    <string name="fire_home_phone_instructions">同じネットワーク上の電話でコードをスキャンします。ガイドに従ってコマンドを実行し、「ここで完了」を選択します。</string>
+    <string name="fire_home_phone_unavailable">電話ガイドには、ローカル Wi-Fi またはイーサネット接続が必要です。 ADB 経由で接続されているコンピューターからこのコマンドを実行し、[完了] を選択します。</string>
+    <string name="fire_home_phone_qr">Home on Fire 電話ガイドの QR コード</string>
+    <string name="fire_home_grant_pending">許可がまだありません。この Fire TV でコマンドを実行し、もう一度 [完了] を選択します。</string>
+    <string name="fire_home_try_on_tv">このテレビで試してください</string>
+    <string name="fire_home_open">Home on Fireを開く</string>
+    <string name="fire_home_guide_title">Home on Fire・Couchy Launcherの設定</string>
+    <string name="fire_home_guide_heading">Home on Fireのセットアップ</string>
+    <string name="fire_home_guide_intro">携帯電話と Fire TV を同じネットワーク上に保ちます。 Couchy ウィザードを開いたままにして、Home on Fire がインストールされ、ADB デバッグがオンになっていることを確認します。</string>
+    <string name="fire_home_guide_install">携帯電話にatvToolsをインストールします。</string>
+    <string name="fire_home_guide_connect">atvTools を開いて Fire TV を選択します。表示されない場合は、次のアドレスを使用して追加します。</string>
+    <string name="fire_home_guide_address">Fire TV設定に表示されているIPアドレスとポート5555を使用します。</string>
+    <string name="fire_home_guide_authorize">Fire TV がデバッグの許可を求めた場合、テレビで [許可] を選択します。 iPhone では、プロンプトが表示されたら、atvTools がローカル ネットワークにアクセスできるようにします。</string>
+    <string name="fire_home_guide_run">atvTools でシェルを開き、このコマンドを貼り付けて実行します。</string>
+    <string name="fire_home_guide_copy">コピーコマンド</string>
+    <string name="fire_home_guide_copied">コピーされました。</string>
+    <string name="fire_home_guide_manual_copy">選択したコマンドを長押しし、「コピー」をタップします。</string>
+    <string name="fire_home_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認したら、Home on Fire を開くを選択し、アクセシビリティ サービスを有効にして、ターゲット アプリとして Couchy Launcher を選択します。</string>
 </resources>
