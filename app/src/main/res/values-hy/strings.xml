@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Հավաքածու</string>
     <string name="aerial_restart_playback">Վերագործարկեք օդային նվագարկումը</string>
     <string name="speed_label">Նվագարկման արագություն</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Բոլորը</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Համայնք %1$d</string>
     <string name="color_gradient">Գույնի գրադիենտ</string>
     <string name="preset_label">Գույնի նախադրված</string>
     <string name="pick_video">Ընտրեք տեսանյութ…</string>
