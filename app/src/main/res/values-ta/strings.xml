@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ஸ்ட்ரீமிங் வீடியோ</string>
     <string name="cat_games">விளையாட்டுகள்</string>
@@ -21,7 +20,6 @@
     <string name="off">ஆஃப்</string>
     <string name="minutes_short">%1$d நிமிடம்</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">நெட்வொர்க்</string>
     <string name="cd_settings">அமைப்புகள்</string>
     <string name="cd_weather">வானிலை</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">சேகரிப்பு</string>
     <string name="aerial_restart_playback">வான்வழி பின்னணியை மீண்டும் தொடங்கவும்</string>
     <string name="speed_label">பின்னணி வேகம்</string>
-    <string name="aerial_src_all">அனைத்தும் (289)</string>
-    <string name="aerial_src_apple">ஆப்பிள் (139)</string>
-    <string name="aerial_src_amazon">அமேசான் (112)</string>
-    <string name="aerial_src_comm1">சமூகம் 1 (20)</string>
-    <string name="aerial_src_comm2">சமூகம் 2 (18)</string>
+    <string name="aerial_src_all">அனைத்தும்</string>
+    <string name="aerial_src_apple">ஆப்பிள்</string>
+    <string name="aerial_src_amazon">அமேசான்</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">சமூகம் %1$d</string>
     <string name="color_gradient">வண்ண சாய்வு</string>
     <string name="preset_label">வண்ண முன்னமைவு</string>
     <string name="pick_video">வீடியோவைத் தேர்ந்தெடு…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">மாற்றப்பட்ட பிளேபேக்கிற்கு ஒன்று அல்லது அதற்கு மேற்பட்ட படங்களைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="pick_photo_folder_sub">இந்தக் கோப்புறையிலிருந்து படங்களை மாற்றியமைக்கப்பட்ட வரிசையில் காட்டு.</string>
     <string name="screensaver_section">ஸ்கிரீன்சேவர்</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">நிறுவப்படவில்லை - Play Store இலிருந்து பெறவும்</string>
     <string name="aerial_open_sub">அதன் வீடியோக்கள் மற்றும் அமைப்புகளை நிர்வகிக்க, பயன்பாட்டைத் திறக்கவும்</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">அடுத்த 7 நாட்கள்</string>
     <string name="weather_forecast_no_data">முன்னறிவிப்பு கிடைக்கவில்லை</string>
     <string name="weather_forecast_view">முன்னறிவிப்பு பார்வை</string>
-    <string name="weather_forecast_both">இரண்டும்</string>
+    <string name="weather_forecast_both">மணிநேர மற்றும் தினசரி</string>
     <string name="weather_forecast_hours_only">மணிநேரம் மட்டுமே</string>
     <string name="weather_forecast_days_only">தினசரி மட்டும்</string>
     <string name="weather_forecast_icons">முன்னறிவிப்பு சின்னங்கள்</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">காட்சிகள் எதுவும் கிடைக்கவில்லை.</string>
     <string name="widget_scene_connect">ஒரு காட்சியைத் தேர்வுசெய்ய Home Assistant ஐ இணைக்கவும்.</string>
     <string name="widget_scene_activated">காட்சி இயக்கப்பட்டது.</string>
+    <string name="fire_tv_shortcuts">Fire TV குறுக்குவழிகள்</string>
+    <string name="fire_tv_calibrate_display">காட்சி அளவீடு</string>
+    <string name="fire_tv_calibrate_path">Fire TV அமைப்புகளில், காட்சி &amp; ஒலிகள் → Display → Calibrate Display என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_tv_keyboard_unavailable">உள்ளமைக்கப்பட்ட விசைப்பலகைக்கான தனி மொழி அமைப்புகள் இதில் Fire TV இல்லை.</string>
+    <string name="fire_tv_screensaver_path">Fire TV அமைப்புகளில், ஸ்கிரீன்சேவர் விருப்பங்களுக்கான காட்சி &amp; ஒலிகளைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">சுற்றுப்புற நேரம் முடிந்தது</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV குறைந்த பவர் பயன்முறையில் நுழையும் போது அமைக்க மேம்பட்ட அமைப்புகள் → சுற்றுப்புற அனுபவத்தின் காலக்கெடு என்பதைத் தேர்வு செய்யவும்.</string>
+    <string name="fire_tv_timeout_unavailable">இது Fire TV பவர் டைம்அவுட் அமைப்புகளின் பக்கத்தை வெளிப்படுத்தாது.</string>
+    <string name="fire_tv_restart_path">எனது Fire TV இல், மறுதொடக்கம் என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="item_fire_tv_settings">Fire TV அமைப்புகள்</string>
+    <string name="fire_home_developer_steps">டெவலப்பர் விருப்பங்கள் மறைக்கப்பட்டிருந்தால், My Fire TV → About என்பதைத் திறந்து, சாதனத்தின் பெயரைத் தேர்ந்தெடுத்து, OK ஏழு முறை அழுத்தவும்.</string>
+    <string name="fire_home_enable_adb">ADB பிழைத்திருத்தத்தை இயக்கு</string>
+    <string name="fire_home_adb_steps">எனது Fire TV → டெவலப்பர் விருப்பங்களில், ADB பிழைத்திருத்தத்தை இயக்கி, பின் என்பதை அழுத்தவும்.</string>
+    <string name="fire_home_install">Home on Fire பதிவிறக்கி நிறுவவும்</string>
+    <string name="fire_home_download">பதிவிறக்கம் Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV அமைப்புகளில், அறியப்படாத பயன்பாடுகளை நிறுவ Couchy அனுமதிக்கவும், பின்னர் இங்கு திரும்பவும்.</string>
+    <string name="fire_home_downloading">பதிவிறக்குகிறது Home on Fire…</string>
+    <string name="fire_home_handoff">அணுகல்தன்மை சேவையை இயக்கவும், இலக்கு பயன்பாடாக Couchy Launcher என்பதைத் தேர்வுசெய்து, முகப்பை மாற்றியமைக்கவும்.</string>
+    <string name="fire_home_unverified">Home on Fire இன் இந்த நகலை Couchy சரிபார்க்க முடியவில்லை. தொடர அதிகாரப்பூர்வ வெளியீட்டை நிறுவவும்.</string>
+    <string name="fire_home_grant_failed">Fire TV அனுமதி Home on Fire தேவைகளை வழங்கவில்லை.</string>
+    <string name="fire_home_adb_external">இது Fire TV உள்ளூர் ADB இணைப்பை ஏற்கவில்லை. தொலைபேசி வழிகாட்டியைப் பயன்படுத்தவும் அல்லது ADB மூலம் இணைக்கப்பட்ட கணினியிலிருந்து கட்டளையை இயக்கவும்.</string>
+    <string name="fire_home_installer_done">நிறுவிய பின், வழிகாட்டிக்குத் திரும்ப நிறுவியில் முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_home_phone_title">உங்கள் தொலைபேசியுடன் அனுமதி வழங்கவும்</string>
+    <string name="fire_home_phone_instructions">அதே நெட்வொர்க்கில் உள்ள ஃபோன் மூலம் குறியீட்டை ஸ்கேன் செய்யவும். கட்டளையை இயக்க வழிகாட்டியைப் பின்பற்றவும், பின்னர் இங்கே முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_home_phone_unavailable">தொலைபேசி வழிகாட்டிக்கு உள்ளூர் Wi-Fi அல்லது ஈதர்நெட் இணைப்பு தேவை. ADB இல் இணைக்கப்பட்ட கணினியிலிருந்து இந்தக் கட்டளையை இயக்கலாம், பிறகு முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_home_phone_qr">Home on Fire ஃபோன் வழிகாட்டிக்கான QR குறியீடு</string>
+    <string name="fire_home_grant_pending">அனுமதி இன்னும் கிடைக்கவில்லை. இதில் Fire TV கட்டளையை இயக்கவும், பின்னர் முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="fire_home_try_on_tv">இந்த டிவியில் முயற்சிக்கவும்</string>
+    <string name="fire_home_open">திற Home on Fire</string>
+    <string name="fire_home_guide_title">Home on Fire · Couchy Launcher அமை</string>
+    <string name="fire_home_guide_heading">Home on Fire அமை</string>
+    <string name="fire_home_guide_intro">உங்கள் ஃபோனையும் Fire TVஐயும் ஒரே நெட்வொர்க்கில் வைத்திருங்கள். Couchy வழிகாட்டியைத் திறந்து விட்டு, Home on Fire நிறுவப்பட்டுள்ளதையும் ADB பிழைத்திருத்தம் இயக்கப்பட்டுள்ளதையும் உறுதிசெய்யவும்.</string>
+    <string name="fire_home_guide_install">உங்கள் மொபைலில் atvTools ஐ நிறுவவும்.</string>
+    <string name="fire_home_guide_connect">atvTools ஐத் திறந்து உங்கள் Fire TV ஐத் தேர்ந்தெடுக்கவும். அது தோன்றவில்லை என்றால், இந்த முகவரியைப் பயன்படுத்தி அதைச் சேர்க்கவும்:</string>
+    <string name="fire_home_guide_address">Fire TV அமைப்புகள் மற்றும் போர்ட்டில் 5555 காட்டப்பட்டுள்ள IP முகவரியைப் பயன்படுத்தவும்.</string>
+    <string name="fire_home_guide_authorize">டிவியில், பிழைத்திருத்தத்தை அங்கீகரிக்க Fire TV கேட்டால் அனுமதி என்பதைத் தேர்ந்தெடுக்கவும். iPhone இல், கேட்கப்பட்டால் உள்ளூர் நெட்வொர்க்கை அணுக atvTools ஐ அனுமதிக்கவும்.</string>
+    <string name="fire_home_guide_run">atvTools இல், ஷெல்லைத் திறந்து, இந்தக் கட்டளையை ஒட்டவும், அதை இயக்கவும்.</string>
+    <string name="fire_home_guide_copy">கட்டளையை நகலெடுக்கவும்</string>
+    <string name="fire_home_guide_copied">நகலெடுக்கப்பட்டது.</string>
+    <string name="fire_home_guide_manual_copy">தேர்ந்தெடுக்கப்பட்ட கட்டளையைத் தொட்டுப் பிடிக்கவும், பின்னர் நகலெடு என்பதைத் தட்டவும்.</string>
+    <string name="fire_home_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​திற Home on Fire என்பதைத் தேர்வுசெய்து, அதன் அணுகல்தன்மை சேவையை இயக்கி, இலக்கு பயன்பாடாக Couchy Launcher என்பதைத் தேர்ந்தெடுக்கவும்.</string>
 </resources>
