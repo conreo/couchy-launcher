@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ଷ୍ଟ୍ରିମିଂ ଭିଡିଓ |</string>
     <string name="cat_games">ଖେଳଗୁଡିକ</string>
@@ -21,7 +20,6 @@
     <string name="off">ବନ୍ଦ</string>
     <string name="minutes_short">%1$d ମିନିଟ୍ |</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ନେଟୱାର୍କ |</string>
     <string name="cd_settings">ସେଟିଂସମୂହ</string>
     <string name="cd_weather">ପାଣିପାଗ</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">ସଂଗ୍ରହ</string>
     <string name="aerial_restart_playback">ଏରିଲ୍ ପ୍ଲେକ୍ ପୁନ Rest ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="speed_label">ପ୍ଲେକ୍ ବେଗ |</string>
-    <string name="aerial_src_all">ସମସ୍ତ (289)</string>
-    <string name="aerial_src_apple">ଆପଲ୍ (139)</string>
-    <string name="aerial_src_amazon">ଆମାଜନ (112)</string>
-    <string name="aerial_src_comm1">ସମ୍ପ୍ରଦାୟ 1 (20)</string>
-    <string name="aerial_src_comm2">ସମ୍ପ୍ରଦାୟ 2 (18)</string>
+    <string name="aerial_src_all">ସମସ୍ତ</string>
+    <string name="aerial_src_apple">ଆପଲ୍</string>
+    <string name="aerial_src_amazon">ଆମାଜନ</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">ସମ୍ପ୍ରଦାୟ %1$d</string>
     <string name="color_gradient">ରଙ୍ଗ ଗ୍ରେଡିଏଣ୍ଟ୍ |</string>
     <string name="preset_label">ରଙ୍ଗ ପ୍ରିସେଟ୍ |</string>
     <string name="pick_video">ଏକ ଭିଡିଓ ବାଛନ୍ତୁ…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ଶଫଲଡ୍ ପ୍ଲେକ୍ ପାଇଁ ଏକ କିମ୍ବା ଅଧିକ ଫଟୋ ବାଛନ୍ତୁ |</string>
     <string name="pick_photo_folder_sub">ଏହି ଫୋଲ୍ଡରରୁ ଫଟୋଗୁଡ଼ିକୁ ସଫଲଡ୍ କ୍ରମରେ ଦେଖାନ୍ତୁ |</string>
     <string name="screensaver_section">ସ୍କ୍ରିନ୍ ସେଭର୍ |</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ସଂସ୍ଥାପିତ ହୋଇନାହିଁ - ଏହାକୁ ପ୍ଲେ ଷ୍ଟୋରରୁ ପାଆନ୍ତୁ |</string>
     <string name="aerial_open_sub">ଏହାର ଭିଡିଓ ଏବଂ ସେଟିଙ୍ଗ୍ ପରିଚାଳନା କରିବାକୁ ଆପ୍ ଖୋଲନ୍ତୁ |</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">ଆଗାମୀ 7 ଦିନ |</string>
     <string name="weather_forecast_no_data">ପୂର୍ବାନୁମାନ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="weather_forecast_view">ପୂର୍ବାନୁମାନ ଦୃଶ୍ୟ |</string>
-    <string name="weather_forecast_both">ଉଭୟ</string>
+    <string name="weather_forecast_both">ଘଣ୍ଟାୱାରି ଓ ଦୈନିକ</string>
     <string name="weather_forecast_hours_only">କେବଳ ଘଣ୍ଟା |</string>
     <string name="weather_forecast_days_only">କେବଳ ଦ Daily ନିକ |</string>
     <string name="weather_forecast_icons">ପୂର୍ବାନୁମାନ ଆଇକନ୍ |</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">କ scen ଣସି ଦୃଶ୍ୟ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="widget_scene_connect">ଏକ ଦୃଶ୍ୟ ବାଛିବା ପାଇଁ Home Assistant କୁ ସଂଯୋଗ କରନ୍ତୁ |</string>
     <string name="widget_scene_activated">ଦୃଶ୍ୟ ସକ୍ରିୟ ହୋଇଛି |</string>
+    <string name="fire_tv_shortcuts">Fire TV ସର୍ଟକଟ୍ |</string>
+    <string name="fire_tv_calibrate_display">ପ୍ରଦର୍ଶନକୁ କାଲିବ୍ରେଟ୍ କରନ୍ତୁ |</string>
+    <string name="fire_tv_calibrate_path">Fire TV ସେଟିଂସମୂହରେ, ପ୍ରଦର୍ଶନ ଏବଂ ଧ୍ୱନି → ପ୍ରଦର୍ଶନ → କାଲିବ୍ରେଟ୍ ପ୍ରଦର୍ଶନ ବାଛନ୍ତୁ |</string>
+    <string name="fire_tv_keyboard_unavailable">ବିଲ୍ଟ-ଇନ୍ କୀବୋର୍ଡ୍ ପାଇଁ ପୃଥକ ଭାଷା ସେଟିଂସମୂହ ଏହି Fire TV ରେ ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="fire_tv_screensaver_path">Fire TV ସେଟିଙ୍ଗରେ, ସ୍କ୍ରିନ୍ ସେଭର୍ ଅପ୍ସନ୍ ପାଇଁ ଡିସପ୍ଲେ ଏବଂ ସାଉଣ୍ଡ୍ ବାଛନ୍ତୁ |</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">ପରିବେଶ ସମୟ ସମାପ୍ତ |</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV ଲୋ ପାୱାର ମୋଡରେ ପ୍ରବେଶ କଲାବେଳେ ସେଟ୍ କରିବାକୁ ଉନ୍ନତ ସେଟିଂସମୂହ → ଆମ୍ବିଏଣ୍ଟ୍ ଅନୁଭୂତି ସମୟ ସମାପ୍ତ କରନ୍ତୁ ବାଛନ୍ତୁ |</string>
+    <string name="fire_tv_timeout_unavailable">ଏହା Fire TV ଏକ ପାୱାର୍ ଟାଇମଆଉଟ୍ ସେଟିଙ୍ଗ୍ ପୃଷ୍ଠାକୁ ପ୍ରକାଶ କରେ ନାହିଁ |</string>
+    <string name="fire_tv_restart_path">ମୋ Fire TV ରେ, ପୁନ art ଆରମ୍ଭ ବାଛନ୍ତୁ |</string>
+    <string name="item_fire_tv_settings">Fire TV ସେଟିଙ୍ଗ୍ |</string>
+    <string name="fire_home_developer_steps">ଯଦି ଡେଭଲପର୍ ଅପ୍ସନ୍ ଲୁକ୍କାୟିତ, ମୋର Fire TV → ବିଷୟରେ ଖୋଲନ୍ତୁ, ଡିଭାଇସ୍ ନାମ ଚୟନ କରନ୍ତୁ ଏବଂ ସାତଥର OK ଦବାନ୍ତୁ |</string>
+    <string name="fire_home_enable_adb">ADB ତ୍ରୁଟି ନିବାରଣକୁ ସକ୍ଷମ କରନ୍ତୁ |</string>
+    <string name="fire_home_adb_steps">ମୋର Fire TV → ବିକାଶକାରୀ ବିକଳ୍ପଗୁଡ଼ିକରେ, ADB ତ୍ରୁଟି ନିବାରଣ ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ, ତାପରେ ପଛକୁ ଦବାନ୍ତୁ |</string>
+    <string name="fire_home_install">Home on Fire ଡାଉନଲୋଡ୍ ଏବଂ ସଂସ୍ଥାପନ କରନ୍ତୁ |</string>
+    <string name="fire_home_download">Home on Fire ଡାଉନଲୋଡ୍ କରନ୍ତୁ |</string>
+    <string name="fire_home_allow_install">Fire TV ସେଟିଂସମୂହରେ, Couchy ଅଜ୍ଞାତ ଆପ୍ ସଂସ୍ଥାପନ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ, ତାପରେ ଏଠାକୁ ଫେରନ୍ତୁ |</string>
+    <string name="fire_home_downloading">Home on Fire ଡାଉନଲୋଡ୍ କରୁଛି…</string>
+    <string name="fire_home_handoff">ଆକ୍ସେସିବିଲିଟି ସର୍ଭିସ୍ ସକ୍ଷମ କର, ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ବାଛ, ଏବଂ ରିପ୍ଲେସ୍ ହୋମ୍ ଟର୍ନ୍ ଅନ୍ କର |</string>
+    <string name="fire_home_unverified">Couchy Home on Fire ର ଏହି କପି ଯାଞ୍ଚ କରିପାରିଲା ନାହିଁ | ଜାରି ରଖିବାକୁ ଅଫିସିଆଲ୍ ରିଲିଜ୍ ସଂସ୍ଥାପନ କରନ୍ତୁ |</string>
+    <string name="fire_home_grant_failed">Fire TV ଆବଶ୍ୟକତା Home on Fire ଅନୁମତି ଦେଇନାହିଁ |</string>
+    <string name="fire_home_adb_external">ଏହା Fire TV ସ୍ଥାନୀୟ ADB ସଂଯୋଗକୁ ଗ୍ରହଣ କରିନଥିଲା | ADB ଉପରେ ସଂଯୁକ୍ତ କମ୍ପ୍ୟୁଟରରୁ ଫୋନ୍ ଗାଇଡ୍ ବ୍ୟବହାର କରନ୍ତୁ କିମ୍ବା ନିର୍ଦ୍ଦେଶକୁ ଚଲାନ୍ତୁ |</string>
+    <string name="fire_home_installer_done">ସଂସ୍ଥାପନ କରିବା ପରେ, ୱିଜାର୍ଡକୁ ଫେରିବା ପାଇଁ ସଂସ୍ଥାପନରେ ସମାପ୍ତ ହୋଇଛି ଚୟନ କରନ୍ତୁ |</string>
+    <string name="fire_home_phone_title">ଆପଣଙ୍କ ଫୋନ୍ ସହିତ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="fire_home_phone_instructions">ସମାନ ନେଟୱାର୍କରେ ଏକ ଫୋନ୍ ସହିତ କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ | ନିର୍ଦ୍ଦେଶ ଚଲାଇବା ପାଇଁ ଗାଇଡ୍ ଅନୁସରଣ କରନ୍ତୁ, ତାପରେ ଏଠାରେ ସମାପ୍ତ ହୋଇଛି ଚୟନ କରନ୍ତୁ |</string>
+    <string name="fire_home_phone_unavailable">ଫୋନ୍ ଗାଇଡ୍ ଏକ ସ୍ଥାନୀୟ Wi-Fi କିମ୍ବା ଇଥରନେଟ୍ ସଂଯୋଗ ଆବଶ୍ୟକ କରେ | ADB ଉପରେ ସଂଯୁକ୍ତ କମ୍ପ୍ୟୁଟରରୁ ଆପଣ ଏହି ନିର୍ଦ୍ଦେଶକୁ ଚଲାଇପାରିବେ, ତାପରେ ସମାପ୍ତ ଚୟନ କରନ୍ତୁ |</string>
+    <string name="fire_home_phone_qr">Home on Fire ଫୋନ୍ ଗାଇଡ୍ ପାଇଁ QR କୋଡ୍ |</string>
+    <string name="fire_home_grant_pending">ଅନୁମତି ଏପର୍ଯ୍ୟନ୍ତ ନିଖୋଜ ଅଛି | ଏହି Fire TV ଉପରେ କମାଣ୍ଡ୍ ଚଲାନ୍ତୁ, ତାପରେ ପୁନର୍ବାର ସମାପ୍ତ ଚୟନ କରନ୍ତୁ |</string>
+    <string name="fire_home_try_on_tv">ଏହି ଟିଭିରେ ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="fire_home_open">ଖୋଲନ୍ତୁ Home on Fire</string>
+    <string name="fire_home_guide_title">Home on Fire · Couchy Launcher ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_heading">Home on Fire ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_intro">ସମାନ ନେଟୱାର୍କରେ ଆପଣଙ୍କର ଫୋନ୍ ଏବଂ Fire TV ରଖନ୍ତୁ | Couchy ୱିଜାର୍ଡକୁ ଖୋଲା ରଖନ୍ତୁ ଏବଂ ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ Home on Fire ସଂସ୍ଥାପିତ ହୋଇଛି ଏବଂ ADB ତ୍ରୁଟି ନିବାରଣ ଚାଲିଛି |</string>
+    <string name="fire_home_guide_install">ଆପଣଙ୍କ ଫୋନରେ atvTools ସଂସ୍ଥାପନ କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_connect">atvTools ଖୋଲନ୍ତୁ ଏବଂ ଆପଣଙ୍କର Fire TV ଚୟନ କରନ୍ତୁ | ଯଦି ଏହା ଦୃଶ୍ୟମାନ ହୁଏ ନାହିଁ, ତେବେ ଏହି ଠିକଣା ବ୍ୟବହାର କରି ଏହାକୁ ଯୋଡନ୍ତୁ:</string>
+    <string name="fire_home_guide_address">Fire TV ସେଟିଂସମୂହ ଏବଂ ପୋର୍ଟ 5555 ରେ ଦେଖାଯାଇଥିବା IP ଠିକଣା ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_authorize">ଟିଭିରେ, ଯଦି Fire TV ତ୍ରୁଟିନିବାରଣକୁ ଅନୁମତି ଦେବାକୁ କୁହନ୍ତି ତେବେ ଅନୁମତି ବାଛନ୍ତୁ | iPhone ରେ, ଯଦି ପଚରାଯାଏ ତେବେ ସ୍ଥାନୀୟ ନେଟୱାର୍କକୁ ପ୍ରବେଶ କରିବାକୁ atvTools କୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="fire_home_guide_run">atvTools ରେ, ସେଲ୍ ଖୋଲ, ଏହି ନିର୍ଦ୍ଦେଶକୁ ଲେପନ କର ଏବଂ ଏହାକୁ ଚଲାନ୍ତୁ |</string>
+    <string name="fire_home_guide_copy">କମାଣ୍ଡ୍ କପି କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_copied">କପି କରାଯାଇଛି |</string>
+    <string name="fire_home_guide_manual_copy">ମନୋନୀତ ନିର୍ଦ୍ଦେଶକୁ ସ୍ପର୍ଶ କରନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ, ତାପରେ କପି ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
+    <string name="fire_home_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ଖୋଲନ୍ତୁ Home on Fire ବାଛନ୍ତୁ, ଏହାର ଉପଲବ୍ଧତା ସେବାକୁ ସକ୍ଷମ କରନ୍ତୁ ଏବଂ ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ଚୟନ କରନ୍ତୁ |</string>
 </resources>
