@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Pag-stream ng video</string>
     <string name="cat_games">Mga laro</string>
@@ -21,7 +20,6 @@
     <string name="off">Naka-off</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Network</string>
     <string name="cd_settings">Mga setting</string>
     <string name="cd_weather">Panahon</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Koleksyon</string>
     <string name="aerial_restart_playback">I-restart ang aerial playback</string>
     <string name="speed_label">Bilis ng playback</string>
-    <string name="aerial_src_all">Lahat (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komunidad 1 (20)</string>
-    <string name="aerial_src_comm2">Komunidad 2 (18)</string>
+    <string name="aerial_src_all">Lahat</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Komunidad %1$d</string>
     <string name="color_gradient">Gradient ng kulay</string>
     <string name="preset_label">Preset ng kulay</string>
     <string name="pick_video">Pumili ng video…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Pumili ng isa o higit pang mga larawan para sa shuffled playback.</string>
     <string name="pick_photo_folder_sub">Ipakita ang mga larawan mula sa folder na ito sa shuffled order.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Hindi naka-install — kunin ito mula sa Play Store</string>
     <string name="aerial_open_sub">Buksan ang app para pamahalaan ang mga video at setting nito</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Susunod na 7 araw</string>
     <string name="weather_forecast_no_data">Hindi available ang hula</string>
     <string name="weather_forecast_view">Pagtataya view</string>
-    <string name="weather_forecast_both">pareho</string>
+    <string name="weather_forecast_both">Oras-oras at araw-araw</string>
     <string name="weather_forecast_hours_only">Oras-oras lang</string>
     <string name="weather_forecast_days_only">Araw-araw lang</string>
     <string name="weather_forecast_icons">Mga icon ng pagtataya</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Walang available na mga eksena.</string>
     <string name="widget_scene_connect">Ikonekta ang Home Assistant para pumili ng eksena.</string>
     <string name="widget_scene_activated">Na-activate ang eksena.</string>
+    <string name="fire_tv_shortcuts">Fire TV mga shortcut</string>
+    <string name="fire_tv_calibrate_display">I-calibrate ang display</string>
+    <string name="fire_tv_calibrate_path">Sa mga setting ng Fire TV, piliin ang Display &amp; Sounds → Display → Calibrate Display.</string>
+    <string name="fire_tv_keyboard_unavailable">Ang mga hiwalay na setting ng wika para sa built-in na keyboard ay hindi magagamit sa Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Sa mga setting ng Fire TV, piliin ang Display &amp; Sounds para sa mga opsyon sa screensaver.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Tagal bago matapos ang Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout_path">Piliin ang Mga Advanced na Setting → Ambient Experience Timeout upang itakda kung kailan pumasok ang Fire TV sa Low Power Mode.</string>
+    <string name="fire_tv_timeout_unavailable">Ang Fire TV na ito ay hindi naglalantad ng page ng mga setting ng power timeout.</string>
+    <string name="fire_tv_restart_path">Sa Aking Fire TV, piliin ang I-restart.</string>
+    <string name="item_fire_tv_settings">Mga setting ng Fire TV.</string>
+    <string name="fire_home_developer_steps">Kung nakatago ang Developer Options, buksan ang My Fire TV → About, piliin ang pangalan ng device, at pindutin ang OK pitong beses.</string>
+    <string name="fire_home_enable_adb">Paganahin ang ADB Pag-debug</string>
+    <string name="fire_home_adb_steps">Sa My Fire TV → Developer Options, i-on ang ADB Debugging, pagkatapos ay pindutin ang Bumalik.</string>
+    <string name="fire_home_install">I-download at i-install Home on Fire</string>
+    <string name="fire_home_download">I-download ang Home on Fire</string>
+    <string name="fire_home_allow_install">Sa mga setting ng Fire TV, payagan ang Couchy na mag-install ng mga hindi kilalang app, pagkatapos ay bumalik dito.</string>
+    <string name="fire_home_downloading">Dina-download ang Home on Fire…</string>
+    <string name="fire_home_handoff">I-enable ang serbisyo sa pagiging naa-access, piliin ang Couchy Launcher bilang target na app, at i-on ang Palitan ang Home.</string>
+    <string name="fire_home_unverified">Hindi ma-verify ng Couchy ang kopyang ito ng Home on Fire. I-install ang opisyal na release upang magpatuloy.</string>
+    <string name="fire_home_grant_failed">Hindi ibinigay ng Fire TV ang pahintulot na kailangan ng Home on Fire.</string>
+    <string name="fire_home_adb_external">Hindi tinanggap ng Fire TV na ito ang lokal na koneksyong ADB. Gamitin ang gabay sa telepono o patakbuhin ang command mula sa isang computer na konektado sa ADB.</string>
+    <string name="fire_home_installer_done">Pagkatapos i-install, piliin ang Tapos na sa installer upang bumalik sa wizard.</string>
+    <string name="fire_home_phone_title">Magbigay ng pahintulot sa iyong telepono</string>
+    <string name="fire_home_phone_instructions">I-scan ang code gamit ang isang telepono sa parehong network. Sundin ang gabay upang patakbuhin ang command, pagkatapos ay piliin ang Tapos na dito.</string>
+    <string name="fire_home_phone_unavailable">Ang gabay sa telepono ay nangangailangan ng lokal na Wi-Fi o koneksyon sa Ethernet. Maaari mong patakbuhin ang command na ito mula sa isang computer na konektado sa ADB, pagkatapos ay piliin ang Tapos na.</string>
+    <string name="fire_home_phone_qr">QR code para sa Home on Fire phone guide</string>
+    <string name="fire_home_grant_pending">Wala pa rin ang pahintulot. Patakbuhin ang command sa Fire TV na ito, pagkatapos ay piliin muli ang Tapos na.</string>
+    <string name="fire_home_try_on_tv">Subukan sa TV na ito</string>
+    <string name="fire_home_open">Buksan Home on Fire</string>
+    <string name="fire_home_guide_title">I-set up ang Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">I-set up ang Home on Fire</string>
+    <string name="fire_home_guide_intro">Panatilihin ang iyong telepono at Fire TV sa parehong network. Iwanang bukas ang Couchy wizard at tiyaking naka-install ang Home on Fire at naka-on ang ADB Debugging.</string>
+    <string name="fire_home_guide_install">I-install ang atvTools sa iyong telepono.</string>
+    <string name="fire_home_guide_connect">Buksan ang atvTools at piliin ang iyong Fire TV. Kung hindi ito lalabas, idagdag ito gamit ang address na ito:</string>
+    <string name="fire_home_guide_address">Gamitin ang IP address na ipinapakita sa mga setting ng Fire TV at port 5555.</string>
+    <string name="fire_home_guide_authorize">Sa TV, piliin ang Payagan kung hihilingin ni Fire TV na pahintulutan ang pag-debug. Sa iPhone, payagan ang atvTools na ma-access ang lokal na network kung sinenyasan.</string>
+    <string name="fire_home_guide_run">Sa atvTools, buksan ang Shell, i-paste ang command na ito, at patakbuhin ito.</string>
+    <string name="fire_home_guide_copy">Kopyahin ang utos</string>
+    <string name="fire_home_guide_copied">Kinopya.</string>
+    <string name="fire_home_guide_manual_copy">Pindutin nang matagal ang napiling command, pagkatapos ay tapikin ang Kopyahin.</string>
+    <string name="fire_home_guide_finish">Sa TV, piliin ang Tapos na. Kapag na-verify ng Couchy ang pahintulot, piliin ang Buksan Home on Fire, paganahin ang serbisyo sa pagiging naa-access nito, at piliin ang Couchy Launcher bilang target na app.</string>
 </resources>
