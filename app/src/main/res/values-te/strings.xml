@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">స్ట్రీమింగ్ వీడియో</string>
     <string name="cat_games">ఆటలు</string>
@@ -21,7 +20,6 @@
     <string name="off">ఆఫ్</string>
     <string name="minutes_short">%1$d నిమి</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">నెట్‌వర్క్</string>
     <string name="cd_settings">సెట్టింగ్‌లు</string>
     <string name="cd_weather">వాతావరణం</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">సేకరణ</string>
     <string name="aerial_restart_playback">వైమానిక ప్లేబ్యాక్ పునఃప్రారంభించండి</string>
     <string name="speed_label">ప్లేబ్యాక్ వేగం</string>
-    <string name="aerial_src_all">అన్నీ (289)</string>
-    <string name="aerial_src_apple">ఆపిల్ (139)</string>
-    <string name="aerial_src_amazon">అమెజాన్ (112)</string>
-    <string name="aerial_src_comm1">సంఘం 1 (20)</string>
-    <string name="aerial_src_comm2">సంఘం 2 (18)</string>
+    <string name="aerial_src_all">అన్నీ</string>
+    <string name="aerial_src_apple">ఆపిల్</string>
+    <string name="aerial_src_amazon">అమెజాన్</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">సంఘం %1$d</string>
     <string name="color_gradient">రంగు ప్రవణత</string>
     <string name="preset_label">రంగు ప్రీసెట్</string>
     <string name="pick_video">వీడియోని ఎంచుకోండి...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">షఫుల్ చేసిన ప్లేబ్యాక్ కోసం ఒకటి లేదా అంతకంటే ఎక్కువ ఫోటోలను ఎంచుకోండి.</string>
     <string name="pick_photo_folder_sub">ఈ ఫోల్డర్ నుండి ఫోటోలను షఫుల్ చేసిన క్రమంలో చూపండి.</string>
     <string name="screensaver_section">స్క్రీన్సేవర్</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ఇన్‌స్టాల్ చేయలేదు — ప్లే స్టోర్ నుండి పొందండి</string>
     <string name="aerial_open_sub">దాని వీడియోలు మరియు సెట్టింగ్‌లను నిర్వహించడానికి యాప్‌ను తెరవండి</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">తదుపరి 7 రోజులు</string>
     <string name="weather_forecast_no_data">సూచన అందుబాటులో లేదు</string>
     <string name="weather_forecast_view">సూచన వీక్షణ</string>
-    <string name="weather_forecast_both">రెండూ</string>
+    <string name="weather_forecast_both">గంటలవారీగా మరియు రోజువారీగా</string>
     <string name="weather_forecast_hours_only">గంటకు మాత్రమే</string>
     <string name="weather_forecast_days_only">రోజువారీ మాత్రమే</string>
     <string name="weather_forecast_icons">సూచన చిహ్నాలు</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">దృశ్యాలు ఏవీ అందుబాటులో లేవు.</string>
     <string name="widget_scene_connect">దృశ్యాన్ని ఎంచుకోవడానికి Home Assistantని కనెక్ట్ చేయండి.</string>
     <string name="widget_scene_activated">సీన్ యాక్టివేట్ చేయబడింది.</string>
+    <string name="fire_tv_shortcuts">Fire TV సత్వరమార్గాలు</string>
+    <string name="fire_tv_calibrate_display">ప్రదర్శనను క్రమాంకనం చేయండి</string>
+    <string name="fire_tv_calibrate_path">Fire TV సెట్టింగ్‌లలో, డిస్‌ప్లే &amp; సౌండ్‌లు → డిస్‌ప్లే → కాలిబ్రేట్ డిస్‌ప్లే ఎంచుకోండి.</string>
+    <string name="fire_tv_keyboard_unavailable">ఇందులో Fire TV అంతర్నిర్మిత కీబోర్డ్ కోసం ప్రత్యేక భాషా సెట్టింగ్‌లు అందుబాటులో లేవు.</string>
+    <string name="fire_tv_screensaver_path">Fire TV సెట్టింగ్‌లలో, స్క్రీన్‌సేవర్ ఎంపికల కోసం డిస్‌ప్లే &amp; సౌండ్‌లను ఎంచుకోండి.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">యాంబియంట్ గడువు ముగిసింది</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV తక్కువ పవర్ మోడ్‌లోకి ప్రవేశించినప్పుడు సెట్ చేయడానికి అధునాతన సెట్టింగ్‌లు → యాంబియంట్ ఎక్స్‌పీరియన్స్ టైమ్ అవుట్‌ని ఎంచుకోండి.</string>
+    <string name="fire_tv_timeout_unavailable">ఇది Fire TV పవర్ టైమ్ అవుట్ సెట్టింగ్‌ల పేజీని బహిర్గతం చేయదు.</string>
+    <string name="fire_tv_restart_path">నా Fire TVలో, పునఃప్రారంభించు ఎంచుకోండి.</string>
+    <string name="item_fire_tv_settings">Fire TV సెట్టింగ్‌లు</string>
+    <string name="fire_home_developer_steps">డెవలపర్ ఎంపికలు దాచబడి ఉంటే, నా Fire TV → గురించి తెరిచి, పరికరం పేరును ఎంచుకుని, OKను ఏడుసార్లు నొక్కండి.</string>
+    <string name="fire_home_enable_adb">ADB డీబగ్గింగ్‌ని ప్రారంభించండి</string>
+    <string name="fire_home_adb_steps">నా Fire TV → డెవలపర్ ఎంపికలలో, ADB డీబగ్గింగ్‌ని ఆన్ చేసి, ఆపై వెనుకకు నొక్కండి.</string>
+    <string name="fire_home_install">Home on Fireని డౌన్‌లోడ్ చేసి, ఇన్‌స్టాల్ చేయండి</string>
+    <string name="fire_home_download">డౌన్‌లోడ్ Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV సెట్టింగ్‌లలో, తెలియని యాప్‌లను ఇన్‌స్టాల్ చేయడానికి Couchyని అనుమతించి, ఆపై ఇక్కడికి తిరిగి వెళ్లండి.</string>
+    <string name="fire_home_downloading">డౌన్‌లోడ్ చేస్తోంది Home on Fire…</string>
+    <string name="fire_home_handoff">యాక్సెసిబిలిటీ సర్వీస్‌ని ఎనేబుల్ చేయండి, Couchy Launcherని టార్గెట్ యాప్‌గా ఎంచుకుని, రీప్లేస్ హోమ్‌ని ఆన్ చేయండి.</string>
+    <string name="fire_home_unverified">Couchy Home on Fire యొక్క ఈ కాపీని ధృవీకరించలేకపోయింది. కొనసాగించడానికి అధికారిక విడుదలను ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="fire_home_grant_failed">Fire TV అనుమతి Home on Fire అవసరాలను మంజూరు చేయలేదు.</string>
+    <string name="fire_home_adb_external">ఇది Fire TV స్థానిక ADB కనెక్షన్‌ని అంగీకరించలేదు. ఫోన్ గైడ్‌ని ఉపయోగించండి లేదా ADB ద్వారా కనెక్ట్ చేయబడిన కంప్యూటర్ నుండి ఆదేశాన్ని అమలు చేయండి.</string>
+    <string name="fire_home_installer_done">ఇన్‌స్టాల్ చేసిన తర్వాత, విజార్డ్‌కి తిరిగి రావడానికి ఇన్‌స్టాలర్‌లో పూర్తయింది ఎంచుకోండి.</string>
+    <string name="fire_home_phone_title">మీ ఫోన్‌తో అనుమతిని మంజూరు చేయండి</string>
+    <string name="fire_home_phone_instructions">అదే నెట్‌వర్క్‌లోని ఫోన్‌తో కోడ్‌ని స్కాన్ చేయండి. ఆదేశాన్ని అమలు చేయడానికి గైడ్‌ని అనుసరించండి, ఆపై ఇక్కడ పూర్తయింది ఎంచుకోండి.</string>
+    <string name="fire_home_phone_unavailable">ఫోన్ గైడ్‌కి స్థానిక Wi-Fi లేదా ఈథర్‌నెట్ కనెక్షన్ అవసరం. మీరు ADB ద్వారా కనెక్ట్ చేయబడిన కంప్యూటర్ నుండి ఈ ఆదేశాన్ని అమలు చేయవచ్చు, ఆపై పూర్తయింది ఎంచుకోండి.</string>
+    <string name="fire_home_phone_qr">Home on Fire ఫోన్ గైడ్ కోసం QR కోడ్</string>
+    <string name="fire_home_grant_pending">అనుమతి ఇంకా లేదు. దీనిపై Fire TV ఆదేశాన్ని అమలు చేయండి, ఆపై మళ్లీ పూర్తయింది ఎంచుకోండి.</string>
+    <string name="fire_home_try_on_tv">ఈ టీవీలో ప్రయత్నించండి</string>
+    <string name="fire_home_open">Home on Fire తెరవండి</string>
+    <string name="fire_home_guide_title">సెటప్ Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">సెటప్ Home on Fire</string>
+    <string name="fire_home_guide_intro">మీ ఫోన్ మరియు Fire TVని ఒకే నెట్‌వర్క్‌లో ఉంచండి. Couchy విజార్డ్‌ని తెరిచి ఉంచండి మరియు Home on Fire ఇన్‌స్టాల్ చేయబడిందని మరియు ADB డీబగ్గింగ్ ఆన్‌లో ఉందని నిర్ధారించుకోండి.</string>
+    <string name="fire_home_guide_install">మీ ఫోన్‌లో atvToolsని ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="fire_home_guide_connect">atvToolsని తెరిచి, మీ Fire TVని ఎంచుకోండి. అది కనిపించకపోతే, ఈ చిరునామాను ఉపయోగించి దాన్ని జోడించండి:</string>
+    <string name="fire_home_guide_address">Fire TV సెట్టింగ్‌లు మరియు పోర్ట్ 5555లో చూపబడిన IP చిరునామాను ఉపయోగించండి.</string>
+    <string name="fire_home_guide_authorize">టీవీలో, డీబగ్గింగ్‌ని ప్రామాణీకరించమని Fire TV అడిగితే అనుమతించు ఎంచుకోండి. iPhoneలో, ప్రాంప్ట్ చేయబడితే స్థానిక నెట్‌వర్క్‌ను యాక్సెస్ చేయడానికి atvToolsని అనుమతించండి.</string>
+    <string name="fire_home_guide_run">atvToolsలో, షెల్ తెరిచి, ఈ ఆదేశాన్ని అతికించి, దాన్ని అమలు చేయండి.</string>
+    <string name="fire_home_guide_copy">ఆదేశాన్ని కాపీ చేయండి</string>
+    <string name="fire_home_guide_copied">కాపీ చేయబడింది.</string>
+    <string name="fire_home_guide_manual_copy">ఎంచుకున్న ఆదేశాన్ని తాకి, పట్టుకోండి, ఆపై కాపీని నొక్కండి.</string>
+    <string name="fire_home_guide_finish">టీవీలో, పూర్తయింది ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, తెరువు Home on Fireని ఎంచుకుని, దాని ప్రాప్యత సేవను ప్రారంభించి, Couchy Launcherని లక్ష్య యాప్‌గా ఎంచుకోండి.</string>
 </resources>
