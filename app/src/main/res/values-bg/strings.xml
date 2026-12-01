@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Езици на клавиатурата</string>
     <string name="shortcut_screensaver">Изберете скрийнсейвър</string>
     <string name="shortcut_power_timeout">Автоматично изключване</string>
+    <string name="shortcut_restart">Рестартиране</string>
     <string name="power_timeout_never">Никога</string>
     <string name="wizard_language_title">Кой език трябва да използва Couchy?</string>
     <string name="wizard_developer_options">Активирайте опциите за разработчици</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Джаджи</string>
     <string name="camera_preview_workflow">Автоматизация за преглед на камерата</string>
+    <string name="camera_preview_trigger_device">Избор на задействащо устройство</string>
+    <string name="camera_preview_no_trigger_events">Това устройство няма поддържани задействащи събития.</string>
+    <string name="camera_trigger_motion_detected">Засечено е движение</string>
+    <string name="camera_trigger_doorbell_ring">Звънене на входния звънец</string>
     <string name="camera_preview_trigger">Избор на задействащо събитие</string>
     <string name="camera_preview_choose_camera">Избор на камера</string>
+    <string name="camera_preview_clear_workflow">Изчисти работния процес</string>
     <string name="camera_preview_size">Размер на прегледа</string>
     <string name="widget_home_camera">Камера за умен дом</string>
     <string name="widget_home_devices_scenes">Устройства и сцени за умен дом</string>

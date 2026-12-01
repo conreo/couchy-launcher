@@ -187,11 +187,13 @@ class HomeAssistantHttpTest {
                     respond(listener, "POST /ha/auth/token", json = """{"access_token":"access"}""")
                     respond(listener, "GET /ha/api/states", bearer = "access",
                         json = """[{"entity_id":"camera.porch","state":"idle"}]""")
+                    respond(listener, "POST /ha/api/template", bearer = "access", contains = "device_entities(device)",
+                        json = """{"camera.porch":["camera.porch","event.doorbell"]}""")
                     respond(listener, "GET /ha/api/states/event.doorbell", bearer = "access",
                         json = """{"entity_id":"event.doorbell","state":"2026-11-30T21:00:00Z","attributes":{"event_type":"ring"}}""")
                     respond(listener, "GET /ha/api/camera_proxy/camera.porch", bearer = "access",
                         json = "", body = image, contentType = "image/png")
-                    val stream = "--frame\r\nContent-Length: ${image.size}\r\n\r\n".encodeToByteArray() +
+                    val stream = "--frame\r\nContent-Type: image/png\r\n\r\n".encodeToByteArray() +
                         image + "\r\n--frame--\r\n".encodeToByteArray()
                     respond(listener, "GET /ha/api/camera_proxy_stream/camera.porch", bearer = "access",
                         json = "", body = stream, contentType = "multipart/x-mixed-replace; boundary=frame")
@@ -200,6 +202,7 @@ class HomeAssistantHttpTest {
                 assertTrue(camera.isCamera)
                 assertTrue(runCatching { home.operate(camera) }.exceptionOrNull() is IllegalArgumentException)
                 assertTrue(runCatching { home.cameraImage("light.porch", 480) }.exceptionOrNull() is IllegalArgumentException)
+                assertEquals(setOf("camera.porch", "event.doorbell"), home.cameraTriggerSources(setOf(camera.id))[camera.id])
                 val event = home.cameraTriggerState("event.doorbell")
                 assertEquals("ring", event.cameraTriggerType("2026-11-30T20:59:00Z"))
                 val frame = home.cameraImage(camera.id, 480)

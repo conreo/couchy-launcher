@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Tastatursprog</string>
     <string name="shortcut_screensaver">Vælg pauseskærm</string>
     <string name="shortcut_power_timeout">Sluk automatisk</string>
+    <string name="shortcut_restart">Genstart</string>
     <string name="power_timeout_never">Aldrig</string>
     <string name="wizard_language_title">Hvilket sprog skal Couchy bruge?</string>
     <string name="wizard_developer_options">Aktiver udviklerindstillinger</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Automatisering af kameravisning</string>
+    <string name="camera_preview_trigger_device">Vælg udløserenhed</string>
+    <string name="camera_preview_no_trigger_events">Denne enhed har ingen understøttede udløserhændelser.</string>
+    <string name="camera_trigger_motion_detected">Bevægelse registreret</string>
+    <string name="camera_trigger_doorbell_ring">Dørklokken ringer</string>
     <string name="camera_preview_trigger">Vælg udløsende hændelse</string>
     <string name="camera_preview_choose_camera">Vælg et kamera</string>
+    <string name="camera_preview_clear_workflow">Ryd arbejdsgang</string>
     <string name="camera_preview_size">Visningsstørrelse</string>
     <string name="widget_home_camera">Kamera til smart hjem</string>
     <string name="widget_home_devices_scenes">Enheder og scener til smart hjem</string>

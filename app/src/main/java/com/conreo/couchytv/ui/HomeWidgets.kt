@@ -165,14 +165,17 @@ internal fun WidgetsSettings(
     includeHomeRoomName: Boolean,
     smartHomeCapacity: Int,
     onOpenSmartHomeSettings: () -> Unit,
+    initialSlot: Int? = null,
     onPickPhotoFolder: (Int) -> Unit,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var librarySlot by remember { mutableStateOf<Int?>(null) }
+    var librarySlot by remember { mutableStateOf(initialSlot) }
     var configurationKind by remember { mutableStateOf<WidgetKind?>(null) }
-    var returnSlot by remember { mutableStateOf<Int?>(null) }
-    var libraryFocus by remember { mutableStateOf(WidgetKind.WeatherNow) }
+    var returnSlot by remember { mutableStateOf(initialSlot) }
+    var libraryFocus by remember {
+        mutableStateOf(initialSlot?.let(config.slots::get)?.kind?.takeUnless { it == WidgetKind.HomeScene } ?: WidgetKind.WeatherNow)
+    }
     fun update(transform: (HomeWidgetConfig) -> HomeWidgetConfig) {
         scope.launch { store.update { it.copy(widgets = transform(it.widgets)) } }
     }
@@ -213,7 +216,7 @@ internal fun WidgetsSettings(
         return
     }
     if (slot != null && configurationKind == WidgetKind.HomeCamera) {
-        HomeCameraWidgetPicker(homeAssistant, onOpenSmartHomeSettings) { camera ->
+        HomeCameraWidgetPicker(homeAssistant, homeFavorites, onOpenSmartHomeSettings) { camera ->
             setSlot(slot, WidgetSpec(WidgetKind.HomeCamera, camera = camera))
             configurationKind = null
             librarySlot = null
@@ -401,6 +404,7 @@ internal fun WidgetsSettings(
 @Composable
 private fun HomeCameraWidgetPicker(
     homeAssistant: HomeAssistant?,
+    favorites: Set<String>,
     onOpenSmartHomeSettings: () -> Unit,
     onSelect: (WidgetCamera) -> Unit,
 ) {
@@ -422,7 +426,7 @@ private fun HomeCameraWidgetPicker(
         verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
     ) {
         SettingsTitle(stringResource(R.string.widget_home_camera))
-        val entities = result?.getOrNull()
+        val entities = result?.getOrNull()?.filter { it.id in favorites }
         val error = result?.exceptionOrNull()
         when {
             homeAssistant == null || error is HomeAssistantAuthException -> {
@@ -436,7 +440,7 @@ private fun HomeCameraWidgetPicker(
                     leadingContent = { Icon(AppIcons.Home, null) },
                 )
             }
-            error != null || entities?.isEmpty() == true -> {
+            error != null -> {
                 SettingsItem(
                     modifier = Modifier.focusRequester(initialFocus()),
                     onClick = { attempt++ },
@@ -447,6 +451,13 @@ private fun HomeCameraWidgetPicker(
                 )
             }
             entities == null -> Text(stringResource(R.string.smart_home_loading))
+            entities.isEmpty() -> SettingsItem(
+                modifier = Modifier.focusRequester(initialFocus()),
+                onClick = onOpenSmartHomeSettings,
+                headlineContent = { Text(stringResource(R.string.smart_home_favorites)) },
+                supportingContent = { Text(stringResource(R.string.smart_home_empty)) },
+                leadingContent = { Icon(AppIcons.Home, null) },
+            )
             else -> {
                 val focus = initialFocus()
                 LazyColumn(verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
@@ -577,6 +588,7 @@ internal fun HomeWidgets(
     liquidGlass: Boolean,
     smbSetup: SmbSetup?,
     reorder: WidgetReorderDisplay? = null,
+    onLongSelect: ((Int) -> Unit)? = null,
     onSelect: (Int, WidgetSpec) -> Unit,
 ) {
     val height = WIDGET_HEIGHTS_DP[config.heightIndex].dp
@@ -627,6 +639,7 @@ internal fun HomeWidgets(
                                 else -> R.string.smart_home_unavailable
                             },
                             onClick = { onSelect(slot, spec) },
+                            onLongClick = onLongSelect?.let { { it(slot) } },
                         )
                     }
                 }
@@ -654,6 +667,7 @@ private fun WidgetTile(
     homeDevices: List<HomeEntity>,
     homeDeviceStatus: Int,
     onClick: () -> Unit,
+    onLongClick: (() -> Unit)?,
 ) {
     val art = when (spec.kind) {
         WidgetKind.Photos -> widgetPhoto(spec.target, smbSetup, thumbnails)
@@ -661,8 +675,11 @@ private fun WidgetTile(
         else -> null
     }
     val shape = SmoothCornerShape(LocalCornerRadius.current + 4.dp)
+    val press = remember { TvTilePress() }
     Surface(
-        onClick = onClick, modifier = if (moving) modifier.semantics { selected = true } else modifier,
+        onClick = { press.click(onClick) },
+        onLongClick = onLongClick?.let { { press.longClick(it) } },
+        modifier = (if (moving) modifier.semantics { selected = true } else modifier).then(press.keyHandler(onLongClick)),
         shape = ClickableSurfaceDefaults.shape(shape),
         colors = ClickableSurfaceDefaults.colors(
             containerColor = Color.Transparent, focusedContainerColor = Color.White.copy(alpha = 0.14f),
@@ -707,14 +724,9 @@ private fun WidgetTile(
                 WidgetKind.SmartHome, WidgetKind.HomeScene -> SmartHomeWidget(homeDevices, homeDeviceStatus, type, smartHomeGrid)
                 WidgetKind.HomeCamera -> {
                     val camera = spec.camera
-                    val frame = homeCameraFrame(cameraClient, camera?.entityId, preview = true)
-                    if (frame.image != null) {
-                        Image(frame.image, camera?.name, Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
-                    } else {
-                        CenteredWidgetLabel(
-                            AppIcons.Camera, camera?.name ?: stringResource(spec.kind.label), type,
-                            detail = stringResource(frame.status ?: R.string.smart_home_loading),
-                        )
+                    val name = camera?.name ?: stringResource(spec.kind.label)
+                    HomeCameraFeed(cameraClient, camera?.entityId, name, maxSide = 480, modifier = Modifier.fillMaxSize()) { status ->
+                        CenteredWidgetLabel(AppIcons.Camera, name, type, detail = stringResource(status))
                     }
                 }
                 WidgetKind.Photos -> if (art == null) {

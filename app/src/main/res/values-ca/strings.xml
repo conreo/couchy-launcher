@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Idiomes del teclat</string>
     <string name="shortcut_screensaver">Trieu l\'estalvi de pantalla</string>
     <string name="shortcut_power_timeout">Apagueu automàticament</string>
+    <string name="shortcut_restart">Reinicia</string>
     <string name="power_timeout_never">Mai</string>
     <string name="wizard_language_title">Quin idioma hauria d\'utilitzar Couchy?</string>
     <string name="wizard_developer_options">Activa les opcions de desenvolupador</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Ginys</string>
     <string name="camera_preview_workflow">Flux de previsualització de la càmera</string>
+    <string name="camera_preview_trigger_device">Tria el dispositiu activador</string>
+    <string name="camera_preview_no_trigger_events">Aquest dispositiu no ofereix cap esdeveniment activador compatible.</string>
+    <string name="camera_trigger_motion_detected">Moviment detectat</string>
+    <string name="camera_trigger_doorbell_ring">Sona el timbre</string>
     <string name="camera_preview_trigger">Tria el desencadenant</string>
     <string name="camera_preview_choose_camera">Tria una càmera</string>
+    <string name="camera_preview_clear_workflow">Esborra el flux de treball</string>
     <string name="camera_preview_size">Mida de la previsualització</string>
     <string name="widget_home_camera">Càmera de la llar intel·ligent</string>
     <string name="widget_home_devices_scenes">Dispositius i escenes de la llar intel·ligent</string>

@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Sleutelbord tale</string>
     <string name="shortcut_screensaver">Kies skermbewaarder</string>
     <string name="shortcut_power_timeout">Skakel outomaties af</string>
+    <string name="shortcut_restart">Herbegin</string>
     <string name="power_timeout_never">Nooit nie</string>
     <string name="wizard_language_title">Watter taal moet Couchy gebruik?</string>
     <string name="wizard_developer_options">Aktiveer ontwikkelaaropsies</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Kameravoorskou-workvloei</string>
+    <string name="camera_preview_trigger_device">Kies snellertoestel</string>
+    <string name="camera_preview_no_trigger_events">Geen ondersteunde snellergebeurtenisse vir hierdie toestel nie.</string>
+    <string name="camera_trigger_motion_detected">Beweging bespeur</string>
+    <string name="camera_trigger_doorbell_ring">Deurklokkie lui</string>
     <string name="camera_preview_trigger">Kies snellergebeurtenis</string>
     <string name="camera_preview_choose_camera">Kies ’n kamera</string>
+    <string name="camera_preview_clear_workflow">Vee werkvloei uit</string>
     <string name="camera_preview_size">Voorskougrootte</string>
     <string name="widget_home_camera">Slimhuiskamera</string>
     <string name="widget_home_devices_scenes">Slimhuistoestelle en -tonele</string>

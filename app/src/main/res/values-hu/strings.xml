@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Billentyűzet nyelvek</string>
     <string name="shortcut_screensaver">Válasszon képernyővédőt</string>
     <string name="shortcut_power_timeout">Automatikus kikapcsolás</string>
+    <string name="shortcut_restart">Újraindítás</string>
     <string name="power_timeout_never">Soha</string>
     <string name="wizard_language_title">Melyik nyelvet használja a Couchy?</string>
     <string name="wizard_developer_options">Engedélyezze a fejlesztői beállításokat</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgetek</string>
     <string name="camera_preview_workflow">Kamera-előnézet automatizálása</string>
+    <string name="camera_preview_trigger_device">Eseményt indító eszköz kiválasztása</string>
+    <string name="camera_preview_no_trigger_events">Ehhez az eszközhöz nincs támogatott indítóesemény.</string>
+    <string name="camera_trigger_motion_detected">Mozgás észlelve</string>
+    <string name="camera_trigger_doorbell_ring">Csengetés</string>
     <string name="camera_preview_trigger">Kiváltó esemény kiválasztása</string>
     <string name="camera_preview_choose_camera">Kamera kiválasztása</string>
+    <string name="camera_preview_clear_workflow">Munkafolyamat törlése</string>
     <string name="camera_preview_size">Előnézet mérete</string>
     <string name="widget_home_camera">Okosotthon-kamera</string>
     <string name="widget_home_devices_scenes">Okosotthon-eszközök és -jelenetek</string>

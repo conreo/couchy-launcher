@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Мови клавіатури</string>
     <string name="shortcut_screensaver">Виберіть заставку</string>
     <string name="shortcut_power_timeout">Автоматично вимикається</string>
+    <string name="shortcut_restart">Перезапустити</string>
     <string name="power_timeout_never">Ніколи</string>
     <string name="wizard_language_title">Яку мову має використовувати Couchy?</string>
     <string name="wizard_developer_options">Увімкнути параметри розробника</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Віджети</string>
     <string name="camera_preview_workflow">Автоматизація попереднього перегляду камери</string>
+    <string name="camera_preview_trigger_device">Вибрати пристрій-тригер</string>
+    <string name="camera_preview_no_trigger_events">Для цього пристрою немає підтримуваних подій-тригерів.</string>
+    <string name="camera_trigger_motion_detected">Виявлено рух</string>
+    <string name="camera_trigger_doorbell_ring">Дзвінок у двері</string>
     <string name="camera_preview_trigger">Вибрати подію для запуску</string>
     <string name="camera_preview_choose_camera">Вибрати камеру</string>
+    <string name="camera_preview_clear_workflow">Очистити робочий процес</string>
     <string name="camera_preview_size">Розмір попереднього перегляду</string>
     <string name="widget_home_camera">Камера розумного дому</string>
     <string name="widget_home_devices_scenes">Пристрої та сцени розумного дому</string>

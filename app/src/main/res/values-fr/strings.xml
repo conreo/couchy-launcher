@@ -489,6 +489,7 @@
     <string name="shortcut_keyboard_languages">Langues du clavier</string>
     <string name="shortcut_screensaver">Choisir un économiseur d’écran</string>
     <string name="shortcut_power_timeout">Éteindre automatiquement</string>
+    <string name="shortcut_restart">Redémarrer</string>
     <string name="power_timeout_never">Jamais</string>
     <string name="wizard_language_title">Dans quelle langue souhaitez-vous utiliser Couchy ?</string>
     <string name="wizard_developer_options">Activer les options pour les développeurs</string>
@@ -566,8 +567,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Flux de prévisualisation de la caméra</string>
+    <string name="camera_preview_trigger_device">Choisir l’appareil déclencheur</string>
+    <string name="camera_preview_no_trigger_events">Aucun événement déclencheur compatible pour cet appareil.</string>
+    <string name="camera_trigger_motion_detected">Mouvement détecté</string>
+    <string name="camera_trigger_doorbell_ring">La sonnette retentit</string>
     <string name="camera_preview_trigger">Sélectionner le déclencheur</string>
     <string name="camera_preview_choose_camera">Sélectionner une caméra</string>
+    <string name="camera_preview_clear_workflow">Effacer le flux de travail</string>
     <string name="camera_preview_size">Taille de l’aperçu</string>
     <string name="widget_home_camera">Caméra de la maison connectée</string>
     <string name="widget_home_devices_scenes">Appareils et scènes de la maison connectée</string>

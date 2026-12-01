@@ -353,6 +353,18 @@ internal class HomeAssistant(val server: HttpUrl, private val credentials: HomeA
             .post(body.toString().toRequestBody("application/json".toMediaType())))
     }
 
+    suspend fun cameraTriggerSources(favorites: Set<String>): Map<String, Set<String>> {
+        if (favorites.isEmpty()) return emptyMap()
+        require(favorites.size <= MAX_HOME_FAVORITES && favorites.all(::supportedHomeEntity))
+        val body = buildJsonObject {
+            put("template", JsonPrimitive(cameraTriggerSourcesTemplate))
+            put("variables", buildJsonObject { put("ids", JsonArray(favorites.map(::JsonPrimitive))) })
+        }
+        val request = Request.Builder().url(endpoint(server, "api", "template"))
+            .post(body.toString().toRequestBody("application/json".toMediaType()))
+        return json.decodeFromString<Map<String, Set<String>>>(authorized(request))
+    }
+
     suspend fun cameraTriggerState(entityId: String): HomeEntity {
         require(isCameraTriggerEntity(entityId))
         return json.decodeFromString(authorized(Request.Builder().url(endpoint(server, "api", "states", entityId))))
@@ -425,6 +437,7 @@ internal class HomeAssistant(val server: HttpUrl, private val credentials: HomeA
             .retryOnConnectionFailure(false).callTimeout(10, TimeUnit.SECONDS).build()
         private val streamClient = client.newBuilder().callTimeout(0, TimeUnit.SECONDS).build()
         // Pass IDs as data to a fixed, read-only template. Home Assistant resolves entity/device area inheritance.
+        private const val cameraTriggerSourcesTemplate = """{ {% for id in ids %}{% set device = device_id(id) %}{{ id | to_json }}: {{ (device_entities(device) if device else []) | to_json }}{% if not loop.last %}, {% endif %}{% endfor %} }"""
         private const val areaNamesTemplate = """{ {% for id in ids %}{{ id | to_json }}: {{ area_name(id) | to_json }}{% if not loop.last %}, {% endif %}{% endfor %} }"""
         private const val maxBody = 2L * 1024 * 1024
 

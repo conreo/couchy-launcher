@@ -460,6 +460,7 @@
     <string name="shortcut_keyboard_languages">שפות המקלדת</string>
     <string name="shortcut_screensaver">בחירת שומר מסך</string>
     <string name="shortcut_power_timeout">כיבוי אוטומטי</string>
+    <string name="shortcut_restart">הפעלה מחדש</string>
     <string name="power_timeout_never">אף פעם</string>
     <string name="wizard_language_title">באיזו שפה תרצו להשתמש ב־Couchy?</string>
     <string name="wizard_developer_options">הפעלת אפשרויות למפתחים</string>
@@ -537,8 +538,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">וידג׳טים</string>
     <string name="camera_preview_workflow">תהליך תצוגה מקדימה של מצלמה</string>
+    <string name="camera_preview_trigger_device">בחירת מכשיר מפעיל</string>
+    <string name="camera_preview_no_trigger_events">אין אירועי הפעלה נתמכים עבור המכשיר הזה.</string>
+    <string name="camera_trigger_motion_detected">זוהתה תנועה</string>
+    <string name="camera_trigger_doorbell_ring">צלצול בפעמון הדלת</string>
     <string name="camera_preview_trigger">בחירת אירוע מפעיל</string>
     <string name="camera_preview_choose_camera">בחירת מצלמה</string>
+    <string name="camera_preview_clear_workflow">איפוס תהליך העבודה</string>
     <string name="camera_preview_size">גודל התצוגה המקדימה</string>
     <string name="widget_home_camera">מצלמת הבית החכם</string>
     <string name="widget_home_devices_scenes">מכשירים וסצנות של הבית החכם</string>

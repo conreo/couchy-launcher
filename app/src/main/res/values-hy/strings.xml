@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Ստեղնաշարի լեզուներ</string>
     <string name="shortcut_screensaver">Ընտրեք էկրանապահիչ</string>
     <string name="shortcut_power_timeout">Ավտոմատ անջատել</string>
+    <string name="shortcut_restart">Վերագործարկել</string>
     <string name="power_timeout_never">Երբեք</string>
     <string name="wizard_language_title">Ո՞ր լեզուն պետք է օգտագործի Couchy-ը:</string>
     <string name="wizard_developer_options">Միացնել մշակողի ընտրանքները</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Վիդջեթներ</string>
     <string name="camera_preview_workflow">Տեսախցիկի նախադիտման ընթացք</string>
+    <string name="camera_preview_trigger_device">Ընտրել գործարկող սարքը</string>
+    <string name="camera_preview_no_trigger_events">Այս սարքի համար չկան աջակցվող գործարկման իրադարձություններ։</string>
+    <string name="camera_trigger_motion_detected">Շարժում է հայտնաբերվել</string>
+    <string name="camera_trigger_doorbell_ring">Դռան զանգը հնչեց</string>
     <string name="camera_preview_trigger">Ընտրել գործարկող իրադարձությունը</string>
     <string name="camera_preview_choose_camera">Ընտրել տեսախցիկ</string>
+    <string name="camera_preview_clear_workflow">Մաքրել աշխատանքային հոսքը</string>
     <string name="camera_preview_size">Նախադիտման չափը</string>
     <string name="widget_home_camera">Խելացի տան տեսախցիկ</string>
     <string name="widget_home_devices_scenes">Խելացի տան սարքեր և տեսարաններ</string>

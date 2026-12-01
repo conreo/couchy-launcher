@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Awọn ede keyboard</string>
     <string name="shortcut_screensaver">Yan ipamọ iboju</string>
     <string name="shortcut_power_timeout">Pa a laifọwọyi</string>
+    <string name="shortcut_restart">Tún bẹ̀rẹ̀</string>
     <string name="power_timeout_never">Kò</string>
     <string name="wizard_language_title">Ede wo ni o yẹ ki Couchy lo?</string>
     <string name="wizard_developer_options">Mu awọn aṣayan Olùgbéejáde ṣiṣẹ</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Awọn ẹrọ ailorukọ</string>
     <string name="camera_preview_workflow">Ìlànà àwòtẹ́lẹ̀ kámẹ́rà</string>
+    <string name="camera_preview_trigger_device">Yan ẹ̀rọ amúnisẹ́</string>
+    <string name="camera_preview_no_trigger_events">Ẹ̀rọ yìí kò ní ìṣẹ̀lẹ̀ amúnisẹ́ tí a ṣètìlẹ́yìn fún.</string>
+    <string name="camera_trigger_motion_detected">A rí ìṣípòpadà</string>
+    <string name="camera_trigger_doorbell_ring">Agogo ẹnu-ọ̀nà dún</string>
     <string name="camera_preview_trigger">Yan ìṣẹ̀lẹ̀ ìmúṣiṣẹ́</string>
     <string name="camera_preview_choose_camera">Yan kámẹ́rà</string>
+    <string name="camera_preview_clear_workflow">Pa ìlànà iṣẹ́ rẹ́</string>
     <string name="camera_preview_size">Ìwọ̀n àwòtẹ́lẹ̀</string>
     <string name="widget_home_camera">Kámẹ́rà ilé ọlọ́gbọ́n</string>
     <string name="widget_home_devices_scenes">Àwọn ẹ̀rọ àti ìṣẹ̀lẹ̀ ilé ọlọ́gbọ́n</string>

@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Пернетақта тілдері</string>
     <string name="shortcut_screensaver">Экран сақтағышты таңдаңыз</string>
     <string name="shortcut_power_timeout">Автоматты түрде өшіру</string>
+    <string name="shortcut_restart">Қайта іске қосу</string>
     <string name="power_timeout_never">Ешқашан</string>
     <string name="wizard_language_title">Couchy қай тілді қолдануы керек?</string>
     <string name="wizard_developer_options">Әзірлеуші опцияларын қосыңыз</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Виджеттер</string>
     <string name="camera_preview_workflow">Камераны алдын ала қарау сценарийі</string>
+    <string name="camera_preview_trigger_device">Іске қосатын құрылғыны таңдау</string>
+    <string name="camera_preview_no_trigger_events">Бұл құрылғыда қолдау көрсетілетін іске қосу оқиғалары жоқ.</string>
+    <string name="camera_trigger_motion_detected">Қозғалыс анықталды</string>
+    <string name="camera_trigger_doorbell_ring">Есік қоңырауы соғылды</string>
     <string name="camera_preview_trigger">Іске қосатын оқиғаны таңдау</string>
     <string name="camera_preview_choose_camera">Камера таңдау</string>
+    <string name="camera_preview_clear_workflow">Жұмыс процесін тазалау</string>
     <string name="camera_preview_size">Алдын ала қарау өлшемі</string>
     <string name="widget_home_camera">Ақылды үй камерасы</string>
     <string name="widget_home_devices_scenes">Ақылды үй құрылғылары мен көріністері</string>

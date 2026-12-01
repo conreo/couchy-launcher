@@ -150,16 +150,62 @@ class CompatibilityTest {
             server = "http://homeassistant.local:8123", favorites = favorites, cameraWorkflow = workflow,
         ))
         assertEquals(workflow, ConfigBackup.decode(ConfigBackup.encode(config)).homeAssistant.cameraWorkflow)
+        val doorbellDevice = "camera.front_door"
+        val selected = workflow.selectTriggerDevice(doorbellDevice)
+        assertEquals(doorbellDevice, selected.selectedTriggerDevice)
+        assertEquals("", selected.triggerType)
+        val linked = selected.copy(triggerEntity = event.id, triggerType = "ring")
+        val linkedFavorites = setOf(doorbellDevice, "camera.porch")
+        assertTrue(linked.isReady(linkedFavorites))
+        assertFalse(linked.isReady(setOf(event.id, "camera.porch")))
+        val configured = config.copy(homeAssistant = config.homeAssistant.copy(
+            favorites = linkedFavorites, cameraWorkflow = linked,
+        ))
+        assertEquals(linked, ConfigBackup.decode(ConfigBackup.encode(configured)).homeAssistant.cameraWorkflow)
         assertEquals(30, HomeAssistantConfig().cameraWorkflow.sizePercent)
+    }
+
+    @Test fun cameraWorkflowCanTriggerOnLightPowerChanges() {
+        val on = HomeEntity("light.bedroom", "on")
+        val off = on.copy(state = "off")
+        assertEquals(listOf("on", "off"), on.cameraTriggerTypes())
+        assertEquals("on", on.cameraTriggerType(off.state))
+        assertEquals("off", off.cameraTriggerType(on.state))
+        assertNull(on.cameraTriggerType(on.state))
+        assertNull(off.cameraTriggerType("unknown"))
+        assertNull(on.copy(state = "unavailable").cameraTriggerType(off.state))
+        val camera = "camera.porch"
+        val workflow = HomeCameraWorkflow(triggerEntity = on.id, triggerType = "on", cameraEntity = camera, triggerDevice = on.id)
+        val favorites = setOf(on.id, camera)
+        assertTrue(workflow.isReady(favorites))
+        assertTrue(workflow.copy(triggerType = "off").isReady(favorites))
+        val config = LauncherConfig(homeAssistant = HomeAssistantConfig(
+            server = "http://homeassistant.local:8123", favorites = favorites, cameraWorkflow = workflow,
+        ))
+        assertEquals(workflow, ConfigBackup.decode(ConfigBackup.encode(config)).homeAssistant.cameraWorkflow)
+    }
+
+    @Test fun cameraWorkflowAcceptsSwitchAndMotionSensorTransitions() {
+        for (id in listOf("switch.socket", "binary_sensor.motion")) {
+            val active = HomeEntity(id, "on")
+            assertTrue(isCameraTriggerEntity(id))
+            assertEquals(listOf("on", "off"), active.cameraTriggerTypes())
+            assertEquals("on", active.cameraTriggerType("off"))
+            assertEquals("off", active.copy(state = "off").cameraTriggerType("on"))
+            assertNull(active.cameraTriggerType("on"))
+            assertNull(active.cameraTriggerType("unavailable"))
+        }
     }
 
     @Test fun homeAssistantCameraProxyParsesMultipartFrames() {
         val stream = Buffer().writeUtf8(
             "--frameboundary\r\nContent-Type: image/jpeg\r\nContent-Length: 3\r\n\r\nabc\r\n" +
-                "--frameboundary\r\nContent-Length: 2\r\n\r\nde\r\n--frameboundary--\r\n",
+                "--frameboundary\r\nContent-Type: image/jpeg\r\n\r\nde\r\n--frameboundary-suffix\r\nfg\r\n" +
+                "--frameboundary\r\nContent-Length: 2\r\n\r\nhi\r\n--frameboundary--\r\n",
         )
         assertArrayEquals("abc".encodeToByteArray(), readHomeCameraPart(stream))
-        assertArrayEquals("de".encodeToByteArray(), readHomeCameraPart(stream))
+        assertArrayEquals("de\r\n--frameboundary-suffix\r\nfg".encodeToByteArray(), readHomeCameraPart(stream))
+        assertArrayEquals("hi".encodeToByteArray(), readHomeCameraPart(stream))
         assertNull(readHomeCameraPart(stream))
         val oversized = Buffer().writeUtf8("--frame\r\nContent-Length: 9000000\r\n\r\n")
         assertThrows(java.io.IOException::class.java) { readHomeCameraPart(oversized) }

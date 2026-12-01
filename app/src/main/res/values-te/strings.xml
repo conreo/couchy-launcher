@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">కీబోర్డ్ భాషలు</string>
     <string name="shortcut_screensaver">స్క్రీన్ సేవర్‌ని ఎంచుకోండి</string>
     <string name="shortcut_power_timeout">స్వయంచాలకంగా ఆఫ్ చేయండి</string>
+    <string name="shortcut_restart">పునఃప్రారంభించండి</string>
     <string name="power_timeout_never">ఎప్పుడూ</string>
     <string name="wizard_language_title">Couchy ఏ భాషను ఉపయోగించాలి?</string>
     <string name="wizard_developer_options">డెవలపర్ ఎంపికలను ప్రారంభించండి</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">విడ్జెట్‌లు</string>
     <string name="camera_preview_workflow">కెమెరా ప్రివ్యూ కార్యప్రవాహం</string>
+    <string name="camera_preview_trigger_device">ట్రిగర్ పరికరాన్ని ఎంచుకోండి</string>
+    <string name="camera_preview_no_trigger_events">ఈ పరికరానికి మద్దతున్న ట్రిగర్ ఈవెంట్‌లు లేవు.</string>
+    <string name="camera_trigger_motion_detected">కదలిక గుర్తించబడింది</string>
+    <string name="camera_trigger_doorbell_ring">తలుపు గంట మోగింది</string>
     <string name="camera_preview_trigger">ట్రిగ్గర్ ఈవెంట్‌ను ఎంచుకోండి</string>
     <string name="camera_preview_choose_camera">కెమెరాను ఎంచుకోండి</string>
+    <string name="camera_preview_clear_workflow">కార్యప్రవాహాన్ని తొలగించండి</string>
     <string name="camera_preview_size">ప్రివ్యూ పరిమాణం</string>
     <string name="widget_home_camera">స్మార్ట్ హోమ్ కెమెరా</string>
     <string name="widget_home_devices_scenes">స్మార్ట్ హోమ్ పరికరాలు మరియు దృశ్యాలు</string>

@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">ភាសាក្តារចុច</string>
     <string name="shortcut_screensaver">ជ្រើសរើសធាតុរក្សាអេក្រង់</string>
     <string name="shortcut_power_timeout">បិទដោយស្វ័យប្រវត្តិ</string>
+    <string name="shortcut_restart">ចាប់ផ្ដើមឡើងវិញ</string>
     <string name="power_timeout_never">មិនដែល</string>
     <string name="wizard_language_title">តើ Couchy គួរប្រើភាសាមួយណា?</string>
     <string name="wizard_developer_options">បើកជម្រើសអ្នកអភិវឌ្ឍន៍</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ធាតុក្រាហ្វិក</string>
     <string name="camera_preview_workflow">លំហូរការមើលកាមេរ៉ាជាមុន</string>
+    <string name="camera_preview_trigger_device">ជ្រើសរើសឧបករណ៍បញ្ជាចាប់ផ្ដើម</string>
+    <string name="camera_preview_no_trigger_events">ឧបករណ៍នេះមិនមានព្រឹត្តិការណ៍បញ្ជាចាប់ផ្ដើមដែលគាំទ្រទេ។</string>
+    <string name="camera_trigger_motion_detected">បានរកឃើញចលនា</string>
+    <string name="camera_trigger_doorbell_ring">កណ្ដឹងទ្វាររោទ៍</string>
     <string name="camera_preview_trigger">ជ្រើសព្រឹត្តិការណ៍បើកដំណើរការ</string>
     <string name="camera_preview_choose_camera">ជ្រើសកាមេរ៉ា</string>
+    <string name="camera_preview_clear_workflow">សម្អាតលំហូរការងារ</string>
     <string name="camera_preview_size">ទំហំមើលជាមុន</string>
     <string name="widget_home_camera">កាមេរ៉ាផ្ទះឆ្លាតវៃ</string>
     <string name="widget_home_devices_scenes">ឧបករណ៍ និងឈុតផ្ទះឆ្លាតវៃ</string>

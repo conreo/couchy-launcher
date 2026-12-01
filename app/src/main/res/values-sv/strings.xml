@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Tangentbordsspråk</string>
     <string name="shortcut_screensaver">Välj skärmsläckare</string>
     <string name="shortcut_power_timeout">Stäng av automatiskt</string>
+    <string name="shortcut_restart">Starta om</string>
     <string name="power_timeout_never">Aldrig</string>
     <string name="wizard_language_title">Vilket språk ska Couchy använda?</string>
     <string name="wizard_developer_options">Aktivera utvecklaralternativ</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Automatisering för kameraförhandsvisning</string>
+    <string name="camera_preview_trigger_device">Välj utlösande enhet</string>
+    <string name="camera_preview_no_trigger_events">Det finns inga utlösarhändelser som stöds för den här enheten.</string>
+    <string name="camera_trigger_motion_detected">Rörelse upptäckt</string>
+    <string name="camera_trigger_doorbell_ring">Dörrklockan ringer</string>
     <string name="camera_preview_trigger">Välj utlösande händelse</string>
     <string name="camera_preview_choose_camera">Välj en kamera</string>
+    <string name="camera_preview_clear_workflow">Rensa arbetsflöde</string>
     <string name="camera_preview_size">Förhandsvisningens storlek</string>
     <string name="widget_home_camera">Kamera för smarta hem</string>
     <string name="widget_home_devices_scenes">Enheter och scener för smarta hem</string>

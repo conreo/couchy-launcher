@@ -60,11 +60,16 @@ import com.conreo.couchytv.data.moveWidget
 // Feed the flat Dock list through the same move logic as a single group.
 private val DockReorderSection = CategoryCfg("dock", "")
 
+internal sealed interface ReorderStart {
+    data class App(val placement: AppPlacement) : ReorderStart
+    data class Widget(val slot: Int) : ReorderStart
+}
+
 @Composable
 internal fun AppReorderScreen(
     initialRows: List<Pair<CategoryCfg, List<AppEntry>>>,
     dockApps: List<AppEntry>?,
-    start: AppPlacement,
+    start: ReorderStart,
     config: LauncherConfig,
     accent: Color,
     cardWidth: Dp,
@@ -84,7 +89,7 @@ internal fun AppReorderScreen(
     val originalWidgets = remember { config.widgets }
     var widgets by remember { mutableStateOf(originalWidgets) }
     var heldWidget by remember { mutableStateOf<Int?>(null) }
-    var widgetTarget by remember { mutableStateOf<Int?>(null) }
+    var widgetTarget by remember { mutableStateOf((start as? ReorderStart.Widget)?.slot) }
     val widgetFocus = remember { FocusRequester() }
     LaunchedEffect(widgetTarget) {
         if (widgetTarget == null) return@LaunchedEffect
@@ -96,7 +101,8 @@ internal fun AppReorderScreen(
     var held by remember { mutableStateOf<AppPlacement?>(null) }
     var existingCopyIndex by remember { mutableStateOf<Int?>(null) }
     var target by remember {
-        mutableStateOf(if (dockMode) start.copy(sectionId = DockReorderSection.id) else start)
+        val placement = (start as? ReorderStart.App)?.placement
+        mutableStateOf(if (dockMode) placement?.copy(sectionId = DockReorderSection.id) else placement)
     }
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val focus = remember { FocusRequester() }
@@ -112,6 +118,7 @@ internal fun AppReorderScreen(
         val gridWidth = cardWidth * columns + columnGap * (columns - 1)
 
         LaunchedEffect(rows, target, columns) {
+            val target = target ?: return@LaunchedEffect
             val index = if (dockMode) {
                 val flatIndex = rows.single().second.indexOfFirst { it.pkg == target.packageName }
                 if (flatIndex < 0) return@LaunchedEffect

@@ -475,6 +475,7 @@
     <string name="shortcut_keyboard_languages">لغات لوحة المفاتيح</string>
     <string name="shortcut_screensaver">اختيار شاشة التوقف</string>
     <string name="shortcut_power_timeout">إيقاف التشغيل تلقائيًا</string>
+    <string name="shortcut_restart">إعادة التشغيل</string>
     <string name="power_timeout_never">أبدًا</string>
     <string name="wizard_language_title">ما اللغة التي تريد أن يستخدمها Couchy؟</string>
     <string name="wizard_developer_options">تفعيل خيارات المطوّر</string>
@@ -552,8 +553,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">الأدوات</string>
     <string name="camera_preview_workflow">سير عمل معاينة الكاميرا</string>
+    <string name="camera_preview_trigger_device">اختر جهاز التشغيل</string>
+    <string name="camera_preview_no_trigger_events">لا توجد أحداث تشغيل مدعومة لهذا الجهاز.</string>
+    <string name="camera_trigger_motion_detected">تم رصد حركة</string>
+    <string name="camera_trigger_doorbell_ring">رنين جرس الباب</string>
     <string name="camera_preview_trigger">اختر الحدث المشغّل</string>
     <string name="camera_preview_choose_camera">اختر كاميرا</string>
+    <string name="camera_preview_clear_workflow">مسح سير العمل</string>
     <string name="camera_preview_size">حجم المعاينة</string>
     <string name="widget_home_camera">كاميرا المنزل الذكي</string>
     <string name="widget_home_devices_scenes">أجهزة ومشاهد المنزل الذكي</string>

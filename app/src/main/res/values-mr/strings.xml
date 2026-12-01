@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">कीबोर्ड भाषा</string>
     <string name="shortcut_screensaver">स्क्रीन सेव्हर निवडा</string>
     <string name="shortcut_power_timeout">आपोआप बंद करा</string>
+    <string name="shortcut_restart">रीस्टार्ट करा</string>
     <string name="power_timeout_never">कधीच नाही</string>
     <string name="wizard_language_title">कोणती भाषा Couchy वापरावी?</string>
     <string name="wizard_developer_options">विकसक पर्याय सक्षम करा</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">विजेट्स</string>
     <string name="camera_preview_workflow">कॅमेरा पूर्वदृश्य कार्यप्रवाह</string>
+    <string name="camera_preview_trigger_device">ट्रिगर डिव्हाइस निवडा</string>
+    <string name="camera_preview_no_trigger_events">या डिव्हाइससाठी समर्थित ट्रिगर इव्हेंट नाहीत.</string>
+    <string name="camera_trigger_motion_detected">हालचाल आढळली</string>
+    <string name="camera_trigger_doorbell_ring">दाराची घंटी वाजली</string>
     <string name="camera_preview_trigger">ट्रिगर इव्हेंट निवडा</string>
     <string name="camera_preview_choose_camera">कॅमेरा निवडा</string>
+    <string name="camera_preview_clear_workflow">कार्यप्रवाह साफ करा</string>
     <string name="camera_preview_size">पूर्वदृश्याचा आकार</string>
     <string name="widget_home_camera">स्मार्ट होम कॅमेरा</string>
     <string name="widget_home_devices_scenes">स्मार्ट होम उपकरणे आणि सीन</string>

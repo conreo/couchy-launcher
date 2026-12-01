@@ -7,9 +7,12 @@ import kotlinx.serialization.json.contentOrNull
 import java.time.OffsetDateTime
 import java.io.IOException
 import okio.BufferedSource
+import okio.ByteString.Companion.encodeUtf8
 
 internal val CAMERA_PREVIEW_SIZES = listOf(20, 30, 40, 50, 100)
-private val triggerEntityPattern = Regex("(event|binary_sensor)\\.[a-z0-9_]{1,200}")
+private val triggerEntityPattern = Regex("(event|binary_sensor|light|switch)\\.[a-z0-9_]{1,200}")
+
+private val cameraPowerStates = listOf("on", "off")
 
 internal fun isCameraTriggerEntity(id: String): Boolean = triggerEntityPattern.matches(id)
 
@@ -22,22 +25,32 @@ data class HomeCameraWorkflow(
     val triggerType: String = "",
     val cameraEntity: String = "",
     val sizePercent: Int = 30,
+    val triggerDevice: String = "",
 ) {
+    internal val selectedTriggerDevice get() = triggerDevice.ifEmpty { triggerEntity }
+
+    internal fun selectTriggerDevice(id: String): HomeCameraWorkflow =
+        if (id == selectedTriggerDevice) this else copy(triggerDevice = id, triggerEntity = "", triggerType = "")
+
     internal fun isValid(): Boolean =
-        (triggerEntity.isEmpty() || isCameraTriggerEntity(triggerEntity)) &&
+        (triggerDevice.isEmpty() || supportedHomeEntity(triggerDevice)) &&
+            (triggerEntity.isEmpty() || isCameraTriggerEntity(triggerEntity)) &&
             (triggerType.isEmpty() || triggerEntity.isNotEmpty() && triggerType.validEventType()) &&
             (cameraEntity.isEmpty() || isHomeCamera(cameraEntity)) &&
             sizePercent in CAMERA_PREVIEW_SIZES
 
     internal fun isReady(favorites: Set<String>): Boolean =
-        isValid() && triggerType.isNotEmpty() && triggerEntity in favorites && cameraEntity in favorites
+        isValid() && triggerType.isNotEmpty() && selectedTriggerDevice in favorites && cameraEntity in favorites
 }
 
 internal fun HomeEntity.cameraTriggerTypes(): List<String> = when (domain) {
     "event" -> (attributes["event_types"] as? JsonArray).orEmpty()
         .mapNotNull { (it as? JsonPrimitive)?.contentOrNull?.takeIf(String::validEventType) }
         .distinct()
-    "binary_sensor" -> listOf("on", "off")
+        .ifEmpty {
+            listOfNotNull((attributes["event_type"] as? JsonPrimitive)?.contentOrNull?.takeIf(String::validEventType))
+        }
+    "binary_sensor", "light", "switch" -> cameraPowerStates
     else -> emptyList()
 }
 
@@ -50,12 +63,14 @@ internal fun HomeEntity.cameraTriggerType(previousState: String): String? {
             if (previous != null && !timestamp.isAfter(previous)) return null
             (attributes["event_type"] as? JsonPrimitive)?.contentOrNull
         }
-        "binary_sensor" -> state.takeIf { previousState in listOf("on", "off") && it in listOf("on", "off") }
+        "binary_sensor", "light", "switch" -> state.takeIf { previousState in cameraPowerStates && it in cameraPowerStates }
         else -> null
     }
 }
 
-/** Home Assistant prefixes each frame in its camera proxy with multipart headers. */
+private const val MAX_HOME_CAMERA_FRAME_BYTES = 8L * 1024 * 1024
+
+/** Read one bounded part from Home Assistant's multipart camera response. */
 internal fun readHomeCameraPart(source: BufferedSource): ByteArray? {
     var boundary = source.readUtf8LineStrict(1024)
     if (boundary.isEmpty() && !source.exhausted()) boundary = source.readUtf8LineStrict(1024)
@@ -65,13 +80,35 @@ internal fun readHomeCameraPart(source: BufferedSource): ByteArray? {
     repeat(16) {
         val header = source.readUtf8LineStrict(1024)
         if (header.isEmpty()) {
-            val count = length?.takeIf { it in 1..8L * 1024 * 1024 }
-                ?: throw IOException("Missing or oversized Home Assistant camera frame")
-            return source.readByteArray(count)
+            return length?.let { source.readByteArray(it) } ?: readCameraPartToBoundary(source, boundary)
         }
         if (header.substringBefore(':').equals("Content-Length", ignoreCase = true)) {
             length = header.substringAfter(':').trim().toLongOrNull()
+                ?.takeIf { it in 1..MAX_HOME_CAMERA_FRAME_BYTES }
+                ?: throw IOException("Invalid Home Assistant camera frame length")
         }
     }
     throw IOException("Too many Home Assistant camera frame headers")
+}
+
+private fun readCameraPartToBoundary(source: BufferedSource, boundary: String): ByteArray {
+    val nextPartCrLf = "$boundary\r\n".encodeUtf8()
+    val nextPartLf = "$boundary\n".encodeUtf8()
+    val closingPart = "$boundary--".encodeUtf8()
+    var offset = 0L
+    while (offset <= MAX_HOME_CAMERA_FRAME_BYTES) {
+        val newline = source.indexOf('\n'.code.toByte(), offset, MAX_HOME_CAMERA_FRAME_BYTES + 2)
+        if (newline < 0) break
+        val markerOffset = newline + 1
+        if (source.rangeEquals(markerOffset, nextPartCrLf) ||
+            source.rangeEquals(markerOffset, nextPartLf) ||
+            source.rangeEquals(markerOffset, closingPart)
+        ) {
+            val count = if (newline > 0 && source.buffer[newline - 1] == '\r'.code.toByte()) newline - 1 else newline
+            if (count in 1..MAX_HOME_CAMERA_FRAME_BYTES) return source.readByteArray(count)
+            break
+        }
+        offset = newline + 1
+    }
+    throw IOException("Missing or oversized Home Assistant camera frame")
 }

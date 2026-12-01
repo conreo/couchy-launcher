@@ -269,7 +269,7 @@ private fun android.content.Context.findActivity(): android.app.Activity? {
     androidx.compose.ui.ExperimentalComposeUiApi::class,
 )
 @Composable
-fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
+fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, screensaverActive: Boolean) {
     val context = LocalContext.current
     val store = remember(context) { ConfigStore(context) }
     val scope = rememberCoroutineScope()
@@ -340,15 +340,29 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             activity?.recreate()
         }
     }
-    // The SurfaceView video wallpaper needs a transparent window to show through;
-    // every other mode draws an opaque wallpaper, so keep the window opaque then
-    // (a transparent window would let whatever is behind the home leak through).
-    val videoWallpaper = config.useBuiltinAerials ||
-        config.hasLocalVideoWallpaper ||
-        config.appContentPreviewEnabled
-    LaunchedEffect(activity, videoWallpaper) {
+    val windowFocused = LocalWindowInfo.current.isWindowFocused
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    var readyForVideo by remember(artworkGeneration, screensaverActive) {
+        mutableStateOf(artworkGeneration == 0 && !screensaverActive)
+    }
+    LaunchedEffect(artworkGeneration, screensaverActive, loadedArtworkGeneration, windowFocused, lifecycleOwner) {
+        if (readyForVideo || screensaverActive || !windowFocused || loadedArtworkGeneration != artworkGeneration) {
+            return@LaunchedEffect
+        }
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
+            if (readyForVideo) return@repeatOnLifecycle
+            // Let the refreshed Home layers draw before attaching another video surface.
+            repeat(2) { withFrameNanos { } }
+            readyForVideo = true
+            BetaDiagnostics.event("Screensaver recovery enabled wallpaper media generation=$artworkGeneration")
+        }
+    }
+    val transparentWindow = readyForVideo && (config.useBuiltinAerials ||
+        config.hasLocalVideoWallpaper || config.appContentPreviewEnabled)
+    // SurfaceView needs a transparent window. Keep Home opaque while rebuilding its artwork.
+    LaunchedEffect(activity, transparentWindow) {
         activity?.window?.setBackgroundDrawable(
-            if (videoWallpaper) null
+            if (transparentWindow) null
             else android.graphics.drawable.ColorDrawable(android.graphics.Color.BLACK)
         )
     }
@@ -412,7 +426,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
 
     // Bump on every ON_RESUME so the clock/date refresh immediately after
     // sleep — they normally only tick on minute boundaries via produceState.
-    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
     var resumeTick by remember { mutableIntStateOf(0) }
     DisposableEffect(lifecycleOwner) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
@@ -498,7 +511,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     var menuFor by remember { mutableStateOf<AppEntry?>(null) }
     var customizeFor by remember { mutableStateOf<AppEntry?>(null) }
     var renameFor by remember { mutableStateOf<AppEntry?>(null) }
-    var reorderFrom by remember { mutableStateOf<AppPlacement?>(null) }
+    var widgetMenuSlot by remember { mutableStateOf<Int?>(null) }
+    var reorderFrom by remember { mutableStateOf<ReorderStart?>(null) }
     LaunchedEffect(reorderFrom != null) { BetaDiagnostics.event("App reorder mode active=${reorderFrom != null}") }
     var menuSectionId by remember { mutableStateOf<String?>(null) }
     var savingReorder by remember { mutableStateOf(false) }
@@ -509,6 +523,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     var showSettings by remember { mutableStateOf(false) }
     var settingsStartScreen by remember { mutableStateOf(SettingsScreen.Main) }
     var settingsPhotoWidgetSlot by remember { mutableStateOf<Int?>(null) }
+    var settingsWidgetSlot by remember { mutableStateOf<Int?>(null) }
     var smartHomeRevision by remember { mutableIntStateOf(0) }
     val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
     var showSmartHome by remember { mutableStateOf(false) }
@@ -519,9 +534,14 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     LaunchedEffect(smartHome) {
         if (smartHome == null) showSmartHome = false
     }
-    fun openSettings(screen: SettingsScreen = SettingsScreen.Main, photoWidgetSlot: Int? = null) {
+    fun openSettings(
+        screen: SettingsScreen = SettingsScreen.Main,
+        photoWidgetSlot: Int? = null,
+        widgetSlot: Int? = null,
+    ) {
         settingsStartScreen = screen
         settingsPhotoWidgetSlot = photoWidgetSlot
+        settingsWidgetSlot = widgetSlot
         showSettings = true
     }
     fun openSmartHome(fromTray: Boolean, widget: WidgetSpec? = null) {
@@ -584,6 +604,24 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
         settingsSuppressRelease = suppressRelease
         openSettings(SettingsScreen.Weather)
     }
+
+    fun openWidget(slot: Int, widget: WidgetSpec) {
+        when (widget.kind) {
+            WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily ->
+                if (weather != null) showForecast = true else openWeatherSettings()
+            WidgetKind.Network -> Actions.openNetworkSettings(context)
+            WidgetKind.Vpn -> {
+                val destination = widget.vpnPackage(config.vpnApp)
+                if (destination.isNotEmpty() && displayApps.any { it.pkg == destination }) launchApp(destination)
+                else Actions.openVpnSettings(context)
+            }
+            WidgetKind.SmartHome, WidgetKind.HomeCamera, WidgetKind.HomeScene -> openSmartHome(false, widget)
+            WidgetKind.TopShelf -> if (displayApps.any { it.pkg == widget.target }) launchApp(widget.target)
+                else openSettings(SettingsScreen.Widgets)
+            WidgetKind.Photos -> openSettings(SettingsScreen.Widgets, photoWidgetSlot = slot)
+        }
+    }
+
     fun onWeatherClick() {
         when (config.weatherClickAction) {
             WEATHER_CLICK_FORECAST ->
@@ -607,7 +645,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     val updatePrompt = rememberAppUpdatePrompt(
         channel = config.updateChannel,
         connected = net.connected,
-        homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null && menuFor == null &&
+        homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null && menuFor == null && widgetMenuSlot == null &&
             customizeFor == null && renameFor == null && pinPrompt == null &&
             closeFailure == null && iconSourceFor == null && appIconPickFor == null &&
             packIconPickFor == null && libraryIconPickFor == null,
@@ -783,8 +821,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             else if (previewFocus?.first == token) previewFocus = null
         }
     }
-    val previewAllowed = config.appContentPreviewEnabled && !showSettings && !showSmartHome && reorderFrom == null &&
-        LocalWindowInfo.current.isWindowFocused
+    val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
+        reorderFrom == null && windowFocused
     var immersivePreviewApp by remember { mutableStateOf<String?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
     var dockHasFocus by remember { mutableStateOf(false) }
@@ -808,7 +846,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             trayFocus.requestFocus()
         }
     }
-    val playsWallpaperVideo = wallpaperVideo != null && videoAvailable && !coolingDown
+    val playsWallpaperVideo = readyForVideo && wallpaperVideo != null && videoAvailable && !coolingDown
     val fallbackCredential = config.appContentPreviewTmdbCredential.takeIf {
         config.appContentPreviewFallback && it.isNotEmpty()
     }
@@ -862,7 +900,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     val hasWidgetLens = widgetLiquidGlass && config.widgets.hasWidgets
     val hasStatusLens = liquidGlass && config.statusBarGlass
     val hasDockLens = liquidGlass && config.layout == LAYOUT_DOCK
-    val videoGlassActive = videoBackdropVisible && reorderFrom == null && LocalWindowInfo.current.isWindowFocused &&
+    val videoGlassActive = videoBackdropVisible && reorderFrom == null && windowFocused &&
         (hasStatusLens || (hasDockLens && !dockExpanded) || (hasWidgetLens && !immersivePreview))
 
     if (BetaDiagnostics.enabled) {
@@ -1024,6 +1062,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                         liquidGlass = widgetLiquidGlass,
                         smbSetup = config.smbSetup,
                         reorder = reorder,
+                        onLongSelect = if (reorder == null) ({ slot -> widgetMenuSlot = slot }) else null,
                         onSelect = onSelect,
                     )
                 }
@@ -1157,20 +1196,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
                 val widgetContent: @Composable () -> Unit = {
                     renderWidgets(config.widgets, null) { slot, widget ->
-                        when (widget.kind) {
-                            WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily ->
-                                if (weather != null) showForecast = true else openWeatherSettings()
-                            WidgetKind.Network -> Actions.openNetworkSettings(context)
-                            WidgetKind.Vpn -> {
-                                val destination = widget.vpnPackage(config.vpnApp)
-                                if (destination.isNotEmpty() && displayApps.any { it.pkg == destination }) launchApp(destination)
-                                else Actions.openVpnSettings(context)
-                            }
-                            WidgetKind.SmartHome, WidgetKind.HomeCamera, WidgetKind.HomeScene -> openSmartHome(false, widget)
-                            WidgetKind.TopShelf -> if (displayApps.any { it.pkg == widget.target }) launchApp(widget.target)
-                                else openSettings(SettingsScreen.Widgets)
-                            WidgetKind.Photos -> openSettings(SettingsScreen.Widgets, photoWidgetSlot = slot)
-                        }
+                        openWidget(slot, widget)
                     }
                 }
                 if (showWidgets && (!isDock || dockExpanded || config.widgets.belowTray)) widgetContent()
@@ -1352,6 +1378,44 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             }
 
             // ----- dialogs -----
+            widgetMenuSlot?.let { slot ->
+                config.widgets.slots[slot]?.let { widget ->
+                    fun closeMenu() { widgetMenuSlot = null }
+                    MenuDialog(
+                        title = widget.camera?.name ?: stringResource(widget.kind.label),
+                        entries = listOf(
+                            MenuEntry(stringResource(R.string.menu_open), AppIcons.Play) {
+                                closeMenu()
+                                openWidget(slot, widget)
+                            },
+                            MenuEntry(stringResource(R.string.menu_reorder), AppIcons.Move) {
+                                closeMenu()
+                                reorderFrom = ReorderStart.Widget(slot)
+                            },
+                            MenuEntry(stringResource(R.string.menu_customize), AppIcons.Pencil) {
+                                closeMenu()
+                                openSettings(SettingsScreen.Widgets, widgetSlot = slot)
+                            },
+                            MenuEntry(stringResource(R.string.widget_remove), AppIcons.Delete) {
+                                closeMenu()
+                                scope.launch {
+                                    try {
+                                        store.update { current ->
+                                            val widgets = current.widgets
+                                            if (widgets.slots[slot] != widget) current
+                                            else current.copy(widgets = widgets.copy(slots = widgets.slots - slot))
+                                        }
+                                    } catch (_: java.io.IOException) {
+                                        Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                                    }
+                                }
+                            },
+                        ),
+                        onDismiss = ::closeMenu,
+                        openedByHold = true,
+                    )
+                }
+            }
             menuFor?.let { app ->
                 AppContextMenu(
                     app = app,
@@ -1363,7 +1427,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                         val section = menuSectionId ?: categorized.firstOrNull { (_, apps) ->
                             apps.any { it.pkg == app.pkg }
                         }?.first?.id
-                        if (section != null) reorderFrom = AppPlacement(section, app.pkg)
+                        if (section != null) reorderFrom = ReorderStart.App(AppPlacement(section, app.pkg))
                     },
                     onToggleHide = {
                         menuFor = null
@@ -1540,6 +1604,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     updatePrompt = updatePrompt,
                     initialScreen = settingsStartScreen,
                     initialPhotoWidgetSlot = settingsPhotoWidgetSlot,
+                    initialWidgetSlot = settingsWidgetSlot,
                     homeAssistant = smartHome,
                     onHomeCredentialsChanged = { smartHomeRevision++ },
                     weatherStatus = weatherStatus,
@@ -1564,7 +1629,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 }
                 val camera = smartHomeWidget?.camera
                 if (camera != null) {
-                    HomeCameraDialog(smartHome, camera.entityId, camera.name, dismiss)
+                    HomeCameraWidgetPlayback(smartHome, camera.entityId, camera.name, dismiss)
                 } else {
                     val favorites = config.homeAssistant.favorites
                     val devices = smartHomeWidget?.homeDeviceIds(smartHome.server, favorites, smartHomeGrid.capacity)

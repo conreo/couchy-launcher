@@ -98,8 +98,8 @@ internal fun MenuDialog(
     // gating on a first release would just eat that click's own next press.
     openedByHold: Boolean = false,
 ) {
-    // Ignore every OK event — held repeats AND the final release — until the
-    // button has been fully released once. Only a fresh press activates items.
+    // Consume the held repeats and release. The previous window may receive the
+    // release before this dialog gets focus, so also recognize a fresh key-down.
     var released by remember { mutableStateOf(!openedByHold) }
     Dialog(onDismissRequest = onDismiss) {
         Surface(
@@ -112,7 +112,11 @@ internal fun MenuDialog(
                     !select -> false
                     released -> false // normal operation after the first release
                     e.type == KeyEventType.KeyUp -> { released = true; true }
-                    else -> true // swallow auto-repeats of the initiating hold
+                    e.type == KeyEventType.KeyDown && e.nativeKeyEvent.repeatCount == 0 -> {
+                        released = true
+                        false
+                    }
+                    else -> true
                 }
             },
         ) {

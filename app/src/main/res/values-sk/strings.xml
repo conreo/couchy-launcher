@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Jazyky klávesnice</string>
     <string name="shortcut_screensaver">Vyberte šetrič obrazovky</string>
     <string name="shortcut_power_timeout">Automaticky vypnúť</string>
+    <string name="shortcut_restart">Reštartovať</string>
     <string name="power_timeout_never">Nikdy</string>
     <string name="wizard_language_title">Aký jazyk by mal Couchy používať?</string>
     <string name="wizard_developer_options">Povoliť možnosti vývojára</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgety</string>
     <string name="camera_preview_workflow">Automatizácia náhľadu kamery</string>
+    <string name="camera_preview_trigger_device">Vybrať spúšťacie zariadenie</string>
+    <string name="camera_preview_no_trigger_events">Toto zariadenie nemá podporované spúšťacie udalosti.</string>
+    <string name="camera_trigger_motion_detected">Zistený pohyb</string>
+    <string name="camera_trigger_doorbell_ring">Zazvonenie pri dverách</string>
     <string name="camera_preview_trigger">Vyberte spúšťaciu udalosť</string>
     <string name="camera_preview_choose_camera">Vyberte kameru</string>
+    <string name="camera_preview_clear_workflow">Vymazať pracovný postup</string>
     <string name="camera_preview_size">Veľkosť náhľadu</string>
     <string name="widget_home_camera">Kamera inteligentnej domácnosti</string>
     <string name="widget_home_devices_scenes">Zariadenia a scény inteligentnej domácnosti</string>

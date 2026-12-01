@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Klaviatura dilləri</string>
     <string name="shortcut_screensaver">Ekran qoruyucusu seçin</string>
     <string name="shortcut_power_timeout">Avtomatik olaraq söndürün</string>
+    <string name="shortcut_restart">Yenidən başlat</string>
     <string name="power_timeout_never">Heç vaxt</string>
     <string name="wizard_language_title">Couchy hansı dildən istifadə etməlidir?</string>
     <string name="wizard_developer_options">Tərtibatçı seçimlərini aktivləşdirin</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Vidjetlər</string>
     <string name="camera_preview_workflow">Kamera önbaxış iş axını</string>
+    <string name="camera_preview_trigger_device">Tətikləyici cihazı seçin</string>
+    <string name="camera_preview_no_trigger_events">Bu cihaz üçün dəstəklənən tətikləyici hadisə yoxdur.</string>
+    <string name="camera_trigger_motion_detected">Hərəkət aşkarlandı</string>
+    <string name="camera_trigger_doorbell_ring">Qapı zəngi çalındı</string>
     <string name="camera_preview_trigger">Tətikləyici hadisəni seçin</string>
     <string name="camera_preview_choose_camera">Kamera seçin</string>
+    <string name="camera_preview_clear_workflow">İş axınını sıfırla</string>
     <string name="camera_preview_size">Önbaxış ölçüsü</string>
     <string name="widget_home_camera">Ağıllı ev kamerası</string>
     <string name="widget_home_devices_scenes">Ağıllı ev cihazları və səhnələri</string>

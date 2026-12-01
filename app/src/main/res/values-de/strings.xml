@@ -475,6 +475,7 @@
     <string name="shortcut_keyboard_languages">Tastatursprachen</string>
     <string name="shortcut_screensaver">Bildschirmschoner auswählen</string>
     <string name="shortcut_power_timeout">Automatisch ausschalten</string>
+    <string name="shortcut_restart">Neustart</string>
     <string name="power_timeout_never">Nie</string>
     <string name="wizard_language_title">Welche Sprache soll Couchy verwenden?</string>
     <string name="wizard_developer_options">Entwickleroptionen aktivieren</string>
@@ -552,8 +553,13 @@
     <string name="widget_wifi">WLAN</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Ablauf für Kameravorschau</string>
+    <string name="camera_preview_trigger_device">Auslösendes Gerät auswählen</string>
+    <string name="camera_preview_no_trigger_events">Für dieses Gerät gibt es keine unterstützten Auslöseereignisse.</string>
+    <string name="camera_trigger_motion_detected">Bewegung erkannt</string>
+    <string name="camera_trigger_doorbell_ring">Türklingel</string>
     <string name="camera_preview_trigger">Auslösendes Ereignis wählen</string>
     <string name="camera_preview_choose_camera">Kamera wählen</string>
+    <string name="camera_preview_clear_workflow">Workflow zurücksetzen</string>
     <string name="camera_preview_size">Vorschaugröße</string>
     <string name="widget_home_camera">Smart-Home-Kamera</string>
     <string name="widget_home_devices_scenes">Smart-Home-Geräte und Szenen</string>

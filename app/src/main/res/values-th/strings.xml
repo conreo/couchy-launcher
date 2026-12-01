@@ -475,6 +475,7 @@
     <string name="shortcut_keyboard_languages">ภาษาของแป้นพิมพ์</string>
     <string name="shortcut_screensaver">เลือกโปรแกรมรักษาหน้าจอ</string>
     <string name="shortcut_power_timeout">ปิดอัตโนมัติ</string>
+    <string name="shortcut_restart">รีสตาร์ท</string>
     <string name="power_timeout_never">ไม่เลย</string>
     <string name="wizard_language_title">ต้องการใช้ Couchy ในภาษาใด</string>
     <string name="wizard_developer_options">เปิดตัวเลือกสำหรับนักพัฒนา</string>
@@ -552,8 +553,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">วิดเจ็ต</string>
     <string name="camera_preview_workflow">เวิร์กโฟลว์ตัวอย่างกล้อง</string>
+    <string name="camera_preview_trigger_device">เลือกอุปกรณ์ทริกเกอร์</string>
+    <string name="camera_preview_no_trigger_events">อุปกรณ์นี้ไม่มีเหตุการณ์ทริกเกอร์ที่รองรับ</string>
+    <string name="camera_trigger_motion_detected">ตรวจพบการเคลื่อนไหว</string>
+    <string name="camera_trigger_doorbell_ring">กริ่งประตูดัง</string>
     <string name="camera_preview_trigger">เลือกเหตุการณ์ทริกเกอร์</string>
     <string name="camera_preview_choose_camera">เลือกกล้อง</string>
+    <string name="camera_preview_clear_workflow">ล้างเวิร์กโฟลว์</string>
     <string name="camera_preview_size">ขนาดภาพตัวอย่าง</string>
     <string name="widget_home_camera">กล้องบ้านอัจฉริยะ</string>
     <string name="widget_home_devices_scenes">อุปกรณ์และฉากของบ้านอัจฉริยะ</string>

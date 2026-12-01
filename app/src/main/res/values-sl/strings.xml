@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Jeziki tipkovnice</string>
     <string name="shortcut_screensaver">Izberite ohranjevalnik zaslona</string>
     <string name="shortcut_power_timeout">Samodejni izklop</string>
+    <string name="shortcut_restart">Znova zaženi</string>
     <string name="power_timeout_never">Nikoli</string>
     <string name="wizard_language_title">Kateri jezik naj uporablja Couchy?</string>
     <string name="wizard_developer_options">Omogoči možnosti za razvijalce</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Pripomočki</string>
     <string name="camera_preview_workflow">Potek predogleda kamere</string>
+    <string name="camera_preview_trigger_device">Izberi sprožilno napravo</string>
+    <string name="camera_preview_no_trigger_events">Ta naprava nima podprtih sprožilnih dogodkov.</string>
+    <string name="camera_trigger_motion_detected">Zaznano gibanje</string>
+    <string name="camera_trigger_doorbell_ring">Zazvoni pri vratih</string>
     <string name="camera_preview_trigger">Izberi sprožilni dogodek</string>
     <string name="camera_preview_choose_camera">Izberi kamero</string>
+    <string name="camera_preview_clear_workflow">Počisti potek dela</string>
     <string name="camera_preview_size">Velikost predogleda</string>
     <string name="widget_home_camera">Kamera pametnega doma</string>
     <string name="widget_home_devices_scenes">Naprave in scene pametnega doma</string>

@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">விசைப்பலகை மொழிகள்</string>
     <string name="shortcut_screensaver">ஸ்கிரீன் சேவரைத் தேர்ந்தெடுக்கவும்</string>
     <string name="shortcut_power_timeout">தானாக அணைக்க</string>
+    <string name="shortcut_restart">மீண்டும் தொடங்கு</string>
     <string name="power_timeout_never">ஒருபோதும் இல்லை</string>
     <string name="wizard_language_title">எந்த மொழியை Couchy பயன்படுத்த வேண்டும்?</string>
     <string name="wizard_developer_options">டெவலப்பர் விருப்பங்களை இயக்கு</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">விட்ஜெட்டுகள்</string>
     <string name="camera_preview_workflow">கேமரா முன்னோட்டச் செயல்முறை</string>
+    <string name="camera_preview_trigger_device">தூண்டும் சாதனத்தைத் தேர்வுசெய்யவும்</string>
+    <string name="camera_preview_no_trigger_events">இந்தச் சாதனத்தில் ஆதரிக்கப்படும் தூண்டுதல் நிகழ்வுகள் இல்லை.</string>
+    <string name="camera_trigger_motion_detected">அசைவு கண்டறியப்பட்டது</string>
+    <string name="camera_trigger_doorbell_ring">கதவு மணி ஒலித்தது</string>
     <string name="camera_preview_trigger">தூண்டுதல் நிகழ்வைத் தேர்ந்தெடு</string>
     <string name="camera_preview_choose_camera">கேமராவைத் தேர்ந்தெடு</string>
+    <string name="camera_preview_clear_workflow">பணிப்பாய்வை அழிக்கவும்</string>
     <string name="camera_preview_size">முன்னோட்ட அளவு</string>
     <string name="widget_home_camera">ஸ்மார்ட் ஹோம் கேமரா</string>
     <string name="widget_home_devices_scenes">ஸ்மார்ட் ஹோம் சாதனங்களும் காட்சிகளும்</string>

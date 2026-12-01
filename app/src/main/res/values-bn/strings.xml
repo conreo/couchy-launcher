@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">কীবোর্ড ভাষা</string>
     <string name="shortcut_screensaver">স্ক্রিন সেভার বেছে নিন</string>
     <string name="shortcut_power_timeout">স্বয়ংক্রিয়ভাবে বন্ধ</string>
+    <string name="shortcut_restart">পুনরায় চালু করুন</string>
     <string name="power_timeout_never">কখনই না</string>
     <string name="wizard_language_title">কোন ভাষা Couchy ব্যবহার করা উচিত?</string>
     <string name="wizard_developer_options">বিকাশকারী বিকল্পগুলি সক্ষম করুন৷</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">উইজেট</string>
     <string name="camera_preview_workflow">ক্যামেরা প্রিভিউ ওয়ার্কফ্লো</string>
+    <string name="camera_preview_trigger_device">ট্রিগার ডিভাইস বেছে নিন</string>
+    <string name="camera_preview_no_trigger_events">এই ডিভাইসের জন্য কোনো সমর্থিত ট্রিগার ইভেন্ট নেই।</string>
+    <string name="camera_trigger_motion_detected">নড়াচড়া শনাক্ত হয়েছে</string>
+    <string name="camera_trigger_doorbell_ring">দরজার ঘণ্টা বেজেছে</string>
     <string name="camera_preview_trigger">ট্রিগার ইভেন্ট বেছে নিন</string>
     <string name="camera_preview_choose_camera">একটি ক্যামেরা বেছে নিন</string>
+    <string name="camera_preview_clear_workflow">ওয়ার্কফ্লো মুছুন</string>
     <string name="camera_preview_size">প্রিভিউয়ের আকার</string>
     <string name="widget_home_camera">স্মার্ট হোম ক্যামেরা</string>
     <string name="widget_home_devices_scenes">স্মার্ট হোম ডিভাইস ও দৃশ্য</string>

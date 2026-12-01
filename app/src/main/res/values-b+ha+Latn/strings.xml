@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Harsunan allo</string>
     <string name="shortcut_screensaver">Zaɓi mai adana allo</string>
     <string name="shortcut_power_timeout">Kashe ta atomatik</string>
+    <string name="shortcut_restart">Sake kunnawa</string>
     <string name="power_timeout_never">Taba</string>
     <string name="wizard_language_title">Wane harshe ya kamata Couchy yayi amfani da shi?</string>
     <string name="wizard_developer_options">Kunna zaɓuɓɓukan Haɓakawa</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Tsarin samfotin kyamara</string>
+    <string name="camera_preview_trigger_device">Zaɓi na’urar da za ta jawo aiki</string>
+    <string name="camera_preview_no_trigger_events">Babu yanayin da wannan na’ura ke tallafawa don jawo aiki.</string>
+    <string name="camera_trigger_motion_detected">An gano motsi</string>
+    <string name="camera_trigger_doorbell_ring">An danna kararrawar ƙofa</string>
     <string name="camera_preview_trigger">Zaɓi abin da zai kunna samfoti</string>
     <string name="camera_preview_choose_camera">Zaɓi kyamara</string>
+    <string name="camera_preview_clear_workflow">Share tsarin aiki</string>
     <string name="camera_preview_size">Girman samfoti</string>
     <string name="widget_home_camera">Kyamarar gida mai wayo</string>
     <string name="widget_home_devices_scenes">Na’urori da yanayin gida mai wayo</string>

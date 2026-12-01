@@ -147,6 +147,27 @@ class LocalAdbTest {
         }
     }
 
+    @Test fun rebootUsesTheAuthenticatedDeviceService() = runBlocking {
+        val key = TestKey()
+        for (accepted in listOf(true, false)) {
+            fakeServer(handler = { socket ->
+                val input = socket.getInputStream()
+                val output = socket.getOutputStream()
+                assertEquals(AdbWire.CNXN, AdbWire.read(input, false).command)
+                authorize(output)
+                val open = AdbWire.read(input, false)
+                assertEquals(AdbWire.OPEN, open.command)
+                assertEquals("reboot:\u0000", open.payload.decodeToString())
+                val reply = if (accepted) AdbPacket(AdbWire.OKAY, 91, open.arg0)
+                else AdbPacket(AdbWire.CLSE, 0, open.arg0)
+                AdbWire.write(output, reply)
+                assertEquals(-1, input.read())
+            }) { port ->
+                assertEquals(accepted, LocalAdb(key, port).reboot())
+            }
+        }
+    }
+
     @Test fun missingExitMarkerCannotReportSuccess() = runBlocking {
         val key = TestKey()
         fakeServer(handler = { socket ->

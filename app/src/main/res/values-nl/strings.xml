@@ -475,6 +475,7 @@
     <string name="shortcut_keyboard_languages">Toetsenbordtalen</string>
     <string name="shortcut_screensaver">Schermbeveiliging kiezen</string>
     <string name="shortcut_power_timeout">Automatisch uitschakelen</string>
+    <string name="shortcut_restart">Opnieuw opstarten</string>
     <string name="power_timeout_never">Nooit</string>
     <string name="wizard_language_title">In welke taal wil je Couchy gebruiken?</string>
     <string name="wizard_developer_options">Ontwikkelaarsopties inschakelen</string>
@@ -552,8 +553,13 @@
     <string name="widget_wifi">Wifi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Workflow voor cameravoorbeeld</string>
+    <string name="camera_preview_trigger_device">Activerend apparaat kiezen</string>
+    <string name="camera_preview_no_trigger_events">Dit apparaat heeft geen ondersteunde activeringsgebeurtenissen.</string>
+    <string name="camera_trigger_motion_detected">Beweging gedetecteerd</string>
+    <string name="camera_trigger_doorbell_ring">Deurbel gaat</string>
     <string name="camera_preview_trigger">Kies een activerende gebeurtenis</string>
     <string name="camera_preview_choose_camera">Kies een camera</string>
+    <string name="camera_preview_clear_workflow">Workflow wissen</string>
     <string name="camera_preview_size">Voorbeeldgrootte</string>
     <string name="widget_home_camera">Smarthomecamera</string>
     <string name="widget_home_devices_scenes">Smart home-apparaten en -scènes</string>

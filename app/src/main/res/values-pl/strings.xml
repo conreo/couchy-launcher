@@ -475,6 +475,7 @@
     <string name="shortcut_keyboard_languages">Języki klawiatury</string>
     <string name="shortcut_screensaver">Wybierz wygaszacz ekranu</string>
     <string name="shortcut_power_timeout">Wyłącz automatycznie</string>
+    <string name="shortcut_restart">Uruchom ponownie</string>
     <string name="power_timeout_never">Nigdy</string>
     <string name="wizard_language_title">W jakim języku chcesz używać Couchy?</string>
     <string name="wizard_developer_options">Włącz opcje programistyczne</string>
@@ -552,8 +553,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widżety</string>
     <string name="camera_preview_workflow">Automatyzacja podglądu kamery</string>
+    <string name="camera_preview_trigger_device">Wybierz urządzenie wyzwalające</string>
+    <string name="camera_preview_no_trigger_events">To urządzenie nie ma obsługiwanych zdarzeń wyzwalających.</string>
+    <string name="camera_trigger_motion_detected">Wykryto ruch</string>
+    <string name="camera_trigger_doorbell_ring">Dzwonek do drzwi</string>
     <string name="camera_preview_trigger">Wybierz zdarzenie wyzwalające</string>
     <string name="camera_preview_choose_camera">Wybierz kamerę</string>
+    <string name="camera_preview_clear_workflow">Wyczyść przepływ pracy</string>
     <string name="camera_preview_size">Rozmiar podglądu</string>
     <string name="widget_home_camera">Kamera inteligentnego domu</string>
     <string name="widget_home_devices_scenes">Urządzenia i sceny inteligentnego domu</string>

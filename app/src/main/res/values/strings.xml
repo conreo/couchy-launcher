@@ -493,6 +493,7 @@
     <string name="shortcut_keyboard_languages">Keyboard languages</string>
     <string name="shortcut_screensaver">Choose screen saver</string>
     <string name="shortcut_power_timeout">Automatically turn off</string>
+    <string name="shortcut_restart">Restart</string>
     <string name="power_timeout_never">Never</string>
     <string name="wizard_language_title">Which language should Couchy use?</string>
     <string name="wizard_developer_options">Enable Developer options</string>
@@ -559,7 +560,7 @@
     <string name="widget_photos">Photos</string>
     <string name="widget_pick_app">Choose an app</string>
     <string name="widget_preview_apps_empty">No apps are currently sharing preview artwork.</string>
-    <string name="widget_remove">Remove widget</string>
+    <string name="widget_remove">Remove</string>
     <string name="widget_rows">Rows</string>
     <string name="widget_slot">Row %1$d · Column %2$d</string>
     <string name="widget_text_color">Text color</string>
@@ -570,8 +571,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
     <string name="camera_preview_workflow">Camera preview workflow</string>
+    <string name="camera_preview_trigger_device">Select trigger device</string>
+    <string name="camera_preview_no_trigger_events">No supported trigger events for this device.</string>
+    <string name="camera_trigger_motion_detected">Motion detected</string>
+    <string name="camera_trigger_doorbell_ring">Ring</string>
     <string name="camera_preview_trigger">Select trigger event</string>
     <string name="camera_preview_choose_camera">Select a camera</string>
+    <string name="camera_preview_clear_workflow">Clear workflow</string>
     <string name="camera_preview_size">Preview size</string>
     <string name="widget_home_camera">Smart home camera</string>
     <string name="widget_home_devices_scenes">Smart home devices &amp; scenes</string>

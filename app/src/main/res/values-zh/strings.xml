@@ -489,6 +489,7 @@
     <string name="shortcut_keyboard_languages">键盘语言</string>
     <string name="shortcut_screensaver">选择屏幕保护程序</string>
     <string name="shortcut_power_timeout">自动关闭</string>
+    <string name="shortcut_restart">重新启动</string>
     <string name="power_timeout_never">从不</string>
     <string name="wizard_language_title">你希望 Couchy 使用哪种语言？</string>
     <string name="wizard_developer_options">启用开发者选项</string>
@@ -566,8 +567,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">小组件</string>
     <string name="camera_preview_workflow">摄像头预览工作流</string>
+    <string name="camera_preview_trigger_device">选择触发设备</string>
+    <string name="camera_preview_no_trigger_events">此设备没有支持的触发事件。</string>
+    <string name="camera_trigger_motion_detected">检测到移动</string>
+    <string name="camera_trigger_doorbell_ring">门铃响起</string>
     <string name="camera_preview_trigger">选择触发事件</string>
     <string name="camera_preview_choose_camera">选择摄像头</string>
+    <string name="camera_preview_clear_workflow">清除工作流程</string>
     <string name="camera_preview_size">预览大小</string>
     <string name="widget_home_camera">智能家居摄像头</string>
     <string name="widget_home_devices_scenes">智能家居设备和场景</string>

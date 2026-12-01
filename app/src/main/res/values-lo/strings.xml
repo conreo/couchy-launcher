@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">ພາສາແປ້ນພິມ</string>
     <string name="shortcut_screensaver">ເລືອກຕົວພັກໜ້າຈໍ</string>
     <string name="shortcut_power_timeout">ປິດອັດຕະໂນມັດ</string>
+    <string name="shortcut_restart">ເລີ່ມໃໝ່</string>
     <string name="power_timeout_never">ບໍ່ເຄີຍ</string>
     <string name="wizard_language_title">Couchy ຄວນໃຊ້ພາສາໃດ?</string>
     <string name="wizard_developer_options">ເປີດໃຊ້ຕົວເລືອກຜູ້ພັດທະນາ</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ວິດເຈັດ</string>
     <string name="camera_preview_workflow">ຂັ້ນຕອນເບິ່ງກ້ອງລ່ວງໜ້າ</string>
+    <string name="camera_preview_trigger_device">ເລືອກອຸປະກອນຕົວກະຕຸ້ນ</string>
+    <string name="camera_preview_no_trigger_events">ອຸປະກອນນີ້ບໍ່ມີເຫດການຕົວກະຕຸ້ນທີ່ຮອງຮັບ.</string>
+    <string name="camera_trigger_motion_detected">ກວດພົບການເຄື່ອນໄຫວ</string>
+    <string name="camera_trigger_doorbell_ring">ກະດິ່ງປະຕູດັງ</string>
     <string name="camera_preview_trigger">ເລືອກເຫດການເປີດໃຊ້</string>
     <string name="camera_preview_choose_camera">ເລືອກກ້ອງ</string>
+    <string name="camera_preview_clear_workflow">ລ້າງຂັ້ນຕອນເຮັດວຽກ</string>
     <string name="camera_preview_size">ຂະໜາດການເບິ່ງ</string>
     <string name="widget_home_camera">ກ້ອງເຮືອນອັດສະລິຍະ</string>
     <string name="widget_home_devices_scenes">ອຸປະກອນ ແລະສາກຂອງເຮືອນອັດສະລິຍະ</string>

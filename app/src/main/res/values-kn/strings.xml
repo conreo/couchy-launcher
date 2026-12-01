@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">ಕೀಬೋರ್ಡ್ ಭಾಷೆಗಳು</string>
     <string name="shortcut_screensaver">ಸ್ಕ್ರೀನ್ ಸೇವರ್ ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="shortcut_power_timeout">ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಆಫ್ ಮಾಡಿ</string>
+    <string name="shortcut_restart">ಮರುಪ್ರಾರಂಭಿಸಿ</string>
     <string name="power_timeout_never">ಎಂದಿಗೂ ಇಲ್ಲ</string>
     <string name="wizard_language_title">ಯಾವ ಭಾಷೆಯನ್ನು Couchy ಬಳಸಬೇಕು?</string>
     <string name="wizard_developer_options">ಡೆವಲಪರ್ ಆಯ್ಕೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ವಿಜೆಟ್‌ಗಳು</string>
     <string name="camera_preview_workflow">ಕ್ಯಾಮೆರಾ ಪೂರ್ವವೀಕ್ಷಣೆ ಕ್ರಮ</string>
+    <string name="camera_preview_trigger_device">ಟ್ರಿಗರ್ ಸಾಧನವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="camera_preview_no_trigger_events">ಈ ಸಾಧನಕ್ಕೆ ಬೆಂಬಲಿತ ಟ್ರಿಗರ್ ಈವೆಂಟ್‌ಗಳಿಲ್ಲ.</string>
+    <string name="camera_trigger_motion_detected">ಚಲನೆ ಪತ್ತೆಯಾಗಿದೆ</string>
+    <string name="camera_trigger_doorbell_ring">ಬಾಗಿಲಿನ ಗಂಟೆ ಮೊಳಗಿದೆ</string>
     <string name="camera_preview_trigger">ಪ್ರಚೋದಕ ಈವೆಂಟ್ ಆಯ್ಕೆಮಾಡಿ</string>
     <string name="camera_preview_choose_camera">ಕ್ಯಾಮೆರಾ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="camera_preview_clear_workflow">ಕಾರ್ಯವಿಧಾನವನ್ನು ತೆರವುಗೊಳಿಸಿ</string>
     <string name="camera_preview_size">ಪೂರ್ವವೀಕ್ಷಣೆಯ ಗಾತ್ರ</string>
     <string name="widget_home_camera">ಸ್ಮಾರ್ಟ್ ಹೋಮ್ ಕ್ಯಾಮೆರಾ</string>
     <string name="widget_home_devices_scenes">ಸ್ಮಾರ್ಟ್ ಹೋಮ್ ಸಾಧನಗಳು ಮತ್ತು ದೃಶ್ಯಗಳು</string>

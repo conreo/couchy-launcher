@@ -488,6 +488,7 @@
     <string name="shortcut_keyboard_languages">Bahasa papan kekunci</string>
     <string name="shortcut_screensaver">Pilih penyelamat skrin</string>
     <string name="shortcut_power_timeout">Matikan secara automatik</string>
+    <string name="shortcut_restart">Mulakan semula</string>
     <string name="power_timeout_never">tidak pernah</string>
     <string name="wizard_language_title">Bahasa manakah yang patut Couchy gunakan?</string>
     <string name="wizard_developer_options">Dayakan pilihan Pembangun</string>
@@ -565,8 +566,13 @@
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widget</string>
     <string name="camera_preview_workflow">Aliran kerja pratonton kamera</string>
+    <string name="camera_preview_trigger_device">Pilih peranti pencetus</string>
+    <string name="camera_preview_no_trigger_events">Tiada peristiwa pencetus yang disokong untuk peranti ini.</string>
+    <string name="camera_trigger_motion_detected">Gerakan dikesan</string>
+    <string name="camera_trigger_doorbell_ring">Loceng pintu berbunyi</string>
     <string name="camera_preview_trigger">Pilih peristiwa pencetus</string>
     <string name="camera_preview_choose_camera">Pilih kamera</string>
+    <string name="camera_preview_clear_workflow">Kosongkan aliran kerja</string>
     <string name="camera_preview_size">Saiz pratonton</string>
     <string name="widget_home_camera">Kamera rumah pintar</string>
     <string name="widget_home_devices_scenes">Peranti dan babak rumah pintar</string>

@@ -163,6 +163,7 @@ internal fun SettingsSheet(
     updatePrompt: AppUpdatePrompt?,
     initialScreen: SettingsScreen = SettingsScreen.Main,
     initialPhotoWidgetSlot: Int? = null,
+    initialWidgetSlot: Int? = null,
     homeAssistant: HomeAssistant?,
     onHomeCredentialsChanged: () -> Unit,
     weatherStatus: Int? = null,
@@ -528,6 +529,7 @@ internal fun SettingsSheet(
                     SettingsScreen.Widgets -> WidgetsSettings(
                         config.widgets, apps, store, config.vpnApp, homeAssistant, config.homeAssistant.favorites,
                         config.homeAssistant.includeRoomName, smartHomeWidgetCapacity,
+                        initialSlot = initialWidgetSlot,
                         onOpenSmartHomeSettings = { openSettings(SettingsScreen.SmartHome) },
                     ) { slot ->
                         photoWidgetSlot = slot
