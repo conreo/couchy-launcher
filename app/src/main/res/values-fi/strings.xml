@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Valitse yksi tai useampi valokuva satunnaistoistoa varten.</string>
     <string name="pick_photo_folder_sub">Näytä kuvat tästä kansiosta satunnaisessa järjestyksessä.</string>
     <string name="screensaver_section">Näytönsäästäjä</string>
-    <string name="aerial_title">Ilmanäkymät</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Ei asennettu – hanki se Play Kaupasta</string>
     <string name="aerial_open_sub">Avaa sovellus hallita sen videoita ja asetuksia</string>
     <!-- Settings: status bar -->
