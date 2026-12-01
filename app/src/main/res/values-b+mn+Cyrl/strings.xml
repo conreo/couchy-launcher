@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Видео дамжуулж байна</string>
     <string name="cat_games">Тоглоомууд</string>
@@ -21,7 +20,6 @@
     <string name="off">Унтраах</string>
     <string name="minutes_short">%1$d мин</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Сүлжээ</string>
     <string name="cd_settings">Тохиргоо</string>
     <string name="cd_weather">Цаг агаар</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Цуглуулга</string>
     <string name="aerial_restart_playback">Агаараас тоглуулахыг дахин эхлүүлнэ үү</string>
     <string name="speed_label">Тоглуулах хурд</string>
-    <string name="aerial_src_all">Бүгд (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Нийгэмлэг 1 (20)</string>
-    <string name="aerial_src_comm2">Нийгэмлэг 2 (18)</string>
+    <string name="aerial_src_all">Бүгд</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Нийгэмлэг %1$d</string>
     <string name="color_gradient">Өнгөний градиент</string>
     <string name="preset_label">Өнгөний урьдчилан тохируулсан</string>
     <string name="pick_video">Видео сонгох...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Холимог дахин тоглуулахын тулд нэг буюу хэд хэдэн зураг сонгоно уу.</string>
     <string name="pick_photo_folder_sub">Энэ фолдерын зургуудыг хольсон дарааллаар харуул.</string>
     <string name="screensaver_section">Дэлгэц амраагч</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Суулгаагүй байна - Play Store-оос аваарай</string>
     <string name="aerial_open_sub">Видео болон тохиргоог нь удирдахын тулд програмыг нээнэ үү</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Дараагийн 7 хоног</string>
     <string name="weather_forecast_no_data">Урьдчилан таамаглах боломжгүй</string>
     <string name="weather_forecast_view">Урьдчилан таамаглах үзэл</string>
-    <string name="weather_forecast_both">Хоёулаа</string>
+    <string name="weather_forecast_both">Цаг тутамд ба өдөр бүр</string>
     <string name="weather_forecast_hours_only">Зөвхөн цаг тутамд</string>
     <string name="weather_forecast_days_only">Зөвхөн өдөр бүр</string>
     <string name="weather_forecast_icons">Урьдчилан таамаглах дүрс тэмдэг</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Ямар ч үзэгдэл байхгүй.</string>
     <string name="widget_scene_connect">Үзэгдэл сонгохын тулд Home Assistant-г холбоно уу.</string>
     <string name="widget_scene_activated">Үзэгдэл идэвхжсэн.</string>
+    <string name="fire_tv_shortcuts">Fire TV товчлол</string>
+    <string name="fire_tv_calibrate_display">Дэлгэцийг тохируулах</string>
+    <string name="fire_tv_calibrate_path">Fire TV тохиргооноос Дэлгэц ба дуу чимээ → Дэлгэц → Дэлгэц тохируулахыг сонгоно уу.</string>
+    <string name="fire_tv_keyboard_unavailable">Энэ Fire TV дээр суурилагдсан гарын хэлний тусдаа тохиргоог хийх боломжгүй.</string>
+    <string name="fire_tv_screensaver_path">Fire TV тохиргооноос дэлгэц амраагчийн сонголтуудын хувьд Дэлгэц ба Дууг сонгоно уу.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Орчны хугацаа хэтэрсэн</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV-г бага чадлын горимд орох үед тохируулахын тулд Нарийвчилсан тохиргоо → Орчны туршлагын хугацаа дууссаныг сонгоно уу.</string>
+    <string name="fire_tv_timeout_unavailable">Энэ Fire TV нь тэжээлийн завсарлагааны тохиргооны хуудсыг харуулахгүй.</string>
+    <string name="fire_tv_restart_path">Миний Fire TV дотроос Дахин эхлүүлэхийг сонгоно уу.</string>
+    <string name="item_fire_tv_settings">Fire TV тохиргоо</string>
+    <string name="fire_home_developer_steps">Хэрэв Хөгжүүлэгчийн сонголтуудыг нуусан бол Миний Fire TV → Тухай хэсгийг нээгээд төхөөрөмжийн нэрийг сонгоод OK долоон удаа дар.</string>
+    <string name="fire_home_enable_adb">ADB дибаг хийхийг идэвхжүүлнэ үү</string>
+    <string name="fire_home_adb_steps">Миний Fire TV → Хөгжүүлэгчийн сонголтууд дотроос ADB дибаг хийхийг асаагаад Буцах товчийг дарна уу.</string>
+    <string name="fire_home_install">Home on Fire татаж аваад суулгана уу</string>
+    <string name="fire_home_download">Home on Fire татаж авах</string>
+    <string name="fire_home_allow_install">Fire TV тохиргооноос Couchy-д үл мэдэгдэх програм суулгахыг зөвшөөрч, энд буцаж ирнэ үү.</string>
+    <string name="fire_home_downloading">Home on Fire татаж байна…</string>
+    <string name="fire_home_handoff">Хандалтын үйлчилгээг идэвхжүүлж, зорилтот програмаар Couchy Launcher-г сонгоод Нүүр хуудас солихыг идэвхжүүлнэ үү.</string>
+    <string name="fire_home_unverified">Couchy нь Home on Fire-н энэ хуулбарыг баталгаажуулж чадсангүй. Үргэлжлүүлэхийн тулд албан ёсны хувилбарыг суулгана уу.</string>
+    <string name="fire_home_grant_failed">Fire TV нь Home on Fire-д шаардлагатай зөвшөөрлийг өгөөгүй.</string>
+    <string name="fire_home_adb_external">Энэ Fire TV нь дотоод ADB холболтыг хүлээн аваагүй. Утасны удирдамжийг ашиглах эсвэл ADB дээр холбогдсон компьютерээс тушаалыг ажиллуул.</string>
+    <string name="fire_home_installer_done">Суулгасны дараа шидтэн рүү буцахын тулд суулгагчаас Done гэснийг сонго.</string>
+    <string name="fire_home_phone_title">Утсаараа зөвшөөрөл өгнө үү</string>
+    <string name="fire_home_phone_instructions">Нэг сүлжээнд байгаа утсаар кодыг сканнердах. Тушаалыг ажиллуулахын тулд гарын авлагыг дагаж, энд Done-г сонгоно уу.</string>
+    <string name="fire_home_phone_unavailable">Утасны хөтөч нь дотоод Wi-Fi эсвэл Ethernet холболттой байх шаардлагатай. Та энэ тушаалыг ADB-ээр холбогдсон компьютерээс ажиллуулж, дараа нь Done-г сонго.</string>
+    <string name="fire_home_phone_qr">Home on Fire утасны гарын авлагын QR код</string>
+    <string name="fire_home_grant_pending">Зөвшөөрөл нь байхгүй хэвээр байна. Энэ Fire TV дээр командыг ажиллуулж, дараа нь Done-г дахин сонгоно уу.</string>
+    <string name="fire_home_try_on_tv">Энэ зурагтаар үзээрэй</string>
+    <string name="fire_home_open">Home on Fire нээх</string>
+    <string name="fire_home_guide_title">Home on Fire · Couchy Launcher-г тохируулах</string>
+    <string name="fire_home_guide_heading">Home on Fire-г тохируулах</string>
+    <string name="fire_home_guide_intro">Утас болон Fire TV-аа нэг сүлжээнд байлга. Couchy хөтөчийг нээлттэй орхиж, Home on Fire суулгасан, ADB дибаг асаалттай байгаа эсэхийг шалгана уу.</string>
+    <string name="fire_home_guide_install">atvTools-г утсан дээрээ суулгана уу.</string>
+    <string name="fire_home_guide_connect">atvTools-г нээж, Fire TV-ээ сонгоно уу. Хэрэв энэ нь харагдахгүй бол энэ хаягийг ашиглан нэмнэ үү:</string>
+    <string name="fire_home_guide_address">Fire TV тохиргоо болон 5555 порт дээр үзүүлсэн IP хаягийг ашиглана уу.</string>
+    <string name="fire_home_guide_authorize">Зурагт дээр Fire TV дибаг хийхийг зөвшөөрөхийг хүсвэл \"Зөвшөөрөх\" гэснийг сонгоно уу. Хэрэв асуувал iPhone дээр atvTools-д дотоод сүлжээнд хандахыг зөвшөөрнө үү.</string>
+    <string name="fire_home_guide_run">atvTools дээр Shell-ийг нээж, энэ командыг оруулаад ажиллуул.</string>
+    <string name="fire_home_guide_copy">Хуулах тушаал</string>
+    <string name="fire_home_guide_copied">Хууллаа.</string>
+    <string name="fire_home_guide_manual_copy">Сонгосон командыг удаан дарж, дараа нь Хуулахыг товшино уу.</string>
+    <string name="fire_home_guide_finish">On the TV, select Done. Couchy зөвшөөрлийг баталгаажуулах үед Нээлттэй Home on Fire-г сонгоод, түүний хүртээмжийн үйлчилгээг идэвхжүүлж, зорилтот апп болгон Couchy Launcher-г сонгоно уу.</string>
 </resources>
