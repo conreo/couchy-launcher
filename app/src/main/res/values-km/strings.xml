@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">ជ្រើសរើសរូបថតមួយ ឬច្រើនសម្រាប់ការចាក់សារឡើងវិញ។</string>
     <string name="pick_photo_folder_sub">បង្ហាញរូបថតពីថតនេះតាមលំដាប់លំដោយ។</string>
     <string name="screensaver_section">ធាតុរក្សាអេក្រង់</string>
-    <string name="aerial_title">ទិដ្ឋភាពពីលើអាកាស</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">មិន​បាន​ដំឡើង — យក​វា​ពី Play Store</string>
     <string name="aerial_open_sub">បើកកម្មវិធីដើម្បីគ្រប់គ្រងវីដេអូ និងការកំណត់របស់វា។</string>
     <!-- Settings: status bar -->
