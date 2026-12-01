@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Coleção</string>
     <string name="aerial_restart_playback">Reiniciar os vídeos aéreos</string>
     <string name="speed_label">Velocidade de reprodução</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Todos</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Comunidade %1$d</string>
     <string name="color_gradient">Gradiente de cor</string>
     <string name="preset_label">Predefinição de cor</string>
     <string name="pick_video">Escolher um vídeo…</string>
