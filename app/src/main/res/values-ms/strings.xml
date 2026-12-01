@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">7 hari seterusnya</string>
     <string name="weather_forecast_no_data">Ramalan tidak tersedia</string>
     <string name="weather_forecast_view">Pandangan ramalan</string>
-    <string name="weather_forecast_both">Kedua-duanya</string>
+    <string name="weather_forecast_both">Setiap jam dan setiap hari</string>
     <string name="weather_forecast_hours_only">Setiap jam sahaja</string>
     <string name="weather_forecast_days_only">Harian sahaja</string>
     <string name="weather_forecast_icons">Ikon ramalan</string>

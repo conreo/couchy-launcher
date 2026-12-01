@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Наступні 7 днів</string>
     <string name="weather_forecast_no_data">Прогноз недоступний</string>
     <string name="weather_forecast_view">Перегляд прогнозу</string>
-    <string name="weather_forecast_both">Обидва</string>
+    <string name="weather_forecast_both">Щогодини та щодня</string>
     <string name="weather_forecast_hours_only">Тільки щогодини</string>
     <string name="weather_forecast_days_only">Тільки щодня</string>
     <string name="weather_forecast_icons">Прогноз ікон</string>

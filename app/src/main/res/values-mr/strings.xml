@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">पुढील ७ दिवस</string>
     <string name="weather_forecast_no_data">अंदाज अनुपलब्ध</string>
     <string name="weather_forecast_view">अंदाज दृश्य</string>
-    <string name="weather_forecast_both">दोन्ही</string>
+    <string name="weather_forecast_both">तासानुसार आणि दिवसानुसार</string>
     <string name="weather_forecast_hours_only">फक्त तासाला</string>
     <string name="weather_forecast_days_only">रोज फक्त</string>
     <string name="weather_forecast_icons">अंदाज चिन्ह</string>

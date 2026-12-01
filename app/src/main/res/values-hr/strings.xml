@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Sljedećih 7 dana</string>
     <string name="weather_forecast_no_data">Prognoza nije dostupna</string>
     <string name="weather_forecast_view">Prikaz prognoze</string>
-    <string name="weather_forecast_both">oboje</string>
+    <string name="weather_forecast_both">Po satu i po danu</string>
     <string name="weather_forecast_hours_only">Samo na sat</string>
     <string name="weather_forecast_days_only">Samo dnevno</string>
     <string name="weather_forecast_icons">Ikone prognoze</string>

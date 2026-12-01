@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">الأيام السبعة القادمة</string>
     <string name="weather_forecast_no_data">التوقعات غير متاحة</string>
     <string name="weather_forecast_view">عرض التوقعات</string>
-    <string name="weather_forecast_both">كلاهما</string>
+    <string name="weather_forecast_both">بالساعة وباليوم</string>
     <string name="weather_forecast_hours_only">بالساعة فقط</string>
     <string name="weather_forecast_days_only">يومي فقط</string>
     <string name="weather_forecast_icons">أيقونات التوقعات</string>

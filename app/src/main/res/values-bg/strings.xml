@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Следващите 7 дни</string>
     <string name="weather_forecast_no_data">Няма налична прогноза</string>
     <string name="weather_forecast_view">Изглед на прогнозата</string>
-    <string name="weather_forecast_both">И двете</string>
+    <string name="weather_forecast_both">По часове и по дни</string>
     <string name="weather_forecast_hours_only">Само на час</string>
     <string name="weather_forecast_days_only">Само ежедневно</string>
     <string name="weather_forecast_icons">Икони за прогнози</string>

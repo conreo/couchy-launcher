@@ -1693,6 +1693,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         view = config.weatherForecastView,
                         iconStyle = config.weatherForecastIconStyle,
                         h24 = config.h24,
+                        stale = weatherResult?.failure == WeatherFailure.ForecastUnavailable,
                         onDismiss = { showForecast = false },
                     )
                 }

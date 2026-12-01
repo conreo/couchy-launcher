@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Järgmised 7 päeva</string>
     <string name="weather_forecast_no_data">Prognoos pole saadaval</string>
     <string name="weather_forecast_view">Prognoosivaade</string>
-    <string name="weather_forecast_both">Mõlemad</string>
+    <string name="weather_forecast_both">Tunniti ja päeviti</string>
     <string name="weather_forecast_hours_only">Ainult tunnis</string>
     <string name="weather_forecast_days_only">Ainult iga päev</string>
     <string name="weather_forecast_icons">Prognoosi ikoonid</string>

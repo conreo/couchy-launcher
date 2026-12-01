@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Prossimi 7 giorni</string>
     <string name="weather_forecast_no_data">Previsioni non disponibili</string>
     <string name="weather_forecast_view">Vista delle previsioni</string>
-    <string name="weather_forecast_both">Entrambe</string>
+    <string name="weather_forecast_both">Orarie e giornaliere</string>
     <string name="weather_forecast_hours_only">Solo orarie</string>
     <string name="weather_forecast_days_only">Solo giornaliere</string>
     <string name="weather_forecast_icons">Icone delle previsioni</string>

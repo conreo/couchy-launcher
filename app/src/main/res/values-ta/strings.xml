@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">அடுத்த 7 நாட்கள்</string>
     <string name="weather_forecast_no_data">முன்னறிவிப்பு கிடைக்கவில்லை</string>
     <string name="weather_forecast_view">முன்னறிவிப்பு பார்வை</string>
-    <string name="weather_forecast_both">இரண்டும்</string>
+    <string name="weather_forecast_both">மணிநேர மற்றும் தினசரி</string>
     <string name="weather_forecast_hours_only">மணிநேரம் மட்டுமே</string>
     <string name="weather_forecast_days_only">தினசரி மட்டும்</string>
     <string name="weather_forecast_icons">முன்னறிவிப்பு சின்னங்கள்</string>

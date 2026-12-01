@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Ďalších 7 dní</string>
     <string name="weather_forecast_no_data">Predpoveď nie je k dispozícii</string>
     <string name="weather_forecast_view">Pohľad na predpoveď</string>
-    <string name="weather_forecast_both">Obaja</string>
+    <string name="weather_forecast_both">Po hodinách a po dňoch</string>
     <string name="weather_forecast_hours_only">Len každú hodinu</string>
     <string name="weather_forecast_days_only">Len denne</string>
     <string name="weather_forecast_icons">Ikony predpovede</string>

@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">తదుపరి 7 రోజులు</string>
     <string name="weather_forecast_no_data">సూచన అందుబాటులో లేదు</string>
     <string name="weather_forecast_view">సూచన వీక్షణ</string>
-    <string name="weather_forecast_both">రెండూ</string>
+    <string name="weather_forecast_both">గంటలవారీగా మరియు రోజువారీగా</string>
     <string name="weather_forecast_hours_only">గంటకు మాత్రమే</string>
     <string name="weather_forecast_days_only">రోజువారీ మాత్రమే</string>
     <string name="weather_forecast_icons">సూచన చిహ్నాలు</string>

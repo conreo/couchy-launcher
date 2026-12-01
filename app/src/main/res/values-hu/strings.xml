@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Következő 7 nap</string>
     <string name="weather_forecast_no_data">Az előrejelzés nem érhető el</string>
     <string name="weather_forecast_view">Előrejelzési nézet</string>
-    <string name="weather_forecast_both">Mindkettőt</string>
+    <string name="weather_forecast_both">Óránként és naponta</string>
     <string name="weather_forecast_hours_only">Csak óránként</string>
     <string name="weather_forecast_days_only">Csak naponta</string>
     <string name="weather_forecast_icons">Előrejelzés ikonok</string>

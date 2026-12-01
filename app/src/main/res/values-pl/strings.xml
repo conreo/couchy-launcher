@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Najbliższe 7 dni</string>
     <string name="weather_forecast_no_data">Prognoza niedostępna</string>
     <string name="weather_forecast_view">Widok prognozy</string>
-    <string name="weather_forecast_both">Oba</string>
+    <string name="weather_forecast_both">Godzinowa i dzienna</string>
     <string name="weather_forecast_hours_only">Tylko godzinowa</string>
     <string name="weather_forecast_days_only">Tylko dzienna</string>
     <string name="weather_forecast_icons">Ikony pogody</string>

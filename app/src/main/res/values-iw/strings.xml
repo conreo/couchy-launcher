@@ -357,7 +357,7 @@
     <string name="weather_forecast_daily">7 הימים הקרובים</string>
     <string name="weather_forecast_no_data">התחזית אינה זמינה</string>
     <string name="weather_forecast_view">תצוגת התחזית</string>
-    <string name="weather_forecast_both">שתיהן</string>
+    <string name="weather_forecast_both">לפי שעה ולפי יום</string>
     <string name="weather_forecast_hours_only">לפי שעה בלבד</string>
     <string name="weather_forecast_days_only">לפי יום בלבד</string>
     <string name="weather_forecast_icons">סמלי התחזית</string>

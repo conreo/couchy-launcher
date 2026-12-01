@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">ಮುಂದಿನ 7 ದಿನಗಳು</string>
     <string name="weather_forecast_no_data">ಮುನ್ಸೂಚನೆ ಲಭ್ಯವಿಲ್ಲ</string>
     <string name="weather_forecast_view">ಮುನ್ಸೂಚನೆ ನೋಟ</string>
-    <string name="weather_forecast_both">ಎರಡೂ</string>
+    <string name="weather_forecast_both">ಗಂಟೆವಾರು ಮತ್ತು ದಿನವಾರು</string>
     <string name="weather_forecast_hours_only">ಗಂಟೆಗೆ ಮಾತ್ರ</string>
     <string name="weather_forecast_days_only">ಪ್ರತಿದಿನ ಮಾತ್ರ</string>
     <string name="weather_forecast_icons">ಮುನ್ಸೂಚನೆ ಐಕಾನ್‌ಗಳು</string>

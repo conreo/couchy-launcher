@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Kwanaki 7 masu zuwa</string>
     <string name="weather_forecast_no_data">Babu hasashe</string>
     <string name="weather_forecast_view">Kallon hasashen</string>
-    <string name="weather_forecast_both">Duka</string>
+    <string name="weather_forecast_both">Kowace sa\'a da kowace rana</string>
     <string name="weather_forecast_hours_only">Sa\'a kawai</string>
     <string name="weather_forecast_days_only">Kullum kawai</string>
     <string name="weather_forecast_icons">Gumakan tsinkaya</string>

@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Næste 7 dage</string>
     <string name="weather_forecast_no_data">Prognose er ikke tilgængelig</string>
     <string name="weather_forecast_view">Vejrudsigt</string>
-    <string name="weather_forecast_both">Begge dele</string>
+    <string name="weather_forecast_both">Time for time og dag for dag</string>
     <string name="weather_forecast_hours_only">Kun hver time</string>
     <string name="weather_forecast_days_only">Kun dagligt</string>
     <string name="weather_forecast_icons">Prognose ikoner</string>

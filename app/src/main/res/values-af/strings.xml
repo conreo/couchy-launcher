@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Volgende 7 dae</string>
     <string name="weather_forecast_no_data">Voorspelling nie beskikbaar nie</string>
     <string name="weather_forecast_view">Voorspelling aansig</string>
-    <string name="weather_forecast_both">Albei</string>
+    <string name="weather_forecast_both">Uurliks en daagliks</string>
     <string name="weather_forecast_hours_only">Slegs uurliks</string>
     <string name="weather_forecast_days_only">Slegs daagliks</string>
     <string name="weather_forecast_icons">Voorspelling ikone</string>

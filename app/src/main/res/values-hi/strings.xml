@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">अगले 7 दिन</string>
     <string name="weather_forecast_no_data">पूर्वानुमान उपलब्ध नहीं है</string>
     <string name="weather_forecast_view">पूर्वानुमान का दृश्य</string>
-    <string name="weather_forecast_both">दोनों</string>
+    <string name="weather_forecast_both">घंटेवार और दिनवार</string>
     <string name="weather_forecast_hours_only">केवल घंटेवार</string>
     <string name="weather_forecast_days_only">केवल दिनवार</string>
     <string name="weather_forecast_icons">पूर्वानुमान के चिह्न</string>

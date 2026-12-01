@@ -323,7 +323,7 @@
     <string name="weather_forecast_daily">未来 7 天</string>
     <string name="weather_forecast_no_data">预报暂不可用</string>
     <string name="weather_forecast_view">预报视图</string>
-    <string name="weather_forecast_both">同时显示</string>
+    <string name="weather_forecast_both">逐小时和逐日</string>
     <string name="weather_forecast_hours_only">仅逐小时</string>
     <string name="weather_forecast_days_only">仅逐日</string>
     <string name="weather_forecast_icons">预报图标</string>

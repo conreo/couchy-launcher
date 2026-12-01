@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Următoarele 7 zile</string>
     <string name="weather_forecast_no_data">Prognoza indisponibilă</string>
     <string name="weather_forecast_view">Vizualizare prognoză</string>
-    <string name="weather_forecast_both">ambele</string>
+    <string name="weather_forecast_both">Pe ore și pe zile</string>
     <string name="weather_forecast_hours_only">Numai pe oră</string>
     <string name="weather_forecast_days_only">Doar zilnic</string>
     <string name="weather_forecast_icons">Pictograme de prognoză</string>

@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">આગામી 7 દિવસ</string>
     <string name="weather_forecast_no_data">અનુમાન અનુપલબ્ધ</string>
     <string name="weather_forecast_view">આગાહી દૃશ્ય</string>
-    <string name="weather_forecast_both">બંને</string>
+    <string name="weather_forecast_both">કલાકદીઠ અને દૈનિક</string>
     <string name="weather_forecast_hours_only">માત્ર કલાકદીઠ</string>
     <string name="weather_forecast_days_only">માત્ર દૈનિક</string>
     <string name="weather_forecast_icons">આગાહી ચિહ્નો</string>

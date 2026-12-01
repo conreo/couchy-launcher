@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Els propers 7 dies</string>
     <string name="weather_forecast_no_data">Previsió no disponible</string>
     <string name="weather_forecast_view">Vista de previsió</string>
-    <string name="weather_forecast_both">Tots dos</string>
+    <string name="weather_forecast_both">Per hores i per dies</string>
     <string name="weather_forecast_hours_only">Només per hores</string>
     <string name="weather_forecast_days_only">Només diari</string>
     <string name="weather_forecast_icons">Icones de previsió</string>

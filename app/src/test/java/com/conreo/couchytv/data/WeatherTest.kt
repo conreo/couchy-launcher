@@ -123,6 +123,52 @@ class WeatherTest {
         assertEquals(WeatherResult(null, WeatherFailure.ForecastUnavailable), forecastDown.fetch(manual))
     }
 
+    @Test fun forecastFailoverUsesSameLocationAndReturnsToOpenMeteo() {
+        val request = WeatherRequest.from(enabled.copy(weatherUnit = 1))!!
+        var primary = WeatherHttpResponse(status = 503)
+        var fallbackCalls = 0
+        val met = WeatherData(70.0, 65.0, 71.0, WeatherIconKind.Clear, 1000L, provider = WeatherProvider.MetNorway)
+        val client = WeatherClient(get = { primary }, now = { 1000L })
+        fun fetch() = client.fetch(request, metForecast = { lat, lon, unit, _, _ ->
+            assertEquals(request.lat, lat, 0.0)
+            assertEquals(request.lon, lon, 0.0)
+            assertEquals(request.unit, unit)
+            fallbackCalls++
+            met
+        })
+        assertEquals(WeatherResult(met), fetch())
+        primary = WeatherHttpResponse(response, 200)
+        assertEquals(WeatherProvider.OpenMeteo, fetch().data?.provider)
+        assertEquals(1, fallbackCalls)
+        primary = WeatherHttpResponse("invalid", 200)
+        assertEquals(WeatherResult(met), fetch())
+        assertEquals(2, fallbackCalls)
+    }
+
+    @Test fun metForecastHandlesTimezoneUnitsSymbolsAndMissingProbabilities() {
+        val body = """
+            {"properties":{"timeseries":[
+              {"time":"2026-12-01T23:00:00Z","data":{"instant":{"details":{"air_temperature":10}},"next_1_hours":{"summary":{"symbol_code":"clearsky_night"}}}},
+              {"time":"2026-12-02T00:00:00Z","data":{"instant":{"details":{"air_temperature":8}},"next_1_hours":{"summary":{"symbol_code":"lightrain"}}}},
+              {"time":"2026-12-02T03:00:00Z","data":{"instant":{"details":{"air_temperature":-1}},"next_6_hours":{"summary":{"symbol_code":"heavysnow"}}}}
+            ]}}
+        """.trimIndent()
+        val now = java.time.Instant.parse("2026-12-01T23:30:00Z").toEpochMilli()
+        val zone = java.time.ZoneId.of("America/New_York")
+        val data = decodeMetForecast(body, 1, now, zone)!!
+        assertEquals(WeatherProvider.MetNorway, data.provider)
+        assertEquals(50.0, data.temp, 0.01)
+        assertEquals(30.2, data.low, 0.01)
+        assertEquals(WeatherIconKind.Clear, data.kind)
+        assertFalse(data.isDay)
+        assertEquals(java.time.LocalTime.of(19, 0), data.hourly.first().time)
+        assertEquals(WeatherIconKind.Snow, data.daily.single().kind)
+        assertTrue(data.hourly.all { it.precipChance == -1 })
+        assertEquals(-1, data.daily.single().precipChance)
+        assertNull(decodeMetForecast(body, 0, now + 48 * 3_600_000, zone))
+        assertTrue(metForecastUrl(-40.12999, 74.00999).endsWith("?lat=-40.12&lon=74"))
+    }
+
     @Test fun incompleteForecastDoesNotDisplayZeroDegrees() {
         val client = WeatherClient(get = { WeatherHttpResponse("""{"current":{}}""") })
         assertEquals(

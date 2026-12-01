@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Kitas 7 dienas</string>
     <string name="weather_forecast_no_data">Prognozė nepasiekiama</string>
     <string name="weather_forecast_view">Prognozės vaizdas</string>
-    <string name="weather_forecast_both">Abu</string>
+    <string name="weather_forecast_both">Pagal valandas ir dienas</string>
     <string name="weather_forecast_hours_only">Tik kas valandą</string>
     <string name="weather_forecast_days_only">Tik kasdien</string>
     <string name="weather_forecast_icons">Prognozės piktogramos</string>

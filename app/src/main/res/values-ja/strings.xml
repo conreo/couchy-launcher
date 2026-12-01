@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">これから7日間</string>
     <string name="weather_forecast_no_data">予報を取得できません</string>
     <string name="weather_forecast_view">予報の表示</string>
-    <string name="weather_forecast_both">両方</string>
+    <string name="weather_forecast_both">時間ごとと日ごと</string>
     <string name="weather_forecast_hours_only">時間ごとのみ</string>
     <string name="weather_forecast_days_only">日ごとのみ</string>
     <string name="weather_forecast_icons">予報アイコン</string>

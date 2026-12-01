@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Келесі 7 күн</string>
     <string name="weather_forecast_no_data">Болжам қолжетімді емес</string>
     <string name="weather_forecast_view">Болжам көрінісі</string>
-    <string name="weather_forecast_both">Екеуі де</string>
+    <string name="weather_forecast_both">Сағаттық және күндік</string>
     <string name="weather_forecast_hours_only">Тек сағат сайын</string>
     <string name="weather_forecast_days_only">Тек күнделікті</string>
     <string name="weather_forecast_icons">Болжау белгішелері</string>

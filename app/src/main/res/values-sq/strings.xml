@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">7 ditët e ardhshme</string>
     <string name="weather_forecast_no_data">Parashikimi i padisponueshëm</string>
     <string name="weather_forecast_view">Pamja e parashikimit</string>
-    <string name="weather_forecast_both">te dyja</string>
+    <string name="weather_forecast_both">Për orë dhe për ditë</string>
     <string name="weather_forecast_hours_only">Vetëm për orë</string>
     <string name="weather_forecast_days_only">Vetëm çdo ditë</string>
     <string name="weather_forecast_icons">Ikonat e parashikimit</string>

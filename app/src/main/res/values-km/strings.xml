@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">7 ថ្ងៃបន្ទាប់</string>
     <string name="weather_forecast_no_data">ការព្យាករណ៍មិនមានទេ។</string>
     <string name="weather_forecast_view">ទិដ្ឋភាពព្យាករណ៍</string>
-    <string name="weather_forecast_both">ទាំងពីរ</string>
+    <string name="weather_forecast_both">តាមម៉ោង និងតាមថ្ងៃ</string>
     <string name="weather_forecast_hours_only">រៀងរាល់ម៉ោង</string>
     <string name="weather_forecast_days_only">ប្រចាំថ្ងៃតែប៉ុណ្ណោះ</string>
     <string name="weather_forecast_icons">រូបតំណាងព្យាករណ៍</string>

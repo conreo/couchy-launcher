@@ -289,7 +289,7 @@
     <string name="weather_forecast_daily">Próximos 7 días</string>
     <string name="weather_forecast_no_data">Pronóstico no disponible</string>
     <string name="weather_forecast_view">Vista del pronóstico</string>
-    <string name="weather_forecast_both">Ambas</string>
+    <string name="weather_forecast_both">Por hora y por día</string>
     <string name="weather_forecast_hours_only">Solo por hora</string>
     <string name="weather_forecast_days_only">Solo por día</string>
     <string name="weather_forecast_icons">Iconos del pronóstico</string>

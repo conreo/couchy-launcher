@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Οι επόμενες 7 ημέρες</string>
     <string name="weather_forecast_no_data">Η πρόβλεψη δεν είναι διαθέσιμη</string>
     <string name="weather_forecast_view">Προβολή πρόβλεψης</string>
-    <string name="weather_forecast_both">Και τα δύο</string>
+    <string name="weather_forecast_both">Ωριαία και ημερήσια</string>
     <string name="weather_forecast_hours_only">Μόνο ωριαία</string>
     <string name="weather_forecast_days_only">Μόνο καθημερινά</string>
     <string name="weather_forecast_icons">εικονίδια πρόβλεψης</string>

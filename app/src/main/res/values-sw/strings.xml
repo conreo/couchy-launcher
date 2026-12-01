@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Siku 7 zijazo</string>
     <string name="weather_forecast_no_data">Utabiri haupatikani</string>
     <string name="weather_forecast_view">Mwonekano wa utabiri</string>
-    <string name="weather_forecast_both">Zote mbili</string>
+    <string name="weather_forecast_both">Kwa saa na kwa siku</string>
     <string name="weather_forecast_hours_only">Kwa saa pekee</string>
     <string name="weather_forecast_days_only">Kila siku pekee</string>
     <string name="weather_forecast_icons">Aikoni za utabiri</string>

@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Հաջորդ 7 օր</string>
     <string name="weather_forecast_no_data">Կանխատեսումն անհասանելի է</string>
     <string name="weather_forecast_view">Կանխատեսման դիտում</string>
-    <string name="weather_forecast_both">Երկուսն էլ</string>
+    <string name="weather_forecast_both">Ժամային և օրական</string>
     <string name="weather_forecast_hours_only">Միայն ժամային</string>
     <string name="weather_forecast_days_only">Միայն օրական</string>
     <string name="weather_forecast_icons">Կանխատեսման պատկերակներ</string>

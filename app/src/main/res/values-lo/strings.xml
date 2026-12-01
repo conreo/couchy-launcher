@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">7 ມື້ຕໍ່ໄປ</string>
     <string name="weather_forecast_no_data">ບໍ່ມີການຄາດຄະເນ</string>
     <string name="weather_forecast_view">ທັດສະນະການພະຍາກອນ</string>
-    <string name="weather_forecast_both">ທັງສອງ</string>
+    <string name="weather_forecast_both">ລາຍຊົ່ວໂມງ ແລະ ລາຍວັນ</string>
     <string name="weather_forecast_hours_only">ທຸກຊົ່ວໂມງເທົ່ານັ້ນ</string>
     <string name="weather_forecast_days_only">ປະຈໍາວັນເທົ່ານັ້ນ</string>
     <string name="weather_forecast_icons">ໄອຄອນພະຍາກອນ</string>

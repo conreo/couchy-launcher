@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">ඉදිරි දින 7</string>
     <string name="weather_forecast_no_data">පුරෝකථනය නොමැත</string>
     <string name="weather_forecast_view">පුරෝකථන දර්ශනය</string>
-    <string name="weather_forecast_both">දෙකම</string>
+    <string name="weather_forecast_both">පැයෙන් පැයට සහ දිනපතා</string>
     <string name="weather_forecast_hours_only">පැයකට පමණි</string>
     <string name="weather_forecast_days_only">දිනපතා පමණි</string>
     <string name="weather_forecast_icons">පුරෝකථන අයිකන</string>

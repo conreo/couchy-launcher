@@ -388,7 +388,7 @@
     <string name="weather_forecast_daily">Next 7 days</string>
     <string name="weather_forecast_no_data">Forecast unavailable</string>
     <string name="weather_forecast_view">Forecast view</string>
-    <string name="weather_forecast_both">Both</string>
+    <string name="weather_forecast_both">Hourly &amp; Daily</string>
     <string name="weather_forecast_hours_only">Hourly only</string>
     <string name="weather_forecast_days_only">Daily only</string>
     <string name="weather_forecast_icons">Forecast icons</string>

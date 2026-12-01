@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">앞으로 7일</string>
     <string name="weather_forecast_no_data">예보를 사용할 수 없음</string>
     <string name="weather_forecast_view">예보 보기</string>
-    <string name="weather_forecast_both">둘 다</string>
+    <string name="weather_forecast_both">시간별 및 일별</string>
     <string name="weather_forecast_hours_only">시간별만</string>
     <string name="weather_forecast_days_only">일별만</string>
     <string name="weather_forecast_icons">예보 아이콘</string>

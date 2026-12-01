@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">შემდეგი 7 დღე</string>
     <string name="weather_forecast_no_data">პროგნოზი მიუწვდომელია</string>
     <string name="weather_forecast_view">პროგნოზის ხედი</string>
-    <string name="weather_forecast_both">ორივე</string>
+    <string name="weather_forecast_both">საათობრივი და დღიური</string>
     <string name="weather_forecast_hours_only">მხოლოდ საათობრივი</string>
     <string name="weather_forecast_days_only">მხოლოდ ყოველდღიურად</string>
     <string name="weather_forecast_icons">პროგნოზის ხატები</string>

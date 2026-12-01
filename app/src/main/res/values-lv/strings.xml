@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Nākamās 7 dienas</string>
     <string name="weather_forecast_no_data">Prognoze nav pieejama</string>
     <string name="weather_forecast_view">Prognozes skats</string>
-    <string name="weather_forecast_both">Abi</string>
+    <string name="weather_forecast_both">Pa stundām un dienām</string>
     <string name="weather_forecast_hours_only">Tikai stundā</string>
     <string name="weather_forecast_days_only">Tikai katru dienu</string>
     <string name="weather_forecast_icons">Prognožu ikonas</string>

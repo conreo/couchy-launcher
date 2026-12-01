@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Keyingi 7 kun</string>
     <string name="weather_forecast_no_data">Prognoz mavjud emas</string>
     <string name="weather_forecast_view">Prognoz ko\'rinishi</string>
-    <string name="weather_forecast_both">Ikkalasi ham</string>
+    <string name="weather_forecast_both">Soatlik va kunlik</string>
     <string name="weather_forecast_hours_only">Faqat soatlik</string>
     <string name="weather_forecast_days_only">Faqat kundalik</string>
     <string name="weather_forecast_icons">Prognoz belgilari</string>

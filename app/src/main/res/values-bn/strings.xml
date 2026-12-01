@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">পরের ৭ দিন</string>
     <string name="weather_forecast_no_data">পূর্বাভাস অনুপলব্ধ</string>
     <string name="weather_forecast_view">পূর্বাভাস দৃশ্য</string>
-    <string name="weather_forecast_both">উভয়</string>
+    <string name="weather_forecast_both">প্রতি ঘণ্টায় ও প্রতিদিন</string>
     <string name="weather_forecast_hours_only">প্রতি ঘণ্টায় মাত্র</string>
     <string name="weather_forecast_days_only">শুধুমাত্র দৈনিক</string>
     <string name="weather_forecast_icons">পূর্বাভাস আইকন</string>

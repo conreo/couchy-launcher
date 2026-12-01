@@ -323,7 +323,7 @@
     <string name="weather_forecast_daily">7 prochains jours</string>
     <string name="weather_forecast_no_data">Prévisions indisponibles</string>
     <string name="weather_forecast_view">Affichage des prévisions</string>
-    <string name="weather_forecast_both">Les deux</string>
+    <string name="weather_forecast_both">Par heure et par jour</string>
     <string name="weather_forecast_hours_only">Par heure uniquement</string>
     <string name="weather_forecast_days_only">Par jour uniquement</string>
     <string name="weather_forecast_icons">Icônes des prévisions</string>

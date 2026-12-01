@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Komende 7 dagen</string>
     <string name="weather_forecast_no_data">Verwachting niet beschikbaar</string>
     <string name="weather_forecast_view">Weergave van verwachting</string>
-    <string name="weather_forecast_both">Beide</string>
+    <string name="weather_forecast_both">Per uur en per dag</string>
     <string name="weather_forecast_hours_only">Alleen per uur</string>
     <string name="weather_forecast_days_only">Alleen per dag</string>
     <string name="weather_forecast_icons">Weerpictogrammen</string>

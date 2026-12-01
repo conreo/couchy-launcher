@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Дараагийн 7 хоног</string>
     <string name="weather_forecast_no_data">Урьдчилан таамаглах боломжгүй</string>
     <string name="weather_forecast_view">Урьдчилан таамаглах үзэл</string>
-    <string name="weather_forecast_both">Хоёулаа</string>
+    <string name="weather_forecast_both">Цаг тутамд ба өдөр бүр</string>
     <string name="weather_forecast_hours_only">Зөвхөн цаг тутамд</string>
     <string name="weather_forecast_days_only">Зөвхөн өдөр бүр</string>
     <string name="weather_forecast_icons">Урьдчилан таамаглах дүрс тэмдэг</string>

@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Seuraavat 7 päivää</string>
     <string name="weather_forecast_no_data">Ennuste ei saatavilla</string>
     <string name="weather_forecast_view">Ennuste näkymä</string>
-    <string name="weather_forecast_both">Molemmat</string>
+    <string name="weather_forecast_both">Tunneittain ja päivittäin</string>
     <string name="weather_forecast_hours_only">Vain tunneittain</string>
     <string name="weather_forecast_days_only">Vain päivittäin</string>
     <string name="weather_forecast_icons">Ennustekuvakkeet</string>

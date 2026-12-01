@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Növbəti 7 gün</string>
     <string name="weather_forecast_no_data">Proqnoz mövcud deyil</string>
     <string name="weather_forecast_view">Proqnoz görünüşü</string>
-    <string name="weather_forecast_both">Hər ikisi</string>
+    <string name="weather_forecast_both">Saatlıq və gündəlik</string>
     <string name="weather_forecast_hours_only">Yalnız saatlıq</string>
     <string name="weather_forecast_days_only">Yalnız gündəlik</string>
     <string name="weather_forecast_icons">Proqnoz nişanları</string>

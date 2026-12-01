@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">अर्को ७ दिन</string>
     <string name="weather_forecast_no_data">पूर्वानुमान उपलब्ध छैन</string>
     <string name="weather_forecast_view">पूर्वानुमान दृश्य</string>
-    <string name="weather_forecast_both">दुबै</string>
+    <string name="weather_forecast_both">प्रतिघण्टा र दैनिक</string>
     <string name="weather_forecast_hours_only">प्रति घण्टा मात्र</string>
     <string name="weather_forecast_days_only">दैनिक मात्र</string>
     <string name="weather_forecast_icons">पूर्वानुमान आइकनहरू</string>

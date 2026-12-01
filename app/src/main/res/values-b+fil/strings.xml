@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Susunod na 7 araw</string>
     <string name="weather_forecast_no_data">Hindi available ang hula</string>
     <string name="weather_forecast_view">Pagtataya view</string>
-    <string name="weather_forecast_both">pareho</string>
+    <string name="weather_forecast_both">Oras-oras at araw-araw</string>
     <string name="weather_forecast_hours_only">Oras-oras lang</string>
     <string name="weather_forecast_days_only">Araw-araw lang</string>
     <string name="weather_forecast_icons">Mga icon ng pagtataya</string>

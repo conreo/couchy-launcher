@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">അടുത്ത 7 ദിവസം</string>
     <string name="weather_forecast_no_data">പ്രവചനം ലഭ്യമല്ല</string>
     <string name="weather_forecast_view">പ്രവചന കാഴ്ച</string>
-    <string name="weather_forecast_both">രണ്ടും</string>
+    <string name="weather_forecast_both">മണിക്കൂർവാരിയും ദിവസവാരിയും</string>
     <string name="weather_forecast_hours_only">മണിക്കൂറിൽ മാത്രം</string>
     <string name="weather_forecast_days_only">ദിവസേന മാത്രം</string>
     <string name="weather_forecast_icons">പ്രവചന ഐക്കണുകൾ</string>

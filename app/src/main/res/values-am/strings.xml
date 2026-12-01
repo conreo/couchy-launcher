@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">የሚቀጥሉት 7 ቀናት</string>
     <string name="weather_forecast_no_data">ትንበያ አይገኝም</string>
     <string name="weather_forecast_view">የትንበያ እይታ</string>
-    <string name="weather_forecast_both">ሁለቱም</string>
+    <string name="weather_forecast_both">በየሰዓቱ እና በየቀኑ</string>
     <string name="weather_forecast_hours_only">በሰዓት ብቻ</string>
     <string name="weather_forecast_days_only">በየቀኑ ብቻ</string>
     <string name="weather_forecast_icons">የትንበያ አዶዎች</string>

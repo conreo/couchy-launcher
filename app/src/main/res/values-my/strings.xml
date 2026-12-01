@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">နောက် ၇ ရက်</string>
     <string name="weather_forecast_no_data">ခန့်မှန်းချက် မရနိုင်ပါ။</string>
     <string name="weather_forecast_view">ခန့်မှန်းချက်မြင်ကွင်း</string>
-    <string name="weather_forecast_both">နှစ်မျိုးလုံး</string>
+    <string name="weather_forecast_both">နာရီအလိုက်နှင့် နေ့စဉ်</string>
     <string name="weather_forecast_hours_only">နာရီအလိုက်သာ</string>
     <string name="weather_forecast_days_only">နေ့စဉ်သာ</string>
     <string name="weather_forecast_icons">ခန့်မှန်းချက် သင်္ကေတများ</string>

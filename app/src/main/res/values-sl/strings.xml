@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Naslednjih 7 dni</string>
     <string name="weather_forecast_no_data">Napoved ni na voljo</string>
     <string name="weather_forecast_view">Pogled napovedi</string>
-    <string name="weather_forecast_both">Oba</string>
+    <string name="weather_forecast_both">Po urah in dnevih</string>
     <string name="weather_forecast_hours_only">Samo na uro</string>
     <string name="weather_forecast_days_only">Samo dnevno</string>
     <string name="weather_forecast_icons">Ikone napovedi</string>

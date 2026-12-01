@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">ଆଗାମୀ 7 ଦିନ |</string>
     <string name="weather_forecast_no_data">ପୂର୍ବାନୁମାନ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <string name="weather_forecast_view">ପୂର୍ବାନୁମାନ ଦୃଶ୍ୟ |</string>
-    <string name="weather_forecast_both">ଉଭୟ</string>
+    <string name="weather_forecast_both">ଘଣ୍ଟାୱାରି ଓ ଦୈନିକ</string>
     <string name="weather_forecast_hours_only">କେବଳ ଘଣ୍ଟା |</string>
     <string name="weather_forecast_days_only">କେବଳ ଦ Daily ନିକ |</string>
     <string name="weather_forecast_icons">ପୂର୍ବାନୁମାନ ଆଇକନ୍ |</string>

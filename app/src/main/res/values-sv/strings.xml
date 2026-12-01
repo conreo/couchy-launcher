@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">Nästa 7 dagar</string>
     <string name="weather_forecast_no_data">Prognos inte tillgänglig</string>
     <string name="weather_forecast_view">Prognosvy</string>
-    <string name="weather_forecast_both">Båda</string>
+    <string name="weather_forecast_both">Timvis och dagligen</string>
     <string name="weather_forecast_hours_only">Endast timme</string>
     <string name="weather_forecast_days_only">Endast dagligen</string>
     <string name="weather_forecast_icons">Prognos ikoner</string>

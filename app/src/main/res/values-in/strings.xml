@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">7 hari ke depan</string>
     <string name="weather_forecast_no_data">Prakiraan tidak tersedia</string>
     <string name="weather_forecast_view">Tampilan prakiraan</string>
-    <string name="weather_forecast_both">Keduanya</string>
+    <string name="weather_forecast_both">Per jam dan per hari</string>
     <string name="weather_forecast_hours_only">Hanya per jam</string>
     <string name="weather_forecast_days_only">Hanya per hari</string>
     <string name="weather_forecast_icons">Ikon prakiraan</string>

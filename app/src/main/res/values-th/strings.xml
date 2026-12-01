@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">7 วันข้างหน้า</string>
     <string name="weather_forecast_no_data">ไม่มีข้อมูลพยากรณ์</string>
     <string name="weather_forecast_view">รูปแบบการแสดงพยากรณ์</string>
-    <string name="weather_forecast_both">ทั้งสองแบบ</string>
+    <string name="weather_forecast_both">รายชั่วโมงและรายวัน</string>
     <string name="weather_forecast_hours_only">รายชั่วโมงเท่านั้น</string>
     <string name="weather_forecast_days_only">รายวันเท่านั้น</string>
     <string name="weather_forecast_icons">ไอคอนพยากรณ์</string>

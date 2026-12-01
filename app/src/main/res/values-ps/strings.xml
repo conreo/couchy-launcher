@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">راتلونکې 7 ورځې</string>
     <string name="weather_forecast_no_data">وړاندوینه شتون نلري</string>
     <string name="weather_forecast_view">د وړاندوینې لید</string>
-    <string name="weather_forecast_both">دواړه</string>
+    <string name="weather_forecast_both">ساعت په ساعت او ورځنی</string>
     <string name="weather_forecast_hours_only">یوازې په ساعت کې</string>
     <string name="weather_forecast_days_only">یوازې ورځنی</string>
     <string name="weather_forecast_icons">د وړاندوینې شبیه</string>

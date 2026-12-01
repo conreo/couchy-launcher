@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Önümüzdeki 7 gün</string>
     <string name="weather_forecast_no_data">Tahmin kullanılamıyor</string>
     <string name="weather_forecast_view">Tahmin görünümü</string>
-    <string name="weather_forecast_both">Her ikisi</string>
+    <string name="weather_forecast_both">Saatlik ve günlük</string>
     <string name="weather_forecast_hours_only">Yalnızca saatlik</string>
     <string name="weather_forecast_days_only">Yalnızca günlük</string>
     <string name="weather_forecast_icons">Tahmin simgeleri</string>

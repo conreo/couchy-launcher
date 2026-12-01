@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Nächste 7 Tage</string>
     <string name="weather_forecast_no_data">Vorhersage nicht verfügbar</string>
     <string name="weather_forecast_view">Vorhersageansicht</string>
-    <string name="weather_forecast_both">Beide</string>
+    <string name="weather_forecast_both">Stündlich und täglich</string>
     <string name="weather_forecast_hours_only">Nur stündlich</string>
     <string name="weather_forecast_days_only">Nur täglich</string>
     <string name="weather_forecast_icons">Vorhersagesymbole</string>

@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">Ближайшие 7 дней</string>
     <string name="weather_forecast_no_data">Прогноз недоступен</string>
     <string name="weather_forecast_view">Вид прогноза</string>
-    <string name="weather_forecast_both">Оба</string>
+    <string name="weather_forecast_both">По часам и по дням</string>
     <string name="weather_forecast_hours_only">Только почасовой</string>
     <string name="weather_forecast_days_only">Только по дням</string>
     <string name="weather_forecast_icons">Значки прогноза</string>

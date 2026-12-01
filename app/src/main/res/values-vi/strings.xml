@@ -275,7 +275,7 @@
     <string name="weather_forecast_daily">7 ngày tới</string>
     <string name="weather_forecast_no_data">Không có dự báo</string>
     <string name="weather_forecast_view">Chế độ xem dự báo</string>
-    <string name="weather_forecast_both">Cả hai</string>
+    <string name="weather_forecast_both">Theo giờ và theo ngày</string>
     <string name="weather_forecast_hours_only">Chỉ theo giờ</string>
     <string name="weather_forecast_days_only">Chỉ theo ngày</string>
     <string name="weather_forecast_icons">Biểu tượng dự báo</string>

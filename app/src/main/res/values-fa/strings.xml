@@ -385,7 +385,7 @@
     <string name="weather_forecast_daily">7 روز آینده</string>
     <string name="weather_forecast_no_data">پیش‌بینی در دسترس نیست</string>
     <string name="weather_forecast_view">نمای پیش بینی</string>
-    <string name="weather_forecast_both">هر دو</string>
+    <string name="weather_forecast_both">ساعتی و روزانه</string>
     <string name="weather_forecast_hours_only">فقط ساعتی</string>
     <string name="weather_forecast_days_only">فقط روزانه</string>
     <string name="weather_forecast_icons">نمادهای پیش بینی</string>
