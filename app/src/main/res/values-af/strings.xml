@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Kies een of meer foto\'s vir skommelterugspeel.</string>
     <string name="pick_photo_folder_sub">Wys foto\'s uit hierdie vouer in geskommelde volgorde.</string>
     <string name="screensaver_section">Skermbeveiliging</string>
-    <string name="aerial_title">Luguitsigte</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nie geïnstalleer nie – kry dit van die Play Winkel af</string>
     <string name="aerial_open_sub">Maak die toepassing oop om sy video\'s en instellings te bestuur</string>
     <!-- Settings: status bar -->
