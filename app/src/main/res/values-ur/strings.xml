@@ -186,10 +186,10 @@
     <string name="aerial_src_label">مجموعہ</string>
     <string name="aerial_restart_playback">فضائی پلے بیک دوبارہ شروع کریں۔</string>
     <string name="speed_label">پلے بیک کی رفتار</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">تمام</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">کمیونٹی %1$d</string>
     <string name="color_gradient">رنگ میلان</string>
     <string name="preset_label">رنگین پیشگی سیٹ</string>
     <string name="pick_video">ایک ویڈیو چنیں…</string>
