@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Ընտրեք մեկ կամ մի քանի լուսանկար՝ խառնված նվագարկման համար:</string>
     <string name="pick_photo_folder_sub">Ցույց տվեք այս թղթապանակից լուսանկարները խառնված հերթականությամբ:</string>
     <string name="screensaver_section">Էկրանապահ</string>
-    <string name="aerial_title">Aerial Views</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Տեղադրված չէ. ստացեք այն Play Store-ից</string>
     <string name="aerial_open_sub">Բացեք հավելվածը՝ դրա տեսանյութերն ու կարգավորումները կառավարելու համար</string>
     <!-- Settings: status bar -->
