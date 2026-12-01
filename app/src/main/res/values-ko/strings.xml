@@ -186,10 +186,10 @@
     <string name="aerial_src_label">컬렉션</string>
     <string name="aerial_restart_playback">항공 영상 재생 다시 시작</string>
     <string name="speed_label">재생 속도</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">전체</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">커뮤니티 %1$d</string>
     <string name="color_gradient">색상 그라데이션</string>
     <string name="preset_label">색상 프리셋</string>
     <string name="pick_video">동영상 선택…</string>
