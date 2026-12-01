@@ -247,6 +247,7 @@ internal val LANGUAGE_REGIONS = linkedMapOf(
     "lt" to "LT", "sq" to "AL", "et" to "EE", "lv" to "LV", "sl" to "SI",
     "ca" to "ES", "ka" to "GE", "hy" to "AM", "bs-Latn" to "BA", "mn-Cyrl" to "MN",
     "lo" to "LA", "ha-Latn" to "NG", "af" to "ZA", "ps" to "AF", "yo" to "NG",
+    "mk" to "MK", "mt" to "MT", "so" to "SO",
 )
 val LANGUAGES = LANGUAGE_REGIONS.keys.toList()
 
