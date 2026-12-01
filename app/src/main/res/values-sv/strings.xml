@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Strömmande video</string>
     <string name="cat_games">Spel</string>
@@ -21,7 +20,6 @@
     <string name="off">Av</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Nätverk</string>
     <string name="cd_settings">Inställningar</string>
     <string name="cd_weather">Väder</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Samling</string>
     <string name="aerial_restart_playback">Starta om antennuppspelning</string>
     <string name="speed_label">Uppspelningshastighet</string>
-    <string name="aerial_src_all">Alla (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Grupp 1 (20)</string>
-    <string name="aerial_src_comm2">Community 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Färggradient</string>
     <string name="preset_label">Förinställd färg</string>
     <string name="pick_video">Välj en video...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Välj en eller flera foton för blandad uppspelning.</string>
     <string name="pick_photo_folder_sub">Visa foton från den här mappen i blandad ordning.</string>
     <string name="screensaver_section">Skärmsläckare</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Inte installerat – hämta det från Play Butik</string>
     <string name="aerial_open_sub">Öppna appen för att hantera dess videor och inställningar</string>
     <!-- Settings: status bar -->
