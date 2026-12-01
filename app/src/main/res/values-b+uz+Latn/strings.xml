@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Oqimli video</string>
     <string name="cat_games">O\'yinlar</string>
     <string name="cat_music">Musiqa</string>
     <string name="cat_apps">Ilovalar</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Yarim tun</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Quyosh botishi</string>
     <string name="wp_deep">Chuqur</string>
     <string name="wp_charcoal">Ko\'mir</string>
-
     <!-- Common -->
     <string name="done">Bajarildi</string>
     <string name="save">Saqlash</string>
@@ -23,13 +20,11 @@
     <string name="back">Orqaga</string>
     <string name="off">Oʻchirilgan</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tarmoq</string>
     <string name="cd_settings">Sozlamalar</string>
     <string name="cd_weather">Ob-havo</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Ochiq</string>
     <string name="menu_reorder">Ilova tartibini o\'zgartirish</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Ilovani yoping</string>
     <string name="menu_app_info">Ilova ma\'lumotlari</string>
     <string name="menu_uninstall">Oʻchirish</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Ilovani ochib boʻlmadi</string>
     <string name="toast_no_launchable">Ilovada ishga tushiriladigan ekran yo\'q</string>
     <string name="toast_no_store">Ilovalar doʻkoni mavjud emas — ilovani qoʻlda oʻrnating</string>
     <string name="toast_no_picker">Hech qanday fayl tanlash ilovasi mavjud emas</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Sozlamalar</string>
     <string name="group_content">Tarkib</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Telegram dan yuklanmadi</string>
     <string name="toast_cloud_load_missing">Telegram Saqlangan xabarlarda Couchy zaxira nusxasi topilmadi</string>
     <string name="item_about">Haqida</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Tartib</string>
     <string name="accent_color">Urg\'u rangi</string>
@@ -174,17 +166,14 @@
     <string name="size_n">Oddiy</string>
     <string name="size_l">Katta</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ishga tushiriladi · ⓘ ilova haqida maʼlumot · savatni oʻchirish</string>
     <string name="no_section">bo\'lim yo\'q</string>
     <string name="hidden_tag">yashirin</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Bo\'lim qo\'shish</string>
     <string name="new_section">Yangi bo\'lim</string>
     <string name="rename_section">Bo\'lim nomini o\'zgartirish</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Karartma</string>
     <string name="dim_top_bottom">Yuqori va pastki</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Oʻrnatilmagan — uni Play Marketdan yuklab oling</string>
     <string name="aerial_open_sub">Uning videolari va sozlamalarini boshqarish uchun ilovani oching</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Holat panelini ko\'rsatish</string>
     <string name="show_statusbar_sub">Yashirin bo\'lsa, uni ochish uchun yuqori qatordan Yuqoriga bosing (MENU ham sozlamalarni ochadi)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Yo\'q (har bir ilovaning o\'z belgisidan foydalaning)</string>
     <string name="icon_pack_match_count">%2$d ilovalaridan %1$d mos keladi</string>
     <string name="icon_pack_empty">Hech qanday belgi toʻplami topilmadi. F-Droid yoki boshqa joydan birini oʻrnating, keyin bu yerga qayting.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versiya 1.0</string>
     <string name="about_desc">Android TV va Google TV uchun engil, bir ekranli ishga tushirgich. Hech qanday reklama, kuzatuv yo\'q, fon xizmatlari yo\'q.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">O\'rnatish ustasini qayta ishga tushiring</string>
     <string name="rerun_wizard_confirm">O\'rnatish ustasi qayta ishga tushirilsinmi?</string>
     <string name="rerun_wizard_sub">Birlamchi ishga tushirgichni sozlash va birinchi ishga tushirish bo\'yicha maslahatlar</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher ga xush kelibsiz</string>
     <string name="wizard_welcome_body">Yengil, bir ekranli ishga tushirgich: boʻlimlar boʻyicha guruhlangan ilovalaringiz, oʻzingizning fon rasmingiz va soat, tarmoq va VPN bilan toza holat qatori.</string>
