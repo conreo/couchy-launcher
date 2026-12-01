@@ -1,15 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">סטרימינג</string>
     <string name="cat_games">משחקים</string>
     <string name="cat_music">מוזיקה</string>
     <string name="cat_apps">אפליקציות</string>
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">חצות</string>
     <string name="wp_aurora">זוהר צפוני</string>
     <string name="wp_sunset">שקיעה</string>
     <string name="wp_deep">מעמקים</string>
     <string name="wp_charcoal">אפור פחם</string>
+    <!-- Common -->
     <string name="done">סיום</string>
     <string name="save">שמירה</string>
     <string name="cancel">ביטול</string>
@@ -17,10 +20,12 @@
     <string name="back">חזרה</string>
     <string name="off">כבוי</string>
     <string name="minutes_short">%1$d דק׳</string>
+    <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">רשת</string>
     <string name="cd_settings">הגדרות</string>
     <string name="cd_weather">מזג האוויר</string>
+    <!-- Long-press menu -->
     <string name="menu_open">פתיחה</string>
     <string name="menu_reorder">שינוי סדר</string>
     <string name="menu_hide">הסתרה ממסך הבית</string>
@@ -39,10 +44,12 @@
     <string name="menu_close">סגירה</string>
     <string name="menu_app_info">פרטי אפליקציה</string>
     <string name="menu_uninstall">הסרת התקנה</string>
+    <!-- Toasts -->
     <string name="toast_cannot_open">לא ניתן לפתוח את האפליקציה</string>
     <string name="toast_no_launchable">אין לאפליקציה מסך שניתן לפתוח</string>
     <string name="toast_no_store">חנות האפליקציות אינה זמינה. יש להתקין את האפליקציה ידנית.</string>
     <string name="toast_no_picker">אין בורר קבצים זמין</string>
+    <!-- Settings: main -->
     <string name="settings_title">הגדרות</string>
     <string name="group_content">תוכן</string>
     <string name="group_appearance">מראה</string>
@@ -108,6 +115,7 @@
     <string name="toast_cloud_load_fail">לא ניתן לשחזר מ־Telegram</string>
     <string name="toast_cloud_load_missing">לא נמצא גיבוי של Couchy בהודעות השמורות ב־Telegram</string>
     <string name="item_about">אודות</string>
+    <!-- Settings: display -->
     <string name="section_layout">פריסה</string>
     <string name="accent_color">צבע הדגשה</string>
     <string name="accent_blue">כחול</string>
@@ -158,12 +166,15 @@
     <string name="size_n">רגיל</string>
     <string name="size_l">גדול</string>
     <string name="size_xl">גדול מאוד</string>
+    <!-- Settings: app list -->
     <string name="app_hint">OK לפתיחה · ⓘ לפרטי אפליקציה · פח להסרה</string>
     <string name="no_section">ללא מדור</string>
     <string name="hidden_tag">מוסתר</string>
+    <!-- Settings: sections -->
     <string name="add_section">הוספת מדור</string>
     <string name="new_section">מדור חדש</string>
     <string name="rename_section">שינוי שם המדור</string>
+    <!-- Settings: wallpaper -->
     <string name="dim_label">הכהיה</string>
     <string name="dim_top_bottom">למעלה ולמטה</string>
     <string name="dim_top">למעלה</string>
@@ -228,6 +239,7 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">טרם הותקן. אפשר להתקין מחנות Play.</string>
     <string name="aerial_open_sub">פתיחת האפליקציה לניהול הסרטונים וההגדרות שלה</string>
+    <!-- Settings: status bar -->
     <string name="show_statusbar">הצגת שורת מצב</string>
     <string name="show_statusbar_sub">כשהשורה מוסתרת, לחיצה למעלה מהשורה הראשונה תציג אותה. גם MENU פותח את ההגדרות.</string>
     <string name="clock_24h">שעון בתצוגת 24 שעות</string>
@@ -276,6 +288,7 @@
     <string name="icon_pack_none">ללא חבילה (שימוש בסמל המקורי של כל אפליקציה)</string>
     <string name="icon_pack_match_count">מתאים ל־%1$d מתוך %2$d אפליקציות</string>
     <string name="icon_pack_empty">לא נמצאו חבילות סמלים. אפשר להתקין חבילה מ־F-Droid או ממקור אחר ולחזור לכאן.</string>
+    <!-- Settings: about -->
     <string name="about_version">גרסה 1.0</string>
     <string name="about_desc">משגר קל ומהיר במסך אחד ל־Android TV ול־Google TV, ללא פרסומות, מעקב או שירותי רקע.</string>
     <string name="about_foss">חופשי ובקוד פתוח</string>
@@ -285,6 +298,7 @@
     <string name="rerun_wizard">הפעלה מחדש של אשף ההגדרה</string>
     <string name="rerun_wizard_confirm">להפעיל שוב את אשף ההגדרה?</string>
     <string name="rerun_wizard_sub">בחירת מסך בית וטיפים לשימוש ראשון</string>
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">ברוכים הבאים ל־Couchy Launcher</string>
     <string name="wizard_welcome_body">משגר קל ומהיר במסך אחד, עם אפליקציות מסודרות במדורים, רקע לבחירתכם ושורת מצב עם שעון, רשת ו־VPN.</string>
     <string name="wizard_privacy_body">פרטיות: Couchy אינו מבקש הרשאות מיקום או מיקרופון. תכונות מקוונות הן לבחירתכם. שינוי מתקדם של מסך הבית מחייב אישור ניפוי באגים בטלוויזיה.</string>
