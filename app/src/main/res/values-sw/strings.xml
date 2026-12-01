@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Kutiririsha video</string>
     <string name="cat_games">Michezo</string>
@@ -21,7 +20,6 @@
     <string name="off">Imezimwa</string>
     <string name="minutes_short">%1$d dakika</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Mtandao</string>
     <string name="cd_settings">Mipangilio</string>
     <string name="cd_weather">Hali ya hewa</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Mkusanyiko</string>
     <string name="aerial_restart_playback">Anzisha tena uchezaji wa angani</string>
     <string name="speed_label">Kasi ya uchezaji</string>
-    <string name="aerial_src_all">Wote (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Jumuiya 1 (20)</string>
-    <string name="aerial_src_comm2">Jumuiya 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Upinde rangi</string>
     <string name="preset_label">Uwekaji upya wa rangi</string>
     <string name="pick_video">Chagua video...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Chagua picha moja au zaidi kwa uchezaji uliochanganyika.</string>
     <string name="pick_photo_folder_sub">Onyesha picha kutoka kwa folda hii kwa mpangilio uliochanganyika.</string>
     <string name="screensaver_section">Bongo</string>
-    <string name="aerial_title">Mionekano ya Angani</string>
     <string name="aerial_install_sub">Haijasakinishwa - ipate kutoka Play Store</string>
     <string name="aerial_open_sub">Fungua programu ili kudhibiti video na mipangilio yake</string>
     <!-- Settings: status bar -->
