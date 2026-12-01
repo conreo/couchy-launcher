@@ -186,10 +186,10 @@
     <string name="aerial_src_label">אוסף</string>
     <string name="aerial_restart_playback">הפעלה מחדש של סרטוני האוויר</string>
     <string name="speed_label">מהירות הפעלה</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">הכול</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">קהילה %1$d</string>
     <string name="color_gradient">מעבר צבעים</string>
     <string name="preset_label">ערכת צבעים מוכנה</string>
     <string name="pick_video">בחירת סרטון…</string>
