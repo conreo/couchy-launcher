@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Kolleksiya</string>
     <string name="aerial_restart_playback">Havadan oxutmanı yenidən başladın</string>
     <string name="speed_label">Oynatma sürəti</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_all">Hamısı</string>
+    <string name="aerial_src_apple">Alma</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">İcma %1$d</string>
     <string name="color_gradient">Rəng gradienti</string>
     <string name="preset_label">Rəngin əvvəlcədən təyini</string>
     <string name="pick_video">Video seçin...</string>
