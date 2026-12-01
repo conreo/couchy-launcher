@@ -186,10 +186,10 @@
     <string name="aerial_src_label">सङ्कलन</string>
     <string name="aerial_restart_playback">हवाई प्लेब्याक पुन: सुरु गर्नुहोस्</string>
     <string name="speed_label">प्लेब्याक गति</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_all">सबै</string>
+    <string name="aerial_src_apple">एप्पल</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">समुदाय %1$d</string>
     <string name="color_gradient">रङ ग्रेडियन्ट</string>
     <string name="preset_label">रङ प्रिसेट</string>
     <string name="pick_video">एउटा भिडियो छान्नुहोस्...</string>
