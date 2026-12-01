@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">سٹریمنگ ویڈیو</string>
     <string name="cat_games">گیمز</string>
@@ -21,7 +20,6 @@
     <string name="off">آف</string>
     <string name="minutes_short">%1$d منٹ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">نیٹ ورک</string>
     <string name="cd_settings">ترتیبات</string>
     <string name="cd_weather">موسم</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">مجموعہ</string>
     <string name="aerial_restart_playback">فضائی پلے بیک دوبارہ شروع کریں۔</string>
     <string name="speed_label">پلے بیک کی رفتار</string>
-    <string name="aerial_src_all">تمام (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">کمیونٹی 1 (20)</string>
-    <string name="aerial_src_comm2">کمیونٹی 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">رنگ میلان</string>
     <string name="preset_label">رنگین پیشگی سیٹ</string>
     <string name="pick_video">ایک ویڈیو چنیں…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">بدلے ہوئے پلے بیک کے لیے ایک یا زیادہ تصاویر منتخب کریں۔</string>
     <string name="pick_photo_folder_sub">اس فولڈر سے تصاویر شفل شدہ ترتیب میں دکھائیں۔</string>
     <string name="screensaver_section">اسکرین سیور</string>
-    <string name="aerial_title">ایریل ویوز</string>
     <string name="aerial_install_sub">انسٹال نہیں ہوا — اسے پلے اسٹور سے حاصل کریں۔</string>
     <string name="aerial_open_sub">اس کی ویڈیوز اور سیٹنگز کا نظم کرنے کے لیے ایپ کو کھولیں۔</string>
     <!-- Settings: status bar -->
