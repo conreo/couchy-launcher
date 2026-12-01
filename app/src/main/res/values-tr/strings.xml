@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Yayın</string>
     <string name="cat_games">Oyunlar</string>
@@ -21,7 +20,6 @@
     <string name="off">Kapalı</string>
     <string name="minutes_short">%1$d dk</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Ağ</string>
     <string name="cd_settings">Ayarlar</string>
     <string name="cd_weather">Hava durumu</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Koleksiyon</string>
     <string name="aerial_restart_playback">Havadan çekim videolarını yeniden başlat</string>
     <string name="speed_label">Oynatma hızı</string>
-    <string name="aerial_src_all">Tümü (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Topluluk 1 (20)</string>
-    <string name="aerial_src_comm2">Topluluk 2 (18)</string>
+    <string name="aerial_src_all">Tümü</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Topluluk %1$d</string>
     <string name="color_gradient">Renk geçişi</string>
     <string name="preset_label">Renk ön ayarı</string>
     <string name="pick_video">Video seç…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Rastgele sırada göstermek için bir veya daha fazla fotoğraf seçin.</string>
     <string name="pick_photo_folder_sub">Bu klasördeki fotoğrafları rastgele sırada gösterin.</string>
     <string name="screensaver_section">Ekran koruyucu</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Yüklü değil — Play Store\'dan edinin</string>
     <string name="aerial_open_sub">Videoları ve ayarları yönetmek için uygulamayı açın</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Önümüzdeki 7 gün</string>
     <string name="weather_forecast_no_data">Tahmin kullanılamıyor</string>
     <string name="weather_forecast_view">Tahmin görünümü</string>
-    <string name="weather_forecast_both">Her ikisi</string>
+    <string name="weather_forecast_both">Saatlik ve günlük</string>
     <string name="weather_forecast_hours_only">Yalnızca saatlik</string>
     <string name="weather_forecast_days_only">Yalnızca günlük</string>
     <string name="weather_forecast_icons">Tahmin simgeleri</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Kullanılabilir sahne yok.</string>
     <string name="widget_scene_connect">Sahne seçmek için Home Assistant’ı bağlayın.</string>
     <string name="widget_scene_activated">Sahne etkinleştirildi.</string>
+    <string name="fire_tv_shortcuts">Fire TV shortcuts</string>
+    <string name="fire_tv_calibrate_display">Calibrate display</string>
+    <string name="fire_tv_calibrate_path">In Fire TV settings, choose Display &amp; Sounds → Display → Calibrate Display.</string>
+    <string name="fire_tv_keyboard_unavailable">Separate language settings for the built-in keyboard are unavailable on this Fire TV.</string>
+    <string name="fire_tv_screensaver_path">In Fire TV settings, choose Display &amp; Sounds for screensaver options.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Ambient timeout</string>
+    <string name="fire_tv_ambient_timeout_path">Choose Advanced Settings → Ambient Experience Timeout to set when Fire TV enters Low Power Mode.</string>
+    <string name="fire_tv_timeout_unavailable">This Fire TV does not expose a power timeout settings page.</string>
+    <string name="fire_tv_restart_path">In My Fire TV, choose Restart.</string>
+    <string name="item_fire_tv_settings">Fire TV settings</string>
+    <string name="fire_home_developer_steps">If Developer Options is hidden, open My Fire TV → About, select the device name, and press OK seven times.</string>
+    <string name="fire_home_enable_adb">Enable ADB Debugging</string>
+    <string name="fire_home_adb_steps">In My Fire TV → Developer Options, turn on ADB Debugging, then press Back.</string>
+    <string name="fire_home_install">Download and install Home on Fire</string>
+    <string name="fire_home_download">Download Home on Fire</string>
+    <string name="fire_home_allow_install">In Fire TV settings, allow Couchy to install unknown apps, then return here.</string>
+    <string name="fire_home_downloading">Downloading Home on Fire…</string>
+    <string name="fire_home_handoff">Enable the accessibility service, choose Couchy Launcher as the target app, and turn on Replace Home.</string>
+    <string name="fire_home_unverified">Couchy could not verify this copy of Home on Fire. Install the official release to continue.</string>
+    <string name="fire_home_grant_failed">Fire TV did not grant the permission Home on Fire needs.</string>
+    <string name="fire_home_adb_external">This Fire TV did not accept the local ADB connection. Use the phone guide or run the command from a computer connected over ADB.</string>
+    <string name="fire_home_installer_done">After installing, select Done in the installer to return to the wizard.</string>
+    <string name="fire_home_phone_title">Grant permission with your phone</string>
+    <string name="fire_home_phone_instructions">Scan the code with a phone on the same network. Follow the guide to run the command, then select Done here.</string>
+    <string name="fire_home_phone_unavailable">The phone guide needs a local Wi-Fi or Ethernet connection. You can run this command from a computer connected over ADB, then select Done.</string>
+    <string name="fire_home_phone_qr">QR code for the Home on Fire phone guide</string>
+    <string name="fire_home_grant_pending">The permission is still missing. Run the command on this Fire TV, then select Done again.</string>
+    <string name="fire_home_try_on_tv">Try on this TV</string>
+    <string name="fire_home_open">Open Home on Fire</string>
+    <string name="fire_home_guide_title">Set up Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Set up Home on Fire</string>
+    <string name="fire_home_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open and make sure Home on Fire is installed and ADB Debugging is on.</string>
+    <string name="fire_home_guide_install">Install atvTools on your phone.</string>
+    <string name="fire_home_guide_connect">Open atvTools and select your Fire TV. If it does not appear, add it using this address:</string>
+    <string name="fire_home_guide_address">Use the IP address shown in Fire TV settings and port 5555.</string>
+    <string name="fire_home_guide_authorize">On the TV, choose Allow if Fire TV asks to authorize debugging. On iPhone, allow atvTools to access the local network if prompted.</string>
+    <string name="fire_home_guide_run">In atvTools, open Shell, paste this command, and run it.</string>
+    <string name="fire_home_guide_copy">Copy command</string>
+    <string name="fire_home_guide_copied">Copied.</string>
+    <string name="fire_home_guide_manual_copy">Touch and hold the selected command, then tap Copy.</string>
+    <string name="fire_home_guide_finish">On the TV, select Done. When Couchy verifies the permission, choose Open Home on Fire, enable its accessibility service, and select Couchy Launcher as the target app.</string>
 </resources>
