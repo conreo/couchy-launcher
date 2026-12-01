@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">ເລືອກໜຶ່ງ ຫຼືຫຼາຍຮູບສຳລັບການຫຼິ້ນແບບສະຫຼັບ.</string>
     <string name="pick_photo_folder_sub">ສະ​ແດງ​ຮູບ​ພາບ​ຈາກ​ໂຟນ​ເດີ​ນີ້​ໃນ​ລໍາ​ດັບ​ສະ​ຫຼັບ​.</string>
     <string name="screensaver_section">ຕົວບັນທຶກໜ້າຈໍ</string>
-    <string name="aerial_title">ທັດສະນະທາງອາກາດ</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ບໍ່ໄດ້ຕິດຕັ້ງ — ເອົາມັນຈາກ Play Store</string>
     <string name="aerial_open_sub">ເປີດແອັບເພື່ອຈັດການວິດີໂອ ແລະການຕັ້ງຄ່າຂອງມັນ</string>
     <!-- Settings: status bar -->
