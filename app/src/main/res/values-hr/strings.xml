@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Odaberite jednu ili više fotografija za nasumičnu reprodukciju.</string>
     <string name="pick_photo_folder_sub">Prikaži fotografije iz ove mape nasumično.</string>
     <string name="screensaver_section">Čuvar zaslona</string>
-    <string name="aerial_title">Pogledi iz zraka</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nije instalirano — preuzmite ga iz Trgovine Play</string>
     <string name="aerial_open_sub">Otvorite aplikaciju za upravljanje njezinim videozapisima i postavkama</string>
     <!-- Settings: status bar -->
