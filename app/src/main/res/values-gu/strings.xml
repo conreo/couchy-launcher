@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">સ્ટ્રીમિંગ વિડિઓ</string>
     <string name="cat_games">રમતો</string>
@@ -21,7 +20,6 @@
     <string name="off">બંધ</string>
     <string name="minutes_short">%1$d મિનિટ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">નેટવર્ક</string>
     <string name="cd_settings">સેટિંગ્સ</string>
     <string name="cd_weather">હવામાન</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">સંગ્રહ</string>
     <string name="aerial_restart_playback">એરિયલ પ્લેબેક પુનઃપ્રારંભ કરો</string>
     <string name="speed_label">પ્લેબેક ઝડપ</string>
-    <string name="aerial_src_all">બધા (289)</string>
-    <string name="aerial_src_apple">એપલ (139)</string>
-    <string name="aerial_src_amazon">એમેઝોન (112)</string>
-    <string name="aerial_src_comm1">સમુદાય 1 (20)</string>
-    <string name="aerial_src_comm2">સમુદાય 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">રંગ ઢાળ</string>
     <string name="preset_label">રંગ પ્રીસેટ</string>
     <string name="pick_video">વિડિઓ પસંદ કરો...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">શફલ્ડ પ્લેબેક માટે એક અથવા વધુ ફોટા પસંદ કરો.</string>
     <string name="pick_photo_folder_sub">શફલ્ડ ક્રમમાં આ ફોલ્ડરમાંથી ફોટા બતાવો.</string>
     <string name="screensaver_section">સ્ક્રીનસેવર</string>
-    <string name="aerial_title">એરિયલ વ્યુઝ</string>
     <string name="aerial_install_sub">ઇન્સ્ટોલ કરેલ નથી — તેને પ્લે સ્ટોર પરથી મેળવો</string>
     <string name="aerial_open_sub">તેના વીડિયો અને સેટિંગ્સને મેનેજ કરવા માટે એપ્લિકેશન ખોલો</string>
     <!-- Settings: status bar -->
