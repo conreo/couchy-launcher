@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Одаберите једну или више фотографија за насумично репродукцију.</string>
     <string name="pick_photo_folder_sub">Прикажи фотографије из овог директоријума измешаним редоследом.</string>
     <string name="screensaver_section">Сцреенсавер</string>
-    <string name="aerial_title">АериалВиевс</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Није инсталирано — преузмите га из Плаи продавнице</string>
     <string name="aerial_open_sub">Отворите апликацију да бисте управљали њеним видео записима и подешавањима</string>
     <!-- Settings: status bar -->
