@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">શફલ્ડ પ્લેબેક માટે એક અથવા વધુ ફોટા પસંદ કરો.</string>
     <string name="pick_photo_folder_sub">શફલ્ડ ક્રમમાં આ ફોલ્ડરમાંથી ફોટા બતાવો.</string>
     <string name="screensaver_section">સ્ક્રીનસેવર</string>
-    <string name="aerial_title">એરિયલ વ્યુઝ</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ઇન્સ્ટોલ કરેલ નથી — તેને પ્લે સ્ટોર પરથી મેળવો</string>
     <string name="aerial_open_sub">તેના વીડિયો અને સેટિંગ્સને મેનેજ કરવા માટે એપ્લિકેશન ખોલો</string>
     <!-- Settings: status bar -->
