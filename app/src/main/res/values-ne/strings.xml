@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">स्ट्रिमिङ भिडियो</string>
     <string name="cat_games">खेलहरू</string>
@@ -21,7 +20,6 @@
     <string name="off">बन्द</string>
     <string name="minutes_short">%1$d मिनेट</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">नेटवर्क</string>
     <string name="cd_settings">सेटिङहरू</string>
     <string name="cd_weather">मौसम</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">सङ्कलन</string>
     <string name="aerial_restart_playback">हवाई प्लेब्याक पुन: सुरु गर्नुहोस्</string>
     <string name="speed_label">प्लेब्याक गति</string>
-    <string name="aerial_src_all">सबै (२८९)</string>
-    <string name="aerial_src_apple">एप्पल (१३९)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">समुदाय १ (२०)</string>
-    <string name="aerial_src_comm2">समुदाय २ (१८)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">रङ ग्रेडियन्ट</string>
     <string name="preset_label">रङ प्रिसेट</string>
     <string name="pick_video">एउटा भिडियो छान्नुहोस्...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">फेरबदल गरिएको प्लेब्याकको लागि एक वा बढी तस्बिरहरू छान्नुहोस्।</string>
     <string name="pick_photo_folder_sub">यो फोल्डरबाट फोटोहरू फेरबदल गरिएको क्रममा देखाउनुहोस्।</string>
     <string name="screensaver_section">स्क्रिनसेभर</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">स्थापना गरिएको छैन - यसलाई प्ले स्टोरबाट प्राप्त गर्नुहोस्</string>
     <string name="aerial_open_sub">यसको भिडियो र सेटिङहरू व्यवस्थापन गर्न एप खोल्नुहोस्</string>
     <!-- Settings: status bar -->
