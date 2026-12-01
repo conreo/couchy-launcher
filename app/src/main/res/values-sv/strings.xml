@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Strömmande video</string>
     <string name="cat_games">Spel</string>
@@ -21,7 +20,6 @@
     <string name="off">Av</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Nätverk</string>
     <string name="cd_settings">Inställningar</string>
     <string name="cd_weather">Väder</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Samling</string>
     <string name="aerial_restart_playback">Starta om antennuppspelning</string>
     <string name="speed_label">Uppspelningshastighet</string>
-    <string name="aerial_src_all">Alla (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Grupp 1 (20)</string>
-    <string name="aerial_src_comm2">Community 2 (18)</string>
+    <string name="aerial_src_all">Alla</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Grupp %1$d</string>
     <string name="color_gradient">Färggradient</string>
     <string name="preset_label">Förinställd färg</string>
     <string name="pick_video">Välj en video...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Välj en eller flera foton för blandad uppspelning.</string>
     <string name="pick_photo_folder_sub">Visa foton från den här mappen i blandad ordning.</string>
     <string name="screensaver_section">Skärmsläckare</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Inte installerat – hämta det från Play Butik</string>
     <string name="aerial_open_sub">Öppna appen för att hantera dess videor och inställningar</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Nästa 7 dagar</string>
     <string name="weather_forecast_no_data">Prognos inte tillgänglig</string>
     <string name="weather_forecast_view">Prognosvy</string>
-    <string name="weather_forecast_both">Båda</string>
+    <string name="weather_forecast_both">Timvis och dagligen</string>
     <string name="weather_forecast_hours_only">Endast timme</string>
     <string name="weather_forecast_days_only">Endast dagligen</string>
     <string name="weather_forecast_icons">Prognos ikoner</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Inga scener är tillgängliga.</string>
     <string name="widget_scene_connect">Anslut Home Assistant för att välja en scen.</string>
     <string name="widget_scene_activated">Scen aktiverad.</string>
+    <string name="fire_tv_shortcuts">Fire TV genvägar</string>
+    <string name="fire_tv_calibrate_display">Kalibrera display</string>
+    <string name="fire_tv_calibrate_path">I inställningarna Fire TV väljer du Bildskärm och ljud → Bildskärm → Kalibrera bildskärm.</string>
+    <string name="fire_tv_keyboard_unavailable">Separata språkinställningar för det inbyggda tangentbordet är inte tillgängliga på denna Fire TV.</string>
+    <string name="fire_tv_screensaver_path">I inställningarna Fire TV väljer du Display &amp; Sounds för skärmsläckaralternativ.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Tidsgräns för Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout_path">Välj Avancerade inställningar → Ambient Experience Timeout för att ställa in när Fire TV går in i lågenergiläge.</string>
+    <string name="fire_tv_timeout_unavailable">Denna Fire TV visar inte en sida med inställningar för power timeout.</string>
+    <string name="fire_tv_restart_path">I My Fire TV väljer du Starta om.</string>
+    <string name="item_fire_tv_settings">Fire TV inställningar</string>
+    <string name="fire_home_developer_steps">Om utvecklaralternativ är dolda, öppna Min Fire TV → Om, välj enhetsnamnet och tryck på OK sju gånger.</string>
+    <string name="fire_home_enable_adb">Aktivera ADB felsökning</string>
+    <string name="fire_home_adb_steps">I Min Fire TV → Utvecklaralternativ, aktivera ADB Debugging och tryck sedan på Tillbaka.</string>
+    <string name="fire_home_install">Ladda ner och installera Home on Fire</string>
+    <string name="fire_home_download">Ladda ner Home on Fire</string>
+    <string name="fire_home_allow_install">I Fire TV-inställningar, tillåt Couchy att installera okända appar och återvänd sedan hit.</string>
+    <string name="fire_home_downloading">Laddar ned Home on Fire...</string>
+    <string name="fire_home_handoff">Aktivera tillgänglighetstjänsten, välj Couchy Launcher som målapp och aktivera Ersätt hem.</string>
+    <string name="fire_home_unverified">Couchy kunde inte verifiera denna kopia av Home on Fire. Installera den officiella versionen för att fortsätta.</string>
+    <string name="fire_home_grant_failed">Fire TV gav inte den behörighet Home on Fire behöver.</string>
+    <string name="fire_home_adb_external">Denna Fire TV accepterade inte den lokala ADB-anslutningen. Använd telefonguiden eller kör kommandot från en dator ansluten via ADB.</string>
+    <string name="fire_home_installer_done">Efter installationen, välj Klar i installationsprogrammet för att återgå till guiden.</string>
+    <string name="fire_home_phone_title">Ge tillstånd med din telefon</string>
+    <string name="fire_home_phone_instructions">Skanna koden med en telefon på samma nätverk. Följ guiden för att köra kommandot och välj sedan Klar här.</string>
+    <string name="fire_home_phone_unavailable">Telefonguiden behöver en lokal Wi-Fi- eller Ethernet-anslutning. Du kan köra det här kommandot från en dator ansluten via ADB och välj sedan Klar.</string>
+    <string name="fire_home_phone_qr">QR-kod för Home on Fire-telefonguiden</string>
+    <string name="fire_home_grant_pending">Tillståndet saknas fortfarande. Kör kommandot på denna Fire TV och välj sedan Klar igen.</string>
+    <string name="fire_home_try_on_tv">Prova på den här tv:n</string>
+    <string name="fire_home_open">Öppna Home on Fire</string>
+    <string name="fire_home_guide_title">Ställ in Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Konfigurera Home on Fire</string>
+    <string name="fire_home_guide_intro">Håll din telefon och Fire TV i samma nätverk. Lämna Couchy-guiden öppen och se till att Home on Fire är installerat och att ADB-felsökning är på.</string>
+    <string name="fire_home_guide_install">Installera atvTools på din telefon.</string>
+    <string name="fire_home_guide_connect">Öppna atvTools och välj din Fire TV. Om den inte visas, lägg till den med den här adressen:</string>
+    <string name="fire_home_guide_address">Använd IP-adressen som visas i Fire TV-inställningar och port 5555.</string>
+    <string name="fire_home_guide_authorize">På TV:n väljer du Tillåt om Fire TV ber om att tillåta felsökning. På iPhone, tillåt atvTools att komma åt det lokala nätverket om du uppmanas.</string>
+    <string name="fire_home_guide_run">I atvTools, öppna Shell, klistra in det här kommandot och kör det.</string>
+    <string name="fire_home_guide_copy">Kopiera kommando</string>
+    <string name="fire_home_guide_copied">Kopierade.</string>
+    <string name="fire_home_guide_manual_copy">Peka och håll ned det valda kommandot och tryck sedan på Kopiera.</string>
+    <string name="fire_home_guide_finish">Välj Klar på TV:n. När Couchy verifierar behörigheten, välj Öppna Home on Fire, aktivera dess tillgänglighetstjänst och välj Couchy Launcher som målapp.</string>
 </resources>
