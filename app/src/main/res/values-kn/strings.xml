@@ -186,10 +186,10 @@
     <string name="aerial_src_label">ಸಂಗ್ರಹ</string>
     <string name="aerial_restart_playback">ವೈಮಾನಿಕ ಪ್ಲೇಬ್ಯಾಕ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ</string>
     <string name="speed_label">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">ಎಲ್ಲಾ</string>
+    <string name="aerial_src_apple">ಆಪಲ್</string>
+    <string name="aerial_src_amazon">ಅಮೆಜಾನ್</string>
+    <string name="aerial_src_community">ಸಮುದಾಯ %1$d</string>
     <string name="color_gradient">ಬಣ್ಣದ ಗ್ರೇಡಿಯಂಟ್</string>
     <string name="preset_label">ಬಣ್ಣ ಪೂರ್ವನಿಗದಿ</string>
     <string name="pick_video">ವೀಡಿಯೊವನ್ನು ಆರಿಸಿ...</string>
