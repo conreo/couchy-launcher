@@ -186,10 +186,10 @@
     <string name="aerial_src_label">संकलन</string>
     <string name="aerial_restart_playback">एरियल प्लेबॅक रीस्टार्ट करा</string>
     <string name="speed_label">प्लेबॅक गती</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_all">सर्व</string>
+    <string name="aerial_src_apple">सफरचंद</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">समुदाय %1$d</string>
     <string name="color_gradient">रंग ग्रेडियंट</string>
     <string name="preset_label">रंग प्रीसेट</string>
     <string name="pick_video">एक व्हिडिओ निवडा...</string>
