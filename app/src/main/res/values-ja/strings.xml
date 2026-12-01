@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ストリーミング</string>
     <string name="cat_games">ゲーム</string>
@@ -21,7 +20,6 @@
     <string name="off">オフ</string>
     <string name="minutes_short">%1$d分</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ネットワーク</string>
     <string name="cd_settings">設定</string>
     <string name="cd_weather">天気</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">コレクション</string>
     <string name="aerial_restart_playback">空撮動画を再開する</string>
     <string name="speed_label">再生速度</string>
-    <string name="aerial_src_all">すべて（289）</string>
-    <string name="aerial_src_apple">Apple（139）</string>
-    <string name="aerial_src_amazon">Amazon（112）</string>
-    <string name="aerial_src_comm1">コミュニティ1（20）</string>
-    <string name="aerial_src_comm2">コミュニティ2（18）</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">カラーグラデーション</string>
     <string name="preset_label">カラープリセット</string>
     <string name="pick_video">動画を選択…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ランダム表示する写真を 1 枚以上選びます。</string>
     <string name="pick_photo_folder_sub">このフォルダーの写真をランダムな順序で表示します。</string>
     <string name="screensaver_section">スクリーンセーバー</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">未インストール — Playストアから入手</string>
     <string name="aerial_open_sub">アプリを開いて動画と設定を管理</string>
     <!-- Settings: status bar -->
