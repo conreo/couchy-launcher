@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Col·lecció</string>
     <string name="aerial_restart_playback">Reinicieu la reproducció aèria</string>
     <string name="speed_label">Velocitat de reproducció</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Tots</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Comunitat %1$d</string>
     <string name="color_gradient">Gradient de color</string>
     <string name="preset_label">Color preestablert</string>
     <string name="pick_video">Tria un vídeo...</string>
