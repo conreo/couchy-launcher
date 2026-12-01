@@ -11,6 +11,7 @@ import androidx.activity.OnBackPressedCallback
 import androidx.activity.compose.setContent
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.lifecycleScope
 import com.conreo.couchytv.data.BetaDiagnostics
@@ -29,12 +30,15 @@ class MainActivity : ComponentActivity() {
         private set
 
     private var artworkGeneration by mutableIntStateOf(0)
+    private var screensaverActive by mutableStateOf(false)
     private val screensaverReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             if (intent.action == Intent.ACTION_DREAMING_STARTED) {
+                screensaverActive = true
                 BetaDiagnostics.event("Screensaver started")
             } else if (intent.action == Intent.ACTION_DREAMING_STOPPED) {
                 artworkGeneration++
+                screensaverActive = false
                 BetaDiagnostics.event("Screensaver exited; requesting artwork refresh generation=$artworkGeneration")
                 android.util.Log.d("Couchy", "Refreshing Home artwork after screensaver exit")
             }
@@ -107,14 +111,15 @@ class MainActivity : ComponentActivity() {
             IntentFilter(Intent.ACTION_DREAMING_STOPPED).apply {
                 addAction(Intent.ACTION_DREAMING_STARTED)
             },
-            androidx.core.content.ContextCompat.RECEIVER_NOT_EXPORTED,
+            // Only Android can send these protected broadcasts.
+            androidx.core.content.ContextCompat.RECEIVER_EXPORTED,
         )
 
         // Compose reads the host view direction, including when the app's
         // language differs from the system language.
         window.decorView.layoutDirection = resources.configuration.layoutDirection
         setContent {
-            LauncherApp(rescanTick, homeIntentTick, artworkGeneration)
+            LauncherApp(rescanTick, homeIntentTick, artworkGeneration, screensaverActive)
         }
     }
 

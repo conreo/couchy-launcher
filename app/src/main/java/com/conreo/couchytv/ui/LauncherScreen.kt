@@ -269,7 +269,7 @@ private fun android.content.Context.findActivity(): android.app.Activity? {
     androidx.compose.ui.ExperimentalComposeUiApi::class,
 )
 @Composable
-fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
+fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, screensaverActive: Boolean) {
     val context = LocalContext.current
     val store = remember(context) { ConfigStore(context) }
     val scope = rememberCoroutineScope()
@@ -340,15 +340,29 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             activity?.recreate()
         }
     }
-    // The SurfaceView video wallpaper needs a transparent window to show through;
-    // every other mode draws an opaque wallpaper, so keep the window opaque then
-    // (a transparent window would let whatever is behind the home leak through).
-    val videoWallpaper = config.useBuiltinAerials ||
-        config.hasLocalVideoWallpaper ||
-        config.appContentPreviewEnabled
-    LaunchedEffect(activity, videoWallpaper) {
+    val windowFocused = LocalWindowInfo.current.isWindowFocused
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    var readyForVideo by remember(artworkGeneration, screensaverActive) {
+        mutableStateOf(artworkGeneration == 0 && !screensaverActive)
+    }
+    LaunchedEffect(artworkGeneration, screensaverActive, loadedArtworkGeneration, windowFocused, lifecycleOwner) {
+        if (readyForVideo || screensaverActive || !windowFocused || loadedArtworkGeneration != artworkGeneration) {
+            return@LaunchedEffect
+        }
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
+            if (readyForVideo) return@repeatOnLifecycle
+            // Let the refreshed Home layers draw before attaching another video surface.
+            repeat(2) { withFrameNanos { } }
+            readyForVideo = true
+            BetaDiagnostics.event("Screensaver recovery enabled wallpaper media generation=$artworkGeneration")
+        }
+    }
+    val transparentWindow = readyForVideo && (config.useBuiltinAerials ||
+        config.hasLocalVideoWallpaper || config.appContentPreviewEnabled)
+    // SurfaceView needs a transparent window. Keep Home opaque while rebuilding its artwork.
+    LaunchedEffect(activity, transparentWindow) {
         activity?.window?.setBackgroundDrawable(
-            if (videoWallpaper) null
+            if (transparentWindow) null
             else android.graphics.drawable.ColorDrawable(android.graphics.Color.BLACK)
         )
     }
@@ -412,7 +426,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
 
     // Bump on every ON_RESUME so the clock/date refresh immediately after
     // sleep — they normally only tick on minute boundaries via produceState.
-    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
     var resumeTick by remember { mutableIntStateOf(0) }
     DisposableEffect(lifecycleOwner) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
@@ -808,8 +821,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             else if (previewFocus?.first == token) previewFocus = null
         }
     }
-    val previewAllowed = config.appContentPreviewEnabled && !showSettings && !showSmartHome && reorderFrom == null &&
-        LocalWindowInfo.current.isWindowFocused
+    val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
+        reorderFrom == null && windowFocused
     var immersivePreviewApp by remember { mutableStateOf<String?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
     var dockHasFocus by remember { mutableStateOf(false) }
@@ -833,7 +846,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             trayFocus.requestFocus()
         }
     }
-    val playsWallpaperVideo = wallpaperVideo != null && videoAvailable && !coolingDown
+    val playsWallpaperVideo = readyForVideo && wallpaperVideo != null && videoAvailable && !coolingDown
     val fallbackCredential = config.appContentPreviewTmdbCredential.takeIf {
         config.appContentPreviewFallback && it.isNotEmpty()
     }
@@ -887,7 +900,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     val hasWidgetLens = widgetLiquidGlass && config.widgets.hasWidgets
     val hasStatusLens = liquidGlass && config.statusBarGlass
     val hasDockLens = liquidGlass && config.layout == LAYOUT_DOCK
-    val videoGlassActive = videoBackdropVisible && reorderFrom == null && LocalWindowInfo.current.isWindowFocused &&
+    val videoGlassActive = videoBackdropVisible && reorderFrom == null && windowFocused &&
         (hasStatusLens || (hasDockLens && !dockExpanded) || (hasWidgetLens && !immersivePreview))
 
     if (BetaDiagnostics.enabled) {
