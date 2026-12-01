@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Потокове відео</string>
     <string name="cat_games">Ігри</string>
     <string name="cat_music">музика</string>
     <string name="cat_apps">програми</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">опівночі</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Захід сонця</string>
     <string name="wp_deep">Глибокий</string>
     <string name="wp_charcoal">Деревне вугілля</string>
-
     <!-- Common -->
     <string name="done">Готово</string>
     <string name="save">зберегти</string>
@@ -23,13 +20,11 @@
     <string name="back">Назад</string>
     <string name="off">Вимкнено</string>
     <string name="minutes_short">%1$d хв</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Мережа</string>
     <string name="cd_settings">Налаштування</string>
     <string name="cd_weather">Погода</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">відкритий</string>
     <string name="menu_reorder">Змінити порядок програм</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Закрийте програму</string>
     <string name="menu_app_info">Інформація про додаток</string>
     <string name="menu_uninstall">Видалити</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Не вдалося відкрити програму</string>
     <string name="toast_no_launchable">Додаток не має екрана для запуску</string>
     <string name="toast_no_store">Магазин додатків недоступний — установіть додаток вручну</string>
     <string name="toast_no_picker">Немає доступної програми вибору файлів</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Налаштування</string>
     <string name="group_content">Зміст</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Не вдалося завантажити з Telegram</string>
     <string name="toast_cloud_load_missing">У збережених повідомленнях Telegram не знайдено резервної копії Couchy.</string>
     <string name="item_about">про</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Макет</string>
     <string name="accent_color">Акцентний колір</string>
@@ -174,17 +166,14 @@
     <string name="size_n">нормальний</string>
     <string name="size_l">Великий</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK запускає · ⓘ інформація про додаток · видалення кошика</string>
     <string name="no_section">немає розділу</string>
     <string name="hidden_tag">прихований</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Додати розділ</string>
     <string name="new_section">Новий розділ</string>
     <string name="rename_section">Перейменувати розділ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">затемнення</string>
     <string name="dim_top_bottom">Верх і низ</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Не встановлено — завантажте його з Play Store</string>
     <string name="aerial_open_sub">Відкрийте програму, щоб керувати її відео та налаштуваннями</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Показати рядок стану</string>
     <string name="show_statusbar_sub">Коли приховано, натисніть «Вгору» з верхнього рядка, щоб відкрити його (МЕНЮ також відкриває налаштування)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Немає (використовуйте власну піктограму кожної програми)</string>
     <string name="icon_pack_match_count">Збігається з програмами %1$d із %2$d.</string>
     <string name="icon_pack_empty">Пакетів значків не знайдено. Встановіть його з F-Droid або з іншого місця, а потім поверніться сюди.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Версія 1.0</string>
     <string name="about_desc">Легка програма запуску з одним екраном для Android TV і Google TV. Ні реклами, ні відстеження, ні фонових служб.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Знову запустіть майстер налаштування</string>
     <string name="rerun_wizard_confirm">Знову запустити майстер налаштування?</string>
     <string name="rerun_wizard_sub">Налаштування програми запуску за замовчуванням і поради щодо першого запуску</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Ласкаво просимо до Couchy Launcher</string>
     <string name="wizard_welcome_body">Легка програма запуску на одному екрані: ваші програми згруповані за розділами, ваші власні шпалери та чистий рядок стану з годинником, мережею та VPN.</string>
