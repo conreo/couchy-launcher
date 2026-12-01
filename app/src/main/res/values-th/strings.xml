@@ -186,10 +186,10 @@
     <string name="aerial_src_label">คอลเล็กชัน</string>
     <string name="aerial_restart_playback">เริ่มเล่นวิดีโอมุมสูงใหม่</string>
     <string name="speed_label">ความเร็วในการเล่น</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">ทั้งหมด</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">ชุมชน %1$d</string>
     <string name="color_gradient">การไล่ระดับสี</string>
     <string name="preset_label">ค่าสีที่ตั้งไว้</string>
     <string name="pick_video">เลือกวิดีโอ…</string>
