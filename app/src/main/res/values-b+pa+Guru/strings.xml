@@ -186,10 +186,10 @@
     <string name="aerial_src_label">ਸੰਗ੍ਰਹਿ</string>
     <string name="aerial_restart_playback">ਏਰੀਅਲ ਪਲੇਬੈਕ ਰੀਸਟਾਰਟ ਕਰੋ</string>
     <string name="speed_label">ਪਲੇਬੈਕ ਗਤੀ</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">ਸਾਰੇ</string>
+    <string name="aerial_src_apple">ਐਪਲ</string>
+    <string name="aerial_src_amazon">ਐਮਾਜ਼ਾਨ</string>
+    <string name="aerial_src_community">ਭਾਈਚਾਰਾ %1$d</string>
     <string name="color_gradient">ਰੰਗ ਗਰੇਡੀਐਂਟ</string>
     <string name="preset_label">ਰੰਗ ਪ੍ਰੀਸੈਟ</string>
     <string name="pick_video">ਇੱਕ ਵੀਡੀਓ ਚੁਣੋ...</string>
