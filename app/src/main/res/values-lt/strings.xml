@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Kolekcija</string>
     <string name="aerial_restart_playback">Iš naujo paleiskite atkūrimą iš oro</string>
     <string name="speed_label">Atkūrimo greitis</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">Visi</string>
+    <string name="aerial_src_apple">„Apple“</string>
+    <string name="aerial_src_amazon">„Amazon“</string>
+    <string name="aerial_src_community">%1$d bendruomenė</string>
     <string name="color_gradient">Spalvų gradientas</string>
     <string name="preset_label">Iš anksto nustatyta spalva</string>
     <string name="pick_video">Pasirinkite vaizdo įrašą…</string>
