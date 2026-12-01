@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Ροή βίντεο</string>
     <string name="cat_games">Παιχνίδια</string>
@@ -21,7 +20,6 @@
     <string name="off">Απενεργοποίηση</string>
     <string name="minutes_short">%1$d ελάχ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Δίκτυο</string>
     <string name="cd_settings">Ρυθμίσεις</string>
     <string name="cd_weather">Καιρός</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Συλλογή</string>
     <string name="aerial_restart_playback">Επανεκκινήστε την εναέρια αναπαραγωγή</string>
     <string name="speed_label">Ταχύτητα αναπαραγωγής</string>
-    <string name="aerial_src_all">Όλα (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Κοινότητα 1 (20)</string>
-    <string name="aerial_src_comm2">Κοινότητα 2 (18)</string>
+    <string name="aerial_src_all">Όλα</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Κοινότητα %1$d</string>
     <string name="color_gradient">Κλίση χρώματος</string>
     <string name="preset_label">Προκαθορισμένο χρώμα</string>
     <string name="pick_video">Επιλέξτε ένα βίντεο…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Επιλέξτε μία ή περισσότερες φωτογραφίες για τυχαία αναπαραγωγή.</string>
     <string name="pick_photo_folder_sub">Εμφάνιση φωτογραφιών από αυτόν τον φάκελο με τυχαία σειρά.</string>
     <string name="screensaver_section">Προφύλαξη οθόνης</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Δεν έχει εγκατασταθεί — αποκτήστε το από το Play Store</string>
     <string name="aerial_open_sub">Ανοίξτε την εφαρμογή για να διαχειριστείτε τα βίντεο και τις ρυθμίσεις της</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Οι επόμενες 7 ημέρες</string>
     <string name="weather_forecast_no_data">Η πρόβλεψη δεν είναι διαθέσιμη</string>
     <string name="weather_forecast_view">Προβολή πρόβλεψης</string>
-    <string name="weather_forecast_both">Και τα δύο</string>
+    <string name="weather_forecast_both">Ωριαία και ημερήσια</string>
     <string name="weather_forecast_hours_only">Μόνο ωριαία</string>
     <string name="weather_forecast_days_only">Μόνο καθημερινά</string>
     <string name="weather_forecast_icons">εικονίδια πρόβλεψης</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Δεν υπάρχουν διαθέσιμες σκηνές.</string>
     <string name="widget_scene_connect">Συνδέστε το Home Assistant για να επιλέξετε μια σκηνή.</string>
     <string name="widget_scene_activated">Η σκηνή ενεργοποιήθηκε.</string>
+    <string name="fire_tv_shortcuts">Fire TV συντομεύσεις</string>
+    <string name="fire_tv_calibrate_display">Βαθμονόμηση οθόνης</string>
+    <string name="fire_tv_calibrate_path">Στις ρυθμίσεις Fire TV, επιλέξτε Οθόνη &amp; Ήχοι → Οθόνη → Βαθμονόμηση οθόνης.</string>
+    <string name="fire_tv_keyboard_unavailable">Σε αυτό το Fire TV δεν είναι διαθέσιμες ξεχωριστές ρυθμίσεις γλώσσας για το ενσωματωμένο πληκτρολόγιο.</string>
+    <string name="fire_tv_screensaver_path">Στις ρυθμίσεις Fire TV, επιλέξτε Εμφάνιση και Ήχοι για επιλογές προφύλαξης οθόνης.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Χρονικό όριο περιβάλλοντος</string>
+    <string name="fire_tv_ambient_timeout_path">Επιλέξτε Advanced Settings → Ambient Experience Timeout για να ορίσετε πότε το Fire TV εισέρχεται στη λειτουργία χαμηλής κατανάλωσης ενέργειας.</string>
+    <string name="fire_tv_timeout_unavailable">Αυτό το Fire TV δεν εκθέτει μια σελίδα ρυθμίσεων χρονικού ορίου ισχύος.</string>
+    <string name="fire_tv_restart_path">Στο My Fire TV, επιλέξτε Επανεκκίνηση.</string>
+    <string name="item_fire_tv_settings">Ρυθμίσεις Fire TV</string>
+    <string name="fire_home_developer_steps">Εάν οι Επιλογές προγραμματιστή είναι κρυφές, ανοίξτε το Fire TV → Πληροφορίες, επιλέξτε το όνομα της συσκευής και πατήστε OK επτά φορές.</string>
+    <string name="fire_home_enable_adb">Ενεργοποιήστε τον εντοπισμό σφαλμάτων ADB</string>
+    <string name="fire_home_adb_steps">Στο My Fire TV → Developer Options, ενεργοποιήστε το ADB Debugging και μετά πατήστε Back.</string>
+    <string name="fire_home_install">Λήψη και εγκατάσταση του Home on Fire</string>
+    <string name="fire_home_download">Λήψη Home on Fire</string>
+    <string name="fire_home_allow_install">Στις ρυθμίσεις Fire TV, επιτρέψτε στο Couchy να εγκαταστήσει άγνωστες εφαρμογές και μετά επιστρέψτε εδώ.</string>
+    <string name="fire_home_downloading">Λήψη Home on Fire…</string>
+    <string name="fire_home_handoff">Ενεργοποιήστε την υπηρεσία προσβασιμότητας, επιλέξτε το Couchy Launcher ως την εφαρμογή-στόχο και ενεργοποιήστε το Replace Home.</string>
+    <string name="fire_home_unverified">Το Couchy δεν μπόρεσε να επαληθεύσει αυτό το αντίγραφο του Home on Fire. Εγκαταστήστε την επίσημη έκδοση για να συνεχίσετε.</string>
+    <string name="fire_home_grant_failed">Το Fire TV δεν χορήγησε την άδεια που χρειάζεται το Home on Fire.</string>
+    <string name="fire_home_adb_external">Αυτό το Fire TV δεν αποδέχτηκε την τοπική σύνδεση ADB. Χρησιμοποιήστε τον οδηγό τηλεφώνου ή εκτελέστε την εντολή από υπολογιστή συνδεδεμένο μέσω ADB.</string>
+    <string name="fire_home_installer_done">Μετά την εγκατάσταση, επιλέξτε Τέλος στο πρόγραμμα εγκατάστασης για να επιστρέψετε στον οδηγό.</string>
+    <string name="fire_home_phone_title">Παραχωρήστε άδεια με το τηλέφωνό σας</string>
+    <string name="fire_home_phone_instructions">Σαρώστε τον κωδικό με ένα τηλέφωνο στο ίδιο δίκτυο. Ακολουθήστε τον οδηγό για να εκτελέσετε την εντολή και, στη συνέχεια, επιλέξτε Τέλος εδώ.</string>
+    <string name="fire_home_phone_unavailable">Ο οδηγός τηλεφώνου χρειάζεται τοπική σύνδεση Wi-Fi ή Ethernet. Μπορείτε να εκτελέσετε αυτήν την εντολή από έναν υπολογιστή που είναι συνδεδεμένος μέσω ADB και, στη συνέχεια, επιλέξτε Τέλος.</string>
+    <string name="fire_home_phone_qr">Κωδικός QR για τον τηλεφωνικό οδηγό Home on Fire</string>
+    <string name="fire_home_grant_pending">Η άδεια εξακολουθεί να λείπει. Εκτελέστε την εντολή σε αυτό το Fire TV και μετά επιλέξτε ξανά Τέλος.</string>
+    <string name="fire_home_try_on_tv">Δοκιμάστε σε αυτήν την τηλεόραση</string>
+    <string name="fire_home_open">Άνοιγμα Home on Fire</string>
+    <string name="fire_home_guide_title">Ρύθμιση Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Ρύθμιση Home on Fire</string>
+    <string name="fire_home_guide_intro">Διατηρήστε το τηλέφωνό σας και το Fire TV στο ίδιο δίκτυο. Αφήστε τον οδηγό Couchy ανοιχτό και βεβαιωθείτε ότι το Home on Fire είναι εγκατεστημένο και ο εντοπισμός σφαλμάτων ADB είναι ενεργοποιημένος.</string>
+    <string name="fire_home_guide_install">Εγκαταστήστε το atvTools στο τηλέφωνό σας.</string>
+    <string name="fire_home_guide_connect">Ανοίξτε το atvTools και επιλέξτε το Fire TV σας. Εάν δεν εμφανίζεται, προσθέστε το χρησιμοποιώντας αυτήν τη διεύθυνση:</string>
+    <string name="fire_home_guide_address">Χρησιμοποιήστε τη διεύθυνση IP που εμφανίζεται στις ρυθμίσεις Fire TV και στη θύρα 5555.</string>
+    <string name="fire_home_guide_authorize">Στην τηλεόραση, επιλέξτε Να επιτρέπεται εάν το Fire TV ζητά να εξουσιοδοτηθεί ο εντοπισμός σφαλμάτων. Στο iPhone, επιτρέψτε στο atvTools να έχει πρόσβαση στο τοπικό δίκτυο εάν σας ζητηθεί.</string>
+    <string name="fire_home_guide_run">Στο atvTools, ανοίξτε το Shell, επικολλήστε αυτήν την εντολή και εκτελέστε την.</string>
+    <string name="fire_home_guide_copy">Εντολή αντιγραφής</string>
+    <string name="fire_home_guide_copied">Αντιγράφηκε.</string>
+    <string name="fire_home_guide_manual_copy">Αγγίξτε παρατεταμένα την επιλεγμένη εντολή και μετά πατήστε Αντιγραφή.</string>
+    <string name="fire_home_guide_finish">Στην τηλεόραση, επιλέξτε Τέλος. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Άνοιγμα Home on Fire, ενεργοποιήστε την υπηρεσία προσβασιμότητας και επιλέξτε Couchy Launcher ως την εφαρμογή-στόχο.</string>
 </resources>
