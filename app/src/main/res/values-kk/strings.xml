@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Бейне ағыны</string>
     <string name="cat_games">Ойындар</string>
@@ -21,7 +20,6 @@
     <string name="off">Өшірулі</string>
     <string name="minutes_short">%1$d мин</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Желі</string>
     <string name="cd_settings">Параметрлер</string>
     <string name="cd_weather">Ауа райы</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Жинақ</string>
     <string name="aerial_restart_playback">Антеннадан ойнатуды қайта іске қосыңыз</string>
     <string name="speed_label">Ойнату жылдамдығы</string>
-    <string name="aerial_src_all">Барлығы (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Қауымдастық 1 (20)</string>
-    <string name="aerial_src_comm2">Қауымдастық 2 (18)</string>
+    <string name="aerial_src_all">Барлығы</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Қауымдастық %1$d</string>
     <string name="color_gradient">Түс градиенті</string>
     <string name="preset_label">Түс алдын ала орнатылған</string>
     <string name="pick_video">Бейне таңдау…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Аралас ойнату үшін бір немесе бірнеше фотосуретті таңдаңыз.</string>
     <string name="pick_photo_folder_sub">Осы қалтадағы фотосуреттерді араластырылған ретпен көрсету.</string>
     <string name="screensaver_section">Экран сақтағыш</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Орнатылмаған — оны Play Store дүкенінен алыңыз</string>
     <string name="aerial_open_sub">Оның бейнелері мен параметрлерін басқару үшін қолданбаны ашыңыз</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Келесі 7 күн</string>
     <string name="weather_forecast_no_data">Болжам қолжетімді емес</string>
     <string name="weather_forecast_view">Болжам көрінісі</string>
-    <string name="weather_forecast_both">Екеуі де</string>
+    <string name="weather_forecast_both">Сағаттық және күндік</string>
     <string name="weather_forecast_hours_only">Тек сағат сайын</string>
     <string name="weather_forecast_days_only">Тек күнделікті</string>
     <string name="weather_forecast_icons">Болжау белгішелері</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Ешқандай көрініс жоқ.</string>
     <string name="widget_scene_connect">Көрініс таңдау үшін Home Assistant қосыңыз.</string>
     <string name="widget_scene_activated">Көрініс іске қосылды.</string>
+    <string name="fire_tv_shortcuts">Fire TV таңбашалар</string>
+    <string name="fire_tv_calibrate_display">Дисплейді калибрлеу</string>
+    <string name="fire_tv_calibrate_path">Fire TV параметрлерінде Дисплей және дыбыстар → Дисплей → Дисплейді калибрлеу опциясын таңдаңыз.</string>
+    <string name="fire_tv_keyboard_unavailable">Кірістірілген пернетақта үшін бөлек тіл параметрлері бұл Fire TV құрылғысында қолжетімді емес.</string>
+    <string name="fire_tv_screensaver_path">Fire TV параметрлерінде экран сақтағыш опциялары үшін Дисплей және дыбыстар опциясын таңдаңыз.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Қоршаған ортаның күту уақыты</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV аз қуат режиміне өткенде орнату үшін Қосымша параметрлер → Қоршаған орта тәжірибесінің күту уақыты параметрін таңдаңыз.</string>
+    <string name="fire_tv_timeout_unavailable">Бұл Fire TV қуат күту уақыты параметрлері бетін көрсетпейді.</string>
+    <string name="fire_tv_restart_path">Менің Fire TV ішінде Қайта бастау опциясын таңдаңыз.</string>
+    <string name="item_fire_tv_settings">Fire TV параметрлері</string>
+    <string name="fire_home_developer_steps">Әзірлеуші опциялары жасырылған болса, Менің Fire TV → туралы тармағын ашып, құрылғы атын таңдап, OK түймесін жеті рет басыңыз.</string>
+    <string name="fire_home_enable_adb">ADB жөндеуді қосыңыз</string>
+    <string name="fire_home_adb_steps">Менің Fire TV → Әзірлеуші опциялары ішінде ADB жөндеуді қосыңыз, содан кейін Артқа түймесін басыңыз.</string>
+    <string name="fire_home_install">Home on Fire жүктеп алыңыз және орнатыңыз</string>
+    <string name="fire_home_download">Жүктеп алу Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV параметрлерінде Couchy қолданбасына белгісіз қолданбаларды орнатуға рұқсат беріңіз, содан кейін осы жерге оралыңыз.</string>
+    <string name="fire_home_downloading">Home on Fire жүктеп алынуда…</string>
+    <string name="fire_home_handoff">Арнайы мүмкіндіктер қызметін қосыңыз, мақсатты қолданба ретінде Couchy Launcher таңдаңыз және Үйді ауыстыру мүмкіндігін қосыңыз.</string>
+    <string name="fire_home_unverified">Couchy Home on Fire осы көшірмесін растай алмады. Жалғастыру үшін ресми шығарылымды орнатыңыз.</string>
+    <string name="fire_home_grant_failed">Fire TV Home on Fire рұқсатын бермеді.</string>
+    <string name="fire_home_adb_external">Бұл Fire TV жергілікті ADB қосылымын қабылдамады. Телефон нұсқаулығын пайдаланыңыз немесе ADB арқылы қосылған компьютерден пәрменді іске қосыңыз.</string>
+    <string name="fire_home_installer_done">Орнатқаннан кейін шеберге оралу үшін орнатушыда Дайын опциясын таңдаңыз.</string>
+    <string name="fire_home_phone_title">Телефоныңызбен рұқсат беріңіз</string>
+    <string name="fire_home_phone_instructions">Бір желідегі телефонмен кодты сканерлеңіз. Пәрменді орындау үшін нұсқаулықты орындаңыз, содан кейін осы жерден Дайын опциясын таңдаңыз.</string>
+    <string name="fire_home_phone_unavailable">Телефон нұсқаулығына жергілікті Wi-Fi немесе Ethernet қосылымы қажет. Бұл пәрменді ADB арқылы қосылған компьютерден іске қосуға болады, одан кейін Дайын опциясын таңдаңыз.</string>
+    <string name="fire_home_phone_qr">Home on Fire телефон нұсқаулығы үшін QR коды</string>
+    <string name="fire_home_grant_pending">Рұқсат әлі жоқ. Осы Fire TV пәрменін іске қосыңыз, содан кейін Дайын опциясын қайта таңдаңыз.</string>
+    <string name="fire_home_try_on_tv">Осы теледидарда көріңіз</string>
+    <string name="fire_home_open">Home on Fire ашу</string>
+    <string name="fire_home_guide_title">Home on Fire · Couchy Launcher орнату</string>
+    <string name="fire_home_guide_heading">Home on Fire орнату</string>
+    <string name="fire_home_guide_intro">Телефоныңызды және Fire TV бір желіде ұстаңыз. Couchy шеберін ашық қалдырыңыз және Home on Fire орнатылғанын және ADB Debugging қосулы екенін тексеріңіз.</string>
+    <string name="fire_home_guide_install">Телефоныңызға atvTools орнатыңыз.</string>
+    <string name="fire_home_guide_connect">atvTools ашыңыз және Fire TV таңдаңыз. Егер ол пайда болмаса, оны мына мекенжай арқылы қосыңыз:</string>
+    <string name="fire_home_guide_address">Fire TV параметрлерінде және 5555 портында көрсетілген IP мекенжайын пайдаланыңыз.</string>
+    <string name="fire_home_guide_authorize">Теледидарда Fire TV жөндеуге рұқсат беруді сұраса, Рұқсат ету опциясын таңдаңыз. iPhone параметрінде сұралса, atvTools қолданбасына жергілікті желіге кіруге рұқсат беріңіз.</string>
+    <string name="fire_home_guide_run">atvTools ішінде Shell бағдарламасын ашыңыз, осы пәрменді қойыңыз және оны іске қосыңыз.</string>
+    <string name="fire_home_guide_copy">Көшіру пәрмені</string>
+    <string name="fire_home_guide_copied">Көшірілген.</string>
+    <string name="fire_home_guide_manual_copy">Таңдалған пәрменді түртіп, ұстап тұрыңыз, содан кейін Көшіру түймесін түртіңіз.</string>
+    <string name="fire_home_guide_finish">Теледидарда Дайын опциясын таңдаңыз. Couchy рұқсатты тексергенде, Home on Fire ашу опциясын таңдаңыз, оның арнайы мүмкіндіктер қызметін қосыңыз және мақсатты қолданба ретінде Couchy Launcher таңдаңыз.</string>
 </resources>
