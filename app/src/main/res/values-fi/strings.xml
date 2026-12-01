@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Kokoelma</string>
     <string name="aerial_restart_playback">Aloita antennitoisto uudelleen</string>
     <string name="speed_label">Toistonopeus</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Kaikki</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Yhteisö %1$d</string>
     <string name="color_gradient">Värigradientti</string>
     <string name="preset_label">Väri esiasetus</string>
     <string name="pick_video">Valitse video…</string>
