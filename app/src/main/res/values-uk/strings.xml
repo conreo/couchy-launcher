@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Колекція</string>
     <string name="aerial_restart_playback">Перезапустіть відтворення антени</string>
     <string name="speed_label">Швидкість відтворення</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_all">Усі</string>
+    <string name="aerial_src_apple">Яблуко</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Спільнота %1$d</string>
     <string name="color_gradient">Градієнт кольору</string>
     <string name="preset_label">Попереднє налаштування кольору</string>
     <string name="pick_video">Виберіть відео…</string>
