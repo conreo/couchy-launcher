@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Kolekcja</string>
     <string name="aerial_restart_playback">Uruchom ponownie filmy lotnicze</string>
     <string name="speed_label">Prędkość odtwarzania</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Wszystkie</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Społeczność %1$d</string>
     <string name="color_gradient">Gradient kolorów</string>
     <string name="preset_label">Ustawienie koloru</string>
     <string name="pick_video">Wybierz wideo…</string>
