@@ -186,10 +186,10 @@
     <string name="aerial_src_label">ຄໍເລັກຊັນ</string>
     <string name="aerial_restart_playback">ເລີ່ມການຫຼິ້ນທາງອາກາດຄືນໃໝ່</string>
     <string name="speed_label">ຄວາມໄວການຫຼິ້ນ</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">ທັງ​ຫມົດ</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">ຊຸມຊົນ %1$d</string>
     <string name="color_gradient">gradient ສີ</string>
     <string name="preset_label">ສີທີ່ຕັ້ງໄວ້ລ່ວງໜ້າ</string>
     <string name="pick_video">ເລືອກວິດີໂອ...</string>
