@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Видео дамжуулж байна</string>
     <string name="cat_games">Тоглоомууд</string>
@@ -21,7 +20,6 @@
     <string name="off">Унтраах</string>
     <string name="minutes_short">%1$d мин</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Сүлжээ</string>
     <string name="cd_settings">Тохиргоо</string>
     <string name="cd_weather">Цаг агаар</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Цуглуулга</string>
     <string name="aerial_restart_playback">Агаараас тоглуулахыг дахин эхлүүлнэ үү</string>
     <string name="speed_label">Тоглуулах хурд</string>
-    <string name="aerial_src_all">Бүгд (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Нийгэмлэг 1 (20)</string>
-    <string name="aerial_src_comm2">Нийгэмлэг 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Өнгөний градиент</string>
     <string name="preset_label">Өнгөний урьдчилан тохируулсан</string>
     <string name="pick_video">Видео сонгох...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Холимог дахин тоглуулахын тулд нэг буюу хэд хэдэн зураг сонгоно уу.</string>
     <string name="pick_photo_folder_sub">Энэ фолдерын зургуудыг хольсон дарааллаар харуул.</string>
     <string name="screensaver_section">Дэлгэц амраагч</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Суулгаагүй байна - Play Store-оос аваарай</string>
     <string name="aerial_open_sub">Видео болон тохиргоог нь удирдахын тулд програмыг нээнэ үү</string>
     <!-- Settings: status bar -->
