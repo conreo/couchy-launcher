@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">स्ट्रिमिङ भिडियो</string>
     <string name="cat_games">खेलहरू</string>
@@ -21,7 +20,6 @@
     <string name="off">बन्द</string>
     <string name="minutes_short">%1$d मिनेट</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">नेटवर्क</string>
     <string name="cd_settings">सेटिङहरू</string>
     <string name="cd_weather">मौसम</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">सङ्कलन</string>
     <string name="aerial_restart_playback">हवाई प्लेब्याक पुन: सुरु गर्नुहोस्</string>
     <string name="speed_label">प्लेब्याक गति</string>
-    <string name="aerial_src_all">सबै (२८९)</string>
-    <string name="aerial_src_apple">एप्पल (१३९)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">समुदाय १ (२०)</string>
-    <string name="aerial_src_comm2">समुदाय २ (१८)</string>
+    <string name="aerial_src_all">सबै</string>
+    <string name="aerial_src_apple">एप्पल</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">समुदाय %1$d</string>
     <string name="color_gradient">रङ ग्रेडियन्ट</string>
     <string name="preset_label">रङ प्रिसेट</string>
     <string name="pick_video">एउटा भिडियो छान्नुहोस्...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">फेरबदल गरिएको प्लेब्याकको लागि एक वा बढी तस्बिरहरू छान्नुहोस्।</string>
     <string name="pick_photo_folder_sub">यो फोल्डरबाट फोटोहरू फेरबदल गरिएको क्रममा देखाउनुहोस्।</string>
     <string name="screensaver_section">स्क्रिनसेभर</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">स्थापना गरिएको छैन - यसलाई प्ले स्टोरबाट प्राप्त गर्नुहोस्</string>
     <string name="aerial_open_sub">यसको भिडियो र सेटिङहरू व्यवस्थापन गर्न एप खोल्नुहोस्</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">अर्को ७ दिन</string>
     <string name="weather_forecast_no_data">पूर्वानुमान उपलब्ध छैन</string>
     <string name="weather_forecast_view">पूर्वानुमान दृश्य</string>
-    <string name="weather_forecast_both">दुबै</string>
+    <string name="weather_forecast_both">प्रतिघण्टा र दैनिक</string>
     <string name="weather_forecast_hours_only">प्रति घण्टा मात्र</string>
     <string name="weather_forecast_days_only">दैनिक मात्र</string>
     <string name="weather_forecast_icons">पूर्वानुमान आइकनहरू</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">कुनै दृश्यहरू उपलब्ध छैनन्।</string>
     <string name="widget_scene_connect">दृश्य छनौट गर्न Home Assistant जडान गर्नुहोस्।</string>
     <string name="widget_scene_activated">दृश्य सक्रिय गरियो।</string>
+    <string name="fire_tv_shortcuts">Fire TV सर्टकटहरू</string>
+    <string name="fire_tv_calibrate_display">प्रदर्शन क्यालिब्रेट गर्नुहोस्</string>
+    <string name="fire_tv_calibrate_path">Fire TV सेटिङहरूमा, प्रदर्शन र ध्वनिहरू → प्रदर्शन → क्यालिब्रेट प्रदर्शन छनौट गर्नुहोस्।</string>
+    <string name="fire_tv_keyboard_unavailable">यस Fire TV मा बिल्ट-इन किबोर्डका लागि छुट्टै भाषा सेटिङहरू उपलब्ध छैनन्।</string>
+    <string name="fire_tv_screensaver_path">Fire TV सेटिङहरूमा, स्क्रिनसेभर विकल्पहरूको लागि प्रदर्शन र ध्वनि छनौट गर्नुहोस्।</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">परिवेश टाइमआउट</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV कम पावर मोडमा प्रवेश गर्दा सेट गर्न उन्नत सेटिङहरू → परिवेश अनुभव टाइमआउट छनौट गर्नुहोस्।</string>
+    <string name="fire_tv_timeout_unavailable">यो Fire TV ले पावर टाइमआउट सेटिङ पृष्ठलाई उजागर गर्दैन।</string>
+    <string name="fire_tv_restart_path">My Fire TV मा, रिस्टार्ट रोज्नुहोस्।</string>
+    <string name="item_fire_tv_settings">Fire TV सेटिङहरू</string>
+    <string name="fire_home_developer_steps">यदि विकासकर्ता विकल्पहरू लुकेका छन् भने, My Fire TV → About खोल्नुहोस्, यन्त्रको नाम चयन गर्नुहोस्, र OK सात पटक थिच्नुहोस्।</string>
+    <string name="fire_home_enable_adb">ADB डिबगिङ सक्षम गर्नुहोस्</string>
+    <string name="fire_home_adb_steps">मेरो Fire TV → विकासकर्ता विकल्पहरूमा, ADB डिबगिङ अन गर्नुहोस्, त्यसपछि पछाडि थिच्नुहोस्।</string>
+    <string name="fire_home_install">डाउनलोड र स्थापना Home on Fire</string>
+    <string name="fire_home_download">डाउनलोड गर्नुहोस् Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV सेटिङहरूमा, Couchy लाई अज्ञात एपहरू स्थापना गर्न अनुमति दिनुहोस्, त्यसपछि यहाँ फर्कनुहोस्।</string>
+    <string name="fire_home_downloading">डाउनलोड गर्दै Home on Fire…</string>
+    <string name="fire_home_handoff">पहुँच सेवा सक्षम गर्नुहोस्, लक्षित एपको रूपमा Couchy Launcher छनोट गर्नुहोस्, र रिप्लेस होम अन गर्नुहोस्।</string>
+    <string name="fire_home_unverified">Couchy ले Home on Fire को यो प्रतिलिपि प्रमाणित गर्न सकेन। जारी राख्न आधिकारिक विज्ञप्ति स्थापना गर्नुहोस्।</string>
+    <string name="fire_home_grant_failed">Fire TV ले अनुमति Home on Fire को आवश्यकताहरू प्रदान गरेन।</string>
+    <string name="fire_home_adb_external">यो Fire TV ले स्थानीय ADB जडान स्वीकार गरेन। फोन गाइड प्रयोग गर्नुहोस् वा ADB मा जडान भएको कम्प्युटरबाट आदेश चलाउनुहोस्।</string>
+    <string name="fire_home_installer_done">स्थापना गरेपछि, विजार्डमा फर्कन स्थापनाकर्तामा सम्पन्न चयन गर्नुहोस्।</string>
+    <string name="fire_home_phone_title">आफ्नो फोन संग अनुमति दिनुहोस्</string>
+    <string name="fire_home_phone_instructions">एउटै नेटवर्कमा फोनको साथ कोड स्क्यान गर्नुहोस्। आदेश चलाउन गाइडलाई पछ्याउनुहोस्, त्यसपछि यहाँ सम्पन्न चयन गर्नुहोस्।</string>
+    <string name="fire_home_phone_unavailable">फोन गाइडलाई स्थानीय Wi-Fi वा इथरनेट जडान चाहिन्छ। तपाईंले ADB मा जडान भएको कम्प्युटरबाट यो आदेश चलाउन सक्नुहुन्छ, त्यसपछि सम्पन्न चयन गर्नुहोस्।</string>
+    <string name="fire_home_phone_qr">Home on Fire फोन गाइडको लागि QR कोड</string>
+    <string name="fire_home_grant_pending">अनुमति अझै हराइरहेको छ। यस Fire TV मा आदेश चलाउनुहोस्, त्यसपछि फेरि सम्पन्न चयन गर्नुहोस्।</string>
+    <string name="fire_home_try_on_tv">यो TV मा प्रयास गर्नुहोस्</string>
+    <string name="fire_home_open">खोल्नुहोस् Home on Fire</string>
+    <string name="fire_home_guide_title">सेटअप Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">सेटअप Home on Fire</string>
+    <string name="fire_home_guide_intro">आफ्नो फोन र Fire TV लाई एउटै नेटवर्कमा राख्नुहोस्। Couchy विजार्ड खुला छोड्नुहोस् र Home on Fire स्थापित छ र ADB डिबगिङ सक्रिय छ भनी सुनिश्चित गर्नुहोस्।</string>
+    <string name="fire_home_guide_install">आफ्नो फोनमा atvTools स्थापना गर्नुहोस्।</string>
+    <string name="fire_home_guide_connect">atvTools खोल्नुहोस् र आफ्नो Fire TV चयन गर्नुहोस्। यदि यो देखा पर्दैन भने, यो ठेगाना प्रयोग गरेर थप्नुहोस्:</string>
+    <string name="fire_home_guide_address">Fire TV सेटिङहरू र पोर्ट 5555 मा देखाइएको IP ठेगाना प्रयोग गर्नुहोस्।</string>
+    <string name="fire_home_guide_authorize">टिभीमा, अनुमति दिनुहोस् चयन गर्नुहोस् यदि Fire TV ले डिबगिङलाई अधिकार दिन सोध्छ। iPhone मा, प्रोम्प्ट भएमा atvTools लाई स्थानीय नेटवर्क पहुँच गर्न अनुमति दिनुहोस्।</string>
+    <string name="fire_home_guide_run">atvTools मा, शेल खोल्नुहोस्, यो आदेश टाँस्नुहोस्, र यसलाई चलाउनुहोस्।</string>
+    <string name="fire_home_guide_copy">आदेश प्रतिलिपि गर्नुहोस्</string>
+    <string name="fire_home_guide_copied">प्रतिलिपि गरियो।</string>
+    <string name="fire_home_guide_manual_copy">चयन गरिएको आदेशलाई छुनुहोस् र होल्ड गर्नुहोस्, त्यसपछि प्रतिलिपि ट्याप गर्नुहोस्।</string>
+    <string name="fire_home_guide_finish">टिभीमा, सम्पन्न चयन गर्नुहोस्। जब Couchy ले अनुमति प्रमाणित गर्छ, खोल्नुहोस् Home on Fire, यसको पहुँच सेवा सक्षम गर्नुहोस्, र लक्षित एपको रूपमा Couchy Launcher चयन गर्नुहोस्।</string>
 </resources>
