@@ -186,10 +186,10 @@
     <string name="aerial_src_label">સંગ્રહ</string>
     <string name="aerial_restart_playback">એરિયલ પ્લેબેક પુનઃપ્રારંભ કરો</string>
     <string name="speed_label">પ્લેબેક ઝડપ</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">બધા</string>
+    <string name="aerial_src_apple">એપલ</string>
+    <string name="aerial_src_amazon">એમેઝોન</string>
+    <string name="aerial_src_community">સમુદાય %1$d</string>
     <string name="color_gradient">રંગ ઢાળ</string>
     <string name="preset_label">રંગ પ્રીસેટ</string>
     <string name="pick_video">વિડિઓ પસંદ કરો...</string>
