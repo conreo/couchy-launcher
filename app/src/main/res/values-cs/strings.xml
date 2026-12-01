@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Kolekce</string>
     <string name="aerial_restart_playback">Restartujte přehrávání z antény</string>
     <string name="speed_label">Rychlost přehrávání</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_all">Vše</string>
+    <string name="aerial_src_apple">jablko</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Komunita %1$d</string>
     <string name="color_gradient">Barevný přechod</string>
     <string name="preset_label">Přednastavená barva</string>
     <string name="pick_video">Vyberte video…</string>
