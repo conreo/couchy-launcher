@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Trieu una o més fotos per a la reproducció aleatòria.</string>
     <string name="pick_photo_folder_sub">Mostra les fotos d\'aquesta carpeta en ordre remenat.</string>
     <string name="screensaver_section">Salvapantalles</string>
-    <string name="aerial_title">Vistes Aèries</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">No instal·lat: obteniu-lo a Play Store</string>
     <string name="aerial_open_sub">Obriu l\'aplicació per gestionar els seus vídeos i la seva configuració</string>
     <!-- Settings: status bar -->
