@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">የዥረት ቪዲዮ</string>
     <string name="cat_games">ጨዋታዎች</string>
@@ -21,7 +20,6 @@
     <string name="off">ጠፍቷል</string>
     <string name="minutes_short">%1$d ደቂቃ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">አውታረ መረብ</string>
     <string name="cd_settings">ቅንብሮች</string>
     <string name="cd_weather">የአየር ሁኔታ</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">ስብስብ</string>
     <string name="aerial_restart_playback">የአየር ላይ መልሶ ማጫወትን እንደገና ያስጀምሩ</string>
     <string name="speed_label">የመልሶ ማጫወት ፍጥነት</string>
-    <string name="aerial_src_all">ሁሉም (289)</string>
-    <string name="aerial_src_apple">አፕል (139)</string>
-    <string name="aerial_src_amazon">አማዞን (112)</string>
-    <string name="aerial_src_comm1">ማህበረሰብ 1 (20)</string>
-    <string name="aerial_src_comm2">ማህበረሰብ 2 (18)</string>
+    <string name="aerial_src_all">ሁሉም</string>
+    <string name="aerial_src_apple">አፕል</string>
+    <string name="aerial_src_amazon">አማዞን</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">ማህበረሰብ %1$d</string>
     <string name="color_gradient">የቀለም ቅልመት</string>
     <string name="preset_label">የቀለም ቅድመ-ቅምጥ</string>
     <string name="pick_video">ቪዲዮ ይምረጡ…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ለተደባለቀ መልሶ ማጫወት አንድ ወይም ተጨማሪ ፎቶዎችን ይምረጡ።</string>
     <string name="pick_photo_folder_sub">ፎቶዎችን በተዘበራረቀ ቅደም ተከተል ከዚህ አቃፊ አሳይ።</string>
     <string name="screensaver_section">ስክሪን ቆጣቢ</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">አልተጫነም - ከፕሌይ ስቶር ያግኙት።</string>
     <string name="aerial_open_sub">ቪዲዮዎቹን እና ቅንብሮቹን ለማስተዳደር መተግበሪያውን ይክፈቱ</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">የሚቀጥሉት 7 ቀናት</string>
     <string name="weather_forecast_no_data">ትንበያ አይገኝም</string>
     <string name="weather_forecast_view">የትንበያ እይታ</string>
-    <string name="weather_forecast_both">ሁለቱም</string>
+    <string name="weather_forecast_both">በየሰዓቱ እና በየቀኑ</string>
     <string name="weather_forecast_hours_only">በሰዓት ብቻ</string>
     <string name="weather_forecast_days_only">በየቀኑ ብቻ</string>
     <string name="weather_forecast_icons">የትንበያ አዶዎች</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">ምንም ትዕይንቶች አይገኙም።</string>
     <string name="widget_scene_connect">ትዕይንት ለመምረጥ Home Assistantን ያገናኙ።</string>
     <string name="widget_scene_activated">ትዕይንት ነቅቷል።</string>
+    <string name="fire_tv_shortcuts">Fire TV አቋራጮች</string>
+    <string name="fire_tv_calibrate_display">ማሳያን አስተካክል።</string>
+    <string name="fire_tv_calibrate_path">በ Fire TV ቅንብሮች ውስጥ ማሳያ እና ድምጾች → ማሳያ → መለካት ማሳያን ይምረጡ።</string>
+    <string name="fire_tv_keyboard_unavailable">አብሮ በተሰራው የቁልፍ ሰሌዳ የተለየ የቋንቋ ቅንብሮች በዚህ Fire TV ላይ አይገኙም።</string>
+    <string name="fire_tv_screensaver_path">በFire TV ቅንብሮች ውስጥ ለስክሪን ቆጣቢ አማራጮች ማሳያ እና ድምጾችን ይምረጡ።</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">የድባብ ጊዜ ማብቂያ</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV ዝቅተኛ ኃይል ሞድ ውስጥ ሲገባ ለማዘጋጀት የላቀ ቅንብሮችን → የድባብ ልምድ ጊዜ ማብቂያን ይምረጡ።</string>
+    <string name="fire_tv_timeout_unavailable">ይህ Fire TV የኃይል ጊዜ ማብቂያ ቅንብሮችን ገጽ አያጋልጥም።</string>
+    <string name="fire_tv_restart_path">በእኔ Fire TV ውስጥ፣ ዳግም አስጀምርን ይምረጡ።</string>
+    <string name="item_fire_tv_settings">Fire TV ቅንብሮች</string>
+    <string name="fire_home_developer_steps">የገንቢ አማራጮች ከተደበቀ የእኔን Fire TV → Aboutን ይክፈቱ፣ የመሳሪያውን ስም ይምረጡ እና OKን ሰባት ጊዜ ይጫኑ።</string>
+    <string name="fire_home_enable_adb">ADB ማረምን አንቃ</string>
+    <string name="fire_home_adb_steps">በእኔ Fire TV → የገንቢ አማራጮች ውስጥ ADB ማረምን ያብሩ እና ተመለስን ይጫኑ።</string>
+    <string name="fire_home_install">Home on Fire አውርድና ጫን</string>
+    <string name="fire_home_download">አውርድ Home on Fire</string>
+    <string name="fire_home_allow_install">በFire TV ቅንብሮች ውስጥ፣ Couchy ያልታወቁ መተግበሪያዎችን እንዲጭን ፍቀድ፣ ከዚያ ወደዚህ ይመለሱ።</string>
+    <string name="fire_home_downloading">Home on Fireን በማውረድ ላይ…</string>
+    <string name="fire_home_handoff">የተደራሽነት አገልግሎቱን ያንቁ፣ Couchy Launcherን እንደ ኢላማ መተግበሪያ ይምረጡ እና መነሻን ተካን ያብሩ።</string>
+    <string name="fire_home_unverified">Couchy ይህንን የHome on Fire ቅጂ ማረጋገጥ አልቻለም። ለመቀጠል ይፋዊውን ልቀት ይጫኑ።</string>
+    <string name="fire_home_grant_failed">Fire TV የ Home on Fire ፍላጎቶችን አልሰጠም።</string>
+    <string name="fire_home_adb_external">ይህ Fire TV የአካባቢውን ADB ግንኙነት አልተቀበለም። የስልክ መመሪያውን ይጠቀሙ ወይም ትዕዛዙን በ ADB ላይ ከተገናኘ ኮምፒዩተር ያሂዱ።</string>
+    <string name="fire_home_installer_done">ከተጫነ በኋላ ወደ አዋቂው ለመመለስ በመጫኛው ውስጥ ተከናውኗል የሚለውን ይምረጡ።</string>
+    <string name="fire_home_phone_title">በስልክዎ ፍቃድ ይስጡ</string>
+    <string name="fire_home_phone_instructions">በተመሳሳዩ አውታረ መረብ ላይ ባለው ስልክ ኮዱን ይቃኙ። ትዕዛዙን ለማስኬድ መመሪያውን ይከተሉ፣ ከዚያ ተከናውኗልን እዚህ ይምረጡ።</string>
+    <string name="fire_home_phone_unavailable">የስልክ መመሪያው የአካባቢ Wi-Fi ወይም የኤተርኔት ግንኙነት ያስፈልገዋል። ይህንን ትዕዛዝ በADB ላይ ከተገናኘው ኮምፒዩተር ማሄድ ትችላላችሁ፣ ከዚያ ተከናውኗል የሚለውን ይምረጡ።</string>
+    <string name="fire_home_phone_qr">QR ኮድ ለ Home on Fire የስልክ መመሪያ</string>
+    <string name="fire_home_grant_pending">ፈቃዱ አሁንም ጠፍቷል። ትዕዛዙን በዚህ Fire TV ላይ ያሂዱ፣ ከዚያ ተከናውኗል የሚለውን እንደገና ይምረጡ።</string>
+    <string name="fire_home_try_on_tv">በዚህ ቲቪ ይሞክሩ</string>
+    <string name="fire_home_open">ክፍት Home on Fire</string>
+    <string name="fire_home_guide_title">አዋቅር Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Home on Fire አዋቅር</string>
+    <string name="fire_home_guide_intro">ስልክዎን እና Fire TV በተመሳሳይ አውታረ መረብ ላይ ያቆዩት። የCouchy አዋቂውን ክፍት አድርገው Home on Fire መጫኑን እና ADB ማረም መብራቱን ያረጋግጡ።</string>
+    <string name="fire_home_guide_install">atvTools በስልክዎ ላይ ይጫኑ።</string>
+    <string name="fire_home_guide_connect">atvToolsን ይክፈቱ እና የእርስዎን Fire TV ይምረጡ። ካልታየ ይህን አድራሻ በመጠቀም ያክሉት፡-</string>
+    <string name="fire_home_guide_address">በFire TV ቅንብሮች እና ወደብ 5555 ላይ የሚታየውን IP አድራሻ ይጠቀሙ።</string>
+    <string name="fire_home_guide_authorize">በቴሌቪዥኑ ላይ Fire TV ማረም እንዲፈቅድ ከጠየቀ ፍቀድ የሚለውን ይምረጡ። በiPhone፣ ከተጠየቀ atvTools የአካባቢያዊ አውታረ መረብን እንዲደርስ ፍቀድ።</string>
+    <string name="fire_home_guide_run">በ atvTools ውስጥ፣ Shellን ይክፈቱ፣ ይህን ትዕዛዝ ይለጥፉ እና ያሂዱት።</string>
+    <string name="fire_home_guide_copy">ትዕዛዝ ቅዳ</string>
+    <string name="fire_home_guide_copied">ተገልብጧል።</string>
+    <string name="fire_home_guide_manual_copy">የተመረጠውን ትዕዛዝ ይንኩ እና ይያዙ እና ከዚያ ቅዳ የሚለውን ይንኩ።</string>
+    <string name="fire_home_guide_finish">በቴሌቪዥኑ ላይ፣ ተከናውኗል የሚለውን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ ክፈት Home on Fire የሚለውን ምረጥ፣ የተደራሽነት አገልግሎቱን አንቃ እና Couchy Launcher እንደ ኢላማ መተግበሪያ ምረጥ።</string>
 </resources>
