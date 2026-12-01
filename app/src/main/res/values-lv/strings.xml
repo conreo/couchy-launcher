@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Video straumēšana</string>
     <string name="cat_games">Spēles</string>
     <string name="cat_music">Mūzika</string>
     <string name="cat_apps">Lietotnes</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Pusnakts</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Saulriets</string>
     <string name="wp_deep">Dziļi</string>
     <string name="wp_charcoal">Ogles</string>
-
     <!-- Common -->
     <string name="done">Gatavs</string>
     <string name="save">Saglabāt</string>
@@ -23,13 +20,11 @@
     <string name="back">Atpakaļ</string>
     <string name="off">Izslēgts</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tīkls</string>
     <string name="cd_settings">Iestatījumi</string>
     <string name="cd_weather">Laikapstākļi</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Atvērt</string>
     <string name="menu_reorder">Mainiet lietotņu secību</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Aizveriet lietotni</string>
     <string name="menu_app_info">Lietotnes informācija</string>
     <string name="menu_uninstall">Atinstalēt</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Nevarēja atvērt lietotni</string>
     <string name="toast_no_launchable">Lietotnei nav palaišanas ekrāna</string>
     <string name="toast_no_store">Lietotņu veikals nav pieejams — instalējiet lietotni manuāli</string>
     <string name="toast_no_picker">Failu atlasītāja lietotne nav pieejama</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Iestatījumi</string>
     <string name="group_content">Saturs</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Nevarēja ielādēt no Telegram</string>
     <string name="toast_cloud_load_missing">Saglabātajos ziņojumos Telegram netika atrasts Couchy dublējums</string>
     <string name="item_about">Par</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Izkārtojums</string>
     <string name="accent_color">Akcenta krāsa</string>
@@ -174,17 +166,14 @@
     <string name="size_n">Normāls</string>
     <string name="size_l">Liels</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK tiek palaists · ⓘ informācija par lietotni · atinstalēšana</string>
     <string name="no_section">nav sadaļas</string>
     <string name="hidden_tag">paslēptas</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Pievienot sadaļu</string>
     <string name="new_section">Jauna sadaļa</string>
     <string name="rename_section">Pārdēvēt sadaļu</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Aptumšošana</string>
     <string name="dim_top_bottom">Augšā un apakšā</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nav instalēts — iegūstiet to no Play veikala</string>
     <string name="aerial_open_sub">Atveriet lietotni, lai pārvaldītu tās videoklipus un iestatījumus</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Rādīt statusa joslu</string>
     <string name="show_statusbar_sub">Kad tas ir paslēpts, nospiediet uz augšu no augšējās rindas, lai to atklātu (izvēlne atver arī iestatījumus)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Nav (izmantojiet katras lietotnes ikonu)</string>
     <string name="icon_pack_match_count">Atbilst %1$d no %2$d lietotnēm</string>
     <string name="icon_pack_empty">Nav atrasta neviena ikonu pakotne. Instalējiet to no F-Droid vai citur, pēc tam atgriezieties šeit.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versija 1.0</string>
     <string name="about_desc">Viegls viena ekrāna palaidējs Android TV un Google TV. Nav reklāmu, nav izsekošanas, nav fona pakalpojumu.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Vēlreiz palaidiet iestatīšanas vedni</string>
     <string name="rerun_wizard_confirm">Vēlreiz palaist iestatīšanas vedni?</string>
     <string name="rerun_wizard_sub">Noklusējuma palaidēja iestatīšana un pirmās palaišanas padomi</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Laipni lūdzam Couchy Launcher</string>
     <string name="wizard_welcome_body">Viegls viena ekrāna palaidējs: jūsu lietotnes, kas sagrupētas pēc sadaļām, jūsu fona tapete un tīra statusa rinda ar pulksteni, tīklu un VPN.</string>
