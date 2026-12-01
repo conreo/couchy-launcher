@@ -186,10 +186,10 @@
     <string name="aerial_src_label">コレクション</string>
     <string name="aerial_restart_playback">空撮動画を再開する</string>
     <string name="speed_label">再生速度</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">すべて</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">コミュニティ%1$d</string>
     <string name="color_gradient">カラーグラデーション</string>
     <string name="preset_label">カラープリセット</string>
     <string name="pick_video">動画を選択…</string>
