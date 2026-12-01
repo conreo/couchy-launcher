@@ -186,10 +186,10 @@
     <string name="aerial_src_label">సేకరణ</string>
     <string name="aerial_restart_playback">వైమానిక ప్లేబ్యాక్ పునఃప్రారంభించండి</string>
     <string name="speed_label">ప్లేబ్యాక్ వేగం</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">అన్నీ</string>
+    <string name="aerial_src_apple">ఆపిల్</string>
+    <string name="aerial_src_amazon">అమెజాన్</string>
+    <string name="aerial_src_community">సంఘం %1$d</string>
     <string name="color_gradient">రంగు ప్రవణత</string>
     <string name="preset_label">రంగు ప్రీసెట్</string>
     <string name="pick_video">వీడియోని ఎంచుకోండి...</string>
