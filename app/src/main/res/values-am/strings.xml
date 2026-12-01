@@ -186,10 +186,10 @@
     <string name="aerial_src_label">ስብስብ</string>
     <string name="aerial_restart_playback">የአየር ላይ መልሶ ማጫወትን እንደገና ያስጀምሩ</string>
     <string name="speed_label">የመልሶ ማጫወት ፍጥነት</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">ሁሉም</string>
+    <string name="aerial_src_apple">አፕል</string>
+    <string name="aerial_src_amazon">አማዞን</string>
+    <string name="aerial_src_community">ማህበረሰብ %1$d</string>
     <string name="color_gradient">የቀለም ቅልመት</string>
     <string name="preset_label">የቀለም ቅድመ-ቅምጥ</string>
     <string name="pick_video">ቪዲዮ ይምረጡ…</string>
