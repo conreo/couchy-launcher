@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Yayın</string>
     <string name="cat_games">Oyunlar</string>
@@ -21,7 +20,6 @@
     <string name="off">Kapalı</string>
     <string name="minutes_short">%1$d dk</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Ağ</string>
     <string name="cd_settings">Ayarlar</string>
     <string name="cd_weather">Hava durumu</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Koleksiyon</string>
     <string name="aerial_restart_playback">Havadan çekim videolarını yeniden başlat</string>
     <string name="speed_label">Oynatma hızı</string>
-    <string name="aerial_src_all">Tümü (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Topluluk 1 (20)</string>
-    <string name="aerial_src_comm2">Topluluk 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Renk geçişi</string>
     <string name="preset_label">Renk ön ayarı</string>
     <string name="pick_video">Video seç…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Rastgele sırada göstermek için bir veya daha fazla fotoğraf seçin.</string>
     <string name="pick_photo_folder_sub">Bu klasördeki fotoğrafları rastgele sırada gösterin.</string>
     <string name="screensaver_section">Ekran koruyucu</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Yüklü değil — Play Store\'dan edinin</string>
     <string name="aerial_open_sub">Videoları ve ayarları yönetmek için uygulamayı açın</string>
     <!-- Settings: status bar -->
