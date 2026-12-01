@@ -186,10 +186,10 @@
     <string name="aerial_src_label">එකතු කිරීම</string>
     <string name="aerial_restart_playback">ගුවන් නැවත ධාවනය නැවත ආරම්භ කරන්න</string>
     <string name="speed_label">නැවත ධාවනය වේගය</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">සියල්ල</string>
+    <string name="aerial_src_apple">ඇපල්</string>
+    <string name="aerial_src_amazon">ඇමසන්</string>
+    <string name="aerial_src_community">ප්‍රජාව %1$d</string>
     <string name="color_gradient">වර්ණ අනුක්‍රමණය</string>
     <string name="preset_label">වර්ණ පෙරසැකසුම</string>
     <string name="pick_video">වීඩියෝවක් තෝරන්න...</string>
