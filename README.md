@@ -10,7 +10,7 @@
 ![Platform](https://img.shields.io/badge/Android%20TV%20·%20Google%20TV-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-69-orange)
 
-[Install](#install) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
+[Install](#install) · [User wiki](docs/wiki/Home.md) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
 
 <a href="https://cdn.jsdelivr.net/gh/dikodahan/couchy-launcher@25a19bae31bab22d567128d256ac65ac18a99e88/docs/media/couchy-demo.mp4"><img src="docs/media/couchy-demo-poster.jpg" width="800" alt="Watch the Couchy Launcher demo" /></a>
 
@@ -31,6 +31,10 @@ One screen, remote-driven, for 1080p and 4K TVs. Fresh installs start with Aeria
 | <img src="docs/img/weather-forecast.png" width="100%" alt="Hourly and daily forecast columns with colored weather icons" /> |         <img src="docs/img/parental-controls.png" width="100%" alt="Parental controls showing the empty PIN keypad" />         |
 
 ---
+
+## User guide
+
+See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions and examples covering setup, customization, wallpapers, widgets, Smart home, and backup and restore.
 
 ## Features
 
@@ -236,6 +240,8 @@ Optional custom path: add `--es path /sdcard/Download/my-backup.json` to either 
 - **Aerials:** In **Settings → Wallpaper**, select **Aerial videos** to see **Video quality**. **1080p** offers the regular collections. **720p** uses lower-resolution Amazon Fire TV clips and keeps your regular collection selection for when you switch back. The quality choice is included in backups. Played bytes use a disposable LRU disk cache: up to 128 MiB on constrained TVs or 256 MiB otherwise, additionally limited by free storage. Caching is skipped below 512 MiB of free space; cache errors fall back to streaming. The next clip is queued, failures back off to a gradient, and the decoder is released when a full-screen app hides Home. Up from the expanded grid’s top row collapses it back into the dock.
 - **Backups:** Local, document-picker, Telegram and ADB routes use the same flat JSON format. Old backups receive safe defaults for new features. Downloads writes are atomic; if that location is unavailable, the in-app Save locally action opens the system document picker. New weather settings, app names and the selected icon pack are included. **Custom images, wallpaper/video files, URI grants, installed icon-pack apps and Telegram sessions are not included**; reselect media and install the same packs on another TV. ADB keeps its direct-file behavior and requires shell privileges.
 
+When weather is enabled, Open-Meteo is the primary forecast provider. If the forecast is unavailable, Couchy can send the saved coordinates truncated to two decimal places to MET Norway to fetch a fallback. The expanded forecast shows the data source. MET Norway data is licensed under CC BY 4.0. Couchy adapts its weather symbols and calculates daily highs and lows from forecast samples. [MET Norway Locationforecast](https://api.met.no/weatherapi/locationforecast/2.0/documentation) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### SMB wallpapers
 
 1. Open **Settings → Launcher settings → SMB setup**. Enter the server's IP address or hostname, a name for the connection, and the share's username and password. If share discovery is unavailable, enter the server as `hostname/share`.
@@ -383,4 +389,13 @@ Dependency versions and checksums are pinned. See [the dependency risk review](d
 
 ## Contributing & translations
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Adding a language is copying `values/strings.xml` to `values-<lang>/` and translating the values.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for code contributions.
+
+### Translate Couchy
+
+1. Open [Couchy Launcher on Crowdin](https://crowdin.com/project/couchy-launcher) and sign in or create a free Crowdin account.
+2. Select your language on the project dashboard. If you see **Join**, use it to request access. You can start after a project manager approves your request.
+3. Open `strings.xml` in the Crowdin editor to suggest a translation or improve an existing one. Keep placeholders such as `%1$s` and `%2$d` intact. Use the string's context to keep labels short enough for a TV screen.
+4. If your language is missing, choose **Request new language** under **Details** on the dashboard. Select the language or regional variant and mention that you'd like to help translate it. If the request button is unavailable, contact a project manager from the Crowdin project page.
+
+Maintainers review contributions before including them in Couchy.
