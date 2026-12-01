@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">တွဲ၍ပြန်ဖွင့်ရန် ဓာတ်ပုံတစ်ပုံ သို့မဟုတ် တစ်ခုထက်ပိုသောပုံကို ရွေးပါ။</string>
     <string name="pick_photo_folder_sub">ဤဖိုင်တွဲမှ ဓာတ်ပုံများကို တိုတိုတုတ်တုတ်ဖြင့် ပြပါ။</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">ဝေဟင်မြင်ကွင်းများ</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ထည့်သွင်းမထားပါ — Play Store မှ ရယူပါ။</string>
     <string name="aerial_open_sub">၎င်း၏ဗီဒီယိုများနှင့် ဆက်တင်များကို စီမံခန့်ခွဲရန် အက်ပ်ကိုဖွင့်ပါ။</string>
     <!-- Settings: status bar -->
