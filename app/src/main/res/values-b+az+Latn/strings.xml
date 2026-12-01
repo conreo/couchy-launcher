@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">Qarışıq oxutma üçün bir və ya daha çox foto seçin.</string>
     <string name="pick_photo_folder_sub">Bu qovluqdakı şəkilləri qarışdırılmış qaydada göstərin.</string>
     <string name="screensaver_section">Ekran qoruyucu</string>
-    <string name="aerial_title">Havadan Görünüşlər</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Quraşdırılmayıb — onu Play Store-dan əldə edin</string>
     <string name="aerial_open_sub">Videolarını və parametrlərini idarə etmək üçün proqramı açın</string>
     <!-- Settings: status bar -->
