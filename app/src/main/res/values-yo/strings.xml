@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Fidio ṣiṣanwọle</string>
     <string name="cat_games">Awọn ere</string>
     <string name="cat_music">Orin</string>
     <string name="cat_apps">Awọn ohun elo</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Ọganjọ</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Iwọoorun</string>
     <string name="wp_deep">Jin</string>
     <string name="wp_charcoal">Eedu</string>
-
     <!-- Common -->
     <string name="done">Ti ṣe</string>
     <string name="save">Fipamọ</string>
@@ -23,13 +20,11 @@
     <string name="back">Pada</string>
     <string name="off">Paa</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Nẹtiwọọki</string>
     <string name="cd_settings">Eto</string>
     <string name="cd_weather">Oju ojo</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Ṣii</string>
     <string name="menu_reorder">Yi app ibere</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Pa ohun elo naa</string>
     <string name="menu_app_info">Alaye app</string>
     <string name="menu_uninstall">Yọ kuro</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Ko le ṣii app</string>
     <string name="toast_no_launchable">App ko ni iboju ifilọlẹ</string>
     <string name="toast_no_store">Ile itaja ohun elo ko si - fi ohun elo naa sori ẹrọ pẹlu ọwọ</string>
     <string name="toast_no_picker">Ko si ohun elo oluyan faili ti o wa</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Eto</string>
     <string name="group_content">Akoonu</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Ko le ṣe fifuye lati Telegram</string>
     <string name="toast_cloud_load_missing">Ko si Couchy afẹyinti ri ni Telegram Awọn ifiranṣẹ ti a fipamọ</string>
     <string name="item_about">Nipa</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Ìfilélẹ</string>
     <string name="accent_color">Awọ arosọ</string>
@@ -174,17 +166,14 @@
     <string name="size_n">Deede</string>
     <string name="size_l">Tobi</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ṣe ifilọlẹ · Alaye app ⓘ · awọn aifi sipo</string>
     <string name="no_section">ko si apakan</string>
     <string name="hidden_tag">farasin</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Fi apakan kun</string>
     <string name="new_section">New apakan</string>
     <string name="rename_section">Fun lorukọ mii apakan</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Dimming</string>
     <string name="dim_top_bottom">Oke &amp; isalẹ</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">Awọn iwo eriali</string>
     <string name="aerial_install_sub">Ko fi sii - gba lati Play itaja</string>
     <string name="aerial_open_sub">Ṣii app lati ṣakoso awọn fidio ati eto rẹ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Ṣe afihan ọpa ipo</string>
     <string name="show_statusbar_sub">Nigbati o ba farapamọ, tẹ Soke lati ori ila oke lati fi han (MENU tun ṣi eto)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Ko si (lo aami app kọọkan)</string>
     <string name="icon_pack_match_count">Awọn ibaamu %1$d ti awọn ohun elo %2$d.</string>
     <string name="icon_pack_empty">Ko si awọn akopọ aami ti a rii. Fi ọkan sori ẹrọ lati F-Droid tabi ibomiiran, lẹhinna pada wa nibi.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Ẹya 1.0</string>
     <string name="about_desc">Iwọn iwuwo fẹẹrẹ, ifilọlẹ iboju kan fun Android TV ati Google TV. Ko si ipolowo, ko si ipasẹ, ko si awọn iṣẹ abẹlẹ.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Ṣiṣe oluṣeto iṣeto lẹẹkansi</string>
     <string name="rerun_wizard_confirm">Ṣiṣe oluṣeto iṣeto lẹẹkansi?</string>
     <string name="rerun_wizard_sub">Iṣeto ifilọlẹ aiyipada ati awọn imọran ṣiṣe akọkọ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Kaabo si Couchy Launcher</string>
     <string name="wizard_welcome_body">Iwọn iwuwo fẹẹrẹ kan, ifilọlẹ iboju-ọkan: awọn ohun elo rẹ ṣe akojọpọ nipasẹ apakan, iṣẹṣọ ogiri tirẹ, ati ipo ipo mimọ pẹlu aago, nẹtiwọọki ati VPN.</string>
