@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Pretočni video</string>
     <string name="cat_games">igre</string>
     <string name="cat_music">Glasba</string>
     <string name="cat_apps">Aplikacije</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Polnoč</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">sončni zahod</string>
     <string name="wp_deep">Globoko</string>
     <string name="wp_charcoal">Oglje</string>
-
     <!-- Common -->
     <string name="done">Končano</string>
     <string name="save">Shrani</string>
@@ -23,13 +20,11 @@
     <string name="back">Nazaj</string>
     <string name="off">Izključeno</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Omrežje</string>
     <string name="cd_settings">nastavitve</string>
     <string name="cd_weather">Vreme</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Odpri</string>
     <string name="menu_reorder">Spremenite vrstni red aplikacij</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Zaprite aplikacijo</string>
     <string name="menu_app_info">Informacije o aplikaciji</string>
     <string name="menu_uninstall">Odstrani</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Aplikacije ni bilo mogoče odpreti</string>
     <string name="toast_no_launchable">Aplikacija nima zaslona za zagon</string>
     <string name="toast_no_store">Trgovina z aplikacijami ni na voljo — aplikacijo namestite ročno</string>
     <string name="toast_no_picker">Na voljo ni nobena aplikacija za izbirnik datotek</string>
-
     <!-- Settings: main -->
     <string name="settings_title">nastavitve</string>
     <string name="group_content">Vsebina</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Ni bilo mogoče naložiti iz Telegram</string>
     <string name="toast_cloud_load_missing">V Telegram shranjenih sporočilih ni bilo mogoče najti varnostne kopije Couchy.</string>
     <string name="item_about">O tem</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Postavitev</string>
     <string name="accent_color">Poudarjena barva</string>
@@ -174,17 +166,14 @@
     <string name="size_n">normalno</string>
     <string name="size_l">Velik</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK zažene · ⓘ informacije o aplikaciji · odstranitve koša</string>
     <string name="no_section">brez razdelka</string>
     <string name="hidden_tag">skrit</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Dodaj razdelek</string>
     <string name="new_section">Nova rubrika</string>
     <string name="rename_section">Preimenuj razdelek</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Zatemnitev</string>
     <string name="dim_top_bottom">Zgoraj &amp; spodaj</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Ni nameščeno — prenesite ga v Trgovini Play</string>
     <string name="aerial_open_sub">Odprite aplikacijo za upravljanje videoposnetkov in nastavitev</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Pokaži statusno vrstico</string>
     <string name="show_statusbar_sub">Ko je skrito, pritisnite Gor iz zgornje vrstice, da ga razkrijete (MENI odpre tudi nastavitve)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Brez (uporabite lastno ikono vsake aplikacije)</string>
     <string name="icon_pack_match_count">Ujema se z aplikacijami %1$d od %2$d.</string>
     <string name="icon_pack_empty">Ni paketov ikon. Namestite ga iz F-Droid ali drugje, nato pa se vrnite sem.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Različica 1.0</string>
     <string name="about_desc">Lahek zaganjalnik z enim zaslonom za Android TV in Google TV. Brez oglasov, brez sledenja, brez storitev v ozadju.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Ponovno zaženite čarovnika za nastavitev</string>
     <string name="rerun_wizard_confirm">Ponovno zagnati čarovnika za namestitev?</string>
     <string name="rerun_wizard_sub">Nastavitev privzetega zaganjalnika in nasveti za prvi zagon</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Dobrodošli v Couchy Launcher</string>
     <string name="wizard_welcome_body">Lahek zaganjalnik z enim zaslonom: vaše aplikacije razvrščene po razdelkih, vaše lastno ozadje in čista vrstica stanja z uro, omrežjem in VPN.</string>
