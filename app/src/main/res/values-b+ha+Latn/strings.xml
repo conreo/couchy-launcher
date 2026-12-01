@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Tarin</string>
     <string name="aerial_restart_playback">Sake kunna kunnan iska</string>
     <string name="speed_label">Saurin sake kunnawa</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">duka</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Al\'umma %1$d</string>
     <string name="color_gradient">Launi mai laushi</string>
     <string name="preset_label">Saitaccen launi</string>
     <string name="pick_video">Zaɓi bidiyo…</string>
