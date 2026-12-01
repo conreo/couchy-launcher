@@ -186,7 +186,7 @@
     <string name="aerial_src_label">Collectie</string>
     <string name="aerial_restart_playback">Luchtvideo’s opnieuw starten</string>
     <string name="speed_label">Afspeelsnelheid</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Alle</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
     <string name="aerial_src_community">Community %1$d</string>
