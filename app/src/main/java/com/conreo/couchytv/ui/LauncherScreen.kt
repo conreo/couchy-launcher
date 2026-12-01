@@ -99,6 +99,7 @@ import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppPlacement
 import com.conreo.couchytv.data.applyDockReorder
 import com.conreo.couchytv.data.applyReorder
+import com.conreo.couchytv.data.applyWidgetReorder
 import com.conreo.couchytv.data.appsInDockOrder
 import com.conreo.couchytv.data.AppRepository
 import com.conreo.couchytv.data.AerialVideoCache
@@ -124,10 +125,11 @@ import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
 import com.conreo.couchytv.data.LAYOUT_DOCK
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
-import com.conreo.couchytv.data.HomeAssistantAuthException
 import com.conreo.couchytv.data.WidgetKind
-import com.conreo.couchytv.data.WidgetScene
 import com.conreo.couchytv.data.homeAssistantUrl
+import com.conreo.couchytv.data.homeDeviceIds
+import com.conreo.couchytv.data.WidgetSpec
+import com.conreo.couchytv.data.HomeWidgetConfig
 import com.conreo.couchytv.data.vpnPackage
 import com.conreo.couchytv.data.NetStatus
 import com.conreo.couchytv.data.ParentalControls
@@ -509,8 +511,9 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
     var settingsPhotoWidgetSlot by remember { mutableStateOf<Int?>(null) }
     var smartHomeRevision by remember { mutableIntStateOf(0) }
     val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
-    var pendingScene by remember { mutableStateOf<WidgetScene?>(null) }
     var showSmartHome by remember { mutableStateOf(false) }
+    var smartHomeWidget by remember { mutableStateOf<WidgetSpec?>(null) }
+    var homeWidgetRefresh by remember { mutableIntStateOf(0) }
     var openedSmartHomeFromTray by remember { mutableStateOf(false) }
     val smartHomeFocus = remember { FocusRequester() }
     LaunchedEffect(smartHome) {
@@ -521,39 +524,17 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
         settingsPhotoWidgetSlot = photoWidgetSlot
         showSettings = true
     }
-    fun runScene(scene: WidgetScene?) {
-        val client = smartHome
+    fun openSmartHome(fromTray: Boolean, widget: WidgetSpec? = null) {
         when {
-            pendingScene != null -> return
-            client == null -> openSettings(SettingsScreen.SmartHome)
-            scene == null || homeAssistantUrl(scene.server) != client.server -> {
-                Actions.toast(context, context.getString(R.string.widget_choose_scene))
+            smartHome == null -> openSettings(SettingsScreen.SmartHome)
+            widget?.camera?.matches(smartHome) == false -> openSettings(SettingsScreen.Widgets)
+            widget?.kind == WidgetKind.SmartHome && widget.homeDeviceIds(smartHome.server, config.homeAssistant.favorites).isEmpty() ->
                 openSettings(SettingsScreen.Widgets)
-            }
             else -> {
-                pendingScene = scene
-                scope.launch {
-                    try {
-                        client.activateScene(scene.entityId)
-                        Actions.toast(context, context.getString(R.string.widget_scene_activated))
-                    } catch (cancelled: kotlinx.coroutines.CancellationException) {
-                        throw cancelled
-                    } catch (_: HomeAssistantAuthException) {
-                        Actions.toast(context, context.getString(R.string.smart_home_auth_expired))
-                    } catch (_: Exception) {
-                        Actions.toast(context, context.getString(R.string.smart_home_action_failed))
-                    } finally {
-                        pendingScene = null
-                    }
-                }
+                openedSmartHomeFromTray = fromTray
+                smartHomeWidget = widget
+                showSmartHome = true
             }
-        }
-    }
-    fun openSmartHome(fromTray: Boolean) {
-        if (smartHome == null) openSettings(SettingsScreen.SmartHome)
-        else {
-            openedSmartHomeFromTray = fromTray
-            showSmartHome = true
         }
     }
     // Only true when Settings was opened by a still-held long-press (the
@@ -952,6 +933,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 }
         ) {
             val widgetHeight = maxHeight * .42f
+            val smartHomeGrid = config.widgets.smartHomeWidgetGrid(maxWidth)
             val cardWidth = iconCardWidth(config.iconScale, config.layout, maxWidth, gap)
             // Wallpaper + readability scrim.
             val videoSpeed = VIDEO_SPEEDS[config.videoSpeed.coerceIn(0, VIDEO_SPEEDS.size - 1)]
@@ -1032,6 +1014,19 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 label = "introTop",
             )
 
+            val renderWidgets: @Composable (HomeWidgetConfig, WidgetReorderDisplay?, (Int, WidgetSpec) -> Unit) -> Unit =
+                { widgets, reorder, onSelect ->
+                    HomeWidgets(
+                        widgets, widgetHeight, smartHomeGrid, net, weather,
+                        config.weatherCityLabel.ifBlank { weatherResult?.ipLocationLabel.orEmpty() },
+                        config.h24, displayApps, smartHome, config.homeAssistant.favorites,
+                        config.homeAssistant.includeRoomName, homeWidgetRefresh, parentalState::isLocked,
+                        liquidGlass = widgetLiquidGlass,
+                        smbSetup = config.smbSetup,
+                        reorder = reorder,
+                        onSelect = onSelect,
+                    )
+                }
             val reorderStart = reorderFrom
             if (reorderStart != null) {
                 val dockMode = config.layout == LAYOUT_DOCK
@@ -1044,16 +1039,25 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                     cardWidth = cardWidth,
                     gap = gap,
                     saving = savingReorder,
-                ) { original, reordered ->
+                    widgetContent = { widgets, reorder, pick ->
+                        renderWidgets(widgets, reorder) { slot, _ -> pick(slot) }
+                    },
+                ) { original, reordered, originalWidgets, reorderedWidgets ->
                     when {
-                        original == reordered -> reorderFrom = null
+                        original == reordered && originalWidgets == reorderedWidgets -> reorderFrom = null
                         !savingReorder -> {
                             savingReorder = true
                             scope.launch {
                                 try {
                                     store.update {
-                                        if (dockMode) it.applyDockReorder(original.single().second, reordered.single().second)
-                                        else it.applyReorder(original, reordered)
+                                        val appsReordered = when {
+                                            original == reordered -> it
+                                            dockMode -> it.applyDockReorder(original.single().second, reordered.single().second)
+                                            else -> it.applyReorder(original, reordered)
+                                        }
+                                        appsReordered.copy(
+                                            widgets = appsReordered.widgets.applyWidgetReorder(originalWidgets, reorderedWidgets),
+                                        )
                                     }
                                     reorderFrom = null
                                 } catch (_: java.io.IOException) {
@@ -1152,14 +1156,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 }
                 val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
                 val widgetContent: @Composable () -> Unit = {
-                    HomeWidgets(
-                        config.widgets, widgetHeight, net, weather,
-                        config.weatherCityLabel.ifBlank { weatherResult?.ipLocationLabel.orEmpty() },
-                        config.h24, displayApps, smartHome != null, parentalState::isLocked,
-                        liquidGlass = widgetLiquidGlass,
-                        smbSetup = config.smbSetup,
-                        pendingScene = pendingScene,
-                    ) { slot, widget ->
+                    renderWidgets(config.widgets, null) { slot, widget ->
                         when (widget.kind) {
                             WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily ->
                                 if (weather != null) showForecast = true else openWeatherSettings()
@@ -1169,8 +1166,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                                 if (destination.isNotEmpty() && displayApps.any { it.pkg == destination }) launchApp(destination)
                                 else Actions.openVpnSettings(context)
                             }
-                            WidgetKind.SmartHome -> openSmartHome(false)
-                            WidgetKind.HomeScene -> runScene(widget.scene)
+                            WidgetKind.SmartHome, WidgetKind.HomeCamera, WidgetKind.HomeScene -> openSmartHome(false, widget)
                             WidgetKind.TopShelf -> if (displayApps.any { it.pkg == widget.target }) launchApp(widget.target)
                                 else openSettings(SettingsScreen.Widgets)
                             WidgetKind.Photos -> openSettings(SettingsScreen.Widgets, photoWidgetSlot = slot)
@@ -1513,6 +1509,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
             if (showSettings) {
                 SettingsSheet(
                     config = config,
+                    smartHomeWidgetCapacity = smartHomeGrid.capacity,
                     apps = displayApps,
                     iconPacks = iconPacks,
                     store = store,
@@ -1555,14 +1552,29 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                 )
             }
 
+            HomeCameraWorkflowMonitor(smartHome, config.homeAssistant.cameraWorkflow, config.homeAssistant.favorites)
+
             if (showSmartHome && smartHome != null) {
-                HomeDevicesDialog(smartHome, config.homeAssistant.favorites, onDismiss = {
+                val dismiss: () -> Unit = {
                     showSmartHome = false
                     if (openedSmartHomeFromTray) scope.launch {
                         withFrameNanos { }
                         runCatching { smartHomeFocus.requestFocus() }
                     }
-                })
+                }
+                val camera = smartHomeWidget?.camera
+                if (camera != null) {
+                    HomeCameraDialog(smartHome, camera.entityId, camera.name, dismiss)
+                } else {
+                    val favorites = config.homeAssistant.favorites
+                    val devices = smartHomeWidget?.homeDeviceIds(smartHome.server, favorites, smartHomeGrid.capacity)
+                        ?: favorites
+                    HomeDevicesDialog(
+                        smartHome, devices, commandScope = scope, includeRoomName = config.homeAssistant.includeRoomName,
+                        groupByRoom = config.homeAssistant.groupOverlayByRoom,
+                        onDeviceChanged = { homeWidgetRefresh++ }, onDismiss = dismiss,
+                    )
+                }
             }
 
             closeFailure?.let { (pkg, message) ->
@@ -1596,6 +1608,13 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int) {
                         onSmbChanged = { profile ->
                             store.update { it.copy(smbSetup = profile?.setup) }
                             if (profile == null || profile.verified) wallpaperVersion++
+                        },
+                        onHomeAssistantPaired = { server ->
+                            store.update { current ->
+                                if (homeAssistantUrl(current.homeAssistant.server) != server) current
+                                else current.copy(homeAssistant = current.homeAssistant.copy(wasPaired = true))
+                            }
+                            smartHomeRevision++
                         },
                         onFinished = { store.finishRestorePermissionReview(pendingRestorePermissionReview) },
                     )

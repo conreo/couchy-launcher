@@ -237,6 +237,16 @@ internal val LANGUAGE_REGIONS = linkedMapOf(
     "pt" to "BR", "ru" to "RU", "ko" to "KR", "ar" to "SA", "it" to "IT",
     "tr" to "TR", "pl" to "PL", "nl" to "NL", "hi" to "IN", "th" to "TH",
     "in" to "ID", "vi" to "VN", "he" to "IL",
+    "bn" to "BD", "ur" to "PK", "ta" to "IN", "te" to "IN", "fil" to "PH",
+    "ms" to "MY", "fa" to "IR", "uk" to "UA", "mr" to "IN", "el" to "GR",
+    "ro" to "RO", "cs" to "CZ", "pa-Guru" to "IN", "gu" to "IN", "kn" to "IN",
+    "ml" to "IN", "sv" to "SE", "hu" to "HU", "sw" to "TZ", "my" to "MM",
+    "km" to "KH", "fi" to "FI", "da" to "DK", "nb" to "NO", "or" to "IN",
+    "sk" to "SK", "bg" to "BG", "sr-Cyrl" to "RS", "hr" to "HR", "ne" to "NP",
+    "kk" to "KZ", "uz-Latn" to "UZ", "si" to "LK", "am" to "ET", "az-Latn" to "AZ",
+    "lt" to "LT", "sq" to "AL", "et" to "EE", "lv" to "LV", "sl" to "SI",
+    "ca" to "ES", "ka" to "GE", "hy" to "AM", "bs-Latn" to "BA", "mn-Cyrl" to "MN",
+    "lo" to "LA", "ha-Latn" to "NG", "af" to "ZA", "ps" to "AF", "yo" to "NG",
 )
 val LANGUAGES = LANGUAGE_REGIONS.keys.toList()
 
@@ -272,7 +282,7 @@ class ConfigStore(private val context: Context) {
         val config = saved?.let {
             runCatching { json.decodeFromString<LauncherConfig>(it) }.getOrNull()
         } ?: newInstallDefaults()
-        return config.withLocalizedSectionNames(context::getString)
+        return config.withUnifiedSceneWidgets().withLocalizedSectionNames(context::getString)
     }
 
     /** Record initial defaults without waiting for the network or changing an existing installation. */
@@ -332,7 +342,14 @@ class ConfigStore(private val context: Context) {
         val config = flow.first()
         val setup = config.smbSetup?.takeIf { it.isValid() }
         val profile = SmbProfiles.matching(context, setup)
-        BackupDocument(config, profile?.password)
+        val home = config.homeAssistant
+        val portableHome = if (home.wasPaired == null && home.server.isNotEmpty()) {
+            val hasCredentials = homeAssistantUrl(home.server)?.let { server ->
+                runCatching { HomeAssistantCredentials.read(context, server) }.getOrNull() != null
+            } == true
+            home.copy(wasPaired = hasCredentials || config.restoredHomeAssistantServer() != null)
+        } else home
+        BackupDocument(config.copy(homeAssistant = portableHome), profile?.password)
     }
 
     /** Apply portable settings while keeping destination scan state. */

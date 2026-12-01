@@ -21,6 +21,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -62,6 +64,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.text.style.TextAlign
 import com.conreo.couchytv.BuildConfig
+import com.conreo.couchytv.data.LANGUAGES
 import com.conreo.couchytv.data.HomeAssistant
 import com.conreo.couchytv.data.WidgetKind
 import com.conreo.couchytv.data.WidgetSpec
@@ -143,6 +146,7 @@ internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display
 @Composable
 internal fun SettingsSheet(
     config: LauncherConfig,
+    smartHomeWidgetCapacity: Int,
     apps: List<AppEntry>,
     iconPacks: List<IconPackInfo>,
     store: ConfigStore,
@@ -522,7 +526,8 @@ internal fun SettingsSheet(
                     SettingsScreen.Categories -> CategoriesScreen(config = config, store = store)
                     SettingsScreen.SmartHome -> SmartHomeSettings(config.homeAssistant, store, onHomeCredentialsChanged)
                     SettingsScreen.Widgets -> WidgetsSettings(
-                        config.widgets, apps, store, config.vpnApp, homeAssistant,
+                        config.widgets, apps, store, config.vpnApp, homeAssistant, config.homeAssistant.favorites,
+                        config.homeAssistant.includeRoomName, smartHomeWidgetCapacity,
                         onOpenSmartHomeSettings = { openSettings(SettingsScreen.SmartHome) },
                     ) { slot ->
                         photoWidgetSlot = slot
@@ -1512,22 +1517,25 @@ private fun LanguageScreen(
     onBack: () -> Unit,
 ) {
     val scope = rememberCoroutineScope()
-    SettingsPage {
+    Column(Modifier.fillMaxSize().padding(SettingsPageInset)) {
         SettingsTitle(stringResource(R.string.item_language))
-        val f = initialFocus()
-        com.conreo.couchytv.data.LANGUAGES.forEachIndexed { i, code ->
-            val label = languageName(code)
-            SettingsItem(
-                onClick = {
-                    // Just persist it; LauncherApp mirrors it and recreates.
-                    if (code != config.language) scope.launch {
-                        store.update { it.copy(language = code) }
-                    }
-                },
-                headlineContent = { Text(label) },
-                trailingContent = { CheckMark(checked = config.language == code) },
-                modifier = if (i == 0) Modifier.focusRequester(f) else Modifier,
-            )
+        val current = config.language.takeIf { it in LANGUAGES }.orEmpty()
+        val focus = initialFocus()
+        LazyColumn(
+            state = rememberLazyListState(initialFirstVisibleItemIndex = LANGUAGES.indexOf(current)),
+            verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
+        ) {
+            items(LANGUAGES, key = { it }) { code ->
+                SettingsItem(
+                    onClick = {
+                        if (code != current) scope.launch { store.update { it.copy(language = code) } }
+                    },
+                    modifier = if (code == current) Modifier.focusRequester(focus) else Modifier,
+                    headlineContent = { Text(languageName(code)) },
+                    leadingContent = { LanguageFlag(code) },
+                    trailingContent = { CheckMark(checked = code == current) },
+                )
+            }
         }
     }
 }

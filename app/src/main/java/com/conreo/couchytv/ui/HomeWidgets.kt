@@ -19,13 +19,17 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -34,6 +38,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
@@ -45,6 +50,10 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -68,6 +77,7 @@ import com.conreo.couchytv.data.HomeAssistant
 import com.conreo.couchytv.data.HomeAssistantAuthException
 import com.conreo.couchytv.data.HomeEntity
 import com.conreo.couchytv.data.HomeWidgetConfig
+import com.conreo.couchytv.data.MAX_HOME_FAVORITES
 import com.conreo.couchytv.data.MAX_WIDGET_COLUMNS
 import com.conreo.couchytv.data.MAX_WIDGET_ROWS
 import com.conreo.couchytv.data.NetStatus
@@ -81,8 +91,10 @@ import com.conreo.couchytv.data.WallpaperThumbnails
 import com.conreo.couchytv.data.WeatherData
 import com.conreo.couchytv.data.WeatherIconKind
 import com.conreo.couchytv.data.WidgetBackground
+import com.conreo.couchytv.data.WidgetHomeDevices
 import com.conreo.couchytv.data.WidgetKind
-import com.conreo.couchytv.data.WidgetScene
+import com.conreo.couchytv.data.WidgetCamera
+import com.conreo.couchytv.data.homeDeviceIds
 import com.conreo.couchytv.data.WidgetSpec
 import com.conreo.couchytv.data.WidgetTextSize
 import com.conreo.couchytv.data.isSmbWallpaper
@@ -98,6 +110,26 @@ import java.time.format.DateTimeFormatter
 import java.text.NumberFormat
 import kotlin.math.roundToInt
 
+private val widgetPanelMargin = 44.dp
+private val widgetPanelPadding = 10.dp
+private val widgetSlotGap = 10.dp
+private val homeTileHorizontalPadding = 8.dp
+private val homeTileVerticalPadding = 4.dp
+private val homeTileGap = 8.dp
+
+internal data class SmartHomeWidgetGrid(val columns: Int, val rows: Int) {
+    val capacity: Int get() = (columns * rows).coerceAtMost(MAX_HOME_FAVORITES)
+}
+
+internal fun HomeWidgetConfig.smartHomeWidgetGrid(launcherWidth: Dp): SmartHomeWidgetGrid {
+    val slotsWidth = launcherWidth - (widgetPanelMargin + widgetPanelPadding) * 2 - widgetSlotGap * (columnCount - 1)
+    val tileAreaWidth = slotsWidth / columnCount - homeTileHorizontalPadding * 2
+    val tileAreaHeight = WIDGET_HEIGHTS_DP[heightIndex].dp - homeTileVerticalPadding * 2
+    val columns = ((tileAreaWidth + homeTileGap) / (156.dp + homeTileGap)).toInt().coerceAtLeast(1)
+    val rows = if (tileAreaHeight >= 62.dp * 2 + homeTileGap) 2 else 1
+    return SmartHomeWidgetGrid(columns, rows)
+}
+
 internal val WidgetKind.label: Int
     get() = when (this) {
         WidgetKind.WeatherNow -> R.string.widget_weather_now
@@ -105,10 +137,10 @@ internal val WidgetKind.label: Int
         WidgetKind.WeatherDaily -> R.string.widget_weather_daily
         WidgetKind.Network -> R.string.cd_network
         WidgetKind.TopShelf -> R.string.app_content_preview
-        WidgetKind.SmartHome -> R.string.smart_home
+        WidgetKind.SmartHome, WidgetKind.HomeScene -> R.string.widget_home_devices_scenes
         WidgetKind.Photos -> R.string.widget_photos
         WidgetKind.Vpn -> R.string.cd_vpn
-        WidgetKind.HomeScene -> R.string.widget_home_scene
+        WidgetKind.HomeCamera -> R.string.widget_home_camera
     }
 
 private val WidgetKind.icon: ImageVector
@@ -116,10 +148,10 @@ private val WidgetKind.icon: ImageVector
         WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily -> AppIcons.WeatherPartlyCloudy
         WidgetKind.Network -> AppIcons.Wifi
         WidgetKind.TopShelf -> AppIcons.ContentPreview
-        WidgetKind.SmartHome -> AppIcons.Home
+        WidgetKind.SmartHome, WidgetKind.HomeScene -> AppIcons.Home
         WidgetKind.Photos -> AppIcons.Image
         WidgetKind.Vpn -> AppIcons.Vpn
-        WidgetKind.HomeScene -> AppIcons.Bolt
+        WidgetKind.HomeCamera -> AppIcons.Camera
     }
 
 @Composable
@@ -129,6 +161,9 @@ internal fun WidgetsSettings(
     store: ConfigStore,
     statusBarVpnApp: String,
     homeAssistant: HomeAssistant?,
+    homeFavorites: Set<String>,
+    includeHomeRoomName: Boolean,
+    smartHomeCapacity: Int,
     onOpenSmartHomeSettings: () -> Unit,
     onPickPhotoFolder: (Int) -> Unit,
 ) {
@@ -147,7 +182,8 @@ internal fun WidgetsSettings(
         }
     }
     BackHandler(enabled = librarySlot != null) {
-        if (configurationKind != null) configurationKind = null else librarySlot = null
+        if (configurationKind == null || configurationKind == WidgetKind.SmartHome) librarySlot = null
+        configurationKind = null
     }
     var canReadListings by remember { mutableStateOf(TopShelf.hasPermission(context)) }
     val listings = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -166,9 +202,19 @@ internal fun WidgetsSettings(
         }
         return
     }
-    if (slot != null && configurationKind == WidgetKind.HomeScene) {
-        SceneWidgetPicker(homeAssistant, onOpenSmartHomeSettings) { scene ->
-            setSlot(slot, WidgetSpec(WidgetKind.HomeScene, scene = scene))
+    if (slot != null && configurationKind == WidgetKind.SmartHome) {
+        val spec = config.slots[slot]?.takeIf { it.kind == WidgetKind.SmartHome }
+        val initial = homeAssistant?.let { spec?.homeDeviceIds(it.server, homeFavorites) }.orEmpty()
+        HomeWidgetDevicePicker(
+            homeAssistant, initial, homeFavorites, includeHomeRoomName, smartHomeCapacity, onOpenSmartHomeSettings,
+        ) { selection ->
+            setSlot(slot, selection?.let { WidgetSpec(WidgetKind.SmartHome, homeDevices = it) })
+        }
+        return
+    }
+    if (slot != null && configurationKind == WidgetKind.HomeCamera) {
+        HomeCameraWidgetPicker(homeAssistant, onOpenSmartHomeSettings) { camera ->
+            setSlot(slot, WidgetSpec(WidgetKind.HomeCamera, camera = camera))
             configurationKind = null
             librarySlot = null
         }
@@ -231,7 +277,7 @@ internal fun WidgetsSettings(
             SettingsTitle(stringResource(R.string.widget_library))
             val focus = initialFocus()
             val current = config.slots[slot]
-            for (kind in WidgetKind.entries) {
+            for (kind in WidgetKind.entries.filterNot { it == WidgetKind.HomeScene }) {
                 SettingsItem(
                     modifier = if (kind == libraryFocus) Modifier.focusRequester(focus) else Modifier,
                     onClick = {
@@ -246,7 +292,7 @@ internal fun WidgetsSettings(
                                 librarySlot = null
                                 onPickPhotoFolder(slot)
                             }
-                            WidgetKind.Vpn, WidgetKind.HomeScene -> configurationKind = kind
+                            WidgetKind.Vpn, WidgetKind.HomeCamera, WidgetKind.SmartHome -> configurationKind = kind
                             else -> {
                                 setSlot(slot, WidgetSpec(kind))
                                 librarySlot = null
@@ -343,7 +389,7 @@ internal fun WidgetsSettings(
                         val app = pin?.takeIf { it.kind == WidgetKind.TopShelf }?.let { spec ->
                             apps.firstOrNull { it.pkg == spec.target }?.label
                         }
-                        Text(pin?.scene?.name ?: app ?: stringResource(pin?.kind?.label ?: R.string.widget_empty))
+                        Text(pin?.camera?.name ?: app ?: stringResource(pin?.kind?.label ?: R.string.widget_empty))
                     },
                     leadingContent = { Icon(pin?.kind?.icon ?: AppIcons.Add, null) },
                 )
@@ -353,17 +399,17 @@ internal fun WidgetsSettings(
 }
 
 @Composable
-private fun SceneWidgetPicker(
+private fun HomeCameraWidgetPicker(
     homeAssistant: HomeAssistant?,
     onOpenSmartHomeSettings: () -> Unit,
-    onSelect: (WidgetScene) -> Unit,
+    onSelect: (WidgetCamera) -> Unit,
 ) {
     var attempt by remember { mutableStateOf(0) }
     val result by produceState<Result<List<HomeEntity>>?>(null, homeAssistant, attempt) {
         value = null
         if (homeAssistant != null) {
             value = try {
-                Result.success(homeAssistant.entities().filter { it.domain == "scene" && it.available })
+                Result.success(homeAssistant.entities().filter(HomeEntity::isCamera))
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (error: Exception) {
@@ -375,8 +421,8 @@ private fun SceneWidgetPicker(
         Modifier.fillMaxSize().padding(SettingsPageInset),
         verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
     ) {
-        SettingsTitle(stringResource(R.string.widget_choose_scene))
-        val scenes = result?.getOrNull()
+        SettingsTitle(stringResource(R.string.widget_home_camera))
+        val entities = result?.getOrNull()
         val error = result?.exceptionOrNull()
         when {
             homeAssistant == null || error is HomeAssistantAuthException -> {
@@ -385,31 +431,31 @@ private fun SceneWidgetPicker(
                     onClick = onOpenSmartHomeSettings,
                     headlineContent = { Text(stringResource(R.string.smart_home)) },
                     supportingContent = {
-                        Text(stringResource(if (error == null) R.string.widget_scene_connect else R.string.smart_home_auth_expired))
+                        Text(stringResource(if (error == null) R.string.smart_home_pair_help else R.string.smart_home_auth_expired))
                     },
                     leadingContent = { Icon(AppIcons.Home, null) },
                 )
             }
-            error != null || scenes?.isEmpty() == true -> {
+            error != null || entities?.isEmpty() == true -> {
                 SettingsItem(
                     modifier = Modifier.focusRequester(initialFocus()),
                     onClick = { attempt++ },
                     headlineContent = { Text(stringResource(R.string.smb_retry)) },
                     supportingContent = {
-                        Text(stringResource(if (error == null) R.string.widget_no_scenes else R.string.smart_home_unavailable))
+                        Text(stringResource(R.string.smart_home_unavailable))
                     },
                 )
             }
-            scenes == null -> Text(stringResource(R.string.smart_home_loading))
+            entities == null -> Text(stringResource(R.string.smart_home_loading))
             else -> {
                 val focus = initialFocus()
                 LazyColumn(verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
-                    items(scenes, key = { it.id }) { scene ->
+                    items(entities, key = { it.id }) { entity ->
                         SettingsItem(
-                            modifier = if (scene == scenes.first()) Modifier.focusRequester(focus) else Modifier,
-                            onClick = { onSelect(WidgetScene(scene.id, scene.name, homeAssistant.server.toString())) },
-                            headlineContent = { Text(scene.name) },
-                            leadingContent = { Icon(AppIcons.Bolt, null) },
+                            modifier = if (entity == entities.first()) Modifier.focusRequester(focus) else Modifier,
+                            onClick = { onSelect(WidgetCamera(entity.id, entity.name, homeAssistant.server.toString())) },
+                            headlineContent = { Text(entity.name) },
+                            leadingContent = { HomeDeviceIcon(entity, Modifier.size(24.dp)) },
                         )
                     }
                 }
@@ -419,19 +465,118 @@ private fun SceneWidgetPicker(
 }
 
 @Composable
+private fun HomeWidgetDevicePicker(
+    client: HomeAssistant?,
+    initial: Set<String>,
+    favorites: Set<String>,
+    includeRoomName: Boolean,
+    capacity: Int,
+    onOpenSmartHomeSettings: () -> Unit,
+    onSelectionChanged: (WidgetHomeDevices?) -> Unit,
+) {
+    var draft by remember(client) { mutableStateOf(initial) }
+    var attempt by remember { mutableIntStateOf(0) }
+    val result by produceState<Result<List<HomeEntity>>?>(null, client, includeRoomName, attempt) {
+        value = null
+        if (client != null) value = loadHomeWidgetEntities(client, includeRoomName)
+    }
+    Column(Modifier.fillMaxSize().padding(SettingsPageInset), verticalArrangement = Arrangement.spacedBy(SettingsRowGap)) {
+        SettingsTitle(stringResource(R.string.widget_home_favorite_devices_scenes))
+        val allDevices = result?.getOrNull()
+        val devices = remember(allDevices, favorites) { allDevices?.filter { it.id in favorites } }
+        val error = result?.exceptionOrNull()
+        when {
+            client == null || error is HomeAssistantAuthException -> SettingsItem(
+                onClick = onOpenSmartHomeSettings,
+                modifier = Modifier.focusRequester(initialFocus()),
+                headlineContent = { Text(stringResource(R.string.smart_home_pair)) },
+                leadingContent = { Icon(AppIcons.Home, null) },
+            )
+            error != null -> SettingsItem(
+                onClick = { attempt++ },
+                modifier = Modifier.focusRequester(initialFocus()),
+                headlineContent = { Text(stringResource(R.string.smb_retry)) },
+                supportingContent = { Text(stringResource(R.string.smart_home_unavailable)) },
+            )
+            devices == null -> Text(stringResource(R.string.smart_home_loading))
+            devices.isEmpty() -> SettingsItem(
+                onClick = onOpenSmartHomeSettings,
+                modifier = Modifier.focusRequester(initialFocus()),
+                headlineContent = { Text(stringResource(R.string.smart_home_favorites)) },
+                supportingContent = { Text(stringResource(R.string.smart_home_favorites_help)) },
+                leadingContent = { Icon(AppIcons.Apps, null) },
+            )
+            else -> {
+                val deviceIds = remember(devices) { devices.mapTo(hashSetOf(), HomeEntity::id) }
+                val selected = draft.filterTo(linkedSetOf()) { it in deviceIds }
+                val locale = LocalConfiguration.current.locales[0]
+                val numbers = remember(locale) { NumberFormat.getIntegerInstance(locale) }
+                Text(
+                    "${numbers.format(selected.size)} / ${numbers.format(capacity)}",
+                    modifier = Modifier.align(Alignment.End).padding(horizontal = 8.dp),
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                HomeFavoriteGrid(devices, selected, Modifier.weight(1f), selectionLimit = capacity) { device ->
+                    val next = when {
+                        device.id in selected -> selected - device.id
+                        selected.size < capacity -> selected + device.id
+                        else -> return@HomeFavoriteGrid
+                    }
+                    draft = next
+                    onSelectionChanged(next.takeIf { it.isNotEmpty() }?.let { WidgetHomeDevices(client.server.toString(), it) })
+                }
+            }
+        }
+    }
+}
+
+private suspend fun loadHomeWidgetEntities(client: HomeAssistant, includeRoomName: Boolean): Result<List<HomeEntity>> = try {
+    Result.success(client.entities(includeRoomName).filterNot(HomeEntity::isCamera))
+} catch (cancelled: CancellationException) {
+    throw cancelled
+} catch (failure: Exception) {
+    Result.failure(failure)
+}
+
+@Composable
+private fun homeWidgetStates(client: HomeAssistant?, includeRoomName: Boolean, refresh: Int): Result<List<HomeEntity>>? {
+    if (client == null) return null
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    return key(client, includeRoomName) {
+        val result by produceState<Result<List<HomeEntity>>?>(null, lifecycle, refresh) {
+            lifecycle.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                do {
+                    val current = loadHomeWidgetEntities(client, includeRoomName)
+                    value = current
+                    if (current.exceptionOrNull() is HomeAssistantAuthException) break
+                    delay(8_000)
+                } while (true)
+            }
+        }
+        result
+    }
+}
+
+internal data class WidgetReorderDisplay(val heldSlot: Int?, val focusSlot: Int?, val focus: FocusRequester)
+
+@Composable
 internal fun HomeWidgets(
     config: HomeWidgetConfig,
     maxHeight: Dp,
+    smartHomeGrid: SmartHomeWidgetGrid,
     net: NetStatus,
     weather: WeatherData?,
     city: String?,
     h24: Boolean,
     apps: List<AppEntry>,
-    smartHomeEnabled: Boolean,
+    homeAssistant: HomeAssistant?,
+    homeFavorites: Set<String>,
+    includeHomeRoomName: Boolean,
+    homeRefresh: Int,
     isAppLocked: (String) -> Boolean,
     liquidGlass: Boolean,
     smbSetup: SmbSetup?,
-    pendingScene: WidgetScene?,
+    reorder: WidgetReorderDisplay? = null,
     onSelect: (Int, WidgetSpec) -> Unit,
 ) {
     val height = WIDGET_HEIGHTS_DP[config.heightIndex].dp
@@ -441,25 +586,47 @@ internal fun HomeWidgets(
     val tintOverride = config.glassTintPercent.takeIf { config.background == WidgetBackground.Transparent }
     val textColor = widgetTextColors.getOrElse(config.textColor) { widgetTextColors.first() }.color
     val type = remember(config.textSize, textColor) { WidgetType(config.textSize, textColor) }
+    val watched = homeAssistant?.takeIf { client ->
+        config.visibleSlots.any { spec -> spec?.kind == WidgetKind.SmartHome && spec.homeDeviceIds(client.server, homeFavorites, smartHomeGrid.capacity).isNotEmpty() }
+    }
+    val homeStates = homeWidgetStates(watched, includeHomeRoomName, homeRefresh)
+    val allDevices = homeStates?.getOrNull().orEmpty()
     Column(
-        Modifier.fillMaxWidth().padding(horizontal = 44.dp, vertical = 4.dp).heightIn(max = maxHeight)
+        Modifier.fillMaxWidth().padding(horizontal = widgetPanelMargin, vertical = 4.dp).heightIn(max = maxHeight)
             .launcherGlass(LocalCornerRadius.current + 14.dp, GlassPanel.Widgets, liquidGlass, tintOverride)
-            .verticalScroll(rememberScrollState()).padding(10.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
+            .verticalScroll(rememberScrollState()).padding(widgetPanelPadding),
+        verticalArrangement = Arrangement.spacedBy(widgetSlotGap),
     ) {
         visible.forEachIndexed { rowIndex, row ->
-            if (row.all { it == null }) return@forEachIndexed
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            if (reorder == null && row.all { it == null }) return@forEachIndexed
+            Row(horizontalArrangement = Arrangement.spacedBy(widgetSlotGap)) {
                 row.forEachIndexed { column, spec ->
+                    val slot = config.slot(rowIndex, column)
+                    val moving = reorder?.heldSlot == slot
                     val modifier = Modifier.weight(1f).height(height)
-                    if (spec == null) Spacer(modifier)
-                    else key(rowIndex, column, spec) {
+                    if (spec == null) {
+                        if (reorder == null) Spacer(modifier)
+                        else Box(modifier.background(Color.White.copy(alpha = .08f), RoundedCornerShape(12.dp)))
+                    } else key(rowIndex, column, spec) {
                         val app = if (spec.kind == WidgetKind.TopShelf) apps.firstOrNull { it.pkg == spec.target } else null
+                        val homeIds = if (spec.kind == WidgetKind.SmartHome && homeAssistant != null) {
+                            spec.homeDeviceIds(homeAssistant.server, homeFavorites, smartHomeGrid.capacity)
+                        } else emptySet()
                         WidgetTile(
-                            modifier, spec, net, weather, city, h24, app, smartHomeEnabled,
+                            if (reorder?.focusSlot == slot) modifier.focusRequester(reorder.focus) else modifier,
+                            spec, net, weather, city, h24, app,
                             app?.let { isAppLocked(it.pkg) } ?: false, thumbnails, type, smbSetup,
-                            scenePending = pendingScene != null && spec.scene == pendingScene,
-                            onClick = { onSelect(config.slot(rowIndex, column), spec) },
+                            cameraClient = homeAssistant?.takeIf { spec.camera?.matches(it) == true },
+                            moving = moving,
+                            smartHomeGrid = smartHomeGrid,
+                            homeDevices = allDevices.filter { it.id in homeIds },
+                            homeDeviceStatus = when {
+                                homeAssistant == null -> R.string.widget_disconnected
+                                homeIds.isEmpty() -> R.string.smart_home_favorites
+                                homeStates == null -> R.string.smart_home_loading
+                                else -> R.string.smart_home_unavailable
+                            },
+                            onClick = { onSelect(slot, spec) },
                         )
                     }
                 }
@@ -477,12 +644,15 @@ private fun WidgetTile(
     city: String?,
     h24: Boolean,
     app: AppEntry?,
-    smartHomeEnabled: Boolean,
     locked: Boolean,
     thumbnails: WallpaperThumbnails,
     type: WidgetType,
     smbSetup: SmbSetup?,
-    scenePending: Boolean,
+    cameraClient: HomeAssistant?,
+    moving: Boolean,
+    smartHomeGrid: SmartHomeWidgetGrid,
+    homeDevices: List<HomeEntity>,
+    homeDeviceStatus: Int,
     onClick: () -> Unit,
 ) {
     val art = when (spec.kind) {
@@ -492,7 +662,7 @@ private fun WidgetTile(
     }
     val shape = SmoothCornerShape(LocalCornerRadius.current + 4.dp)
     Surface(
-        onClick = onClick, modifier = modifier,
+        onClick = onClick, modifier = if (moving) modifier.semantics { selected = true } else modifier,
         shape = ClickableSurfaceDefaults.shape(shape),
         colors = ClickableSurfaceDefaults.colors(
             containerColor = Color.Transparent, focusedContainerColor = Color.White.copy(alpha = 0.14f),
@@ -534,17 +704,19 @@ private fun WidgetTile(
                     if (net.vpn) R.string.widget_connected else R.string.widget_disconnected,
                     net.vpn, type,
                 )
-                WidgetKind.SmartHome -> StatusWidget(
-                    AppIcons.Home, spec.kind.label,
-                    if (smartHomeEnabled) R.string.widget_connected else R.string.widget_disconnected,
-                    smartHomeEnabled, type,
-                )
-                WidgetKind.HomeScene -> CenteredWidgetLabel(
-                    AppIcons.Bolt,
-                    spec.scene?.name ?: stringResource(R.string.widget_home_scene),
-                    type,
-                    detail = if (scenePending) stringResource(R.string.smart_home_loading) else null,
-                )
+                WidgetKind.SmartHome, WidgetKind.HomeScene -> SmartHomeWidget(homeDevices, homeDeviceStatus, type, smartHomeGrid)
+                WidgetKind.HomeCamera -> {
+                    val camera = spec.camera
+                    val frame = homeCameraFrame(cameraClient, camera?.entityId, preview = true)
+                    if (frame.image != null) {
+                        Image(frame.image, camera?.name, Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+                    } else {
+                        CenteredWidgetLabel(
+                            AppIcons.Camera, camera?.name ?: stringResource(spec.kind.label), type,
+                            detail = stringResource(frame.status ?: R.string.smart_home_loading),
+                        )
+                    }
+                }
                 WidgetKind.Photos -> if (art == null) {
                     CenteredWidgetLabel(AppIcons.Image, stringResource(R.string.pick_video_folder), type)
                 }
@@ -557,6 +729,7 @@ private fun WidgetTile(
                     )
                 }
             }
+            if (moving) ReorderChevrons(Modifier.fillMaxSize())
         }
     }
 }
@@ -578,6 +751,7 @@ private class WidgetType(size: WidgetTextSize, val color: Color) {
     )
 
     val caption = style(13, FontWeight.Medium)
+    val tileCaption = style(12, FontWeight.Medium)
     val value = style(17, FontWeight.SemiBold)
     val hero = style(28, FontWeight.SemiBold)
     val forecastColumnWidth = (66 + adjustment * 4).dp
@@ -624,6 +798,77 @@ private fun StatusWidget(icon: ImageVector, title: Int, status: Int, active: Boo
         }
         WidgetText(stringResource(status), type.value)
         WidgetText(stringResource(title), type.caption)
+    }
+}
+
+@Composable
+private fun SmartHomeWidget(devices: List<HomeEntity>, emptyStatus: Int, type: WidgetType, grid: SmartHomeWidgetGrid) {
+    if (devices.isEmpty()) {
+        CenteredWidgetLabel(AppIcons.Home, stringResource(WidgetKind.SmartHome.label), type, detail = stringResource(emptyStatus))
+        return
+    }
+    BoxWithConstraints(
+        Modifier.fillMaxSize().padding(horizontal = homeTileHorizontalPadding, vertical = homeTileVerticalPadding),
+        contentAlignment = Alignment.Center,
+    ) {
+        if (maxWidth <= 0.dp || maxHeight <= 0.dp) return@BoxWithConstraints
+        val columns = minOf(grid.columns, devices.size)
+        val rows = minOf(grid.rows, (devices.size + columns - 1) / columns)
+        val tileWidth = minOf((maxWidth - homeTileGap * (columns - 1)) / columns, 360.dp)
+        val tileHeight = minOf((maxHeight - homeTileGap * (rows - 1)) / rows, 86.dp)
+        val titleStyle = type.caption.copy(textAlign = TextAlign.Start, fontWeight = FontWeight.SemiBold)
+        val ordered = devices.sortedByDescending(HomeEntity::isSensor)
+        Column(verticalArrangement = Arrangement.spacedBy(homeTileGap), horizontalAlignment = Alignment.CenterHorizontally) {
+            for (row in ordered.chunked(columns)) {
+                Row(horizontalArrangement = Arrangement.spacedBy(homeTileGap)) {
+                    for (entity in row) key(entity.id) { SmartHomeWidgetDevice(entity, tileWidth, tileHeight, type, titleStyle) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SmartHomeWidgetDevice(entity: HomeEntity, width: Dp, height: Dp, type: WidgetType, titleStyle: TextStyle) {
+    val state = homeDeviceStatus(entity)
+    val active = entity.available && (entity.isOn || entity.isWindowCover && entity.state != "closed" ||
+        entity.domain == "climate" && entity.state != "off")
+    val tint = when {
+        active -> Color(0xFFB8F3D8)
+        entity.available -> type.color.copy(alpha = .70f)
+        else -> type.color.copy(alpha = .35f)
+    }
+    val background = if (active) Color(0xFF175441).copy(alpha = .72f) else Color.Black.copy(alpha = .48f)
+    val showName = width >= 70.dp && height >= 32.dp
+    // A numerical reading carries information the icon cannot represent.
+    val showReading = showName && height >= 62.dp && entity.available && when {
+        entity.domain == "sensor" -> true
+        entity.domain == "climate" -> entity.currentTemperature != null
+        entity.isWindowCover -> entity.coverPosition != null
+        else -> false
+    }
+    Row(
+        Modifier.width(width).height(height).background(background, RoundedCornerShape(12.dp))
+            .semantics(mergeDescendants = true) {
+                if (!showName) contentDescription = entity.displayName
+                if (!showReading && state != null) stateDescription = state
+            }
+            .padding(horizontal = 10.dp, vertical = 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        HomeDeviceIcon(entity, Modifier.size(minOf(height * .42f, 32.dp)), tint)
+        if (showName) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text(
+                    entity.displayName,
+                    style = titleStyle,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                if (showReading && state != null) WidgetText(state, type.tileCaption.copy(textAlign = TextAlign.Start))
+            }
+        }
     }
 }
 

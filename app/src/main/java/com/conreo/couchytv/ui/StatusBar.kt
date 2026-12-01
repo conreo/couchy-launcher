@@ -111,7 +111,7 @@ fun StatusBar(
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.End),
         verticalAlignment = Alignment.CenterVertically,
       ) {
-        // Order: weather · VPN · network · settings · date · clock (clock far right)
+        // From the clock inward: date, settings, Smart home, then the other tray icons.
         if (weather != null || weatherPlaceholder != null) {
             WeatherChip(weather, weatherPlaceholder, weatherDisplay, onWeatherClick, onWeatherLongClick)
         }
@@ -133,13 +133,7 @@ fun StatusBar(
             contentDescription = stringResource(R.string.cd_network),
             onClick = onNetworkClick,
         )
-        StatusIcon(
-            icon = AppIcons.Gear,
-            active = true,
-            contentDescription = stringResource(R.string.cd_settings),
-            onClick = onSettingsClick,
-            modifier = settingsFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
-        )
+        if (onUpdateClick != null) UpdateBell(onUpdateClick)
         if (onSmartHomeClick != null) {
             StatusIcon(
                 icon = AppIcons.Home, active = true, contentDescription = stringResource(R.string.smart_home),
@@ -147,7 +141,13 @@ fun StatusBar(
                 modifier = smartHomeFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
             )
         }
-        if (onUpdateClick != null) UpdateBell(onUpdateClick)
+        StatusIcon(
+            icon = AppIcons.Gear,
+            active = true,
+            contentDescription = stringResource(R.string.cd_settings),
+            onClick = onSettingsClick,
+            modifier = settingsFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
+        )
         if (date.isNotEmpty()) {
             Text(
                 text = date,

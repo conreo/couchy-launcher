@@ -60,11 +60,18 @@ internal class IconLibrary private constructor(private val icons: List<LibraryIc
     companion object {
         private val SEARCH_SEPARATOR = Regex("[^\\p{L}\\p{N}]+")
         private var catalog: IconLibrary? = null
+        private var homeAssistantCatalog: IconLibrary? = null
 
         @Synchronized
         fun load(context: Context): IconLibrary =
             catalog ?: context.assets.open("material-symbols.tsv").bufferedReader()
                 .use(::read).also { catalog = it }
+
+        // Android's asset merger expands the source .tsv.gz to .tsv when packaging the APK.
+        @Synchronized
+        fun loadHomeAssistant(context: Context): IconLibrary =
+            homeAssistantCatalog ?: context.assets.open("home-assistant-mdi.tsv").bufferedReader()
+                .use(::read).also { homeAssistantCatalog = it }
 
         internal fun read(reader: BufferedReader): IconLibrary = IconLibrary(reader.lineSequence().map { line ->
             val (name, aliases, width, height, path) = line.split('\t', limit = 5)

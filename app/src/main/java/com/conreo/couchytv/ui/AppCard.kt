@@ -231,7 +231,7 @@ fun AppCard(
 }
 
 @Composable
-private fun ReorderChevrons(modifier: Modifier) {
+internal fun ReorderChevrons(modifier: Modifier) {
     Canvas(modifier) {
         val arm = (size.minDimension * 0.065f).coerceIn(5.dp.toPx(), 9.dp.toPx())
         val inset = arm + 4.dp.toPx()

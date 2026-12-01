@@ -74,12 +74,18 @@ object ConfigBackup {
             require(!config.appContentPreviewFallback || config.appContentPreviewTmdbCredential.isNotEmpty())
             require(config.smbSetup?.isStorable() != false)
             require(config.homeAssistant.server.isEmpty() || homeAssistantUrl(config.homeAssistant.server) != null)
-            require(!config.homeAssistant.enabled || config.homeAssistant.server.isNotEmpty())
-            require(config.homeAssistant.favorites.size <= MAX_HOME_FAVORITES &&
-                config.homeAssistant.favorites.all(::supportedHomeEntity))
+            require((!config.homeAssistant.enabled && config.homeAssistant.wasPaired != true) || config.homeAssistant.server.isNotEmpty())
+            // Upgrades may preserve a pinned scene in addition to the original favorites.
+            require(config.homeAssistant.cameraWorkflow.isValid())
+            val favorites = config.homeAssistant.favorites
+            require(favorites.size <= MAX_HOME_FAVORITES + MAX_WIDGET_ROWS * MAX_WIDGET_COLUMNS &&
+                favorites.count { !isHomeScene(it) } <= MAX_HOME_FAVORITES &&
+                favorites.all(::supportedHomeEntity))
             require(config.widgets.slots.all { (slot, spec) ->
                 slot in 0 until MAX_WIDGET_ROWS * MAX_WIDGET_COLUMNS && spec.target.length <= 2048 &&
-                    (spec.kind != WidgetKind.HomeScene || spec.scene?.isValid() == true)
+                    (spec.kind != WidgetKind.HomeScene || spec.scene?.isValid() == true) &&
+                    (spec.homeDevices == null || (spec.kind == WidgetKind.SmartHome && spec.homeDevices.isValid())) &&
+                    (if (spec.kind == WidgetKind.HomeCamera) spec.camera?.isValid() == true else spec.camera == null)
             })
             require(config.weatherLat.isFinite() && config.weatherLon.isFinite())
         }
@@ -89,6 +95,6 @@ object ConfigBackup {
             }
             it.content
         }
-        return BackupDocument(config, password)
+        return BackupDocument(config.withUnifiedSceneWidgets(), password)
     }
 }

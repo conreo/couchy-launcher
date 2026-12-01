@@ -173,10 +173,7 @@ class MainActivity : ComponentActivity() {
                 .getString(LOCALE_KEY, "").orEmpty()
 
         fun applyLocale(context: Context, lang: String): Context {
-            val locale = if (lang.contains('-')) {
-                val parts = lang.split('-')
-                Locale(parts[0], parts.getOrElse(1) { "" })
-            } else Locale.forLanguageTag(lang)
+            val locale = Locale.forLanguageTag(lang)
             Locale.setDefault(locale)
             val config = Configuration(context.resources.configuration)
             config.setLocale(locale)

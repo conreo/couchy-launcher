@@ -252,7 +252,7 @@ internal fun languageName(code: String): String =
     else Locale.forLanguageTag(code).let { it.getDisplayLanguage(it) }.replaceFirstChar { it.uppercase() }
 
 @Composable
-private fun LanguageFlag(code: String) {
+internal fun LanguageFlag(code: String) {
     val region = LANGUAGE_REGIONS[code].orEmpty()
     if (region.isEmpty()) {
         Icon(AppIcons.Language, contentDescription = null, modifier = Modifier.size(24.dp))

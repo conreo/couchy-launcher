@@ -3,6 +3,7 @@ package com.conreo.couchytv
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.net.Uri
+import android.view.View
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.test.platform.app.InstrumentationRegistry
@@ -14,10 +15,29 @@ import org.junit.Assert.*
 import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.File
+import java.util.Locale
 
 @RunWith(AndroidJUnit4::class)
 class CompatibilityDeviceTest {
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
+
+    @Test fun selectedLanguagesLoadTheirResourcesAndPreserveScriptAndDirection() {
+        val originalLocale = Locale.getDefault()
+        val rtl = setOf("ar", "he", "ur", "fa", "ps")
+        try {
+            val english = MainActivity.applyLocale(context, "en").getString(R.string.wizard_home_title)
+            for (tag in LANGUAGES.filter { it.isNotEmpty() && it != "en" }) {
+                val localized = MainActivity.applyLocale(context, tag)
+                val configuration = localized.resources.configuration
+                assertEquals(tag, Locale.forLanguageTag(tag).toLanguageTag(), configuration.locales[0].toLanguageTag())
+                assertNotEquals(tag, english, localized.getString(R.string.wizard_home_title))
+                val direction = if (tag in rtl) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+                assertEquals(tag, direction, configuration.layoutDirection)
+            }
+        } finally {
+            Locale.setDefault(originalLocale)
+        }
+    }
 
     @Test fun invalidImportPreservesConfigAndValidImportPreservesKnownApps() = runBlocking {
         val store = ConfigStore(context)

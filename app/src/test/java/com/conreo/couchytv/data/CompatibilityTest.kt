@@ -1,15 +1,19 @@
 package com.conreo.couchytv.data
 
+import androidx.compose.ui.unit.dp
 import com.conreo.couchytv.R
+import com.conreo.couchytv.ui.smartHomeWidgetGrid
 import org.junit.Assert.*
 import org.junit.Test
+import kotlinx.serialization.json.Json
+import okio.Buffer
 
 class CompatibilityTest {
     @Test fun widgetSlotsKeepTheirPositionsAcrossResizeAndRestore() {
         val tile = WidgetSpec(WidgetKind.TopShelf, "org.example.streaming")
         val widgets = HomeWidgetConfig(rows = 2, columns = 3, height = 2, belowTray = true, slots = mapOf(6 to tile),
             background = WidgetBackground.Transparent, glassTintPercent = 70, textColor = 4, textSize = WidgetTextSize.Large)
-        val homeAssistant = HomeAssistantConfig("https://home.example/", true, setOf("light.living_room"))
+        val homeAssistant = HomeAssistantConfig("https://home.example/", true, setOf("light.living_room"), includeRoomName = true, groupOverlayByRoom = true)
         val original = LauncherConfig(widgets = widgets, homeAssistant = homeAssistant, glassTintPercent = 30)
         val encoded = ConfigBackup.encode(original)
         val restored = ConfigBackup.decode(encoded)
@@ -22,10 +26,72 @@ class CompatibilityTest {
         assertEquals(0, legacyWidgets.textColor)
         assertEquals(WidgetTextSize.Medium, legacyWidgets.textSize)
         assertEquals(homeAssistant, restored.homeAssistant)
+        assertFalse(ConfigBackup.decode("""{"categories":[{"id":"apps","name":"Apps"}],"homeAssistant":{"server":"http://ha.local:8123"}}""").homeAssistant.includeRoomName)
         assertFalse(encoded.contains("refreshToken"))
         val smaller = restored.widgets.copy(columns = 2)
         assertFalse(smaller.hasWidgets)
         assertEquals(tile, smaller.copy(columns = 4).visibleSlots[6])
+    }
+
+    @Test fun smartHomeWidgetUsesOneViewAtEachLayoutSize() {
+        val widgets = HomeWidgetConfig(columns = 2, height = 2)
+        assertEquals(4, widgets.smartHomeWidgetGrid(960.dp).capacity)
+        assertEquals(2, widgets.copy(height = 1).smartHomeWidgetGrid(960.dp).capacity)
+        assertEquals(2, widgets.copy(columns = 3).smartHomeWidgetGrid(960.dp).capacity)
+        assertEquals(4, widgets.copy(columns = 3).smartHomeWidgetGrid(1200.dp).capacity)
+        assertEquals(10, widgets.copy(columns = 1).smartHomeWidgetGrid(960.dp).capacity)
+
+        val server = requireNotNull(homeAssistantUrl("http://homeassistant.local:8123"))
+        val ids = linkedSetOf("light.first", "switch.second", "climate.third", "cover.fourth", "light.fifth")
+        val selection = WidgetHomeDevices(server.toString(), ids)
+        val widget = WidgetSpec(WidgetKind.SmartHome, homeDevices = selection)
+        val visible = widget.homeDeviceIds(server, ids, widgets.smartHomeWidgetGrid(960.dp).capacity)
+        assertEquals(ids.take(4), visible.toList())
+        assertEquals(ids, widget.homeDeviceIds(server, ids))
+        assertEquals(ids.drop(1).toSet(), widget.homeDeviceIds(server, ids - "light.first"))
+        assertEquals(
+            setOf("light.first"),
+            WidgetSpec(WidgetKind.SmartHome).homeDeviceIds(server, linkedSetOf("camera.front", "light.first"), 1),
+        )
+    }
+
+    @Test fun restoredHomeAssistantRecognizesPriorPairingIndependentlyOfTrayVisibility() {
+        val server = "http://homeassistant.local:8123/"
+        val configured = LauncherConfig(homeAssistant = HomeAssistantConfig(server = server))
+        assertNull(configured.restoredHomeAssistantServer())
+        val paired = configured.copy(homeAssistant = configured.homeAssistant.copy(wasPaired = true))
+        val restored = ConfigBackup.decode(ConfigBackup.encode(paired))
+        assertEquals(server, restored.restoredHomeAssistantServer().toString())
+        assertFalse(restored.homeAssistant.enabled)
+        val legacy = configured.copy(homeAssistant = configured.homeAssistant.copy(favorites = setOf("light.kitchen")))
+        assertEquals(server, legacy.restoredHomeAssistantServer().toString())
+        val disconnected = legacy.copy(homeAssistant = legacy.homeAssistant.copy(wasPaired = false))
+        assertNull(disconnected.restoredHomeAssistantServer())
+        val widget = WidgetSpec(WidgetKind.SmartHome, homeDevices = WidgetHomeDevices(server, setOf("light.kitchen")))
+        val widgetOnly = configured.copy(widgets = HomeWidgetConfig(slots = mapOf(0 to widget)))
+        assertEquals(server, widgetOnly.restoredHomeAssistantServer().toString())
+    }
+
+    @Test fun smartHomeWidgetsRestoreIndependentSelectionsAndRespectTheirServer() {
+        val server = requireNotNull(homeAssistantUrl("http://homeassistant.local:8123"))
+        val favorites = setOf("light.living_room")
+        val first = setOf("switch.plug", "sensor.energy")
+        val second = setOf("climate.hall", "cover.curtain")
+        val legacy = WidgetSpec(WidgetKind.SmartHome)
+        val config = LauncherConfig(widgets = HomeWidgetConfig(slots = mapOf(
+            0 to WidgetSpec(WidgetKind.SmartHome, homeDevices = WidgetHomeDevices(server.toString(), first)),
+            1 to WidgetSpec(WidgetKind.SmartHome, homeDevices = WidgetHomeDevices(server.toString(), second)),
+            2 to legacy,
+        )))
+        val restored = ConfigBackup.decode(ConfigBackup.encode(config)).widgets.slots
+        assertEquals(first, restored.getValue(0).homeDeviceIds(server, favorites + first + second))
+        assertEquals(second, restored.getValue(1).homeDeviceIds(server, favorites + first + second))
+        assertEquals(setOf("sensor.energy"), restored.getValue(0).homeDeviceIds(server, favorites + "sensor.energy"))
+        assertTrue(restored.getValue(1).homeDeviceIds(server, favorites).isEmpty())
+        assertEquals(favorites, restored.getValue(2).homeDeviceIds(server, favorites))
+        val other = requireNotNull(homeAssistantUrl("https://somewhere.example"))
+        assertTrue(restored.getValue(0).homeDeviceIds(other, favorites + first).isEmpty())
+        assertFalse(WidgetHomeDevices(server.toString(), setOf("lock.entry")).isValid())
     }
 
     @Test fun widgetGlassCanFollowOrOverrideLauncherGlass() {
@@ -61,29 +127,93 @@ class CompatibilityTest {
         assertEquals(restored.vpnApp, WidgetSpec(WidgetKind.Vpn).vpnPackage(restored.vpnApp))
     }
 
-    @Test fun sceneWidgetBackupPreservesTheSceneAndItsServer() {
-        val scene = WidgetScene("scene.movie_night", "Movie night", "https://home.example/")
+    @Test fun cameraWorkflowRestoresAndMatchesOnlyFreshConfiguredEvents() {
+        val event = Json.decodeFromString<HomeEntity>(
+            """{"entity_id":"event.doorbell","state":"2026-11-30T21:00:00.123+00:00",
+                "attributes":{"event_types":["ring","motion"],"event_type":"ring"}}""",
+        )
+        assertEquals(listOf("ring", "motion"), event.cameraTriggerTypes())
+        assertEquals("ring", event.cameraTriggerType("2026-11-30T20:59:00Z"))
+        assertNull(event.cameraTriggerType(event.state))
+        assertNull(event.cameraTriggerType("2026-11-30T21:01:00Z"))
+        val pressed = HomeEntity("binary_sensor.button", "on")
+        assertEquals("on", pressed.cameraTriggerType("off"))
+        assertNull(pressed.cameraTriggerType("unknown"))
+
+        val favorites = setOf(event.id, "camera.porch")
+        val workflow = HomeCameraWorkflow(event.id, "ring", "camera.porch", 40)
+        assertTrue(workflow.isReady(favorites))
+        assertFalse(workflow.isReady(setOf(event.id)))
+        assertFalse(workflow.copy(cameraEntity = "light.porch").isValid())
+        assertFalse(workflow.copy(sizePercent = 75).isValid())
+        val config = LauncherConfig(homeAssistant = HomeAssistantConfig(
+            server = "http://homeassistant.local:8123", favorites = favorites, cameraWorkflow = workflow,
+        ))
+        assertEquals(workflow, ConfigBackup.decode(ConfigBackup.encode(config)).homeAssistant.cameraWorkflow)
+        assertEquals(30, HomeAssistantConfig().cameraWorkflow.sizePercent)
+    }
+
+    @Test fun homeAssistantCameraProxyParsesMultipartFrames() {
+        val stream = Buffer().writeUtf8(
+            "--frameboundary\r\nContent-Type: image/jpeg\r\nContent-Length: 3\r\n\r\nabc\r\n" +
+                "--frameboundary\r\nContent-Length: 2\r\n\r\nde\r\n--frameboundary--\r\n",
+        )
+        assertArrayEquals("abc".encodeToByteArray(), readHomeCameraPart(stream))
+        assertArrayEquals("de".encodeToByteArray(), readHomeCameraPart(stream))
+        assertNull(readHomeCameraPart(stream))
+        val oversized = Buffer().writeUtf8("--frame\r\nContent-Length: 9000000\r\n\r\n")
+        assertThrows(java.io.IOException::class.java) { readHomeCameraPart(oversized) }
+    }
+
+    @Test fun cameraWidgetRestoresOneCameraOnItsPairedServer() {
+        val server = "http://homeassistant.local:8123/"
+        val camera = WidgetCamera("camera.porch", "Porch camera", server)
+        val tile = WidgetSpec(WidgetKind.HomeCamera, camera = camera)
+        val config = LauncherConfig(
+            homeAssistant = HomeAssistantConfig(server = server),
+            widgets = HomeWidgetConfig(slots = mapOf(0 to tile)),
+        )
+        val restored = ConfigBackup.decode(ConfigBackup.encode(config))
+        assertEquals(tile, restored.widgets.slots[0])
+        assertEquals(server, restored.restoredHomeAssistantServer().toString())
+        assertFalse(camera.copy(entityId = "light.porch").isValid())
+        assertFalse(camera.copy(server = "file:///porch").isValid())
+    }
+
+    @Test fun legacySceneWidgetRestoresIntoTheCombinedWidgetAndFavorites() {
+        val scene = WidgetScene("scene.movie_night", "Movie night", "http://homeassistant.local:8123/")
         val widget = WidgetSpec(WidgetKind.HomeScene, scene = scene)
-        val config = LauncherConfig(widgets = HomeWidgetConfig(slots = mapOf(0 to widget)))
-        assertEquals(config.widgets, ConfigBackup.decode(ConfigBackup.encode(config)).widgets)
+        val config = LauncherConfig(
+            homeAssistant = HomeAssistantConfig(scene.server, enabled = true, favorites = setOf("climate.hall", "switch.outlet", "cover.curtain", "sensor.outlet_power", "binary_sensor.motion")),
+            widgets = HomeWidgetConfig(slots = mapOf(0 to widget)),
+        )
+        val restored = ConfigBackup.decode(ConfigBackup.encode(config))
+        assertEquals(config.homeAssistant.favorites + scene.entityId, restored.homeAssistant.favorites)
+        val converted = WidgetSpec(WidgetKind.SmartHome, homeDevices = WidgetHomeDevices(scene.server, setOf(scene.entityId)))
+        assertEquals(converted, restored.widgets.slots[0])
+        assertEquals(restored, config.withUnifiedSceneWidgets())
+        assertEquals(restored, ConfigBackup.decode(ConfigBackup.encode(restored)))
         assertTrue(HomeEntity(scene.entityId, "unknown").available)
         assertFalse(HomeEntity(scene.entityId, "unavailable").available)
         assertFalse(scene.copy(entityId = "switch.movie_night").isValid())
-        assertFalse(scene.copy(server = "http://home.example/").isValid())
+        assertFalse(scene.copy(server = "ftp://home.example/").isValid())
     }
 
-    @Test fun homeAssistantUsesHttpsAndRestrictsControllableEntityDomains() {
-        assertNull(homeAssistantUrl("http://home.example/"))
+    @Test fun homeAssistantAcceptsHttpAndHttpsAndRestrictsControllableEntityDomains() {
+        assertEquals("http://homeassistant.local:8123/", homeAssistantUrl(" http://homeassistant.local:8123 ").toString())
+        assertNotNull(homeAssistantUrl("http://[fd00::1]:8123"))
+        assertNull(homeAssistantUrl("ftp://home.example/"))
+        assertNull(homeAssistantUrl("http://home.example/#fragment"))
         assertNull(homeAssistantUrl("https://user:secret@home.example/"))
         assertNull(homeAssistantUrl("https://home.example/?token=value"))
         val root = requireNotNull(homeAssistantUrl("https://home.example/"))
         assertEquals("https://home.example/auth/token", HomeAssistant.endpoint(root, "auth", "token").toString())
         val subpath = requireNotNull(homeAssistantUrl("https://home.example/ha/"))
         assertEquals("https://home.example/ha/api/states", HomeAssistant.endpoint(subpath, "api", "states").toString())
-        for (id in listOf("light.living_room", "switch.office", "fan.bedroom", "scene.movie_night")) {
+        for (id in listOf("light.living_room", "switch.office", "fan.bedroom", "scene.movie_night", "climate.hall")) {
             assertTrue(supportedHomeEntity(id))
         }
-        for (id in listOf("lock.front_door", "cover.garage", "light.living/room", "light.")) {
+        for (id in listOf("lock.front_door", "cover.garage/entry", "light.living/room", "light.")) {
             assertFalse(supportedHomeEntity(id))
         }
     }

@@ -84,5 +84,33 @@ class AppReorderTest {
         assertEquals(saved, ConfigBackup.decode(ConfigBackup.encode(saved)))
     }
 
+    @Test fun widgetsSwapOrMoveIntoEmptySlotsWithoutCrossingGridBounds() {
+        val network = WidgetSpec(WidgetKind.Network)
+        val weather = WidgetSpec(WidgetKind.WeatherHourly)
+        val hidden = WidgetSpec(WidgetKind.Vpn)
+        val grid = HomeWidgetConfig(rows = 2, columns = 2, slots = mapOf(0 to network, 1 to weather, 2 to hidden))
+        assertNull(grid.moveWidget(0, ReorderDirection.Up))
+        assertNull(grid.moveWidget(0, ReorderDirection.Start))
+        assertNull(grid.moveWidget(1, ReorderDirection.End))
+        assertNull(grid.moveWidget(2, ReorderDirection.Down))
+
+        val swap = requireNotNull(grid.moveWidget(0, ReorderDirection.End))
+        assertEquals(1, swap.slot)
+        assertEquals(mapOf(0 to weather, 1 to network, 2 to hidden), swap.config.slots)
+        val move = requireNotNull(swap.config.moveWidget(swap.slot, ReorderDirection.Down))
+        assertEquals(5, move.slot)
+        assertEquals(mapOf(0 to weather, 5 to network, 2 to hidden), move.config.slots)
+        assertNull(move.config.moveWidget(move.slot, ReorderDirection.Down))
+
+        val current = grid.copy(textColor = 4, slots = grid.slots + (4 to WidgetSpec(WidgetKind.WeatherDaily)))
+        val saved = current.applyWidgetReorder(grid, move.config)
+        assertEquals(4, saved.textColor)
+        assertEquals(current.slots[4], saved.slots[4])
+        assertEquals(network, saved.slots[5])
+        val resized = current.copy(rows = 1)
+        assertEquals(resized, resized.applyWidgetReorder(grid, move.config))
+        assertEquals(saved, ConfigBackup.decode(ConfigBackup.encode(LauncherConfig(widgets = saved))).widgets)
+    }
+
     private fun app(pkg: String) = AppEntry(pkg, pkg, null, null, alpha.id, Color.Black, 0, 0)
 }

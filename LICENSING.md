@@ -35,8 +35,10 @@ These keep their own licenses, all compatible with GPLv3:
 | Couch artwork — Twemoji couch emoji ([source](https://github.com/twitter/twemoji)) | `art/couchy-launcher.svg` (original logo retained in the source tree) | **MIT** |
 | Material Design icon path data — Google | `ui/Icons.kt` (vector path strings) | Apache-2.0 |
 | Google Material Symbols ([source](https://github.com/google/material-design-icons)), via [Iconify Material Symbols 1.2.95](https://www.npmjs.com/package/@iconify-json/material-symbols/v/1.2.95) | `app/src/main/assets/material-symbols.tsv` and accompanying license | Apache-2.0 |
+| Pictogrammers Material Design Icons ([source](https://github.com/Templarian/MaterialDesign-SVG/tree/v7.4.47)) | `app/src/main/assets/home-assistant-mdi.tsv.gz` and accompanying license | Apache-2.0 |
 | AndroidX / Jetpack Compose, `androidx.tv`, DataStore | framework / UI | Apache-2.0 |
 | AndroidX Media3 (ExoPlayer) + OkHttp data source | video wallpaper | Apache-2.0 |
+| Apache HttpCore | optional Home Assistant HTTP connection | Apache-2.0 |
 | ZXing core | QR code for Telegram device-link | Apache-2.0 |
 | TDLib (via `tdlib-kmp`) | optional Telegram Saved Messages backup | Boost 1.0 |
 | kotlinx.serialization | config persistence | Apache-2.0 |

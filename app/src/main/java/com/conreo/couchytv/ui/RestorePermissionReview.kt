@@ -37,6 +37,10 @@ import androidx.tv.material3.Text
 import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.BetaDiagnostics
+import com.conreo.couchytv.data.HomeAssistant
+import com.conreo.couchytv.data.HomeAssistantAuthException
+import com.conreo.couchytv.data.HomeAssistantCredentials
+import com.conreo.couchytv.data.restoredHomeAssistantServer
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfile
@@ -51,9 +55,11 @@ import com.conreo.couchytv.data.wallpaperMediaPermissions
 import com.conreo.couchytv.data.needsIndexedVideoAccess
 import com.conreo.couchytv.data.wallpaperVideoPermission
 import com.conreo.couchytv.data.wallpaperVideoPermissions
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import okhttp3.HttpUrl
 
 private data class RestoredRuntimePermission(
     val name: String,
@@ -92,11 +98,15 @@ private val restoredRuntimePermissions = listOf(
 internal fun RestorePermissionReview(
     config: LauncherConfig,
     onSmbChanged: suspend (SmbProfile?) -> Unit,
+    onHomeAssistantPaired: suspend (HttpUrl) -> Unit,
     onFinished: suspend () -> Unit,
 ) {
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     val lifecycleState by lifecycle.currentStateFlow.collectAsStateWithLifecycle()
+    var smbReviewed by rememberSaveable { mutableStateOf(false) }
+    val restoredSetup = remember { config.smbSetup }
+    val restoredHomeServer = remember { config.restoredHomeAssistantServer() }
     var approved by rememberSaveable { mutableStateOf(false) }
     var attempted by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
     var inFlight by rememberSaveable { mutableStateOf<String?>(null) }
@@ -122,8 +132,11 @@ internal fun RestorePermissionReview(
     }
 
     if (next == null && inFlight == null) {
-        val restoredSetup = remember { config.smbSetup }
-        RestoredSmbReview(restoredSetup, onSmbChanged, onFinished)
+        if (!smbReviewed) {
+            RestoredSmbReview(restoredSetup, onSmbChanged, onFinished = { smbReviewed = true })
+        } else {
+            RestoredHomeAssistantReview(restoredHomeServer, onHomeAssistantPaired, onFinished)
+        }
     } else if (missing.isNotEmpty() && !approved) {
         Dialog(
             onDismissRequest = {},
@@ -214,5 +227,53 @@ private fun RestoredSmbReview(
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun RestoredHomeAssistantReview(
+    server: HttpUrl?,
+    onPaired: suspend (HttpUrl) -> Unit,
+    onFinished: suspend () -> Unit,
+) {
+    val context = LocalContext.current.applicationContext
+    val scope = rememberCoroutineScope()
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    val lifecycleState by lifecycle.currentStateFlow.collectAsStateWithLifecycle()
+    var needsSignIn by remember(server) { mutableStateOf<Boolean?>(null) }
+    LaunchedEffect(server, lifecycleState) {
+        if (lifecycleState != Lifecycle.State.RESUMED || needsSignIn != null) return@LaunchedEffect
+        val required = server != null && withContext(Dispatchers.IO) {
+            val saved = runCatching { HomeAssistantCredentials.read(context, server) }.getOrElse { failure ->
+                BetaDiagnostics.failure("Restored Home Assistant credentials read", failure)
+                null
+            }
+            if (saved == null) true else try {
+                HomeAssistant(server, saved).validateSignIn()
+                false
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (_: HomeAssistantAuthException) {
+                true
+            } catch (failure: Exception) {
+                // An unreachable server does not invalidate a locally saved sign-in.
+                BetaDiagnostics.failure("Restored Home Assistant connection check", failure)
+                false
+            }
+        }
+        if (required) needsSignIn = true else onFinished()
+    }
+    if (needsSignIn == true && server != null) {
+        SmartHomePairDialog(
+            server = server,
+            dismissLabel = R.string.update_later,
+            onDismiss = { scope.launch { onFinished() } },
+            onPaired = {
+                scope.launch {
+                    onPaired(server)
+                    onFinished()
+                }
+            },
+        )
     }
 }
