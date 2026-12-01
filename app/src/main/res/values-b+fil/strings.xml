@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Pag-stream ng video</string>
     <string name="cat_games">Mga laro</string>
     <string name="cat_music">Musika</string>
     <string name="cat_apps">Mga app</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">hatinggabi</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Paglubog ng araw</string>
     <string name="wp_deep">Malalim</string>
     <string name="wp_charcoal">Uling</string>
-
     <!-- Common -->
     <string name="done">Tapos na</string>
     <string name="save">I-save</string>
@@ -23,13 +20,11 @@
     <string name="back">Bumalik</string>
     <string name="off">Naka-off</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Network</string>
     <string name="cd_settings">Mga setting</string>
     <string name="cd_weather">Panahon</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Bukas</string>
     <string name="menu_reorder">Baguhin ang pagkakasunud-sunod ng app</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Isara ang app</string>
     <string name="menu_app_info">Impormasyon ng app</string>
     <string name="menu_uninstall">I-uninstall</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Hindi mabuksan ang app</string>
     <string name="toast_no_launchable">Walang nailunsad na screen ang app</string>
     <string name="toast_no_store">Hindi available ang app store — manu-manong i-install ang app</string>
     <string name="toast_no_picker">Walang available na file picker app</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Mga setting</string>
     <string name="group_content">Nilalaman</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Hindi ma-load mula sa Telegram</string>
     <string name="toast_cloud_load_missing">Walang nakitang backup na Couchy sa Telegram Saved Messages</string>
     <string name="item_about">Tungkol sa</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Layout</string>
     <string name="accent_color">Kulay ng accent</string>
@@ -174,17 +166,14 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Malaki</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">Inilunsad ang OK · ⓘ impormasyon ng app · pag-uninstall ng bin</string>
     <string name="no_section">walang section</string>
     <string name="hidden_tag">nakatago</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Magdagdag ng seksyon</string>
     <string name="new_section">Bagong seksyon</string>
     <string name="rename_section">Palitan ang pangalan ng seksyon</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Pagdidilim</string>
     <string name="dim_top_bottom">Itaas at ibaba</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Hindi naka-install — kunin ito mula sa Play Store</string>
     <string name="aerial_open_sub">Buksan ang app para pamahalaan ang mga video at setting nito</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Ipakita ang status bar</string>
     <string name="show_statusbar_sub">Kapag nakatago, pindutin ang Pataas mula sa itaas na hilera upang ipakita ito (Binubuksan din ng MENU ang mga setting)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Wala (gamitin ang sariling icon ng bawat app)</string>
     <string name="icon_pack_match_count">Tumutugma sa %1$d ng %2$d app</string>
     <string name="icon_pack_empty">Walang nakitang mga icon pack. Mag-install ng isa mula sa F-Droid o sa ibang lugar, pagkatapos ay bumalik dito.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Bersyon 1.0</string>
     <string name="about_desc">Isang magaan, one-screen launcher para sa Android TV at Google TV. Walang mga ad, walang pagsubaybay, walang mga serbisyo sa background.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Patakbuhin muli ang setup wizard</string>
     <string name="rerun_wizard_confirm">Patakbuhin muli ang setup wizard?</string>
     <string name="rerun_wizard_sub">Default-launcher setup at first-run na mga tip</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Maligayang pagdating sa Couchy Launcher</string>
     <string name="wizard_welcome_body">Isang magaan, one-screen na launcher: ang iyong mga app na nakapangkat ayon sa seksyon, sarili mong wallpaper, at isang malinis na status row na may orasan, network at VPN.</string>
