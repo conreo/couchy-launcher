@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming video</string>
     <string name="cat_games">Hry</string>
@@ -21,7 +20,6 @@
     <string name="off">Vypnuté</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">sieť</string>
     <string name="cd_settings">Nastavenia</string>
     <string name="cd_weather">Počasie</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Zbierka</string>
     <string name="aerial_restart_playback">Reštartujte letecké prehrávanie</string>
     <string name="speed_label">Rýchlosť prehrávania</string>
-    <string name="aerial_src_all">Všetky (289)</string>
-    <string name="aerial_src_apple">jablko (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komunita 1 (20)</string>
-    <string name="aerial_src_comm2">Komunita 2 (18)</string>
+    <string name="aerial_src_all">Všetky</string>
+    <string name="aerial_src_apple">jablko</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Komunita %1$d</string>
     <string name="color_gradient">Farebný gradient</string>
     <string name="preset_label">Prednastavená farba</string>
     <string name="pick_video">Vyberte video…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Vyberte jednu alebo viac fotografií na náhodné prehrávanie.</string>
     <string name="pick_photo_folder_sub">Zobraziť fotografie z tohto priečinka v náhodnom poradí.</string>
     <string name="screensaver_section">Šetrič obrazovky</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nie je nainštalované – stiahnite si ho z Obchodu Play</string>
     <string name="aerial_open_sub">Otvorte aplikáciu a spravujte jej videá a nastavenia</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Ďalších 7 dní</string>
     <string name="weather_forecast_no_data">Predpoveď nie je k dispozícii</string>
     <string name="weather_forecast_view">Pohľad na predpoveď</string>
-    <string name="weather_forecast_both">Obaja</string>
+    <string name="weather_forecast_both">Po hodinách a po dňoch</string>
     <string name="weather_forecast_hours_only">Len každú hodinu</string>
     <string name="weather_forecast_days_only">Len denne</string>
     <string name="weather_forecast_icons">Ikony predpovede</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Nie sú dostupné žiadne scény.</string>
     <string name="widget_scene_connect">Pripojte Home Assistant a vyberte scénu.</string>
     <string name="widget_scene_activated">Scéna aktivovaná.</string>
+    <string name="fire_tv_shortcuts">Fire TV skratky</string>
+    <string name="fire_tv_calibrate_display">Kalibrujte displej</string>
+    <string name="fire_tv_calibrate_path">V nastaveniach Fire TV vyberte Displej a zvuky → Displej → Kalibrovať displej.</string>
+    <string name="fire_tv_keyboard_unavailable">Samostatné nastavenia jazyka pre vstavanú klávesnicu nie sú na tomto Fire TV k dispozícii.</string>
+    <string name="fire_tv_screensaver_path">V nastaveniach Fire TV vyberte Display &amp; Sounds pre možnosti šetriča obrazovky.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Okolitý časový limit</string>
+    <string name="fire_tv_ambient_timeout_path">Ak chcete nastaviť, kedy Fire TV prejde do režimu nízkej spotreby, vyberte Rozšírené nastavenia → Časový limit prostredia.</string>
+    <string name="fire_tv_timeout_unavailable">Toto Fire TV nezobrazuje stránku nastavení časového limitu napájania.</string>
+    <string name="fire_tv_restart_path">V časti My Fire TV vyberte možnosť Reštartovať.</string>
+    <string name="item_fire_tv_settings">nastavenia Fire TV</string>
+    <string name="fire_home_developer_steps">Ak sú možnosti vývojára skryté, otvorte Moje Fire TV → Informácie, vyberte názov zariadenia a sedemkrát stlačte OK.</string>
+    <string name="fire_home_enable_adb">Povoliť ladenie ADB</string>
+    <string name="fire_home_adb_steps">V My Fire TV → Developer Options zapnite ADB Debugging a stlačte Back.</string>
+    <string name="fire_home_install">Stiahnite si a nainštalujte Home on Fire</string>
+    <string name="fire_home_download">Stiahnuť Home on Fire</string>
+    <string name="fire_home_allow_install">V nastaveniach Fire TV povoľte Couchy inštalovať neznáme aplikácie a potom sa vráťte sem.</string>
+    <string name="fire_home_downloading">Sťahuje sa Home on Fire…</string>
+    <string name="fire_home_handoff">Povoľte službu dostupnosti, vyberte Couchy Launcher ako cieľovú aplikáciu a zapnite Nahradiť domov.</string>
+    <string name="fire_home_unverified">Couchy nemohol overiť túto kópiu Home on Fire. Ak chcete pokračovať, nainštalujte si oficiálne vydanie.</string>
+    <string name="fire_home_grant_failed">Fire TV neudelil povolenie, ktoré potrebuje Home on Fire.</string>
+    <string name="fire_home_adb_external">Toto Fire TV neakceptovalo miestne ADB pripojenie. Použite sprievodcu telefónom alebo spustite príkaz z počítača pripojeného cez ADB.</string>
+    <string name="fire_home_installer_done">Po inštalácii vyberte v inštalačnom programe Hotovo, aby ste sa vrátili do sprievodcu.</string>
+    <string name="fire_home_phone_title">Udeľte povolenie pomocou telefónu</string>
+    <string name="fire_home_phone_instructions">Naskenujte kód pomocou telefónu v rovnakej sieti. Postupujte podľa pokynov na spustenie príkazu a potom vyberte položku Hotovo.</string>
+    <string name="fire_home_phone_unavailable">Sprievodca telefónom potrebuje lokálne Wi-Fi alebo ethernetové pripojenie. Tento príkaz môžete spustiť z počítača pripojeného cez ADB a potom vyberte Hotovo.</string>
+    <string name="fire_home_phone_qr">Kód QR pre sprievodcu telefónom Home on Fire</string>
+    <string name="fire_home_grant_pending">Povolenie stále chýba. Spustite príkaz na tomto Fire TV a potom znova vyberte Hotovo.</string>
+    <string name="fire_home_try_on_tv">Skúste na tomto televízore</string>
+    <string name="fire_home_open">Otvoriť Home on Fire</string>
+    <string name="fire_home_guide_title">Nastaviť Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Nastaviť Home on Fire</string>
+    <string name="fire_home_guide_intro">Udržujte svoj telefón a Fire TV v rovnakej sieti. Nechajte sprievodcu Couchy otvoreného a uistite sa, že je nainštalovaný Home on Fire a či je zapnuté ladenie ADB.</string>
+    <string name="fire_home_guide_install">Nainštalujte si atvTools do svojho telefónu.</string>
+    <string name="fire_home_guide_connect">Otvorte atvTools a vyberte svoj Fire TV. Ak sa nezobrazí, pridajte ho pomocou tejto adresy:</string>
+    <string name="fire_home_guide_address">Použite adresu IP zobrazenú v nastaveniach Fire TV a port 5555.</string>
+    <string name="fire_home_guide_authorize">Na televízore vyberte možnosť Povoliť, ak sa Fire TV pýta na autorizáciu ladenia. Na iPhone povoľte atvTools prístup k lokálnej sieti, ak sa zobrazí výzva.</string>
+    <string name="fire_home_guide_run">V atvTools otvorte Shell, vložte tento príkaz a spustite ho.</string>
+    <string name="fire_home_guide_copy">Kopírovať príkaz</string>
+    <string name="fire_home_guide_copied">Skopírované.</string>
+    <string name="fire_home_guide_manual_copy">Dotknite sa a podržte vybraný príkaz a potom klepnite na Kopírovať.</string>
+    <string name="fire_home_guide_finish">Na televízore vyberte položku Hotovo. Keď Couchy overí oprávnenie, vyberte Otvoriť Home on Fire, povoľte jeho službu dostupnosti a ako cieľovú aplikáciu vyberte Couchy Launcher.</string>
 </resources>
