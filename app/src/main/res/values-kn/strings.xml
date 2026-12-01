@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">ಷಫಲ್ ಮಾಡಿದ ಪ್ಲೇಬ್ಯಾಕ್‌ಗಾಗಿ ಒಂದು ಅಥವಾ ಹೆಚ್ಚಿನ ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
     <string name="pick_photo_folder_sub">ಈ ಫೋಲ್ಡರ್‌ನಿಂದ ಷಫಲ್ ಮಾಡಿದ ಕ್ರಮದಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ತೋರಿಸಿ.</string>
     <string name="screensaver_section">ಸ್ಕ್ರೀನ್ ಸೇವರ್</string>
-    <string name="aerial_title">ವೈಮಾನಿಕ ವೀಕ್ಷಣೆಗಳು</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ - ಅದನ್ನು ಪ್ಲೇ ಸ್ಟೋರ್‌ನಿಂದ ಪಡೆಯಿರಿ</string>
     <string name="aerial_open_sub">ಅದರ ವೀಡಿಯೊಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ</string>
     <!-- Settings: status bar -->
