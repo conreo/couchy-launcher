@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Gyűjtemény</string>
     <string name="aerial_restart_playback">Indítsa újra az antenna lejátszását</string>
     <string name="speed_label">Lejátszási sebesség</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Mind</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">%1$d. közösség</string>
     <string name="color_gradient">Színátmenet</string>
     <string name="preset_label">Szín előre beállított</string>
     <string name="pick_video">Válassz egy videót…</string>
