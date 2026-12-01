@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">වීඩියෝ ප්‍රවාහය</string>
     <string name="cat_games">ක්රීඩා</string>
@@ -21,7 +20,6 @@
     <string name="off">අක්රියයි</string>
     <string name="minutes_short">%1$d මිනි</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ජාලය</string>
     <string name="cd_settings">සැකසීම්</string>
     <string name="cd_weather">කාලගුණය</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">එකතු කිරීම</string>
     <string name="aerial_restart_playback">ගුවන් නැවත ධාවනය නැවත ආරම්භ කරන්න</string>
     <string name="speed_label">නැවත ධාවනය වේගය</string>
-    <string name="aerial_src_all">සියල්ල (289)</string>
-    <string name="aerial_src_apple">ඇපල් (139)</string>
-    <string name="aerial_src_amazon">ඇමසන් (112)</string>
-    <string name="aerial_src_comm1">ප්‍රජාව 1 (20)</string>
-    <string name="aerial_src_comm2">ප්‍රජාව 2 (18)</string>
+    <string name="aerial_src_all">සියල්ල</string>
+    <string name="aerial_src_apple">ඇපල්</string>
+    <string name="aerial_src_amazon">ඇමසන්</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">ප්‍රජාව %1$d</string>
     <string name="color_gradient">වර්ණ අනුක්‍රමණය</string>
     <string name="preset_label">වර්ණ පෙරසැකසුම</string>
     <string name="pick_video">වීඩියෝවක් තෝරන්න...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">මාරු කළ පසුධාවනය සඳහා ඡායාරූප එකක් හෝ කිහිපයක් තෝරන්න.</string>
     <string name="pick_photo_folder_sub">මෙම ෆෝල්ඩරයෙන් ඡායාරූප කලවම් කළ අනුපිළිවෙලින් පෙන්වන්න.</string>
     <string name="screensaver_section">තිර සුරැකුම</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ස්ථාපනය කර නැත - එය Play Store වෙතින් ලබා ගන්න</string>
     <string name="aerial_open_sub">එහි වීඩියෝ සහ සැකසීම් කළමනාකරණය කිරීමට යෙදුම විවෘත කරන්න</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">ඉදිරි දින 7</string>
     <string name="weather_forecast_no_data">පුරෝකථනය නොමැත</string>
     <string name="weather_forecast_view">පුරෝකථන දර්ශනය</string>
-    <string name="weather_forecast_both">දෙකම</string>
+    <string name="weather_forecast_both">පැයෙන් පැයට සහ දිනපතා</string>
     <string name="weather_forecast_hours_only">පැයකට පමණි</string>
     <string name="weather_forecast_days_only">දිනපතා පමණි</string>
     <string name="weather_forecast_icons">පුරෝකථන අයිකන</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">දර්ශන නොමැත.</string>
     <string name="widget_scene_connect">දර්ශනයක් තේරීමට Home Assistant සම්බන්ධ කරන්න.</string>
     <string name="widget_scene_activated">දර්ශනය සක්රිය කර ඇත.</string>
+    <string name="fire_tv_shortcuts">Fire TV කෙටිමං</string>
+    <string name="fire_tv_calibrate_display">සංදර්ශකය ක්රමාංකනය කරන්න</string>
+    <string name="fire_tv_calibrate_path">Fire TV සැකසීම් තුළ, Display &amp; Sounds → Display → Calibrate Display තෝරන්න.</string>
+    <string name="fire_tv_keyboard_unavailable">ගොඩනඟන ලද යතුරුපුවරුව සඳහා වෙනම භාෂා සැකසීම් මෙහි Fire TV නොමැත.</string>
+    <string name="fire_tv_screensaver_path">Fire TV සැකසීම් තුළ, තිර සුරැකුම් විකල්ප සඳහා සංදර්ශකය සහ ශබ්ද තෝරන්න.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">අවට කල් ඉකුත්වීම</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV අඩු බල ප්‍රකාරයට ඇතුළු වන විට සැකසීමට උසස් සැකසීම් → සංසරණ අත්දැකීම් කල් ඉකුත්වීම තෝරන්න.</string>
+    <string name="fire_tv_timeout_unavailable">මෙය Fire TV බල කල් ඉකුත්වීමේ සිටුවම් පිටුවක් නිරාවරණය නොකරයි.</string>
+    <string name="fire_tv_restart_path">මගේ Fire TV හි, නැවත ආරම්භ කරන්න තෝරන්න.</string>
+    <string name="item_fire_tv_settings">Fire TV සැකසුම්</string>
+    <string name="fire_home_developer_steps">සංවර්ධක විකල්ප සැඟවී ඇත්නම්, My Fire TV → About විවෘත කර, උපාංගයේ නම තෝරා, OK හත් වරක් ඔබන්න.</string>
+    <string name="fire_home_enable_adb">ADB නිදොස්කරණය සබල කරන්න</string>
+    <string name="fire_home_adb_steps">මගේ Fire TV → සංවර්ධක විකල්ප තුළ, ADB නිදොස්කරණය ක්‍රියාත්මක කර, පසුව ආපසු ඔබන්න.</string>
+    <string name="fire_home_install">Home on Fire බාගත කර ස්ථාපනය කරන්න</string>
+    <string name="fire_home_download">බාගන්න Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV සැකසීම් තුළ, Couchy නොදන්නා යෙදුම් ස්ථාපනය කිරීමට ඉඩ දෙන්න, ඉන්පසු මෙතැනට ආපසු යන්න.</string>
+    <string name="fire_home_downloading">බාගනිමින් Home on Fire…</string>
+    <string name="fire_home_handoff">ප්‍රවේශ්‍යතා සේවාව සබල කරන්න, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න, සහ ප්‍රතිස්ථාපන මුල් පිටුව ක්‍රියාත්මක කරන්න.</string>
+    <string name="fire_home_unverified">Couchy හට Home on Fire හි මෙම පිටපත සත්‍යාපනය කළ නොහැකි විය. ඉදිරියට යාමට නිල නිකුතුව ස්ථාපනය කරන්න.</string>
+    <string name="fire_home_grant_failed">Fire TV අවසර Home on Fire අවශ්‍යතා ලබා දුන්නේ නැත.</string>
+    <string name="fire_home_adb_external">මෙම Fire TV දේශීය ADB සම්බන්ධතාවය පිළිගත්තේ නැත. දුරකථන මාර්ගෝපදේශය භාවිතා කරන්න හෝ ADB හරහා සම්බන්ධිත පරිගණකයකින් විධානය ක්‍රියාත්මක කරන්න.</string>
+    <string name="fire_home_installer_done">ස්ථාපනය කිරීමෙන් පසු, විශාරද වෙත ආපසු යාමට ස්ථාපකය තුළ Done තෝරන්න.</string>
+    <string name="fire_home_phone_title">ඔබගේ දුරකථනය සමඟ අවසර ලබා දෙන්න</string>
+    <string name="fire_home_phone_instructions">එකම ජාලයේ දුරකථනයකින් කේතය පරිලෝකනය කරන්න. විධානය ක්‍රියාත්මක කිරීමට මාර්ගෝපදේශය අනුගමනය කරන්න, ඉන්පසු මෙහි Done තෝරන්න.</string>
+    <string name="fire_home_phone_unavailable">දුරකථන මාර්ගෝපදේශයට දේශීය Wi-Fi හෝ ඊතර්නෙට් සම්බන්ධතාවයක් අවශ්‍ය වේ. ඔබට ADB හරහා සම්බන්ධිත පරිගණකයකින් මෙම විධානය ක්‍රියාත්මක කළ හැක, පසුව Done තෝරන්න.</string>
+    <string name="fire_home_phone_qr">Home on Fire දුරකථන මාර්ගෝපදේශය සඳහා QR කේතය</string>
+    <string name="fire_home_grant_pending">අවසරය තවමත් අතුරුදහන්. මෙම Fire TV මත විධානය ක්‍රියාත්මක කරන්න, ඉන්පසු නැවතත් Done තෝරන්න.</string>
+    <string name="fire_home_try_on_tv">මෙම රූපවාහිනිය උත්සාහ කරන්න</string>
+    <string name="fire_home_open">Home on Fire විවෘත කරන්න</string>
+    <string name="fire_home_guide_title">පිහිටුවන්න Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Home on Fire පිහිටුවන්න</string>
+    <string name="fire_home_guide_intro">ඔබගේ දුරකථනය සහ Fire TV එකම ජාලයක තබා ගන්න. Couchy විශාරද විවෘතව තබා Home on Fire ස්ථාපනය කර ඇති බවත් ADB නිදොස්කරණය ක්‍රියාත්මක බවත් සහතික කර ගන්න.</string>
+    <string name="fire_home_guide_install">ඔබගේ දුරකථනයේ atvTools ස්ථාපනය කරන්න.</string>
+    <string name="fire_home_guide_connect">atvTools විවෘත කර ඔබගේ Fire TV තෝරන්න. එය නොපෙනේ නම්, මෙම ලිපිනය භාවිතයෙන් එය එක් කරන්න:</string>
+    <string name="fire_home_guide_address">Fire TV සැකසීම් සහ තොට 5555 හි පෙන්වා ඇති IP ලිපිනය භාවිතා කරන්න.</string>
+    <string name="fire_home_guide_authorize">රූපවාහිනියේ, Fire TV නිදොස්කරණයට අවසර දෙන ලෙස ඉල්ලන්නේ නම් ඉඩ දෙන්න තෝරන්න. iPhone මත, atvTools විමසන්නේ නම් දේශීය ජාලයට ප්‍රවේශ වීමට ඉඩ දෙන්න.</string>
+    <string name="fire_home_guide_run">atvTools හි, Shell විවෘත කර, මෙම විධානය අලවා එය ක්‍රියාත්මක කරන්න.</string>
+    <string name="fire_home_guide_copy">විධානය පිටපත් කරන්න</string>
+    <string name="fire_home_guide_copied">පිටපත් කර ඇත.</string>
+    <string name="fire_home_guide_manual_copy">තෝරාගත් විධානය ස්පර්ශ කර අල්ලාගෙන සිටින්න, ඉන්පසු පිටපත් කරන්න තට්ටු කරන්න.</string>
+    <string name="fire_home_guide_finish">රූපවාහිනියේ, අවසන් තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, විවෘත Home on Fire තෝරන්න, එහි ප්‍රවේශ්‍යතා සේවාව සබල කර, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න.</string>
 </resources>
