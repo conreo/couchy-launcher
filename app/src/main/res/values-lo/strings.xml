@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ວິດີໂອການຖ່າຍທອດ</string>
     <string name="cat_games">ເກມ</string>
@@ -21,7 +20,6 @@
     <string name="off">ປິດ</string>
     <string name="minutes_short">%1$d ນທ</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ເຄືອຂ່າຍ</string>
     <string name="cd_settings">ການຕັ້ງຄ່າ</string>
     <string name="cd_weather">ສະພາບອາກາດ</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">ຄໍເລັກຊັນ</string>
     <string name="aerial_restart_playback">ເລີ່ມການຫຼິ້ນທາງອາກາດຄືນໃໝ່</string>
     <string name="speed_label">ຄວາມໄວການຫຼິ້ນ</string>
-    <string name="aerial_src_all">ທັງ​ຫມົດ (289​)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">ຊຸມຊົນ 1 (20)</string>
-    <string name="aerial_src_comm2">ຊຸມຊົນ 2 (18)</string>
+    <string name="aerial_src_all">ທັງ​ຫມົດ</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">ຊຸມຊົນ %1$d</string>
     <string name="color_gradient">gradient ສີ</string>
     <string name="preset_label">ສີທີ່ຕັ້ງໄວ້ລ່ວງໜ້າ</string>
     <string name="pick_video">ເລືອກວິດີໂອ...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">ເລືອກໜຶ່ງ ຫຼືຫຼາຍຮູບສຳລັບການຫຼິ້ນແບບສະຫຼັບ.</string>
     <string name="pick_photo_folder_sub">ສະ​ແດງ​ຮູບ​ພາບ​ຈາກ​ໂຟນ​ເດີ​ນີ້​ໃນ​ລໍາ​ດັບ​ສະ​ຫຼັບ​.</string>
     <string name="screensaver_section">ຕົວບັນທຶກໜ້າຈໍ</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ບໍ່ໄດ້ຕິດຕັ້ງ — ເອົາມັນຈາກ Play Store</string>
     <string name="aerial_open_sub">ເປີດແອັບເພື່ອຈັດການວິດີໂອ ແລະການຕັ້ງຄ່າຂອງມັນ</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">7 ມື້ຕໍ່ໄປ</string>
     <string name="weather_forecast_no_data">ບໍ່ມີການຄາດຄະເນ</string>
     <string name="weather_forecast_view">ທັດສະນະການພະຍາກອນ</string>
-    <string name="weather_forecast_both">ທັງສອງ</string>
+    <string name="weather_forecast_both">ລາຍຊົ່ວໂມງ ແລະ ລາຍວັນ</string>
     <string name="weather_forecast_hours_only">ທຸກຊົ່ວໂມງເທົ່ານັ້ນ</string>
     <string name="weather_forecast_days_only">ປະຈໍາວັນເທົ່ານັ້ນ</string>
     <string name="weather_forecast_icons">ໄອຄອນພະຍາກອນ</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">ບໍ່ມີສາກ.</string>
     <string name="widget_scene_connect">ເຊື່ອມຕໍ່ Home Assistant ເພື່ອເລືອກສາກ.</string>
     <string name="widget_scene_activated">ເປີດໃຊ້ສາກແລ້ວ.</string>
+    <string name="fire_tv_shortcuts">Fire TV ທາງລັດ</string>
+    <string name="fire_tv_calibrate_display">Calibrate ຈໍສະແດງຜົນ</string>
+    <string name="fire_tv_calibrate_path">ໃນ Fire TV ການຕັ້ງຄ່າ, ເລືອກ Display &amp; Sounds → Display → Calibrate Display.</string>
+    <string name="fire_tv_keyboard_unavailable">ການຕັ້ງຄ່າພາສາແຍກຕ່າງຫາກສໍາລັບແປ້ນພິມໃນຕົວແມ່ນບໍ່ມີຢູ່ໃນ Fire TV ນີ້.</string>
+    <string name="fire_tv_screensaver_path">ໃນການຕັ້ງຄ່າ Fire TV, ເລືອກການສະແດງຜົນ ແລະສຽງສຳລັບຕົວເລືອກຕົວພັກໜ້າຈໍ.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">ໝົດເວລາສະພາບແວດລ້ອມ</string>
+    <string name="fire_tv_ambient_timeout_path">ເລືອກການຕັ້ງຄ່າຂັ້ນສູງ → ການໝົດເວລາປະສົບການສະພາບແວດລ້ອມເພື່ອຕັ້ງເມື່ອ Fire TV ເຂົ້າສູ່ໂໝດພະລັງງານຕໍ່າ.</string>
+    <string name="fire_tv_timeout_unavailable">Fire TV ນີ້ບໍ່ໄດ້ເປີດເຜີຍໜ້າການຕັ້ງຄ່າການໝົດເວລາຂອງພະລັງງານ.</string>
+    <string name="fire_tv_restart_path">ໃນ Fire TV ຂອງຂ້ອຍ, ເລືອກ Restart.</string>
+    <string name="item_fire_tv_settings">Fire TV ການຕັ້ງຄ່າ</string>
+    <string name="fire_home_developer_steps">ຖ້າຕົວເລືອກນັກພັດທະນາຖືກເຊື່ອງໄວ້, ເປີດ My Fire TV → ກ່ຽວກັບ, ເລືອກຊື່ອຸປະກອນ, ແລະກົດ OK ເຈັດເທື່ອ.</string>
+    <string name="fire_home_enable_adb">ເປີດໃຊ້ ADB Debugging</string>
+    <string name="fire_home_adb_steps">ໃນ Fire TV ຂອງຂ້ອຍ → ຕົວເລືອກນັກພັດທະນາ, ເປີດ ADB Debugging, ຈາກນັ້ນກົດ Back.</string>
+    <string name="fire_home_install">ດາວໂຫລດແລະຕິດຕັ້ງ Home on Fire</string>
+    <string name="fire_home_download">ດາວໂຫລດ Home on Fire</string>
+    <string name="fire_home_allow_install">ໃນການຕັ້ງຄ່າ Fire TV, ອະນຸຍາດໃຫ້ Couchy ຕິດຕັ້ງແອັບທີ່ບໍ່ຮູ້ຈັກ, ຈາກນັ້ນກັບມາທີ່ນີ້.</string>
+    <string name="fire_home_downloading">ກຳລັງດາວໂຫຼດ Home on Fire…</string>
+    <string name="fire_home_handoff">ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງ, ເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ, ແລະເປີດ Replace Home.</string>
+    <string name="fire_home_unverified">Couchy ບໍ່ສາມາດກວດສອບສຳເນົາຂອງ Home on Fire ໄດ້. ຕິດຕັ້ງການປ່ອຍຢ່າງເປັນທາງການເພື່ອສືບຕໍ່.</string>
+    <string name="fire_home_grant_failed">Fire TV ບໍ່ໄດ້ໃຫ້ການອະນຸຍາດ Home on Fire ຕ້ອງການ.</string>
+    <string name="fire_home_adb_external">Fire TV ນີ້ບໍ່ຍອມຮັບການເຊື່ອມຕໍ່ ADB ທ້ອງຖິ່ນ. ໃຊ້ຄູ່ມືໂທລະສັບຫຼືດໍາເນີນການຄໍາສັ່ງຈາກຄອມພິວເຕີທີ່ເຊື່ອມຕໍ່ຜ່ານ ADB.</string>
+    <string name="fire_home_installer_done">ຫຼັງ​ຈາກ​ການ​ຕິດ​ຕັ້ງ​, ເລືອກ Done ໃນ​ການ​ຕິດ​ຕັ້ງ​ເພື່ອ​ກັບ​ຄືນ​ໄປ​ບ່ອນ​ຂອງ​ຄວາມ​ຍາວ​ປາ​.</string>
+    <string name="fire_home_phone_title">ໃຫ້ການອະນຸຍາດກັບໂທລະສັບຂອງທ່ານ</string>
+    <string name="fire_home_phone_instructions">ສະແກນລະຫັດດ້ວຍໂທລະສັບໃນເຄືອຂ່າຍດຽວກັນ. ປະຕິບັດຕາມຄໍາແນະນໍາເພື່ອດໍາເນີນການຄໍາສັ່ງ, ຫຼັງຈາກນັ້ນເລືອກ Done ທີ່ນີ້.</string>
+    <string name="fire_home_phone_unavailable">ຄູ່ມືໂທລະສັບຕ້ອງການການເຊື່ອມຕໍ່ທ້ອງຖິ່ນ Wi-Fi ຫຼືອີເທີເນັດ. ທ່ານສາມາດເອີ້ນໃຊ້ຄຳສັ່ງນີ້ຈາກຄອມພິວເຕີທີ່ເຊື່ອມຕໍ່ຜ່ານ ADB, ຈາກນັ້ນເລືອກ Done.</string>
+    <string name="fire_home_phone_qr">ລະຫັດ QR ສໍາລັບຄູ່ມືໂທລະສັບ Home on Fire</string>
+    <string name="fire_home_grant_pending">ຍັງຂາດການອະນຸຍາດ. ດໍາເນີນການຄໍາສັ່ງກ່ຽວກັບ Fire TV ນີ້, ຫຼັງຈາກນັ້ນເລືອກ Done ອີກເທື່ອຫນຶ່ງ.</string>
+    <string name="fire_home_try_on_tv">ລອງເບິ່ງໂທລະພາບນີ້</string>
+    <string name="fire_home_open">ເປີດ Home on Fire</string>
+    <string name="fire_home_guide_title">ຕັ້ງຄ່າ Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">ຕັ້ງຄ່າ Home on Fire</string>
+    <string name="fire_home_guide_intro">ຮັກສາໂທລະສັບຂອງທ່ານ ແລະ Fire TV ຢູ່ໃນເຄືອຂ່າຍດຽວກັນ. ປ່ອຍໃຫ້ຕົວຊ່ວຍສ້າງ Couchy ເປີດ ແລະກວດໃຫ້ແນ່ໃຈວ່າ Home on Fire ຖືກຕິດຕັ້ງ ແລະ ADB Debugging ເປີດຢູ່.</string>
+    <string name="fire_home_guide_install">ຕິດຕັ້ງ atvTools ໃນໂທລະສັບຂອງທ່ານ.</string>
+    <string name="fire_home_guide_connect">ເປີດ atvTools ແລະເລືອກ Fire TV ຂອງທ່ານ. ຖ້າມັນບໍ່ປາກົດ, ເພີ່ມມັນໂດຍໃຊ້ທີ່ຢູ່ນີ້:</string>
+    <string name="fire_home_guide_address">ໃຊ້ທີ່ຢູ່ IP ທີ່ສະແດງຢູ່ໃນການຕັ້ງຄ່າ Fire TV ແລະພອດ 5555.</string>
+    <string name="fire_home_guide_authorize">ໃນໂທລະທັດ, ເລືອກ ອະນຸຍາດ ຖ້າ Fire TV ຂໍອະນຸຍາດການດີບັກ. ໃນ iPhone, ອະນຸຍາດໃຫ້ atvTools ເຂົ້າເຖິງເຄືອຂ່າຍທ້ອງຖິ່ນຖ້າຖືກເຕືອນ.</string>
+    <string name="fire_home_guide_run">ໃນ atvTools, ເປີດ Shell, ວາງຄໍາສັ່ງນີ້, ແລະດໍາເນີນການມັນ.</string>
+    <string name="fire_home_guide_copy">ຄັດລອກຄໍາສັ່ງ</string>
+    <string name="fire_home_guide_copied">ສຳເນົາແລ້ວ.</string>
+    <string name="fire_home_guide_manual_copy">ແຕະຄຳສັ່ງທີ່ເລືອກຄ້າງໄວ້, ຈາກນັ້ນແຕະ ສຳເນົາ.</string>
+    <string name="fire_home_guide_finish">ໃນໂທລະພາບ, ເລືອກ Done. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກເປີດ Home on Fire, ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງມັນ, ແລະເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ.</string>
 </resources>
