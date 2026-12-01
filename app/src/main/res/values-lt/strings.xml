@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Srautinis vaizdo įrašas</string>
     <string name="cat_games">Žaidimai</string>
     <string name="cat_music">Muzika</string>
     <string name="cat_apps">Programėlės</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Vidurnaktis</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Saulėlydis</string>
     <string name="wp_deep">Giliai</string>
     <string name="wp_charcoal">Anglis</string>
-
     <!-- Common -->
     <string name="done">Atlikta</string>
     <string name="save">Išsaugoti</string>
@@ -23,13 +20,11 @@
     <string name="back">Atgal</string>
     <string name="off">Išjungta</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tinklas</string>
     <string name="cd_settings">Nustatymai</string>
     <string name="cd_weather">Orai</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Atidaryti</string>
     <string name="menu_reorder">Keisti programų tvarką</string>
@@ -49,13 +44,11 @@
     <string name="menu_close">Uždarykite programą</string>
     <string name="menu_app_info">Programos informacija</string>
     <string name="menu_uninstall">Pašalinkite</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Nepavyko atidaryti programos</string>
     <string name="toast_no_launchable">Programoje nėra paleidžiamo ekrano</string>
     <string name="toast_no_store">Programėlių parduotuvė nepasiekiama – įdiekite programą rankiniu būdu</string>
     <string name="toast_no_picker">Nėra failų rinkiklio programos</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Nustatymai</string>
     <string name="group_content">Turinys</string>
@@ -122,7 +115,6 @@
     <string name="toast_cloud_load_fail">Nepavyko įkelti iš Telegram</string>
     <string name="toast_cloud_load_missing">Nerasta Couchy atsarginė kopija Telegram išsaugotuose pranešimuose</string>
     <string name="item_about">Apie</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Išdėstymas</string>
     <string name="accent_color">Akcentinė spalva</string>
@@ -174,17 +166,14 @@
     <string name="size_n">Normalus</string>
     <string name="size_l">Didelis</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK paleidžiamas · ⓘ programėlės informacija · šiukšliadėžės pašalinimai</string>
     <string name="no_section">jokio skyriaus</string>
     <string name="hidden_tag">paslėptas</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Pridėti skyrių</string>
     <string name="new_section">Nauja skiltis</string>
     <string name="rename_section">Pervardyti skyrių</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Pritemdymas</string>
     <string name="dim_top_bottom">Viršuje ir apačioje</string>
@@ -250,7 +239,6 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Neįdiegta – gaukite jį iš „Play“ parduotuvės</string>
     <string name="aerial_open_sub">Atidarykite programą, kad galėtumėte tvarkyti jos vaizdo įrašus ir nustatymus</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Rodyti būsenos juostą</string>
     <string name="show_statusbar_sub">Kai paslėpta, viršutinėje eilutėje paspauskite aukštyn, kad jį atskleistumėte (MENU taip pat atidaro nustatymus)</string>
@@ -300,7 +288,6 @@
     <string name="icon_pack_none">Nėra (naudokite kiekvienos programos piktogramą)</string>
     <string name="icon_pack_match_count">Atitinka %1$d iš %2$d programų</string>
     <string name="icon_pack_empty">Nerasta jokių piktogramų paketų. Įdiekite jį iš F-Droid arba kitur, tada grįžkite čia.</string>
-
     <!-- Settings: about -->
     <string name="about_version">1.0 versija</string>
     <string name="about_desc">Lengva, vieno ekrano paleidimo priemonė, skirta Android TV ir Google TV. Jokių skelbimų, jokio stebėjimo, jokių foninių paslaugų.</string>
@@ -311,7 +298,6 @@
     <string name="rerun_wizard">Dar kartą paleiskite sąrankos vedlį</string>
     <string name="rerun_wizard_confirm">Dar kartą paleisti sąrankos vedlį?</string>
     <string name="rerun_wizard_sub">Numatytoji paleidimo priemonės sąranka ir pirmojo paleidimo patarimai</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Sveiki atvykę į Couchy Launcher</string>
     <string name="wizard_welcome_body">Lengva, vieno ekrano paleidimo priemonė: jūsų programos, sugrupuotos pagal skyrius, jūsų ekrano užsklanda ir švari būsenos eilutė su laikrodžiu, tinklu ir VPN.</string>
