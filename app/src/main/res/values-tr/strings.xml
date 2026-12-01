@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Couchy Launcher</string>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Yayın</string>
     <string name="cat_games">Oyunlar</string>
     <string name="cat_music">Müzik</string>
     <string name="cat_apps">Uygulamalar</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Gece Yarısı</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Gün Batımı</string>
     <string name="wp_deep">Derin</string>
     <string name="wp_charcoal">Kömür</string>
-
+    <!-- Common -->
     <string name="done">Tamam</string>
     <string name="save">Kaydet</string>
     <string name="cancel">İptal</string>
@@ -20,12 +20,12 @@
     <string name="back">Geri</string>
     <string name="off">Kapalı</string>
     <string name="minutes_short">%1$d dk</string>
-
+    <!-- Status bar -->
     <string name="cd_vpn">VPN</string>
     <string name="cd_network">Ağ</string>
     <string name="cd_settings">Ayarlar</string>
-
     <string name="cd_weather">Hava durumu</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Aç</string>
     <string name="menu_reorder">Yeniden sırala</string>
     <string name="menu_hide">Başlatıcıdan gizle</string>
@@ -34,15 +34,22 @@
     <string name="menu_rename">Yeniden adlandır</string>
     <string name="menu_change_icon">Simgeyi değiştir…</string>
     <string name="menu_reset_appearance">Görünümü sıfırla</string>
+    <string name="icon_source_photo">Fotoğraf…</string>
+    <string name="icon_source_app">Başka bir uygulamanın simgesi…</string>
+    <string name="icon_source_pack">Simge paketi…</string>
+    <string name="icon_pick_apps_title">Uygulama simgesini seç</string>
+    <string name="icon_pick_choose_pack">Simge paketi seç</string>
+    <string name="icon_pick_search_hint">Ara</string>
+    <string name="icon_pick_empty">Simge bulunamadı</string>
     <string name="menu_close">Kapat</string>
     <string name="menu_app_info">Uygulama bilgisi</string>
     <string name="menu_uninstall">Kaldır</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Uygulama açılamadı</string>
     <string name="toast_no_launchable">Uygulamanın başlatılabilir ekranı yok</string>
     <string name="toast_no_store">Uygulama mağazası kullanılamıyor — uygulamayı manuel olarak yükleyin</string>
     <string name="toast_no_picker">Dosya seçici uygulaması yok</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Ayarlar</string>
     <string name="group_content">İçerik</string>
     <string name="group_appearance">Görünüm</string>
@@ -51,14 +58,6 @@
     <string name="item_app_sub">Herhangi bir uygulamayı başlat, bilgi sayfasını aç</string>
     <string name="item_launcher_settings">Başlatıcı Ayarları</string>
     <string name="item_launcher_settings_sub">Dil, yapılandırmayı kaydet ve geri yükle</string>
-    <string name="item_save_config">Yapılandırmayı kaydet</string>
-    <string name="item_save_config_sub">Ayarları, kategorileri ve düzeni dosyaya aktar</string>
-    <string name="item_load_config">Yapılandırmayı yükle</string>
-    <string name="item_load_config_sub">Kaydedilmiş ayarları geri yükle</string>
-    <string name="toast_config_saved">Yapılandırma kaydedildi</string>
-    <string name="toast_config_save_failed">Yapılandırma kaydedilemedi</string>
-    <string name="toast_config_loaded">Yapılandırma yüklendi — yeniden başlatma önerilir</string>
-    <string name="toast_config_bad">Geçersiz yedek dosyası</string>
     <string name="item_android_settings">Android ayarları</string>
     <string name="item_android_settings_sub">Bu cihazın sistem ayarlarını aç</string>
     <string name="item_sections">Bölümler</string>
@@ -72,8 +71,51 @@
     <string name="item_weather_sub">Open-Meteo tahmini, varsayılan olarak kapalı</string>
     <string name="item_icon_pack">Simge paketi</string>
     <string name="item_icon_pack_sub">Afişi olmayan uygulamalar için bir simge paketi kullanın</string>
+    <string name="item_language">Dil</string>
+    <string name="item_language_sub">Arayüz dili</string>
+    <string name="lang_system">Sistem varsayılanı</string>
+    <string name="item_save_config">Yapılandırmayı kaydet</string>
+    <string name="item_save_config_sub">Ayarları, kategorileri ve düzeni dosyaya aktar</string>
+    <string name="item_load_config">Yapılandırmayı yükle</string>
+    <string name="item_load_config_sub">Kaydedilmiş ayarları geri yükle</string>
+    <string name="item_save_local">Yerel olarak kaydet</string>
+    <string name="item_save_local_sub">CouchyBackup.json dosyasını İndirilenler’e kaydet</string>
+    <string name="item_save_cloud">Buluta kaydet</string>
+    <string name="item_save_cloud_sub">Telegram Kayıtlı Mesajlar’a yedek gönder</string>
+    <string name="item_load_local">Yerel dosyadan geri yükle</string>
+    <string name="item_load_local_sub">Cihazdan veya USB’den bir JSON yedeği seç</string>
+    <string name="item_load_cloud">Buluttan geri yükle</string>
+    <string name="item_load_cloud_sub">Son Couchy yedeğini Telegram Kayıtlı Mesajlar’dan yükle</string>
+    <string name="cloud_signed_in">%1$s olarak bağlandı</string>
+    <string name="cloud_sign_in_hint">QR kodunu telefonunuzdaki Telegram ile tarayın</string>
+    <string name="cloud_disconnect">Telegram bağlantısını kes</string>
+    <string name="cloud_disconnect_sub">Bu TV’de Telegram oturumunu kaldır</string>
+    <string name="cloud_auth_title">Telegram’ı bağla</string>
+    <string name="cloud_auth_body">Telefonunuzda Telegram → Ayarlar → Cihazlar → Masaüstü cihazı bağla’yı açın ve kodu tarayın.</string>
+    <string name="cloud_auth_qr_cd">Telegram giriş QR kodu</string>
+    <string name="cloud_auth_waiting">Telegram bekleniyor…</string>
+    <string name="cloud_auth_password_title">İki adımlı doğrulama</string>
+    <string name="cloud_auth_password_body">TV’yi bağlamak için bulut parolasını girin.</string>
+    <string name="cloud_auth_password_hint">İpucu: %1$s</string>
+    <string name="cloud_auth_password_submit">Devam et</string>
+    <string name="cloud_auth_2fa_wrong">Parola kabul edilmedi. Yeniden deneyin.</string>
+    <string name="cloud_auth_unsupported">Bu hesap ek doğrulama gerektiriyor. Telegram’ın açık olduğu bir telefon kullanın.</string>
+    <string name="cloud_auth_fail">Telegram oturumu başlatılamadı</string>
+    <string name="cloud_not_configured">Bulut yedeklemesi bu sürümde yapılandırılmamış</string>
+    <string name="toast_config_saved">Yapılandırma kaydedildi</string>
+    <string name="toast_config_saved_local">İndirilenler/CouchyBackup.json konumuna kaydedildi</string>
+    <string name="toast_config_saved_path">%1$s konumuna kaydedildi</string>
+    <string name="toast_config_missing">Yedek dosyası bulunamadı: %1$s</string>
+    <string name="toast_backup_need_action">save veya restore belirtin (README’ye bakın).</string>
+    <string name="toast_config_saved_cloud">Yapılandırma Telegram Kayıtlı Mesajlar’a kaydedildi</string>
+    <string name="toast_config_save_failed">Yapılandırma kaydedilemedi</string>
+    <string name="toast_config_loaded">Yapılandırma yüklendi — yeniden başlatma önerilir</string>
+    <string name="toast_config_bad">Geçersiz yedek dosyası</string>
+    <string name="toast_cloud_save_fail">Telegram’a kaydedilemedi</string>
+    <string name="toast_cloud_load_fail">Telegram’dan yüklenemedi</string>
+    <string name="toast_cloud_load_missing">Telegram Kayıtlı Mesajlar’da Couchy yedeği yok</string>
     <string name="item_about">Hakkında</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Düzen</string>
     <string name="accent_color">Vurgu rengi</string>
     <string name="accent_blue">Mavi</string>
@@ -111,6 +153,9 @@
     <string name="section_elements">Öğeler</string>
     <string name="section_names_label">Bölüm adları</string>
     <string name="section_size">Boyut — her satır, boyut + aralığın izin verdiği kadar simge sığdırır</string>
+    <string name="ui_scale">Arayüz ölçeği</string>
+    <string name="scale_auto">Otomatik</string>
+    <string name="ui_scale_auto_sub">Yüksek DPI\'li TV\'lerde arayüzü küçülterek her cihazda aynı görünmesini sağlar</string>
     <string name="roundness">Yuvarlaklık</string>
     <string name="icon_size">Simge boyutu</string>
     <string name="icon_size_extra_small">Çok küçük</string>
@@ -121,15 +166,15 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Büyük</string>
     <string name="size_xl">ÇB</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK başlatır · ⓘ bilgi · çöp kutusu kaldırır</string>
     <string name="no_section">bölüm yok</string>
     <string name="hidden_tag">gizli</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Bölüm ekle</string>
     <string name="new_section">Yeni bölüm</string>
     <string name="rename_section">Bölümü yeniden adlandır</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Karartma</string>
     <string name="dim_top_bottom">Üst &amp; alt</string>
     <string name="dim_top">Üst</string>
@@ -194,7 +239,7 @@
     <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Yüklü değil — Play Store\'dan edinin</string>
     <string name="aerial_open_sub">Videoları ve ayarları yönetmek için uygulamayı açın</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Durum çubuğunu göster</string>
     <string name="show_statusbar_sub">Gizliyken, göstermek için üst satırdan Yukarı basın (MENÜ de ayarları açar)</string>
     <string name="clock_24h">24 saat formatı</string>
@@ -205,8 +250,6 @@
     <string name="vpn_opens">VPN düğmesi açar</string>
     <string name="vpn_system">Sistem VPN ayarları</string>
     <string name="vpn_dialog_title">VPN düğmesi açar…</string>
-
-
     <string name="weather_hint">Varsayılan olarak kapalı. Etkinleştirildiğinde Open-Meteo\'dan veri alır (anahtar, hesap veya reklam yok).</string>
     <string name="weather_enable">Hava durumunu göster</string>
     <string name="weather_source">Konum kaynağı</string>
@@ -233,20 +276,29 @@
     <string name="weather_click_app">Hava durumu uygulamasını aç</string>
     <string name="weather_app_opens">Hava durumu uygulaması</string>
     <string name="weather_forecast_title">Hava tahmini</string>
+    <string name="weather_kind_clear">Açık</string>
+    <string name="weather_kind_partly_cloudy">Parçalı bulutlu</string>
+    <string name="weather_kind_cloudy">Bulutlu</string>
+    <string name="weather_kind_fog">Sis</string>
+    <string name="weather_kind_rain">Yağmur</string>
+    <string name="weather_kind_snow">Kar</string>
+    <string name="weather_kind_storm">Fırtına</string>
     <string name="icon_pack_available">İndirilebilir</string>
     <string name="icon_pack_hint">Diğer uygulamalar gibi kurulan simge paketleri (Nova/ADW uyumlu, örn. ProjectivyIconPack) otomatik olarak algılanır.</string>
     <string name="icon_pack_none">Yok (her uygulamanın kendi simgesi)</string>
     <string name="icon_pack_match_count">%2$d uygulamadan %1$d tanesiyle eşleşiyor</string>
     <string name="icon_pack_empty">Simge paketi bulunamadı. F-Droid\'den veya başka bir yerden birini kurun, sonra buraya geri dönün.</string>
+    <!-- Settings: about -->
     <string name="about_version">Sürüm 1.0</string>
     <string name="about_desc">Android TV ve Google TV için hafif, tek ekranlı bir başlatıcı.\n\nReklamsız · izlemesiz · arka plan hizmeti yok. Ağ yalnızca yerleşik hava duvar kağıtlarını yayınlamak için kullanılır. Tüm ayarlarınız bu cihazdaki tek bir yerel dosyada saklanır.</string>
     <string name="about_foss">Özgür &amp; açık kaynak</string>
     <string name="about_license">GNU General Public License v3.0 (GPLv3) altında lisanslanmıştır. Couchy Launcher\'ı kullanmakta, incelemekte, paylaşmakta ve değiştirmekte özgürsünüz.</string>
+    <string name="about_source">Kaynak kodu</string>
     <string name="about_thirdparty">Hava videoları: Apple, Amazon ve topluluk koleksiyonları, sahiplerinden yayınlanır.</string>
     <string name="rerun_wizard">Kurulum sihirbazını tekrar çalıştır</string>
     <string name="rerun_wizard_confirm">Kurulum sihirbazı yeniden çalıştırılsın mı?</string>
     <string name="rerun_wizard_sub">Varsayılan başlatıcı kurulumu ve ilk çalıştırma ipuçları</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher\'a hoş geldiniz</string>
     <string name="wizard_welcome_body">Hafif, tek ekranlı bir başlatıcı: uygulamalarınız bölümlere göre gruplanmış, kendi duvar kağıdınız ve saat, ağ ve VPN içeren temiz bir durum çubuğu.</string>
     <string name="wizard_privacy_body">Gizlilik — Couchy konum veya mikrofon izni istemez. Çevrimiçi özellikler isteğe bağlıdır. Gelişmiş ana ekran değiştirme, TV hata ayıklamasını onaylamanızı gerektirir.</string>
@@ -259,18 +311,62 @@
     <string name="wizard_tips">İpuçları:\n• Seçenekler için herhangi bir uygulamada OK\'ye basılı tutun — taşı, gizle, uygulama bilgisi, zorla durdur, kaldır\n• VPN, ağ, saat ve ayarlara ulaşmak için üst satırdan Yukarı basın\n• Dişli çark, başlatıcı ayarlarını açar: duvar kağıdı, bölümler, ekran ve daha fazlası</string>
     <string name="wizard_rerun_note">Bu sihirbazı istediğiniz zaman Ayarlar &gt; Hakkında\'dan tekrar çalıştırabilirsiniz.</string>
     <string name="wizard_start">Couchy\'yi kullanmaya başla</string>
-    <string name="ui_scale">Arayüz ölçeği</string>
-    <string name="scale_auto">Otomatik</string>
-    <string name="ui_scale_auto_sub">Yüksek DPI\'li TV\'lerde arayüzü küçülterek her cihazda aynı görünmesini sağlar</string>
-    <string name="item_language">Dil</string>
-    <string name="item_language_sub">Arayüz dili</string>
-    <string name="lang_system">Sistem varsayılanı</string>
     <string name="cat_all_apps">Tüm uygulamalar</string>
     <string name="all_apps_sub">Yüklü her uygulama, otomatik doldurulur</string>
     <string name="cd_move_up">Yukarı taşı</string>
     <string name="cd_move_down">Aşağı taşı</string>
     <string name="cd_delete_section">Bölümü sil</string>
-    <string name="about_source">Kaynak kodu</string>
+    <string name="weather_invalid_input">Geçerli koordinatlar, posta kodu veya iki harfli ülke kodu girin.</string>
+    <string name="icon_save_failed">Seçilen görsel kaydedilemedi</string>
+    <string name="home_launcher_title">Ana ekran</string>
+    <string name="home_current">Geçerli ana ekran: %1$s</string>
+    <string name="home_not_selected">Seçilmedi</string>
+    <string name="home_open_debugging">Hata ayıklama ayarlarını aç</string>
+    <string name="home_use_couchy">Couchy’yi ana ekran olarak kullan</string>
+    <string name="home_restore_stock">Durdurulan sistem başlatıcılarını geri yükle</string>
+    <string name="home_restore_stock_sub">Couchy’nin kaydettiği bileşenleri geri yükleyin. Ardından başka bir başlatıcı seçebilirsiniz.</string>
+    <string name="home_confirm_title">%1$s ana ekran olarak kullanılsın mı?</string>
+    <string name="home_confirm_switch">Değişiklik TV hata ayıklamasını kullanır. Couchy, durdurduğu sistem başlatıcılarını önce geri yükler.</string>
+    <string name="home_confirm_pause">Couchy ana ekran olacak. Kurtarma bilgileri kaydedildikten sonra bilinen bileşenler durdurulacak.</string>
+    <string name="home_confirm_action">Değişikliği uygula</string>
+    <string name="home_connecting">TV hata ayıklamasına bağlanılıyor… İstem çıkarsa onaylayın. Bu işlem 45 saniye sürebilir.</string>
+    <string name="home_change_done">Ana ekran güncellendi ve doğrulandı.</string>
+    <string name="home_change_failed">Ana ekran değiştirilemedi. Ağ ADB’yi kontrol edip yeniden deneyin. Gerekirse durdurulan başlatıcıları geri yükleyin.</string>
+    <string name="home_error_removed">Seçilen başlatıcı artık yüklü değil.</string>
+    <string name="home_error_user">TV’nin etkin kullanıcısı belirlenemedi.</string>
+    <string name="home_error_rejected">TV değişikliği reddetti. Android seçicisini deneyin veya yazılımı kontrol edin.</string>
+    <string name="home_error_not_saved">Kurtarma bilgileri kaydedilemedi. Sistem başlatıcısı durdurulmayacak.</string>
+    <string name="home_connection_timeout">TV hata ayıklama bağlantısı zaman aşımına uğradı. Ağ üzerinden ADB hata ayıklamasını açın, Couchy’ye izin verin ve yeniden deneyin.</string>
+    <string name="home_keep_current">Geçerli başlatıcıyı koru</string>
+    <string name="home_stock_still_active">Varsayılan başlatıcı hâlâ etkin.</string>
+    <string name="home_wizard_debug_needed">Ağ ADB’yi açın ve Couchy’yi ana ekran olarak kullan seçeneğini tekrar seçin. Mevcut başlatıcıyı koruyup daha sonra değiştirebilirsiniz.</string>
+    <string name="home_press_home_title">Kumandada Ana ekran’a basın</string>
+    <string name="home_press_home_body">Ana ekran düğmesinin Couchy’yi açtığını kontrol edin.</string>
+    <string name="home_debug_export">Hata ayıklama günlüğünü dışa aktar</string>
+    <string name="home_debug_export_sub">Sorun giderme için başlatıcı değişikliği ayrıntılarını kaydedin.</string>
+    <string name="home_debug_downloads">Günlük İndirilenler’e kaydedildi: %1$s</string>
+    <string name="home_debug_exported">Günlük kaydedildi</string>
+    <string name="home_debug_export_failed">Günlük kaydedilemedi</string>
+    <string name="weather_loading_short">Hava durumu…</string>
+    <string name="weather_unavailable_short">Hava durumu kullanılamıyor</string>
+    <string name="weather_loading">Tahmin yükleniyor…</string>
+    <string name="weather_location_missing">Hava durumunu yüklemek için geçerli bir konum belirleyin.</string>
+    <string name="weather_ip_rate_limited">IP konumu sorgu sınırına ulaşıldı. Couchy bir sonraki açılışta yeniden deneyecek. Şimdi konum seçmek için şehre göre arayın.</string>
+    <string name="weather_location_failed">Konum bulunamadı. Ayarları kontrol edin veya koordinatları elle girin.</string>
+    <string name="weather_forecast_failed">Tahmin yüklenemedi. TV’nin internet bağlantısını kontrol edip yeniden deneyin.</string>
+    <string name="weather_retry">Hava durumunu yeniden yükle</string>
+    <string name="weather_find_city">Şehre göre bul</string>
+    <string name="weather_find_city_sub">Open-Meteo’da arayın ve tahmin konumunu kaydedin.</string>
+    <string name="weather_city_search">Ara</string>
+    <string name="weather_city_invalid">2–80 karakterlik bir şehir adı girin.</string>
+    <string name="weather_city_searching">Şehirler aranıyor…</string>
+    <string name="weather_city_no_matches">Sonuç bulunamadı. Şehri ve ülkeyi virgülle ayırarak deneyin.</string>
+    <string name="weather_city_failed">Şehir araması başarısız oldu. Bağlantıyı kontrol edip yeniden deneyin.</string>
+    <string name="weather_city_choose">Şehrinizi seçin</string>
+    <string name="weather_city_search_again">Yeniden ara</string>
+    <string name="weather_using_saved_ip_city">Son kaydedilen IP konumu kullanılıyor. Bu oturumda tekrar IP araması yapılmayacak.</string>
+    <string name="weather_ip_city">Tahmin konumu: %1$s</string>
+    <string name="weather_ip_enable">Konum için IP adresinizi kullanın</string>
     <string name="weather_forecast_hourly">Önümüzdeki 6 saat</string>
     <string name="weather_forecast_daily">Önümüzdeki 7 gün</string>
     <string name="weather_forecast_no_data">Tahmin kullanılamıyor</string>
@@ -323,103 +419,6 @@
     <string name="parental_pin_wait">Çok fazla deneme. 30 saniye bekleyin.</string>
     <string name="parental_pin_unavailable">PIN doğrulanamıyor.</string>
     <string name="parental_pin_erase">Sil</string>
-    <string name="home_open_debugging">Hata ayıklama ayarlarını aç</string>
-    <string name="home_connection_timeout">TV hata ayıklama bağlantısı zaman aşımına uğradı. Ağ üzerinden ADB hata ayıklamasını açın, Couchy’ye izin verin ve yeniden deneyin.</string>
-    <string name="weather_kind_clear">Açık</string>
-    <string name="weather_kind_partly_cloudy">Parçalı bulutlu</string>
-    <string name="weather_kind_cloudy">Bulutlu</string>
-    <string name="weather_kind_fog">Sis</string>
-    <string name="weather_kind_rain">Yağmur</string>
-    <string name="weather_kind_snow">Kar</string>
-    <string name="weather_kind_storm">Fırtına</string>
-    <string name="weather_find_city">Şehre göre bul</string>
-    <string name="weather_find_city_sub">Open-Meteo’da arayın ve tahmin konumunu kaydedin.</string>
-    <string name="weather_city_searching">Şehirler aranıyor…</string>
-    <string name="weather_city_invalid">2–80 karakterlik bir şehir adı girin.</string>
-    <string name="weather_city_no_matches">Sonuç bulunamadı. Şehri ve ülkeyi virgülle ayırarak deneyin.</string>
-    <string name="weather_city_failed">Şehir araması başarısız oldu. Bağlantıyı kontrol edip yeniden deneyin.</string>
-    <string name="weather_city_choose">Şehrinizi seçin</string>
-    <string name="weather_city_search">Ara</string>
-    <string name="weather_city_search_again">Yeniden ara</string>
-    <string name="weather_loading">Tahmin yükleniyor…</string>
-    <string name="weather_loading_short">Hava durumu…</string>
-    <string name="weather_unavailable_short">Hava durumu kullanılamıyor</string>
-    <string name="weather_retry">Hava durumunu yeniden yükle</string>
-    <string name="weather_location_missing">Hava durumunu yüklemek için geçerli bir konum belirleyin.</string>
-    <string name="weather_invalid_input">Geçerli koordinatlar, posta kodu veya iki harfli ülke kodu girin.</string>
-    <string name="weather_location_failed">Konum bulunamadı. Ayarları kontrol edin veya koordinatları elle girin.</string>
-    <string name="weather_forecast_failed">Tahmin yüklenemedi. TV’nin internet bağlantısını kontrol edip yeniden deneyin.</string>
-    <string name="weather_ip_enable">Konum için IP adresinizi kullanın</string>
-    <string name="weather_ip_rate_limited">IP konumu sorgu sınırına ulaşıldı. Couchy bir sonraki açılışta yeniden deneyecek. Şimdi konum seçmek için şehre göre arayın.</string>
-    <string name="weather_ip_city">Tahmin konumu: %1$s</string>
-    <string name="weather_using_saved_ip_city">Son kaydedilen IP konumu kullanılıyor. Bu oturumda tekrar IP araması yapılmayacak.</string>
-    <string name="home_launcher_title">Ana ekran</string>
-    <string name="home_current">Geçerli ana ekran: %1$s</string>
-    <string name="home_not_selected">Seçilmedi</string>
-    <string name="home_use_couchy">Couchy’yi ana ekran olarak kullan</string>
-    <string name="home_restore_stock">Durdurulan sistem başlatıcılarını geri yükle</string>
-    <string name="home_restore_stock_sub">Couchy’nin kaydettiği bileşenleri geri yükleyin. Ardından başka bir başlatıcı seçebilirsiniz.</string>
-    <string name="home_confirm_title">%1$s ana ekran olarak kullanılsın mı?</string>
-    <string name="home_confirm_switch">Değişiklik TV hata ayıklamasını kullanır. Couchy, durdurduğu sistem başlatıcılarını önce geri yükler.</string>
-    <string name="home_confirm_pause">Couchy ana ekran olacak. Kurtarma bilgileri kaydedildikten sonra bilinen bileşenler durdurulacak.</string>
-    <string name="home_confirm_action">Değişikliği uygula</string>
-    <string name="home_connecting">TV hata ayıklamasına bağlanılıyor… İstem çıkarsa onaylayın. Bu işlem 45 saniye sürebilir.</string>
-    <string name="home_change_done">Ana ekran güncellendi ve doğrulandı.</string>
-    <string name="home_change_failed">Ana ekran değiştirilemedi. Ağ ADB’yi kontrol edip yeniden deneyin. Gerekirse durdurulan başlatıcıları geri yükleyin.</string>
-    <string name="home_error_removed">Seçilen başlatıcı artık yüklü değil.</string>
-    <string name="home_error_user">TV’nin etkin kullanıcısı belirlenemedi.</string>
-    <string name="home_error_rejected">TV değişikliği reddetti. Android seçicisini deneyin veya yazılımı kontrol edin.</string>
-    <string name="home_error_not_saved">Kurtarma bilgileri kaydedilemedi. Sistem başlatıcısı durdurulmayacak.</string>
-    <string name="home_keep_current">Geçerli başlatıcıyı koru</string>
-    <string name="home_stock_still_active">Varsayılan başlatıcı hâlâ etkin.</string>
-    <string name="home_wizard_debug_needed">Ağ ADB’yi açın ve Couchy’yi ana ekran olarak kullan seçeneğini tekrar seçin. Mevcut başlatıcıyı koruyup daha sonra değiştirebilirsiniz.</string>
-    <string name="home_press_home_title">Kumandada Ana ekran’a basın</string>
-    <string name="home_press_home_body">Ana ekran düğmesinin Couchy’yi açtığını kontrol edin.</string>
-    <string name="home_debug_export">Hata ayıklama günlüğünü dışa aktar</string>
-    <string name="home_debug_export_sub">Sorun giderme için başlatıcı değişikliği ayrıntılarını kaydedin.</string>
-    <string name="home_debug_downloads">Günlük İndirilenler’e kaydedildi: %1$s</string>
-    <string name="home_debug_exported">Günlük kaydedildi</string>
-    <string name="home_debug_export_failed">Günlük kaydedilemedi</string>
-    <string name="cloud_auth_2fa_wrong">Parola kabul edilmedi. Yeniden deneyin.</string>
-    <string name="cloud_auth_body">Telefonunuzda Telegram → Ayarlar → Cihazlar → Masaüstü cihazı bağla’yı açın ve kodu tarayın.</string>
-    <string name="cloud_auth_fail">Telegram oturumu başlatılamadı</string>
-    <string name="cloud_auth_password_body">TV’yi bağlamak için bulut parolasını girin.</string>
-    <string name="cloud_auth_password_hint">İpucu: %1$s</string>
-    <string name="cloud_auth_password_submit">Devam et</string>
-    <string name="cloud_auth_password_title">İki adımlı doğrulama</string>
-    <string name="cloud_auth_qr_cd">Telegram giriş QR kodu</string>
-    <string name="cloud_auth_title">Telegram’ı bağla</string>
-    <string name="cloud_auth_unsupported">Bu hesap ek doğrulama gerektiriyor. Telegram’ın açık olduğu bir telefon kullanın.</string>
-    <string name="cloud_auth_waiting">Telegram bekleniyor…</string>
-    <string name="cloud_disconnect">Telegram bağlantısını kes</string>
-    <string name="cloud_disconnect_sub">Bu TV’de Telegram oturumunu kaldır</string>
-    <string name="cloud_not_configured">Bulut yedeklemesi bu sürümde yapılandırılmamış</string>
-    <string name="cloud_sign_in_hint">QR kodunu telefonunuzdaki Telegram ile tarayın</string>
-    <string name="cloud_signed_in">%1$s olarak bağlandı</string>
-    <string name="icon_pick_apps_title">Uygulama simgesini seç</string>
-    <string name="icon_pick_choose_pack">Simge paketi seç</string>
-    <string name="icon_pick_empty">Simge bulunamadı</string>
-    <string name="icon_pick_search_hint">Ara</string>
-    <string name="icon_save_failed">Seçilen görsel kaydedilemedi</string>
-    <string name="icon_source_app">Başka bir uygulamanın simgesi…</string>
-    <string name="icon_source_pack">Simge paketi…</string>
-    <string name="icon_source_photo">Fotoğraf…</string>
-    <string name="item_load_cloud">Buluttan geri yükle</string>
-    <string name="item_load_cloud_sub">Son Couchy yedeğini Telegram Kayıtlı Mesajlar’dan yükle</string>
-    <string name="item_load_local">Yerel dosyadan geri yükle</string>
-    <string name="item_load_local_sub">Cihazdan veya USB’den bir JSON yedeği seç</string>
-    <string name="item_save_cloud">Buluta kaydet</string>
-    <string name="item_save_cloud_sub">Telegram Kayıtlı Mesajlar’a yedek gönder</string>
-    <string name="item_save_local">Yerel olarak kaydet</string>
-    <string name="item_save_local_sub">CouchyBackup.json dosyasını İndirilenler’e kaydet</string>
-    <string name="toast_backup_need_action">save veya restore belirtin (README’ye bakın).</string>
-    <string name="toast_cloud_load_fail">Telegram’dan yüklenemedi</string>
-    <string name="toast_cloud_load_missing">Telegram Kayıtlı Mesajlar’da Couchy yedeği yok</string>
-    <string name="toast_cloud_save_fail">Telegram’a kaydedilemedi</string>
-    <string name="toast_config_missing">Yedek dosyası bulunamadı: %1$s</string>
-    <string name="toast_config_saved_cloud">Yapılandırma Telegram Kayıtlı Mesajlar’a kaydedildi</string>
-    <string name="toast_config_saved_local">İndirilenler/CouchyBackup.json konumuna kaydedildi</string>
-    <string name="toast_config_saved_path">%1$s konumuna kaydedildi</string>
     <string name="icon_source_library">Kitaplıktan seç</string>
     <string name="icon_library_search_hint">Simge adlarını İngilizce ara</string>
     <string name="icon_library_loading">Simge kitaplığı yükleniyor…</string>
