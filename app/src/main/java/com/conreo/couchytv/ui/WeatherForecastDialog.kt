@@ -51,6 +51,7 @@ internal fun WeatherForecastDialog(
     view: Int,
     iconStyle: Int,
     h24: Boolean,
+    stale: Boolean,
     onDismiss: () -> Unit,
 ) {
     val locale = LocalConfiguration.current.locales[0]
@@ -98,13 +99,19 @@ internal fun WeatherForecastDialog(
                                 "${weather.temp.roundToInt()}° · ${labelFor(weather.kind)}",
                                 style = MaterialTheme.typography.bodyMedium,
                             )
-                            weather.observedAt?.let { observed ->
-                                Text(
-                                    "${dayFormat.format(observed)} · ${timeFormat.format(observed)}",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                )
+                            val observed = weather.observedAt?.let {
+                                "${dayFormat.format(it)} · ${timeFormat.format(it)}"
                             }
+                            val cachedAge = if (stale) {
+                                val minutes = ((System.currentTimeMillis() - weather.fetchedAt) / 60_000L)
+                                    .coerceIn(0, 360).toInt()
+                                stringResource(R.string.minutes_short, minutes)
+                            } else null
+                            Text(
+                                listOfNotNull(weather.provider.credit, observed, cachedAge).joinToString(" · "),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
                         }
                     }
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(14.dp)) {

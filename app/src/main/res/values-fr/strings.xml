@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Noms des catégories par défaut (première installation) -->
     <string name="cat_streaming">Streaming</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Barre d'état -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Réseau</string>
     <string name="cd_settings">Paramètres</string>
 
@@ -192,11 +190,10 @@
     <string name="aerial_src_label">Collection</string>
     <string name="aerial_restart_playback">Relancer les vidéos aériennes</string>
     <string name="speed_label">Vitesse de lecture</string>
-    <string name="aerial_src_all">Toutes (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Communauté 1 (20)</string>
-    <string name="aerial_src_comm2">Communauté 2 (18)</string>
+    <string name="aerial_src_all">Toutes</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Communauté %1$d</string>
     <string name="color_gradient">Dégradé de couleur</string>
     <string name="preset_label">Préréglage de couleur</string>
     <string name="pick_video">Choisir une vidéo…</string>
@@ -240,7 +237,6 @@
     <string name="pick_photo_sub">Choisissez une ou plusieurs photos pour un affichage aléatoire.</string>
     <string name="pick_photo_folder_sub">Affiche les photos de ce dossier dans un ordre aléatoire.</string>
     <string name="screensaver_section">Écran de veille</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Non installé — obtenez-le sur le Play Store</string>
     <string name="aerial_open_sub">Ouvrir l\'appli pour gérer ses vidéos et réglages</string>
 
@@ -323,7 +319,7 @@
     <string name="weather_forecast_daily">7 prochains jours</string>
     <string name="weather_forecast_no_data">Prévisions indisponibles</string>
     <string name="weather_forecast_view">Affichage des prévisions</string>
-    <string name="weather_forecast_both">Les deux</string>
+    <string name="weather_forecast_both">Par heure et par jour</string>
     <string name="weather_forecast_hours_only">Par heure uniquement</string>
     <string name="weather_forecast_days_only">Par jour uniquement</string>
     <string name="weather_forecast_icons">Icônes des prévisions</string>
@@ -582,4 +578,46 @@
     <string name="widget_no_scenes">Aucune scène disponible.</string>
     <string name="widget_scene_connect">Connectez Home Assistant pour choisir une scène.</string>
     <string name="widget_scene_activated">Scène activée.</string>
+    <string name="fire_tv_shortcuts">Raccourcis Fire TV</string>
+    <string name="fire_tv_calibrate_display">Calibrer l\'affichage</string>
+    <string name="fire_tv_calibrate_path">Dans les paramètres Fire TV, choisissez Affichage et sons → Affichage → Calibrer l\'affichage.</string>
+    <string name="fire_tv_keyboard_unavailable">Les paramètres de langue distincts pour le clavier intégré ne sont pas disponibles sur ce Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Dans les paramètres Fire TV, choisissez Affichage et sons pour les options d\'économiseur d\'écran.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Délai d\'inactivité de l\'expérience ambiante</string>
+    <string name="fire_tv_ambient_timeout_path">Choisissez Paramètres avancés → Délai d\'expiration de l\'expérience ambiante pour définir le moment où Fire TV entre en mode faible consommation.</string>
+    <string name="fire_tv_timeout_unavailable">Ce Fire TV n\'expose pas de page de paramètres de délai d\'alimentation.</string>
+    <string name="fire_tv_restart_path">Dans Mon Fire TV, choisissez Redémarrer.</string>
+    <string name="item_fire_tv_settings">Paramètres Fire TV</string>
+    <string name="fire_home_developer_steps">Si les options de développement sont masquées, ouvrez Mon Fire TV → À propos, sélectionnez le nom de l\'appareil et appuyez sept fois sur OK.</string>
+    <string name="fire_home_enable_adb">Activer le débogage ADB</string>
+    <string name="fire_home_adb_steps">Dans Mon Fire TV → Options de développement, activez le débogage ADB, puis appuyez sur Retour.</string>
+    <string name="fire_home_install">Téléchargez et installez Home on Fire</string>
+    <string name="fire_home_download">Télécharger Home on Fire</string>
+    <string name="fire_home_allow_install">Dans les paramètres Fire TV, autorisez Couchy à installer des applications inconnues, puis revenez ici.</string>
+    <string name="fire_home_downloading">Téléchargement de Home on Fire…</string>
+    <string name="fire_home_handoff">Activez le service d\'accessibilité, choisissez Couchy Launcher comme application cible et activez Remplacer l\'accueil.</string>
+    <string name="fire_home_unverified">Couchy n\'a pas pu vérifier cette copie de Home on Fire. Installez la version officielle pour continuer.</string>
+    <string name="fire_home_grant_failed">Fire TV n\'a pas accordé l\'autorisation dont Home on Fire a besoin.</string>
+    <string name="fire_home_adb_external">Ce Fire TV n\'a pas accepté la connexion locale ADB. Utilisez le guide téléphonique ou exécutez la commande à partir d\'un ordinateur connecté via ADB.</string>
+    <string name="fire_home_installer_done">Après l\'installation, sélectionnez Terminé dans le programme d\'installation pour revenir à l\'assistant.</string>
+    <string name="fire_home_phone_title">Accordez l\'autorisation avec votre téléphone</string>
+    <string name="fire_home_phone_instructions">Scannez le code avec un téléphone sur le même réseau. Suivez le guide pour exécuter la commande, puis sélectionnez Terminé ici.</string>
+    <string name="fire_home_phone_unavailable">Le guide téléphonique nécessite une connexion locale Wi-Fi ou Ethernet. Vous pouvez exécuter cette commande à partir d\'un ordinateur connecté via ADB, puis sélectionner Terminé.</string>
+    <string name="fire_home_phone_qr">Code QR pour le guide téléphonique Home on Fire</string>
+    <string name="fire_home_grant_pending">L\'autorisation est toujours manquante. Exécutez la commande sur ce Fire TV, puis sélectionnez à nouveau Terminé.</string>
+    <string name="fire_home_try_on_tv">Essayez sur ce téléviseur</string>
+    <string name="fire_home_open">Ouvrir Home on Fire</string>
+    <string name="fire_home_guide_title">Configurer Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Configurer Home on Fire</string>
+    <string name="fire_home_guide_intro">Gardez votre téléphone et Fire TV sur le même réseau. Laissez l\'assistant Couchy ouvert et assurez-vous que Home on Fire est installé et que le débogage ADB est activé.</string>
+    <string name="fire_home_guide_install">Installez atvTools sur votre téléphone.</string>
+    <string name="fire_home_guide_connect">Ouvrez atvTools et sélectionnez votre Fire TV. S\'il n\'apparaît pas, ajoutez-le en utilisant cette adresse :</string>
+    <string name="fire_home_guide_address">Utilisez l\'adresse IP indiquée dans les paramètres Fire TV et le port 5555.</string>
+    <string name="fire_home_guide_authorize">Sur le téléviseur, choisissez Autoriser si Fire TV demande d\'autoriser le débogage. Sur iPhone, autorisez atvTools à accéder au réseau local si vous y êtes invité.</string>
+    <string name="fire_home_guide_run">Dans atvTools, ouvrez Shell, collez cette commande et exécutez-la.</string>
+    <string name="fire_home_guide_copy">Copier la commande</string>
+    <string name="fire_home_guide_copied">Copié.</string>
+    <string name="fire_home_guide_manual_copy">Touchez et maintenez la commande sélectionnée, puis appuyez sur Copier.</string>
+    <string name="fire_home_guide_finish">Sur le téléviseur, sélectionnez Terminé. Lorsque Couchy vérifie l\'autorisation, choisissez Ouvrir Home on Fire, activez son service d\'accessibilité et sélectionnez Couchy Launcher comme application cible.</string>
 </resources>

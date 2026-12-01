@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+  :root { color-scheme: dark; font: 100%/1.55 system-ui, sans-serif; background: #10151d; color: #f2f5fa; }
+  body { max-width: 34rem; margin: auto; padding: 1.5rem 1rem; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin-top: 0; }
+  ol { padding-inline-start: 1.5rem; }
+  li { margin: .85rem 0; }
+  .stores { display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0; }
+  a { color: #b7d6ff; }
+  .action { display: inline-block; border: 0; border-radius: .65rem; padding: .65rem .9rem; font: inherit;
+    font-weight: 600; color: #102844; background: #badbff; text-decoration: none; }
+  .stores .action + .action { color: #e7effa; background: #2a3647; }
+  textarea { box-sizing: border-box; width: 100%; margin: .4rem 0; padding: .65rem; border: 1px solid #7091b4;
+    border-radius: .6rem; font: 1rem/1.45 ui-monospace, monospace; background: #192333; color: #f2f5fa; }
+  #copy-status { margin-inline-start: .5rem; }
+</style>
+<main>
+  <h1>{{HEADING}}</h1>
+  <p>{{INTRO}}</p>
+  <ol>
+    <li>{{INSTALL}}
+      <div class="stores" id="stores">
+        <a class="action" id="android" href="https://play.google.com/store/apps/details?id=dev.vodik7.atvtools">Google Play</a>
+        <a class="action" id="ios" href="https://apps.apple.com/app/id1661419573">App Store</a>
+      </div>
+    </li>
+    <li>{{CONNECT}} <strong id="tv-address">{{ADDRESS}}</strong></li>
+    <li>{{AUTHORIZE}}</li>
+    <li><label for="command">{{RUN}}</label>
+      <textarea id="command" dir="ltr" rows="3" readonly>{{GRANT_COMMAND}}</textarea>
+      <button class="action" id="copy" type="button">{{COPY}}</button>
+      <span id="copy-status" role="status" data-copied="{{COPIED}}" data-manual-copy="{{MANUAL_COPY}}"></span>
+    </li>
+    <li>{{FINISH}}</li>
+  </ol>
+</main>
+<script>
+  const platform = navigator.userAgentData?.platform || navigator.userAgent;
+  const ipad = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+  const preferred = /Android/i.test(platform) ? 'android' : /iPhone|iPad|iPod|iOS/i.test(platform) || ipad ? 'ios' : null;
+  if (preferred) document.getElementById('stores').prepend(document.getElementById(preferred));
+  const address = document.getElementById('tv-address');
+  if (location.hostname) {
+    address.dir = 'ltr';
+    address.textContent = location.hostname + ':5555';
+  }
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    const command = document.getElementById('command');
+    const status = document.getElementById('copy-status');
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(command.value);
+        status.textContent = status.dataset.copied;
+        return;
+      } catch { /* Local HTTP can use the text selection below. */ }
+    }
+    command.focus();
+    command.select();
+    command.setSelectionRange(0, command.value.length);
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch { /* Use the selection menu. */ }
+    status.textContent = copied ? status.dataset.copied : status.dataset.manualCopy;
+  });
+</script>
+</html>

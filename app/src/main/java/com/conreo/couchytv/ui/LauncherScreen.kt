@@ -105,6 +105,7 @@ import com.conreo.couchytv.data.AppRepository
 import com.conreo.couchytv.data.AerialVideoCache
 import com.conreo.couchytv.data.AerialLoadErrorPolicy
 import com.conreo.couchytv.data.BetaDiagnostics
+import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.hasLocalVideoWallpaper
 import com.conreo.couchytv.data.hasWallpaperVideoAccess
 import com.conreo.couchytv.data.hasWallpaperMediaAccess
@@ -383,7 +384,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     useInitialIpLocation = useInitialIpLocation,
                     onChooseLanguage = { language -> store.update { it.copy(language = language) } },
                     onConfigureWeather = store::saveSetupWeather,
-                    onDone = { pressHome, vpnPackage ->
+                    onDone = { pressHome, vpnPackage, openHomeOnFire ->
                         if (!savingSetup) {
                             savingSetup = true
                             scope.launch {
@@ -399,6 +400,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                     // Commit setup before asking the user to press that button.
                                     BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome vpnConfigured=${vpnPackage != null}")
                                     if (pressHome) pressHomeAtTick = homeIntentTick
+                                    if (openHomeOnFire) {
+                                        BetaDiagnostics.event("Setup handed off Fire TV Home configuration")
+                                        Actions.launchApp(context, FireHome.PACKAGE)
+                                    }
                                 } catch (_: IOException) {
                                     Actions.toast(context, context.getString(R.string.toast_config_save_failed))
                                 } finally {
@@ -1693,6 +1698,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         view = config.weatherForecastView,
                         iconStyle = config.weatherForecastIconStyle,
                         h24 = config.h24,
+                        stale = weatherResult?.failure == WeatherFailure.ForecastUnavailable,
                         onDismiss = { showForecast = false },
                     )
                 }

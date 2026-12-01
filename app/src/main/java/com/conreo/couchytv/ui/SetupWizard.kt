@@ -2,7 +2,6 @@ package com.conreo.couchytv.ui
 
 import android.content.Context
 import android.content.Intent
-import android.provider.Settings
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -68,7 +67,7 @@ internal fun SetupWizard(
     useInitialIpLocation: Boolean,
     onChooseLanguage: suspend (String) -> Unit,
     onConfigureWeather: suspend (WeatherLocation?) -> Unit,
-    onDone: (pressHome: Boolean, vpnPackage: String?) -> Unit,
+    onDone: (pressHome: Boolean, vpnPackage: String?, openHomeOnFire: Boolean) -> Unit,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -153,7 +152,8 @@ internal fun SetupWizard(
                 onBack = { step = 2 },
                 saving = saving,
                 openSettings = openWizardSettings,
-                onDone = { pressHome -> onDone(pressHome, vpnPackage) },
+                onDone = { pressHome -> onDone(pressHome, vpnPackage, false) },
+                onFireDone = { onDone(false, vpnPackage, true) },
             )
         }
     }
@@ -161,9 +161,9 @@ internal fun SetupWizard(
 }
 
 @Composable
-internal fun HomeSetupStep(onBack: () -> Unit, onDone: (Boolean) -> Unit) {
+internal fun HomeSetupStep(onBack: () -> Unit, onFireDone: () -> Unit, onDone: (Boolean) -> Unit) {
     WizardPage(step = 3) { openSettings ->
-        HomeSetupContent(onBack, saving = false, openSettings = openSettings, onDone = onDone)
+        HomeSetupContent(onBack, saving = false, openSettings = openSettings, onDone = onDone, onFireDone = onFireDone)
     }
 }
 
@@ -173,8 +173,13 @@ private fun HomeSetupContent(
     saving: Boolean,
     openSettings: (String) -> Unit,
     onDone: (Boolean) -> Unit,
+    onFireDone: () -> Unit,
 ) {
     Title(stringResource(R.string.wizard_home_title))
+    if (Actions.isFireTv(LocalContext.current)) {
+        FireHomeSetup(onBack, saving, openSettings, onFireDone, onSkip = { onDone(false) })
+        return
+    }
     HomeLauncherControls(
         wizardBack = onBack,
         wizardSaving = saving,
@@ -201,9 +206,13 @@ private fun WizardPage(
             // Let Compose fit the wizard beside the native panel before it opens.
             withFrameNanos {}
             withFrameNanos {}
-            if (runCatching { settingsLauncher.launch(Intent(action)) }.isFailure &&
-                runCatching { settingsLauncher.launch(Intent(Settings.ACTION_SETTINGS)) }.isFailure
-            ) showingAndroidSettings = false
+            val opened = Actions.settingsIntents(context, action).any { intent ->
+                runCatching { settingsLauncher.launch(intent) }.isSuccess
+            }
+            if (!opened) {
+                showingAndroidSettings = false
+                Actions.toast(context, context.getString(R.string.toast_cannot_open))
+            }
         }
     }
     val scroll = key(step) { rememberScrollState() }

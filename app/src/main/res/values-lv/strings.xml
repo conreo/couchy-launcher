@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Video straumēšana</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tīkls</string>
     <string name="cd_settings">Iestatījumi</string>
     <string name="cd_weather">Laikapstākļi</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Kolekcija</string>
     <string name="aerial_restart_playback">Atsākt atskaņošanu no gaisa</string>
     <string name="speed_label">Atskaņošanas ātrums</string>
-    <string name="aerial_src_all">Visi (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">1. kopiena (20)</string>
-    <string name="aerial_src_comm2">2. kopiena (18)</string>
+    <string name="aerial_src_all">Visi</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">%1$d. kopiena</string>
     <string name="color_gradient">Krāsu gradients</string>
     <string name="preset_label">Krāsu iepriekš iestatīts</string>
     <string name="pick_video">Izvēlieties videoklipu…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Izvēlieties vienu vai vairākus fotoattēlus jauktai atskaņošanai.</string>
     <string name="pick_photo_folder_sub">Rādīt fotoattēlus no šīs mapes jauktā secībā.</string>
     <string name="screensaver_section">Ekrānsaudzētājs</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nav instalēts — iegūstiet to no Play veikala</string>
     <string name="aerial_open_sub">Atveriet lietotni, lai pārvaldītu tās videoklipus un iestatījumus</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Nākamās 7 dienas</string>
     <string name="weather_forecast_no_data">Prognoze nav pieejama</string>
     <string name="weather_forecast_view">Prognozes skats</string>
-    <string name="weather_forecast_both">Abi</string>
+    <string name="weather_forecast_both">Pa stundām un dienām</string>
     <string name="weather_forecast_hours_only">Tikai stundā</string>
     <string name="weather_forecast_days_only">Tikai katru dienu</string>
     <string name="weather_forecast_icons">Prognožu ikonas</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Nav pieejama neviena aina.</string>
     <string name="widget_scene_connect">Pievienojiet Home Assistant, lai izvēlētos ainu.</string>
     <string name="widget_scene_activated">Aina ir aktivizēta.</string>
+    <string name="fire_tv_shortcuts">Fire TV īsceļi</string>
+    <string name="fire_tv_calibrate_display">Kalibrēt displeju</string>
+    <string name="fire_tv_calibrate_path">Fire TV iestatījumos izvēlieties Displejs un skaņas → Displejs → Kalibrēt displeju.</string>
+    <string name="fire_tv_keyboard_unavailable">Šajā Fire TV nav pieejami atsevišķi iebūvētās tastatūras valodas iestatījumi.</string>
+    <string name="fire_tv_screensaver_path">Ekrānsaudzētāja opcijām Fire TV iestatījumos izvēlieties Displejs un skaņas.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Apkārtējās vides taimauts</string>
+    <string name="fire_tv_ambient_timeout_path">Izvēlieties Papildu iestatījumi → Ambient Experience Timeout, lai iestatītu, kad Fire TV pāriet zemas enerģijas režīmā.</string>
+    <string name="fire_tv_timeout_unavailable">Šis Fire TV neatver barošanas taimauta iestatījumu lapu.</string>
+    <string name="fire_tv_restart_path">Sadaļā Mans Fire TV izvēlieties Restartēt.</string>
+    <string name="item_fire_tv_settings">Fire TV iestatījumi</string>
+    <string name="fire_home_developer_steps">Ja Izstrādātāja opcijas ir paslēptas, atveriet Mans Fire TV → Par, atlasiet ierīces nosaukumu un nospiediet OK septiņas reizes.</string>
+    <string name="fire_home_enable_adb">Iespējot ADB atkļūdošanu</string>
+    <string name="fire_home_adb_steps">Sadaļā Mans Fire TV → Izstrādātāja opcijas ieslēdziet ADB atkļūdošanu, pēc tam nospiediet Atpakaļ.</string>
+    <string name="fire_home_install">Lejupielādējiet un instalējiet Home on Fire</string>
+    <string name="fire_home_download">Lejupielādēt Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV iestatījumos ļaujiet Couchy instalēt nezināmas lietotnes, pēc tam atgriezieties šeit.</string>
+    <string name="fire_home_downloading">Notiek Home on Fire lejupielāde…</string>
+    <string name="fire_home_handoff">Iespējojiet pieejamības pakalpojumu, izvēlieties Couchy Launcher kā mērķa lietotni un ieslēdziet Replace Home.</string>
+    <string name="fire_home_unverified">Couchy nevarēja verificēt šo Home on Fire kopiju. Lai turpinātu, instalējiet oficiālo versiju.</string>
+    <string name="fire_home_grant_failed">Fire TV nepiešķīra Home on Fire nepieciešamo atļauju.</string>
+    <string name="fire_home_adb_external">Šis Fire TV nepieņēma vietējo ADB savienojumu. Izmantojiet tālruņa rokasgrāmatu vai palaidiet komandu no datora, kas savienots, izmantojot ADB.</string>
+    <string name="fire_home_installer_done">Pēc instalēšanas instalēšanas programmā atlasiet Gatavs, lai atgrieztos vednī.</string>
+    <string name="fire_home_phone_title">Piešķiriet atļauju, izmantojot tālruni</string>
+    <string name="fire_home_phone_instructions">Skenējiet kodu ar tālruni tajā pašā tīklā. Izpildiet norādījumus, lai palaistu komandu, un pēc tam šeit atlasiet Gatavs.</string>
+    <string name="fire_home_phone_unavailable">Tālruņa ceļvedim ir nepieciešams vietējais Wi-Fi vai Ethernet savienojums. Varat palaist šo komandu no datora, kas savienots, izmantojot ADB, un pēc tam atlasiet Gatavs.</string>
+    <string name="fire_home_phone_qr">QR kods Home on Fire tālruņa rokasgrāmatai</string>
+    <string name="fire_home_grant_pending">Atļaujas joprojām trūkst. Palaidiet komandu šajā Fire TV, pēc tam vēlreiz atlasiet Gatavs.</string>
+    <string name="fire_home_try_on_tv">Izmēģiniet šo televizoru</string>
+    <string name="fire_home_open">Atvērt Home on Fire</string>
+    <string name="fire_home_guide_title">Iestatīt Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Iestatīt Home on Fire</string>
+    <string name="fire_home_guide_intro">Saglabājiet tālruni un Fire TV vienā tīklā. Atstājiet Couchy vedni atvērtu un pārliecinieties, vai Home on Fire ir instalēts un ADB atkļūdošana ir ieslēgta.</string>
+    <string name="fire_home_guide_install">Instalējiet atvTools savā tālrunī.</string>
+    <string name="fire_home_guide_connect">Atveriet atvTools un atlasiet savu Fire TV. Ja tas neparādās, pievienojiet to, izmantojot šo adresi:</string>
+    <string name="fire_home_guide_address">Izmantojiet IP adresi, kas parādīta Fire TV iestatījumos, un portu 5555.</string>
+    <string name="fire_home_guide_authorize">Televizorā izvēlieties Atļaut, ja Fire TV prasa atļaut atkļūdošanu. Uz iPhone ļaujiet atvTools piekļūt vietējam tīklam, ja tas tiek prasīts.</string>
+    <string name="fire_home_guide_run">Programmā atvTools atveriet Shell, ielīmējiet šo komandu un palaidiet to.</string>
+    <string name="fire_home_guide_copy">Kopēšanas komanda</string>
+    <string name="fire_home_guide_copied">Kopēts.</string>
+    <string name="fire_home_guide_manual_copy">Pieskarieties atlasītajai komandai un turiet to, pēc tam pieskarieties pie Kopēt.</string>
+    <string name="fire_home_guide_finish">Televizorā atlasiet Gatavs. Kad Couchy pārbauda atļauju, izvēlieties Atvērt Home on Fire, iespējojiet tā pieejamības pakalpojumu un atlasiet Couchy Launcher kā mērķa lietotni.</string>
 </resources>

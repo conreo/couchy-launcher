@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Stroom video</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Netwerk</string>
     <string name="cd_settings">Instellings</string>
     <string name="cd_weather">Weer</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Versameling</string>
     <string name="aerial_restart_playback">Herbegin lugafspeel</string>
     <string name="speed_label">Speelspoed</string>
-    <string name="aerial_src_all">Almal (289)</string>
-    <string name="aerial_src_apple">Appel (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Gemeenskap 1 (20)</string>
-    <string name="aerial_src_comm2">Gemeenskap 2 (18)</string>
+    <string name="aerial_src_all">Almal</string>
+    <string name="aerial_src_apple">Appel</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Gemeenskap %1$d</string>
     <string name="color_gradient">Kleurgradiënt</string>
     <string name="preset_label">Vooraf ingestelde kleur</string>
     <string name="pick_video">Kies \'n video...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Kies een of meer foto\'s vir skommelterugspeel.</string>
     <string name="pick_photo_folder_sub">Wys foto\'s uit hierdie vouer in geskommelde volgorde.</string>
     <string name="screensaver_section">Skermbeveiliging</string>
-    <string name="aerial_title">Luguitsigte</string>
     <string name="aerial_install_sub">Nie geïnstalleer nie – kry dit van die Play Winkel af</string>
     <string name="aerial_open_sub">Maak die toepassing oop om sy video\'s en instellings te bestuur</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Volgende 7 dae</string>
     <string name="weather_forecast_no_data">Voorspelling nie beskikbaar nie</string>
     <string name="weather_forecast_view">Voorspelling aansig</string>
-    <string name="weather_forecast_both">Albei</string>
+    <string name="weather_forecast_both">Uurliks en daagliks</string>
     <string name="weather_forecast_hours_only">Slegs uurliks</string>
     <string name="weather_forecast_days_only">Slegs daagliks</string>
     <string name="weather_forecast_icons">Voorspelling ikone</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Geen tonele is beskikbaar nie.</string>
     <string name="widget_scene_connect">Koppel Home Assistant om \'n toneel te kies.</string>
     <string name="widget_scene_activated">Toneel geaktiveer.</string>
+    <string name="fire_tv_shortcuts">Fire TV kortpaaie</string>
+    <string name="fire_tv_calibrate_display">Kalibreer vertoning</string>
+    <string name="fire_tv_calibrate_path">In Fire TV instellings, kies Vertoon en Klanke → Vertoon → Kalibreer skerm.</string>
+    <string name="fire_tv_keyboard_unavailable">Afsonderlike taalinstellings vir die ingeboude sleutelbord is nie op hierdie Fire TV beskikbaar nie.</string>
+    <string name="fire_tv_screensaver_path">In Fire TV-instellings, kies Vertoon en klanke vir skermbewaarder-opsies.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Omringende tydsverloop</string>
+    <string name="fire_tv_ambient_timeout_path">Kies Gevorderde instellings → Omgewingservaring-tydperk om te stel wanneer Fire TV laekragmodus ingaan.</string>
+    <string name="fire_tv_timeout_unavailable">Hierdie Fire TV stel nie \'n kraguittelinstellingsbladsy bloot nie.</string>
+    <string name="fire_tv_restart_path">Kies Herbegin in My Fire TV.</string>
+    <string name="item_fire_tv_settings">Fire TV instellings</string>
+    <string name="fire_home_developer_steps">As Ontwikkelaaropsies versteek is, maak My Fire TV → Meer oor, kies die toestelnaam en druk OK sewe keer.</string>
+    <string name="fire_home_enable_adb">Aktiveer ADB Ontfouting</string>
+    <string name="fire_home_adb_steps">In My Fire TV → Ontwikkelaaropsies, skakel ADB Ontfouting aan en druk dan Terug.</string>
+    <string name="fire_home_install">Laai af en installeer Home on Fire</string>
+    <string name="fire_home_download">Laai Home on Fire af</string>
+    <string name="fire_home_allow_install">In Fire TV-instellings, laat Couchy toe om onbekende programme te installeer, en keer dan terug hierheen.</string>
+    <string name="fire_home_downloading">Laai tans Home on Fire af …</string>
+    <string name="fire_home_handoff">Aktiveer die toeganklikheiddiens, kies Couchy Launcher as die teikentoepassing, en skakel Vervang Tuis aan.</string>
+    <string name="fire_home_unverified">Couchy kon nie hierdie kopie van Home on Fire verifieer nie. Installeer die amptelike vrystelling om voort te gaan.</string>
+    <string name="fire_home_grant_failed">Fire TV het nie die toestemming verleen wat Home on Fire benodig nie.</string>
+    <string name="fire_home_adb_external">Hierdie Fire TV het nie die plaaslike ADB-verbinding aanvaar nie. Gebruik die telefoongids of voer die opdrag uit vanaf \'n rekenaar wat oor ADB gekoppel is.</string>
+    <string name="fire_home_installer_done">Na die installering, kies Klaar in die installeerder om terug te keer na die towenaar.</string>
+    <string name="fire_home_phone_title">Gee toestemming met jou foon</string>
+    <string name="fire_home_phone_instructions">Skandeer die kode met \'n foon op dieselfde netwerk. Volg die gids om die opdrag uit te voer, en kies dan Klaar hier.</string>
+    <string name="fire_home_phone_unavailable">Die telefoongids benodig \'n plaaslike Wi-Fi of Ethernet-verbinding. Jy kan hierdie opdrag uitvoer vanaf \'n rekenaar wat oor ADB gekoppel is, en kies dan Klaar.</string>
+    <string name="fire_home_phone_qr">QR-kode vir die Home on Fire-foongids</string>
+    <string name="fire_home_grant_pending">Die toestemming ontbreek steeds. Voer die opdrag op hierdie Fire TV uit, kies dan weer Klaar.</string>
+    <string name="fire_home_try_on_tv">Probeer op hierdie TV</string>
+    <string name="fire_home_open">Maak oop Home on Fire</string>
+    <string name="fire_home_guide_title">Stel Home on Fire op · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Stel Home on Fire op</string>
+    <string name="fire_home_guide_intro">Hou jou foon en Fire TV op dieselfde netwerk. Laat die Couchy-towenaar oop en maak seker dat Home on Fire geïnstalleer is en dat ADB Ontfouting aan is.</string>
+    <string name="fire_home_guide_install">Installeer atvTools op jou foon.</string>
+    <string name="fire_home_guide_connect">Maak atvTools oop en kies jou Fire TV. As dit nie verskyn nie, voeg dit by met behulp van hierdie adres:</string>
+    <string name="fire_home_guide_address">Gebruik die IP-adres wat in Fire TV-instellings gewys word en poort 5555.</string>
+    <string name="fire_home_guide_authorize">Op die TV, kies Laat toe as Fire TV vra om ontfouting te magtig. Op iPhone, laat atvTools toe om toegang tot die plaaslike netwerk te kry indien gevra.</string>
+    <string name="fire_home_guide_run">In atvTools, maak Shell oop, plak hierdie opdrag en voer dit uit.</string>
+    <string name="fire_home_guide_copy">Kopieer opdrag</string>
+    <string name="fire_home_guide_copied">Gekopieer.</string>
+    <string name="fire_home_guide_manual_copy">Raak en hou die geselekteerde opdrag, tik dan op Kopieer.</string>
+    <string name="fire_home_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Maak oop Home on Fire, aktiveer sy toeganklikheiddiens en kies Couchy Launcher as die teikentoepassing.</string>
 </resources>

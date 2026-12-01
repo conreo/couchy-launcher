@@ -54,7 +54,12 @@ data class HourlyForecast(
     val isDay: Boolean = true,
 )
 
-/** Temperatures are already in the unit the caller requested from Open-Meteo. */
+enum class WeatherProvider(val credit: String) {
+    OpenMeteo("Open-Meteo"),
+    MetNorway("MET Norway · CC BY 4.0"),
+}
+
+/** Temperatures are in the unit requested by the caller. */
 data class WeatherData(
     val temp: Double,
     val low: Double,
@@ -66,6 +71,7 @@ data class WeatherData(
     val hourly: List<HourlyForecast> = emptyList(),
     val isDay: Boolean = true,
     val observedAt: LocalDateTime? = null,
+    val provider: WeatherProvider = WeatherProvider.OpenMeteo,
 )
 
 private val json = Json { ignoreUnknownKeys = true }
@@ -215,6 +221,7 @@ internal class WeatherClient(
     private val get: (String) -> WeatherHttpResponse = ::getWeatherText,
     private val now: () -> Long = System::currentTimeMillis,
 ) {
+    private var lastForecastZone: Pair<String, ZoneId>? = null
     private var cachedLocationKey: String? = null
     private var cachedLocation: Pair<Double, Double>? = null
     private var locationFetchedAt = 0L
@@ -297,6 +304,7 @@ internal class WeatherClient(
         request: WeatherRequest,
         loadIpLocation: () -> WeatherLocation? = { null },
         saveIpLocation: (WeatherLocation) -> Unit = {},
+        metForecast: ((Double, Double, Int, Long, ZoneId) -> WeatherData?)? = null,
     ): WeatherResult {
         val ip = if (request.source == WEATHER_SRC_GEOIP) locateIpOnce(loadIpLocation, saveIpLocation) else null
         val usedSavedIp = ip?.failure != null && ip.location != null
@@ -310,23 +318,36 @@ internal class WeatherClient(
         val coordinates = if (ip != null) ip.location?.let { it.latitude to it.longitude }
         else resolveLocation(request)
         val (lat, lon) = coordinates ?: return fallback(ip?.failure ?: WeatherFailure.LocationUnavailable)
+        val forecast = openMeteo(lat, lon, request)
+            ?: metForecast?.invoke(lat, lon, request.unit, now(),
+                lastForecastZone?.takeIf { it.first == request.locationKey }?.second ?: ZoneId.systemDefault())
+            ?: return fallback(WeatherFailure.ForecastUnavailable)
+        lastGood = forecast
+        lastRequest = request
+        return WeatherResult(forecast, ip?.failure, ipLabel, usedSavedIp)
+    }
+
+    private fun openMeteo(lat: Double, lon: Double, request: WeatherRequest): WeatherData? {
         val unit = if (request.unit == 1) "fahrenheit" else "celsius"
         val url = "https://api.open-meteo.com/v1/forecast?latitude=$lat&longitude=$lon" +
             "&current=temperature_2m,weather_code,is_day" +
             "&hourly=temperature_2m,weather_code,precipitation_probability,is_day&forecast_hours=7" +
             "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
             "&temperature_unit=$unit&timezone=auto&timeformat=unixtime&forecast_days=7"
-        val body = get(url).body ?: return fallback(WeatherFailure.ForecastUnavailable)
+        val response = get(url)
+        BetaDiagnostics.event("Open-Meteo forecast HTTP ${response.status}")
+        val body = response.body ?: return null
         val parsed = runCatching { json.decodeFromString(ForecastResponse.serializer(), body) }.getOrNull()
-            ?: return fallback(WeatherFailure.ForecastUnavailable)
-        val current = parsed.current ?: return fallback(WeatherFailure.ForecastUnavailable)
+            ?: return null
+        val current = parsed.current ?: return null
         val temperature = current.temperature?.takeIf { it.isFinite() }
-            ?: return fallback(WeatherFailure.ForecastUnavailable)
+            ?: return null
         // Open-Meteo daily epochs use its response offset. For individual hours,
         // the forecast's IANA zone preserves the local clock across DST changes.
         val offset = parsed.offsetSeconds.coerceIn(-18 * 3600, 18 * 3600)
         val zone = parsed.timezone?.let { runCatching { ZoneId.of(it) }.getOrNull() }
             ?: ZoneOffset.ofTotalSeconds(offset)
+        lastForecastZone = request.locationKey to zone
         val daily = parsed.daily?.let { d ->
             d.time.take(7).mapIndexedNotNull { i, epoch ->
                 val date = runCatching {
@@ -354,14 +375,10 @@ internal class WeatherClient(
         val observedAt = current.time?.let { epoch ->
             runCatching { Instant.ofEpochSecond(epoch).atZone(zone).toLocalDateTime() }.getOrNull()
         }
-        val forecast = WeatherData(temperature, daily.firstOrNull()?.low ?: temperature,
+        return WeatherData(temperature, daily.firstOrNull()?.low ?: temperature,
             daily.firstOrNull()?.high ?: temperature, iconKindFor(current.weatherCode), now(), daily,
             hourly = hourly, isDay = current.isDay != 0, observedAt = observedAt)
-        lastGood = forecast
-        lastRequest = request
-        return WeatherResult(forecast, ip?.failure, ipLabel, usedSavedIp)
     }
-
 }
 
 @Serializable
@@ -411,6 +428,7 @@ internal fun searchWeatherCities(
 
 internal object WeatherRepository {
     private val client = WeatherClient()
+    private var metClient: MetNorwayForecast? = null
     fun initialWeatherUnit(): Int = client.initialWeatherUnit()
     fun previewIpLocation(): WeatherLocation? = client.previewIpLocation().also {
         BetaDiagnostics.event("Weather IP location available=${it != null}")
@@ -426,6 +444,10 @@ internal object WeatherRepository {
                 if (!file.isFile || file.length() > 4096) null
                 else json.decodeFromString<WeatherLocation>(storage.readFully().decodeToString())
             },
+            metForecast = { lat, lon, unit, now, zone ->
+                val fallback = metClient ?: MetNorwayForecast(File(context.cacheDir, "met-weather")).also { metClient = it }
+                fallback.fetch(lat, lon, unit, now, zone)
+            },
             saveIpLocation = { location ->
                 val bytes = json.encodeToString(location).encodeToByteArray()
                 val out = storage.startWrite()
@@ -437,6 +459,6 @@ internal object WeatherRepository {
                     throw failure
                 }
             },
-        ).also { BetaDiagnostics.event("Weather fetch result failure=${it.failure} conditionsAvailable=${it.data != null} savedLocation=${it.usingSavedIpLocation}") }
+        ).also { BetaDiagnostics.event("Weather fetch result failure=${it.failure} conditionsAvailable=${it.data != null} provider=${it.data?.provider} savedLocation=${it.usingSavedIpLocation}") }
     }
 }

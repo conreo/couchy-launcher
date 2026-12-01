@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Game</string>
@@ -20,8 +19,6 @@
     <string name="back">Kembali</string>
     <string name="off">Mati</string>
     <string name="minutes_short">%1$d mnt</string>
-
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Jaringan</string>
     <string name="cd_settings">Pengaturan</string>
 
@@ -143,11 +140,10 @@
     <string name="aerial_src_label">Koleksi</string>
     <string name="aerial_restart_playback">Mulai ulang video udara</string>
     <string name="speed_label">Kecepatan putar</string>
-    <string name="aerial_src_all">Semua (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komunitas 1 (20)</string>
-    <string name="aerial_src_comm2">Komunitas 2 (18)</string>
+    <string name="aerial_src_all">Semua</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Komunitas %1$d</string>
     <string name="color_gradient">Gradien warna</string>
     <string name="preset_label">Prasetel warna</string>
     <string name="pick_video">Pilih video…</string>
@@ -191,7 +187,6 @@
     <string name="pick_photo_sub">Pilih satu atau beberapa foto untuk ditampilkan secara acak.</string>
     <string name="pick_photo_folder_sub">Tampilkan foto dari folder ini dalam urutan acak.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Belum terinstal — dapatkan dari Play Store</string>
     <string name="aerial_open_sub">Buka aplikasi untuk mengelola video dan pengaturannya</string>
 
@@ -275,7 +270,7 @@
     <string name="weather_forecast_daily">7 hari ke depan</string>
     <string name="weather_forecast_no_data">Prakiraan tidak tersedia</string>
     <string name="weather_forecast_view">Tampilan prakiraan</string>
-    <string name="weather_forecast_both">Keduanya</string>
+    <string name="weather_forecast_both">Per jam dan per hari</string>
     <string name="weather_forecast_hours_only">Hanya per jam</string>
     <string name="weather_forecast_days_only">Hanya per hari</string>
     <string name="weather_forecast_icons">Ikon prakiraan</string>
@@ -568,4 +563,46 @@
     <string name="widget_no_scenes">Tidak ada adegan yang tersedia.</string>
     <string name="widget_scene_connect">Hubungkan Home Assistant untuk memilih adegan.</string>
     <string name="widget_scene_activated">Adegan diaktifkan.</string>
+    <string name="fire_tv_shortcuts">Fire TV pintasan</string>
+    <string name="fire_tv_calibrate_display">Kalibrasi tampilan</string>
+    <string name="fire_tv_calibrate_path">Dalam pengaturan Fire TV, pilih Tampilan &amp; Suara → Tampilan → Kalibrasi Tampilan.</string>
+    <string name="fire_tv_keyboard_unavailable">Pengaturan bahasa terpisah untuk keyboard internal tidak tersedia di Fire TV ini.</string>
+    <string name="fire_tv_screensaver_path">Dalam pengaturan Fire TV, pilih Tampilan &amp; Suara untuk opsi screensaver.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Batas waktu sekitar</string>
+    <string name="fire_tv_ambient_timeout_path">Pilih Pengaturan Lanjutan → Batas Waktu Pengalaman Sekitar untuk mengatur saat Fire TV memasuki Mode Daya Rendah.</string>
+    <string name="fire_tv_timeout_unavailable">Fire TV ini tidak menampilkan halaman pengaturan batas waktu daya.</string>
+    <string name="fire_tv_restart_path">Di Fire TV Saya, pilih Mulai Ulang.</string>
+    <string name="item_fire_tv_settings">pengaturan Fire TV.</string>
+    <string name="fire_home_developer_steps">Jika Opsi Pengembang disembunyikan, buka Saya Fire TV → Tentang, pilih nama perangkat, dan tekan OK tujuh kali.</string>
+    <string name="fire_home_enable_adb">Aktifkan Debugging ADB.</string>
+    <string name="fire_home_adb_steps">Di Fire TV Saya → Opsi Pengembang, aktifkan Debugging ADB, lalu tekan Kembali.</string>
+    <string name="fire_home_install">Unduh dan instal Home on Fire</string>
+    <string name="fire_home_download">Unduh Home on Fire</string>
+    <string name="fire_home_allow_install">Dalam pengaturan Fire TV, izinkan Couchy menginstal aplikasi yang tidak dikenal, lalu kembali ke sini.</string>
+    <string name="fire_home_downloading">Mengunduh Home on Fire…</string>
+    <string name="fire_home_handoff">Aktifkan layanan aksesibilitas, pilih Couchy Launcher sebagai aplikasi target, dan aktifkan Ganti Rumah.</string>
+    <string name="fire_home_unverified">Couchy tidak dapat memverifikasi salinan Home on Fire ini. Instal rilis resmi untuk melanjutkan.</string>
+    <string name="fire_home_grant_failed">Fire TV tidak memberikan izin yang dibutuhkan Home on Fire.</string>
+    <string name="fire_home_adb_external">Fire TV ini tidak menerima koneksi lokal ADB. Gunakan panduan telepon atau jalankan perintah dari komputer yang terhubung melalui ADB.</string>
+    <string name="fire_home_installer_done">Setelah menginstal, pilih Selesai di penginstal untuk kembali ke wizard.</string>
+    <string name="fire_home_phone_title">Berikan izin dengan ponsel Anda</string>
+    <string name="fire_home_phone_instructions">Pindai kode dengan telepon di jaringan yang sama. Ikuti panduan untuk menjalankan perintah, lalu pilih Selesai di sini.</string>
+    <string name="fire_home_phone_unavailable">Panduan telepon memerlukan koneksi lokal Wi-Fi atau Ethernet. Anda dapat menjalankan perintah ini dari komputer yang terhubung melalui ADB, lalu pilih Selesai.</string>
+    <string name="fire_home_phone_qr">kode QR untuk panduan telepon Home on Fire.</string>
+    <string name="fire_home_grant_pending">Izinnya masih hilang. Jalankan perintah pada Fire TV ini, lalu pilih Done lagi.</string>
+    <string name="fire_home_try_on_tv">Coba di TV ini</string>
+    <string name="fire_home_open">Buka Home on Fire</string>
+    <string name="fire_home_guide_title">Siapkan Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Siapkan Home on Fire</string>
+    <string name="fire_home_guide_intro">Simpan ponsel Anda dan Fire TV di jaringan yang sama. Biarkan wizard Couchy terbuka dan pastikan Home on Fire diinstal dan ADB Debugging aktif.</string>
+    <string name="fire_home_guide_install">Instal atvTools di ponsel Anda.</string>
+    <string name="fire_home_guide_connect">Buka atvTools dan pilih Fire TV Anda. Jika tidak muncul, tambahkan menggunakan alamat ini:</string>
+    <string name="fire_home_guide_address">Gunakan alamat IP yang ditunjukkan dalam pengaturan Fire TV dan port 5555.</string>
+    <string name="fire_home_guide_authorize">Di TV, pilih Izinkan jika Fire TV meminta otorisasi debugging. Pada iPhone, izinkan atvTools mengakses jaringan lokal jika diminta.</string>
+    <string name="fire_home_guide_run">Di atvTools, buka Shell, tempelkan perintah ini, dan jalankan.</string>
+    <string name="fire_home_guide_copy">Salin perintah</string>
+    <string name="fire_home_guide_copied">Disalin.</string>
+    <string name="fire_home_guide_manual_copy">Sentuh dan tahan perintah yang dipilih, lalu ketuk Salin.</string>
+    <string name="fire_home_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Buka Home on Fire, aktifkan layanan aksesibilitasnya, dan pilih Couchy Launcher sebagai aplikasi target.</string>
 </resources>

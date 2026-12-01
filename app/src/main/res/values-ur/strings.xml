@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">سٹریمنگ ویڈیو</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d منٹ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">نیٹ ورک</string>
     <string name="cd_settings">ترتیبات</string>
     <string name="cd_weather">موسم</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">مجموعہ</string>
     <string name="aerial_restart_playback">فضائی پلے بیک دوبارہ شروع کریں۔</string>
     <string name="speed_label">پلے بیک کی رفتار</string>
-    <string name="aerial_src_all">تمام (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">کمیونٹی 1 (20)</string>
-    <string name="aerial_src_comm2">کمیونٹی 2 (18)</string>
+    <string name="aerial_src_all">تمام</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">کمیونٹی %1$d</string>
     <string name="color_gradient">رنگ میلان</string>
     <string name="preset_label">رنگین پیشگی سیٹ</string>
     <string name="pick_video">ایک ویڈیو چنیں…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">بدلے ہوئے پلے بیک کے لیے ایک یا زیادہ تصاویر منتخب کریں۔</string>
     <string name="pick_photo_folder_sub">اس فولڈر سے تصاویر شفل شدہ ترتیب میں دکھائیں۔</string>
     <string name="screensaver_section">اسکرین سیور</string>
-    <string name="aerial_title">ایریل ویوز</string>
     <string name="aerial_install_sub">انسٹال نہیں ہوا — اسے پلے اسٹور سے حاصل کریں۔</string>
     <string name="aerial_open_sub">اس کی ویڈیوز اور سیٹنگز کا نظم کرنے کے لیے ایپ کو کھولیں۔</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">اگلے 7 دن</string>
     <string name="weather_forecast_no_data">پیشن گوئی دستیاب نہیں ہے۔</string>
     <string name="weather_forecast_view">پیشن گوئی کا منظر</string>
-    <string name="weather_forecast_both">دونوں</string>
+    <string name="weather_forecast_both">گھنٹہ وار اور روزانہ</string>
     <string name="weather_forecast_hours_only">صرف گھنٹے کے حساب سے</string>
     <string name="weather_forecast_days_only">صرف روزانہ</string>
     <string name="weather_forecast_icons">پیشن گوئی کی شبیہیں</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">کوئی مناظر دستیاب نہیں ہیں۔</string>
     <string name="widget_scene_connect">ایک منظر منتخب کرنے کے لیے Home Assistant کو مربوط کریں۔</string>
     <string name="widget_scene_activated">منظر چالو ہو گیا۔</string>
+    <string name="fire_tv_shortcuts">Fire TV شارٹ کٹس</string>
+    <string name="fire_tv_calibrate_display">ڈسپلے کیلیبریٹ کریں۔</string>
+    <string name="fire_tv_calibrate_path">Fire TV سیٹنگز میں، ڈسپلے اور ساؤنڈز → ڈسپلے → کیلیبریٹ ڈسپلے کا انتخاب کریں۔</string>
+    <string name="fire_tv_keyboard_unavailable">بلٹ ان کی بورڈ کے لیے علیحدہ زبان کی ترتیبات اس Fire TV پر دستیاب نہیں ہیں۔</string>
+    <string name="fire_tv_screensaver_path">Fire TV سیٹنگز میں، اسکرین سیور کے اختیارات کے لیے ڈسپلے اور ساؤنڈز کا انتخاب کریں۔</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">محیطی ٹائم آؤٹ</string>
+    <string name="fire_tv_ambient_timeout_path">جب Fire TV لو پاور موڈ میں داخل ہوتا ہے تو سیٹ کرنے کے لیے ایڈوانسڈ سیٹنگز → ایمبیئنٹ ایکسپیریئنس ٹائم آؤٹ کا انتخاب کریں۔</string>
+    <string name="fire_tv_timeout_unavailable">یہ Fire TV پاور ٹائم آؤٹ سیٹنگز کے صفحے کو بے نقاب نہیں کرتا ہے۔</string>
+    <string name="fire_tv_restart_path">My Fire TV میں، دوبارہ شروع کریں کو منتخب کریں۔</string>
+    <string name="item_fire_tv_settings">Fire TV ترتیبات</string>
+    <string name="fire_home_developer_steps">اگر ڈیولپر کے اختیارات پوشیدہ ہیں، تو My Fire TV → About کھولیں، ڈیوائس کا نام منتخب کریں، اور سات بار OK کو دبائیں۔</string>
+    <string name="fire_home_enable_adb">ADB ڈیبگنگ کو فعال کریں۔</string>
+    <string name="fire_home_adb_steps">My Fire TV → ڈویلپر کے اختیارات میں، ADB ڈیبگنگ کو آن کریں، پھر واپس دبائیں۔</string>
+    <string name="fire_home_install">ڈاؤن لوڈ اور انسٹال کریں Home on Fire</string>
+    <string name="fire_home_download">ڈاؤن لوڈ کریں Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV ترتیبات میں، Couchy کو نامعلوم ایپس انسٹال کرنے کی اجازت دیں، پھر یہاں واپس جائیں۔</string>
+    <string name="fire_home_downloading">ڈاؤن لوڈ ہو رہا ہے Home on Fire…</string>
+    <string name="fire_home_handoff">ایکسیسبیلٹی سروس کو فعال کریں، ٹارگٹ ایپ کے بطور Couchy Launcher کو منتخب کریں، اور Replace Home کو آن کریں۔</string>
+    <string name="fire_home_unverified">Couchy Home on Fire کی اس کاپی کی تصدیق نہیں کر سکا۔ جاری رکھنے کے لیے آفیشل ریلیز انسٹال کریں۔</string>
+    <string name="fire_home_grant_failed">Fire TV نے اجازت نہیں دی Home on Fire کی ضروریات۔</string>
+    <string name="fire_home_adb_external">اس Fire TV نے مقامی ADB کنکشن کو قبول نہیں کیا۔ فون گائیڈ استعمال کریں یا ADB پر منسلک کمپیوٹر سے کمانڈ چلائیں۔</string>
+    <string name="fire_home_installer_done">انسٹال کرنے کے بعد، وزرڈ پر واپس جانے کے لیے انسٹالر میں مکمل کو منتخب کریں۔</string>
+    <string name="fire_home_phone_title">اپنے فون کے ساتھ اجازت دیں۔</string>
+    <string name="fire_home_phone_instructions">اسی نیٹ ورک پر موجود فون سے کوڈ اسکین کریں۔ کمانڈ چلانے کے لیے گائیڈ کی پیروی کریں، پھر یہاں مکمل کو منتخب کریں۔</string>
+    <string name="fire_home_phone_unavailable">فون گائیڈ کو مقامی Wi-Fi یا ایتھرنیٹ کنکشن کی ضرورت ہے۔ آپ اس کمانڈ کو ADB پر منسلک کمپیوٹر سے چلا سکتے ہیں، پھر مکمل کو منتخب کریں۔</string>
+    <string name="fire_home_phone_qr">Home on Fire فون گائیڈ کے لیے QR کوڈ</string>
+    <string name="fire_home_grant_pending">اجازت ابھی تک غائب ہے۔ اس Fire TV پر کمانڈ چلائیں، پھر مکمل کو دوبارہ منتخب کریں۔</string>
+    <string name="fire_home_try_on_tv">اس TV پر آزمائیں۔</string>
+    <string name="fire_home_open">کھولیں Home on Fire</string>
+    <string name="fire_home_guide_title">سیٹ اپ Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">سیٹ اپ Home on Fire</string>
+    <string name="fire_home_guide_intro">اپنے فون اور Fire TV کو ایک ہی نیٹ ورک پر رکھیں۔ Couchy وزرڈ کو کھلا چھوڑ دیں اور یقینی بنائیں کہ Home on Fire انسٹال ہے اور ADB ڈیبگنگ آن ہے۔</string>
+    <string name="fire_home_guide_install">اپنے فون پر atvTools انسٹال کریں۔</string>
+    <string name="fire_home_guide_connect">atvTools کھولیں اور اپنا Fire TV منتخب کریں۔ اگر یہ ظاہر نہیں ہوتا ہے، تو اس ایڈریس کا استعمال کرتے ہوئے اسے شامل کریں:</string>
+    <string name="fire_home_guide_address">Fire TV سیٹنگز اور پورٹ 5555 میں دکھایا گیا IP پتہ استعمال کریں۔</string>
+    <string name="fire_home_guide_authorize">TV پر، اجازت دیں کا انتخاب کریں اگر Fire TV ڈیبگنگ کی اجازت دینے کو کہے۔ iPhone پر، اگر کہا جائے تو atvTools کو مقامی نیٹ ورک تک رسائی کی اجازت دیں۔</string>
+    <string name="fire_home_guide_run">atvTools میں، شیل کھولیں، اس کمانڈ کو پیسٹ کریں، اور اسے چلائیں۔</string>
+    <string name="fire_home_guide_copy">کمانڈ کاپی کریں۔</string>
+    <string name="fire_home_guide_copied">کاپی</string>
+    <string name="fire_home_guide_manual_copy">منتخب کردہ کمانڈ کو ٹچ کریں اور دبائے رکھیں، پھر کاپی پر ٹیپ کریں۔</string>
+    <string name="fire_home_guide_finish">TV پر منتخب کریں مکمل۔ جب Couchy اجازت کی تصدیق کرتا ہے، کھولیں Home on Fire کو منتخب کریں، اس کی ایکسیسبیلٹی سروس کو فعال کریں، اور Couchy Launcher کو ہدف ایپ کے بطور منتخب کریں۔</string>
 </resources>

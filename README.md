@@ -4,13 +4,13 @@
 
 # Couchy Launcher
 
-**A fast, private, one-screen home launcher for Android TV & Google TV.**
+**A fast, private, one-screen home launcher for Android TV, Google TV, and compatible Fire TV devices.**
 
 ![License](https://img.shields.io/badge/license-GPLv3-blue)
 ![Platform](https://img.shields.io/badge/Android%20TV%20·%20Google%20TV-3DDC84?logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/languages-69-orange)
 
-[Install](#install) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
+[Install](#install) · [User wiki](docs/wiki/Home.md) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
 
 <a href="https://cdn.jsdelivr.net/gh/dikodahan/couchy-launcher@25a19bae31bab22d567128d256ac65ac18a99e88/docs/media/couchy-demo.mp4"><img src="docs/media/couchy-demo-poster.jpg" width="800" alt="Watch the Couchy Launcher demo" /></a>
 
@@ -32,6 +32,10 @@ One screen, remote-driven, for 1080p and 4K TVs. Fresh installs start with Aeria
 
 ---
 
+## User guide
+
+See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions and examples covering setup, customization, wallpapers, widgets, Smart home, and backup and restore.
+
 ## Features
 
 - **Built-in Home switching** - choose Couchy or keep your current launcher during setup. Launcher settings switches between Couchy and the TV’s stock launcher.
@@ -43,7 +47,7 @@ One screen, remote-driven, for 1080p and 4K TVs. Fresh installs start with Aeria
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
 - **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
-- **69 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
+- **72 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
 - **Adjustable** - icon size, spacing, corner roundness, interface scale, dimming, and an optional glass status-bar panel.
 - **Status row** - clock, network state, optional VPN button, and an opt-in weather chip (Open-Meteo, no key/account/ads).
 - **Reskin any app** - rename it, or swap in a custom icon/banner; or apply an installed Nova/ADW-compatible icon pack (e.g. ProjectivyIconPack) to every app that ships no banner.
@@ -59,10 +63,10 @@ Fresh installations use the built-in aerial video wallpapers by default. They st
 
 ## Requirements
 
-- **Android TV or Google TV** (requires the `leanback` feature — it won't install on phones/tablets).
+- **Android TV, Google TV, or a compatible Fire TV** (requires the `leanback` feature — it won't install on phones/tablets).
 - **Android 9 (Pie/API 28) or newer** - Android TV and Google TV devices on supported Android versions.
 - **ARM (32- or 64-bit), x86 or x86_64** - one universal APK covers these architectures. The launcher, local backups and Telegram integration all require **Android 9/API 28 or newer**.
-- **No dependencies** - no companion app and **no Google Play Services** required; runs on AOSP boxes too.
+- **No Google Play Services required.** Couchy also runs on AOSP devices. Replacing the Home launcher on Fire TV uses Home on Fire.
 - Driven entirely by the **remote / D-pad**; no touchscreen needed.
 
 ---
@@ -114,7 +118,7 @@ Include any title or logo you want displayed in the preview artwork. Publish the
 
 ## Install
 
-Couchy Launcher requires Android TV or Google TV running **Android 9 (API 28) or newer**.
+Couchy Launcher requires **Android 9 (API 28) or newer**. For compatible Fire OS 7 and 8 devices, see [Fire TV setup](#fire-tv-setup).
 
 [Download the latest signed APK](https://github.com/dikodahan/couchy-launcher/releases/latest/download/Couchy-Launcher.apk).
 
@@ -151,6 +155,16 @@ Use **Download** to save an APK to the TV’s Downloads folder, **Install** to o
 Each `adbCommands` entry needs a `name` object with an English `en` label and either a `command` string or consecutive fields named `command1`, `command2`, and so on (up to 32). Use the shell command by itself, for example `getprop ro.build.version.release`. Additional names use language tags such as `he`, `es`, or `pt-BR`. Couchy tries the selected language and its more general tag before falling back to English.
 
 Commands appear under **ADB Commands** with the built-in terminal icon. Select an action to review its exact commands, then choose **Run command**. Couchy runs each step in numeric order in its own shell and stops at the first failure. Changes made by completed steps stay in effect. Commands run on that TV with Android’s ADB shell permissions. Enable network ADB debugging and approve Couchy when Android prompts. Review commands from hosted catalogs before running them.
+
+## Fire TV setup
+
+On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+
+Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
+
+In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+
+Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
 
 ## Set or switch the Home launcher
 
@@ -235,6 +249,8 @@ Optional custom path: add `--es path /sdcard/Download/my-backup.json` to either 
 - **Customization:** Long-press an app → Customize to rename it or choose a photo, another installed app’s artwork, or a compatible icon-pack image. **Change icon → Choose from Library** opens Couchy’s scrollable icon picker. Browse over 6,800 Google Material Symbols or search by English icon name. The library and saved icons work offline. Settings → Icon pack applies a pack to apps without their own banners; manual choices take priority. Reset appearance removes that app’s overrides; a selected global icon pack still applies.
 - **Aerials:** In **Settings → Wallpaper**, select **Aerial videos** to see **Video quality**. **1080p** offers the regular collections. **720p** uses lower-resolution Amazon Fire TV clips and keeps your regular collection selection for when you switch back. The quality choice is included in backups. Played bytes use a disposable LRU disk cache: up to 128 MiB on constrained TVs or 256 MiB otherwise, additionally limited by free storage. Caching is skipped below 512 MiB of free space; cache errors fall back to streaming. The next clip is queued, failures back off to a gradient, and the decoder is released when a full-screen app hides Home. Up from the expanded grid’s top row collapses it back into the dock.
 - **Backups:** Local, document-picker, Telegram and ADB routes use the same flat JSON format. Old backups receive safe defaults for new features. Downloads writes are atomic; if that location is unavailable, the in-app Save locally action opens the system document picker. New weather settings, app names and the selected icon pack are included. **Custom images, wallpaper/video files, URI grants, installed icon-pack apps and Telegram sessions are not included**; reselect media and install the same packs on another TV. ADB keeps its direct-file behavior and requires shell privileges.
+
+When weather is enabled, Open-Meteo is the primary forecast provider. If the forecast is unavailable, Couchy can send the saved coordinates truncated to two decimal places to MET Norway to fetch a fallback. The expanded forecast shows the data source. MET Norway data is licensed under CC BY 4.0. Couchy adapts its weather symbols and calculates daily highs and lows from forecast samples. [MET Norway Locationforecast](https://api.met.no/weatherapi/locationforecast/2.0/documentation) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### SMB wallpapers
 
@@ -383,4 +399,13 @@ Dependency versions and checksums are pinned. See [the dependency risk review](d
 
 ## Contributing & translations
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Adding a language is copying `values/strings.xml` to `values-<lang>/` and translating the values.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for code contributions.
+
+### Translate Couchy
+
+1. Open [Couchy Launcher on Crowdin](https://crowdin.com/project/couchy-launcher) and sign in or create a free Crowdin account.
+2. Select your language on the project dashboard. If you see **Join**, use it to request access. You can start after a project manager approves your request.
+3. Open `strings.xml` in the Crowdin editor to suggest a translation or improve an existing one. Keep placeholders such as `%1$s` and `%2$d` intact. Use the string's context to keep labels short enough for a TV screen.
+4. If your language is missing, choose **Request new language** under **Details** on the dashboard. Select the language or regional variant and mention that you'd like to help translate it. If the request button is unavailable, contact a project manager from the Crowdin project page.
+
+Maintainers review contributions before including them in Couchy.

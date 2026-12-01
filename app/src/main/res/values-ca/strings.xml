@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Vídeo en streaming</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Xarxa</string>
     <string name="cd_settings">Configuració</string>
     <string name="cd_weather">El temps</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Col·lecció</string>
     <string name="aerial_restart_playback">Reinicieu la reproducció aèria</string>
     <string name="speed_label">Velocitat de reproducció</string>
-    <string name="aerial_src_all">Tots (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Comunitat 1 (20)</string>
-    <string name="aerial_src_comm2">Comunitat 2 (18)</string>
+    <string name="aerial_src_all">Tots</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Comunitat %1$d</string>
     <string name="color_gradient">Gradient de color</string>
     <string name="preset_label">Color preestablert</string>
     <string name="pick_video">Tria un vídeo...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Trieu una o més fotos per a la reproducció aleatòria.</string>
     <string name="pick_photo_folder_sub">Mostra les fotos d\'aquesta carpeta en ordre remenat.</string>
     <string name="screensaver_section">Salvapantalles</string>
-    <string name="aerial_title">Vistes Aèries</string>
     <string name="aerial_install_sub">No instal·lat: obteniu-lo a Play Store</string>
     <string name="aerial_open_sub">Obriu l\'aplicació per gestionar els seus vídeos i la seva configuració</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Els propers 7 dies</string>
     <string name="weather_forecast_no_data">Previsió no disponible</string>
     <string name="weather_forecast_view">Vista de previsió</string>
-    <string name="weather_forecast_both">Tots dos</string>
+    <string name="weather_forecast_both">Per hores i per dies</string>
     <string name="weather_forecast_hours_only">Només per hores</string>
     <string name="weather_forecast_days_only">Només diari</string>
     <string name="weather_forecast_icons">Icones de previsió</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">No hi ha escenes disponibles.</string>
     <string name="widget_scene_connect">Connecteu Home Assistant per triar una escena.</string>
     <string name="widget_scene_activated">Escena activada.</string>
+    <string name="fire_tv_shortcuts">Dreceres Fire TV.</string>
+    <string name="fire_tv_calibrate_display">Calibre la pantalla</string>
+    <string name="fire_tv_calibrate_path">A la configuració de Fire TV, seleccioneu Pantalla i sons → Pantalla → Calibra la pantalla.</string>
+    <string name="fire_tv_keyboard_unavailable">La configuració d\'idioma independent per al teclat integrat no està disponible en aquest Fire TV.</string>
+    <string name="fire_tv_screensaver_path">A la configuració Fire TV, trieu Visualització i sons per a les opcions de salvapantalles.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Temps d\'espera ambiental</string>
+    <string name="fire_tv_ambient_timeout_path">Trieu Configuració avançada → Temps d\'espera de l\'experiència ambiental per definir quan Fire TV entra al mode de baix consum.</string>
+    <string name="fire_tv_timeout_unavailable">Aquest Fire TV no exposa una pàgina de configuració del temps d\'espera d\'alimentació.</string>
+    <string name="fire_tv_restart_path">A El meu Fire TV, seleccioneu Reinicia.</string>
+    <string name="item_fire_tv_settings">Configuració Fire TV.</string>
+    <string name="fire_home_developer_steps">Si Opcions de desenvolupador està ocult, obriu El meu Fire TV → Quant a, seleccioneu el nom del dispositiu i premeu OK set vegades.</string>
+    <string name="fire_home_enable_adb">Activa la depuració ADB.</string>
+    <string name="fire_home_adb_steps">A El meu Fire TV → Opcions de desenvolupador, activeu la depuració ADB i, a continuació, premeu Enrere.</string>
+    <string name="fire_home_install">Baixeu i instal·leu Home on Fire</string>
+    <string name="fire_home_download">Descarrega Home on Fire</string>
+    <string name="fire_home_allow_install">A la configuració de Fire TV, permet que Couchy instal·li aplicacions desconegudes i, a continuació, torneu aquí.</string>
+    <string name="fire_home_downloading">S\'està baixant Home on Fire...</string>
+    <string name="fire_home_handoff">Activeu el servei d\'accessibilitat, trieu Couchy Launcher com a aplicació de destinació i activeu Reemplaça la casa.</string>
+    <string name="fire_home_unverified">Couchy no ha pogut verificar aquesta còpia de Home on Fire. Instal·leu la versió oficial per continuar.</string>
+    <string name="fire_home_grant_failed">Fire TV no va concedir el permís que Home on Fire necessita.</string>
+    <string name="fire_home_adb_external">Aquest Fire TV no va acceptar la connexió local ADB. Utilitzeu la guia del telèfon o executeu l\'ordre des d\'un ordinador connectat a ADB.</string>
+    <string name="fire_home_installer_done">Després de la instal·lació, seleccioneu Fet a l\'instal·lador per tornar a l\'assistent.</string>
+    <string name="fire_home_phone_title">Doneu permís amb el vostre telèfon</string>
+    <string name="fire_home_phone_instructions">Escaneja el codi amb un telèfon de la mateixa xarxa. Seguiu la guia per executar l\'ordre i, a continuació, seleccioneu Fet aquí.</string>
+    <string name="fire_home_phone_unavailable">La guia del telèfon necessita una connexió local Wi-Fi o Ethernet. Podeu executar aquesta ordre des d\'un ordinador connectat a ADB i, a continuació, seleccioneu Fet.</string>
+    <string name="fire_home_phone_qr">Codi QR per a la guia telefònica Home on Fire.</string>
+    <string name="fire_home_grant_pending">Encara falta el permís. Executeu l\'ordre en aquest Fire TV i, a continuació, torneu a seleccionar Fet.</string>
+    <string name="fire_home_try_on_tv">Prova amb aquest televisor</string>
+    <string name="fire_home_open">Obre Home on Fire</string>
+    <string name="fire_home_guide_title">Configura Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Configura Home on Fire</string>
+    <string name="fire_home_guide_intro">Mantingueu el vostre telèfon i Fire TV a la mateixa xarxa. Deixeu l\'assistent Couchy obert i assegureu-vos que Home on Fire estigui instal·lat i que la depuració ADB estigui activada.</string>
+    <string name="fire_home_guide_install">Instal·leu atvTools al vostre telèfon.</string>
+    <string name="fire_home_guide_connect">Obriu atvTools i seleccioneu el vostre Fire TV. Si no apareix, afegiu-lo amb aquesta adreça:</string>
+    <string name="fire_home_guide_address">Utilitzeu l\'adreça IP que es mostra a la configuració de Fire TV i el port 5555.</string>
+    <string name="fire_home_guide_authorize">Al televisor, trieu Permetre si Fire TV demana autoritzar la depuració. A iPhone, permeteu que atvTools accedeixi a la xarxa local si se us demana.</string>
+    <string name="fire_home_guide_run">A atvTools, obriu Shell, enganxeu aquesta ordre i executeu-la.</string>
+    <string name="fire_home_guide_copy">Copia l\'ordre</string>
+    <string name="fire_home_guide_copied">Copiat.</string>
+    <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
+    <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
 </resources>

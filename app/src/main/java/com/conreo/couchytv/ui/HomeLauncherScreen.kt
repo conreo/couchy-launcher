@@ -34,6 +34,7 @@ import androidx.tv.material3.*
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.HomeChoice
+import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.HomeDiagnostics
 import com.conreo.couchytv.data.HomeLauncherManager
@@ -47,10 +48,21 @@ import kotlinx.coroutines.launch
 
 @Composable
 internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
+    val context = LocalContext.current
     var showHomeSetup by rememberSaveable { mutableStateOf(false) }
     SettingsPage {
         SettingsTitle(stringResource(R.string.home_launcher_title))
-        HomeLauncherControls(onFirstHomeSetup = { showHomeSetup = true })
+        if (Actions.isFireTv(context)) {
+            val focus = initialFocus()
+            SettingsItem(
+                onClick = { showHomeSetup = true },
+                modifier = Modifier.focusRequester(focus),
+                headlineContent = { Text(FireHome.companion.name) },
+                leadingContent = { Icon(AppIcons.Home, contentDescription = null) },
+            )
+        } else {
+            HomeLauncherControls(onFirstHomeSetup = { showHomeSetup = true })
+        }
     }
     if (showHomeSetup) {
         val close = { showHomeSetup = false }
@@ -59,7 +71,10 @@ internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
             properties = DialogProperties(usePlatformDefaultWidth = false, dismissOnClickOutside = false),
         ) {
             FillDialogWindow()
-            HomeSetupStep(onBack = close) { pressHome ->
+            HomeSetupStep(onBack = close, onFireDone = {
+                close()
+                Actions.launchApp(context, FireHome.PACKAGE)
+            }) { pressHome ->
                 close()
                 if (pressHome) onHomeSetupComplete()
             }

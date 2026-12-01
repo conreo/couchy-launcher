@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Games</string>
@@ -20,8 +19,6 @@
     <string name="back">Terug</string>
     <string name="off">Uit</string>
     <string name="minutes_short">%1$d min</string>
-
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Netwerk</string>
     <string name="cd_settings">Instellingen</string>
 
@@ -143,11 +140,10 @@
     <string name="aerial_src_label">Collectie</string>
     <string name="aerial_restart_playback">Luchtvideo’s opnieuw starten</string>
     <string name="speed_label">Afspeelsnelheid</string>
-    <string name="aerial_src_all">Alle (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Community 1 (20)</string>
-    <string name="aerial_src_comm2">Community 2 (18)</string>
+    <string name="aerial_src_all">Alle</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Kleurverloop</string>
     <string name="preset_label">Kleurvoorinstelling</string>
     <string name="pick_video">Kies een video…</string>
@@ -191,7 +187,6 @@
     <string name="pick_photo_sub">Kies een of meer foto’s om in willekeurige volgorde te tonen.</string>
     <string name="pick_photo_folder_sub">Toon foto’s uit deze map in willekeurige volgorde.</string>
     <string name="screensaver_section">Schermbeveiliging</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Niet geïnstalleerd — download uit de Play Store</string>
     <string name="aerial_open_sub">Open de app om video\'s en instellingen te beheren</string>
 
@@ -275,7 +270,7 @@
     <string name="weather_forecast_daily">Komende 7 dagen</string>
     <string name="weather_forecast_no_data">Verwachting niet beschikbaar</string>
     <string name="weather_forecast_view">Weergave van verwachting</string>
-    <string name="weather_forecast_both">Beide</string>
+    <string name="weather_forecast_both">Per uur en per dag</string>
     <string name="weather_forecast_hours_only">Alleen per uur</string>
     <string name="weather_forecast_days_only">Alleen per dag</string>
     <string name="weather_forecast_icons">Weerpictogrammen</string>
@@ -568,4 +563,46 @@
     <string name="widget_no_scenes">Er zijn geen scènes beschikbaar.</string>
     <string name="widget_scene_connect">Verbind Home Assistant om een scène te kiezen.</string>
     <string name="widget_scene_activated">Scène geactiveerd.</string>
+    <string name="fire_tv_shortcuts">Fire TV snelkoppelingen</string>
+    <string name="fire_tv_calibrate_display">Kalibreer het beeldscherm</string>
+    <string name="fire_tv_calibrate_path">Kies in de Fire TV-instellingen Beeldscherm en geluiden → Beeldscherm → Beeldscherm kalibreren.</string>
+    <string name="fire_tv_keyboard_unavailable">Afzonderlijke taalinstellingen voor het ingebouwde toetsenbord zijn niet beschikbaar op deze Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Kies in de Fire TV-instellingen Weergave en geluiden voor schermbeveiligingsopties.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Omgevingstime-out</string>
+    <string name="fire_tv_ambient_timeout_path">Kies Geavanceerde instellingen → Ambient Experience Timeout om in te stellen wanneer Fire TV naar de energiebesparende modus gaat.</string>
+    <string name="fire_tv_timeout_unavailable">Deze Fire TV geeft geen instellingenpagina voor een stroomtime-out weer.</string>
+    <string name="fire_tv_restart_path">In Mijn Fire TV kiest u Opnieuw opstarten.</string>
+    <string name="item_fire_tv_settings">Fire TV-instellingen</string>
+    <string name="fire_home_developer_steps">Als Opties voor ontwikkelaars verborgen zijn, opent u Mijn Fire TV → Info, selecteert u de apparaatnaam en drukt u zeven keer op OK.</string>
+    <string name="fire_home_enable_adb">Schakel ADB-foutopsporing in</string>
+    <string name="fire_home_adb_steps">Schakel in Mijn Fire TV → Opties voor ontwikkelaars de foutopsporing ADB in en druk vervolgens op Terug.</string>
+    <string name="fire_home_install">Download en installeer Home on Fire</string>
+    <string name="fire_home_download">Downloaden Home on Fire</string>
+    <string name="fire_home_allow_install">Geef in de instellingen van Fire TV toestemming dat Couchy onbekende apps installeert en keer dan hier terug.</string>
+    <string name="fire_home_downloading">Home on Fire downloaden…</string>
+    <string name="fire_home_handoff">Schakel de toegankelijkheidsservice in, kies Couchy Launcher als doelapp en schakel Home vervangen in.</string>
+    <string name="fire_home_unverified">Couchy kan deze kopie van Home on Fire niet verifiëren. Installeer de officiële release om door te gaan.</string>
+    <string name="fire_home_grant_failed">Fire TV heeft niet de toestemming verleend die Home on Fire nodig heeft.</string>
+    <string name="fire_home_adb_external">Deze Fire TV accepteerde de lokale ADB-verbinding niet. Gebruik de telefoongids of voer de opdracht uit vanaf een computer die is aangesloten via ADB.</string>
+    <string name="fire_home_installer_done">Na de installatie selecteert u Gereed in het installatieprogramma om terug te keren naar de wizard.</string>
+    <string name="fire_home_phone_title">Geef toestemming met je telefoon</string>
+    <string name="fire_home_phone_instructions">Scan de code met een telefoon op hetzelfde netwerk. Volg de handleiding om de opdracht uit te voeren en selecteer vervolgens hier Gereed.</string>
+    <string name="fire_home_phone_unavailable">De telefoongids heeft een lokale Wi-Fi- of Ethernet-verbinding nodig. U kunt deze opdracht uitvoeren vanaf een computer die is aangesloten via ADB en vervolgens Gereed selecteren.</string>
+    <string name="fire_home_phone_qr">QR-code voor de Home on Fire telefoongids</string>
+    <string name="fire_home_grant_pending">De toestemming ontbreekt nog steeds. Voer de opdracht uit op deze Fire TV en selecteer vervolgens opnieuw Gereed.</string>
+    <string name="fire_home_try_on_tv">Probeer het op deze tv</string>
+    <string name="fire_home_open">Home on Fire openen</string>
+    <string name="fire_home_guide_title">Instellen Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Instellen Home on Fire</string>
+    <string name="fire_home_guide_intro">Houd uw telefoon en Fire TV op hetzelfde netwerk. Laat de wizard Couchy open en zorg ervoor dat Home on Fire is geïnstalleerd en dat foutopsporing ADB is ingeschakeld.</string>
+    <string name="fire_home_guide_install">Installeer atvTools op uw telefoon.</string>
+    <string name="fire_home_guide_connect">Open atvTools en selecteer uw Fire TV. Als het niet verschijnt, voeg het dan toe met behulp van dit adres:</string>
+    <string name="fire_home_guide_address">Gebruik het IP-adres dat wordt weergegeven in de Fire TV-instellingen en poort 5555.</string>
+    <string name="fire_home_guide_authorize">Kies op de tv Toestaan ​​als Fire TV vraagt ​​om toestemming voor foutopsporing. Geef op iPhone atvTools toegang tot het lokale netwerk als daarom wordt gevraagd.</string>
+    <string name="fire_home_guide_run">Open Shell in atvTools, plak deze opdracht en voer deze uit.</string>
+    <string name="fire_home_guide_copy">Kopieer opdracht</string>
+    <string name="fire_home_guide_copied">Gekopieerd.</string>
+    <string name="fire_home_guide_manual_copy">Houd uw vinger op de geselecteerde opdracht en tik vervolgens op Kopiëren.</string>
+    <string name="fire_home_guide_finish">Selecteer Gereed op de tv. Wanneer Couchy de toestemming verifieert, kiest u Open Home on Fire, schakelt u de toegankelijkheidsservice in en selecteert u Couchy Launcher als de doelapp.</string>
 </resources>

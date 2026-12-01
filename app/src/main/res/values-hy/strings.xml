@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Տեսանյութի հոսք</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d ր</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Ցանց</string>
     <string name="cd_settings">Կարգավորումներ</string>
     <string name="cd_weather">Եղանակ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Հավաքածու</string>
     <string name="aerial_restart_playback">Վերագործարկեք օդային նվագարկումը</string>
     <string name="speed_label">Նվագարկման արագություն</string>
-    <string name="aerial_src_all">Բոլորը (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Համայնք 1 (20)</string>
-    <string name="aerial_src_comm2">Համայնք 2 (18)</string>
+    <string name="aerial_src_all">Բոլորը</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Համայնք %1$d</string>
     <string name="color_gradient">Գույնի գրադիենտ</string>
     <string name="preset_label">Գույնի նախադրված</string>
     <string name="pick_video">Ընտրեք տեսանյութ…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Ընտրեք մեկ կամ մի քանի լուսանկար՝ խառնված նվագարկման համար:</string>
     <string name="pick_photo_folder_sub">Ցույց տվեք այս թղթապանակից լուսանկարները խառնված հերթականությամբ:</string>
     <string name="screensaver_section">Էկրանապահ</string>
-    <string name="aerial_title">Aerial Views</string>
     <string name="aerial_install_sub">Տեղադրված չէ. ստացեք այն Play Store-ից</string>
     <string name="aerial_open_sub">Բացեք հավելվածը՝ դրա տեսանյութերն ու կարգավորումները կառավարելու համար</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Հաջորդ 7 օր</string>
     <string name="weather_forecast_no_data">Կանխատեսումն անհասանելի է</string>
     <string name="weather_forecast_view">Կանխատեսման դիտում</string>
-    <string name="weather_forecast_both">Երկուսն էլ</string>
+    <string name="weather_forecast_both">Ժամային և օրական</string>
     <string name="weather_forecast_hours_only">Միայն ժամային</string>
     <string name="weather_forecast_days_only">Միայն օրական</string>
     <string name="weather_forecast_icons">Կանխատեսման պատկերակներ</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Տեսարաններ չկան։</string>
     <string name="widget_scene_connect">Միացրեք Home Assistant՝ տեսարան ընտրելու համար:</string>
     <string name="widget_scene_activated">Տեսարանը ակտիվացված է։</string>
+    <string name="fire_tv_shortcuts">Fire TV դյուրանցումներ</string>
+    <string name="fire_tv_calibrate_display">Կալիբրացնել ցուցադրումը</string>
+    <string name="fire_tv_calibrate_path">Fire TV կարգավորումներում ընտրեք Ցուցադրել և հնչյուններ → Ցուցադրել → Կալիբրացնել էկրանը:</string>
+    <string name="fire_tv_keyboard_unavailable">Ներկառուցված ստեղնաշարի առանձին լեզվի կարգավորումներ հասանելի չեն այս Fire TV-ում:</string>
+    <string name="fire_tv_screensaver_path">Fire TV կարգավորումներում ընտրեք Ցուցադրել և հնչյուններ էկրանապահի ընտրանքների համար:</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Շրջակա միջավայրի դադար</string>
+    <string name="fire_tv_ambient_timeout_path">Ընտրեք Ընդլայնված կարգավորումներ → Շրջակա միջավայրի փորձառության ժամանակի դադար՝ կարգավորելու համար, երբ Fire TV-ը մտնի Ցածր էներգիայի ռեժիմ:</string>
+    <string name="fire_tv_timeout_unavailable">Այս Fire TV-ը չի ցուցադրում հոսանքի անջատման կարգավորումների էջը:</string>
+    <string name="fire_tv_restart_path">Իմ Fire TV-ում ընտրեք Վերագործարկեք:</string>
+    <string name="item_fire_tv_settings">Fire TV կարգավորումներ</string>
+    <string name="fire_home_developer_steps">Եթե Developer Options-ը թաքցված է, բացեք Իմ Fire TV → About, ընտրեք սարքի անունը և սեղմեք OK յոթ անգամ:</string>
+    <string name="fire_home_enable_adb">Միացնել ADB վրիպազերծումը</string>
+    <string name="fire_home_adb_steps">Իմ Fire TV → Developer Options բաժնում միացրեք ADB Debugging-ը, ապա սեղմեք Հետ:</string>
+    <string name="fire_home_install">Ներբեռնեք և տեղադրեք Home on Fire</string>
+    <string name="fire_home_download">Ներբեռնեք Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV կարգավորումներում թույլատրեք Couchy-ին տեղադրել անհայտ հավելվածներ, այնուհետև վերադարձեք այստեղ:</string>
+    <string name="fire_home_downloading">Ներբեռնվում է Home on Fire…</string>
+    <string name="fire_home_handoff">Միացրեք մատչելիության ծառայությունը, ընտրեք Couchy Launcher որպես թիրախային հավելված և միացրեք Replace Home:</string>
+    <string name="fire_home_unverified">Couchy-ը չկարողացավ հաստատել Home on Fire-ի այս պատճենը: Շարունակելու համար տեղադրեք պաշտոնական թողարկումը:</string>
+    <string name="fire_home_grant_failed">Fire TV-ը չի տրամադրել Home on Fire-ի կարիքները:</string>
+    <string name="fire_home_adb_external">Այս Fire TV-ը չէր ընդունում տեղական ADB կապը: Օգտագործեք հեռախոսի ուղեցույցը կամ գործարկեք հրամանը ADB-ով միացված համակարգչից:</string>
+    <string name="fire_home_installer_done">Տեղադրելուց հետո տեղադրիչում ընտրեք Կատարված՝ մոգին վերադառնալու համար:</string>
+    <string name="fire_home_phone_title">Թույլտվություն տրամադրեք ձեր հեռախոսով</string>
+    <string name="fire_home_phone_instructions">Սկանավորեք կոդը նույն ցանցի հեռախոսով: Հրամանը գործարկելու համար հետևեք ուղեցույցին, այնուհետև այստեղ ընտրեք Կատարված:</string>
+    <string name="fire_home_phone_unavailable">Հեռախոսի ուղեցույցին անհրաժեշտ է տեղական Wi-Fi կամ Ethernet կապ: Դուք կարող եք գործարկել այս հրամանը ADB-ով միացված համակարգչից, այնուհետև ընտրել Կատարված:</string>
+    <string name="fire_home_phone_qr">QR կոդը Home on Fire հեռախոսի ուղեցույցի համար</string>
+    <string name="fire_home_grant_pending">Թույլտվությունը դեռ բացակայում է։ Գործարկեք հրամանը այս Fire TV-ի վրա, այնուհետև նորից ընտրեք Կատարված:</string>
+    <string name="fire_home_try_on_tv">Փորձեք այս հեռուստացույցով</string>
+    <string name="fire_home_open">Բացել Home on Fire</string>
+    <string name="fire_home_guide_title">Կարգավորել Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Կարգավորել Home on Fire</string>
+    <string name="fire_home_guide_intro">Պահեք ձեր հեռախոսը և Fire TV-ը նույն ցանցում: Բաց թողեք Couchy մոգը և համոզվեք, որ Home on Fire-ը տեղադրված է և ADB վրիպազերծումը միացված է:</string>
+    <string name="fire_home_guide_install">Տեղադրեք atvTools-ը ձեր հեռախոսում:</string>
+    <string name="fire_home_guide_connect">Բացեք atvTools և ընտրեք ձեր Fire TV-ը: Եթե այն չի հայտնվում, ավելացրեք այն՝ օգտագործելով այս հասցեն.</string>
+    <string name="fire_home_guide_address">Օգտագործեք IP հասցեն, որը ցույց է տրված Fire TV կարգավորումներում և 5555 միացքում:</string>
+    <string name="fire_home_guide_authorize">Հեռուստացույցում ընտրեք Թույլատրել, եթե Fire TV-ը խնդրում է թույլատրել վրիպազերծումը: iPhone-ում թույլատրեք atvTools-ին մուտք գործել տեղական ցանց, եթե ձեզ հուշեն:</string>
+    <string name="fire_home_guide_run">atvTools-ում բացեք Shell-ը, տեղադրեք այս հրամանը և գործարկեք այն:</string>
+    <string name="fire_home_guide_copy">Պատճենել հրամանը</string>
+    <string name="fire_home_guide_copied">Պատճենվել է։</string>
+    <string name="fire_home_guide_manual_copy">Հպեք և պահեք ընտրված հրամանը, այնուհետև կտտացրեք Պատճենել:</string>
+    <string name="fire_home_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված: Երբ Couchy-ը հաստատի թույլտվությունը, ընտրեք Բաց Home on Fire-ը, միացրեք դրա հասանելիության ծառայությունը և ընտրեք Couchy Launcher որպես թիրախային հավելված:</string>
 </resources>

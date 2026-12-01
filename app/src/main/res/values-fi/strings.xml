@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Suoratoistovideo</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Verkko</string>
     <string name="cd_settings">Asetukset</string>
     <string name="cd_weather">Sää</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Kokoelma</string>
     <string name="aerial_restart_playback">Aloita antennitoisto uudelleen</string>
     <string name="speed_label">Toistonopeus</string>
-    <string name="aerial_src_all">Kaikki (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Yhteisö 1 (20)</string>
-    <string name="aerial_src_comm2">Yhteisö 2 (18)</string>
+    <string name="aerial_src_all">Kaikki</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Yhteisö %1$d</string>
     <string name="color_gradient">Värigradientti</string>
     <string name="preset_label">Väri esiasetus</string>
     <string name="pick_video">Valitse video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Valitse yksi tai useampi valokuva satunnaistoistoa varten.</string>
     <string name="pick_photo_folder_sub">Näytä kuvat tästä kansiosta satunnaisessa järjestyksessä.</string>
     <string name="screensaver_section">Näytönsäästäjä</string>
-    <string name="aerial_title">Ilmanäkymät</string>
     <string name="aerial_install_sub">Ei asennettu – hanki se Play Kaupasta</string>
     <string name="aerial_open_sub">Avaa sovellus hallita sen videoita ja asetuksia</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Seuraavat 7 päivää</string>
     <string name="weather_forecast_no_data">Ennuste ei saatavilla</string>
     <string name="weather_forecast_view">Ennuste näkymä</string>
-    <string name="weather_forecast_both">Molemmat</string>
+    <string name="weather_forecast_both">Tunneittain ja päivittäin</string>
     <string name="weather_forecast_hours_only">Vain tunneittain</string>
     <string name="weather_forecast_days_only">Vain päivittäin</string>
     <string name="weather_forecast_icons">Ennustekuvakkeet</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Mitään kohtauksia ei ole saatavilla.</string>
     <string name="widget_scene_connect">Yhdistä Home Assistant valitaksesi kohtauksen.</string>
     <string name="widget_scene_activated">Kohtaus aktivoitu.</string>
+    <string name="fire_tv_shortcuts">Fire TV pikanäppäimet</string>
+    <string name="fire_tv_calibrate_display">Kalibroi näyttö</string>
+    <string name="fire_tv_calibrate_path">Valitse Fire TV-asetuksista Näyttö ja äänet → Näyttö → Kalibroi näyttö.</string>
+    <string name="fire_tv_keyboard_unavailable">Sisäänrakennetun näppäimistön erilliset kieliasetukset eivät ole käytettävissä tässä Fire TV:ssa.</string>
+    <string name="fire_tv_screensaver_path">Valitse Fire TV-asetuksista Näyttö ja äänet näytönsäästäjävaihtoehtoja varten.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Ympäristön aikakatkaisu</string>
+    <string name="fire_tv_ambient_timeout_path">Valitse Lisäasetukset → Ambient Experience Timeout määrittääksesi, milloin Fire TV siirtyy virransäästötilaan.</string>
+    <string name="fire_tv_timeout_unavailable">Tämä Fire TV ei paljasta virrankatkaisuasetussivua.</string>
+    <string name="fire_tv_restart_path">Valitse My Fire TV -kohdassa Käynnistä uudelleen.</string>
+    <string name="item_fire_tv_settings">Fire TV asetukset</string>
+    <string name="fire_home_developer_steps">Jos Kehittäjäasetukset on piilotettu, avaa Oma Fire TV → Tietoja, valitse laitteen nimi ja paina OK seitsemän kertaa.</string>
+    <string name="fire_home_enable_adb">Ota ADB -virheenkorjaus käyttöön</string>
+    <string name="fire_home_adb_steps">Ota ADB-virheenkorjaus käyttöön kohdassa Oma Fire TV → Kehittäjäasetukset ja paina sitten Takaisin.</string>
+    <string name="fire_home_install">Lataa ja asenna Home on Fire</string>
+    <string name="fire_home_download">Lataa Home on Fire</string>
+    <string name="fire_home_allow_install">Salli Fire TV-asetuksissa Couchy asentaa tuntemattomia sovelluksia ja palaa sitten tänne.</string>
+    <string name="fire_home_downloading">Ladataan Home on Fire…</string>
+    <string name="fire_home_handoff">Ota esteettömyyspalvelu käyttöön, valitse Couchy Launcher kohdesovellukseksi ja ota käyttöön Replace Home.</string>
+    <string name="fire_home_unverified">Couchy ei voinut vahvistaa tätä kopiota Home on Fire:stä. Asenna virallinen julkaisu jatkaaksesi.</string>
+    <string name="fire_home_grant_failed">Fire TV ei myöntänyt Home on Fire tarvitsemaa lupaa.</string>
+    <string name="fire_home_adb_external">Tämä Fire TV ei hyväksynyt paikallista ADB-yhteyttä. Käytä puhelinopasta tai suorita komento ADB:n kautta yhdistetystä tietokoneesta.</string>
+    <string name="fire_home_installer_done">Asennuksen jälkeen palaa ohjattuun toimintoon valitsemalla asennusohjelmassa Valmis.</string>
+    <string name="fire_home_phone_title">Anna lupa puhelimellasi</string>
+    <string name="fire_home_phone_instructions">Skannaa koodi samassa verkossa olevalla puhelimella. Suorita komento ohjeiden mukaan ja valitse sitten Valmis tästä.</string>
+    <string name="fire_home_phone_unavailable">Puhelinopas tarvitsee paikallisen Wi-Fi- tai Ethernet-liitännän. Voit suorittaa tämän komennon ADB:n kautta yhdistetystä tietokoneesta ja valita sitten Valmis.</string>
+    <string name="fire_home_phone_qr">QR koodi Home on Fire puhelinoppaalle</string>
+    <string name="fire_home_grant_pending">Lupa puuttuu edelleen. Suorita komento tälle Fire TV:lle ja valitse sitten uudelleen Valmis.</string>
+    <string name="fire_home_try_on_tv">Kokeile tässä televisiossa</string>
+    <string name="fire_home_open">Avaa Home on Fire</string>
+    <string name="fire_home_guide_title">Määritä Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Määritä Home on Fire</string>
+    <string name="fire_home_guide_intro">Pidä puhelimesi ja Fire TV samassa verkossa. Jätä ohjattu Couchy-toiminto auki ja varmista, että Home on Fire on asennettu ja ADB -virheenkorjaus on käytössä.</string>
+    <string name="fire_home_guide_install">Asenna atvTools puhelimeesi.</string>
+    <string name="fire_home_guide_connect">Avaa atvTools ja valitse Fire TV. Jos se ei näy, lisää se tällä osoitteella:</string>
+    <string name="fire_home_guide_address">Käytä IP-osoitetta, joka näkyy Fire TV-asetuksissa, ja porttia 5555.</string>
+    <string name="fire_home_guide_authorize">Valitse televisiossa Salli, jos Fire TV pyytää lupaa virheenkorjaukseen. Salli iPhone:n atvTools käyttää paikallisverkkoa pyydettäessä.</string>
+    <string name="fire_home_guide_run">Avaa atvTools:ssa Shell, liitä tämä komento ja suorita se.</string>
+    <string name="fire_home_guide_copy">Kopioi komento</string>
+    <string name="fire_home_guide_copied">Kopioitu.</string>
+    <string name="fire_home_guide_manual_copy">Kosketa ja pidä valittua komentoa ja napauta sitten Kopioi.</string>
+    <string name="fire_home_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Avaa Home on Fire, ota sen esteettömyyspalvelu käyttöön ja valitse Couchy Launcher kohdesovellukseksi.</string>
 </resources>

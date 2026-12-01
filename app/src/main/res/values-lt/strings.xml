@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Srautinis vaizdo įrašas</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tinklas</string>
     <string name="cd_settings">Nustatymai</string>
     <string name="cd_weather">Orai</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Kolekcija</string>
     <string name="aerial_restart_playback">Iš naujo paleiskite atkūrimą iš oro</string>
     <string name="speed_label">Atkūrimo greitis</string>
-    <string name="aerial_src_all">Visi (289)</string>
-    <string name="aerial_src_apple">„Apple“ (139)</string>
-    <string name="aerial_src_amazon">„Amazon“ (112)</string>
-    <string name="aerial_src_comm1">1 bendruomenė (20)</string>
-    <string name="aerial_src_comm2">2 bendruomenė (18)</string>
+    <string name="aerial_src_all">Visi</string>
+    <string name="aerial_src_apple">„Apple“</string>
+    <string name="aerial_src_amazon">„Amazon“</string>
+    <string name="aerial_src_community">%1$d bendruomenė</string>
     <string name="color_gradient">Spalvų gradientas</string>
     <string name="preset_label">Iš anksto nustatyta spalva</string>
     <string name="pick_video">Pasirinkite vaizdo įrašą…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Pasirinkite vieną ar daugiau nuotraukų, kad būtų atkurta maišoma.</string>
     <string name="pick_photo_folder_sub">Rodyti nuotraukas iš šio aplanko sumaišyta tvarka.</string>
     <string name="screensaver_section">Ekrano užsklanda</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Neįdiegta – gaukite jį iš „Play“ parduotuvės</string>
     <string name="aerial_open_sub">Atidarykite programą, kad galėtumėte tvarkyti jos vaizdo įrašus ir nustatymus</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Kitas 7 dienas</string>
     <string name="weather_forecast_no_data">Prognozė nepasiekiama</string>
     <string name="weather_forecast_view">Prognozės vaizdas</string>
-    <string name="weather_forecast_both">Abu</string>
+    <string name="weather_forecast_both">Pagal valandas ir dienas</string>
     <string name="weather_forecast_hours_only">Tik kas valandą</string>
     <string name="weather_forecast_days_only">Tik kasdien</string>
     <string name="weather_forecast_icons">Prognozės piktogramos</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Sienų nėra.</string>
     <string name="widget_scene_connect">Prijunkite Home Assistant, kad pasirinktumėte sceną.</string>
     <string name="widget_scene_activated">Scena suaktyvinta.</string>
+    <string name="fire_tv_shortcuts">Fire TV spartieji klavišai</string>
+    <string name="fire_tv_calibrate_display">Kalibruoti ekraną</string>
+    <string name="fire_tv_calibrate_path">Fire TV nustatymuose pasirinkite Ekranas ir garsai → Ekranas → Kalibruoti ekraną.</string>
+    <string name="fire_tv_keyboard_unavailable">Šiame Fire TV negalimi atskiri integruotos klaviatūros kalbos nustatymai.</string>
+    <string name="fire_tv_screensaver_path">Fire TV nustatymuose pasirinkite Ekranas ir garsai, kad pamatytumėte ekrano užsklandos parinktis.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Aplinkos skirtasis laikas</string>
+    <string name="fire_tv_ambient_timeout_path">Pasirinkite Advanced Settings → Ambient Experience Timeout, kad nustatytumėte, kada Fire TV persijungia į mažos galios režimą.</string>
+    <string name="fire_tv_timeout_unavailable">Šiame Fire TV nėra puslapio, kuriame galima nustatyti, po kiek laiko įjungiamas energijos taupymas.</string>
+    <string name="fire_tv_restart_path">Skiltyje „Mano Fire TV“ pasirinkite „Paleisti iš naujo“.</string>
+    <string name="item_fire_tv_settings">Fire TV nustatymai</string>
+    <string name="fire_home_developer_steps">Jei kūrėjo parinktys paslėptos, atidarykite Mano Fire TV → Apie, pasirinkite įrenginio pavadinimą ir septynis kartus paspauskite OK.</string>
+    <string name="fire_home_enable_adb">Įgalinti ADB derinimą</string>
+    <string name="fire_home_adb_steps">Atidarykite „Mano Fire TV“ → „Kūrėjo parinktys“, įjunkite ADB derinimą ir paspauskite grįžimo mygtuką.</string>
+    <string name="fire_home_install">Atsisiųsti ir įdiegti Home on Fire</string>
+    <string name="fire_home_download">Atsisiųsti Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV nustatymuose leiskite Couchy įdiegti nežinomas programas, tada grįžkite čia.</string>
+    <string name="fire_home_downloading">Atsisiunčiama Home on Fire…</string>
+    <string name="fire_home_handoff">Įgalinkite pritaikymo neįgaliesiems paslaugą, pasirinkite Couchy Launcher kaip tikslinę programą ir įjunkite Replace Home.</string>
+    <string name="fire_home_unverified">Couchy nepavyko patikrinti šios Home on Fire kopijos. Norėdami tęsti, įdiekite oficialią versiją.</string>
+    <string name="fire_home_grant_failed">Fire TV nesuteikė leidimo, kurio reikia Home on Fire.</string>
+    <string name="fire_home_adb_external">Šis Fire TV nepriėmė vietinio ADB ryšio. Naudokite telefono vadovą arba paleiskite komandą iš kompiuterio, prijungto per ADB.</string>
+    <string name="fire_home_installer_done">Įdiegę programą diegimo lange pasirinkite „Atlikta“, kad grįžtumėte į sąranką.</string>
+    <string name="fire_home_phone_title">Suteikite leidimą telefonu</string>
+    <string name="fire_home_phone_instructions">Nuskaitykite kodą telefonu, prijungtu prie to paties tinklo. Vykdykite vadovo nurodymus, paleiskite komandą ir čia pasirinkite „Atlikta“.</string>
+    <string name="fire_home_phone_unavailable">Telefono vadovui reikalingas vietinis Wi-Fi arba Ethernet ryšys. Šią komandą galite paleisti iš kompiuterio, prijungto per ADB, tada pasirinkite Atlikta.</string>
+    <string name="fire_home_phone_qr">Home on Fire vadovo telefonui QR kodas</string>
+    <string name="fire_home_grant_pending">The permission is still missing. Vykdykite komandą šiuo Fire TV, tada dar kartą pasirinkite Atlikta.</string>
+    <string name="fire_home_try_on_tv">Išbandykite šį televizorių</string>
+    <string name="fire_home_open">Atidaryti Home on Fire</string>
+    <string name="fire_home_guide_title">Nustatyti Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Nustatyti Home on Fire</string>
+    <string name="fire_home_guide_intro">Prijunkite telefoną ir Fire TV prie to paties tinklo. Neuždarykite Couchy sąrankos vediklio ir įsitikinkite, kad Home on Fire įdiegta, o ADB derinimas įjungtas.</string>
+    <string name="fire_home_guide_install">Įdiekite atvTools telefone.</string>
+    <string name="fire_home_guide_connect">Atidarykite atvTools ir pasirinkite savo Fire TV. Jei įrenginio nėra sąraše, pridėkite jį šiuo adresu:</string>
+    <string name="fire_home_guide_address">Naudokite Fire TV nustatymuose rodomą IP adresą ir 5555 prievadą.</string>
+    <string name="fire_home_guide_authorize">Televizoriuje pasirinkite Leisti, jei Fire TV prašo leisti derinti. On iPhone, allow atvTools to access the local network if prompted.</string>
+    <string name="fire_home_guide_run">atvTools atidarykite „Shell“, įklijuokite šią komandą ir paleiskite.</string>
+    <string name="fire_home_guide_copy">Kopijuoti komandą</string>
+    <string name="fire_home_guide_copied">Nukopijuota.</string>
+    <string name="fire_home_guide_manual_copy">Palieskite ir palaikykite pasirinktą komandą, tada bakstelėkite „Kopijuoti“.</string>
+    <string name="fire_home_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Atidaryti Home on Fire, įgalinkite pritaikymo neįgaliesiems paslaugą ir pasirinkite Couchy Launcher kaip tikslinę programą.</string>
 </resources>

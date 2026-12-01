@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">လွှင့်ဗီဒီယို</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d မိနစ်</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ကွန်ရက်</string>
     <string name="cd_settings">ဆက်တင်များ</string>
     <string name="cd_weather">ရာသီဥတု</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">စုစည်းမှု</string>
     <string name="aerial_restart_playback">ဝေဟင်မှ ပြန်ဖွင့်ခြင်းကို ပြန်လည်စတင်ပါ။</string>
     <string name="speed_label">ပြန်ဖွင့်နှုန်း</string>
-    <string name="aerial_src_all">(၂၈၉)လုံး၊</string>
-    <string name="aerial_src_apple">Apple (၁၃၉)၊</string>
-    <string name="aerial_src_amazon">အမေဇုန် (၁၁၂)၊</string>
-    <string name="aerial_src_comm1">အဝန်း ၁ (၂၀)၊</string>
-    <string name="aerial_src_comm2">အစုအဖွဲ့ (၁၈) ၂၊</string>
+    <string name="aerial_src_all">အားလုံး</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">အမေဇုန်</string>
+    <string name="aerial_src_community">အဝန်း %1$d</string>
     <string name="color_gradient">အရောင်ခြယ်မှု</string>
     <string name="preset_label">အရောင် ကြိုတင်သတ်မှတ်ထားသည်။</string>
     <string name="pick_video">ဗီဒီယိုကို ရွေးပါ...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">တွဲ၍ပြန်ဖွင့်ရန် ဓာတ်ပုံတစ်ပုံ သို့မဟုတ် တစ်ခုထက်ပိုသောပုံကို ရွေးပါ။</string>
     <string name="pick_photo_folder_sub">ဤဖိုင်တွဲမှ ဓာတ်ပုံများကို တိုတိုတုတ်တုတ်ဖြင့် ပြပါ။</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">ဝေဟင်မြင်ကွင်းများ</string>
     <string name="aerial_install_sub">ထည့်သွင်းမထားပါ — Play Store မှ ရယူပါ။</string>
     <string name="aerial_open_sub">၎င်း၏ဗီဒီယိုများနှင့် ဆက်တင်များကို စီမံခန့်ခွဲရန် အက်ပ်ကိုဖွင့်ပါ။</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">နောက် ၇ ရက်</string>
     <string name="weather_forecast_no_data">ခန့်မှန်းချက် မရနိုင်ပါ။</string>
     <string name="weather_forecast_view">ခန့်မှန်းချက်မြင်ကွင်း</string>
-    <string name="weather_forecast_both">နှစ်မျိုးလုံး</string>
+    <string name="weather_forecast_both">နာရီအလိုက်နှင့် နေ့စဉ်</string>
     <string name="weather_forecast_hours_only">နာရီအလိုက်သာ</string>
     <string name="weather_forecast_days_only">နေ့စဉ်သာ</string>
     <string name="weather_forecast_icons">ခန့်မှန်းချက် သင်္ကေတများ</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">မြင်ကွင်းများ မရရှိနိုင်ပါ။</string>
     <string name="widget_scene_connect">မြင်ကွင်းတစ်ခုကို ရွေးချယ်ရန် Home Assistant ကို ချိတ်ဆက်ပါ။</string>
     <string name="widget_scene_activated">မြင်ကွင်းရပါပြီ။</string>
+    <string name="fire_tv_shortcuts">Fire TV ဖြတ်လမ်းများ</string>
+    <string name="fire_tv_calibrate_display">ပြသမှုကို ချိန်ညှိပါ။</string>
+    <string name="fire_tv_calibrate_path">Fire TV ဆက်တင်များတွင်၊ Display &amp; Sounds → Display → Calibrate Display ကို ရွေးချယ်ပါ။</string>
+    <string name="fire_tv_keyboard_unavailable">built-in ကီးဘုတ်အတွက် သီးခြားဘာသာစကားဆက်တင်များကို ဤ Fire TV တွင် မရနိုင်ပါ။</string>
+    <string name="fire_tv_screensaver_path">Fire TV ဆက်တင်များတွင်၊ မျက်နှာပြင်အားထိန်းရွေးချယ်မှုများအတွက် Display &amp; Sounds ကို ရွေးပါ။</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">ပတ်ဝန်းကျင်တွင် အချိန်ကုန်သည်။</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV ပါဝါမုဒ်သို့ ဝင်ရောက်သောအခါ သတ်မှတ်ရန် အဆင့်မြင့် ဆက်တင်များ → ပတ်ဝန်းကျင် အတွေ့အကြုံ အချိန်ကုန်ခြင်းကို ရွေးပါ။</string>
+    <string name="fire_tv_timeout_unavailable">ဤ Fire TV သည် ပါဝါကုန်ဆုံးချိန်ဆက်တင်များစာမျက်နှာကို မဖော်ပြပါ။</string>
+    <string name="fire_tv_restart_path">My Fire TV တွင် Restart ကိုရွေးချယ်ပါ။</string>
+    <string name="item_fire_tv_settings">Fire TV ဆက်တင်များ</string>
+    <string name="fire_home_developer_steps">Developer Options များကို ဖျောက်ထားပါက My Fire TV → About ကိုဖွင့်ပါ၊ စက်ပစ္စည်းအမည်ကို ရွေးချယ်ပြီး OK ခုနစ်ကြိမ်နှိပ်ပါ။</string>
+    <string name="fire_home_enable_adb">ADB အမှားရှာပြင်ခြင်းကို ဖွင့်ပါ။</string>
+    <string name="fire_home_adb_steps">ကျွန်ုပ်၏ Fire TV → Developer Options တွင်၊ ADB Debugging ကိုဖွင့်ပါ၊ ထို့နောက် Back ကိုနှိပ်ပါ။</string>
+    <string name="fire_home_install">Home on Fire ကိုဒေါင်းလုဒ်လုပ်ပြီး ထည့်သွင်းပါ</string>
+    <string name="fire_home_download">ဒေါင်းလုဒ်လုပ်ပါ Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV ဆက်တင်များတွင်၊ Couchy အမည်မသိအက်ပ်များကို ထည့်သွင်းခွင့်ပြုပါ၊ ထို့နောက် ဤနေရာတွင် ပြန်ပါ။</string>
+    <string name="fire_home_downloading">Home on Fire ကို ဒေါင်းလုဒ်လုပ်နေသည်...</string>
+    <string name="fire_home_handoff">အများသုံးစွဲနိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ပါ၊ ပစ်မှတ်အက်ပ်အဖြစ် Couchy Launcher ကိုရွေးချယ်ပြီး ပင်မကိုအစားထိုးခြင်းကိုဖွင့်ပါ။</string>
+    <string name="fire_home_unverified">Couchy ဤ Home on Fire ၏ မိတ္တူကို အတည်မပြုနိုင်ပါ။ ဆက်လုပ်ရန် တရားဝင်ထုတ်လွှတ်မှုကို ထည့်သွင်းပါ။</string>
+    <string name="fire_home_grant_failed">Fire TV သည် Home on Fire လိုအပ်ချက်များကို ခွင့်ပြုချက်မပေးပါ။</string>
+    <string name="fire_home_adb_external">ဤ Fire TV သည် ဒေသတွင်း ADB ချိတ်ဆက်မှုကို လက်မခံပါ။ ဖုန်းလမ်းညွှန်ကို အသုံးပြုပါ သို့မဟုတ် ADB နှင့်ချိတ်ဆက်ထားသော ကွန်ပျူတာမှ ညွှန်ကြားချက်ကို အသုံးပြုပါ။</string>
+    <string name="fire_home_installer_done">ထည့်သွင်းပြီးနောက် wizard သို့ပြန်သွားရန် installer တွင် Done ကိုရွေးချယ်ပါ။</string>
+    <string name="fire_home_phone_title">သင့်ဖုန်းဖြင့် ခွင့်ပြုချက်ပေးပါ။</string>
+    <string name="fire_home_phone_instructions">ကွန်ရက်တစ်ခုတည်းရှိ ဖုန်းတစ်လုံးဖြင့် ကုဒ်ကို စကင်ဖတ်ပါ။ ညွှန်ကြားချက်ကို လုပ်ဆောင်ရန် လမ်းညွှန်ကို လိုက်နာပါ၊ ထို့နောက် Done here ကို ရွေးပါ။</string>
+    <string name="fire_home_phone_unavailable">ဖုန်းလမ်းညွှန်သည် ဒေသတွင်း Wi-Fi သို့မဟုတ် အီသာနက်ချိတ်ဆက်မှု လိုအပ်သည်။ ADB နှင့် ချိတ်ဆက်ထားသော ကွန်ပျူတာမှ ဤအမိန့်ကို သင် run နိုင်ပြီး၊ ထို့နောက် Done ကို ရွေးပါ။</string>
+    <string name="fire_home_phone_qr">Home on Fire ဖုန်းလမ်းညွှန်အတွက် QR ကုဒ်</string>
+    <string name="fire_home_grant_pending">ခွင့်ပြုချက်မရသေးပါ။ ဤ Fire TV ပေါ်ရှိ command ကို run ပြီးနောက် Done again ကိုရွေးချယ်ပါ။</string>
+    <string name="fire_home_try_on_tv">ဒီ TV မှာစမ်းကြည့်ပါ။</string>
+    <string name="fire_home_open">Home on Fire ကိုဖွင့်ပါ</string>
+    <string name="fire_home_guide_title">Home on Fire ကို စနစ်ထည့်သွင်းပါ · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Home on Fire စနစ်ထည့်သွင်းရန်</string>
+    <string name="fire_home_guide_intro">သင့်ဖုန်းနှင့် Fire TV ကို ကွန်ရက်တစ်ခုတည်းတွင် ထားပါ။ Couchy wizard ကိုဖွင့်ပြီး Home on Fire ကို ထည့်သွင်းပြီး ADB အမှားရှာပြင်ခြင်းကို ဖွင့်ထားကြောင်း သေချာပါစေ။</string>
+    <string name="fire_home_guide_install">သင့်ဖုန်းတွင် atvTools ကို ထည့်သွင်းပါ။</string>
+    <string name="fire_home_guide_connect">atvTools ကိုဖွင့်ပြီး သင်၏ Fire TV ကို ရွေးပါ။ မပေါ်ပါက၊ ဤလိပ်စာကို အသုံးပြု၍ ထည့်ပါ-</string>
+    <string name="fire_home_guide_address">Fire TV ဆက်တင်များနှင့် ပို့တ် 5555 တွင် ပြသထားသည့် IP လိပ်စာကို အသုံးပြုပါ။</string>
+    <string name="fire_home_guide_authorize">တီဗီတွင်၊ Fire TV အမှားရှာပြင်ခြင်းကို ခွင့်ပြုရန် တောင်းဆိုပါက Allow ကို ရွေးပါ။ iPhone တွင်၊ သတိပေးခံရပါက atvTools အား ဒေသတွင်းကွန်ရက်သို့ ဝင်ရောက်ခွင့်ပြုပါ။</string>
+    <string name="fire_home_guide_run">atvTools တွင် Shell ကိုဖွင့်ပါ၊ ဤအမိန့်ကို ကူးထည့်ကာ ၎င်းကို လုပ်ဆောင်ပါ။</string>
+    <string name="fire_home_guide_copy">အမိန့်ကို ကူးယူပါ။</string>
+    <string name="fire_home_guide_copied">ကူးယူသည်။</string>
+    <string name="fire_home_guide_manual_copy">ရွေးချယ်ထားသော အမိန့်ကို နှိပ်ပြီး ဖိထားပါ၊ ထို့နောက် Copy ကိုနှိပ်ပါ။</string>
+    <string name="fire_home_guide_finish">TV တွင် Done ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသည့်အခါ၊ Open Home on Fire ကိုရွေးချယ်ပါ၊ ၎င်း၏ဝင်ရောက်နိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ကာ Couchy Launcher ကို ပစ်မှတ်အက်ပ်အဖြစ် ရွေးချယ်ပါ။</string>
 </resources>

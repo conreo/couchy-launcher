@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Transmetimi i videos</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Rrjeti</string>
     <string name="cd_settings">Cilësimet</string>
     <string name="cd_weather">Moti</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Mbledhja</string>
     <string name="aerial_restart_playback">Rinis riprodhimin e ajrit</string>
     <string name="speed_label">Shpejtësia e riprodhimit</string>
-    <string name="aerial_src_all">Të gjitha (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komuniteti 1 (20)</string>
-    <string name="aerial_src_comm2">Komuniteti 2 (18)</string>
+    <string name="aerial_src_all">Të gjitha</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Komuniteti %1$d</string>
     <string name="color_gradient">Gradient ngjyrash</string>
     <string name="preset_label">Paracaktuar ngjyra</string>
     <string name="pick_video">Zgjidh një video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Zgjidhni një ose më shumë foto për riprodhim të përzier.</string>
     <string name="pick_photo_folder_sub">Shfaq fotografitë nga kjo dosje në rend të përzier.</string>
     <string name="screensaver_section">Mbrojtësi i ekranit</string>
-    <string name="aerial_title">Aerial Views</string>
     <string name="aerial_install_sub">Nuk është instaluar — merrni atë nga Play Store</string>
     <string name="aerial_open_sub">Hap aplikacionin për të menaxhuar videot dhe cilësimet e tij</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">7 ditët e ardhshme</string>
     <string name="weather_forecast_no_data">Parashikimi i padisponueshëm</string>
     <string name="weather_forecast_view">Pamja e parashikimit</string>
-    <string name="weather_forecast_both">te dyja</string>
+    <string name="weather_forecast_both">Për orë dhe për ditë</string>
     <string name="weather_forecast_hours_only">Vetëm për orë</string>
     <string name="weather_forecast_days_only">Vetëm çdo ditë</string>
     <string name="weather_forecast_icons">Ikonat e parashikimit</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Nuk ka skena të disponueshme.</string>
     <string name="widget_scene_connect">Lidhni Home Assistant për të zgjedhur një skenë.</string>
     <string name="widget_scene_activated">Skena u aktivizua.</string>
+    <string name="fire_tv_shortcuts">shkurtoret Fire TV</string>
+    <string name="fire_tv_calibrate_display">Kalibroni ekranin</string>
+    <string name="fire_tv_calibrate_path">Në cilësimet e Fire TV, zgjidhni Ekrani dhe tingujt → Ekrani → Kalibroni ekranin.</string>
+    <string name="fire_tv_keyboard_unavailable">Cilësimet e veçanta të gjuhës për tastierën e integruar nuk janë të disponueshme në këtë Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Në cilësimet e Fire TV, zgjidhni Ekrani dhe Tingujt për opsionet e mbrojtësit të ekranit.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Kohëzgjatja e ambientit</string>
+    <string name="fire_tv_ambient_timeout_path">Zgjidhni Cilësimet e Avancuara → Kohëzgjatja e përvojës në ambient për të vendosur kur Fire TV hyn në modalitetin e energjisë së ulët.</string>
+    <string name="fire_tv_timeout_unavailable">Kjo Fire TV nuk ekspozon një faqe të cilësimeve të ndërprerjes së energjisë.</string>
+    <string name="fire_tv_restart_path">Në My Fire TV, zgjidhni Rinis.</string>
+    <string name="item_fire_tv_settings">Cilësimet e Fire TV</string>
+    <string name="fire_home_developer_steps">Nëse Opsionet e Zhvilluesit janë të fshehura, hapni Fire TV → Rreth, zgjidhni emrin e pajisjes dhe shtypni OK shtatë herë.</string>
+    <string name="fire_home_enable_adb">Aktivizo korrigjimin e ADB</string>
+    <string name="fire_home_adb_steps">Në My Fire TV → Developer Options, aktivizoni ADB Debugging, më pas shtypni Prapa.</string>
+    <string name="fire_home_install">Shkarkoni dhe instaloni Home on Fire</string>
+    <string name="fire_home_download">Shkarko Home on Fire</string>
+    <string name="fire_home_allow_install">Në cilësimet e Fire TV, lejo Couchy të instalojë aplikacione të panjohura, më pas kthehu këtu.</string>
+    <string name="fire_home_downloading">Po shkarkon Home on Fire…</string>
+    <string name="fire_home_handoff">Aktivizo shërbimin e aksesueshmërisë, zgjidh Couchy Launcher si aplikacionin e synuar dhe aktivizo Replace Home.</string>
+    <string name="fire_home_unverified">Couchy nuk mund ta verifikonte këtë kopje të Home on Fire. Instaloni versionin zyrtar për të vazhduar.</string>
+    <string name="fire_home_grant_failed">Fire TV nuk i dha lejen e nevojshme Home on Fire.</string>
+    <string name="fire_home_adb_external">Ky Fire TV nuk pranoi lidhjen lokale ADB. Përdorni udhëzuesin e telefonit ose ekzekutoni komandën nga një kompjuter i lidhur me ADB.</string>
+    <string name="fire_home_installer_done">Pas instalimit, zgjidhni Done në instaluesin për t\'u kthyer te magjistari.</string>
+    <string name="fire_home_phone_title">Jepni leje me telefonin tuaj</string>
+    <string name="fire_home_phone_instructions">Skanoni kodin me një telefon në të njëjtin rrjet. Ndiqni udhëzuesin për të ekzekutuar komandën, më pas zgjidhni \"U krye këtu\".</string>
+    <string name="fire_home_phone_unavailable">Udhëzuesi i telefonit ka nevojë për një lidhje lokale Wi-Fi ose Ethernet. Mund ta ekzekutoni këtë komandë nga një kompjuter i lidhur me ADB, më pas zgjidhni Done.</string>
+    <string name="fire_home_phone_qr">Kodi QR për udhëzuesin e telefonit Home on Fire</string>
+    <string name="fire_home_grant_pending">Leja ende mungon. Ekzekutoni komandën në këtë Fire TV, më pas zgjidhni përsëri Done.</string>
+    <string name="fire_home_try_on_tv">Provo në këtë televizor</string>
+    <string name="fire_home_open">Hap Home on Fire</string>
+    <string name="fire_home_guide_title">Konfiguro Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Konfiguro Home on Fire</string>
+    <string name="fire_home_guide_intro">Mbajeni telefonin dhe Fire TV në të njëjtin rrjet. Lëreni të hapur magjistarin Couchy dhe sigurohuni që Home on Fire është instaluar dhe korrigjimi i ADB është aktiv.</string>
+    <string name="fire_home_guide_install">Instaloni atvTools në telefonin tuaj.</string>
+    <string name="fire_home_guide_connect">Hapni atvTools dhe zgjidhni Fire TV tuaj. Nëse nuk shfaqet, shtojeni duke përdorur këtë adresë:</string>
+    <string name="fire_home_guide_address">Përdorni adresën IP të treguar në cilësimet e Fire TV dhe portin 5555.</string>
+    <string name="fire_home_guide_authorize">Në televizor, zgjidhni Lejo nëse Fire TV kërkon të autorizojë korrigjimin. Në iPhone, lejo atvTools të hyjë në rrjetin lokal nëse kërkohet.</string>
+    <string name="fire_home_guide_run">Në atvTools, hapni Shell, ngjisni këtë komandë dhe ekzekutoni atë.</string>
+    <string name="fire_home_guide_copy">Komandën e kopjimit</string>
+    <string name="fire_home_guide_copied">E kopjuar.</string>
+    <string name="fire_home_guide_manual_copy">Prekni dhe mbani komandën e zgjedhur, më pas prekni Kopjo.</string>
+    <string name="fire_home_guide_finish">Në televizor, zgjidhni \"U krye\". Kur Couchy verifikon lejen, zgjidhni Open Home on Fire, aktivizoni shërbimin e tij të aksesueshmërisë dhe zgjidhni Couchy Launcher si aplikacionin e synuar.</string>
 </resources>

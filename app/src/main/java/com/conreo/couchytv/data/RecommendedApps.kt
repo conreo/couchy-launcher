@@ -201,7 +201,7 @@ internal class RecommendedApps(context: Context, private val catalogUrl: String)
             }
         }
 
-    suspend fun enqueue(entry: RecommendedApp): Unit = withContext(Dispatchers.IO) {
+    suspend fun enqueue(entry: RecommendedApp, appSpecific: Boolean = false): Unit = withContext(Dispatchers.IO) {
         synchronized(downloadLock) {
             val existing = id(entry)
             if (existing != null) {
@@ -216,8 +216,9 @@ internal class RecommendedApps(context: Context, private val catalogUrl: String)
             val request = DownloadManager.Request(Uri.parse(entry.downloadUrl))
                 .setTitle(entry.name)
                 .setMimeType(APK_TYPE)
-                .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, filename)
                 .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
+            if (appSpecific) request.setDestinationInExternalFilesDir(app, Environment.DIRECTORY_DOWNLOADS, filename)
+            else request.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, filename)
             val downloadId = manager.enqueue(request)
             if (!preferences.edit().putLong(downloadKey(entry), downloadId).commit()) {
                 manager.remove(downloadId)

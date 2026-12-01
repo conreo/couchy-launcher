@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Video voogesitus</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Võrk</string>
     <string name="cd_settings">Seaded</string>
     <string name="cd_weather">Ilm</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Kollektsioon</string>
     <string name="aerial_restart_playback">Taaskäivitage õhust taasesitus</string>
     <string name="speed_label">Taasesituse kiirus</string>
-    <string name="aerial_src_all">Kõik (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Kogukond 1 (20)</string>
-    <string name="aerial_src_comm2">Kogukond 2 (18)</string>
+    <string name="aerial_src_all">Kõik</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Kogukond %1$d</string>
     <string name="color_gradient">Värvi gradient</string>
     <string name="preset_label">Värvi eelseadistus</string>
     <string name="pick_video">Valige video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Valige juhuesituse jaoks üks või mitu fotot.</string>
     <string name="pick_photo_folder_sub">Kuva fotod sellest kaustast segatud järjekorras.</string>
     <string name="screensaver_section">Ekraanisäästja</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Pole installitud – hankige see Play poest</string>
     <string name="aerial_open_sub">Avage rakendus, et hallata selle videoid ja seadeid</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Järgmised 7 päeva</string>
     <string name="weather_forecast_no_data">Prognoos pole saadaval</string>
     <string name="weather_forecast_view">Prognoosivaade</string>
-    <string name="weather_forecast_both">Mõlemad</string>
+    <string name="weather_forecast_both">Tunniti ja päeviti</string>
     <string name="weather_forecast_hours_only">Ainult tunnis</string>
     <string name="weather_forecast_days_only">Ainult iga päev</string>
     <string name="weather_forecast_icons">Prognoosi ikoonid</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Stseene pole saadaval.</string>
     <string name="widget_scene_connect">Stseeni valimiseks ühendage Home Assistant.</string>
     <string name="widget_scene_activated">Stseen on aktiveeritud.</string>
+    <string name="fire_tv_shortcuts">Fire TV otseteed</string>
+    <string name="fire_tv_calibrate_display">Ekraani kalibreerimine</string>
+    <string name="fire_tv_calibrate_path">Valige Fire TV seadetes Display &amp; Sounds → Display → Calibrate Display.</string>
+    <string name="fire_tv_keyboard_unavailable">Selle Fire TV puhul pole sisseehitatud klaviatuuri jaoks eraldi keeleseaded saadaval.</string>
+    <string name="fire_tv_screensaver_path">Valige Fire TV seadetes ekraanisäästja valikute jaoks Display &amp; Sounds.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Ümbruskonna ajalõpp</string>
+    <string name="fire_tv_ambient_timeout_path">Valige Täpsemad sätted → Ambient Experience Timeout, et määrata, millal Fire TV lülitub vähese energiatarbega režiimi.</string>
+    <string name="fire_tv_timeout_unavailable">See Fire TV ei avalda toite ajalõpu sätete lehte.</string>
+    <string name="fire_tv_restart_path">Minu Fire TV-s valige Taaskäivita.</string>
+    <string name="item_fire_tv_settings">Fire TV seaded</string>
+    <string name="fire_home_developer_steps">Kui arendaja valikud on peidetud, avage Minu Fire TV → Teave, valige seadme nimi ja vajutage seitse korda OK.</string>
+    <string name="fire_home_enable_adb">Luba ADB silumine</string>
+    <string name="fire_home_adb_steps">Lülitage jaotises Minu Fire TV → Arendaja valikud sisse ADB silumine, seejärel vajutage nuppu Tagasi.</string>
+    <string name="fire_home_install">Laadige alla ja installige Home on Fire</string>
+    <string name="fire_home_download">Laadi alla Home on Fire</string>
+    <string name="fire_home_allow_install">Lubage Fire TV seadetes Couchy installida tundmatuid rakendusi, seejärel naaske siia.</string>
+    <string name="fire_home_downloading">Home on Fire allalaadimine…</string>
+    <string name="fire_home_handoff">Lubage juurdepääsetavuse teenus, valige sihtrakenduseks Couchy Launcher ja lülitage sisse Replace Home.</string>
+    <string name="fire_home_unverified">Couchy ei saanud seda Home on Fire koopiat kontrollida. Jätkamiseks installige ametlik versioon.</string>
+    <string name="fire_home_grant_failed">Fire TV ei andnud luba, mida Home on Fire vajab.</string>
+    <string name="fire_home_adb_external">See Fire TV ei aktsepteerinud kohalikku ADB ühendust. Kasutage telefoni juhendit või käivitage käsk arvutist, mis on ühendatud ADB kaudu.</string>
+    <string name="fire_home_installer_done">Pärast installimist valige viisardisse naasmiseks installiprogrammis Valmis.</string>
+    <string name="fire_home_phone_title">Andke luba oma telefoniga</string>
+    <string name="fire_home_phone_instructions">Skannige kood samas võrgus oleva telefoniga. Käsu käivitamiseks järgige juhiseid ja seejärel valige siin Valmis.</string>
+    <string name="fire_home_phone_unavailable">Telefonijuhend vajab kohalikku Wi-Fi või Etherneti ühendust. Saate seda käsku käitada arvutis, mis on ühendatud ADB kaudu, seejärel valige Valmis.</string>
+    <string name="fire_home_phone_qr">QR kood telefonijuhendi Home on Fire jaoks</string>
+    <string name="fire_home_grant_pending">Luba on endiselt puudu. Käivitage sellel Fire TV käsul, seejärel valige uuesti Valmis.</string>
+    <string name="fire_home_try_on_tv">Proovi selle teleriga</string>
+    <string name="fire_home_open">Ava Home on Fire</string>
+    <string name="fire_home_guide_title">Home on Fire seadistamine · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Seadistage Home on Fire</string>
+    <string name="fire_home_guide_intro">Hoidke oma telefon ja Fire TV samas võrgus. Jätke viisard Couchy avatuks ja veenduge, et Home on Fire on installitud ja ADB silumine on sisse lülitatud.</string>
+    <string name="fire_home_guide_install">Installige oma telefoni atvTools.</string>
+    <string name="fire_home_guide_connect">Avage atvTools ja valige oma Fire TV. Kui seda ei kuvata, lisage see selle aadressi abil:</string>
+    <string name="fire_home_guide_address">Kasutage IP aadressi, mis on näidatud Fire TV sätetes ja porti 5555.</string>
+    <string name="fire_home_guide_authorize">Valige teleris Luba, kui Fire TV küsib silumiseks luba. Lubage iPhone-l atvTools-le juurdepääs kohalikule võrgule, kui seda küsitakse.</string>
+    <string name="fire_home_guide_run">Avage rakenduses atvTools Shell, kleepige see käsk ja käivitage see.</string>
+    <string name="fire_home_guide_copy">Kopeeri käsk</string>
+    <string name="fire_home_guide_copied">Kopeeritud.</string>
+    <string name="fire_home_guide_manual_copy">Puudutage ja hoidke valitud käsku, seejärel puudutage Kopeeri.</string>
+    <string name="fire_home_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Ava Home on Fire, lubage selle juurdepääsetavuse teenus ja valige sihtrakenduseks Couchy Launcher.</string>
 </resources>

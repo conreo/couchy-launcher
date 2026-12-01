@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ಸ್ಟ್ರೀಮಿಂಗ್ ವೀಡಿಯೊ</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d ನಿಮಿಷ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ನೆಟ್ವರ್ಕ್</string>
     <string name="cd_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="cd_weather">ಹವಾಮಾನ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ಸಂಗ್ರಹ</string>
     <string name="aerial_restart_playback">ವೈಮಾನಿಕ ಪ್ಲೇಬ್ಯಾಕ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ</string>
     <string name="speed_label">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ</string>
-    <string name="aerial_src_all">ಎಲ್ಲಾ (289)</string>
-    <string name="aerial_src_apple">ಆಪಲ್ (139)</string>
-    <string name="aerial_src_amazon">ಅಮೆಜಾನ್ (112)</string>
-    <string name="aerial_src_comm1">ಸಮುದಾಯ 1 (20)</string>
-    <string name="aerial_src_comm2">ಸಮುದಾಯ 2 (18)</string>
+    <string name="aerial_src_all">ಎಲ್ಲಾ</string>
+    <string name="aerial_src_apple">ಆಪಲ್</string>
+    <string name="aerial_src_amazon">ಅಮೆಜಾನ್</string>
+    <string name="aerial_src_community">ಸಮುದಾಯ %1$d</string>
     <string name="color_gradient">ಬಣ್ಣದ ಗ್ರೇಡಿಯಂಟ್</string>
     <string name="preset_label">ಬಣ್ಣ ಪೂರ್ವನಿಗದಿ</string>
     <string name="pick_video">ವೀಡಿಯೊವನ್ನು ಆರಿಸಿ...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">ಷಫಲ್ ಮಾಡಿದ ಪ್ಲೇಬ್ಯಾಕ್‌ಗಾಗಿ ಒಂದು ಅಥವಾ ಹೆಚ್ಚಿನ ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
     <string name="pick_photo_folder_sub">ಈ ಫೋಲ್ಡರ್‌ನಿಂದ ಷಫಲ್ ಮಾಡಿದ ಕ್ರಮದಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ತೋರಿಸಿ.</string>
     <string name="screensaver_section">ಸ್ಕ್ರೀನ್ ಸೇವರ್</string>
-    <string name="aerial_title">ವೈಮಾನಿಕ ವೀಕ್ಷಣೆಗಳು</string>
     <string name="aerial_install_sub">ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ - ಅದನ್ನು ಪ್ಲೇ ಸ್ಟೋರ್‌ನಿಂದ ಪಡೆಯಿರಿ</string>
     <string name="aerial_open_sub">ಅದರ ವೀಡಿಯೊಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">ಮುಂದಿನ 7 ದಿನಗಳು</string>
     <string name="weather_forecast_no_data">ಮುನ್ಸೂಚನೆ ಲಭ್ಯವಿಲ್ಲ</string>
     <string name="weather_forecast_view">ಮುನ್ಸೂಚನೆ ನೋಟ</string>
-    <string name="weather_forecast_both">ಎರಡೂ</string>
+    <string name="weather_forecast_both">ಗಂಟೆವಾರು ಮತ್ತು ದಿನವಾರು</string>
     <string name="weather_forecast_hours_only">ಗಂಟೆಗೆ ಮಾತ್ರ</string>
     <string name="weather_forecast_days_only">ಪ್ರತಿದಿನ ಮಾತ್ರ</string>
     <string name="weather_forecast_icons">ಮುನ್ಸೂಚನೆ ಐಕಾನ್‌ಗಳು</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">ಯಾವುದೇ ದೃಶ್ಯಗಳು ಲಭ್ಯವಿಲ್ಲ.</string>
     <string name="widget_scene_connect">ದೃಶ್ಯವನ್ನು ಆಯ್ಕೆ ಮಾಡಲು Home Assistant ಅನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
     <string name="widget_scene_activated">ದೃಶ್ಯವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ.</string>
+    <string name="fire_tv_shortcuts">Fire TV ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು</string>
+    <string name="fire_tv_calibrate_display">ಪ್ರದರ್ಶನವನ್ನು ಮಾಪನಾಂಕ ಮಾಡಿ</string>
+    <string name="fire_tv_calibrate_path">Fire TV ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, ಡಿಸ್‌ಪ್ಲೇ ಮತ್ತು ಸೌಂಡ್ಸ್ → ಡಿಸ್‌ಪ್ಲೇ → ಕ್ಯಾಲಿಬ್ರೇಟ್ ಡಿಸ್‌ಪ್ಲೇ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_tv_keyboard_unavailable">ಅಂತರ್ನಿರ್ಮಿತ ಕೀಬೋರ್ಡ್‌ಗಾಗಿ ಪ್ರತ್ಯೇಕ ಭಾಷಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಇದರಲ್ಲಿ Fire TV ಲಭ್ಯವಿಲ್ಲ.</string>
+    <string name="fire_tv_screensaver_path">Fire TV ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, ಸ್ಕ್ರೀನ್‌ಸೇವರ್ ಆಯ್ಕೆಗಳಿಗಾಗಿ ಪ್ರದರ್ಶನ ಮತ್ತು ಧ್ವನಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">ಸುತ್ತುವರಿದ ಸಮಯ ಮೀರಿದೆ</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV ಕಡಿಮೆ ಪವರ್ ಮೋಡ್‌ಗೆ ಪ್ರವೇಶಿಸಿದಾಗ ಹೊಂದಿಸಲು ಸುಧಾರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಆಂಬಿಯೆಂಟ್ ಅನುಭವದ ಅವಧಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_tv_timeout_unavailable">ಇದು Fire TV ಪವರ್ ಟೈಮ್‌ಔಟ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಪುಟವನ್ನು ಬಹಿರಂಗಪಡಿಸುವುದಿಲ್ಲ.</string>
+    <string name="fire_tv_restart_path">ನನ್ನ Fire TV ನಲ್ಲಿ, ಮರುಪ್ರಾರಂಭಿಸಿ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="item_fire_tv_settings">Fire TV ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="fire_home_developer_steps">ಡೆವಲಪರ್ ಆಯ್ಕೆಗಳನ್ನು ಮರೆಮಾಡಿದರೆ, ನನ್ನ Fire TV → ಕುರಿತು ತೆರೆಯಿರಿ, ಸಾಧನದ ಹೆಸರನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು OK ಅನ್ನು ಏಳು ಬಾರಿ ಒತ್ತಿರಿ.</string>
+    <string name="fire_home_enable_adb">ADB ಡೀಬಗ್ ಮಾಡುವಿಕೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="fire_home_adb_steps">ನನ್ನ Fire TV → ಡೆವಲಪರ್ ಆಯ್ಕೆಗಳಲ್ಲಿ, ADB ಡೀಬಗ್ ಮಾಡುವಿಕೆಯನ್ನು ಆನ್ ಮಾಡಿ, ನಂತರ ಹಿಂದಕ್ಕೆ ಒತ್ತಿರಿ.</string>
+    <string name="fire_home_install">Home on Fire ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ಸ್ಥಾಪಿಸಿ</string>
+    <string name="fire_home_download">ಡೌನ್‌ಲೋಡ್ Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ, Couchy ಅಜ್ಞಾತ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸ್ಥಾಪಿಸಲು ಅನುಮತಿಸಿ, ನಂತರ ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ.</string>
+    <string name="fire_home_downloading">ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ Home on Fire...</string>
+    <string name="fire_home_handoff">ಪ್ರವೇಶಿಸುವಿಕೆ ಸೇವೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ, ಗುರಿ ಅಪ್ಲಿಕೇಶನ್‌ನಂತೆ Couchy Launcher ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ಮತ್ತು ಮರುಸ್ಥಾಪಿಸಿ ಮುಖಪುಟವನ್ನು ಆನ್ ಮಾಡಿ.</string>
+    <string name="fire_home_unverified">Couchy ಗೆ Home on Fire ನ ಈ ನಕಲನ್ನು ಪರಿಶೀಲಿಸಲಾಗಲಿಲ್ಲ. ಮುಂದುವರೆಯಲು ಅಧಿಕೃತ ಬಿಡುಗಡೆಯನ್ನು ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="fire_home_grant_failed">Fire TV ಅನುಮತಿ Home on Fire ಅಗತ್ಯಗಳನ್ನು ನೀಡಲಿಲ್ಲ.</string>
+    <string name="fire_home_adb_external">ಇದು Fire TV ಸ್ಥಳೀಯ ADB ಸಂಪರ್ಕವನ್ನು ಸ್ವೀಕರಿಸಲಿಲ್ಲ. ಫೋನ್ ಮಾರ್ಗದರ್ಶಿ ಬಳಸಿ ಅಥವಾ ADB ಮೂಲಕ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಆಜ್ಞೆಯನ್ನು ಚಲಾಯಿಸಿ.</string>
+    <string name="fire_home_installer_done">ಸ್ಥಾಪಿಸಿದ ನಂತರ, ಮಾಂತ್ರಿಕಕ್ಕೆ ಹಿಂತಿರುಗಲು ಅನುಸ್ಥಾಪಕದಲ್ಲಿ ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_home_phone_title">ನಿಮ್ಮ ಫೋನ್‌ನೊಂದಿಗೆ ಅನುಮತಿ ನೀಡಿ</string>
+    <string name="fire_home_phone_instructions">ಅದೇ ನೆಟ್ವರ್ಕ್ನಲ್ಲಿ ಫೋನ್ನೊಂದಿಗೆ ಕೋಡ್ ಅನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಆಜ್ಞೆಯನ್ನು ಚಲಾಯಿಸಲು ಮಾರ್ಗದರ್ಶಿಯನ್ನು ಅನುಸರಿಸಿ, ನಂತರ ಇಲ್ಲಿ ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_home_phone_unavailable">ಫೋನ್ ಮಾರ್ಗದರ್ಶಿಗೆ ಸ್ಥಳೀಯ Wi-Fi ಅಥವಾ ಈಥರ್ನೆಟ್ ಸಂಪರ್ಕದ ಅಗತ್ಯವಿದೆ. ನೀವು ADB ಮೂಲಕ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಕಂಪ್ಯೂಟರ್‌ನಿಂದ ಈ ಆಜ್ಞೆಯನ್ನು ಚಲಾಯಿಸಬಹುದು, ನಂತರ ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_home_phone_qr">Home on Fire ಫೋನ್ ಮಾರ್ಗದರ್ಶಿಗಾಗಿ QR ಕೋಡ್</string>
+    <string name="fire_home_grant_pending">ಅನುಮತಿ ಇನ್ನೂ ಕಾಣೆಯಾಗಿದೆ. ಇದರಲ್ಲಿ Fire TV ಆಜ್ಞೆಯನ್ನು ಚಲಾಯಿಸಿ, ನಂತರ ಮತ್ತೆ ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="fire_home_try_on_tv">ಈ ಟಿವಿಯಲ್ಲಿ ಪ್ರಯತ್ನಿಸಿ</string>
+    <string name="fire_home_open">Home on Fire ತೆರೆಯಿರಿ</string>
+    <string name="fire_home_guide_title">ಹೊಂದಿಸಿ Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">ಹೊಂದಿಸಿ Home on Fire</string>
+    <string name="fire_home_guide_intro">ನಿಮ್ಮ ಫೋನ್ ಮತ್ತು Fire TV ಅನ್ನು ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಇರಿಸಿ. Couchy ಮಾಂತ್ರಿಕವನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು Home on Fire ಅನ್ನು ಸ್ಥಾಪಿಸಲಾಗಿದೆ ಮತ್ತು ADB ಡೀಬಗ್ ಮಾಡಲಾಗುತ್ತಿದೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
+    <string name="fire_home_guide_install">ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ atvTools ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="fire_home_guide_connect">atvTools ತೆರೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ Fire TV ಆಯ್ಕೆಮಾಡಿ. ಅದು ಕಾಣಿಸದಿದ್ದರೆ, ಈ ವಿಳಾಸವನ್ನು ಬಳಸಿಕೊಂಡು ಅದನ್ನು ಸೇರಿಸಿ:</string>
+    <string name="fire_home_guide_address">Fire TV ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಪೋರ್ಟ್ 5555 ನಲ್ಲಿ ತೋರಿಸಿರುವ IP ವಿಳಾಸವನ್ನು ಬಳಸಿ.</string>
+    <string name="fire_home_guide_authorize">ಟಿವಿಯಲ್ಲಿ, ಡೀಬಗ್ ಮಾಡುವಿಕೆಯನ್ನು ಅಧಿಕೃತಗೊಳಿಸಲು Fire TV ಕೇಳಿದರೆ ಅನುಮತಿಸು ಆಯ್ಕೆಮಾಡಿ. iPhone ನಲ್ಲಿ, ಪ್ರಾಂಪ್ಟ್ ಮಾಡಿದರೆ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು atvTools ಗೆ ಅನುಮತಿಸಿ.</string>
+    <string name="fire_home_guide_run">atvTools ನಲ್ಲಿ, ಶೆಲ್ ಅನ್ನು ತೆರೆಯಿರಿ, ಈ ಆಜ್ಞೆಯನ್ನು ಅಂಟಿಸಿ ಮತ್ತು ಅದನ್ನು ಚಲಾಯಿಸಿ.</string>
+    <string name="fire_home_guide_copy">ಆಜ್ಞೆಯನ್ನು ನಕಲಿಸಿ</string>
+    <string name="fire_home_guide_copied">ನಕಲು ಮಾಡಲಾಗಿದೆ.</string>
+    <string name="fire_home_guide_manual_copy">ಆಯ್ಕೆಮಾಡಿದ ಆಜ್ಞೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ ಮತ್ತು ಹಿಡಿದುಕೊಳ್ಳಿ, ನಂತರ ನಕಲಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
+    <string name="fire_home_guide_finish">ಟಿವಿಯಲ್ಲಿ, ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ. Couchy ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿದಾಗ, ಓಪನ್ Home on Fire ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ಅದರ ಪ್ರವೇಶ ಸೇವೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ಗುರಿ ಅಪ್ಲಿಕೇಶನ್‌ನಂತೆ Couchy Launcher ಆಯ್ಕೆಮಾಡಿ.</string>
 </resources>

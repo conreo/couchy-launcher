@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">در حال پخش ویدیو</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d دقیقه</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">شبکه</string>
     <string name="cd_settings">تنظیمات</string>
     <string name="cd_weather">آب و هوا</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">مجموعه</string>
     <string name="aerial_restart_playback">پخش هوایی را دوباره شروع کنید</string>
     <string name="speed_label">سرعت پخش</string>
-    <string name="aerial_src_all">همه (289)</string>
-    <string name="aerial_src_apple">اپل (139)</string>
-    <string name="aerial_src_amazon">آمازون (112)</string>
-    <string name="aerial_src_comm1">انجمن 1 (20)</string>
-    <string name="aerial_src_comm2">انجمن 2 (18)</string>
+    <string name="aerial_src_all">همه</string>
+    <string name="aerial_src_apple">اپل</string>
+    <string name="aerial_src_amazon">آمازون</string>
+    <string name="aerial_src_community">انجمن %1$d</string>
     <string name="color_gradient">گرادیان رنگ</string>
     <string name="preset_label">رنگ از پیش تعیین شده</string>
     <string name="pick_video">انتخاب یک ویدیو…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">یک یا چند عکس را برای پخش بهم ریخته انتخاب کنید.</string>
     <string name="pick_photo_folder_sub">عکس‌های این پوشه را به ترتیب به هم ریخته نشان دهید.</string>
     <string name="screensaver_section">محافظ صفحه نمایش</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">نصب نشده است - آن را از فروشگاه Play دریافت کنید</string>
     <string name="aerial_open_sub">برنامه را باز کنید تا ویدیوها و تنظیمات آن را مدیریت کنید</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">7 روز آینده</string>
     <string name="weather_forecast_no_data">پیش‌بینی در دسترس نیست</string>
     <string name="weather_forecast_view">نمای پیش بینی</string>
-    <string name="weather_forecast_both">هر دو</string>
+    <string name="weather_forecast_both">ساعتی و روزانه</string>
     <string name="weather_forecast_hours_only">فقط ساعتی</string>
     <string name="weather_forecast_days_only">فقط روزانه</string>
     <string name="weather_forecast_icons">نمادهای پیش بینی</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">هیچ صحنه ای در دسترس نیست</string>
     <string name="widget_scene_connect">برای انتخاب صحنه، Home Assistant را وصل کنید.</string>
     <string name="widget_scene_activated">صحنه فعال شد</string>
+    <string name="fire_tv_shortcuts">میانبرهای Fire TV</string>
+    <string name="fire_tv_calibrate_display">کالیبره کردن نمایشگر</string>
+    <string name="fire_tv_calibrate_path">در تنظیمات Fire TV، Display &amp; Sounds → Display → Calibrate Display را انتخاب کنید.</string>
+    <string name="fire_tv_keyboard_unavailable">تنظیمات زبان جداگانه برای صفحه کلید داخلی در این Fire TV در دسترس نیست.</string>
+    <string name="fire_tv_screensaver_path">در تنظیمات Fire TV، گزینه های Display &amp; Sounds for screensaver را انتخاب کنید.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">تایم اوت محیط</string>
+    <string name="fire_tv_ambient_timeout_path">برای تنظیم زمانی که Fire TV وارد حالت کم مصرف می شود، تنظیمات پیشرفته ← مهلت زمانی تجربه محیطی را انتخاب کنید.</string>
+    <string name="fire_tv_timeout_unavailable">این Fire TV صفحه تنظیمات زمان قطع برق را نمایش نمی دهد.</string>
+    <string name="fire_tv_restart_path">در Fire TV من، Restart را انتخاب کنید.</string>
+    <string name="item_fire_tv_settings">تنظیمات Fire TV</string>
+    <string name="fire_home_developer_steps">اگر Developer Options پنهان است، Fire TV → About را باز کنید، نام دستگاه را انتخاب کنید و OK را هفت بار فشار دهید.</string>
+    <string name="fire_home_enable_adb">اشکال زدایی ADB را فعال کنید</string>
+    <string name="fire_home_adb_steps">در My Fire TV → Developer Options، ADB Debugging را روشن کنید، سپس Back را فشار دهید.</string>
+    <string name="fire_home_install">دانلود و نصب Home on Fire</string>
+    <string name="fire_home_download">دانلود Home on Fire</string>
+    <string name="fire_home_allow_install">در تنظیمات Fire TV، به Couchy اجازه دهید برنامه های ناشناخته را نصب کند، سپس به اینجا بازگردید.</string>
+    <string name="fire_home_downloading">در حال دانلود Home on Fire…</string>
+    <string name="fire_home_handoff">سرویس دسترس‌پذیری را فعال کنید، Couchy Launcher را به‌عنوان برنامه هدف انتخاب کنید و Replace Home را روشن کنید.</string>
+    <string name="fire_home_unverified">Couchy نتوانست این کپی از Home on Fire را تأیید کند. برای ادامه نسخه رسمی را نصب کنید.</string>
+    <string name="fire_home_grant_failed">Fire TV مجوز مورد نیاز Home on Fire را نداد.</string>
+    <string name="fire_home_adb_external">این Fire TV اتصال محلی ADB را قبول نکرد. از راهنمای تلفن استفاده کنید یا فرمان را از رایانه ای که از طریق ADB متصل است اجرا کنید.</string>
+    <string name="fire_home_installer_done">پس از نصب، در نصب کننده گزینه Done را انتخاب کنید تا به ویزارد بازگردید.</string>
+    <string name="fire_home_phone_title">با تلفن خود مجوز بدهید</string>
+    <string name="fire_home_phone_instructions">کد را با تلفنی در همان شبکه اسکن کنید. راهنمای اجرای دستور را دنبال کنید، سپس Done here را انتخاب کنید.</string>
+    <string name="fire_home_phone_unavailable">راهنمای تلفن به اتصال محلی Wi-Fi یا اترنت نیاز دارد. می‌توانید این دستور را از رایانه‌ای که از طریق ADB متصل است اجرا کنید، سپس Done را انتخاب کنید.</string>
+    <string name="fire_home_phone_qr">کد QR برای راهنمای تلفن Home on Fire</string>
+    <string name="fire_home_grant_pending">مجوز هنوز وجود ندارد. دستور را روی این Fire TV اجرا کنید، سپس دوباره Done را انتخاب کنید.</string>
+    <string name="fire_home_try_on_tv">روی این تلویزیون امتحان کنید</string>
+    <string name="fire_home_open">باز کردن Home on Fire</string>
+    <string name="fire_home_guide_title">راه اندازی Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">راه اندازی Home on Fire</string>
+    <string name="fire_home_guide_intro">تلفن و Fire TV خود را در یک شبکه نگه دارید. جادوگر Couchy را باز بگذارید و مطمئن شوید که Home on Fire نصب شده است و اشکال زدایی ADB روشن است.</string>
+    <string name="fire_home_guide_install">atvTools را روی تلفن خود نصب کنید.</string>
+    <string name="fire_home_guide_connect">atvTools را باز کرده و Fire TV خود را انتخاب کنید. اگر ظاهر نشد، با استفاده از این آدرس آن را اضافه کنید:</string>
+    <string name="fire_home_guide_address">از آدرس IP نشان داده شده در تنظیمات Fire TV و پورت 5555 استفاده کنید.</string>
+    <string name="fire_home_guide_authorize">در تلویزیون، اگر Fire TV اجازه اشکال‌زدایی را می‌خواهد، Allow را انتخاب کنید. در iPhone، در صورت درخواست، به atvTools اجازه دسترسی به شبکه محلی را بدهید.</string>
+    <string name="fire_home_guide_run">در atvTools، Shell را باز کنید، این دستور را چسبانده و اجرا کنید.</string>
+    <string name="fire_home_guide_copy">دستور کپی</string>
+    <string name="fire_home_guide_copied">کپی شد.</string>
+    <string name="fire_home_guide_manual_copy">فرمان انتخاب شده را لمس کرده و نگه دارید، سپس روی Copy ضربه بزنید.</string>
+    <string name="fire_home_guide_finish">در تلویزیون، انجام شد را انتخاب کنید. وقتی Couchy مجوز را تأیید کرد، باز Home on Fire را انتخاب کنید، سرویس دسترسی آن را فعال کنید و Couchy Launcher را به عنوان برنامه هدف انتخاب کنید.</string>
 </resources>

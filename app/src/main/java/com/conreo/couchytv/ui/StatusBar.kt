@@ -111,7 +111,8 @@ fun StatusBar(
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.End),
         verticalAlignment = Alignment.CenterVertically,
       ) {
-        // From the clock inward: date, settings, Smart home, then the other tray icons.
+        // The update bell is farthest from the clock in both layout directions.
+        if (onUpdateClick != null) UpdateBell(onUpdateClick)
         if (weather != null || weatherPlaceholder != null) {
             WeatherChip(weather, weatherPlaceholder, weatherDisplay, onWeatherClick, onWeatherLongClick)
         }
@@ -133,7 +134,6 @@ fun StatusBar(
             contentDescription = stringResource(R.string.cd_network),
             onClick = onNetworkClick,
         )
-        if (onUpdateClick != null) UpdateBell(onUpdateClick)
         if (onSmartHomeClick != null) {
             StatusIcon(
                 icon = AppIcons.Home, active = true, contentDescription = stringResource(R.string.smart_home),

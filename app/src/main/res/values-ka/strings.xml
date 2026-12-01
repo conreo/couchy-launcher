@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ვიდეოს სტრიმინგი</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d წთ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ქსელი</string>
     <string name="cd_settings">პარამეტრები</string>
     <string name="cd_weather">ამინდი</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">კოლექცია</string>
     <string name="aerial_restart_playback">გადატვირთეთ საჰაერო დაკვრა</string>
     <string name="speed_label">დაკვრის სიჩქარე</string>
-    <string name="aerial_src_all">ყველა (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">საზოგადოება 1 (20)</string>
-    <string name="aerial_src_comm2">საზოგადოება 2 (18)</string>
+    <string name="aerial_src_all">ყველა</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">საზოგადოება %1$d</string>
     <string name="color_gradient">ფერის გრადიენტი</string>
     <string name="preset_label">ფერის წინასწარ დაყენება</string>
     <string name="pick_video">აირჩიეთ ვიდეო…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">აირჩიეთ ერთი ან მეტი ფოტო შერეული დაკვრისთვის.</string>
     <string name="pick_photo_folder_sub">ფოტოების ჩვენება ამ საქაღალდიდან შერეული თანმიმდევრობით.</string>
     <string name="screensaver_section">ეკრანმზოგი</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">არ არის დაინსტალირებული — მიიღეთ ის Play Store-დან</string>
     <string name="aerial_open_sub">გახსენით აპი მისი ვიდეოებისა და პარამეტრების სამართავად</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">შემდეგი 7 დღე</string>
     <string name="weather_forecast_no_data">პროგნოზი მიუწვდომელია</string>
     <string name="weather_forecast_view">პროგნოზის ხედი</string>
-    <string name="weather_forecast_both">ორივე</string>
+    <string name="weather_forecast_both">საათობრივი და დღიური</string>
     <string name="weather_forecast_hours_only">მხოლოდ საათობრივი</string>
     <string name="weather_forecast_days_only">მხოლოდ ყოველდღიურად</string>
     <string name="weather_forecast_icons">პროგნოზის ხატები</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">სცენები არ არის ხელმისაწვდომი.</string>
     <string name="widget_scene_connect">შეაერთეთ Home Assistant სცენის ასარჩევად.</string>
     <string name="widget_scene_activated">სცენა გააქტიურებულია.</string>
+    <string name="fire_tv_shortcuts">Fire TV მალსახმობები</string>
+    <string name="fire_tv_calibrate_display">ეკრანის დაკალიბრება</string>
+    <string name="fire_tv_calibrate_path">Fire TV პარამეტრებში აირჩიეთ ჩვენება და ხმები → ეკრანი → ეკრანის დაკალიბრება.</string>
+    <string name="fire_tv_keyboard_unavailable">ამ Fire TV-ზე მიუწვდომელია ჩაშენებული კლავიატურის ცალკე ენის პარამეტრები.</string>
+    <string name="fire_tv_screensaver_path">Fire TV პარამეტრებში აირჩიეთ ეკრანი და ხმები ეკრანმზოგის ვარიანტებისთვის.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">ატმოსფეროს დრო</string>
+    <string name="fire_tv_ambient_timeout_path">აირჩიეთ Advanced Settings → Ambient Experience Timeout დასაყენებლად, როდესაც Fire TV შევა დაბალი ენერგიის რეჟიმში.</string>
+    <string name="fire_tv_timeout_unavailable">ეს Fire TV არ ასახავს დენის დროის ამოწურვის პარამეტრების გვერდს.</string>
+    <string name="fire_tv_restart_path">My Fire TV-ში აირჩიეთ გადატვირთვა.</string>
+    <string name="item_fire_tv_settings">Fire TV პარამეტრები</string>
+    <string name="fire_home_developer_steps">თუ Developer Options დამალულია, გახსენით ჩემი Fire TV → About, აირჩიეთ მოწყობილობის სახელი და დააჭირეთ OK შვიდჯერ.</string>
+    <string name="fire_home_enable_adb">ჩართეთ ADB გამართვა</string>
+    <string name="fire_home_adb_steps">ჩემს Fire TV → დეველოპერის ოფციებში, ჩართეთ ADB გამართვა, შემდეგ დააჭირეთ უკან.</string>
+    <string name="fire_home_install">ჩამოტვირთეთ და დააინსტალირეთ Home on Fire</string>
+    <string name="fire_home_download">ჩამოტვირთვა Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV პარამეტრებში მიეცით Couchy-ს უცნობი აპების ინსტალაციის უფლება, შემდეგ დაბრუნდით აქ.</string>
+    <string name="fire_home_downloading">მიმდინარეობს Home on Fire ჩამოტვირთვა…</string>
+    <string name="fire_home_handoff">ჩართეთ ხელმისაწვდომობის სერვისი, აირჩიეთ Couchy Launcher, როგორც სამიზნე აპი და ჩართეთ Replace Home.</string>
+    <string name="fire_home_unverified">Couchy-მა ვერ დაადასტურა Home on Fire-ის ეს ასლი. დააინსტალირეთ ოფიციალური ვერსია გასაგრძელებლად.</string>
+    <string name="fire_home_grant_failed">Fire TV-მ არ მისცა Home on Fire საჭირო ნებართვა.</string>
+    <string name="fire_home_adb_external">ეს Fire TV არ მიიღო ლოკალური ADB კავშირი. გამოიყენეთ ტელეფონის სახელმძღვანელო ან გაუშვით ბრძანება კომპიუტერიდან, რომელიც დაკავშირებულია ADB-ზე.</string>
+    <string name="fire_home_installer_done">ინსტალაციის შემდეგ, ინსტალერში აირჩიეთ შესრულებულია ოსტატის დასაბრუნებლად.</string>
+    <string name="fire_home_phone_title">მიეცით ნებართვა თქვენი ტელეფონით</string>
+    <string name="fire_home_phone_instructions">დაასკანირეთ კოდი იმავე ქსელის ტელეფონით. მიჰყევით სახელმძღვანელოს ბრძანების გასაშვებად, შემდეგ აირჩიეთ შესრულებულია აქ.</string>
+    <string name="fire_home_phone_unavailable">ტელეფონის სახელმძღვანელოს სჭირდება ადგილობრივი Wi-Fi ან Ethernet კავშირი. შეგიძლიათ ამ ბრძანების გაშვება ADB-ზე დაკავშირებული კომპიუტერიდან, შემდეგ აირჩიეთ შესრულებულია.</string>
+    <string name="fire_home_phone_qr">QR კოდი Home on Fire ტელეფონის სახელმძღვანელოსთვის</string>
+    <string name="fire_home_grant_pending">ნებართვა ჯერ კიდევ აკლია. გაუშვით ბრძანება ამ Fire TV-ზე, შემდეგ კვლავ აირჩიეთ შესრულებულია.</string>
+    <string name="fire_home_try_on_tv">სცადე ამ ტელევიზორზე</string>
+    <string name="fire_home_open">გახსენით Home on Fire</string>
+    <string name="fire_home_guide_title">დააყენეთ Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">დააყენეთ Home on Fire</string>
+    <string name="fire_home_guide_intro">შეინახეთ ტელეფონი და Fire TV ერთსა და იმავე ქსელში. დატოვეთ Couchy ოსტატი ღია და დარწმუნდით, რომ Home on Fire დაინსტალირებულია და ADB გამართვა ჩართულია.</string>
+    <string name="fire_home_guide_install">დააინსტალირეთ atvTools თქვენს ტელეფონზე.</string>
+    <string name="fire_home_guide_connect">გახსენით atvTools და აირჩიეთ თქვენი Fire TV. თუ ის არ გამოჩნდება, დაამატეთ იგი ამ მისამართის გამოყენებით:</string>
+    <string name="fire_home_guide_address">გამოიყენეთ IP მისამართი, რომელიც ნაჩვენებია Fire TV პარამეტრებში და პორტში 5555.</string>
+    <string name="fire_home_guide_authorize">ტელევიზორში აირჩიეთ ნება, თუ Fire TV ითხოვს გამართვის ავტორიზაციას. iPhone-ზე ნება მიეცით atvTools-ს წვდომა ლოკალურ ქსელში, თუ მოთხოვნილება იქნება.</string>
+    <string name="fire_home_guide_run">atvTools-ში გახსენით Shell, ჩასვით ეს ბრძანება და გაუშვით.</string>
+    <string name="fire_home_guide_copy">დააკოპირეთ ბრძანება</string>
+    <string name="fire_home_guide_copied">კოპირებულია.</string>
+    <string name="fire_home_guide_manual_copy">ხანგრძლივად შეეხეთ არჩეულ ბრძანებას, შემდეგ შეეხეთ კოპირებას.</string>
+    <string name="fire_home_guide_finish">ტელევიზორში აირჩიეთ შესრულებულია. როდესაც Couchy დაადასტურებს ნებართვას, აირჩიეთ გახსნა Home on Fire, ჩართეთ მისი ხელმისაწვდომობის სერვისი და აირჩიეთ Couchy Launcher, როგორც სამიზნე აპლიკაცია.</string>
 </resources>

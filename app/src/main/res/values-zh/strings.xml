@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy 启动器</string>
 
     <!-- 默认分类名称（首次安装） -->
     <string name="cat_streaming">流媒体</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d 分钟</string>
 
     <!-- 状态栏 -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">网络</string>
     <string name="cd_settings">设置</string>
 
@@ -186,11 +184,10 @@
     <string name="aerial_src_label">合集</string>
     <string name="aerial_restart_playback">重新播放航拍视频</string>
     <string name="speed_label">播放速度</string>
-    <string name="aerial_src_all">全部（289）</string>
-    <string name="aerial_src_apple">Apple（139）</string>
-    <string name="aerial_src_amazon">Amazon（112）</string>
-    <string name="aerial_src_comm1">社区 1（20）</string>
-    <string name="aerial_src_comm2">社区 2（18）</string>
+    <string name="aerial_src_all">全部</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">社区 %1$d</string>
     <string name="color_gradient">颜色渐变</string>
     <string name="preset_label">颜色预设</string>
     <string name="pick_video">选择视频…</string>
@@ -234,7 +231,6 @@
     <string name="pick_photo_sub">选择一张或多张照片随机播放。</string>
     <string name="pick_photo_folder_sub">随机展示此文件夹中的照片。</string>
     <string name="screensaver_section">屏保</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">未安装 — 从 Play Store 获取</string>
     <string name="aerial_open_sub">打开应用管理其视频和设置</string>
 
@@ -323,7 +319,7 @@
     <string name="weather_forecast_daily">未来 7 天</string>
     <string name="weather_forecast_no_data">预报暂不可用</string>
     <string name="weather_forecast_view">预报视图</string>
-    <string name="weather_forecast_both">同时显示</string>
+    <string name="weather_forecast_both">逐小时和逐日</string>
     <string name="weather_forecast_hours_only">仅逐小时</string>
     <string name="weather_forecast_days_only">仅逐日</string>
     <string name="weather_forecast_icons">预报图标</string>
@@ -582,4 +578,46 @@
     <string name="widget_no_scenes">没有可用的场景。</string>
     <string name="widget_scene_connect">连接 Home Assistant 后即可选择场景。</string>
     <string name="widget_scene_activated">场景已启动。</string>
+    <string name="fire_tv_shortcuts">Fire TV快捷键</string>
+    <string name="fire_tv_calibrate_display">校准显示</string>
+    <string name="fire_tv_calibrate_path">在Fire TV设置中，选择显示和声音→显示→校准显示。</string>
+    <string name="fire_tv_keyboard_unavailable">此 Fire TV 上无法对内置键盘进行单独的语言设置。</string>
+    <string name="fire_tv_screensaver_path">在Fire TV设置中，选择“显示和声音”作为屏幕保护程序选项。</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">环境超时</string>
+    <string name="fire_tv_ambient_timeout_path">选择“高级设置”→“环境体验超时”，设置Fire TV进入低功耗模式的时间。</string>
+    <string name="fire_tv_timeout_unavailable">此Fire TV不公开电源超时设置页面。</string>
+    <string name="fire_tv_restart_path">在我的Fire TV中，选择重新启动。</string>
+    <string name="item_fire_tv_settings">Fire TV设置</string>
+    <string name="fire_home_developer_steps">如果开发者选项被隐藏，请打开我的Fire TV→关于，选择设备名称，然后按OK七次。</string>
+    <string name="fire_home_enable_adb">启用ADB调试</string>
+    <string name="fire_home_adb_steps">在我的Fire TV→开发者选项中，打开ADB调试，然后按返回。</string>
+    <string name="fire_home_install">下载并安装Home on Fire</string>
+    <string name="fire_home_download">下载Home on Fire</string>
+    <string name="fire_home_allow_install">在Fire TV设置中，允许Couchy安装未知应用，然后返回此处。</string>
+    <string name="fire_home_downloading">正在下载Home on Fire...</string>
+    <string name="fire_home_handoff">启用辅助功能服务，选择Couchy Launcher作为目标应用程序，然后打开替换主页。</string>
+    <string name="fire_home_unverified">Couchy 无法验证 Home on Fire 的此副本。安装官方版本以继续。</string>
+    <string name="fire_home_grant_failed">Fire TV未授予Home on Fire所需的权限。</string>
+    <string name="fire_home_adb_external">此Fire TV不接受本地ADB连接。使用电话指南或​​从通过ADB连接的计算机运行命令。</string>
+    <string name="fire_home_installer_done">安装后，在安装程序中选择“完成”以返回向导。</string>
+    <string name="fire_home_phone_title">使用您的手机授予权限</string>
+    <string name="fire_home_phone_instructions">使用同一网络上的手机扫描代码。按照指南运行命令，然后在此处选择“完成”。</string>
+    <string name="fire_home_phone_unavailable">电话指南需要本地 Wi-Fi 或以太网连接。您可以从通过 ADB 连接的计算机运行此命令，然后选择“完成”。</string>
+    <string name="fire_home_phone_qr">QR Home on Fire 电话指南的代码</string>
+    <string name="fire_home_grant_pending">许可仍然缺失。在此 Fire TV 上运行命令，然后再次选择“完成”。</string>
+    <string name="fire_home_try_on_tv">尝试一下这台电视</string>
+    <string name="fire_home_open">打开Home on Fire</string>
+    <string name="fire_home_guide_title">设置Home on Fire·Couchy Launcher</string>
+    <string name="fire_home_guide_heading">设置Home on Fire</string>
+    <string name="fire_home_guide_intro">保持您的手机和Fire TV处于同一网络。让Couchy向导保持打开状态，并确保Home on Fire已安装并且ADB调试已打开。</string>
+    <string name="fire_home_guide_install">在您的手机上安装atvTools。</string>
+    <string name="fire_home_guide_connect">打开atvTools并选择您的Fire TV。如果没有出现，请使用以下地址添加：</string>
+    <string name="fire_home_guide_address">使用Fire TV设置中显示的IP地址和端口5555。</string>
+    <string name="fire_home_guide_authorize">在电视上，如果Fire TV要求授权调试，请选择允许。在iPhone上，如果出现提示，则允许atvTools访问本地网络。</string>
+    <string name="fire_home_guide_run">在atvTools中，打开Shell，粘贴此命令并运行它。</string>
+    <string name="fire_home_guide_copy">复制命令</string>
+    <string name="fire_home_guide_copied">已复制。</string>
+    <string name="fire_home_guide_manual_copy">触摸并按住所选命令，然后点击复制。</string>
+    <string name="fire_home_guide_finish">在电视上，选择“完成”。当Couchy验证权限后，选择打开Home on Fire，启用其无障碍服务，并选择Couchy Launcher作为目标应用程序。</string>
 </resources>

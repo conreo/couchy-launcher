@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <string name="cat_streaming">Phát trực tuyến</string>
     <string name="cat_games">Trò chơi</string>
@@ -20,8 +19,6 @@
     <string name="back">Quay lại</string>
     <string name="off">Tắt</string>
     <string name="minutes_short">%1$d phút</string>
-
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Mạng</string>
     <string name="cd_settings">Cài đặt</string>
 
@@ -143,11 +140,10 @@
     <string name="aerial_src_label">Bộ sưu tập</string>
     <string name="aerial_restart_playback">Phát lại video từ trên cao</string>
     <string name="speed_label">Tốc độ phát</string>
-    <string name="aerial_src_all">Tất cả (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Cộng đồng 1 (20)</string>
-    <string name="aerial_src_comm2">Cộng đồng 2 (18)</string>
+    <string name="aerial_src_all">Tất cả</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Cộng đồng %1$d</string>
     <string name="color_gradient">Dải màu</string>
     <string name="preset_label">Màu đặt trước</string>
     <string name="pick_video">Chọn video…</string>
@@ -191,7 +187,6 @@
     <string name="pick_photo_sub">Chọn một hoặc nhiều ảnh để hiển thị ngẫu nhiên.</string>
     <string name="pick_photo_folder_sub">Hiển thị ảnh trong thư mục này theo thứ tự ngẫu nhiên.</string>
     <string name="screensaver_section">Trình bảo vệ màn hình</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Chưa cài đặt — tải từ Play Store</string>
     <string name="aerial_open_sub">Mở ứng dụng để quản lý video và cài đặt</string>
 
@@ -275,7 +270,7 @@
     <string name="weather_forecast_daily">7 ngày tới</string>
     <string name="weather_forecast_no_data">Không có dự báo</string>
     <string name="weather_forecast_view">Chế độ xem dự báo</string>
-    <string name="weather_forecast_both">Cả hai</string>
+    <string name="weather_forecast_both">Theo giờ và theo ngày</string>
     <string name="weather_forecast_hours_only">Chỉ theo giờ</string>
     <string name="weather_forecast_days_only">Chỉ theo ngày</string>
     <string name="weather_forecast_icons">Biểu tượng dự báo</string>
@@ -568,4 +563,46 @@
     <string name="widget_no_scenes">Không có cảnh nào.</string>
     <string name="widget_scene_connect">Kết nối Home Assistant để chọn cảnh.</string>
     <string name="widget_scene_activated">Đã kích hoạt cảnh.</string>
+    <string name="fire_tv_shortcuts">phím tắt Fire TV</string>
+    <string name="fire_tv_calibrate_display">Hiệu chỉnh màn hình</string>
+    <string name="fire_tv_calibrate_path">Trong cài đặt Fire TV, chọn Hiển thị &amp; Âm thanh → Hiển thị → Hiệu chỉnh màn hình.</string>
+    <string name="fire_tv_keyboard_unavailable">Cài đặt ngôn ngữ riêng cho bàn phím tích hợp không khả dụng trên Fire TV này.</string>
+    <string name="fire_tv_screensaver_path">Trong cài đặt Fire TV, chọn Hiển thị &amp; Âm thanh cho các tùy chọn bảo vệ màn hình.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Thời gian chờ xung quanh</string>
+    <string name="fire_tv_ambient_timeout_path">Chọn Cài đặt nâng cao → Thời gian chờ trải nghiệm xung quanh để đặt khi Fire TV chuyển sang Chế độ nguồn điện thấp.</string>
+    <string name="fire_tv_timeout_unavailable">Fire TV này không hiển thị trang cài đặt thời gian chờ nguồn.</string>
+    <string name="fire_tv_restart_path">Trong Fire TV của tôi, chọn Khởi động lại.</string>
+    <string name="item_fire_tv_settings">cài đặt Fire TV</string>
+    <string name="fire_home_developer_steps">Nếu Tùy chọn nhà phát triển bị ẩn, hãy mở Fire TV của tôi → Giới thiệu, chọn tên thiết bị và nhấn OK bảy lần.</string>
+    <string name="fire_home_enable_adb">Bật gỡ lỗi ADB</string>
+    <string name="fire_home_adb_steps">Trong Fire TV của tôi → Tùy chọn nhà phát triển, bật ADB Debugging, sau đó nhấn Quay lại.</string>
+    <string name="fire_home_install">Tải xuống và cài đặt Home on Fire</string>
+    <string name="fire_home_download">Tải xuống Home on Fire</string>
+    <string name="fire_home_allow_install">Trong cài đặt Fire TV, cho phép Couchy cài đặt các ứng dụng không xác định, sau đó quay lại đây.</string>
+    <string name="fire_home_downloading">Đang tải xuống Home on Fire…</string>
+    <string name="fire_home_handoff">Bật dịch vụ trợ năng, chọn Couchy Launcher làm ứng dụng mục tiêu và bật Thay thế trang chủ.</string>
+    <string name="fire_home_unverified">Couchy không thể xác minh bản sao này của Home on Fire. Cài đặt bản phát hành chính thức để tiếp tục.</string>
+    <string name="fire_home_grant_failed">Fire TV không cấp quyền mà Home on Fire cần.</string>
+    <string name="fire_home_adb_external">Fire TV này không chấp nhận kết nối ADB cục bộ. Sử dụng hướng dẫn trên điện thoại hoặc chạy lệnh từ máy tính được kết nối qua ADB.</string>
+    <string name="fire_home_installer_done">Sau khi cài đặt, chọn Done trong trình cài đặt để quay lại trình hướng dẫn.</string>
+    <string name="fire_home_phone_title">Cấp quyền với điện thoại của bạn</string>
+    <string name="fire_home_phone_instructions">Quét mã bằng điện thoại trên cùng mạng. Làm theo hướng dẫn để chạy lệnh, sau đó chọn Xong tại đây.</string>
+    <string name="fire_home_phone_unavailable">Hướng dẫn điện thoại cần có kết nối Ethernet hoặc Wi-Fi cục bộ. Bạn có thể chạy lệnh này từ máy tính được kết nối qua ADB, sau đó chọn Xong.</string>
+    <string name="fire_home_phone_qr">Mã QR cho hướng dẫn điện thoại Home on Fire</string>
+    <string name="fire_home_grant_pending">Sự cho phép vẫn còn thiếu. Chạy lệnh trên Fire TV này, sau đó chọn lại Xong.</string>
+    <string name="fire_home_try_on_tv">Hãy thử trên TV này</string>
+    <string name="fire_home_open">Mở Home on Fire</string>
+    <string name="fire_home_guide_title">Thiết lập Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Thiết lập Home on Fire</string>
+    <string name="fire_home_guide_intro">Giữ điện thoại của bạn và Fire TV trên cùng một mạng. Để trình hướng dẫn Couchy mở và đảm bảo Home on Fire đã được cài đặt và ADB Debugging được bật.</string>
+    <string name="fire_home_guide_install">Cài đặt atvTools trên điện thoại của bạn.</string>
+    <string name="fire_home_guide_connect">Mở atvTools và chọn Fire TV của bạn. Nếu nó không xuất hiện, hãy thêm nó bằng địa chỉ này:</string>
+    <string name="fire_home_guide_address">Sử dụng địa chỉ IP được hiển thị trong cài đặt Fire TV và cổng 5555.</string>
+    <string name="fire_home_guide_authorize">Trên TV, chọn Cho phép nếu Fire TV yêu cầu cho phép gỡ lỗi. Trên iPhone, cho phép atvTools truy cập mạng cục bộ nếu được nhắc.</string>
+    <string name="fire_home_guide_run">Trong atvTools, mở Shell, dán lệnh này và chạy nó.</string>
+    <string name="fire_home_guide_copy">Sao chép lệnh</string>
+    <string name="fire_home_guide_copied">Đã sao chép.</string>
+    <string name="fire_home_guide_manual_copy">Chạm và giữ lệnh đã chọn, sau đó chạm vào Sao chép.</string>
+    <string name="fire_home_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Mở Home on Fire, bật dịch vụ trợ năng của nó và chọn Couchy Launcher làm ứng dụng đích.</string>
 </resources>

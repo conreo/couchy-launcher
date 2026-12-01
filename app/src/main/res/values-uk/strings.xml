@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Потокове відео</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d хв</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Мережа</string>
     <string name="cd_settings">Налаштування</string>
     <string name="cd_weather">Погода</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Колекція</string>
     <string name="aerial_restart_playback">Перезапустіть відтворення антени</string>
     <string name="speed_label">Швидкість відтворення</string>
-    <string name="aerial_src_all">Усі (289)</string>
-    <string name="aerial_src_apple">Яблуко (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Спільнота 1 (20)</string>
-    <string name="aerial_src_comm2">Спільнота 2 (18)</string>
+    <string name="aerial_src_all">Усі</string>
+    <string name="aerial_src_apple">Яблуко</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Спільнота %1$d</string>
     <string name="color_gradient">Градієнт кольору</string>
     <string name="preset_label">Попереднє налаштування кольору</string>
     <string name="pick_video">Виберіть відео…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Виберіть одну чи кілька фотографій для відтворення у довільному порядку.</string>
     <string name="pick_photo_folder_sub">Показувати фотографії з цієї папки у перемішаному порядку.</string>
     <string name="screensaver_section">Заставка</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Не встановлено — завантажте його з Play Store</string>
     <string name="aerial_open_sub">Відкрийте програму, щоб керувати її відео та налаштуваннями</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Наступні 7 днів</string>
     <string name="weather_forecast_no_data">Прогноз недоступний</string>
     <string name="weather_forecast_view">Перегляд прогнозу</string>
-    <string name="weather_forecast_both">Обидва</string>
+    <string name="weather_forecast_both">Щогодини та щодня</string>
     <string name="weather_forecast_hours_only">Тільки щогодини</string>
     <string name="weather_forecast_days_only">Тільки щодня</string>
     <string name="weather_forecast_icons">Прогноз ікон</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Немає доступних сцен.</string>
     <string name="widget_scene_connect">Підключіть Home Assistant, щоб вибрати сцену.</string>
     <string name="widget_scene_activated">Сцена активована.</string>
+    <string name="fire_tv_shortcuts">Fire TV ярлики</string>
+    <string name="fire_tv_calibrate_display">Відкалібрувати дисплей</string>
+    <string name="fire_tv_calibrate_path">У налаштуваннях Fire TV виберіть Дисплей і звуки → Дисплей → Калібрувати дисплей.</string>
+    <string name="fire_tv_keyboard_unavailable">Окремі налаштування мови для вбудованої клавіатури недоступні на цьому Fire TV.</string>
+    <string name="fire_tv_screensaver_path">У налаштуваннях Fire TV виберіть «Дисплей і звуки» для параметрів заставки.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Тайм-аут середовища</string>
+    <string name="fire_tv_ambient_timeout_path">Виберіть Додаткові параметри → Тайм-аут навколишнього середовища, щоб установити, коли Fire TV переходить у режим низького енергоспоживання.</string>
+    <string name="fire_tv_timeout_unavailable">Цей Fire TV не відкриває сторінку налаштувань часу очікування живлення.</string>
+    <string name="fire_tv_restart_path">У My Fire TV виберіть Restart.</string>
+    <string name="item_fire_tv_settings">налаштування Fire TV.</string>
+    <string name="fire_home_developer_steps">Якщо Параметри розробника приховані, відкрийте My Fire TV → About, виберіть назву пристрою та натисніть OK сім разів.</string>
+    <string name="fire_home_enable_adb">Увімкнути налагодження ADB.</string>
+    <string name="fire_home_adb_steps">У розділі «Мої Fire TV → Параметри розробника» увімкніть «Налагодження ADB», а потім натисніть «Назад».</string>
+    <string name="fire_home_install">Завантажте та встановіть Home on Fire</string>
+    <string name="fire_home_download">Завантажити Home on Fire</string>
+    <string name="fire_home_allow_install">У налаштуваннях Fire TV дозвольте Couchy встановлювати невідомі програми, а потім поверніться сюди.</string>
+    <string name="fire_home_downloading">Завантаження Home on Fire…</string>
+    <string name="fire_home_handoff">Увімкніть службу доступності, виберіть Couchy Launcher як цільову програму та ввімкніть Replace Home.</string>
+    <string name="fire_home_unverified">Couchy не вдалося перевірити цю копію Home on Fire. Установіть офіційний випуск, щоб продовжити.</string>
+    <string name="fire_home_grant_failed">Fire TV не надав дозволу, необхідного Home on Fire.</string>
+    <string name="fire_home_adb_external">Цей Fire TV не прийняв локальне з’єднання ADB. Скористайтеся телефонним довідником або запустіть команду з комп’ютера, підключеного через ADB.</string>
+    <string name="fire_home_installer_done">Після встановлення виберіть «Готово» у програмі встановлення, щоб повернутися до майстра.</string>
+    <string name="fire_home_phone_title">Надайте дозвіл за допомогою телефону</string>
+    <string name="fire_home_phone_instructions">Відскануйте код за допомогою телефону в тій же мережі. Дотримуйтеся вказівок, щоб виконати команду, а потім виберіть «Готово».</string>
+    <string name="fire_home_phone_unavailable">Для телефонного довідника потрібне локальне з’єднання Wi-Fi або Ethernet. Ви можете запустити цю команду з комп’ютера, підключеного через ADB, а потім вибрати «Готово».</string>
+    <string name="fire_home_phone_qr">Код QR для телефонного посібника Home on Fire.</string>
+    <string name="fire_home_grant_pending">Дозвіл досі відсутній. Виконайте команду на цьому Fire TV, а потім знову виберіть «Готово».</string>
+    <string name="fire_home_try_on_tv">Спробуйте цей телевізор</string>
+    <string name="fire_home_open">Відкрити Home on Fire</string>
+    <string name="fire_home_guide_title">Налаштувати Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Налаштувати Home on Fire</string>
+    <string name="fire_home_guide_intro">Тримайте ваш телефон і Fire TV в одній мережі. Залиште майстер Couchy відкритим і переконайтеся, що Home on Fire встановлено, а ADB Debugging увімкнено.</string>
+    <string name="fire_home_guide_install">Встановіть atvTools на свій телефон.</string>
+    <string name="fire_home_guide_connect">Відкрийте atvTools і виберіть свій Fire TV. Якщо він не відображається, додайте його за цією адресою:</string>
+    <string name="fire_home_guide_address">Використовуйте адресу IP, указану в налаштуваннях Fire TV, і порт 5555.</string>
+    <string name="fire_home_guide_authorize">На телевізорі виберіть «Дозволити», якщо Fire TV просить авторизувати налагодження. На iPhone дозвольте atvTools отримати доступ до локальної мережі, якщо буде запропоновано.</string>
+    <string name="fire_home_guide_run">У atvTools відкрийте Shell, вставте цю команду та запустіть її.</string>
+    <string name="fire_home_guide_copy">Копіювати команду</string>
+    <string name="fire_home_guide_copied">Скопійовано.</string>
+    <string name="fire_home_guide_manual_copy">Натисніть і утримуйте вибрану команду, а потім торкніть «Копіювати».</string>
+    <string name="fire_home_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Відкрити Home on Fire, увімкніть його службу доступності та виберіть Couchy Launcher як цільову програму.</string>
 </resources>

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Oqimli video</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tarmoq</string>
     <string name="cd_settings">Sozlamalar</string>
     <string name="cd_weather">Ob-havo</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">To\'plam</string>
     <string name="aerial_restart_playback">Antennadan ijroni qayta ishga tushiring</string>
     <string name="speed_label">Ijro tezligi</string>
-    <string name="aerial_src_all">Hammasi (289)</string>
-    <string name="aerial_src_apple">olma (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Hamjamiyat 1 (20)</string>
-    <string name="aerial_src_comm2">Hamjamiyat 2 (18)</string>
+    <string name="aerial_src_all">Hammasi</string>
+    <string name="aerial_src_apple">olma</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Hamjamiyat %1$d</string>
     <string name="color_gradient">Rang gradienti</string>
     <string name="preset_label">Rang oldindan o\'rnatilgan</string>
     <string name="pick_video">Video tanlang…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Aralashtirilgan ijro uchun bir yoki bir nechta fotosuratlarni tanlang.</string>
     <string name="pick_photo_folder_sub">Ushbu jilddagi rasmlarni aralashtirib ko‘rsatish.</string>
     <string name="screensaver_section">Ekran qo\'riqchisi</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Oʻrnatilmagan — uni Play Marketdan yuklab oling</string>
     <string name="aerial_open_sub">Uning videolari va sozlamalarini boshqarish uchun ilovani oching</string>
 
@@ -385,7 +381,7 @@
     <string name="weather_forecast_daily">Keyingi 7 kun</string>
     <string name="weather_forecast_no_data">Prognoz mavjud emas</string>
     <string name="weather_forecast_view">Prognoz ko\'rinishi</string>
-    <string name="weather_forecast_both">Ikkalasi ham</string>
+    <string name="weather_forecast_both">Soatlik va kunlik</string>
     <string name="weather_forecast_hours_only">Faqat soatlik</string>
     <string name="weather_forecast_days_only">Faqat kundalik</string>
     <string name="weather_forecast_icons">Prognoz belgilari</string>
@@ -581,4 +577,46 @@
     <string name="widget_no_scenes">Hech qanday sahna mavjud emas.</string>
     <string name="widget_scene_connect">Sahna tanlash uchun Home Assistant ni ulang.</string>
     <string name="widget_scene_activated">Sahna faollashtirilgan.</string>
+    <string name="fire_tv_shortcuts">Fire TV yorliqlari</string>
+    <string name="fire_tv_calibrate_display">Displeyni kalibrlash</string>
+    <string name="fire_tv_calibrate_path">Fire TV sozlamalarida Displey va tovushlar → Displey → Displeyni kalibrlash ni tanlang.</string>
+    <string name="fire_tv_keyboard_unavailable">O‘rnatilgan klaviatura uchun alohida til sozlamalari bu Fire TV da mavjud emas.</string>
+    <string name="fire_tv_screensaver_path">Fire TV sozlamalarida ekran pardasi opsiyalari uchun Displey va tovushlarni tanlang.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Atrofdagi vaqt tugashi</string>
+    <string name="fire_tv_ambient_timeout_path">Fire TV kam quvvat rejimiga kirganda sozlash uchun Kengaytirilgan sozlamalar → Muhit tajribasi vaqti tugashini tanlang.</string>
+    <string name="fire_tv_timeout_unavailable">Bu Fire TV quvvat vaqti tugashi sozlamalari sahifasini ochmaydi.</string>
+    <string name="fire_tv_restart_path">Mening Fire TV-da Qayta ishga tushirish-ni tanlang.</string>
+    <string name="item_fire_tv_settings">Fire TV sozlamalari</string>
+    <string name="fire_home_developer_steps">Agar dasturchi parametrlari yashirin boʻlsa, Mening Fire TV → Haqida ni oching, qurilma nomini tanlang va OK ni yetti marta bosing.</string>
+    <string name="fire_home_enable_adb">ADB nosozliklarni tuzatishni yoqing</string>
+    <string name="fire_home_adb_steps">Mening Fire TV → Developer Options-da ADB Debugging-ni yoqing, keyin Orqaga tugmasini bosing.</string>
+    <string name="fire_home_install">Yuklab oling va oʻrnating Home on Fire</string>
+    <string name="fire_home_download">Yuklab oling Home on Fire</string>
+    <string name="fire_home_allow_install">Fire TV sozlamalarida Couchy ga nomaʼlum ilovalarni oʻrnatishga ruxsat bering, keyin bu yerga qayting.</string>
+    <string name="fire_home_downloading">Yuklab olinmoqda Home on Fire…</string>
+    <string name="fire_home_handoff">Maxsus imkoniyatlar xizmatini yoqing, maqsadli ilova sifatida Couchy Launcher ni tanlang va Uyni almashtirishni yoqing.</string>
+    <string name="fire_home_unverified">Couchy Home on Fire ning ushbu nusxasini tasdiqlay olmadi. Davom etish uchun rasmiy versiyani o\'rnating.</string>
+    <string name="fire_home_grant_failed">Fire TV Home on Fire ruxsatini bermadi.</string>
+    <string name="fire_home_adb_external">Bu Fire TV mahalliy ADB ulanishini qabul qilmadi. Telefon qoʻllanmasidan foydalaning yoki ADB orqali ulangan kompyuterdan buyruqni bajaring.</string>
+    <string name="fire_home_installer_done">O\'rnatgandan so\'ng, sehrgarga qaytish uchun o\'rnatuvchida Bajarildi-ni tanlang.</string>
+    <string name="fire_home_phone_title">Telefoningiz bilan ruxsat bering</string>
+    <string name="fire_home_phone_instructions">Xuddi shu tarmoqdagi telefon bilan kodni skanerlang. Buyruqni ishga tushirish uchun yo\'riqnomaga amal qiling, so\'ngra bu yerda Bajarildi-ni tanlang.</string>
+    <string name="fire_home_phone_unavailable">Telefon qoʻllanmasiga mahalliy Wi-Fi yoki Ethernet ulanishi kerak. Siz ushbu buyruqni ADB orqali ulangan kompyuterdan ishga tushirishingiz mumkin, so\'ngra Bajarildi-ni tanlang.</string>
+    <string name="fire_home_phone_qr">Home on Fire telefon qoʻllanmasi uchun QR kodi</string>
+    <string name="fire_home_grant_pending">Ruxsat hali ham yo\'q. Bu Fire TV da buyruqni ishga tushiring, keyin yana Bajarildi-ni tanlang.</string>
+    <string name="fire_home_try_on_tv">Ushbu televizorda sinab ko\'ring</string>
+    <string name="fire_home_open">Home on Fire oching</string>
+    <string name="fire_home_guide_title">Home on Fire · Couchy Launcher ni sozlash</string>
+    <string name="fire_home_guide_heading">Home on Fire sozlang</string>
+    <string name="fire_home_guide_intro">Telefoningiz va Fire TV bir xil tarmoqda saqlang. Couchy ustasini ochiq qoldiring va Home on Fire oʻrnatilganligiga va ADB Nosozliklarni tuzatish yoqilganligiga ishonch hosil qiling.</string>
+    <string name="fire_home_guide_install">Telefoningizga atvTools ni oʻrnating.</string>
+    <string name="fire_home_guide_connect">atvTools ni oching va Fire TV ni tanlang. Agar u ko\'rinmasa, uni ushbu manzildan foydalanib qo\'shing:</string>
+    <string name="fire_home_guide_address">Fire TV sozlamalarida va 5555 portida ko\'rsatilgan IP manzilidan foydalaning.</string>
+    <string name="fire_home_guide_authorize">Agar Fire TV nosozliklarni tuzatishga ruxsat berishni soʻrasa, televizorda Ruxsat berish ni tanlang. Agar soʻralsa, iPhone da atvTools ga mahalliy tarmoqqa kirishiga ruxsat bering.</string>
+    <string name="fire_home_guide_run">atvTools da Shell-ni oching, ushbu buyruqni joylashtiring va uni ishga tushiring.</string>
+    <string name="fire_home_guide_copy">Nusxa ko\'chirish buyrug\'i</string>
+    <string name="fire_home_guide_copied">Ko‘chirildi.</string>
+    <string name="fire_home_guide_manual_copy">Tanlangan buyruqni bosing va ushlab turing, so‘ng Nusxa olish ga teging.</string>
+    <string name="fire_home_guide_finish">Televizorda Bajarildi-ni tanlang. Couchy ruxsatni tekshirganda, Ochish Home on Fire ni tanlang, uning qulaylik xizmatini yoqing va maqsadli ilova sifatida Couchy Launcher ni tanlang.</string>
 </resources>
