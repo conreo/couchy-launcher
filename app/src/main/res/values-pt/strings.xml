@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Jogos</string>
@@ -21,7 +20,6 @@
     <string name="off">Desligado</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Rede</string>
     <string name="cd_settings">Configurações</string>
     <string name="cd_weather">Clima</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Coleção</string>
     <string name="aerial_restart_playback">Reiniciar os vídeos aéreos</string>
     <string name="speed_label">Velocidade de reprodução</string>
-    <string name="aerial_src_all">Todos (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Comunidade 1 (20)</string>
-    <string name="aerial_src_comm2">Comunidade 2 (18)</string>
+    <string name="aerial_src_all">Todos</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Comunidade %1$d</string>
     <string name="color_gradient">Gradiente de cor</string>
     <string name="preset_label">Predefinição de cor</string>
     <string name="pick_video">Escolher um vídeo…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Escolha uma ou mais fotos para exibir em ordem aleatória.</string>
     <string name="pick_photo_folder_sub">Exiba as fotos desta pasta em ordem aleatória.</string>
     <string name="screensaver_section">Protetor de tela</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Não instalado — obtenha na Play Store</string>
     <string name="aerial_open_sub">Abra o app para gerenciar seus vídeos e configurações</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Próximos 7 dias</string>
     <string name="weather_forecast_no_data">Previsão indisponível</string>
     <string name="weather_forecast_view">Visualização da previsão</string>
-    <string name="weather_forecast_both">Ambas</string>
+    <string name="weather_forecast_both">Por hora e por dia</string>
     <string name="weather_forecast_hours_only">Apenas por hora</string>
     <string name="weather_forecast_days_only">Apenas por dia</string>
     <string name="weather_forecast_icons">Ícones da previsão</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Não há cenas disponíveis.</string>
     <string name="widget_scene_connect">Ligue o Home Assistant para escolher uma cena.</string>
     <string name="widget_scene_activated">Cena ativada.</string>
+    <string name="fire_tv_shortcuts">Fire TV atalhos</string>
+    <string name="fire_tv_calibrate_display">Calibrar exibição</string>
+    <string name="fire_tv_calibrate_path">Nas definições Fire TV, escolha Ecrã e sons → Ecrã → Calibrar ecrã.</string>
+    <string name="fire_tv_keyboard_unavailable">As definições de idioma separadas para o teclado integrado não estão disponíveis neste Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Nas definições Fire TV, escolha Ecrã e sons para as opções de proteção de ecrã.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Tempo limite do ambiente</string>
+    <string name="fire_tv_ambient_timeout_path">Escolha Definições avançadas → Tempo limite da experiência ambiente para definir quando Fire TV entra no modo de baixo consumo.</string>
+    <string name="fire_tv_timeout_unavailable">Este Fire TV não expõe uma página de definições de tempo limite de energia.</string>
+    <string name="fire_tv_restart_path">Em O meu Fire TV, escolha Reiniciar.</string>
+    <string name="item_fire_tv_settings">Definições Fire TV</string>
+    <string name="fire_home_developer_steps">Se as Opções do programador estiverem ocultas, abra o Meu Fire TV → Acerca de, selecione o nome do dispositivo e prima OK sete vezes.</string>
+    <string name="fire_home_enable_adb">Ativar depuração ADB</string>
+    <string name="fire_home_adb_steps">Em O meu Fire TV → Opções do programador, ative ADB Depuração e prima Voltar.</string>
+    <string name="fire_home_install">Descarregue e instale Home on Fire</string>
+    <string name="fire_home_download">Transferir Home on Fire</string>
+    <string name="fire_home_allow_install">Nas definições de Fire TV, permita que Couchy instale aplicações desconhecidas e depois volte aqui.</string>
+    <string name="fire_home_downloading">A descarregar Home on Fire…</string>
+    <string name="fire_home_handoff">Active o serviço de acessibilidade, escolha Couchy Launcher como aplicação de destino e ative Substituir Home.</string>
+    <string name="fire_home_unverified">Couchy não conseguiu verificar esta cópia de Home on Fire. Instale a versão oficial para continuar.</string>
+    <string name="fire_home_grant_failed">Fire TV não concedeu a permissão que Home on Fire necessita.</string>
+    <string name="fire_home_adb_external">Este Fire TV não aceitou a ligação local ADB. Utilize o guia do telefone ou execute o comando num computador ligado por ADB.</string>
+    <string name="fire_home_installer_done">Após a instalação, selecione Concluído no instalador para voltar ao assistente.</string>
+    <string name="fire_home_phone_title">Conceda permissão com o seu telefone</string>
+    <string name="fire_home_phone_instructions">Digitalize o código com um telefone da mesma rede. Siga o guia para executar o comando e selecione Aqui Concluído.</string>
+    <string name="fire_home_phone_unavailable">O guia telefónico necessita de uma ligação local Wi-Fi ou Ethernet. Pode executar este comando num computador ligado através de ADB e selecionar Concluído.</string>
+    <string name="fire_home_phone_qr">Código QR para o guia do telefone Home on Fire</string>
+    <string name="fire_home_grant_pending">A permissão ainda está em falta. Execute o comando neste Fire TV e seleccione novamente Concluído.</string>
+    <string name="fire_home_try_on_tv">Experimente esta TV</string>
+    <string name="fire_home_open">Abra Home on Fire</string>
+    <string name="fire_home_guide_title">Configurar Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Configurar Home on Fire</string>
+    <string name="fire_home_guide_intro">Mantenha o seu telefone e o Fire TV na mesma rede. Deixe o assistente Couchy aberto e certifique-se de que Home on Fire está instalado e que a depuração ADB está ativada.</string>
+    <string name="fire_home_guide_install">Instale atvTools no seu telefone.</string>
+    <string name="fire_home_guide_connect">Abra atvTools e selecione o seu Fire TV. Se não aparecer, adicione-o usando este endereço:</string>
+    <string name="fire_home_guide_address">Utilize o endereço IP apresentado nas definições Fire TV e na porta 5555.</string>
+    <string name="fire_home_guide_authorize">No televisor, escolha Permitir se Fire TV solicitar autorização para depuração. Em iPhone, permita que atvTools aceda à rede local, se solicitado.</string>
+    <string name="fire_home_guide_run">Em atvTools, abra o Shell, cole este comando e execute-o.</string>
+    <string name="fire_home_guide_copy">Comando copiar</string>
+    <string name="fire_home_guide_copied">Copiado.</string>
+    <string name="fire_home_guide_manual_copy">Toque e mantenha o comando selecionado e toque em Copiar.</string>
+    <string name="fire_home_guide_finish">No televisor, selecione Concluído. Quando Couchy verificar a permissão, escolha Abrir Home on Fire, ative o seu serviço de acessibilidade e selecione Couchy Launcher como aplicação de destino.</string>
 </resources>
