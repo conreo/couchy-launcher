@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Mkusanyiko</string>
     <string name="aerial_restart_playback">Anzisha tena uchezaji wa angani</string>
     <string name="speed_label">Kasi ya uchezaji</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Wote</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Jumuiya %1$d</string>
     <string name="color_gradient">Upinde rangi</string>
     <string name="preset_label">Uwekaji upya wa rangi</string>
     <string name="pick_video">Chagua video...</string>
