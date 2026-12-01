@@ -186,10 +186,10 @@
     <string name="aerial_src_label">ശേഖരണം</string>
     <string name="aerial_restart_playback">ഏരിയൽ പ്ലേബാക്ക് പുനരാരംഭിക്കുക</string>
     <string name="speed_label">പ്ലേബാക്ക് വേഗത</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">എല്ലാം</string>
+    <string name="aerial_src_apple">ആപ്പിൾ</string>
+    <string name="aerial_src_amazon">ആമസോൺ</string>
+    <string name="aerial_src_community">കമ്മ്യൂണിറ്റി %1$d</string>
     <string name="color_gradient">വർണ്ണ ഗ്രേഡിയൻ്റ്</string>
     <string name="preset_label">വർണ്ണ പ്രീസെറ്റ്</string>
     <string name="pick_video">ഒരു വീഡിയോ തിരഞ്ഞെടുക്കുക...</string>
