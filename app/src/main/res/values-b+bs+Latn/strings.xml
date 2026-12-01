@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming video</string>
     <string name="cat_games">Igre</string>
@@ -21,7 +20,6 @@
     <string name="off">Isključeno</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Mreža</string>
     <string name="cd_settings">Postavke</string>
     <string name="cd_weather">Vrijeme</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Kolekcija</string>
     <string name="aerial_restart_playback">Ponovo pokrenite reprodukciju iz zraka</string>
     <string name="speed_label">Brzina reprodukcije</string>
-    <string name="aerial_src_all">Sve (289)</string>
-    <string name="aerial_src_apple">jabuka (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Zajednica 1 (20)</string>
-    <string name="aerial_src_comm2">Zajednica 2 (18)</string>
+    <string name="aerial_src_all">Sve</string>
+    <string name="aerial_src_apple">jabuka</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Zajednica %1$d</string>
     <string name="color_gradient">Gradijent boje</string>
     <string name="preset_label">Preset boja</string>
     <string name="pick_video">Odaberite video…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Odaberite jednu ili više fotografija za nasumično reprodukciju.</string>
     <string name="pick_photo_folder_sub">Prikaži fotografije iz ovog foldera pomiješanim redoslijedom.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nije instalirano – preuzmite ga iz Play trgovine</string>
     <string name="aerial_open_sub">Otvorite aplikaciju da upravljate njenim videozapisima i postavkama</string>
     <!-- Settings: status bar -->
@@ -371,7 +367,7 @@
     <string name="weather_forecast_daily">Sljedećih 7 dana</string>
     <string name="weather_forecast_no_data">Prognoza nije dostupna</string>
     <string name="weather_forecast_view">Pogled na prognozu</string>
-    <string name="weather_forecast_both">Oba</string>
+    <string name="weather_forecast_both">Po satu i po danu</string>
     <string name="weather_forecast_hours_only">Samo po satu</string>
     <string name="weather_forecast_days_only">Samo dnevno</string>
     <string name="weather_forecast_icons">Ikone prognoze</string>
@@ -567,4 +563,46 @@
     <string name="widget_no_scenes">Nema dostupnih scena.</string>
     <string name="widget_scene_connect">Povežite Home Assistant da odaberete scenu.</string>
     <string name="widget_scene_activated">Scena je aktivirana.</string>
+    <string name="fire_tv_shortcuts">Fire TV prečice</string>
+    <string name="fire_tv_calibrate_display">Kalibracija ekrana</string>
+    <string name="fire_tv_calibrate_path">U postavkama Fire TV odaberite Ekran i zvuci → Ekran → Kalibriraj ekran.</string>
+    <string name="fire_tv_keyboard_unavailable">Odvojene postavke jezika za ugrađenu tastaturu nisu dostupne na ovom Fire TV.</string>
+    <string name="fire_tv_screensaver_path">U postavkama Fire TV odaberite Display &amp; Sounds za opcije čuvara ekrana.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Vremensko ograničenje ambijenta</string>
+    <string name="fire_tv_ambient_timeout_path">Odaberite Napredne postavke → Vremensko ograničenje ambijentalnog doživljaja da biste podesili kada Fire TV uđe u režim niske potrošnje energije.</string>
+    <string name="fire_tv_timeout_unavailable">Ovaj Fire TV ne prikazuje stranicu sa postavkama isteka napajanja.</string>
+    <string name="fire_tv_restart_path">U My Fire TV, izaberite Restart.</string>
+    <string name="item_fire_tv_settings">Fire TV postavke</string>
+    <string name="fire_home_developer_steps">Ako su opcije za programere skrivene, otvorite My Fire TV → About, izaberite naziv uređaja i pritisnite OK sedam puta.</string>
+    <string name="fire_home_enable_adb">Omogućite ADB otklanjanje grešaka</string>
+    <string name="fire_home_adb_steps">U My Fire TV → Developer Options, uključite ADB Otklanjanje grešaka, a zatim pritisnite Nazad.</string>
+    <string name="fire_home_install">Preuzmite i instalirajte Home on Fire</string>
+    <string name="fire_home_download">Preuzmi Home on Fire</string>
+    <string name="fire_home_allow_install">U postavkama Fire TV dozvolite Couchy da instalira nepoznate aplikacije, a zatim se vratite ovdje.</string>
+    <string name="fire_home_downloading">Preuzimanje Home on Fire…</string>
+    <string name="fire_home_handoff">Omogućite uslugu pristupačnosti, odaberite Couchy Launcher kao ciljnu aplikaciju i uključite Replace Home.</string>
+    <string name="fire_home_unverified">Couchy nije mogao provjeriti ovu kopiju Home on Fire. Instalirajte službeno izdanje da nastavite.</string>
+    <string name="fire_home_grant_failed">Fire TV nije dao dozvolu koja je potrebna Home on Fire.</string>
+    <string name="fire_home_adb_external">Ovaj Fire TV nije prihvatio lokalnu ADB vezu. Koristite telefonski vodič ili pokrenite komandu sa računara povezanog preko ADB.</string>
+    <string name="fire_home_installer_done">Nakon instalacije, izaberite Gotovo u instalateru da biste se vratili na čarobnjak.</string>
+    <string name="fire_home_phone_title">Dajte dozvolu svojim telefonom</string>
+    <string name="fire_home_phone_instructions">Skenirajte kod sa telefonom na istoj mreži. Slijedite vodič da pokrenete naredbu, a zatim ovdje odaberite Gotovo.</string>
+    <string name="fire_home_phone_unavailable">Telefonski vodič treba lokalnu Wi-Fi ili Ethernet vezu. Ovu komandu možete pokrenuti sa računara povezanog preko ADB, a zatim izaberite Gotovo.</string>
+    <string name="fire_home_phone_qr">QR kod za Home on Fire telefonski vodič</string>
+    <string name="fire_home_grant_pending">Dozvola još uvijek nedostaje. Pokrenite naredbu na ovom Fire TV, a zatim ponovo izaberite Gotovo.</string>
+    <string name="fire_home_try_on_tv">Probajte na ovom TV-u</string>
+    <string name="fire_home_open">Otvori Home on Fire</string>
+    <string name="fire_home_guide_title">Postavite Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Postavite Home on Fire</string>
+    <string name="fire_home_guide_intro">Držite telefon i Fire TV na istoj mreži. Ostavite čarobnjaka Couchy otvorenim i uvjerite se da je Home on Fire instaliran i da je ADB Otklanjanje grešaka uključeno.</string>
+    <string name="fire_home_guide_install">Instalirajte atvTools na svoj telefon.</string>
+    <string name="fire_home_guide_connect">Otvorite atvTools i odaberite svoj Fire TV. Ako se ne pojavi, dodajte ga koristeći ovu adresu:</string>
+    <string name="fire_home_guide_address">Koristite IP adresu prikazanu u postavkama Fire TV i port 5555.</string>
+    <string name="fire_home_guide_authorize">Na TV-u odaberite Dozvoli ako Fire TV traži da odobri otklanjanje grešaka. Na iPhone, dozvolite atvTools da pristupi lokalnoj mreži ako se to od vas zatraži.</string>
+    <string name="fire_home_guide_run">U atvTools otvorite Shell, zalijepite ovu naredbu i pokrenite je.</string>
+    <string name="fire_home_guide_copy">Kopiraj naredbu</string>
+    <string name="fire_home_guide_copied">Kopirano.</string>
+    <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu komandu, a zatim dodirnite Kopiraj.</string>
+    <string name="fire_home_guide_finish">Na TV-u izaberite Gotovo. Kada Couchy potvrdi dozvolu, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
 </resources>
