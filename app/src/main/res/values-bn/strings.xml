@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">এলোমেলো প্লেব্যাকের জন্য এক বা একাধিক ফটো বেছে নিন।</string>
     <string name="pick_photo_folder_sub">এলোমেলো ক্রমে এই ফোল্ডার থেকে ফটো দেখান.</string>
     <string name="screensaver_section">স্ক্রিনসেভার</string>
-    <string name="aerial_title">এরিয়ালভিউ</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">ইনস্টল করা হয়নি — এটি প্লে স্টোর থেকে পান</string>
     <string name="aerial_open_sub">এর ভিডিও এবং সেটিংস পরিচালনা করতে অ্যাপটি খুলুন</string>
     <!-- Settings: status bar -->
