@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">လွှင့်ဗီဒီယို</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d မိနစ်</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ကွန်ရက်</string>
     <string name="cd_settings">ဆက်တင်များ</string>
     <string name="cd_weather">ရာသီဥတု</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">စုစည်းမှု</string>
     <string name="aerial_restart_playback">ဝေဟင်မှ ပြန်ဖွင့်ခြင်းကို ပြန်လည်စတင်ပါ။</string>
     <string name="speed_label">ပြန်ဖွင့်နှုန်း</string>
-    <string name="aerial_src_all">(၂၈၉)လုံး၊</string>
-    <string name="aerial_src_apple">Apple (၁၃၉)၊</string>
-    <string name="aerial_src_amazon">အမေဇုန် (၁၁၂)၊</string>
-    <string name="aerial_src_comm1">အဝန်း ၁ (၂၀)၊</string>
-    <string name="aerial_src_comm2">အစုအဖွဲ့ (၁၈) ၂၊</string>
+    <string name="aerial_src_all">အားလုံး</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">အမေဇုန်</string>
+    <string name="aerial_src_community">အဝန်း %1$d</string>
     <string name="color_gradient">အရောင်ခြယ်မှု</string>
     <string name="preset_label">အရောင် ကြိုတင်သတ်မှတ်ထားသည်။</string>
     <string name="pick_video">ဗီဒီယိုကို ရွေးပါ...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">တွဲ၍ပြန်ဖွင့်ရန် ဓာတ်ပုံတစ်ပုံ သို့မဟုတ် တစ်ခုထက်ပိုသောပုံကို ရွေးပါ။</string>
     <string name="pick_photo_folder_sub">ဤဖိုင်တွဲမှ ဓာတ်ပုံများကို တိုတိုတုတ်တုတ်ဖြင့် ပြပါ။</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">ဝေဟင်မြင်ကွင်းများ</string>
     <string name="aerial_install_sub">ထည့်သွင်းမထားပါ — Play Store မှ ရယူပါ။</string>
     <string name="aerial_open_sub">၎င်း၏ဗီဒီယိုများနှင့် ဆက်တင်များကို စီမံခန့်ခွဲရန် အက်ပ်ကိုဖွင့်ပါ။</string>
 

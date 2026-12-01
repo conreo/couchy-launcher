@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ಸ್ಟ್ರೀಮಿಂಗ್ ವೀಡಿಯೊ</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d ನಿಮಿಷ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ನೆಟ್ವರ್ಕ್</string>
     <string name="cd_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="cd_weather">ಹವಾಮಾನ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ಸಂಗ್ರಹ</string>
     <string name="aerial_restart_playback">ವೈಮಾನಿಕ ಪ್ಲೇಬ್ಯಾಕ್ ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ</string>
     <string name="speed_label">ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ</string>
-    <string name="aerial_src_all">ಎಲ್ಲಾ (289)</string>
-    <string name="aerial_src_apple">ಆಪಲ್ (139)</string>
-    <string name="aerial_src_amazon">ಅಮೆಜಾನ್ (112)</string>
-    <string name="aerial_src_comm1">ಸಮುದಾಯ 1 (20)</string>
-    <string name="aerial_src_comm2">ಸಮುದಾಯ 2 (18)</string>
+    <string name="aerial_src_all">ಎಲ್ಲಾ</string>
+    <string name="aerial_src_apple">ಆಪಲ್</string>
+    <string name="aerial_src_amazon">ಅಮೆಜಾನ್</string>
+    <string name="aerial_src_community">ಸಮುದಾಯ %1$d</string>
     <string name="color_gradient">ಬಣ್ಣದ ಗ್ರೇಡಿಯಂಟ್</string>
     <string name="preset_label">ಬಣ್ಣ ಪೂರ್ವನಿಗದಿ</string>
     <string name="pick_video">ವೀಡಿಯೊವನ್ನು ಆರಿಸಿ...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">ಷಫಲ್ ಮಾಡಿದ ಪ್ಲೇಬ್ಯಾಕ್‌ಗಾಗಿ ಒಂದು ಅಥವಾ ಹೆಚ್ಚಿನ ಫೋಟೋಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ.</string>
     <string name="pick_photo_folder_sub">ಈ ಫೋಲ್ಡರ್‌ನಿಂದ ಷಫಲ್ ಮಾಡಿದ ಕ್ರಮದಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ತೋರಿಸಿ.</string>
     <string name="screensaver_section">ಸ್ಕ್ರೀನ್ ಸೇವರ್</string>
-    <string name="aerial_title">ವೈಮಾನಿಕ ವೀಕ್ಷಣೆಗಳು</string>
     <string name="aerial_install_sub">ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ - ಅದನ್ನು ಪ್ಲೇ ಸ್ಟೋರ್‌ನಿಂದ ಪಡೆಯಿರಿ</string>
     <string name="aerial_open_sub">ಅದರ ವೀಡಿಯೊಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ</string>
 

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Bidiyo mai yawo</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Cibiyar sadarwa</string>
     <string name="cd_settings">Saituna</string>
     <string name="cd_weather">Yanayi</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Tarin</string>
     <string name="aerial_restart_playback">Sake kunna kunnan iska</string>
     <string name="speed_label">Saurin sake kunnawa</string>
-    <string name="aerial_src_all">duka (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Al\'umma 1 (20)</string>
-    <string name="aerial_src_comm2">Al\'umma 2 (18)</string>
+    <string name="aerial_src_all">duka</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Al\'umma %1$d</string>
     <string name="color_gradient">Launi mai laushi</string>
     <string name="preset_label">Saitaccen launi</string>
     <string name="pick_video">Zaɓi bidiyo…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Zaɓi hotuna ɗaya ko fiye don sake kunnawa.</string>
     <string name="pick_photo_folder_sub">Nuna hotuna daga wannan babban fayil a cikin tsari mai jujjuyawa.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">Duban sararin samaniya</string>
     <string name="aerial_install_sub">Ba a shigar ba - samo shi daga Play Store</string>
     <string name="aerial_open_sub">Bude app ɗin don sarrafa bidiyo da saitunan sa</string>
 

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <string name="cat_streaming">स्ट्रीमिंग</string>
     <string name="cat_games">गेम्स</string>
@@ -20,8 +19,6 @@
     <string name="back">पीछे</string>
     <string name="off">बंद</string>
     <string name="minutes_short">%1$d मिनट</string>
-
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">नेटवर्क</string>
     <string name="cd_settings">सेटिंग्स</string>
 
@@ -143,11 +140,10 @@
     <string name="aerial_src_label">संग्रह</string>
     <string name="aerial_restart_playback">हवाई वीडियो फिर से चलाएँ</string>
     <string name="speed_label">प्लेबैक गति</string>
-    <string name="aerial_src_all">सभी (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">समुदाय 1 (20)</string>
-    <string name="aerial_src_comm2">समुदाय 2 (18)</string>
+    <string name="aerial_src_all">सभी</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">समुदाय %1$d</string>
     <string name="color_gradient">रंग ढाल</string>
     <string name="preset_label">रंग प्रीसेट</string>
     <string name="pick_video">वीडियो चुनें…</string>
@@ -191,7 +187,6 @@
     <string name="pick_photo_sub">यादृच्छिक क्रम में दिखाने के लिए एक या अधिक फ़ोटो चुनें।</string>
     <string name="pick_photo_folder_sub">इस फ़ोल्डर की फ़ोटो यादृच्छिक क्रम में दिखाएँ।</string>
     <string name="screensaver_section">स्क्रीनसेवर</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">इंस्टॉल नहीं — Play Store से प्राप्त करें</string>
     <string name="aerial_open_sub">वीडियो और सेटिंग्स प्रबंधित करने के लिए ऐप खोलें</string>
 

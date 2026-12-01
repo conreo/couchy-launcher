@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Pag-stream ng video</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Network</string>
     <string name="cd_settings">Mga setting</string>
     <string name="cd_weather">Panahon</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Koleksyon</string>
     <string name="aerial_restart_playback">I-restart ang aerial playback</string>
     <string name="speed_label">Bilis ng playback</string>
-    <string name="aerial_src_all">Lahat (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komunidad 1 (20)</string>
-    <string name="aerial_src_comm2">Komunidad 2 (18)</string>
+    <string name="aerial_src_all">Lahat</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Komunidad %1$d</string>
     <string name="color_gradient">Gradient ng kulay</string>
     <string name="preset_label">Preset ng kulay</string>
     <string name="pick_video">Pumili ng video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Pumili ng isa o higit pang mga larawan para sa shuffled playback.</string>
     <string name="pick_photo_folder_sub">Ipakita ang mga larawan mula sa folder na ito sa shuffled order.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Hindi naka-install — kunin ito mula sa Play Store</string>
     <string name="aerial_open_sub">Buksan ang app para pamahalaan ang mga video at setting nito</string>
 

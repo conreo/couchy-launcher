@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ვიდეოს სტრიმინგი</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d წთ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ქსელი</string>
     <string name="cd_settings">პარამეტრები</string>
     <string name="cd_weather">ამინდი</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">კოლექცია</string>
     <string name="aerial_restart_playback">გადატვირთეთ საჰაერო დაკვრა</string>
     <string name="speed_label">დაკვრის სიჩქარე</string>
-    <string name="aerial_src_all">ყველა (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">საზოგადოება 1 (20)</string>
-    <string name="aerial_src_comm2">საზოგადოება 2 (18)</string>
+    <string name="aerial_src_all">ყველა</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">საზოგადოება %1$d</string>
     <string name="color_gradient">ფერის გრადიენტი</string>
     <string name="preset_label">ფერის წინასწარ დაყენება</string>
     <string name="pick_video">აირჩიეთ ვიდეო…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">აირჩიეთ ერთი ან მეტი ფოტო შერეული დაკვრისთვის.</string>
     <string name="pick_photo_folder_sub">ფოტოების ჩვენება ამ საქაღალდიდან შერეული თანმიმდევრობით.</string>
     <string name="screensaver_section">ეკრანმზოგი</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">არ არის დაინსტალირებული — მიიღეთ ის Play Store-დან</string>
     <string name="aerial_open_sub">გახსენით აპი მისი ვიდეოებისა და პარამეტრების სამართავად</string>
 

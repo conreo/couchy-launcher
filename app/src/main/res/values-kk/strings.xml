@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Бейне ағыны</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d мин</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Желі</string>
     <string name="cd_settings">Параметрлер</string>
     <string name="cd_weather">Ауа райы</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Жинақ</string>
     <string name="aerial_restart_playback">Антеннадан ойнатуды қайта іске қосыңыз</string>
     <string name="speed_label">Ойнату жылдамдығы</string>
-    <string name="aerial_src_all">Барлығы (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Қауымдастық 1 (20)</string>
-    <string name="aerial_src_comm2">Қауымдастық 2 (18)</string>
+    <string name="aerial_src_all">Барлығы</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Қауымдастық %1$d</string>
     <string name="color_gradient">Түс градиенті</string>
     <string name="preset_label">Түс алдын ала орнатылған</string>
     <string name="pick_video">Бейне таңдау…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Аралас ойнату үшін бір немесе бірнеше фотосуретті таңдаңыз.</string>
     <string name="pick_photo_folder_sub">Осы қалтадағы фотосуреттерді араластырылған ретпен көрсету.</string>
     <string name="screensaver_section">Экран сақтағыш</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Орнатылмаған — оны Play Store дүкенінен алыңыз</string>
     <string name="aerial_open_sub">Оның бейнелері мен параметрлерін басқару үшін қолданбаны ашыңыз</string>
 

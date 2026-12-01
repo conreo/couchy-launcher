@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Oqimli video</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Tarmoq</string>
     <string name="cd_settings">Sozlamalar</string>
     <string name="cd_weather">Ob-havo</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">To\'plam</string>
     <string name="aerial_restart_playback">Antennadan ijroni qayta ishga tushiring</string>
     <string name="speed_label">Ijro tezligi</string>
-    <string name="aerial_src_all">Hammasi (289)</string>
-    <string name="aerial_src_apple">olma (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Hamjamiyat 1 (20)</string>
-    <string name="aerial_src_comm2">Hamjamiyat 2 (18)</string>
+    <string name="aerial_src_all">Hammasi</string>
+    <string name="aerial_src_apple">olma</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Hamjamiyat %1$d</string>
     <string name="color_gradient">Rang gradienti</string>
     <string name="preset_label">Rang oldindan o\'rnatilgan</string>
     <string name="pick_video">Video tanlang…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Aralashtirilgan ijro uchun bir yoki bir nechta fotosuratlarni tanlang.</string>
     <string name="pick_photo_folder_sub">Ushbu jilddagi rasmlarni aralashtirib ko‘rsatish.</string>
     <string name="screensaver_section">Ekran qo\'riqchisi</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Oʻrnatilmagan — uni Play Marketdan yuklab oling</string>
     <string name="aerial_open_sub">Uning videolari va sozlamalarini boshqarish uchun ilovani oching</string>
 

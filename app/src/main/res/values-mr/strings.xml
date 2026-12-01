@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">स्ट्रीमिंग व्हिडिओ</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d मि</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">नेटवर्क</string>
     <string name="cd_settings">सेटिंग्ज</string>
     <string name="cd_weather">हवामान</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">संकलन</string>
     <string name="aerial_restart_playback">एरियल प्लेबॅक रीस्टार्ट करा</string>
     <string name="speed_label">प्लेबॅक गती</string>
-    <string name="aerial_src_all">सर्व (२८९)</string>
-    <string name="aerial_src_apple">सफरचंद (१३९)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">समुदाय 1 (20)</string>
-    <string name="aerial_src_comm2">समुदाय 2 (18)</string>
+    <string name="aerial_src_all">सर्व</string>
+    <string name="aerial_src_apple">सफरचंद</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">समुदाय %1$d</string>
     <string name="color_gradient">रंग ग्रेडियंट</string>
     <string name="preset_label">रंग प्रीसेट</string>
     <string name="pick_video">एक व्हिडिओ निवडा...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">शफल प्लेबॅकसाठी एक किंवा अधिक फोटो निवडा.</string>
     <string name="pick_photo_folder_sub">या फोल्डरमधील फोटो शफल क्रमाने दाखवा.</string>
     <string name="screensaver_section">स्क्रीनसेव्हर</string>
-    <string name="aerial_title">एरियल व्ह्यूज</string>
     <string name="aerial_install_sub">इंस्टॉल केलेले नाही — ते प्ले स्टोअरवरून मिळवा</string>
     <string name="aerial_open_sub">त्याचे व्हिडिओ आणि सेटिंग्ज व्यवस्थापित करण्यासाठी ॲप उघडा</string>
 

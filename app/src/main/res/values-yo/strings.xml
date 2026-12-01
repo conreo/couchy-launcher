@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Fidio ṣiṣanwọle</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Nẹtiwọọki</string>
     <string name="cd_settings">Eto</string>
     <string name="cd_weather">Oju ojo</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Gbigba</string>
     <string name="aerial_restart_playback">Tun bẹrẹ ṣiṣiṣẹsẹhin eriali</string>
     <string name="speed_label">Sisisẹsẹhin iyara</string>
-    <string name="aerial_src_all">Gbogbo (289)</string>
-    <string name="aerial_src_apple">Apu (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Agbegbe 1 (20)</string>
-    <string name="aerial_src_comm2">Agbegbe 2 (18)</string>
+    <string name="aerial_src_all">Gbogbo</string>
+    <string name="aerial_src_apple">Apu</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Agbegbe %1$d</string>
     <string name="color_gradient">Didiwọn awọ</string>
     <string name="preset_label">Tito awọ</string>
     <string name="pick_video">Yan fidio kan…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Yan ọkan tabi diẹ ẹ sii awọn fọto fun ṣiṣiṣẹsẹhin dapọ.</string>
     <string name="pick_photo_folder_sub">Ṣafihan awọn fọto lati inu folda yii ni ọna ti o dapọ.</string>
     <string name="screensaver_section">Iboju iboju</string>
-    <string name="aerial_title">Awọn iwo eriali</string>
     <string name="aerial_install_sub">Ko fi sii - gba lati Play itaja</string>
     <string name="aerial_open_sub">Ṣii app lati ṣakoso awọn fidio ati eto rẹ</string>
 

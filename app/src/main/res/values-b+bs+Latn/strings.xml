@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming video</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Mreža</string>
     <string name="cd_settings">Postavke</string>
     <string name="cd_weather">Vrijeme</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Kolekcija</string>
     <string name="aerial_restart_playback">Ponovo pokrenite reprodukciju iz zraka</string>
     <string name="speed_label">Brzina reprodukcije</string>
-    <string name="aerial_src_all">Sve (289)</string>
-    <string name="aerial_src_apple">jabuka (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Zajednica 1 (20)</string>
-    <string name="aerial_src_comm2">Zajednica 2 (18)</string>
+    <string name="aerial_src_all">Sve</string>
+    <string name="aerial_src_apple">jabuka</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Zajednica %1$d</string>
     <string name="color_gradient">Gradijent boje</string>
     <string name="preset_label">Preset boja</string>
     <string name="pick_video">Odaberite video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Odaberite jednu ili više fotografija za nasumično reprodukciju.</string>
     <string name="pick_photo_folder_sub">Prikaži fotografije iz ovog foldera pomiješanim redoslijedom.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Nije instalirano – preuzmite ga iz Play trgovine</string>
     <string name="aerial_open_sub">Otvorite aplikaciju da upravljate njenim videozapisima i postavkama</string>
 

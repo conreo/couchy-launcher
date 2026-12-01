@@ -36,6 +36,12 @@ object BuiltinAerials {
         return list
     }
 
+    internal fun collectionSizes(context: Context): List<Int> {
+        val entries = loadAll(context)
+        val counts = entries.groupingBy { it.s }.eachCount()
+        return SOURCES.map { source -> if (source.isEmpty()) entries.size else counts[source] ?: 0 }
+    }
+
     /** 720p uses only genuine lower-resolution variants. The 1080p collection choice is preserved. */
     fun load(context: Context, sourceIndex: Int, quality: Int): List<String> {
         val all = loadAll(context)

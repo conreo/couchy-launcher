@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">خپرونه ویډیو</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d دقیقې</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">شبکه</string>
     <string name="cd_settings">ترتیبات</string>
     <string name="cd_weather">هوا</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ټولګه</string>
     <string name="aerial_restart_playback">هوایی پلے بیک بیا پیل کړئ</string>
     <string name="speed_label">د پلی بیک سرعت</string>
-    <string name="aerial_src_all">ټول (289)</string>
-    <string name="aerial_src_apple">اپل (139)</string>
-    <string name="aerial_src_amazon">ایمیزون (112)</string>
-    <string name="aerial_src_comm1">ټولنه 1 (20)</string>
-    <string name="aerial_src_comm2">ټولنه 2 (18)</string>
+    <string name="aerial_src_all">ټول</string>
+    <string name="aerial_src_apple">اپل</string>
+    <string name="aerial_src_amazon">ایمیزون</string>
+    <string name="aerial_src_community">ټولنه %1$d</string>
     <string name="color_gradient">د رنګ تدریجي</string>
     <string name="preset_label">رنګ مخکینۍ</string>
     <string name="pick_video">ویډیو غوره کړئ…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">د بدل شوي پلے بیک لپاره یو یا څو عکسونه غوره کړئ.</string>
     <string name="pick_photo_folder_sub">د دې فولډر څخه عکسونه په بدل شوي ترتیب کې وښایاست.</string>
     <string name="screensaver_section">سکرین سیور</string>
-    <string name="aerial_title">هوایی لیدونه</string>
     <string name="aerial_install_sub">نصب شوی نه دی - دا د Play Store څخه ترلاسه کړئ</string>
     <string name="aerial_open_sub">د دې ویډیوګانو او تنظیماتو اداره کولو لپاره ایپ خلاص کړئ</string>
 

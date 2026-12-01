@@ -2510,13 +2510,20 @@ private fun WallpaperScreen(
                     stringResource(R.string.aerial_src_all),
                     stringResource(R.string.aerial_src_apple),
                     stringResource(R.string.aerial_src_amazon),
-                    stringResource(R.string.aerial_src_comm1),
-                    stringResource(R.string.aerial_src_comm2),
+                    stringResource(R.string.aerial_src_community, 1),
+                    stringResource(R.string.aerial_src_community, 2),
                 )
-                val idx = config.builtinSource.coerceIn(0, sourceNames.size - 1)
+                val idx = config.builtinSource.coerceIn(0, sourceNames.lastIndex)
+                val context = LocalContext.current
+                val collectionSizes by produceState<List<Int>>(emptyList(), context) {
+                    value = withContext(Dispatchers.IO) { BuiltinAerials.collectionSizes(context) }
+                }
+                val sourceName = sourceNames[idx]
+                val count = collectionSizes.getOrNull(idx)
                 SelectorRow(
                     label = stringResource(R.string.aerial_src_label),
-                    value = sourceNames[idx],
+                    value = if (count == null) sourceName
+                        else stringResource(R.string.aerial_src_count_format, sourceName, count),
                     steps = sourceNames.size,
                     current = idx,
                     onSelect = { v -> onSelectBuiltinSource(v) },

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">വീഡിയോ സ്ട്രീം ചെയ്യുന്നു</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d മിനിറ്റ്</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">നെറ്റ്വർക്ക്</string>
     <string name="cd_settings">ക്രമീകരണങ്ങൾ</string>
     <string name="cd_weather">കാലാവസ്ഥ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ശേഖരണം</string>
     <string name="aerial_restart_playback">ഏരിയൽ പ്ലേബാക്ക് പുനരാരംഭിക്കുക</string>
     <string name="speed_label">പ്ലേബാക്ക് വേഗത</string>
-    <string name="aerial_src_all">എല്ലാം (289)</string>
-    <string name="aerial_src_apple">ആപ്പിൾ (139)</string>
-    <string name="aerial_src_amazon">ആമസോൺ (112)</string>
-    <string name="aerial_src_comm1">കമ്മ്യൂണിറ്റി 1 (20)</string>
-    <string name="aerial_src_comm2">കമ്മ്യൂണിറ്റി 2 (18)</string>
+    <string name="aerial_src_all">എല്ലാം</string>
+    <string name="aerial_src_apple">ആപ്പിൾ</string>
+    <string name="aerial_src_amazon">ആമസോൺ</string>
+    <string name="aerial_src_community">കമ്മ്യൂണിറ്റി %1$d</string>
     <string name="color_gradient">വർണ്ണ ഗ്രേഡിയൻ്റ്</string>
     <string name="preset_label">വർണ്ണ പ്രീസെറ്റ്</string>
     <string name="pick_video">ഒരു വീഡിയോ തിരഞ്ഞെടുക്കുക...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">ഷഫിൾ ചെയ്‌ത പ്ലേബാക്കിനായി ഒന്നോ അതിലധികമോ ഫോട്ടോകൾ തിരഞ്ഞെടുക്കുക.</string>
     <string name="pick_photo_folder_sub">ഈ ഫോൾഡറിൽ നിന്നുള്ള ഫോട്ടോകൾ ഷഫിൾ ചെയ്ത ക്രമത്തിൽ കാണിക്കുക.</string>
     <string name="screensaver_section">സ്ക്രീൻസേവർ</string>
-    <string name="aerial_title">ഏരിയൽ വ്യൂസ്</string>
     <string name="aerial_install_sub">ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല - പ്ലേ സ്റ്റോറിൽ നിന്ന് ഇത് നേടുക</string>
     <string name="aerial_open_sub">വീഡിയോകളും ക്രമീകരണങ്ങളും മാനേജ് ചെയ്യാൻ ആപ്പ് തുറക്കുക</string>
 

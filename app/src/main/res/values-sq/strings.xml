@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Transmetimi i videos</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Rrjeti</string>
     <string name="cd_settings">Cilësimet</string>
     <string name="cd_weather">Moti</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Mbledhja</string>
     <string name="aerial_restart_playback">Rinis riprodhimin e ajrit</string>
     <string name="speed_label">Shpejtësia e riprodhimit</string>
-    <string name="aerial_src_all">Të gjitha (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Komuniteti 1 (20)</string>
-    <string name="aerial_src_comm2">Komuniteti 2 (18)</string>
+    <string name="aerial_src_all">Të gjitha</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Komuniteti %1$d</string>
     <string name="color_gradient">Gradient ngjyrash</string>
     <string name="preset_label">Paracaktuar ngjyra</string>
     <string name="pick_video">Zgjidh një video…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Zgjidhni një ose më shumë foto për riprodhim të përzier.</string>
     <string name="pick_photo_folder_sub">Shfaq fotografitë nga kjo dosje në rend të përzier.</string>
     <string name="screensaver_section">Mbrojtësi i ekranit</string>
-    <string name="aerial_title">Aerial Views</string>
     <string name="aerial_install_sub">Nuk është instaluar — merrni atë nga Play Store</string>
     <string name="aerial_open_sub">Hap aplikacionin për të menaxhuar videot dhe cilësimet e tij</string>
 

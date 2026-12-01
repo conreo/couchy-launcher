@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Vídeo en streaming</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d min</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Xarxa</string>
     <string name="cd_settings">Configuració</string>
     <string name="cd_weather">El temps</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">Col·lecció</string>
     <string name="aerial_restart_playback">Reinicieu la reproducció aèria</string>
     <string name="speed_label">Velocitat de reproducció</string>
-    <string name="aerial_src_all">Tots (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Comunitat 1 (20)</string>
-    <string name="aerial_src_comm2">Comunitat 2 (18)</string>
+    <string name="aerial_src_all">Tots</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Comunitat %1$d</string>
     <string name="color_gradient">Gradient de color</string>
     <string name="preset_label">Color preestablert</string>
     <string name="pick_video">Tria un vídeo...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">Trieu una o més fotos per a la reproducció aleatòria.</string>
     <string name="pick_photo_folder_sub">Mostra les fotos d\'aquesta carpeta en ordre remenat.</string>
     <string name="screensaver_section">Salvapantalles</string>
-    <string name="aerial_title">Vistes Aèries</string>
     <string name="aerial_install_sub">No instal·lat: obteniu-lo a Play Store</string>
     <string name="aerial_open_sub">Obriu l\'aplicació per gestionar els seus vídeos i la seva configuració</string>
 

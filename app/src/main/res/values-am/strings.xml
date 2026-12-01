@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">የዥረት ቪዲዮ</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d ደቂቃ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">አውታረ መረብ</string>
     <string name="cd_settings">ቅንብሮች</string>
     <string name="cd_weather">የአየር ሁኔታ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ስብስብ</string>
     <string name="aerial_restart_playback">የአየር ላይ መልሶ ማጫወትን እንደገና ያስጀምሩ</string>
     <string name="speed_label">የመልሶ ማጫወት ፍጥነት</string>
-    <string name="aerial_src_all">ሁሉም (289)</string>
-    <string name="aerial_src_apple">አፕል (139)</string>
-    <string name="aerial_src_amazon">አማዞን (112)</string>
-    <string name="aerial_src_comm1">ማህበረሰብ 1 (20)</string>
-    <string name="aerial_src_comm2">ማህበረሰብ 2 (18)</string>
+    <string name="aerial_src_all">ሁሉም</string>
+    <string name="aerial_src_apple">አፕል</string>
+    <string name="aerial_src_amazon">አማዞን</string>
+    <string name="aerial_src_community">ማህበረሰብ %1$d</string>
     <string name="color_gradient">የቀለም ቅልመት</string>
     <string name="preset_label">የቀለም ቅድመ-ቅምጥ</string>
     <string name="pick_video">ቪዲዮ ይምረጡ…</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">ለተደባለቀ መልሶ ማጫወት አንድ ወይም ተጨማሪ ፎቶዎችን ይምረጡ።</string>
     <string name="pick_photo_folder_sub">ፎቶዎችን በተዘበራረቀ ቅደም ተከተል ከዚህ አቃፊ አሳይ።</string>
     <string name="screensaver_section">ስክሪን ቆጣቢ</string>
-    <string name="aerial_title">የአየር እይታዎች</string>
     <string name="aerial_install_sub">አልተጫነም - ከፕሌይ ስቶር ያግኙት።</string>
     <string name="aerial_open_sub">ቪዲዮዎቹን እና ቅንብሮቹን ለማስተዳደር መተግበሪያውን ይክፈቱ</string>
 

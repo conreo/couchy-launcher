@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
 
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ວິດີໂອການຖ່າຍທອດ</string>
@@ -25,7 +24,6 @@
     <string name="minutes_short">%1$d ນທ</string>
 
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">ເຄືອຂ່າຍ</string>
     <string name="cd_settings">ການຕັ້ງຄ່າ</string>
     <string name="cd_weather">ສະພາບອາກາດ</string>
@@ -199,11 +197,10 @@
     <string name="aerial_src_label">ຄໍເລັກຊັນ</string>
     <string name="aerial_restart_playback">ເລີ່ມການຫຼິ້ນທາງອາກາດຄືນໃໝ່</string>
     <string name="speed_label">ຄວາມໄວການຫຼິ້ນ</string>
-    <string name="aerial_src_all">ທັງ​ຫມົດ (289​)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">ຊຸມຊົນ 1 (20)</string>
-    <string name="aerial_src_comm2">ຊຸມຊົນ 2 (18)</string>
+    <string name="aerial_src_all">ທັງ​ຫມົດ</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">ຊຸມຊົນ %1$d</string>
     <string name="color_gradient">gradient ສີ</string>
     <string name="preset_label">ສີທີ່ຕັ້ງໄວ້ລ່ວງໜ້າ</string>
     <string name="pick_video">ເລືອກວິດີໂອ...</string>
@@ -247,7 +244,6 @@
     <string name="pick_photo_sub">ເລືອກໜຶ່ງ ຫຼືຫຼາຍຮູບສຳລັບການຫຼິ້ນແບບສະຫຼັບ.</string>
     <string name="pick_photo_folder_sub">ສະ​ແດງ​ຮູບ​ພາບ​ຈາກ​ໂຟນ​ເດີ​ນີ້​ໃນ​ລໍາ​ດັບ​ສະ​ຫຼັບ​.</string>
     <string name="screensaver_section">ຕົວບັນທຶກໜ້າຈໍ</string>
-    <string name="aerial_title">ທັດສະນະທາງອາກາດ</string>
     <string name="aerial_install_sub">ບໍ່ໄດ້ຕິດຕັ້ງ — ເອົາມັນຈາກ Play Store</string>
     <string name="aerial_open_sub">ເປີດແອັບເພື່ອຈັດການວິດີໂອ ແລະການຕັ້ງຄ່າຂອງມັນ</string>
 
