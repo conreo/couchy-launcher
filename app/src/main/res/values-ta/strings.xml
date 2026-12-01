@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">மாற்றப்பட்ட பிளேபேக்கிற்கு ஒன்று அல்லது அதற்கு மேற்பட்ட படங்களைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="pick_photo_folder_sub">இந்தக் கோப்புறையிலிருந்து படங்களை மாற்றியமைக்கப்பட்ட வரிசையில் காட்டு.</string>
     <string name="screensaver_section">ஸ்கிரீன்சேவர்</string>
-    <string name="aerial_title">வான்வழி காட்சிகள்</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">நிறுவப்படவில்லை - Play Store இலிருந்து பெறவும்</string>
     <string name="aerial_open_sub">அதன் வீடியோக்கள் மற்றும் அமைப்புகளை நிர்வகிக்க, பயன்பாட்டைத் திறக்கவும்</string>
     <!-- Settings: status bar -->
