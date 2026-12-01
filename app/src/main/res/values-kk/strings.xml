@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Жинақ</string>
     <string name="aerial_restart_playback">Антеннадан ойнатуды қайта іске қосыңыз</string>
     <string name="speed_label">Ойнату жылдамдығы</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Барлығы</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Қауымдастық %1$d</string>
     <string name="color_gradient">Түс градиенті</string>
     <string name="preset_label">Түс алдын ала орнатылған</string>
     <string name="pick_video">Бейне таңдау…</string>
