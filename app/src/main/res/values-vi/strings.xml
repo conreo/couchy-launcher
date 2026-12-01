@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Bộ sưu tập</string>
     <string name="aerial_restart_playback">Phát lại video từ trên cao</string>
     <string name="speed_label">Tốc độ phát</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Tất cả</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Cộng đồng %1$d</string>
     <string name="color_gradient">Dải màu</string>
     <string name="preset_label">Màu đặt trước</string>
     <string name="pick_video">Chọn video…</string>
