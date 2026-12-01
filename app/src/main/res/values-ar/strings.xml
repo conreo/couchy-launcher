@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">البث</string>
     <string name="cat_games">ألعاب</string>
@@ -21,7 +20,6 @@
     <string name="off">إيقاف</string>
     <string name="minutes_short">%1$d د</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">الشبكة</string>
     <string name="cd_settings">الإعدادات</string>
     <string name="cd_weather">الطقس</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">المجموعة</string>
     <string name="aerial_restart_playback">إعادة تشغيل مقاطع الفيديو الجوية</string>
     <string name="speed_label">سرعة التشغيل</string>
-    <string name="aerial_src_all">الكل (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">المجتمع 1 (20)</string>
-    <string name="aerial_src_comm2">المجتمع 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">تدرج لوني</string>
     <string name="preset_label">إعداد مسبق للون</string>
     <string name="pick_video">اختيار فيديو…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">اختر صورة واحدة أو أكثر لعرضها بترتيب عشوائي.</string>
     <string name="pick_photo_folder_sub">اعرض صور هذا المجلد بترتيب عشوائي.</string>
     <string name="screensaver_section">شاشة التوقف</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">غير مثبت — احصل عليه من متجر Play</string>
     <string name="aerial_open_sub">افتح التطبيق لإدارة فيديوهاته وإعداداته</string>
     <!-- Settings: status bar -->
