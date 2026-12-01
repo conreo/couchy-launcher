@@ -186,10 +186,10 @@
     <string name="aerial_src_label">সংগ্রহ</string>
     <string name="aerial_restart_playback">বায়বীয় প্লেব্যাক পুনরায় চালু করুন</string>
     <string name="speed_label">প্লেব্যাক গতি</string>
-    <string name="aerial_src_all">All</string>
-    <string name="aerial_src_apple">Apple</string>
-    <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_all">সব</string>
+    <string name="aerial_src_apple">আপেল</string>
+    <string name="aerial_src_amazon">আমাজন</string>
+    <string name="aerial_src_community">সম্প্রদায় %1$d</string>
     <string name="color_gradient">রঙের গ্রেডিয়েন্ট</string>
     <string name="preset_label">রঙ প্রিসেট</string>
     <string name="pick_video">একটি ভিডিও বেছে নিন...</string>
