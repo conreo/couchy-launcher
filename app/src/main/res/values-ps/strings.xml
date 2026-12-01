@@ -236,7 +236,7 @@
     <string name="pick_photo_sub">د بدل شوي پلے بیک لپاره یو یا څو عکسونه غوره کړئ.</string>
     <string name="pick_photo_folder_sub">د دې فولډر څخه عکسونه په بدل شوي ترتیب کې وښایاست.</string>
     <string name="screensaver_section">سکرین سیور</string>
-    <string name="aerial_title">هوایی لیدونه</string>
+    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">نصب شوی نه دی - دا د Play Store څخه ترلاسه کړئ</string>
     <string name="aerial_open_sub">د دې ویډیوګانو او تنظیماتو اداره کولو لپاره ایپ خلاص کړئ</string>
     <!-- Settings: status bar -->
