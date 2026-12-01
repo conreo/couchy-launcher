@@ -186,10 +186,10 @@
     <string name="aerial_src_label">Koleksiyon</string>
     <string name="aerial_restart_playback">Havadan çekim videolarını yeniden başlat</string>
     <string name="speed_label">Oynatma hızı</string>
-    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_all">Tümü</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Community %1$d</string>
+    <string name="aerial_src_community">Topluluk %1$d</string>
     <string name="color_gradient">Renk geçişi</string>
     <string name="preset_label">Renk ön ayarı</string>
     <string name="pick_video">Video seç…</string>
