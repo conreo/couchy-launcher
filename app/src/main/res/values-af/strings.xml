@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Stroom video</string>
     <string name="cat_games">Speletjies</string>
@@ -21,7 +20,6 @@
     <string name="off">Af</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Netwerk</string>
     <string name="cd_settings">Instellings</string>
     <string name="cd_weather">Weer</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Versameling</string>
     <string name="aerial_restart_playback">Herbegin lugafspeel</string>
     <string name="speed_label">Speelspoed</string>
-    <string name="aerial_src_all">Almal (289)</string>
-    <string name="aerial_src_apple">Appel (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Gemeenskap 1 (20)</string>
-    <string name="aerial_src_comm2">Gemeenskap 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Kleurgradiënt</string>
     <string name="preset_label">Vooraf ingestelde kleur</string>
     <string name="pick_video">Kies \'n video...</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Kies een of meer foto\'s vir skommelterugspeel.</string>
     <string name="pick_photo_folder_sub">Wys foto\'s uit hierdie vouer in geskommelde volgorde.</string>
     <string name="screensaver_section">Skermbeveiliging</string>
-    <string name="aerial_title">Luguitsigte</string>
     <string name="aerial_install_sub">Nie geïnstalleer nie – kry dit van die Play Winkel af</string>
     <string name="aerial_open_sub">Maak die toepassing oop om sy video\'s en instellings te bestuur</string>
     <!-- Settings: status bar -->
