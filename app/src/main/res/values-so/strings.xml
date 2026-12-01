@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Couchy Launcher</string>
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Games</string>
@@ -21,7 +20,6 @@
     <string name="off">Off</string>
     <string name="minutes_short">%1$d min</string>
     <!-- Status bar -->
-    <string name="cd_vpn">VPN</string>
     <string name="cd_network">Network</string>
     <string name="cd_settings">Settings</string>
     <string name="cd_weather">Weather</string>
@@ -188,11 +186,10 @@
     <string name="aerial_src_label">Collection</string>
     <string name="aerial_restart_playback">Restart aerial playback</string>
     <string name="speed_label">Playback speed</string>
-    <string name="aerial_src_all">All (289)</string>
-    <string name="aerial_src_apple">Apple (139)</string>
-    <string name="aerial_src_amazon">Amazon (112)</string>
-    <string name="aerial_src_comm1">Community 1 (20)</string>
-    <string name="aerial_src_comm2">Community 2 (18)</string>
+    <string name="aerial_src_all">All</string>
+    <string name="aerial_src_apple">Apple</string>
+    <string name="aerial_src_amazon">Amazon</string>
+    <string name="aerial_src_community">Community %1$d</string>
     <string name="color_gradient">Color gradient</string>
     <string name="preset_label">Color preset</string>
     <string name="pick_video">Pick a video…</string>
@@ -236,7 +233,6 @@
     <string name="pick_photo_sub">Choose one or more photos for shuffled playback.</string>
     <string name="pick_photo_folder_sub">Show photos from this folder in shuffled order.</string>
     <string name="screensaver_section">Screensaver</string>
-    <string name="aerial_title">AerialViews</string>
     <string name="aerial_install_sub">Not installed — get it from the Play Store</string>
     <string name="aerial_open_sub">Open the app to manage its videos and settings</string>
     <!-- Settings: status bar -->
