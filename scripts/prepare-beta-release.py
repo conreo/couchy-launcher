@@ -9,6 +9,7 @@ VERSION = re.compile(r'^(\s*versionName = ")([^"]+)(")$', re.MULTILINE)
 CODE = re.compile(r"^(\s*versionCode = )(\d+)$", re.MULTILINE)
 RELEASE_TAG = re.compile(r"v\d+\.\d+\.\d+(?:-beta\.[1-9]\d*)?")
 STABLE = re.compile(r"(\d+)\.(\d+)\.(\d+)")
+BETA = re.compile(r"(\d+)\.(\d+)\.(\d+)-beta\.[1-9]\d*")
 
 
 def git(*args):
@@ -27,7 +28,12 @@ def main():
     if stable is None:
         raise SystemExit("origin/main must contain a stable version.")
     major, minor, patch = map(int, stable.groups())
-    beta_base = f"{major}.{minor}.{patch + 1}-beta."
+    next_patch = major, minor, patch + 1
+    development_source = git("show", f"origin/Development:{GRADLE}")
+    development_beta = BETA.fullmatch(VERSION.search(development_source)[2])
+    # A deliberately started minor or major beta stays on that series until Stable catches up.
+    base = max(next_patch, tuple(map(int, development_beta.groups()))) if development_beta else next_patch
+    beta_base = ".".join(map(str, base)) + "-beta."
     tags = [tag for tag in git("tag", "--list").splitlines() if RELEASE_TAG.fullmatch(tag)]
     beta_number = max((int(tag.split(".")[-1]) for tag in tags if tag.startswith("v" + beta_base)), default=0) + 1
     refs = ["origin/main", "origin/Development", *tags]

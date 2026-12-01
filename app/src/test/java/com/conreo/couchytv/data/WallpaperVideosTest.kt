@@ -53,6 +53,23 @@ class WallpaperVideosTest {
     }
 
     @Test
+    fun portableSmbCredentialsRoundTripWithoutBecomingLauncherSettings() {
+        val config = LauncherConfig(smbSetup = SmbSetup("nas.local/Videos", "NAS", "viewer"))
+        val password = " test-password \n"
+        val backup = ConfigBackup.encode(BackupDocument(config, password))
+        val restored = ConfigBackup.readDocument(backup.byteInputStream())
+        assertEquals(config, restored.config)
+        assertEquals(password, restored.smbPassword)
+        assertEquals(null, ConfigBackup.decodeDocument(ConfigBackup.encode(config)).smbPassword)
+        assertFalse(ConfigBackup.encode(restored.config).contains("smbPassword"))
+        assertTrue(runCatching {
+            ConfigBackup.decodeDocument(
+                ConfigBackup.encode(BackupDocument(LauncherConfig(), password))
+            )
+        }.isFailure)
+    }
+
+    @Test
     fun failedSmbAttemptCanBeRestoredForEditing() {
         val details = SmbSetup("smb://nas.local", "NAS", "viewer")
         assertTrue(details.isStorable())

@@ -72,6 +72,23 @@ object Actions {
         }
     }
 
+    internal suspend fun restartDevice(context: Context) {
+        val error = try {
+            if (LocalAdb(context).reboot()) return
+            R.string.recommended_action_failed
+        } catch (_: IOException) {
+            R.string.adb_enable_required
+        } catch (_: TimeoutCancellationException) {
+            R.string.adb_enable_required
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (error: Exception) {
+            BetaDiagnostics.failure("Android restart shortcut", error)
+            R.string.recommended_action_failed
+        }
+        toast(context, context.getString(error))
+    }
+
     internal fun closeCacheResult(result: AdbShellResult): CloseResult {
         val lines = result.output.lineSequence().map(String::trim).toSet()
         if ("COUCHY_STOPPED" !in lines) return CloseResult.Unavailable

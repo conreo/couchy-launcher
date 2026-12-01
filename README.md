@@ -8,7 +8,7 @@
 
 ![License](https://img.shields.io/badge/license-GPLv3-blue)
 ![Platform](https://img.shields.io/badge/Android%20TV%20·%20Google%20TV-3DDC84?logo=android&logoColor=white)
-![Languages](https://img.shields.io/badge/languages-19-orange)
+![Languages](https://img.shields.io/badge/languages-69-orange)
 
 [Install](#install) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
 
@@ -40,8 +40,10 @@ One screen, remote-driven, for 1080p and 4K TVs. Fresh installs start with Aeria
 - **Sections** you rename, reorder and fill. An app can appear in several. In **Settings → Sections**, select a section to rename it or choose an icon from the built-in library. For **All apps**, use the pencil next to the toggle. To move apps between sections, use **Apps reorder mode**. New installs go to the first section.
 - **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
 - **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Play MP4 and live HLS directly, choose a subtitle language, or use TMDB to look up missing trailers. [Set up App Content Preview](#app-content-preview).
+- **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
+- **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
-- **19 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Hebrew and Arabic mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
+- **69 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
 - **Adjustable** - icon size, spacing, corner roundness, interface scale, dimming, and an optional glass status-bar panel.
 - **Status row** - clock, network state, optional VPN button, and an opt-in weather chip (Open-Meteo, no key/account/ads).
 - **Reskin any app** - rename it, or swap in a custom icon/banner; or apply an installed Nova/ADW-compatible icon pack (e.g. ProjectivyIconPack) to every app that ships no banner.
@@ -64,6 +66,22 @@ Fresh installations use the built-in aerial video wallpapers by default. They st
 - Driven entirely by the **remote / D-pad**; no touchscreen needed.
 
 ---
+
+## Smart home
+
+Open **Settings → Appearance → Smart home**, enter your Home Assistant URL, and choose **Sign in with phone**. Use the full address, including the port if needed, for example `http://homeassistant.local:8123` or an HTTPS address. With a local address, connect the phone and TV to the same network before scanning. HTTP sends sign-in traffic and device commands without encryption, so use it only on a trusted local network.
+
+Add devices in **Favorite devices** and scenes in **Favorite scenes**. The Smart home tray icon opens the controls. Turn on the room overlay to group your favorites by room. Sensors display their readings, and available controls depend on what each device supports.
+
+Camera support is initial. Add a camera to **Favorite devices** to make it available in the camera widget picker. To show a floating feed when a device reports an event, open **Smart home → Camera preview workflow**, choose a favorite trigger device, select its event and a camera, and pick a preview size. Depending on the Home Assistant integration, events can include **On** or **Off**, **Motion detected**, or **Ring**. Press **Back** to dismiss the floating feed. **Clear workflow** removes the trigger and camera selections and resets the preview size.
+
+## Widgets
+
+Open **Settings → Widgets**, choose the rows, columns, height, and Dock placement, then select a slot from the list. You can also set the text color, size, and glass style. In a Smart home devices and scenes widget, choose from your favorites. Each Smart home camera widget uses one favorite camera. Photos widgets can use a local or SMB photo folder.
+
+Hold **OK** on a widget to **Open**, **Reorder**, **Customize**, or **Remove** it. In reorder mode, press **OK** to pick up a widget, move it with the D-pad, then press **OK** to place it. Press **Back** to save and exit.
+
+Widget layout, appearance, slot content, and camera workflows are included in backups. After restore, Couchy can ask for missing photo or TV listings access and prompt for Home Assistant QR sign-in. Home Assistant sign-in tokens stay on the original device.
 
 ## App Content Preview
 
@@ -224,13 +242,13 @@ Optional custom path: add `--es path /sdcard/Download/my-backup.json` to either 
 2. Choose **Save and test connection**. Couchy keeps your entries if the test fails, so you can correct a field and retry.
 3. Open **Settings → Wallpaper** and choose **Pick a photo**, **Pick a video**, or the **Pick a folder** option beneath either one. Select **SMB storage**, then your connection name. Browse the thumbnails and check the files you want, or open a folder and choose **Use this folder**. Couchy shuffles the selected media and plays video wallpapers muted.
 
-Local and Telegram backups remember the SMB setup and wallpaper selection. The password stays on the TV. After restoring on another device, re-enter the password in **SMB setup** and test the connection to resume playback. Couchy connects to SMB 2.0.2 or 2.1 shares.
+Local and Telegram backups include the SMB setup, saved password, and wallpaper selection. Treat backup files as sensitive. Couchy checks the connection after restore and offers to reconnect if the saved credentials no longer work or an older backup did not include the password. Couchy connects to SMB 2.0.2 or 2.1 shares.
 
 ## Android shortcuts
 
 **Settings → Android shortcuts** sits below **Launcher settings**. **Screen resize** opens the TV’s system display settings. On supported Amlogic devices such as the MECOOL, choose **Display → Screen position**, then **Zoom in screen** or **Zoom out screen**. This changes the TV’s output for all apps. Available controls vary by firmware.
 
-The same menu opens **Keyboard languages** for Gboard and the Android **Screen saver** picker. **Settings → Android settings** opens the TV’s full Android settings directly from Couchy’s main Settings menu. **Automatically turn off** controls Android’s inactivity timeout. On TVs without a direct timeout settings page, Couchy offers the timeout choices using its existing network ADB connection.
+The same menu opens **Keyboard languages** for Gboard and the Android **Screen saver** picker. **Settings → Android settings** opens the TV’s full Android settings directly from Couchy’s main Settings menu. **Automatically turn off** controls Android’s inactivity timeout. On TVs without a direct timeout settings page, Couchy offers the timeout choices using its existing network ADB connection. **Restart** restarts the TV using the same authorized ADB connection.
 
 ## App closing and parental controls
 
@@ -305,7 +323,7 @@ Dependency versions and checksums are pinned. See [the dependency risk review](d
 - Confirm a weather location in setup and ask before restarting the setup wizard.
 - Open Android settings from Couchy’s main Settings menu.
 - Use clearer catalog controls and review locally run ADB commands from compatible Recommended Apps catalogs.
-- Verify translation coverage across all 19 supported languages.
+- Verify translation coverage across all 19 languages supported at the time.
 
 **v1.1.0 — updated open-source fork**
 

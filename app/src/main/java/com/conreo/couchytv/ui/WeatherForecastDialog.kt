@@ -21,7 +21,6 @@ import androidx.compose.runtime.State
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -29,7 +28,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
-import androidx.tv.material3.Button
 import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
@@ -85,7 +83,6 @@ internal fun WeatherForecastDialog(
                 modifier = Modifier.widthIn(max = if (showHours && showDays) 800.dp else 490.dp).fillMaxWidth(),
             ) {
                 Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                    val closeFocus = initialFocus()
                     Row(
                         Modifier.fillMaxWidth().background(
                             MaterialTheme.colorScheme.primary.copy(alpha = 0.12f),
@@ -108,9 +105,6 @@ internal fun WeatherForecastDialog(
                                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 )
                             }
-                        }
-                        Button(onClick = onDismiss, modifier = Modifier.focusRequester(closeFocus)) {
-                            Text(stringResource(R.string.menu_close))
                         }
                     }
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(14.dp)) {

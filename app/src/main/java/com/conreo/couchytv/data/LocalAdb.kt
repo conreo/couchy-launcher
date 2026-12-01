@@ -72,38 +72,51 @@ internal class LocalAdb private constructor(
         }
         BetaDiagnostics.event("Local ADB sequence requested steps=${commands.size}")
         val operationBudget = (operationTimeoutMs * commands.size).coerceAtMost(MAX_SEQUENCE_OPERATION_MS)
-        return withTimeout(CONNECT_TIMEOUT_MS.toLong() + authTimeoutMs + operationBudget + TIMEOUT_HEADROOM_MS) {
-            withContext(Dispatchers.IO) {
-                // The cancellation handler closes a blocked socket immediately; read polling also checks
-                // cancellation/deadlines every second. No detached worker survives the calling coroutine.
-                suspendCancellableCoroutine { continuation ->
-                    val socket = socketFactory()
-                    continuation.invokeOnCancellation { runCatching { socket.close() } }
-                    try {
-                        continuation.context.ensureActive()
-                        socket.soTimeout = READ_POLL_MS
-                        socket.tcpNoDelay = true
-                        socket.connect(InetSocketAddress(LOOPBACK, port), CONNECT_TIMEOUT_MS)
-                        val session = AdbSession(socket.getInputStream(), socket.getOutputStream(), continuation.context)
-                        val remoteMax = session.connect({ key }, authTimeoutMs)
-                        BetaDiagnostics.event("Local ADB authenticated")
-                        val results = buildList {
-                            for ((index, command) in commands.withIndex()) {
-                                val result = session.shell(command, remoteMax, index + 1, operationTimeoutMs)
-                                add(result)
-                                BetaDiagnostics.event("Local ADB step=${index + 1} exit=${result.exitCode}")
-                                if (result.exitCode != 0) break
-                            }
-                        }
-                        if (continuation.isActive) continuation.resume(results)
-                    } catch (cancelled: CancellationException) {
-                        continuation.cancel(cancelled)
-                    } catch (error: Exception) {
-                        BetaDiagnostics.failure("Local ADB transport", error)
-                        if (continuation.isActive) continuation.resumeWithException(error)
-                    } finally {
-                        runCatching { socket.close() }
-                    }
+        return authenticated(operationBudget) { session, remoteMax ->
+            buildList {
+                for ((index, command) in commands.withIndex()) {
+                    val result = session.shell(command, remoteMax, index + 1, operationTimeoutMs)
+                    add(result)
+                    BetaDiagnostics.event("Local ADB step=${index + 1} exit=${result.exitCode}")
+                    if (result.exitCode != 0) break
+                }
+            }
+        }
+    }
+
+    /** Request a normal Android reboot on the same TV over the authenticated local transport. */
+    suspend fun reboot(): Boolean = authenticated(operationTimeoutMs) { session, _ ->
+        session.reboot(operationTimeoutMs).also {
+            BetaDiagnostics.event("Local ADB reboot accepted=$it")
+        }
+    }
+
+    private suspend fun <T> authenticated(
+        operationBudget: Long,
+        operation: (AdbSession, Int) -> T,
+    ): T = withTimeout(CONNECT_TIMEOUT_MS.toLong() + authTimeoutMs + operationBudget + TIMEOUT_HEADROOM_MS) {
+        withContext(Dispatchers.IO) {
+            // Cancel blocked reads without leaving a detached worker.
+            suspendCancellableCoroutine { continuation ->
+                val socket = socketFactory()
+                continuation.invokeOnCancellation { runCatching { socket.close() } }
+                try {
+                    continuation.context.ensureActive()
+                    socket.soTimeout = READ_POLL_MS
+                    socket.tcpNoDelay = true
+                    socket.connect(InetSocketAddress(LOOPBACK, port), CONNECT_TIMEOUT_MS)
+                    val session = AdbSession(socket.getInputStream(), socket.getOutputStream(), continuation.context)
+                    val remoteMax = session.connect({ key }, authTimeoutMs)
+                    BetaDiagnostics.event("Local ADB authenticated")
+                    val result = operation(session, remoteMax)
+                    if (continuation.isActive) continuation.resume(result)
+                } catch (cancelled: CancellationException) {
+                    continuation.cancel(cancelled)
+                } catch (error: Exception) {
+                    BetaDiagnostics.failure("Local ADB transport", error)
+                    if (continuation.isActive) continuation.resumeWithException(error)
+                } finally {
+                    runCatching { socket.close() }
                 }
             }
         }
@@ -241,6 +254,14 @@ private class AdbSession(
         }
 
         return remoteMax
+    }
+
+    fun reboot(operationTimeoutMs: Long): Boolean {
+        val localId = 1
+        send(AdbWire.OPEN, localId, 0, "reboot:\u0000".toByteArray())
+        val reply = read(deadline(operationTimeoutMs))
+        // The device can disconnect as soon as adbd accepts the reboot request.
+        return reply.command == AdbWire.OKAY && reply.arg0 != 0 && reply.arg1 == localId && reply.payload.isEmpty()
     }
 
     fun shell(command: String, remoteMax: Int, localId: Int, operationTimeoutMs: Long): AdbShellResult {

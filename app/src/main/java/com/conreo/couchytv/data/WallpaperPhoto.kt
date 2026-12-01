@@ -20,21 +20,29 @@ internal val LauncherConfig.needsIndexedPhotoAccess: Boolean
         photoFiles.any { it.startsWith("couchy-photo-file://") })
 
 internal suspend fun LauncherConfig.localWallpaperPhotos(context: Context): List<String> = when {
-    isSmbWallpaper(photoFolderUri) -> {
-        val profile = SmbProfiles.matching(context, smbSetup)?.takeIf { it.verified }
-        if (profile == null || Uri.parse(photoFolderUri).authority != profile.id) emptyList()
-        else SmbConnection(profile).use { smb ->
-            smb.list(photoFolderUri, photo = true).filterNot { it.folder }.map { it.uri }
-        }
+    isSmbWallpaper(photoFolderUri) || isIndexedWallpaperFolder(photoFolderUri) ||
+        photoFolderUri.startsWith("content://") -> {
+        val profile = if (isSmbWallpaper(photoFolderUri)) SmbProfiles.matching(context, smbSetup) else null
+        context.wallpaperPhotoFolderSources(photoFolderUri, profile)
     }
-    isIndexedWallpaperFolder(photoFolderUri) -> context.indexedWallpaperFolderUris(photoFolderUri, photo = true)
-    photoFolderUri.startsWith("content://") -> context.wallpaperFolderMedia(Uri.parse(photoFolderUri), photo = true)
     photoFiles.any(::isSmbWallpaper) -> {
         val profile = SmbProfiles.matching(context, smbSetup)?.takeIf { it.verified }
         photoFiles.filter { isSmbWallpaper(it) && Uri.parse(it).authority == profile?.id }.distinct()
     }
     else -> context.indexedWallpaperFileUris(photoFiles, photo = true) +
         photoFiles.filter { it.startsWith("content://") }.distinct()
+}
+
+internal suspend fun Context.wallpaperPhotoFolderSources(folder: String, profile: SmbProfile?): List<String> = when {
+    isSmbWallpaper(folder) -> {
+        if (profile?.verified != true || Uri.parse(folder).authority != profile.id) emptyList()
+        else SmbConnection(profile).use { smb ->
+            smb.list(folder, photo = true).filterNot { it.folder }.map { it.uri }
+        }
+    }
+    isIndexedWallpaperFolder(folder) -> indexedWallpaperFolderUris(folder, photo = true)
+    folder.startsWith("content://") -> wallpaperFolderMedia(Uri.parse(folder), photo = true)
+    else -> emptyList()
 }
 
 /** Stage one slide at a time to bound storage for large folders and remote sources. */

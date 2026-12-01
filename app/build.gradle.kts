@@ -43,8 +43,8 @@ android {
         applicationId = "com.conreo.couchytv"
         minSdk = 28
         targetSdk = 34
-        versionCode = 26
-        versionName = "1.2.10"
+        versionCode = 30
+        versionName = "1.3.0"
         buildConfigField("boolean", "GITHUB_UPDATES", githubUpdates.toString())
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -130,6 +130,7 @@ dependencies {
     // Media3's transitive Guava version predates the native-deserialization allocation fix.
     constraints { implementation("com.google.guava:guava:33.8.0-android") }
     implementation("eu.agno3.jcifs:jcifs-ng:2.1.10")
+    implementation("org.apache.httpcomponents:httpcore:4.4.16")
     runtimeOnly("org.slf4j:slf4j-nop:1.7.36")
     // Keep SMB authentication on a supported Bouncy Castle release.
     constraints { implementation("org.bouncycastle:bcprov-jdk18on:1.87") }

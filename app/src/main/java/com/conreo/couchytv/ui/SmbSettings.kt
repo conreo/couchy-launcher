@@ -27,7 +27,12 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 @Composable
-internal fun SmbSettings(setup: SmbSetup?, profile: SmbProfile?, onChanged: suspend (SmbProfile?) -> Unit) {
+internal fun SmbSettings(
+    setup: SmbSetup?,
+    profile: SmbProfile?,
+    focusPassword: Boolean = false,
+    onChanged: suspend (SmbProfile?) -> Unit,
+) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val fields = listOf(R.string.smb_server, R.string.smb_name, R.string.smb_username, R.string.smb_password)
@@ -35,19 +40,22 @@ internal fun SmbSettings(setup: SmbSetup?, profile: SmbProfile?, onChanged: susp
         mutableStateOf(listOf(setup?.server.orEmpty(), setup?.name.orEmpty(),
             setup?.username.orEmpty(), profile?.password.orEmpty()))
     }
+    val needsPassword = setup != null && profile == null
+    var passwordEntered by remember(setup) { mutableStateOf(false) }
     var editing by remember { mutableIntStateOf(-1) }
     var busy by remember { mutableStateOf(false) }
     var status by remember { mutableIntStateOf(0) }
 
     SettingsPage {
         SettingsTitle(stringResource(R.string.smb_setup))
-        if (setup != null && profile == null) Text(stringResource(R.string.smb_restore_password))
+        if (needsPassword) Text(stringResource(R.string.smb_restore_password))
         if (profile?.verified == false && status == 0) Text(stringResource(R.string.smb_unverified))
         val focus = initialFocus()
+        val initialField = if (focusPassword) fields.lastIndex else 0
         for ((index, label) in fields.withIndex()) {
             val password = label == R.string.smb_password
             SettingsItem(
-                modifier = if (index == 0) Modifier.focusRequester(focus) else Modifier,
+                modifier = if (index == initialField) Modifier.focusRequester(focus) else Modifier,
                 enabled = !busy,
                 onClick = { editing = index },
                 headlineContent = { Text(stringResource(label)) },
@@ -64,7 +72,7 @@ internal fun SmbSettings(setup: SmbSetup?, profile: SmbProfile?, onChanged: susp
         }
         val details = SmbSetup(values[0], values[1], values[2])
         SettingsItem(
-            enabled = !busy && details.isStorable(),
+            enabled = !busy && details.isStorable() && (!needsPassword || passwordEntered),
             onClick = {
                 val candidate = SmbProfile(details, values[3], verified = false)
                 busy = true
@@ -137,6 +145,7 @@ internal fun SmbSettings(setup: SmbSetup?, profile: SmbProfile?, onChanged: susp
             initial = values[field],
             onSave = { value ->
                 values = values.toMutableList().apply { this[field] = value }
+                if (field == fields.lastIndex) passwordEntered = true
                 status = 0
                 editing = -1
             },

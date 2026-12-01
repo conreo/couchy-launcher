@@ -51,38 +51,64 @@ import com.conreo.couchytv.R
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppPlacement
 import com.conreo.couchytv.data.CategoryCfg
+import com.conreo.couchytv.data.HomeWidgetConfig
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.ReorderDirection
 import com.conreo.couchytv.data.moveApp
+import com.conreo.couchytv.data.moveWidget
 
 // Feed the flat Dock list through the same move logic as a single group.
 private val DockReorderSection = CategoryCfg("dock", "")
+
+internal sealed interface ReorderStart {
+    data class App(val placement: AppPlacement) : ReorderStart
+    data class Widget(val slot: Int) : ReorderStart
+}
 
 @Composable
 internal fun AppReorderScreen(
     initialRows: List<Pair<CategoryCfg, List<AppEntry>>>,
     dockApps: List<AppEntry>?,
-    start: AppPlacement,
+    start: ReorderStart,
     config: LauncherConfig,
     accent: Color,
     cardWidth: Dp,
     gap: Dp,
     saving: Boolean,
-    onDone: (List<Pair<CategoryCfg, List<AppEntry>>>, List<Pair<CategoryCfg, List<AppEntry>>>) -> Unit,
+    widgetContent: @Composable (HomeWidgetConfig, WidgetReorderDisplay, (Int) -> Unit) -> Unit,
+    onDone: (
+        originalApps: List<Pair<CategoryCfg, List<AppEntry>>>,
+        reorderedApps: List<Pair<CategoryCfg, List<AppEntry>>>,
+        originalWidgets: HomeWidgetConfig,
+        reorderedWidgets: HomeWidgetConfig,
+    ) -> Unit,
 ) {
     val dockMode = dockApps != null
     val original = remember { if (dockApps == null) initialRows else listOf(DockReorderSection to dockApps) }
     var rows by remember { mutableStateOf(original) }
+    val originalWidgets = remember { config.widgets }
+    var widgets by remember { mutableStateOf(originalWidgets) }
+    var heldWidget by remember { mutableStateOf<Int?>(null) }
+    var widgetTarget by remember { mutableStateOf((start as? ReorderStart.Widget)?.slot) }
+    val widgetFocus = remember { FocusRequester() }
+    LaunchedEffect(widgetTarget) {
+        if (widgetTarget == null) return@LaunchedEffect
+        repeat(3) {
+            withFrameNanos {}
+            if (runCatching { widgetFocus.requestFocus() }.isSuccess) return@LaunchedEffect
+        }
+    }
     var held by remember { mutableStateOf<AppPlacement?>(null) }
     var existingCopyIndex by remember { mutableStateOf<Int?>(null) }
     var target by remember {
-        mutableStateOf(if (dockMode) start.copy(sectionId = DockReorderSection.id) else start)
+        val placement = (start as? ReorderStart.App)?.placement
+        mutableStateOf(if (dockMode) placement?.copy(sectionId = DockReorderSection.id) else placement)
     }
     val isRtl = LocalLayoutDirection.current == LayoutDirection.Rtl
     val focus = remember { FocusRequester() }
     val grid = rememberLazyGridState()
     fun finish() {
-        if (!saving) onDone(original, rows)
+        if (!saving) onDone(original, rows, originalWidgets, widgets)
     }
     BackHandler { finish() }
 
@@ -92,6 +118,7 @@ internal fun AppReorderScreen(
         val gridWidth = cardWidth * columns + columnGap * (columns - 1)
 
         LaunchedEffect(rows, target, columns) {
+            val target = target ?: return@LaunchedEffect
             val index = if (dockMode) {
                 val flatIndex = rows.single().second.indexOfFirst { it.pkg == target.packageName }
                 if (flatIndex < 0) return@LaunchedEffect
@@ -125,7 +152,7 @@ internal fun AppReorderScreen(
                 modifier = (if (placement == target) Modifier.focusRequester(focus) else Modifier)
                     .semantics { this.selected = selected },
                 onLaunch = {
-                    if (!saving) {
+                    if (!saving && heldWidget == null) {
                         target = held ?: placement
                         held = if (held == null) placement else null
                         existingCopyIndex = null
@@ -135,14 +162,17 @@ internal fun AppReorderScreen(
             )
         }
 
+        val sideInset = if (dockMode) DockAppsSideInset else GroupedAppsSideInset
         Column(
-            Modifier.fillMaxSize().padding(horizontal = if (dockMode) DockAppsSideInset else GroupedAppsSideInset).onPreviewKeyEvent { event ->
+            Modifier.fillMaxSize().onPreviewKeyEvent { event ->
                 if (event.key == Key.Menu) return@onPreviewKeyEvent true
                 if (event.key == Key.Escape) {
                     if (event.type == KeyEventType.KeyUp) finish()
                     return@onPreviewKeyEvent true
                 }
-                val selected = held ?: return@onPreviewKeyEvent saving
+                val selectedApp = held
+                val selectedWidget = heldWidget
+                if (selectedApp == null && selectedWidget == null) return@onPreviewKeyEvent saving
                 val direction = when (event.key) {
                     Key.DirectionLeft -> if (isRtl) ReorderDirection.End else ReorderDirection.Start
                     Key.DirectionRight -> if (isRtl) ReorderDirection.Start else ReorderDirection.End
@@ -151,18 +181,26 @@ internal fun AppReorderScreen(
                     else -> return@onPreviewKeyEvent saving
                 }
                 if (event.type == KeyEventType.KeyDown && !saving) {
-                    moveApp(rows, selected, direction, columns, existingCopyIndex)?.let {
-                        rows = it.rows
-                        held = it.placement
-                        target = it.placement
-                        existingCopyIndex = it.existingCopyIndex
+                    if (selectedWidget != null) {
+                        widgets.moveWidget(selectedWidget, direction)?.let {
+                            widgets = it.config
+                            heldWidget = it.slot
+                            widgetTarget = it.slot
+                        }
+                    } else if (selectedApp != null) {
+                        moveApp(rows, selectedApp, direction, columns, existingCopyIndex)?.let {
+                            rows = it.rows
+                            held = it.placement
+                            target = it.placement
+                            existingCopyIndex = it.existingCopyIndex
+                        }
                     }
                 }
                 true
             },
         ) {
             Row(
-                Modifier.fillMaxWidth().padding(top = 16.dp, bottom = 12.dp)
+                Modifier.fillMaxWidth().padding(horizontal = sideInset).padding(top = 16.dp, bottom = 12.dp)
                     .background(MaterialTheme.colorScheme.surface, RoundedCornerShape(18.dp))
                     .padding(horizontal = 18.dp, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -187,46 +225,56 @@ internal fun AppReorderScreen(
                     )
                 }
             }
-            if (dockMode) {
-                val apps = rows.single().second
-                val dock = apps.take(columns)
-                if (dock.isNotEmpty()) {
-                    Box(Modifier.fillMaxWidth().padding(top = 8.dp, bottom = gap), contentAlignment = Alignment.Center) {
-                        Box(contentAlignment = Alignment.Center) {
-                            Box(Modifier.matchParentSize()
-                                .launcherGlass(LocalCornerRadius.current + 14.dp, GlassPanel.Dock))
-                            Row(
-                                Modifier.padding(DockPanelPadding),
-                                horizontalArrangement = Arrangement.spacedBy(columnGap),
-                            ) {
-                                dock.forEach { app -> key(app.pkg) { card(DockReorderSection, app) } }
+            if (widgets.hasWidgets) {
+                widgetContent(widgets, WidgetReorderDisplay(heldWidget, widgetTarget, widgetFocus)) { slot ->
+                    if (!saving && held == null) {
+                        widgetTarget = slot
+                        heldWidget = if (heldWidget == null) slot else null
+                    }
+                }
+            }
+            Column(Modifier.fillMaxWidth().weight(1f).padding(horizontal = sideInset)) {
+                if (dockMode) {
+                    val apps = rows.single().second
+                    val dock = apps.take(columns)
+                    if (dock.isNotEmpty()) {
+                        Box(Modifier.fillMaxWidth().padding(top = 8.dp, bottom = gap), contentAlignment = Alignment.Center) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Box(Modifier.matchParentSize()
+                                    .launcherGlass(LocalCornerRadius.current + 14.dp, GlassPanel.Dock))
+                                Row(
+                                    Modifier.padding(DockPanelPadding),
+                                    horizontalArrangement = Arrangement.spacedBy(columnGap),
+                                ) {
+                                    dock.forEach { app -> key(app.pkg) { card(DockReorderSection, app) } }
+                                }
                             }
                         }
                     }
                 }
-            }
-            LazyVerticalGrid(
-                columns = GridCells.Fixed(columns),
-                modifier = Modifier.width(gridWidth)
-                    .align(if (dockMode) Alignment.CenterHorizontally else Alignment.Start)
-                    .weight(1f),
-                state = grid,
-                // Leave room inside the viewport for the focused banner to grow above its row.
-                contentPadding = PaddingValues(top = 8.dp, bottom = 28.dp),
-                verticalArrangement = Arrangement.spacedBy(gap),
-                horizontalArrangement = Arrangement.spacedBy(columnGap),
-            ) {
-                if (dockMode) {
-                    items(rows.single().second.drop(columns), key = { it.pkg }) { app ->
-                        card(DockReorderSection, app)
-                    }
-                } else {
-                    for ((category, apps) in rows) {
-                        item(key = "header:${category.id}", span = { GridItemSpan(maxLineSpan) }) {
-                            SectionHeading(category, showName = true, modifier = Modifier.padding(top = 8.dp))
+                LazyVerticalGrid(
+                    columns = GridCells.Fixed(columns),
+                    modifier = Modifier.width(gridWidth)
+                        .align(if (dockMode) Alignment.CenterHorizontally else Alignment.Start)
+                        .weight(1f),
+                    state = grid,
+                    // Leave room inside the viewport for the focused banner to grow above its row.
+                    contentPadding = PaddingValues(top = 8.dp, bottom = 28.dp),
+                    verticalArrangement = Arrangement.spacedBy(gap),
+                    horizontalArrangement = Arrangement.spacedBy(columnGap),
+                ) {
+                    if (dockMode) {
+                        items(rows.single().second.drop(columns), key = { it.pkg }) { app ->
+                            card(DockReorderSection, app)
                         }
-                        items(apps, key = { "app:${category.id}:${it.pkg}" }) { app ->
-                            card(category, app)
+                    } else {
+                        for ((category, apps) in rows) {
+                            item(key = "header:${category.id}", span = { GridItemSpan(maxLineSpan) }) {
+                                SectionHeading(category, showName = true, modifier = Modifier.padding(top = 8.dp))
+                            }
+                            items(apps, key = { "app:${category.id}:${it.pkg}" }) { app ->
+                                card(category, app)
+                            }
                         }
                     }
                 }

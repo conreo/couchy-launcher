@@ -65,7 +65,6 @@ import com.conreo.couchytv.Actions
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.IconLibrary
 import com.conreo.couchytv.data.BetaDiagnostics
-import com.conreo.couchytv.data.isBetaBuild
 import com.conreo.couchytv.data.RecommendedApp
 import com.conreo.couchytv.data.RecommendedCatalog
 import com.conreo.couchytv.data.RecommendedCommand
@@ -188,7 +187,7 @@ internal fun rememberRecommendedDownloadActions(
             while (true) {
                 try {
                     val updated = repository.downloads(apps)
-                    if (isBetaBuild) {
+                    if (BetaDiagnostics.enabled) {
                         val states = updated.mapValues { it.value.javaClass.simpleName }
                         if (states != downloads.mapValues { it.value.javaClass.simpleName }) {
                             BetaDiagnostics.event("Package downloads states=${states.values.groupingBy { it }.eachCount()}")

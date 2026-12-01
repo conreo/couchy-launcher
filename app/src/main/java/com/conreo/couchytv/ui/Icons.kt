@@ -23,6 +23,9 @@ private fun icon(name: String, d: String): ImageVector =
     ).build()
 
 object AppIcons {
+    val Home by lazy {
+        icon("Home", "M12 3 2 11h3v9h5v-6h4v6h5v-9h3L12 3z")
+    }
     val Bell by lazy {
         icon("Bell", "M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5a6 6 0 0 0-4.5-5.81V4a1.5 1.5 0 0 0-3 0v1.19A6 6 0 0 0 6 11v5l-2 2v1h16v-1l-2-2z")
     }
@@ -40,6 +43,21 @@ object AppIcons {
         icon("Audio", "M3 9v6h4l5 5V4L7 9H3zm11 .2v5.6a3 3 0 0 0 0-5.6zm0-5.9v2a7 7 0 0 1 0 13.4v2a9 9 0 0 0 0-17.4z")
     }
     val Refresh by lazy { icon("Refresh", "M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.93 9h-2.02A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z") }
+    val Camera by lazy {
+        icon("Camera", "M3 5h13v4l5-3v12l-5-3v4H3z")
+    }
+    val Power by lazy {
+        icon("Power", "M11 3h2v10h-2zM16.56 5.44l-1.42 1.42A6 6 0 1 1 8.86 6.86L7.44 5.44a8 8 0 1 0 9.12 0z")
+    }
+    val Thermostat by lazy {
+        icon("Thermostat", "M15 13V5A3 3 0 0 0 9 5V13A5 5 0 1 0 15 13M12 4A1 1 0 0 1 13 5V8H11V5A1 1 0 0 1 12 4Z")
+    }
+    val CoverOpen by lazy {
+        icon("CoverOpen", "M2 3h20v2H2zm0 2h2v14H2zm18 0h2v14h-2zM2 19h20v2H2zm9-14h2v14h-2zM4 5h7v2H4zm9 0h7v2h-7z")
+    }
+    val CoverClosed by lazy {
+        icon("CoverClosed", "M2 3h20v2H2zm0 2h2v14H2zm18 0h2v14h-2zM2 19h20v2H2zm2-14h16v3H4zm0 4h16v2H4zm0 3h16v2H4zm0 3h16v2H4zm0 3h16v1H4z")
+    }
     val Bolt by lazy {
         icon("Bolt", "M11 21h-1l1-7H7.5c-.58 0-.57-.32-.38-.66.19-.34.05-.08.07-.12C8.48 10.94 10.42 7.54 13 3h1l-1 7h3.5c.49 0 .56.33.47.51l-.07.15C12.96 17.55 11 21 11 21z")
     }

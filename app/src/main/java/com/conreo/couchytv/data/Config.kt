@@ -70,6 +70,8 @@ data class LauncherConfig(
     val videoFolderUri: String = "",
     val indexedVideoFiles: List<String> = emptyList(),
     val smbSetup: SmbSetup? = null,
+    val homeAssistant: HomeAssistantConfig = HomeAssistantConfig(),
+    val widgets: HomeWidgetConfig = HomeWidgetConfig(),
     /** built-in aerials source */
     val useBuiltinAerials: Boolean = false,
     /** which built-in collection (index into BuiltinAerials.SOURCES; 0 = all) */
@@ -95,7 +97,7 @@ data class LauncherConfig(
     /** index into DATE_FORMATS; 0 = no date shown */
     val dateFormat: Int = 0,
     // ----- display options -----
-    /** wallpaper dimming: 0 = top & bottom, 1 = top, 2 = bottom, 3 = full, 4 = off */
+    /** Display dimming area: 0 = top & bottom, 1 = top, 2 = bottom, 3 = full, 4 = off */
     val scrimMode: Int = 1, // Top
     val showCategoryNames: Boolean = true,
     val showAppLabels: Boolean = true,
@@ -113,6 +115,7 @@ data class LauncherConfig(
     /** 0 = carousel (fixed selection), 1 = grid, 2 = dock */
     val layout: Int = 2, // Dock
     val glassStyle: Int = GLASS_STYLE_AUTOMATIC,
+    val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
     // ----- weather -----
     val weatherEnabled: Boolean = false,
     // Forecasts use IP-based location only when the user opts into that source.
@@ -181,6 +184,8 @@ internal fun LauncherConfig.reconcileInstalledApps(installed: Set<String>): Laun
 
 internal const val ICON_SCALE_EXTRA_SMALL = 5
 
+internal const val DIMMING_OFF = 4
+
 const val LAYOUT_CAROUSEL = 0
 const val LAYOUT_GRID = 1
 const val LAYOUT_DOCK = 2
@@ -188,6 +193,16 @@ const val LAYOUT_DOCK = 2
 const val GLASS_STYLE_AUTOMATIC = -1
 const val GLASS_STYLE_LIQUID = 0
 const val GLASS_STYLE_TRANSPARENT = 1
+
+internal const val GLASS_TINT_STEP_PERCENT = 10
+internal const val DEFAULT_GLASS_TINT_PERCENT = 10
+internal const val GLASS_TINT_STEPS = 100 / GLASS_TINT_STEP_PERCENT + 1
+
+internal fun glassTintStep(percent: Int): Int =
+    (percent.coerceIn(0, 100) + GLASS_TINT_STEP_PERCENT / 2) / GLASS_TINT_STEP_PERCENT
+
+internal fun glassTintAlpha(percent: Int): Float =
+    glassTintStep(percent) * GLASS_TINT_STEP_PERCENT / 100f
 
 internal fun resolveGlassStyle(savedStyle: Int, sdk: Int = Build.VERSION.SDK_INT): Int =
     when (savedStyle) {
@@ -222,6 +237,16 @@ internal val LANGUAGE_REGIONS = linkedMapOf(
     "pt" to "BR", "ru" to "RU", "ko" to "KR", "ar" to "SA", "it" to "IT",
     "tr" to "TR", "pl" to "PL", "nl" to "NL", "hi" to "IN", "th" to "TH",
     "in" to "ID", "vi" to "VN", "he" to "IL",
+    "bn" to "BD", "ur" to "PK", "ta" to "IN", "te" to "IN", "fil" to "PH",
+    "ms" to "MY", "fa" to "IR", "uk" to "UA", "mr" to "IN", "el" to "GR",
+    "ro" to "RO", "cs" to "CZ", "pa-Guru" to "IN", "gu" to "IN", "kn" to "IN",
+    "ml" to "IN", "sv" to "SE", "hu" to "HU", "sw" to "TZ", "my" to "MM",
+    "km" to "KH", "fi" to "FI", "da" to "DK", "nb" to "NO", "or" to "IN",
+    "sk" to "SK", "bg" to "BG", "sr-Cyrl" to "RS", "hr" to "HR", "ne" to "NP",
+    "kk" to "KZ", "uz-Latn" to "UZ", "si" to "LK", "am" to "ET", "az-Latn" to "AZ",
+    "lt" to "LT", "sq" to "AL", "et" to "EE", "lv" to "LV", "sl" to "SI",
+    "ca" to "ES", "ka" to "GE", "hy" to "AM", "bs-Latn" to "BA", "mn-Cyrl" to "MN",
+    "lo" to "LA", "ha-Latn" to "NG", "af" to "ZA", "ps" to "AF", "yo" to "NG",
 )
 val LANGUAGES = LANGUAGE_REGIONS.keys.toList()
 
@@ -257,7 +282,7 @@ class ConfigStore(private val context: Context) {
         val config = saved?.let {
             runCatching { json.decodeFromString<LauncherConfig>(it) }.getOrNull()
         } ?: newInstallDefaults()
-        return config.withLocalizedSectionNames(context::getString)
+        return config.withUnifiedSceneWidgets().withLocalizedSectionNames(context::getString)
     }
 
     /** Record initial defaults without waiting for the network or changing an existing installation. */
@@ -292,7 +317,7 @@ class ConfigStore(private val context: Context) {
             if (updated.weatherUnit != current.weatherUnit) prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
             val encoded = json.encodeToString(updated)
             prefs[KEY_CONFIG] = encoded
-            if (isBetaBuild && updated != current) {
+            if (BetaDiagnostics.enabled && updated != current) {
                 val before = json.encodeToJsonElement(LauncherConfig.serializer(), current).jsonObject
                 val after = json.parseToJsonElement(encoded).jsonObject
                 changed = (before.keys + after.keys).filter { before[it] != after[it] }
@@ -313,10 +338,41 @@ class ConfigStore(private val context: Context) {
 
     suspend fun snapshot(): LauncherConfig = flow.first()
 
-    /** Apply portable settings atomically while keeping destination scan state. */
-    suspend fun restore(loaded: LauncherConfig) = BetaDiagnostics.operation("Backup apply") {
+    internal suspend fun portableBackup(): BackupDocument = withContext(Dispatchers.IO) {
+        val config = flow.first()
+        val setup = config.smbSetup?.takeIf { it.isValid() }
+        val profile = SmbProfiles.matching(context, setup)
+        val home = config.homeAssistant
+        val portableHome = if (home.wasPaired == null && home.server.isNotEmpty()) {
+            val hasCredentials = homeAssistantUrl(home.server)?.let { server ->
+                runCatching { HomeAssistantCredentials.read(context, server) }.getOrNull() != null
+            } == true
+            home.copy(wasPaired = hasCredentials || config.restoredHomeAssistantServer() != null)
+        } else home
+        BackupDocument(config.copy(homeAssistant = portableHome), profile?.password)
+    }
+
+    /** Apply portable settings while keeping destination scan state. */
+    internal suspend fun restore(backup: BackupDocument) = BetaDiagnostics.operation("Backup apply") {
+        val loaded = backup.config
+        val profile = backup.smbPassword?.let { password ->
+            val setup = requireNotNull(loaded.smbSetup)
+            withContext(Dispatchers.IO) {
+                val candidate = SmbProfile(setup, password, verified = false)
+                try {
+                    SmbConnection(candidate).use { it.validate() }
+                    SmbProfile(setup, password, verified = true)
+                } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    BetaDiagnostics.failure("Restored SMB validation", error)
+                    candidate
+                }
+            }
+        }
         context.dataStore.edit { prefs ->
             val current = decodeConfig(prefs[KEY_CONFIG])
+            if (profile != null) withContext(Dispatchers.IO) { SmbProfiles.save(context, profile) }
             prefs[KEY_CONFIG] = json.encodeToString(loaded.copy(knownApps = current.knownApps, setupDone = true))
             prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
             prefs.remove(KEY_INITIAL_WEATHER_LOCATION_PENDING)
@@ -338,10 +394,10 @@ class ConfigStore(private val context: Context) {
 
     /** Same JSON the settings Save locally button writes. */
     suspend fun exportTo(file: File) = BetaDiagnostics.operation("Local backup save") {
-        val cfg = flow.first()
+        val backup = portableBackup()
         withContext(Dispatchers.IO) {
             file.parentFile?.mkdirs()
-            val bytes = ConfigBackup.encode(cfg).toByteArray(Charsets.UTF_8)
+            val bytes = ConfigBackup.encode(backup).toByteArray(Charsets.UTF_8)
             val target = android.util.AtomicFile(file)
             val output = target.startWrite()
             try { output.write(bytes); target.finishWrite(output) }
@@ -357,7 +413,7 @@ class ConfigStore(private val context: Context) {
     suspend fun importFrom(file: File): Boolean {
         val loaded = withContext(Dispatchers.IO) {
             runCatching {
-                file.inputStream().use(ConfigBackup::read)
+                file.inputStream().use(ConfigBackup::readDocument)
             }.getOrNull()
         } ?: return false
         restore(loaded)
