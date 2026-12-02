@@ -49,7 +49,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
 - **72 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
 - **Adjustable** - icon size, spacing, corner roundness, interface scale, dimming, and an optional glass status-bar panel.
-- **Status row** - clock, network state, optional VPN button, and an opt-in weather chip (Open-Meteo, no key/account/ads).
+- **Status row** - clock, network state, optional VPN and TV input buttons, and an opt-in weather chip (Open-Meteo, no key/account/ads).
 - **Reskin any app** - rename it, or swap in a custom icon/banner; or apply an installed Nova/ADW-compatible icon pack (e.g. ProjectivyIconPack) to every app that ships no banner.
 - **D-pad only** - text entry happens only inside dialogs.
 
@@ -259,6 +259,10 @@ When weather is enabled, Open-Meteo is the primary forecast provider. If the for
 3. Open **Settings → Wallpaper** and choose **Pick a photo**, **Pick a video**, or the **Pick a folder** option beneath either one. Select **SMB storage**, then your connection name. Browse the thumbnails and check the files you want, or open a folder and choose **Use this folder**. Couchy shuffles the selected media and plays video wallpapers muted.
 
 Local and Telegram backups include the SMB setup, saved password, and wallpaper selection. Treat backup files as sensitive. Couchy checks the connection after restore and offers to reconnect if the saved credentials no longer work or an older backup did not include the password. Couchy connects to SMB 2.0.2 or 2.1 shares.
+
+## TV inputs
+
+On compatible Android TV and Google TV sets, turn on **Settings → Status bar → Show TV Inputs**. Open the new tray icon to pick a source. Couchy uses your TV's custom source names when available and hands the selection to the system TV app. If the setting is missing, your device did not report compatible inputs. [TV Inputs illustrated guide](docs/wiki/Status-Bar-and-Weather.md#switch-tv-inputs)
 
 ## Android shortcuts
 

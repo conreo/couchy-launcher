@@ -89,6 +89,7 @@ data class LauncherConfig(
     val recommendedAppsUrl: String = "",
     // ----- status bar -----
     val showStatusBar: Boolean = true,
+    val showTvInputs: Boolean = false,
     /** package of the app the VPN icon opens; empty = system VPN settings */
     val vpnApp: String = "",
     val showVpnButton: Boolean = true,

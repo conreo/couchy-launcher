@@ -259,6 +259,9 @@
     <string name="date_label">Date</string>
     <string name="statusbar_glass">Glass background</string>
     <string name="statusbar_glass_sub">Panel behind the status icons, like the dock — follows the roundness setting</string>
+    <string name="show_tv_inputs">Show TV Inputs</string>
+    <string name="tv_inputs">TV Inputs</string>
+    <string name="tv_input_open_failed">Use your TV remote’s Input button to open this source.</string>
     <string name="show_vpn_button">Show VPN button</string>
     <string name="vpn_opens">VPN button opens</string>
     <string name="vpn_system">System VPN settings</string>

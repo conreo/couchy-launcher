@@ -6,6 +6,17 @@
 
 Open **Settings → Status bar** to set tray visibility, clock and date display, glass, and the optional VPN button. You can make the VPN button open Android’s VPN settings or launch an installed VPN app. The network icon opens Android’s network settings, the gear opens Couchy settings, and the bell appears when an update is available. Smart home adds its own icon when enabled and connected.
 
+## Switch TV inputs
+
+1. Open **Settings → Status bar**. On compatible Android TV and Google TV sets, **Show TV Inputs** appears directly above **Show VPN button**.
+2. Turn it on. The TV Inputs icon appears before VPN in the tray.
+3. Open the TV Inputs icon with **OK**, highlight a source, and press **OK** again. Couchy uses the TV's custom input names when available. The input cards have icons for HDMI, antenna, and analog AV.
+4. Press **Back** to dismiss the picker. If the TV's system app cannot open a source from Couchy, use the **Input** button on the TV remote.
+
+![Mock TV Inputs picker with a selected Game console HDMI input, HDMI 2, Antenna, and AV](images/tv-inputs.png)
+
+The setting starts off and appears only when the TV reports compatible inputs. A streaming box or stick usually cannot see the ports of the television it is plugged into.
+
 ## Set a forecast location
 
 1. Open **Settings → Weather → Show weather**. Weather starts off.
