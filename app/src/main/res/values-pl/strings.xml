@@ -380,6 +380,7 @@
     <string name="app_content_preview">Podgląd treści aplikacji</string>
     <string name="app_content_preview_toggle">Włącz podgląd treści</string>
     <string name="app_content_preview_desc">Pokazuje grafiki filmów i seriali udostępnione przez podświetloną aplikację. Jeśli podgląd jest niedostępny, wyświetlana jest wybrana tapeta.</string>
+    <string name="wizard_content_preview_help">Tylko aplikacje obsługujące podgląd treści mogą wyświetlać grafiki filmowe i telewizyjne po podświetleniu. W tym demo wykorzystano przykładową grafikę.</string>
     <string name="app_content_preview_trailers">Odtwarzaj zwiastuny</string>
     <string name="app_content_preview_mute">Wycisz zwiastuny</string>
     <string name="app_content_preview_mute_desc">Wycisza automatycznie odtwarzane zwiastuny. Zwiastuny uruchomione przyciskiem OK są odtwarzane z dźwiękiem.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Niektóre filmy z YouTube mogą wyświetlać napisy mimo wyłączenia tej opcji.</string>
     <string name="trailer_subtitles_language">Język napisów</string>
     <string name="trailer_fallback">Szukaj brakujących zwiastunów</string>
-    <string name="trailer_fallback_desc">Używaj TMDB i YouTube, gdy aplikacja nie udostępnia zwiastuna.</string>
-    <string name="trailer_fallback_credential">Klucz API TMDB</string>
+    <string name="trailer_fallback_desc">Wyszukuj brakujące zwiastuny w Cinemeta. Opcjonalny klucz API TMDB umożliwia dodatkowe wyszukiwanie.</string>
+    <string name="trailer_fallback_credential">Klucz API TMDB (opcjonalnie)</string>
     <string name="trailer_fallback_credential_desc">Skopiuj klucz API Key (nie token API Read Access Token) z ustawień TMDB. Aby usunąć klucz, zostaw pole puste i zapisz.</string>
     <string name="tmdb_phone_setup">Skonfiguruj TMDB telefonem</string>
     <string name="tmdb_phone_setup_steps">Zeskanuj kod, aby otworzyć TMDB, i skopiuj API Key zamiast API Read Access Token. Otwórz pole klucza na telewizorze i wklej go za pomocą pilota Google TV na sparowanym telefonie.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Aktualna pogoda</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widżety</string>
+    <string name="show_widgets">Pokaż widżety</string>
     <string name="camera_preview_workflow">Automatyzacja podglądu kamery</string>
     <string name="camera_preview_trigger_device">Wybierz urządzenie wyzwalające</string>
     <string name="camera_preview_no_trigger_events">To urządzenie nie ma obsługiwanych zdarzeń wyzwalających.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Skopiowano.</string>
     <string name="fire_home_guide_manual_copy">Dotknij i przytrzymaj wybrane polecenie, a następnie stuknij opcję Kopiuj.</string>
     <string name="fire_home_guide_finish">Na telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz opcję Otwórz Home on Fire, włącz usługę ułatwień dostępu i wybierz Couchy Launcher jako aplikację docelową.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Przywrócić kopię zapasową Couchy?</string>
+    <string name="wizard_restore_no">Nie, kontynuuj konfigurację</string>
+    <string name="wizard_restore_yes">Tak, przywróć ustawienia</string>
+    <string name="wizard_customize_title">Jak chcesz skonfigurować Couchy?</string>
+    <string name="wizard_customize">Dostosuj mój program uruchamiający</string>
+    <string name="wizard_use_defaults">Użyj ustawień domyślnych</string>
+    <string name="wizard_layout_title">Wybierz układ ekranu głównego</string>
+    <string name="wizard_show_app_labels">Pokaż etykiety aplikacji</string>
+    <string name="app_labels_description">Pokazuje nazwę aplikacji pod jej ikoną na kafelkach bez banera.</string>
+    <string name="wizard_apps_title">Uporządkuj swoje aplikacje</string>
+    <string name="wizard_apps_help">Zachowaj bieżące sekcje i kolejność aplikacji lub zmień kolejność zainstalowanych aplikacji.</string>
+    <string name="wizard_smart_home_title">Podłącz Home Assistant</string>
+    <string name="wizard_smart_home_help">Sparuj z telefonem i wybierz ulubione. Zaawansowane sterowanie w Inteligentnym domu możesz skonfigurować później.</string>
+    <string name="wizard_widgets_help">Wybierz widżety, które chcesz tutaj dodać. Możesz później zmienić ich wygląd i układ w Widżetach. Po zakończeniu konfiguracji widżety będą wyświetlać zawartość na żywo.</string>
+    <string name="wizard_home_preview">Podgląd ekranu głównego</string>
+    <string name="wizard_review_backup">Przejrzyj i wykonaj kopię zapasową ustawień</string>
+    <string name="wizard_backup_help">Zapisz te ustawienia lokalnie lub w Telegram albo przejdź do konfiguracji domowej.</string>
+    <string name="wizard_skip_backup">Pomiń kopię zapasową</string>
+    <string name="wizard_cloud_unavailable">Kopia zapasowa w chmurze Telegram jest niedostępna w tej kompilacji.</string>
+    <string name="wizard_stay_couchy">Zachowaj Couchy jako program uruchamiający ekran główny</string>
+    <string name="wizard_return_stock">Wróć do oryginalnego programu uruchamiającego telewizora</string>
+    <string name="wizard_fire_confirm_home">Który program uruchamiający otwiera się po naciśnięciu przycisku Home na pilocie?</string>
+    <string name="wizard_fire_return_stock_help">Otwórz Home on Fire i wyłącz Replace Home, aby użyć oryginalnego programu uruchamiającego telewizora.</string>
 </resources>
