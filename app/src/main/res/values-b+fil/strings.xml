@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Kinopya.</string>
     <string name="fire_home_guide_manual_copy">Pindutin nang matagal ang napiling command, pagkatapos ay tapikin ang Kopyahin.</string>
     <string name="fire_home_guide_finish">Sa TV, piliin ang Tapos na. Kapag na-verify ng Couchy ang pahintulot, piliin ang Buksan Home on Fire, paganahin ang serbisyo sa pagiging naa-access nito, at piliin ang Couchy Launcher bilang target na app.</string>
+    <string name="show_tv_inputs">Ipakita ang mga input sa telebisyon</string>
+    <string name="tv_inputs">Mga input sa telebisyon</string>
+    <string name="tv_input_open_failed">Gamitin ang Input button sa iyong TV remote para buksan ang source na ito.</string>
 </resources>

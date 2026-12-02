@@ -620,4 +620,7 @@
     <string name="fire_home_guide_copied">Copiado.</string>
     <string name="fire_home_guide_manual_copy">Toque y mantenga presionado el comando seleccionado, luego toque Copiar.</string>
     <string name="fire_home_guide_finish">En el televisor, seleccione Listo. Cuando Couchy verifique el permiso, elija Abrir Home on Fire, habilite su servicio de accesibilidad y seleccione Couchy Launcher como la aplicación de destino.</string>
+    <string name="show_tv_inputs">Mostrar entradas de televisión</string>
+    <string name="tv_inputs">Entradas de televisión</string>
+    <string name="tv_input_open_failed">Utilice el botón Entrada en el control remoto de su televisor para abrir esta fuente.</string>
 </resources>

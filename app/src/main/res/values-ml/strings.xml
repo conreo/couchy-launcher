@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">പകർത്തി.</string>
     <string name="fire_home_guide_manual_copy">തിരഞ്ഞെടുത്ത കമാൻഡ് സ്‌പർശിച്ച് പിടിക്കുക, തുടർന്ന് പകർത്തുക ടാപ്പുചെയ്യുക.</string>
     <string name="fire_home_guide_finish">ടിവിയിൽ, പൂർത്തിയായത് തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, തുറക്കുക Home on Fire തിരഞ്ഞെടുക്കുക, അതിൻ്റെ പ്രവേശനക്ഷമത സേവനം പ്രവർത്തനക്ഷമമാക്കുക, ടാർഗെറ്റ് ആപ്പായി Couchy Launcher തിരഞ്ഞെടുക്കുക.</string>
+    <string name="show_tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ കാണിക്കുക</string>
+    <string name="tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ</string>
+    <string name="tv_input_open_failed">ഈ ഉറവിടം തുറക്കാൻ നിങ്ങളുടെ ടിവി റിമോട്ടിലെ ഇൻപുട്ട് ബട്ടൺ ഉപയോഗിക്കുക.</string>
 </resources>

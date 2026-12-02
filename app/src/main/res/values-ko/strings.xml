@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">복사되었습니다.</string>
     <string name="fire_home_guide_manual_copy">선택한 명령을 길게 터치한 다음 복사를 탭합니다.</string>
     <string name="fire_home_guide_finish">TV에서 완료를 선택하세요. Couchy이 권한을 확인하면 Home on Fire 열기를 선택하고 접근성 서비스를 활성화한 다음 Couchy Launcher를 대상 앱으로 선택합니다.</string>
+    <string name="show_tv_inputs">텔레비전 입력 표시</string>
+    <string name="tv_inputs">텔레비전 입력</string>
+    <string name="tv_input_open_failed">이 소스를 열려면 TV 리모컨의 입력 버튼을 사용하세요.</string>
 </resources>

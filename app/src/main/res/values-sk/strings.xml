@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Skopírované.</string>
     <string name="fire_home_guide_manual_copy">Dotknite sa a podržte vybraný príkaz a potom klepnite na Kopírovať.</string>
     <string name="fire_home_guide_finish">Na televízore vyberte položku Hotovo. Keď Couchy overí oprávnenie, vyberte Otvoriť Home on Fire, povoľte jeho službu dostupnosti a ako cieľovú aplikáciu vyberte Couchy Launcher.</string>
+    <string name="show_tv_inputs">Zobraziť televízne vstupy</string>
+    <string name="tv_inputs">Televízne vstupy</string>
+    <string name="tv_input_open_failed">Na otvorenie tohto zdroja použite tlačidlo Input na diaľkovom ovládači televízora.</string>
 </resources>

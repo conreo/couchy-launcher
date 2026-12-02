@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Nukopijuota.</string>
     <string name="fire_home_guide_manual_copy">Palieskite ir palaikykite pasirinktą komandą, tada bakstelėkite „Kopijuoti“.</string>
     <string name="fire_home_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Atidaryti Home on Fire, įgalinkite pritaikymo neįgaliesiems paslaugą ir pasirinkite Couchy Launcher kaip tikslinę programą.</string>
+    <string name="show_tv_inputs">Rodyti televizijos įvestis</string>
+    <string name="tv_inputs">Televizijos įėjimai</string>
+    <string name="tv_input_open_failed">Norėdami atidaryti šį šaltinį, naudokite televizoriaus nuotolinio valdymo pulto įvesties mygtuką.</string>
 </resources>

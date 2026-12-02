@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">පිටපත් කර ඇත.</string>
     <string name="fire_home_guide_manual_copy">තෝරාගත් විධානය ස්පර්ශ කර අල්ලාගෙන සිටින්න, ඉන්පසු පිටපත් කරන්න තට්ටු කරන්න.</string>
     <string name="fire_home_guide_finish">රූපවාහිනියේ, අවසන් තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, විවෘත Home on Fire තෝරන්න, එහි ප්‍රවේශ්‍යතා සේවාව සබල කර, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න.</string>
+    <string name="show_tv_inputs">රූපවාහිනී ආදාන පෙන්වන්න</string>
+    <string name="tv_inputs">රූපවාහිනී ආදාන</string>
+    <string name="tv_input_open_failed">මෙම මූලාශ්‍රය විවෘත කිරීමට ඔබේ TV දුරස්ථ පාලකයේ ආදාන බොත්තම භාවිත කරන්න.</string>
 </resources>

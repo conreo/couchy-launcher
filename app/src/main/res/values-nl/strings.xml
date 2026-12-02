@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">Gekopieerd.</string>
     <string name="fire_home_guide_manual_copy">Houd uw vinger op de geselecteerde opdracht en tik vervolgens op Kopiëren.</string>
     <string name="fire_home_guide_finish">Selecteer Gereed op de tv. Wanneer Couchy de toestemming verifieert, kiest u Open Home on Fire, schakelt u de toegankelijkheidsservice in en selecteert u Couchy Launcher als de doelapp.</string>
+    <string name="show_tv_inputs">Televisie-ingangen weergeven</string>
+    <string name="tv_inputs">Televisie-ingangen</string>
+    <string name="tv_input_open_failed">Gebruik de knop Invoer op de afstandsbediening van uw tv om deze bron te openen.</string>
 </resources>

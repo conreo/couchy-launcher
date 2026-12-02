@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">คัดลอกแล้ว</string>
     <string name="fire_home_guide_manual_copy">แตะคำสั่งที่เลือกค้างไว้ จากนั้นแตะคัดลอก</string>
     <string name="fire_home_guide_finish">บนทีวี ให้เลือก เสร็จสิ้น เมื่อ Couchy ตรวจสอบการอนุญาต ให้เลือกเปิด Home on Fire เปิดใช้บริการการเข้าถึง และเลือก Couchy Launcher เป็นแอปเป้าหมาย</string>
+    <string name="show_tv_inputs">แสดงอินพุตโทรทัศน์</string>
+    <string name="tv_inputs">อินพุตโทรทัศน์</string>
+    <string name="tv_input_open_failed">ใช้ปุ่มอินพุตบนรีโมททีวีของคุณเพื่อเปิดแหล่งที่มานี้</string>
 </resources>

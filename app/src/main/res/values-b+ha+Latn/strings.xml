@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Kwafi</string>
     <string name="fire_home_guide_manual_copy">Taɓa ka riƙe zaɓin umarni, sannan ka taɓa Kwafi.</string>
     <string name="fire_home_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Buɗe Home on Fire, ba da damar sabis ɗin samun damar sa, sannan zaɓi Couchy Launcher azaman ƙa\'idar manufa.</string>
+    <string name="show_tv_inputs">Nuna abubuwan shigar da talabijin</string>
+    <string name="tv_inputs">Abubuwan shigar da talabijin</string>
+    <string name="tv_input_open_failed">Yi amfani da maɓallin shigarwa akan ramut ɗin TV ɗin ku don buɗe wannan tushen.</string>
 </resources>

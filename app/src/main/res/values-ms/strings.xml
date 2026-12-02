@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
     <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
+    <string name="show_tv_inputs">Tunjukkan input televisyen</string>
+    <string name="tv_inputs">Input televisyen</string>
+    <string name="tv_input_open_failed">Gunakan butang Input pada alat kawalan jauh TV anda untuk membuka sumber ini.</string>
 </resources>

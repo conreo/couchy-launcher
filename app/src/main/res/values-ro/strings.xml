@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Atingeți lung comanda selectată, apoi atingeți Copiere.</string>
     <string name="fire_home_guide_finish">Pe televizor, selectați Terminat. Când Couchy verifică permisiunea, alegeți Deschideți Home on Fire, activați serviciul său de accesibilitate și selectați Couchy Launcher ca aplicație țintă.</string>
+    <string name="show_tv_inputs">Afișați intrările de televiziune</string>
+    <string name="tv_inputs">Intrări de televiziune</string>
+    <string name="tv_input_open_failed">Utilizați butonul de intrare de pe telecomanda televizorului pentru a deschide această sursă.</string>
 </resources>

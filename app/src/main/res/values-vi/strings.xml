@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">Đã sao chép.</string>
     <string name="fire_home_guide_manual_copy">Chạm và giữ lệnh đã chọn, sau đó chạm vào Sao chép.</string>
     <string name="fire_home_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Mở Home on Fire, bật dịch vụ trợ năng của nó và chọn Couchy Launcher làm ứng dụng đích.</string>
+    <string name="show_tv_inputs">Hiển thị đầu vào truyền hình</string>
+    <string name="tv_inputs">Đầu vào tivi</string>
+    <string name="tv_input_open_failed">Sử dụng nút Đầu vào trên điều khiển TV của bạn để mở nguồn này.</string>
 </resources>

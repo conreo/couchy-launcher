@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Kopierade.</string>
     <string name="fire_home_guide_manual_copy">Peka och håll ned det valda kommandot och tryck sedan på Kopiera.</string>
     <string name="fire_home_guide_finish">Välj Klar på TV:n. När Couchy verifierar behörigheten, välj Öppna Home on Fire, aktivera dess tillgänglighetstjänst och välj Couchy Launcher som målapp.</string>
+    <string name="show_tv_inputs">Visa tv-ingångar</string>
+    <string name="tv_inputs">TV-ingångar</string>
+    <string name="tv_input_open_failed">Använd ingångsknappen på TV:ns fjärrkontroll för att öppna den här källan.</string>
 </resources>

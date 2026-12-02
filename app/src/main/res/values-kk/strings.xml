@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Көшірілген.</string>
     <string name="fire_home_guide_manual_copy">Таңдалған пәрменді түртіп, ұстап тұрыңыз, содан кейін Көшіру түймесін түртіңіз.</string>
     <string name="fire_home_guide_finish">Теледидарда Дайын опциясын таңдаңыз. Couchy рұқсатты тексергенде, Home on Fire ашу опциясын таңдаңыз, оның арнайы мүмкіндіктер қызметін қосыңыз және мақсатты қолданба ретінде Couchy Launcher таңдаңыз.</string>
+    <string name="show_tv_inputs">Теледидар кірістерін көрсету</string>
+    <string name="tv_inputs">Теледидар кірістері</string>
+    <string name="tv_input_open_failed">Бұл көзді ашу үшін теледидардың қашықтан басқару құралындағы «Кіріс» түймесін пайдаланыңыз.</string>
 </resources>

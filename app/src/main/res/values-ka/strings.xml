@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">კოპირებულია.</string>
     <string name="fire_home_guide_manual_copy">ხანგრძლივად შეეხეთ არჩეულ ბრძანებას, შემდეგ შეეხეთ კოპირებას.</string>
     <string name="fire_home_guide_finish">ტელევიზორში აირჩიეთ შესრულებულია. როდესაც Couchy დაადასტურებს ნებართვას, აირჩიეთ გახსნა Home on Fire, ჩართეთ მისი ხელმისაწვდომობის სერვისი და აირჩიეთ Couchy Launcher, როგორც სამიზნე აპლიკაცია.</string>
+    <string name="show_tv_inputs">სატელევიზიო შეყვანის ჩვენება</string>
+    <string name="tv_inputs">ტელევიზიის შეყვანა</string>
+    <string name="tv_input_open_failed">გამოიყენეთ შეყვანის ღილაკი ტელევიზორის დისტანციურ პულტზე ამ წყაროს გასახსნელად.</string>
 </resources>

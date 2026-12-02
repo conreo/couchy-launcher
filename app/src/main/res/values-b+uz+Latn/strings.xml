@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">Ko‘chirildi.</string>
     <string name="fire_home_guide_manual_copy">Tanlangan buyruqni bosing va ushlab turing, so‘ng Nusxa olish ga teging.</string>
     <string name="fire_home_guide_finish">Televizorda Bajarildi-ni tanlang. Couchy ruxsatni tekshirganda, Ochish Home on Fire ni tanlang, uning qulaylik xizmatini yoqing va maqsadli ilova sifatida Couchy Launcher ni tanlang.</string>
+    <string name="show_tv_inputs">Televizor yozuvlarini ko\'rsatish</string>
+    <string name="tv_inputs">Televizor kirishlari</string>
+    <string name="tv_input_open_failed">Bu manbani ochish uchun televizor pultidagi Kirish tugmasidan foydalaning.</string>
 </resources>

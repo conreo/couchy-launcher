@@ -591,4 +591,7 @@
     <string name="fire_home_guide_copied">la guuriyay</string>
     <string name="fire_home_guide_manual_copy">Taabo oo hay amarka la doortay, ka dibna taabo Nuqul.</string>
     <string name="fire_home_guide_finish">TV-ga, dooro La sameeyay. Marka Couchy uu xaqiijiyo oggolaanshaha, dooro Furan Home on Fire, awood adeeg gelitaankeeda, oo dooro Couchy Launcher sidii abka bartilmaameedka ah.</string>
+    <string name="show_tv_inputs">Muuji agabka telefishanka</string>
+    <string name="tv_inputs">Waxyaalaha telefishinka</string>
+    <string name="tv_input_open_failed">Isticmaal badhanka gelinta ee fogaanta TV-ga si aad u furto ishan.</string>
 </resources>

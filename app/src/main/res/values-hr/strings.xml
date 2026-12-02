@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu naredbu, zatim dodirnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dopuštenje, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
+    <string name="show_tv_inputs">Prikaži televizijske ulaze</string>
+    <string name="tv_inputs">Televizijski ulazi</string>
+    <string name="tv_input_open_failed">Za otvaranje ovog izvora upotrijebite gumb Ulaz na daljinskom upravljaču TV-a.</string>
 </resources>

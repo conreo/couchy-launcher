@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">କପି କରାଯାଇଛି |</string>
     <string name="fire_home_guide_manual_copy">ମନୋନୀତ ନିର୍ଦ୍ଦେଶକୁ ସ୍ପର୍ଶ କରନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ, ତାପରେ କପି ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
     <string name="fire_home_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ଖୋଲନ୍ତୁ Home on Fire ବାଛନ୍ତୁ, ଏହାର ଉପଲବ୍ଧତା ସେବାକୁ ସକ୍ଷମ କରନ୍ତୁ ଏବଂ ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ଚୟନ କରନ୍ତୁ |</string>
+    <string name="show_tv_inputs">ଟେଲିଭିଜନ୍ ଇନପୁଟ୍ ଦେଖାନ୍ତୁ |</string>
+    <string name="tv_inputs">ଟେଲିଭିଜନ ଇନପୁଟ୍ |</string>
+    <string name="tv_input_open_failed">ଏହି ଉତ୍ସ ଖୋଲିବା ପାଇଁ ଆପଣଙ୍କ ଟିଭି ରିମୋଟରେ ଇନପୁଟ୍ ବଟନ୍ ବ୍ୟବହାର କରନ୍ତୁ |</string>
 </resources>

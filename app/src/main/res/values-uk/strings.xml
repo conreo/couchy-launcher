@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">Скопійовано.</string>
     <string name="fire_home_guide_manual_copy">Натисніть і утримуйте вибрану команду, а потім торкніть «Копіювати».</string>
     <string name="fire_home_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Відкрити Home on Fire, увімкніть його службу доступності та виберіть Couchy Launcher як цільову програму.</string>
+    <string name="show_tv_inputs">Показати телевізійні входи</string>
+    <string name="tv_inputs">Телевізійні входи</string>
+    <string name="tv_input_open_failed">Використовуйте кнопку Input на пульті дистанційного керування телевізора, щоб відкрити це джерело.</string>
 </resources>

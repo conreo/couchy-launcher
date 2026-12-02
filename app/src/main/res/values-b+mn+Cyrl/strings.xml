@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Хууллаа.</string>
     <string name="fire_home_guide_manual_copy">Сонгосон командыг удаан дарж, дараа нь Хуулахыг товшино уу.</string>
     <string name="fire_home_guide_finish">On the TV, select Done. Couchy зөвшөөрлийг баталгаажуулах үед Нээлттэй Home on Fire-г сонгоод, түүний хүртээмжийн үйлчилгээг идэвхжүүлж, зорилтот апп болгон Couchy Launcher-г сонгоно уу.</string>
+    <string name="show_tv_inputs">Телевизийн оролтыг харуулах</string>
+    <string name="tv_inputs">Телевизийн оролтууд</string>
+    <string name="tv_input_open_failed">Энэ эх сурвалжийг нээхийн тулд ТВ-ийн удирдлага дээрх Оруулах товчийг ашиглана уу.</string>
 </resources>

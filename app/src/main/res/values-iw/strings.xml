@@ -591,4 +591,7 @@
     <string name="fire_home_guide_copied">הועתק.</string>
     <string name="fire_home_guide_manual_copy">גע והחזק את הפקודה שנבחרה ולאחר מכן הקש על העתק.</string>
     <string name="fire_home_guide_finish">בטלוויזיה, בחרו בסיום. לאחר אימות ההרשאה ב-Couchy, בחרו בפתיחת Home on Fire, הפעילו את שירות הנגישות שלו ובחרו ב-Couchy Launcher כאפליקציית היעד.</string>
+    <string name="show_tv_inputs">הצגת כניסות הטלוויזיה</string>
+    <string name="tv_inputs">כניסות הטלוויזיה</string>
+    <string name="tv_input_open_failed">פתחו את המקור הזה באמצעות כפתור בחירת הכניסה בשלט הטלוויזיה.</string>
 </resources>

@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">Imenakiliwa.</string>
     <string name="fire_home_guide_manual_copy">Gusa na ushikilie amri iliyochaguliwa, kisha uguse Nakili.</string>
     <string name="fire_home_guide_finish">Kwenye TV, chagua Nimemaliza. Couchy inapothibitisha ruhusa, chagua Fungua Home on Fire, washa huduma yake ya ufikivu, na uchague Couchy Launcher kama programu inayolengwa.</string>
+    <string name="show_tv_inputs">Onyesha pembejeo za televisheni</string>
+    <string name="tv_inputs">Pembejeo za televisheni</string>
+    <string name="tv_input_open_failed">Tumia kitufe cha Kuingiza kwenye kidhibiti chako cha mbali cha TV ili kufungua chanzo hiki.</string>
 </resources>

@@ -605,4 +605,7 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilen komuta dokunup basılı tutun, ardından Kopyala\'ya dokunun.</string>
     <string name="fire_home_guide_finish">TV\'de Bitti\'yi seçin. Couchy izni doğruladığında, Home on Fire\'i Aç\'ı seçin, erişilebilirlik hizmetini etkinleştirin ve hedef uygulama olarak Couchy Launcher\'yi seçin.</string>
+    <string name="show_tv_inputs">Televizyon girişlerini göster</string>
+    <string name="tv_inputs">Televizyon girişleri</string>
+    <string name="tv_input_open_failed">Bu kaynağı açmak için TV\'nizin uzaktan kumandasındaki Giriş düğmesini kullanın.</string>
 </resources>

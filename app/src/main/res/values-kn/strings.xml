@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">ನಕಲು ಮಾಡಲಾಗಿದೆ.</string>
     <string name="fire_home_guide_manual_copy">ಆಯ್ಕೆಮಾಡಿದ ಆಜ್ಞೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ ಮತ್ತು ಹಿಡಿದುಕೊಳ್ಳಿ, ನಂತರ ನಕಲಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
     <string name="fire_home_guide_finish">ಟಿವಿಯಲ್ಲಿ, ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ. Couchy ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿದಾಗ, ಓಪನ್ Home on Fire ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ಅದರ ಪ್ರವೇಶ ಸೇವೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ಗುರಿ ಅಪ್ಲಿಕೇಶನ್‌ನಂತೆ Couchy Launcher ಆಯ್ಕೆಮಾಡಿ.</string>
+    <string name="show_tv_inputs">ದೂರದರ್ಶನ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="tv_inputs">ದೂರದರ್ಶನದ ಒಳಹರಿವು</string>
+    <string name="tv_input_open_failed">ಈ ಮೂಲವನ್ನು ತೆರೆಯಲು ನಿಮ್ಮ ಟಿವಿ ರಿಮೋಟ್‌ನಲ್ಲಿ ಇನ್‌ಪುಟ್ ಬಟನ್ ಬಳಸಿ.</string>
 </resources>

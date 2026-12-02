@@ -619,4 +619,7 @@
     <string name="fire_home_guide_copied">কপি করা হয়েছে।</string>
     <string name="fire_home_guide_manual_copy">নির্বাচিত কমান্ডটি স্পর্শ করুন এবং ধরে রাখুন, তারপরে অনুলিপি আলতো চাপুন।</string>
     <string name="fire_home_guide_finish">টিভিতে, সম্পন্ন নির্বাচন করুন। যখন Couchy অনুমতি যাচাই করে, তখন ওপেন Home on Fire বেছে নিন, এর অ্যাক্সেসিবিলিটি পরিষেবা চালু করুন এবং টার্গেট অ্যাপ হিসেবে Couchy Launcher নির্বাচন করুন।</string>
+    <string name="show_tv_inputs">টেলিভিশন ইনপুট দেখান</string>
+    <string name="tv_inputs">টেলিভিশন ইনপুট</string>
+    <string name="tv_input_open_failed">এই উত্সটি খুলতে আপনার টিভি রিমোটে ইনপুট বোতামটি ব্যবহার করুন৷</string>
 </resources>
