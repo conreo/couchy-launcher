@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Стреаминг видео</string>
     <string name="cat_games">Игре</string>
     <string name="cat_music">Музика</string>
     <string name="cat_apps">Аппс</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Поноћ</string>
     <string name="wp_aurora">Аурора</string>
     <string name="wp_sunset">Залазак сунца</string>
     <string name="wp_deep">Дубоко</string>
     <string name="wp_charcoal">Дрвени угаљ</string>
-
     <!-- Common -->
     <string name="done">Готово</string>
     <string name="save">Сачувај</string>
@@ -22,12 +19,10 @@
     <string name="back">Назад</string>
     <string name="off">Офф</string>
     <string name="minutes_short">%1$d мин</string>
-
     <!-- Status bar -->
     <string name="cd_network">Мрежа</string>
     <string name="cd_settings">Подешавања</string>
     <string name="cd_weather">Време</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Отвори</string>
     <string name="menu_reorder">Промените редослед апликација</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Затворите апликацију</string>
     <string name="menu_app_info">Информације о апликацији</string>
     <string name="menu_uninstall">Деинсталирај</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Није могуће отворити апликацију</string>
     <string name="toast_no_launchable">Апликација нема екран за покретање</string>
     <string name="toast_no_store">Продавница апликација није доступна — инсталирајте апликацију ручно</string>
     <string name="toast_no_picker">Није доступна апликација за бирање датотека</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Подешавања</string>
     <string name="group_content">Садржај</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Није могуће учитати од Telegram</string>
     <string name="toast_cloud_load_missing">Није пронађена резервна копија Couchy у Telegram Сачуваним порукама</string>
     <string name="item_about">Абоут</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Лаиоут</string>
     <string name="accent_color">Боја акцента</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Нормално</string>
     <string name="size_l">Велики</string>
     <string name="size_xl">КСЛ</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK покретања · ⓘ информације о апликацији · деинсталирања за смеће</string>
     <string name="no_section">нема секције</string>
     <string name="hidden_tag">скривено</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Додај одељак</string>
     <string name="new_section">Нова секција</string>
     <string name="rename_section">Преименуј одељак</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Затамњивање</string>
     <string name="dim_top_bottom">Горњи и доњи део</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Сцреенсавер</string>
     <string name="aerial_install_sub">Није инсталирано — преузмите га из Плаи продавнице</string>
     <string name="aerial_open_sub">Отворите апликацију да бисте управљали њеним видео записима и подешавањима</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Прикажи статусну траку</string>
     <string name="show_statusbar_sub">Када је скривен, притисните Горе из горњег реда да бисте га открили (МЕНУ такође отвара подешавања)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Датум</string>
     <string name="statusbar_glass">Стаклена позадина</string>
     <string name="statusbar_glass_sub">Панел иза икона статуса, попут дока — прати поставку заобљености</string>
+    <string name="show_tv_inputs">Прикажи телевизијске улазе</string>
+    <string name="tv_inputs">Телевизијски улази</string>
+    <string name="tv_input_open_failed">Користите дугме Улаз на даљинском управљачу за ТВ да бисте отворили овај извор.</string>
     <string name="show_vpn_button">Прикажи дугме VPN</string>
     <string name="vpn_opens">Отвара се дугме VPN</string>
     <string name="vpn_system">Систем VPN подешавања</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Ништа (користите сопствену икону сваке апликације)</string>
     <string name="icon_pack_match_count">Поклапа се са %1$d од %2$d апликација</string>
     <string name="icon_pack_empty">Није пронађен ниједан пакет икона. Инсталирајте један са F-Droid или негде другде, а затим се вратите овде.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Верзија 1.0</string>
     <string name="about_desc">Лаган покретач са једним екраном за Android TV и Google TV. Без огласа, без праћења, без услуга у позадини.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Поново покрените чаробњак за подешавање</string>
     <string name="rerun_wizard_confirm">Поново покренути чаробњак за подешавање?</string>
     <string name="rerun_wizard_sub">Подешавање подразумеваног покретача и савети за прво покретање</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Добродошли у Couchy Launcher</string>
     <string name="wizard_welcome_body">Лаган покретач са једним екраном: ваше апликације груписане по одељцима, сопствена позадина и чист статусни ред са сатом, мрежом и VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Додирните и држите изабрану команду, а затим додирните Копирај.</string>
     <string name="fire_home_guide_finish">На ТВ-у изаберите Готово. Када Couchy потврди дозволу, изаберите Отвори Home on Fire, омогућите његову услугу приступачности и изаберите Couchy Launcher као циљну апликацију.</string>
-    <string name="show_tv_inputs">Прикажи телевизијске улазе</string>
-    <string name="tv_inputs">Телевизијски улази</string>
-    <string name="tv_input_open_failed">Користите дугме Улаз на даљинском управљачу за ТВ да бисте отворили овај извор.</string>
 </resources>
