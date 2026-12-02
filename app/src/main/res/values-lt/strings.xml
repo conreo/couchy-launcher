@@ -380,6 +380,7 @@
     <string name="app_content_preview">Peržiūrėkite turinį iš programų</string>
     <string name="app_content_preview_toggle">Įgalinti programos turinio peržiūrą</string>
     <string name="app_content_preview_desc">Rodyti filmų ir TV meno kūrinius, kuriuos bendrina paryškinta programa. Pasirinktas ekrano užsklanda lieka matomas, kai nėra peržiūros.</string>
+    <string name="wizard_content_preview_help">Tik programos, palaikančios turinio peržiūrą, gali rodyti filmų ir TV meno kūrinius, kai jie paryškinti. Šioje demonstracijoje naudojami pavyzdiniai meno kūriniai.</string>
     <string name="app_content_preview_trailers">Žaisti anonsus</string>
     <string name="app_content_preview_mute">Nutildyti priekabas</string>
     <string name="app_content_preview_mute_desc">Nutildo automatiškai leidžiamus anonsus. Anonsai, kuriuos pradedate nuo OK, groja garsu.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Kai kuriuose YouTube vaizdo įrašuose vis tiek gali būti rodomi subtitrai, kai šis nustatymas išjungtas.</string>
     <string name="trailer_subtitles_language">Subtitrų kalba</string>
     <string name="trailer_fallback">Raskite trūkstamas priekabas</string>
-    <string name="trailer_fallback_desc">Naudokite TMDB ir YouTube, kai programa nepateikia anonso.</string>
-    <string name="trailer_fallback_credential">TMDB API raktas</string>
+    <string name="trailer_fallback_desc">Ieškokite trūkstamų anonsų su „Cinemeta“. Klavišas TMDB yra neprivalomas ir prideda antrąją peržiūrą.</string>
+    <string name="trailer_fallback_credential">TMDB API raktas (neprivaloma)</string>
     <string name="trailer_fallback_credential_desc">Nukopijuokite API raktą (ne API skaitymo prieigos prieigos raktą) iš TMDB nustatymų. Išsaugokite tuščią lauką, kad jį pašalintumėte.</string>
     <string name="tmdb_phone_setup">Nustatykite TMDB savo telefone</string>
     <string name="tmdb_phone_setup_steps">Nuskaitykite, kad atidarytumėte TMDB ir nukopijuokite reikšmę, pažymėtą API raktu. API skaitymo prieigos raktas yra atskiras laukas. Tada atidarykite TMDB API rakto lauką televizoriuje ir įklijuokite naudodami suporuotą Google TV telefono nuotolinio valdymo pultą.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Dabartinis oras</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Valdikliai</string>
+    <string name="show_widgets">Rodyti valdiklius</string>
     <string name="camera_preview_workflow">Kameros peržiūros automatizavimas</string>
     <string name="camera_preview_trigger_device">Pasirinkti paleidžiantį įrenginį</string>
     <string name="camera_preview_no_trigger_events">Šiame įrenginyje nėra palaikomų paleidimo įvykių.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Nukopijuota.</string>
     <string name="fire_home_guide_manual_copy">Palieskite ir palaikykite pasirinktą komandą, tada bakstelėkite „Kopijuoti“.</string>
     <string name="fire_home_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Atidaryti Home on Fire, įgalinkite pritaikymo neįgaliesiems paslaugą ir pasirinkite Couchy Launcher kaip tikslinę programą.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Atkurti Couchy atsarginę kopiją?</string>
+    <string name="wizard_restore_no">Ne, tęskite sąranką</string>
+    <string name="wizard_restore_yes">Taip, atkurti nustatymus</string>
+    <string name="wizard_customize_title">Kaip norėtumėte nustatyti Couchy?</string>
+    <string name="wizard_customize">Tinkinti mano paleidimo priemonę</string>
+    <string name="wizard_use_defaults">Naudokite numatytuosius nustatymus</string>
+    <string name="wizard_layout_title">Pasirinkite pagrindinio ekrano išdėstymą</string>
+    <string name="wizard_show_app_labels">Rodyti programų etiketes</string>
+    <string name="app_labels_description">Rodo programos pavadinimą po jos piktograma plytelėse be reklamjuostės.</string>
+    <string name="wizard_apps_title">Tvarkykite savo programas</string>
+    <string name="wizard_apps_help">Išsaugokite esamas skiltis ir programų tvarką arba pertvarkykite įdiegtas programas.</string>
+    <string name="wizard_smart_home_title">Prijunkite Home Assistant</string>
+    <string name="wizard_smart_home_help">Susiekite su telefonu ir pasirinkite mėgstamiausius. Išmaniame namuose vėliau galėsite nustatyti išplėstinius valdiklius.</string>
+    <string name="wizard_widgets_help">Pasirinkite valdiklius, kuriuos norite pridėti čia. Vėliau galėsite pakeisti jų išvaizdą ir išdėstymą valdikliuose. Kai sąranka bus baigta, valdikliai parodys tiesioginį turinį.</string>
+    <string name="wizard_home_preview">Pradinio ekrano peržiūra</string>
+    <string name="wizard_review_backup">Peržiūrėkite nustatymus ir sukurkite atsarginę kopiją</string>
+    <string name="wizard_backup_help">Išsaugokite šiuos nustatymus vietoje arba Telegram, arba tęskite į Home setup.</string>
+    <string name="wizard_skip_backup">Praleisti atsarginę kopiją</string>
+    <string name="wizard_cloud_unavailable">Telegram Atsarginės kopijos debesyje kūrimas šioje versijoje nepasiekiamas.</string>
+    <string name="wizard_stay_couchy">Laikykite Couchy kaip pagrindinio ekrano paleidimo priemonę</string>
+    <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
+    <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
+    <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
 </resources>
