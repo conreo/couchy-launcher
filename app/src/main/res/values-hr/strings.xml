@@ -380,6 +380,7 @@
     <string name="app_content_preview">Pregled sadržaja iz aplikacija</string>
     <string name="app_content_preview_toggle">Omogući pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>
+    <string name="wizard_content_preview_help">Samo aplikacije koje podržavaju preglede sadržaja mogu prikazivati ​​filmske i TV slike kada su istaknute. Ova demonstracija koristi primjer umjetničkog djela.</string>
     <string name="app_content_preview_trailers">Pustite najave</string>
     <string name="app_content_preview_mute">Nijemi najave</string>
     <string name="app_content_preview_mute_desc">Isključuje najave koje se automatski reproduciraju. Najave koje započnete sa OK sviraju sa zvukom.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Neki YouTube videozapisi mogu i dalje prikazivati titlove kada je ova postavka isključena.</string>
     <string name="trailer_subtitles_language">Jezik podnaslova</string>
     <string name="trailer_fallback">Pronađite nestale najave</string>
-    <string name="trailer_fallback_desc">Koristite TMDB i YouTube kada aplikacija nema najavu.</string>
-    <string name="trailer_fallback_credential">TMDB API ključ</string>
+    <string name="trailer_fallback_desc">Potražite najave koje nedostaju uz Cinemetu. Ključ TMDB nije obavezan i dodaje drugo traženje.</string>
+    <string name="trailer_fallback_credential">TMDB API ključ (izborno)</string>
     <string name="trailer_fallback_credential_desc">Kopirajte API ključ (ne API Read Access Token) iz vaših TMDB postavki. Spremite prazno polje da biste ga uklonili.</string>
     <string name="tmdb_phone_setup">Postavite TMDB sa svojim telefonom</string>
     <string name="tmdb_phone_setup_steps">Skenirajte da biste otvorili TMDB i kopirali vrijednost označenu API ključem. API Read Access Token je zasebno polje. Zatim otvorite polje API ključa TMDB na TV-u i zalijepite pomoću uparenog Google TV daljinskog upravljača telefona.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Trenutno vrijeme</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgeti</string>
+    <string name="show_widgets">Prikaži widgete</string>
     <string name="camera_preview_workflow">Tijek rada pregleda kamere</string>
     <string name="camera_preview_trigger_device">Odaberi uređaj za pokretanje</string>
     <string name="camera_preview_no_trigger_events">Ovaj uređaj nema podržanih događaja za pokretanje.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu naredbu, zatim dodirnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dopuštenje, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Vratiti sigurnosnu kopiju Couchy?</string>
+    <string name="wizard_restore_no">Ne, nastavi s postavljanjem</string>
+    <string name="wizard_restore_yes">Da, vrati postavke</string>
+    <string name="wizard_customize_title">Kako biste željeli postaviti Couchy?</string>
+    <string name="wizard_customize">Prilagodite moj pokretač</string>
+    <string name="wizard_use_defaults">Koristite zadane postavke</string>
+    <string name="wizard_layout_title">Odaberite izgled početnog zaslona</string>
+    <string name="wizard_show_app_labels">Prikaži oznake aplikacija</string>
+    <string name="app_labels_description">Prikazuje naziv aplikacije ispod njezine ikone na pločicama bez natpisa.</string>
+    <string name="wizard_apps_title">Organizirajte svoje aplikacije</string>
+    <string name="wizard_apps_help">Zadržite trenutačne odjeljke i redoslijed aplikacija ili promijenite redoslijed instaliranih aplikacija.</string>
+    <string name="wizard_smart_home_title">Poveži Home Assistant</string>
+    <string name="wizard_smart_home_help">Uparite sa svojim telefonom i odaberite omiljene. Kasnije možete postaviti napredne kontrole u Smart home.</string>
+    <string name="wizard_widgets_help">Ovdje odaberite widgete koje želite dodati. Kasnije možete promijeniti njihov izgled i raspored u Widgetima. Vaši widgeti će prikazivati ​​sadržaj uživo kada se postavljanje završi.</string>
+    <string name="wizard_home_preview">Pregled početnog zaslona</string>
+    <string name="wizard_review_backup">Pregledajte svoje postavke i napravite sigurnosnu kopiju</string>
+    <string name="wizard_backup_help">Spremite ove postavke lokalno ili na Telegram ili nastavite na početnu postavku.</string>
+    <string name="wizard_skip_backup">Preskoči sigurnosno kopiranje</string>
+    <string name="wizard_cloud_unavailable">Telegram sigurnosna kopija u oblaku nije dostupna na ovoj verziji.</string>
+    <string name="wizard_stay_couchy">Zadržite Couchy kao pokretač početnog zaslona</string>
+    <string name="wizard_return_stock">Vratite se na izvorni pokretač televizora</string>
+    <string name="wizard_fire_confirm_home">Koji pokretač se otvara kada pritisnete tipku Home na daljinskom upravljaču?</string>
+    <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač televizora.</string>
 </resources>
