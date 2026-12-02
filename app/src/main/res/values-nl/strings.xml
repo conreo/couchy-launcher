@@ -280,6 +280,7 @@
     <string name="app_content_preview">Voorbeeld van app-inhoud</string>
     <string name="app_content_preview_toggle">Voorbeelden inschakelen</string>
     <string name="app_content_preview_desc">Toont beelden van films en series die de gemarkeerde app deelt. Zonder voorbeeld blijft de gekozen achtergrond zichtbaar.</string>
+    <string name="wizard_content_preview_help">Alleen apps die inhoudsvoorbeelden ondersteunen, kunnen film- en tv-illustraties weergeven wanneer deze zijn gemarkeerd. Deze demo maakt gebruik van voorbeeldillustraties.</string>
     <string name="app_content_preview_trailers">Trailers afspelen</string>
     <string name="app_content_preview_mute">Trailergeluid dempen</string>
     <string name="app_content_preview_mute_desc">Dempt trailers die automatisch worden afgespeeld. Trailers die je met OK start, worden met geluid afgespeeld.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Huidig weer</string>
     <string name="widget_wifi">Wifi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Toon widgets</string>
     <string name="camera_preview_workflow">Workflow voor cameravoorbeeld</string>
     <string name="camera_preview_trigger_device">Activerend apparaat kiezen</string>
     <string name="camera_preview_no_trigger_events">Dit apparaat heeft geen ondersteunde activeringsgebeurtenissen.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Televisie-ingangen weergeven</string>
     <string name="tv_inputs">Televisie-ingangen</string>
     <string name="tv_input_open_failed">Gebruik de knop Invoer op de afstandsbediening van uw tv om deze bron te openen.</string>
+    <string name="wizard_restore_title">Een Couchy-back-up herstellen?</string>
+    <string name="wizard_customize_title">Hoe wilt u Couchy instellen?</string>
+    <string name="wizard_customize">Pas mijn opstartprogramma aan</string>
+    <string name="wizard_use_defaults">Gebruik standaardinstellingen</string>
+    <string name="wizard_layout_title">Kies de indeling van het startscherm</string>
+    <string name="wizard_show_app_labels">App-labels tonen</string>
+    <string name="app_labels_description">Toont de app-naam onder het pictogram op tegels zonder banner.</string>
+    <string name="wizard_apps_title">Organiseer uw apps</string>
+    <string name="wizard_apps_help">Behoud de huidige secties en app-volgorde, of herschik uw geïnstalleerde apps.</string>
+    <string name="wizard_smart_home_title">Verbinden Home Assistant</string>
+    <string name="wizard_smart_home_help">Koppel met je telefoon en kies favorieten. Je kunt later geavanceerde bedieningselementen instellen in Smart Home.</string>
+    <string name="wizard_widgets_help">Kies widgets om hier toe te voegen. U kunt het uiterlijk en de lay-out ervan later in Widgets wijzigen. Uw widgets tonen live inhoud wanneer de installatie is voltooid.</string>
+    <string name="wizard_home_preview">Voorbeeld van het startscherm</string>
+    <string name="wizard_review_backup">Controleer uw instellingen en maak er een back-up van</string>
+    <string name="wizard_backup_help">Sla deze instellingen lokaal op of op Telegram, of ga verder naar Thuisinstellingen.</string>
+    <string name="wizard_skip_backup">Back-up overslaan</string>
+    <string name="wizard_cloud_unavailable">Telegram cloudback-up is niet beschikbaar in deze build.</string>
+    <string name="wizard_stay_couchy">Behoud Couchy als startschermstarter</string>
+    <string name="wizard_return_stock">Keer terug naar het oorspronkelijke opstartprogramma van de tv</string>
+    <string name="wizard_fire_confirm_home">Welk opstartprogramma wordt geopend als u op de Home-knop op de afstandsbediening drukt?</string>
+    <string name="wizard_fire_return_stock_help">Open Home on Fire en schakel Replace Home uit om het originele opstartprogramma van de tv te gebruiken.</string>
+    <string name="wizard_restore_no">Nee, ga door met instellen</string>
+    <string name="wizard_restore_yes">Ja, instellingen herstellen</string>
 </resources>

@@ -170,6 +170,27 @@ internal fun newInstallDefaults() = LauncherConfig(
     weatherForecastIconStyle = WEATHER_ICONS_ANIMATED,
 )
 
+// A rerun resets the choices offered by the wizard while preserving credentials and unrelated settings.
+internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
+    val defaults = newInstallDefaults()
+    return copy(
+        categories = defaults.categories, sections = defaults.sections, order = defaults.order,
+        dockOrder = defaults.dockOrder, layout = defaults.layout, iconScale = defaults.iconScale,
+        showAppLabels = defaults.showAppLabels, wallpaper = defaults.wallpaper,
+        useBuiltinAerials = defaults.useBuiltinAerials, useCustomWallpaper = false,
+        useVideoWallpaper = false, aerialQuality = defaults.aerialQuality, accent = defaults.accent,
+        scrimMode = defaults.scrimMode, glassStyle = defaults.glassStyle,
+        glassTintPercent = defaults.glassTintPercent, spacing = defaults.spacing,
+        focusRingWidth = defaults.focusRingWidth, cornerRadius = defaults.cornerRadius,
+        uiScale = defaults.uiScale, showCategoryNames = defaults.showCategoryNames,
+        h24 = defaults.h24, showStatusBar = defaults.showStatusBar,
+        showTvInputs = false, showVpnButton = false, weatherEnabled = false,
+        appContentPreviewEnabled = false, appContentPreviewTrailers = false,
+        appContentPreviewMuted = defaults.appContentPreviewMuted,
+        homeAssistant = homeAssistant.copy(enabled = false), widgets = defaults.widgets,
+    )
+}
+
 internal fun LauncherConfig.reconcileInstalledApps(installed: Set<String>): LauncherConfig {
     if (knownApps.isEmpty()) return copy(knownApps = installed)
     if (knownApps == installed) return this
@@ -328,13 +349,12 @@ class ConfigStore(private val context: Context) {
         if (changed.isNotEmpty()) BetaDiagnostics.event("Settings saved fields=${changed.joinToString()}")
     }
 
-    internal suspend fun saveSetupWeather(location: WeatherLocation?) {
+    internal suspend fun saveSetupWeather(unitSelected: Boolean, update: (LauncherConfig) -> LauncherConfig) {
         context.dataStore.edit { prefs ->
             val current = decodeConfig(prefs[KEY_CONFIG])
-            val updated = if (location == null) current.copy(weatherEnabled = false)
-                else current.withWeatherLocation(location).copy(weatherEnabled = true)
-            prefs[KEY_CONFIG] = json.encodeToString(updated)
+            prefs[KEY_CONFIG] = json.encodeToString(update(current))
             prefs.remove(KEY_INITIAL_WEATHER_LOCATION_PENDING)
+            if (unitSelected) prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
         }
     }
 
@@ -355,7 +375,7 @@ class ConfigStore(private val context: Context) {
     }
 
     /** Apply portable settings while keeping destination scan state. */
-    internal suspend fun restore(backup: BackupDocument) = BetaDiagnostics.operation("Backup apply") {
+    internal suspend fun restore(backup: BackupDocument, completeSetup: Boolean = true) = BetaDiagnostics.operation("Backup apply") {
         val loaded = backup.config
         val profile = backup.smbPassword?.let { password ->
             val setup = requireNotNull(loaded.smbSetup)
@@ -375,7 +395,7 @@ class ConfigStore(private val context: Context) {
         context.dataStore.edit { prefs ->
             val current = decodeConfig(prefs[KEY_CONFIG])
             if (profile != null) withContext(Dispatchers.IO) { SmbProfiles.save(context, profile) }
-            prefs[KEY_CONFIG] = json.encodeToString(loaded.copy(knownApps = current.knownApps, setupDone = true))
+            prefs[KEY_CONFIG] = json.encodeToString(loaded.copy(knownApps = current.knownApps, setupDone = current.setupDone || completeSetup))
             prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING)
             prefs.remove(KEY_INITIAL_WEATHER_LOCATION_PENDING)
             // A restore must refresh runtime state even when the settings are identical.

@@ -87,6 +87,7 @@ internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
 internal fun HomeLauncherControls(
     wizardBack: (() -> Unit)? = null,
     wizardSaving: Boolean = false,
+    wizardRerun: Boolean = false,
     onWizardSettings: ((String) -> Unit)? = null,
     onWizardDone: ((pressHome: Boolean) -> Unit)? = null,
     onFirstHomeSetup: (() -> Unit)? = null,
@@ -153,6 +154,9 @@ internal fun HomeLauncherControls(
                 if (choice?.component?.packageName == context.packageName &&
                     status?.currentPackage == context.packageName
                 ) couchyIsHome()
+                else if (wizardRerun && choice != null && status?.currentPackage == choice.component.packageName) {
+                    onWizardDone?.invoke(false)
+                }
             } catch (override: StockHomeStillActive) {
                 refreshStatus()
                 BetaDiagnostics.event("Home switch blocked: stock launcher is still active")
@@ -201,7 +205,24 @@ internal fun HomeLauncherControls(
         Text(stringResource(R.string.home_current, bidi.unicodeWrap(currentLabel)), style = MaterialTheme.typography.bodyMedium, color = Color.White,
             modifier = Modifier.padding(vertical = 6.dp, horizontal = 8.dp))
         val couchy = status?.choices?.firstOrNull { it.component.packageName == context.packageName }
-        if (onWizardDone != null) {
+        if (onWizardDone != null && wizardRerun && status?.currentPackage == context.packageName) {
+            val focus = initialFocus()
+            val stock = status?.stockHome
+            var stay by rememberSaveable { mutableStateOf(true) }
+            WizardOption(R.string.wizard_stay_couchy, stay, Modifier.focusRequester(focus)) { stay = true }
+            if (stock != null) WizardOption(R.string.wizard_return_stock, !stay) { stay = false }
+            if (!stay && adbAvailable != true) {
+                SettingsItem(
+                    onClick = { onWizardSettings?.invoke(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
+                    headlineContent = { Text(stringResource(R.string.wizard_enable_adb)) },
+                    supportingContent = { Text(stringResource(R.string.wizard_adb_steps)) },
+                )
+            }
+            WizardNavigation(wizardBack, !busy && !wizardSaving && (stay || (stock != null && adbAvailable == true))) {
+                if (stay) onWizardDone(false)
+                else if (stock != null) change(stock) { manager.switchTo(stock, pauseStock = false) }
+            }
+        } else if (onWizardDone != null) {
             val needsDebugSetup = adbAvailable == false
             val canUseCouchy = adbAvailable == true && couchy != null
             val wizardReady = canUseCouchy && !busy && !wizardSaving

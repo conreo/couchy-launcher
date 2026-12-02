@@ -391,6 +391,7 @@
     <string name="app_content_preview">Duba abun ciki daga apps</string>
     <string name="app_content_preview_toggle">Kunna samfotin abun ciki na app</string>
     <string name="app_content_preview_desc">Nuna fina-finai da zane-zane na TV wanda ƙa\'idar da aka haskaka ta raba. Fuskar bangon waya da aka zaɓa tana kasancewa a bayyane lokacin da babu samfoti.</string>
+    <string name="wizard_content_preview_help">Ka\'idodin da ke goyan bayan samfotin abun ciki ne kawai za su iya nuna fina-finai da zane-zane na TV lokacin da aka haskaka. Wannan demo yana amfani da samfurin zane-zane.</string>
     <string name="app_content_preview_trailers">Kunna tireloli</string>
     <string name="app_content_preview_mute">Yi shiru na tirela</string>
     <string name="app_content_preview_mute_desc">Yana kashe tirela masu wasa ta atomatik. Trailers da kuka fara da OK suna wasa da sauti.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Yanayi na yanzu</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Nuna widget din</string>
     <string name="camera_preview_workflow">Tsarin samfotin kyamara</string>
     <string name="camera_preview_trigger_device">Zaɓi na’urar da za ta jawo aiki</string>
     <string name="camera_preview_no_trigger_events">Babu yanayin da wannan na’ura ke tallafawa don jawo aiki.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Nuna abubuwan shigar da talabijin</string>
     <string name="tv_inputs">Abubuwan shigar da talabijin</string>
     <string name="tv_input_open_failed">Yi amfani da maɓallin shigarwa akan ramut ɗin TV ɗin ku don buɗe wannan tushen.</string>
+    <string name="wizard_restore_title">Maida madadin Couchy?</string>
+    <string name="wizard_customize_title">Ta yaya kuke son saita Couchy?</string>
+    <string name="wizard_customize">Keɓance mai ƙaddamarwa na</string>
+    <string name="wizard_use_defaults">Yi amfani da saitunan tsoho</string>
+    <string name="wizard_layout_title">Zaɓi shimfidar allo na Fuskar</string>
+    <string name="wizard_show_app_labels">Nuna alamun app</string>
+    <string name="app_labels_description">Yana nuna sunan ƙa\'idar a ƙasa gunkinsa akan tayal ba tare da tuta ba.</string>
+    <string name="wizard_apps_title">Shirya aikace-aikacenku</string>
+    <string name="wizard_apps_help">Kiyaye sassan na yanzu da odar ƙa\'ida, ko kuma sake tsara ƙa\'idodin da aka shigar.</string>
+    <string name="wizard_smart_home_title">Haɗa Home Assistant</string>
+    <string name="wizard_smart_home_help">Haɗa tare da wayarka kuma zaɓi waɗanda aka fi so. Kuna iya saita manyan sarrafawa a cikin Smart Home daga baya.</string>
+    <string name="wizard_widgets_help">Zaɓi widgets don ƙarawa anan. Kuna iya canza kamanninsu da shimfidarsu a cikin Widgets daga baya. Widgets ɗin ku za su nuna abun ciki kai tsaye lokacin da saitin ya cika.</string>
+    <string name="wizard_home_preview">Duban allo na gida</string>
+    <string name="wizard_review_backup">Yi bita da adana saitunanku</string>
+    <string name="wizard_backup_help">Ajiye waɗannan saitunan a gida ko zuwa Telegram, ko ci gaba zuwa saitin Gida.</string>
+    <string name="wizard_skip_backup">Tsallake madadin</string>
+    <string name="wizard_cloud_unavailable">Telegram ba a samun madadin girgije akan wannan ginin.</string>
+    <string name="wizard_stay_couchy">Ci gaba da Couchy azaman mai ƙaddamar da allo</string>
+    <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
+    <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
+    <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
+    <string name="wizard_restore_no">A\'a, ci gaba da saitin</string>
+    <string name="wizard_restore_yes">Ee, maido da saituna</string>
 </resources>

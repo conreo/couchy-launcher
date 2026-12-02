@@ -32,6 +32,7 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
@@ -46,6 +47,7 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.ProvideTextStyle
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
+import com.conreo.couchytv.R
 
 internal val SettingsPageInset = 20.dp
 internal val SettingsRowGap = 6.dp
@@ -158,6 +160,16 @@ internal fun SettingsItem(
             }
         }
     }
+}
+
+@Composable
+internal fun AppLabelsSetting(checked: Boolean, onClick: () -> Unit) {
+    SettingsItem(
+        onClick = onClick,
+        headlineContent = { Text(stringResource(R.string.wizard_show_app_labels)) },
+        supportingContent = { Text(stringResource(R.string.app_labels_description)) },
+        trailingContent = { CheckMark(checked) },
+    )
 }
 
 @Composable

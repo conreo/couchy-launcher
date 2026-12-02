@@ -377,6 +377,7 @@
     <string name="app_content_preview">Попередній перегляд вмісту програм</string>
     <string name="app_content_preview_toggle">Увімкнути попередній перегляд вмісту програми</string>
     <string name="app_content_preview_desc">Показувати обкладинки до фільмів і телепередач, спільні для виділеної програми. Вибрані шпалери залишаються видимими, якщо попередній перегляд недоступний.</string>
+    <string name="wizard_content_preview_help">Лише програми, які підтримують попередній перегляд вмісту, можуть показувати обкладинки фільмів і серіалів, коли їх виділено. У цій демонстрації використовуються приклади ілюстрації.</string>
     <string name="app_content_preview_trailers">Слухати трейлери</string>
     <string name="app_content_preview_mute">Приглушити трейлери</string>
     <string name="app_content_preview_mute_desc">Вимкнення звуку трейлерів, які відтворюються автоматично. Трейлери, які ви починаєте з OK, відтворюються зі звуком.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Поточна погода</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Віджети</string>
+    <string name="show_widgets">Показати віджети</string>
     <string name="camera_preview_workflow">Автоматизація попереднього перегляду камери</string>
     <string name="camera_preview_trigger_device">Вибрати пристрій-тригер</string>
     <string name="camera_preview_no_trigger_events">Для цього пристрою немає підтримуваних подій-тригерів.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Показати телевізійні входи</string>
     <string name="tv_inputs">Телевізійні входи</string>
     <string name="tv_input_open_failed">Використовуйте кнопку Input на пульті дистанційного керування телевізора, щоб відкрити це джерело.</string>
+    <string name="wizard_restore_title">Відновити резервну копію Couchy?</string>
+    <string name="wizard_customize_title">Як би ви хотіли налаштувати Couchy?</string>
+    <string name="wizard_customize">Налаштувати мою панель запуску</string>
+    <string name="wizard_use_defaults">Використовуйте налаштування за замовчуванням</string>
+    <string name="wizard_layout_title">Виберіть макет головного екрана</string>
+    <string name="wizard_show_app_labels">Показати мітки програми</string>
+    <string name="app_labels_description">Показує назву програми під її піктограмою на плитках без банера.</string>
+    <string name="wizard_apps_title">Упорядкуйте свої програми</string>
+    <string name="wizard_apps_help">Збережіть поточні розділи та порядок програм або змініть порядок встановлених програм.</string>
+    <string name="wizard_smart_home_title">Підключити Home Assistant</string>
+    <string name="wizard_smart_home_help">З’єднайте з телефоном і виберіть улюблені. Пізніше ви можете налаштувати додаткові елементи керування в Розумному домі.</string>
+    <string name="wizard_widgets_help">Виберіть віджети, щоб додати сюди. Пізніше ви можете змінити їх зовнішній вигляд і макет у віджетах. Ваші віджети відображатимуть живий вміст після завершення налаштування.</string>
+    <string name="wizard_home_preview">Попередній перегляд головного екрана</string>
+    <string name="wizard_review_backup">Перегляньте та створіть резервну копію налаштувань</string>
+    <string name="wizard_backup_help">Збережіть ці параметри локально або в Telegram або перейдіть до налаштування Home.</string>
+    <string name="wizard_skip_backup">Пропустити резервне копіювання</string>
+    <string name="wizard_cloud_unavailable">Хмарне резервне копіювання Telegram недоступне в цій збірці.</string>
+    <string name="wizard_stay_couchy">Збережіть Couchy як засіб запуску головного екрана</string>
+    <string name="wizard_return_stock">Поверніться до оригінальної панелі запуску телевізора</string>
+    <string name="wizard_fire_confirm_home">Яка панель запуску відкривається, коли ви натискаєте кнопку «Додому» на пульті?</string>
+    <string name="wizard_fire_return_stock_help">Відкрийте Home on Fire і вимкніть Replace Home, щоб використовувати оригінальну програму запуску телевізора.</string>
+    <string name="wizard_restore_no">Ні, продовжити налаштування</string>
+    <string name="wizard_restore_yes">Так, відновити налаштування</string>
 </resources>

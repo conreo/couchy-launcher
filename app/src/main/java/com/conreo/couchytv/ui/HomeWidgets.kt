@@ -167,6 +167,7 @@ internal fun WidgetsSettings(
     smartHomeCapacity: Int,
     onOpenSmartHomeSettings: () -> Unit,
     initialSlot: Int? = null,
+    wizard: Boolean = false,
     onPickPhotoFolder: (Int) -> Unit,
 ) {
     val context = LocalContext.current
@@ -325,8 +326,14 @@ internal fun WidgetsSettings(
     SettingsPage {
         SettingsTitle(stringResource(R.string.widgets))
         val focus = initialFocus()
-        SelectorRow(
+        SettingsItem(
             modifier = if (returnSlot == null) Modifier.focusRequester(focus) else Modifier,
+            onClick = { update { it.copy(enabled = !it.enabled) } },
+            headlineContent = { Text(stringResource(R.string.show_widgets)) },
+            leadingContent = { Icon(AppIcons.Apps, null) },
+            trailingContent = { CheckMark(checked = config.enabled) },
+        )
+        SelectorRow(
             label = stringResource(R.string.widget_rows), value = config.rowCount.toString(),
             steps = MAX_WIDGET_ROWS, current = config.rowCount - 1,
             onSelect = { value -> update { it.copy(rows = value + 1) } },
@@ -348,34 +355,36 @@ internal fun WidgetsSettings(
             steps = 2, current = if (config.belowTray) 1 else 0,
             onSelect = { value -> update { it.copy(belowTray = value == 1) } },
         )
-        val backgroundLabels = listOf(R.string.widget_display_setting, R.string.glass_liquid, R.string.glass_transparent)
-        SelectorRow(
-            label = stringResource(R.string.glass_style),
-            value = stringResource(backgroundLabels[config.background.ordinal]),
-            steps = backgroundLabels.size,
-            current = config.background.ordinal,
-            onSelect = { index -> update { it.copy(background = WidgetBackground.entries[index]) } },
-        )
-        if (config.background == WidgetBackground.Transparent) {
-            GlassTintSelector(config.glassTintPercent) { percent ->
-                update { it.copy(glassTintPercent = percent) }
+        if (!wizard) {
+            val backgroundLabels = listOf(R.string.widget_display_setting, R.string.glass_liquid, R.string.glass_transparent)
+            SelectorRow(
+                label = stringResource(R.string.glass_style),
+                value = stringResource(backgroundLabels[config.background.ordinal]),
+                steps = backgroundLabels.size,
+                current = config.background.ordinal,
+                onSelect = { index -> update { it.copy(background = WidgetBackground.entries[index]) } },
+            )
+            if (config.background == WidgetBackground.Transparent) {
+                GlassTintSelector(config.glassTintPercent) { percent ->
+                    update { it.copy(glassTintPercent = percent) }
+                }
             }
+            val colors = widgetTextColors
+            val colorIndex = config.textColor.takeIf { it in colors.indices } ?: 0
+            SelectorRow(
+                label = stringResource(R.string.widget_text_color),
+                value = stringResource(colors[colorIndex].label),
+                steps = colors.size, current = colorIndex, swatch = colors[colorIndex].color,
+                onSelect = { index -> update { it.copy(textColor = index) } },
+            )
+            val sizeLabels = listOf(R.string.size_s, R.string.size_medium, R.string.size_l)
+            SelectorRow(
+                label = stringResource(R.string.widget_text_size),
+                value = stringResource(sizeLabels[config.textSize.ordinal]),
+                steps = sizeLabels.size, current = config.textSize.ordinal,
+                onSelect = { index -> update { it.copy(textSize = WidgetTextSize.entries[index]) } },
+            )
         }
-        val colors = widgetTextColors
-        val colorIndex = config.textColor.takeIf { it in colors.indices } ?: 0
-        SelectorRow(
-            label = stringResource(R.string.widget_text_color),
-            value = stringResource(colors[colorIndex].label),
-            steps = colors.size, current = colorIndex, swatch = colors[colorIndex].color,
-            onSelect = { index -> update { it.copy(textColor = index) } },
-        )
-        val sizeLabels = listOf(R.string.size_s, R.string.size_medium, R.string.size_l)
-        SelectorRow(
-            label = stringResource(R.string.widget_text_size),
-            value = stringResource(sizeLabels[config.textSize.ordinal]),
-            steps = sizeLabels.size, current = config.textSize.ordinal,
-            onSelect = { index -> update { it.copy(textSize = WidgetTextSize.entries[index]) } },
-        )
         SettingsSectionLabel(stringResource(R.string.widgets))
         for (row in 0 until config.rowCount) {
             for (column in 0 until config.columnCount) {

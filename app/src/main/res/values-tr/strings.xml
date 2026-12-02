@@ -377,6 +377,7 @@
     <string name="app_content_preview">Uygulama içeriği önizlemesi</string>
     <string name="app_content_preview_toggle">Önizlemeyi etkinleştir</string>
     <string name="app_content_preview_desc">Vurgulanan uygulamanın paylaştığı film ve dizi görsellerini gösterir. Önizleme yoksa seçtiğiniz duvar kâğıdı görünür.</string>
+    <string name="wizard_content_preview_help">Yalnızca içerik önizlemelerini destekleyen uygulamalar, vurgulandığında film ve TV çizimlerini gösterebilir. Bu demoda örnek sanat eserleri kullanılmaktadır.</string>
     <string name="app_content_preview_trailers">Fragmanları oynat</string>
     <string name="app_content_preview_mute">Fragmanların sesini kapat</string>
     <string name="app_content_preview_mute_desc">Otomatik oynatılan fragmanların sesini kapatır. Tamam düğmesiyle başlattığınız fragmanlar sesli oynatılır.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Anlık hava durumu</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widget’lar</string>
+    <string name="show_widgets">Widget\'ları göster</string>
     <string name="camera_preview_workflow">Kamera önizleme iş akışı</string>
     <string name="camera_preview_trigger_device">Tetikleyici cihazı seçin</string>
     <string name="camera_preview_no_trigger_events">Bu cihaz için desteklenen tetikleyici olay yok.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Televizyon girişlerini göster</string>
     <string name="tv_inputs">Televizyon girişleri</string>
     <string name="tv_input_open_failed">Bu kaynağı açmak için TV\'nizin uzaktan kumandasındaki Giriş düğmesini kullanın.</string>
+    <string name="wizard_restore_title">Couchy yedeği geri yüklensin mi?</string>
+    <string name="wizard_customize_title">Couchy\'ı nasıl kurmak istersiniz?</string>
+    <string name="wizard_customize">Başlatıcımı özelleştir</string>
+    <string name="wizard_use_defaults">Varsayılan ayarları kullan</string>
+    <string name="wizard_layout_title">Ana ekranın düzenini seçin</string>
+    <string name="wizard_show_app_labels">Uygulama etiketlerini göster</string>
+    <string name="app_labels_description">Uygulama adını, başlık olmadan kutucuklardaki simgesinin altında gösterir.</string>
+    <string name="wizard_apps_title">Uygulamalarınızı düzenleyin</string>
+    <string name="wizard_apps_help">Mevcut bölümleri ve uygulama sırasını koruyun veya yüklü uygulamalarınızı yeniden sıralayın.</string>
+    <string name="wizard_smart_home_title">Home Assistant\'ı bağlayın</string>
+    <string name="wizard_smart_home_help">Telefonunuzla eşleştirin ve favorilerinizi seçin. Akıllı evdeki gelişmiş kontrolleri daha sonra ayarlayabilirsiniz.</string>
+    <string name="wizard_widgets_help">Buraya eklenecek widget\'ları seçin. Görünümlerini ve düzenlerini daha sonra Widget\'larda değiştirebilirsiniz. Kurulum tamamlandığında widget\'larınız canlı içerik gösterecektir.</string>
+    <string name="wizard_home_preview">Ana ekran önizlemesi</string>
+    <string name="wizard_review_backup">Ayarlarınızı inceleyin ve yedekleyin</string>
+    <string name="wizard_backup_help">Bu ayarları yerel olarak veya Telegram\'a kaydedin veya Ev kurulumuna devam edin.</string>
+    <string name="wizard_skip_backup">Yedeklemeyi atla</string>
+    <string name="wizard_cloud_unavailable">Telegram bulut yedeklemesi bu yapıda mevcut değil.</string>
+    <string name="wizard_stay_couchy">Couchy\'ı Ana ekran başlatıcısı olarak tutun</string>
+    <string name="wizard_return_stock">TV\'nin orijinal başlatıcısına geri dönün</string>
+    <string name="wizard_fire_confirm_home">Uzaktan kumandadaki Ana Sayfa düğmesine bastığınızda hangi başlatıcı açılır?</string>
+    <string name="wizard_fire_return_stock_help">TV\'nin orijinal başlatıcısını kullanmak için Home on Fire\'ı açın ve Replace Home\'i devre dışı bırakın.</string>
+    <string name="wizard_restore_no">Hayır, kuruluma devam et</string>
+    <string name="wizard_restore_yes">Evet, ayarları geri yükle</string>
 </resources>

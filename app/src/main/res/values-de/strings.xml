@@ -280,6 +280,7 @@
     <string name="app_content_preview">App-Inhaltsvorschau</string>
     <string name="app_content_preview_toggle">App-Inhaltsvorschau aktivieren</string>
     <string name="app_content_preview_desc">Zeigt Film- und Serienbilder der markierten App. Ohne Vorschau bleibt das gewählte Hintergrundbild sichtbar.</string>
+    <string name="wizard_content_preview_help">Nur Apps, die Inhaltsvorschauen unterstützen, können Film- und TV-Artworks anzeigen, wenn sie hervorgehoben sind. Diese Demo verwendet Beispielgrafiken.</string>
     <string name="app_content_preview_trailers">Trailer abspielen</string>
     <string name="app_content_preview_mute">Trailer stummschalten</string>
     <string name="app_content_preview_mute_desc">Schaltet automatisch abgespielte Trailer stumm. Mit OK gestartete Trailer werden mit Ton abgespielt.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Aktuelles Wetter</string>
     <string name="widget_wifi">WLAN</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Widgets anzeigen</string>
     <string name="camera_preview_workflow">Ablauf für Kameravorschau</string>
     <string name="camera_preview_trigger_device">Auslösendes Gerät auswählen</string>
     <string name="camera_preview_no_trigger_events">Für dieses Gerät gibt es keine unterstützten Auslöseereignisse.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Fernseheingänge anzeigen</string>
     <string name="tv_inputs">Fernseheingänge</string>
     <string name="tv_input_open_failed">Verwenden Sie die Eingabetaste auf Ihrer TV-Fernbedienung, um diese Quelle zu öffnen.</string>
+    <string name="wizard_restore_title">Ein Couchy-Backup wiederherstellen?</string>
+    <string name="wizard_customize_title">Wie möchten Sie Couchy einrichten?</string>
+    <string name="wizard_customize">Passen Sie meinen Launcher an</string>
+    <string name="wizard_use_defaults">Verwenden Sie Standardeinstellungen</string>
+    <string name="wizard_layout_title">Wählen Sie das Layout des Startbildschirms</string>
+    <string name="wizard_show_app_labels">App-Labels anzeigen</string>
+    <string name="app_labels_description">Zeigt den App-Namen unter dem Symbol auf Kacheln ohne Banner an.</string>
+    <string name="wizard_apps_title">Organisieren Sie Ihre Apps</string>
+    <string name="wizard_apps_help">Behalten Sie die aktuellen Abschnitte und die App-Reihenfolge bei oder ordnen Sie Ihre installierten Apps neu an.</string>
+    <string name="wizard_smart_home_title">Verbinden Sie Home Assistant</string>
+    <string name="wizard_smart_home_help">Koppeln Sie es mit Ihrem Telefon und wählen Sie Favoriten aus. Sie können später erweiterte Steuerungen in Smart Home einrichten.</string>
+    <string name="wizard_widgets_help">Wählen Sie hier die hinzuzufügenden Widgets aus. Sie können deren Aussehen und Layout später in Widgets ändern. Ihre Widgets zeigen Live-Inhalte an, wenn die Einrichtung abgeschlossen ist.</string>
+    <string name="wizard_home_preview">Vorschau auf dem Startbildschirm</string>
+    <string name="wizard_review_backup">Überprüfen und sichern Sie Ihre Einstellungen</string>
+    <string name="wizard_backup_help">Speichern Sie diese Einstellungen lokal oder unter Telegram oder fahren Sie mit der Home-Einrichtung fort.</string>
+    <string name="wizard_skip_backup">Sicherung überspringen</string>
+    <string name="wizard_cloud_unavailable">Telegram Cloud-Backup ist in diesem Build nicht verfügbar.</string>
+    <string name="wizard_stay_couchy">Behalten Sie Couchy als Startbildschirm-Starter bei</string>
+    <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
+    <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
+    <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
+    <string name="wizard_restore_no">Nein, fahren Sie mit der Einrichtung fort</string>
+    <string name="wizard_restore_yes">Ja, Einstellungen wiederherstellen</string>
 </resources>

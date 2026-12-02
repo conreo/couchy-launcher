@@ -7,6 +7,7 @@ import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.net.Uri
 import android.os.Environment
+import android.os.ParcelFileDescriptor
 import android.util.AtomicFile
 import android.util.LruCache
 import java.io.File
@@ -240,6 +241,12 @@ internal class RecommendedApps(context: Context, private val catalogUrl: String)
         val uri = manager.getUriForDownloadedFile(downloadId) ?: throw IOException("Download is incomplete")
         manager.openDownloadedFile(downloadId).use { require(it.statSize != 0L) }
         Intent(Intent.ACTION_INSTALL_PACKAGE).setData(uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+
+    internal fun openCompletedApk(entry: RecommendedApp): ParcelFileDescriptor = synchronized(downloadLock) {
+        val downloadId = id(entry) ?: throw IOException("Download is missing")
+        if (manager.getUriForDownloadedFile(downloadId) == null) throw IOException("Download is incomplete")
+        manager.openDownloadedFile(downloadId)
     }
 
     private fun downloadKey(entry: RecommendedApp) = "$catalogKey:${entry.key}"

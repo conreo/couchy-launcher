@@ -43,7 +43,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **App order:** Hold OK on an app and choose **Move**. Couchy opens a grid from the top in every layout, including Dock. Press OK to pick up an app, move it with the D-pad, and press OK again to drop it. You can move apps within or between sections, then press Back to save and exit.
 - **Sections** you rename, reorder and fill. An app can appear in several. In **Settings → Sections**, select a section to rename it or choose an icon from the built-in library. For **All apps**, use the pencil next to the toggle. To move apps between sections, use **Apps reorder mode**. New installs go to the first section.
 - **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
-- **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Play MP4 and live HLS directly, choose a subtitle language, or use TMDB to look up missing trailers. [Set up App Content Preview](#app-content-preview).
+- **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Cinemeta looks up higher-quality artwork and missing trailers without an API key or access token. TMDB is an optional fallback. Play MP4 and live HLS directly and choose a subtitle language. [Set up App Content Preview](#app-content-preview).
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
 - **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
@@ -81,11 +81,11 @@ Camera support is initial. Add a camera to **Favorite devices** to make it avail
 
 ## Widgets
 
-Open **Settings → Widgets**, choose the rows, columns, height, and Dock placement, then select a slot from the list. You can also set the text color, size, and glass style. In a Smart home devices and scenes widget, choose from your favorites. Each Smart home camera widget uses one favorite camera. Photos widgets can use a local or SMB photo folder.
+Open **Settings → Widgets** and use **Show widgets** to display or hide the widget rows. Couchy keeps your widget choices when the rows are hidden. Choose the rows, columns, height, and Dock placement, then select a slot from the list. You can also set the text color, size, and glass style. In a Smart home devices and scenes widget, choose from your favorites. Each Smart home camera widget uses one favorite camera. Photos widgets can use a local or SMB photo folder.
 
 Hold **OK** on a widget to **Open**, **Reorder**, **Customize**, or **Remove** it. In reorder mode, press **OK** to pick up a widget, move it with the D-pad, then press **OK** to place it. Press **Back** to save and exit.
 
-Widget layout, appearance, slot content, and camera workflows are included in backups. After restore, Couchy can ask for missing photo or TV listings access and prompt for Home Assistant QR sign-in. Home Assistant sign-in tokens stay on the original device.
+Widget visibility, layout, appearance, slot content, and camera workflows are included in backups. After restore, Couchy can ask for missing photo or TV listings access and prompt for Home Assistant QR sign-in. Home Assistant sign-in tokens stay on the original device.
 
 ## App Content Preview
 
@@ -97,11 +97,13 @@ Turn on **Include subtitles for trailers** to show captions when a trailer provi
 
 In Dock mode, highlight an app with a preview and press **Up** to slide the collapsed dock off screen. **Left** and **Right** switch preview items, including during playback. The glass dots show the item count while artwork is visible. The tray stays visible over full-screen posters. When **Play trailers** is off, a glass hint across from the tray shows when **OK** can play the selected trailer. Playback returns to the same poster when it ends. Press **Up** again to focus the tray, or press **Down** or **Back** to return to the dock.
 
-### Artwork and trailer fallback
+### Artwork and trailer lookups
 
-Couchy uses a full-HD landscape backdrop published by the app first. For smaller artwork or portrait posters, it tries Cinemeta for a 1920 × 1080 backdrop and title logo. It matches an IMDb ID where available, or an unambiguous exact title and release year. If Cinemeta has no suitable backdrop, Couchy uses TMDB when an API key is set. Otherwise it keeps the best artwork published by the app. The launcher keeps up to 10 cached previews per app and removes artwork for items that leave its preview list.
+Cinemeta is the primary lookup service for artwork and trailers. It works without an account, API key, or access token. TMDB is used only as a fallback when Cinemeta has no suitable result and you have saved a TMDB API key.
 
-When **Find missing trailers** is on, Couchy tries Cinemeta when the app does not supply a playable trailer. A saved TMDB key adds a second lookup. YouTube trailers use YouTube’s embedded player.
+**Artwork.** Couchy prefers app-provided landscape backdrops at 1920 × 1080 or higher. For smaller images or portrait posters, it looks for a full-HD backdrop and title logo through Cinemeta. It matches by IMDb ID where available, or by an unambiguous exact title and release year. If the lookups find no suitable replacement, Couchy keeps the best artwork published by the app. Couchy caches up to 10 previews per app and removes artwork for items that leave its preview list.
+
+**Trailers.** Couchy plays a supported trailer supplied by the app first. Turn on **Find missing trailers** to search Cinemeta when a listing has no playable trailer. YouTube trailers use YouTube’s embedded player.
 
 To add the optional TMDB fallback, open **App Content Preview → TMDB API key (optional)** and copy the value labeled **API Key** from your [TMDB API settings](https://www.themoviedb.org/settings/api). **Set up TMDB with your phone** opens that page via QR code. You can paste the key with a paired Google TV phone remote. Save an empty field to remove the key. The setting and key are included in backups.
 
@@ -120,15 +122,39 @@ Include any title or logo you want displayed in the preview artwork. Publish the
 
 ## Install
 
-Couchy Launcher requires **Android 9 (API 28) or newer**. For compatible Fire OS 7 and 8 devices, see [Fire TV setup](#fire-tv-setup).
-
 [Download the latest signed APK](https://github.com/dikodahan/couchy-launcher/releases/latest/download/Couchy-Launcher.apk).
 
 ### Install with Downloader
 
-1. **Get the APK.** Open **Downloader** on your TV, enter code **`5058414`** to download the latest release, and follow the on-screen installation prompts.
-2. **Enable Developer options on the TV.** In **Settings → System → About** (sometimes **Device Preferences → About**), select **Android TV OS build** seven times. Open **Developer options** and find your TV's debugging option. For a network connection, put the computer and TV on the same local network.
-3. **Open Couchy Launcher** from your TV's apps list. On first launch, a short startup video plays before the setup wizard. Press **Back** to go straight to setup. To make it your Home launcher, see [Set or switch the Home launcher](#set-or-switch-the-home-launcher).
+The same APK works on **Android TV and Google TV running Android 9 (API 28) or newer** and on **compatible Fire TV devices running Fire OS 7 or 8**. Open **Downloader** on your TV, enter code **`5058414`**, and follow the installation prompts. If the TV asks, allow Downloader to install apps.
+
+Open **Couchy Launcher** from the TV’s apps list. A short startup video plays before the setup wizard. Press **Back** to skip the video. If you want the remote’s Home button to open Couchy, follow the steps for your TV below.
+
+### Customize Couchy during setup
+
+The wizard starts in the TV’s system language. Keep **System language** or select a language, then choose one of three paths.
+
+- **Restore settings** loads a local backup or your latest Couchy backup in Telegram Saved Messages. After any required sign-in and permission review, continue to the Home launcher step.
+- **Use default settings** goes straight to the Home launcher step.
+- **Customize my launcher** lets you choose layout and Display options, wallpaper, app order, tray shortcuts, weather, app content preview, Smart home, and widgets. The mini home preview carries your choices forward. The app content preview step uses bundled sample movie artwork. Widgets show live content after setup.
+
+In the **Status bar** step, select **Show weather** to open weather setup. Turn it on to choose the location source, find a city, select Celsius or Fahrenheit, and set what the tray shows. Press **Next** to save the choices and continue. The wizard also offers an optional local or Telegram backup before Home setup. Use **Back** to revisit your choices. [Illustrated setup guide](docs/wiki/Install-and-Setup.md#complete-the-wizard)
+
+### Android TV and Google TV setup
+
+Use **Use Couchy as Home** in the final wizard step to set Couchy as the device’s Home launcher. If the wizard asks for debugging, use its buttons to open Android settings. To reveal **Developer options**, select **Android TV OS build** seven times under **Settings → System → About** (on some TVs, **Settings → Device Preferences → About**). Then enable **USB debugging** and follow the wizard’s prompts. After the switch is verified, press **Home** on the remote. See [Set or switch the Home launcher](#set-or-switch-the-home-launcher) for switching back and troubleshooting.
+
+### Fire TV setup
+
+Fire TV uses **Home on Fire** to redirect the remote’s Home button to Couchy.
+
+On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+
+Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
+
+In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+
+Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
 
 ---
 
@@ -158,19 +184,11 @@ Each `adbCommands` entry needs a `name` object with an English `en` label and ei
 
 Commands appear under **ADB Commands** with the built-in terminal icon. Select an action to review its exact commands, then choose **Run command**. Couchy runs each step in numeric order in its own shell and stops at the first failure. Changes made by completed steps stay in effect. Commands run on that TV with Android’s ADB shell permissions. Enable network ADB debugging and approve Couchy when Android prompts. Review commands from hosted catalogs before running them.
 
-## Fire TV setup
-
-On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
-
-Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
-
-In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
-
-Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
-
 ## Set or switch the Home launcher
 
-Setup starts in the TV’s system language. Keep **System language** or pick a language from the dropdown to continue setup in that language. Then choose whether to show a VPN button and enable weather. Weather starts off. On first launch, Couchy estimates your location from the public IP and defaults to Fahrenheit in the United States and its territories, Palau, the Marshall Islands, and the Federated States of Micronesia. It defaults to Celsius everywhere else or when the lookup fails. The wizard preselects the estimated location when available. Confirm it, search for a different city, or leave weather off. Couchy saves that location for future forecasts. You can change it later in **Settings → Weather**. At the final step, Couchy checks for network ADB. If it is off, use the wizard’s **Enable Developer options** and **Enable ADB debugging** buttons to open Android settings. Once Couchy detects the listener, **Use Couchy as Home** becomes available. You can also choose **Keep current launcher**. If Couchy verifies the switch, press Home on your remote to open Couchy Home. Setup is already saved at that point. If the TV keeps a known stock launcher active after accepting the switch, Couchy offers to pause it after you confirm. Later, open **Settings → Launcher settings → Home launcher** and choose **Switch to** followed by the other launcher’s name.
+These Home switching and recovery steps apply to Android TV and Google TV. For Fire TV, follow [Fire TV setup](#fire-tv-setup).
+
+At the final wizard step, select **Use Couchy as Home** or **Keep current launcher**. If the TV needs network ADB, use **Enable Developer options** and **Enable USB debugging** to open Android settings. Once the switch is verified, press **Home** on the remote. When you rerun the wizard on a TV already using Couchy, you can stay with Couchy or return to the stock launcher. You can also open **Settings → Launcher settings → Home launcher** to switch directly.
 
 The status at the bottom of **Home launcher** shows whether the TV’s network ADB listener is available to Couchy. Select **Network ADB debugging disabled** to open the TV’s debugging settings. Enable network ADB, then approve Couchy’s authorization prompt when switching. Couchy connects only to the same TV at `127.0.0.1:5555`. If Android offers its Home permission prompt, Couchy can also request to become Home through that prompt.
 
@@ -247,7 +265,7 @@ Optional custom path: add `--es path /sdcard/Download/my-backup.json` to either 
 
 ## Weather, customization and playback
 
-- **Weather:** Off by default. Open **Settings → Weather** to turn it on. Choose **Find by city** and select the matching city and region, or enter coordinates or a postal code manually. City search sends the search term to [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api), which uses [GeoNames](https://www.geonames.org/) location data. Couchy saves the coordinates and uses them for future forecasts. For approximate location, select **Approximate (IP address)** and then **Use your IP for location**. An older IP setting needs this one-time step before connecting to the new provider. When enabled, Couchy attempts one [GeoJS](https://www.geojs.io/) IP lookup per app launch and reuses the returned city and coordinates for forecasts. If the next launch cannot resolve the IP, Couchy uses the last successful location saved on the TV. Forecast refreshes and manual weather retries do not repeat the IP lookup. Temperature units and location changes trigger a refresh immediately; forecast data refreshes every 30 minutes while Home is visible. Press the weather chip to open the forecast by default, or long-press for Weather settings. **Forecast view** switches between the next six hours, the next seven days, or both. **Forecast icons** offers monochrome, colored, and gently animated icons for the forecast dialog. Forecast data is provided by [Open-Meteo](https://open-meteo.com/); location resolution uses [GeoJS](https://www.geojs.io/) or [Zippopotam.us](https://www.zippopotam.us/) only when selected. No Android location permission is requested. If the status bar shows **Weather unavailable**, select it for details and retry. If the IP location service is rate limited, choose **Find by city**, manual coordinates, or a postal code.
+- **Weather:** Off by default. Open **Settings → Weather** to turn it on. Choose **Find by city** and select the matching city and region, or enter coordinates or a postal code manually. City search sends the search term to [Open-Meteo Geocoding](https://open-meteo.com/en/docs/geocoding-api), which uses [GeoNames](https://www.geonames.org/) location data. Couchy saves the coordinates and uses them for future forecasts. For approximate location, select **Approximate (IP address)** and then **Use your IP for location**. An older IP setting needs this one-time step before connecting to the new provider. When enabled, Couchy attempts one [GeoJS](https://www.geojs.io/) IP lookup per app launch and reuses the returned city and coordinates for forecasts. If the next launch cannot resolve the IP, Couchy uses the last successful location saved on the TV. Forecast refreshes and manual weather retries do not repeat the IP lookup. Temperature units and location changes trigger a refresh immediately; forecast data refreshes every 30 minutes while Home is visible. Press the weather chip to open the forecast by default, or long-press for Weather settings. **Forecast view** switches between the next six hours, the next seven days, or both. **Forecast icons** offers monochrome, colored, and gently animated icons for the forecast dialog. Couchy uses [Open-Meteo](https://open-meteo.com/) first and can fall back to [MET Norway](https://api.met.no/weatherapi/locationforecast/2.0/documentation); location resolution uses [GeoJS](https://www.geojs.io/) or [Zippopotam.us](https://www.zippopotam.us/) only when selected. No Android location permission is requested. If the status bar shows **Weather unavailable**, select it for details and retry. If the IP location service is rate limited, choose **Find by city**, manual coordinates, or a postal code.
 - **Customization:** Long-press an app → Customize to rename it or choose a photo, another installed app’s artwork, or a compatible icon-pack image. **Change icon → Choose from Library** opens Couchy’s scrollable icon picker. Browse over 6,800 Google Material Symbols or search by English icon name. The library and saved icons work offline. Settings → Icon pack applies a pack to apps without their own banners; manual choices take priority. Reset appearance removes that app’s overrides; a selected global icon pack still applies.
 - **Aerials:** In **Settings → Wallpaper**, select **Aerial videos** to see **Video quality**. **1080p** offers the regular collections. **720p** uses lower-resolution Amazon Fire TV clips and keeps your regular collection selection for when you switch back. The quality choice is included in backups. Played bytes use a disposable LRU disk cache: up to 128 MiB on constrained TVs or 256 MiB otherwise, additionally limited by free storage. Caching is skipped below 512 MiB of free space; cache errors fall back to streaming. The next clip is queued, failures back off to a gradient, and the decoder is released when a full-screen app hides Home. Up from the expanded grid’s top row collapses it back into the dock.
 - **Backups:** Local, document-picker, Telegram and ADB routes use the same flat JSON format. Old backups receive safe defaults for new features. Downloads writes are atomic; if that location is unavailable, the in-app Save locally action opens the system document picker. New weather settings, app names and the selected icon pack are included. **Custom images, wallpaper/video files, URI grants, installed icon-pack apps and Telegram sessions are not included**; reselect media and install the same packs on another TV. ADB keeps its direct-file behavior and requires shell privileges.

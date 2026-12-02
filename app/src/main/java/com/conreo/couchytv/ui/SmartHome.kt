@@ -108,7 +108,9 @@ internal fun rememberHomeAssistant(server: String, revision: Int): HomeAssistant
 }
 
 @Composable
-internal fun SmartHomeSettings(config: HomeAssistantConfig, store: ConfigStore, onCredentialsChanged: () -> Unit) {
+internal fun SmartHomeSettings(
+    config: HomeAssistantConfig, store: ConfigStore, onCredentialsChanged: () -> Unit, wizard: Boolean = false,
+) {
     val context = LocalContext.current.applicationContext
     val scope = rememberCoroutineScope()
     var revision by remember { mutableIntStateOf(0) }
@@ -136,8 +138,8 @@ internal fun SmartHomeSettings(config: HomeAssistantConfig, store: ConfigStore, 
         }, onBack = { showCameraWorkflow = false })
         return
     }
-    SettingsPage {
-        SettingsTitle(stringResource(R.string.smart_home))
+    val controls: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit = {
+        if (!wizard) SettingsTitle(stringResource(R.string.smart_home))
         val focus = initialFocus()
         SettingsItem(
             modifier = Modifier.focusRequester(focus),
@@ -173,41 +175,45 @@ internal fun SmartHomeSettings(config: HomeAssistantConfig, store: ConfigStore, 
             headlineContent = { Text(stringResource(R.string.smart_home_favorite_scenes)) },
             leadingContent = { Icon(AppIcons.Bolt, null) },
         )
-        SettingsItem(
-            enabled = client != null && !busy,
-            onClick = { showCameraWorkflow = true },
-            headlineContent = { Text(stringResource(R.string.camera_preview_workflow)) },
-            leadingContent = { Icon(AppIcons.Camera, null) },
-        )
-        SelectorRow(
-            label = stringResource(R.string.smart_home_device_names),
-            value = stringResource(if (config.includeRoomName) R.string.smart_home_room_and_device else R.string.smart_home_device_only),
-            steps = 2,
-            current = if (config.includeRoomName) 1 else 0,
-            onSelect = { option ->
-                scope.launch { store.update { it.copy(homeAssistant = it.homeAssistant.copy(includeRoomName = option == 1)) } }
-            },
-        )
-        SettingsItem(
-            onClick = { scope.launch {
-                store.update { current ->
-                    val home = current.homeAssistant
-                    current.copy(homeAssistant = home.copy(groupOverlayByRoom = !home.groupOverlayByRoom))
-                }
-            } },
-            headlineContent = { Text(stringResource(R.string.smart_home_group_rooms)) },
-            leadingContent = { Icon(AppIcons.Home, null) },
-            trailingContent = { CheckMark(config.groupOverlayByRoom) },
-        )
-        if (client != null) {
+        if (!wizard) {
             SettingsItem(
-                enabled = !busy,
-                onClick = { confirmDisconnect = true },
-                headlineContent = { Text(stringResource(R.string.smart_home_disconnect)) },
-                leadingContent = { Icon(AppIcons.Delete, null) },
+                enabled = client != null && !busy,
+                onClick = { showCameraWorkflow = true },
+                headlineContent = { Text(stringResource(R.string.camera_preview_workflow)) },
+                leadingContent = { Icon(AppIcons.Camera, null) },
             )
+            SelectorRow(
+                label = stringResource(R.string.smart_home_device_names),
+                value = stringResource(if (config.includeRoomName) R.string.smart_home_room_and_device else R.string.smart_home_device_only),
+                steps = 2,
+                current = if (config.includeRoomName) 1 else 0,
+                onSelect = { option ->
+                    scope.launch { store.update { it.copy(homeAssistant = it.homeAssistant.copy(includeRoomName = option == 1)) } }
+                },
+            )
+            SettingsItem(
+                onClick = { scope.launch {
+                    store.update { current ->
+                        val home = current.homeAssistant
+                        current.copy(homeAssistant = home.copy(groupOverlayByRoom = !home.groupOverlayByRoom))
+                    }
+                } },
+                headlineContent = { Text(stringResource(R.string.smart_home_group_rooms)) },
+                leadingContent = { Icon(AppIcons.Home, null) },
+                trailingContent = { CheckMark(config.groupOverlayByRoom) },
+            )
+            if (client != null) {
+                SettingsItem(
+                    enabled = !busy,
+                    onClick = { confirmDisconnect = true },
+                    headlineContent = { Text(stringResource(R.string.smart_home_disconnect)) },
+                    leadingContent = { Icon(AppIcons.Delete, null) },
+                )
+            }
         }
     }
+    if (wizard) Column(verticalArrangement = Arrangement.spacedBy(SettingsRowGap), content = controls)
+    else SettingsPage(content = controls)
     if (edit) {
         TextEntryDialog(
             title = stringResource(R.string.smart_home_server),
@@ -241,10 +247,10 @@ internal fun SmartHomeSettings(config: HomeAssistantConfig, store: ConfigStore, 
             scope.launch {
                 store.update { current ->
                     if (current.homeAssistant.server != endpoint.toString()) current
-                    else current.copy(homeAssistant = current.homeAssistant.copy(enabled = true, wasPaired = true))
+                    else current.copy(homeAssistant = current.homeAssistant.copy(enabled = if (wizard) current.homeAssistant.enabled else true, wasPaired = true))
                 }
                 status = R.string.smart_home_linked
-                favoritePicker = HomeFavoritePicker.Devices
+                if (!wizard) favoritePicker = HomeFavoritePicker.Devices
             }
         })
     }

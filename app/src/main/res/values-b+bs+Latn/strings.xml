@@ -391,6 +391,7 @@
     <string name="app_content_preview">Pregledajte sadržaj iz aplikacija</string>
     <string name="app_content_preview_toggle">Omogućite pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>
+    <string name="wizard_content_preview_help">Samo aplikacije koje podržavaju pregled sadržaja mogu prikazati filmske i TV slike kada su istaknute. Ovaj demo koristi uzorke ilustracije.</string>
     <string name="app_content_preview_trailers">Pusti prikolice</string>
     <string name="app_content_preview_mute">Mute trailers</string>
     <string name="app_content_preview_mute_desc">Isključuje prikolice koje se reproduciraju automatski. Trejleri koje započnete sa OK igraju sa zvukom.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Trenutno vrijeme</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgeti</string>
+    <string name="show_widgets">Prikaži widgete</string>
     <string name="camera_preview_workflow">Tok rada pregleda kamere</string>
     <string name="camera_preview_trigger_device">Odaberi uređaj za pokretanje</string>
     <string name="camera_preview_no_trigger_events">Ovaj uređaj nema podržanih događaja za pokretanje.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Prikaži televizijske ulaze</string>
     <string name="tv_inputs">Televizijski ulazi</string>
     <string name="tv_input_open_failed">Koristite dugme Ulaz na daljinskom upravljaču za TV da otvorite ovaj izvor.</string>
+    <string name="wizard_restore_title">Vratiti Couchy sigurnosnu kopiju?</string>
+    <string name="wizard_customize_title">Kako biste željeli postaviti Couchy?</string>
+    <string name="wizard_customize">Prilagodite moj pokretač</string>
+    <string name="wizard_use_defaults">Koristi zadane postavke</string>
+    <string name="wizard_layout_title">Odaberite izgled početnog ekrana</string>
+    <string name="wizard_show_app_labels">Prikaži oznake aplikacija</string>
+    <string name="app_labels_description">Prikazuje naziv aplikacije ispod ikone na pločicama bez natpisa.</string>
+    <string name="wizard_apps_title">Organizirajte svoje aplikacije</string>
+    <string name="wizard_apps_help">Zadržite trenutne odjeljke i redoslijed aplikacija ili promijenite redoslijed instaliranih aplikacija.</string>
+    <string name="wizard_smart_home_title">Poveži Home Assistant</string>
+    <string name="wizard_smart_home_help">Uparite sa svojim telefonom i odaberite favorite. Kasnije možete postaviti napredne kontrole u pametnom domu.</string>
+    <string name="wizard_widgets_help">Odaberite widgete za dodavanje ovdje. Kasnije možete promijeniti njihov izgled i raspored u Widgetima. Vaši widgeti će prikazati sadržaj uživo kada se postavljanje završi.</string>
+    <string name="wizard_home_preview">Pregled početnog ekrana</string>
+    <string name="wizard_review_backup">Pregledajte i napravite sigurnosnu kopiju svojih postavki</string>
+    <string name="wizard_backup_help">Sačuvajte ove postavke lokalno ili na Telegram, ili nastavite na Home setup.</string>
+    <string name="wizard_skip_backup">Preskoči sigurnosnu kopiju</string>
+    <string name="wizard_cloud_unavailable">Telegram sigurnosna kopija u oblaku nije dostupna u ovoj verziji.</string>
+    <string name="wizard_stay_couchy">Zadržite Couchy kao pokretač početnog ekrana</string>
+    <string name="wizard_return_stock">Vratite se na originalni pokretač TV-a</string>
+    <string name="wizard_fire_confirm_home">Koji se pokretač otvara kada pritisnete tipku Home na daljinskom?</string>
+    <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač TV-a.</string>
+    <string name="wizard_restore_no">Ne, nastavite s postavljanjem</string>
+    <string name="wizard_restore_yes">Da, vrati postavke</string>
 </resources>

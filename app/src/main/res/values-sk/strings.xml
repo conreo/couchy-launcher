@@ -391,6 +391,7 @@
     <string name="app_content_preview">Ukážka obsahu z aplikácií</string>
     <string name="app_content_preview_toggle">Povoliť ukážku obsahu aplikácie</string>
     <string name="app_content_preview_desc">Zobraziť filmové a televízne umelecké diela zdieľané zvýraznenou aplikáciou. Ak nie je k dispozícii žiadny náhľad, vaša vybratá tapeta zostane viditeľná.</string>
+    <string name="wizard_content_preview_help">Iba aplikácie, ktoré podporujú ukážky obsahu, môžu zobrazovať filmové a televízne obrázky, keď sú zvýraznené. Toto demo používa ukážkové umelecké diela.</string>
     <string name="app_content_preview_trailers">Prehrať upútavky</string>
     <string name="app_content_preview_mute">Stlmiť upútavky</string>
     <string name="app_content_preview_mute_desc">Stlmí upútavky, ktoré sa prehrávajú automaticky. Upútavky, ktoré začnete s OK, hrajú so zvukom.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Current weather</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgety</string>
+    <string name="show_widgets">Zobraziť miniaplikácie</string>
     <string name="camera_preview_workflow">Automatizácia náhľadu kamery</string>
     <string name="camera_preview_trigger_device">Vybrať spúšťacie zariadenie</string>
     <string name="camera_preview_no_trigger_events">Toto zariadenie nemá podporované spúšťacie udalosti.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Zobraziť televízne vstupy</string>
     <string name="tv_inputs">Televízne vstupy</string>
     <string name="tv_input_open_failed">Na otvorenie tohto zdroja použite tlačidlo Input na diaľkovom ovládači televízora.</string>
+    <string name="wizard_restore_title">Obnoviť zálohu Couchy?</string>
+    <string name="wizard_customize_title">Ako by ste chceli nastaviť Couchy?</string>
+    <string name="wizard_customize">Prispôsobiť spúšťač</string>
+    <string name="wizard_use_defaults">Použiť predvolené nastavenia</string>
+    <string name="wizard_layout_title">Vyberte rozloženie domovskej obrazovky</string>
+    <string name="wizard_show_app_labels">Zobraziť štítky aplikácií</string>
+    <string name="app_labels_description">Zobrazuje názov aplikácie pod jej ikonou na dlaždiciach bez bannera.</string>
+    <string name="wizard_apps_title">Usporiadajte si aplikácie</string>
+    <string name="wizard_apps_help">Ponechajte si aktuálne sekcie a poradie aplikácií alebo zmeňte poradie nainštalovaných aplikácií.</string>
+    <string name="wizard_smart_home_title">Pripojiť Home Assistant</string>
+    <string name="wizard_smart_home_help">Spárujte s telefónom a vyberte si obľúbené. Pokročilé ovládacie prvky v inteligentnej domácnosti môžete nastaviť neskôr.</string>
+    <string name="wizard_widgets_help">Tu vyberte miniaplikácie, ktoré chcete pridať. Ich vzhľad a rozloženie môžete neskôr zmeniť v miniaplikáciách. Po dokončení nastavenia budú vaše miniaplikácie zobrazovať živý obsah.</string>
+    <string name="wizard_home_preview">Ukážka domovskej obrazovky</string>
+    <string name="wizard_review_backup">Skontrolujte a zálohujte svoje nastavenia</string>
+    <string name="wizard_backup_help">Uložte tieto nastavenia lokálne alebo do Telegram alebo pokračujte na domáce nastavenie.</string>
+    <string name="wizard_skip_backup">Preskočiť zálohovanie</string>
+    <string name="wizard_cloud_unavailable">Cloudová záloha Telegram nie je v tejto zostave k dispozícii.</string>
+    <string name="wizard_stay_couchy">Ponechajte Couchy ako spúšťač plochy</string>
+    <string name="wizard_return_stock">Vráťte sa na pôvodný spúšťač televízora</string>
+    <string name="wizard_fire_confirm_home">Ktorý spúšťač sa otvorí po stlačení tlačidla Domov na diaľkovom ovládači?</string>
+    <string name="wizard_fire_return_stock_help">Ak chcete použiť pôvodný spúšťač televízora, otvorte Home on Fire a vypnite Replace Home.</string>
+    <string name="wizard_restore_no">Nie, pokračujte v nastavovaní</string>
+    <string name="wizard_restore_yes">Áno, obnoviť nastavenia</string>
 </resources>

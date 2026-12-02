@@ -4,12 +4,14 @@
 
 ## Create a widget
 
-1. Open **Settings → Widgets**. Set **Rows**, **Columns**, and **Widget height**.
+1. Open **Settings → Widgets**. Use **Show widgets** to control whether rows appear on Home. You can keep configuring slots while the rows are hidden. Set **Rows**, **Columns**, and **Widget height**.
 2. In Dock view, set **Dock widget position** to **Above dock** or **Below top tray**.
 3. Set the widgets’ glass style, tint where offered, **Text color**, and **Font size**. **Display setting** follows the launcher glass style.
 4. Choose a slot, such as **Row 1 · Column 2**. Select a widget from the library and choose its content if asked.
 
 ![Mock Widgets settings with one row of three slots containing weather, network, and smart home](images/widgets.png)
+
+In the setup wizard, the mini home preview shows the layout. The widgets show live content after setup finishes.
 
 ## Choose widget content
 
@@ -27,4 +29,4 @@
 
 Hold **OK** on a widget to access **Open**, **Reorder**, **Customize**, and **Remove**. **Customize** goes directly to that slot in the widget library. **Reorder** lets you pick up a widget with **OK**, move it among widget slots, and place it with **OK**. App tiles and widgets stay in their own rows. Press **Back** to save and exit.
 
-Widget appearance, slot order, camera selections, and media references are included in backups. A destination TV may prompt for media or listings access and Home Assistant sign-in. [Move widgets to another TV](Backup-and-Restore.md)
+Widget visibility, appearance, slot order, camera selections, and media references are included in backups. A destination TV may prompt for media or listings access and Home Assistant sign-in. [Move widgets to another TV](Backup-and-Restore.md)

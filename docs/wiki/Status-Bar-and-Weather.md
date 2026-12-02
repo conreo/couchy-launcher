@@ -17,6 +17,10 @@ Open **Settings → Status bar** to set tray visibility, clock and date display,
 
 The setting starts off and appears only when the TV reports compatible inputs. A streaming box or stick usually cannot see the ports of the television it is plugged into.
 
+## Set up weather in the wizard
+
+From the **Status bar** step, open **Show weather** and turn it on. Choose **Location source** for approximate IP location, manual coordinates, or postal code. **Find by city** lets you search for a more precise location. Set **Units** and **Show** to choose what appears in the mini home preview. Press **Next** to save. When you confirm an IP estimate, Couchy saves the detected location for future forecasts. On a fresh install, the initial estimate sets the default to Fahrenheit in the United States and its territories, Palau, the Marshall Islands, and the Federated States of Micronesia. Couchy uses Celsius elsewhere or when the estimate is unavailable.
+
 ## Set a forecast location
 
 1. Open **Settings → Weather → Show weather**. Weather starts off.

@@ -9,6 +9,17 @@ import kotlinx.serialization.json.Json
 import okio.Buffer
 
 class CompatibilityTest {
+    @Test fun hiddenWidgetsKeepTheirConfigurationInBackups() {
+        val widgets = HomeWidgetConfig(slots = mapOf(0 to WidgetSpec(WidgetKind.Network)))
+        assertTrue(widgets.hasWidgets)
+
+        val hidden = widgets.copy(enabled = false)
+        assertFalse(hidden.hasWidgets)
+        val restored = ConfigBackup.decode(ConfigBackup.encode(LauncherConfig(widgets = hidden))).widgets
+        assertEquals(hidden, restored)
+        assertTrue(restored.copy(enabled = true).hasWidgets)
+    }
+
     @Test fun widgetSlotsKeepTheirPositionsAcrossResizeAndRestore() {
         val tile = WidgetSpec(WidgetKind.TopShelf, "org.example.streaming")
         val widgets = HomeWidgetConfig(rows = 2, columns = 3, height = 2, belowTray = true, slots = mapOf(6 to tile),

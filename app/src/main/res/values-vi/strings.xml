@@ -377,6 +377,7 @@
     <string name="app_content_preview">Xem trước nội dung ứng dụng</string>
     <string name="app_content_preview_toggle">Bật xem trước nội dung</string>
     <string name="app_content_preview_desc">Hiển thị ảnh phim và chương trình TV do ứng dụng đang được tô sáng chia sẻ. Hình nền đã chọn vẫn hiển thị khi không có nội dung xem trước.</string>
+    <string name="wizard_content_preview_help">Chỉ những ứng dụng hỗ trợ xem trước nội dung mới có thể hiển thị tác phẩm nghệ thuật phim và chương trình truyền hình khi được đánh dấu. Bản demo này sử dụng tác phẩm nghệ thuật mẫu.</string>
     <string name="app_content_preview_trailers">Phát đoạn giới thiệu</string>
     <string name="app_content_preview_mute">Tắt tiếng đoạn giới thiệu</string>
     <string name="app_content_preview_mute_desc">Tắt tiếng đoạn giới thiệu tự động phát. Đoạn giới thiệu bạn mở bằng nút OK sẽ phát có tiếng.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Thời tiết hiện tại</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Tiện ích</string>
+    <string name="show_widgets">Hiển thị tiện ích</string>
     <string name="camera_preview_workflow">Quy trình xem trước camera</string>
     <string name="camera_preview_trigger_device">Chọn thiết bị kích hoạt</string>
     <string name="camera_preview_no_trigger_events">Thiết bị này không có sự kiện kích hoạt được hỗ trợ.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Hiển thị đầu vào truyền hình</string>
     <string name="tv_inputs">Đầu vào tivi</string>
     <string name="tv_input_open_failed">Sử dụng nút Đầu vào trên điều khiển TV của bạn để mở nguồn này.</string>
+    <string name="wizard_restore_title">Khôi phục bản sao lưu Couchy?</string>
+    <string name="wizard_customize_title">Bạn muốn thiết lập Couchy như thế nào?</string>
+    <string name="wizard_customize">Tùy chỉnh trình khởi chạy của tôi</string>
+    <string name="wizard_use_defaults">Sử dụng cài đặt mặc định</string>
+    <string name="wizard_layout_title">Chọn bố cục của Màn hình chính</string>
+    <string name="wizard_show_app_labels">Hiển thị nhãn ứng dụng</string>
+    <string name="app_labels_description">Hiển thị tên ứng dụng bên dưới biểu tượng của nó trên các ô xếp mà không có biểu ngữ.</string>
+    <string name="wizard_apps_title">Sắp xếp ứng dụng của bạn</string>
+    <string name="wizard_apps_help">Giữ nguyên các phần hiện tại và thứ tự ứng dụng hoặc sắp xếp lại các ứng dụng đã cài đặt của bạn.</string>
+    <string name="wizard_smart_home_title">Kết nối Home Assistant</string>
+    <string name="wizard_smart_home_help">Ghép nối với điện thoại của bạn và chọn mục yêu thích. Bạn có thể thiết lập điều khiển nâng cao trong Nhà thông minh sau.</string>
+    <string name="wizard_widgets_help">Chọn widget để thêm vào đây. Bạn có thể thay đổi giao diện và bố cục của chúng trong Widget sau. Các tiện ích của bạn sẽ hiển thị nội dung trực tiếp khi quá trình thiết lập hoàn tất.</string>
+    <string name="wizard_home_preview">Xem trước màn hình chính</string>
+    <string name="wizard_review_backup">Xem lại và sao lưu cài đặt của bạn</string>
+    <string name="wizard_backup_help">Lưu các cài đặt này cục bộ hoặc vào Telegram hoặc tiếp tục thiết lập Trang chủ.</string>
+    <string name="wizard_skip_backup">Bỏ qua sao lưu</string>
+    <string name="wizard_cloud_unavailable">Sao lưu đám mây Telegram không khả dụng trên bản dựng này.</string>
+    <string name="wizard_stay_couchy">Giữ Couchy làm trình khởi chạy Màn hình chính</string>
+    <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
+    <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
+    <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
+    <string name="wizard_restore_no">Không, tiếp tục thiết lập</string>
+    <string name="wizard_restore_yes">Có, khôi phục cài đặt</string>
 </resources>

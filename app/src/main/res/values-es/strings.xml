@@ -295,6 +295,7 @@
     <string name="app_content_preview">Vista previa de contenido de apps</string>
     <string name="app_content_preview_toggle">Activar la vista previa</string>
     <string name="app_content_preview_desc">Muestra imágenes de películas y series que comparte la app resaltada. Si no hay vista previa, se mantiene el fondo elegido.</string>
+    <string name="wizard_content_preview_help">Solo las aplicaciones que admiten vistas previas de contenido pueden mostrar ilustraciones de películas y programas de televisión cuando están resaltadas. Esta demostración utiliza ilustraciones de muestra.</string>
     <string name="app_content_preview_trailers">Reproducir tráilers</string>
     <string name="app_content_preview_mute">Silenciar tráilers</string>
     <string name="app_content_preview_mute_desc">Silencia los tráileres que se reproducen automáticamente. Los que inicies con OK se reproducen con sonido.</string>
@@ -562,6 +563,7 @@
     <string name="widget_weather_now">Tiempo actual</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Mostrar widgets</string>
     <string name="camera_preview_workflow">Flujo de vista previa de la cámara</string>
     <string name="camera_preview_trigger_device">Seleccionar dispositivo activador</string>
     <string name="camera_preview_no_trigger_events">Este dispositivo no tiene eventos de activación compatibles.</string>
@@ -623,4 +625,27 @@
     <string name="show_tv_inputs">Mostrar entradas de televisión</string>
     <string name="tv_inputs">Entradas de televisión</string>
     <string name="tv_input_open_failed">Utilice el botón Entrada en el control remoto de su televisor para abrir esta fuente.</string>
+    <string name="wizard_restore_title">¿Restaurar una copia de seguridad Couchy?</string>
+    <string name="wizard_customize_title">¿Cómo le gustaría configurar Couchy?</string>
+    <string name="wizard_customize">Personalizar mi lanzador</string>
+    <string name="wizard_use_defaults">Usar la configuración predeterminada</string>
+    <string name="wizard_layout_title">Elija el diseño de la pantalla de inicio</string>
+    <string name="wizard_show_app_labels">Mostrar etiquetas de aplicaciones</string>
+    <string name="app_labels_description">Muestra el nombre de la aplicación debajo de su ícono en mosaicos sin banner.</string>
+    <string name="wizard_apps_title">Organiza tus aplicaciones</string>
+    <string name="wizard_apps_help">Mantenga las secciones actuales y el orden de las aplicaciones, o reordene sus aplicaciones instaladas.</string>
+    <string name="wizard_smart_home_title">Conectar Home Assistant</string>
+    <string name="wizard_smart_home_help">Emparéjalo con tu teléfono y elige favoritos. Puedes configurar controles avanzados en Smart Home más tarde.</string>
+    <string name="wizard_widgets_help">Elija widgets para agregar aquí. Puedes cambiar su apariencia y diseño en Widgets más adelante. Sus widgets mostrarán contenido en vivo cuando se complete la configuración.</string>
+    <string name="wizard_home_preview">Vista previa de la pantalla de inicio</string>
+    <string name="wizard_review_backup">Revise y haga una copia de seguridad de su configuración</string>
+    <string name="wizard_backup_help">Guarde estas configuraciones localmente o en Telegram, o continúe con la configuración de inicio.</string>
+    <string name="wizard_skip_backup">Saltar copia de seguridad</string>
+    <string name="wizard_cloud_unavailable">Telegram la copia de seguridad en la nube no está disponible en esta compilación.</string>
+    <string name="wizard_stay_couchy">Mantenga Couchy como iniciador de la pantalla de inicio</string>
+    <string name="wizard_return_stock">Regresar al iniciador original del televisor</string>
+    <string name="wizard_fire_confirm_home">¿Qué iniciador se abre cuando presionas el botón Inicio en el control remoto?</string>
+    <string name="wizard_fire_return_stock_help">Abra Home on Fire y desactive Replace Home para usar el iniciador original del televisor.</string>
+    <string name="wizard_restore_no">No, continúa con la configuración</string>
+    <string name="wizard_restore_yes">Sí, restaurar la configuración</string>
 </resources>

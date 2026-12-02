@@ -1,5 +1,6 @@
 package com.conreo.couchytv.data
 
+import com.conreo.couchytv.ui.WizardWeatherDraft
 import org.junit.Assert.*
 import org.junit.Test
 
@@ -304,6 +305,25 @@ class WeatherTest {
         assertNotNull(client.fetch(WeatherRequest.from(config)!!).data)
         assertEquals(2, requests.size)
         assertTrue(requests.last().contains("latitude=52.52&longitude=13.41"))
+    }
+
+    @Test fun wizardSavesPostalWeatherPreferencesWithoutAnOldCityLabel() {
+        val config = enabled.copy(weatherCityLabel = "New York", weatherUnit = 1)
+        val draft = WizardWeatherDraft.from(config, useInitialIpLocation = false).copy(
+            source = WEATHER_SRC_ZIP, unit = 0, display = WEATHER_DISPLAY_LOWHIGH,
+        )
+        assertFalse(draft.canContinue(config))
+
+        val ready = draft.copy(zip = "SW1A 1AA", country = "GB")
+        assertTrue(ready.canContinue(config))
+        val saved = ready.applyTo(config)
+        assertEquals(WEATHER_SRC_ZIP, saved.weatherLocationSource)
+        assertEquals("SW1A 1AA", WeatherRequest.from(saved)?.zip)
+        assertEquals("gb", WeatherRequest.from(saved)?.country)
+        assertEquals("", saved.weatherCityLabel)
+        assertEquals(0, saved.weatherUnit)
+        assertEquals(WEATHER_DISPLAY_LOWHIGH, saved.weatherDisplay)
+        assertEquals(config.copy(weatherEnabled = false), ready.copy(enabled = false).applyTo(config))
     }
 
     @Test fun failedIpPreviewDoesNotPreventConfirmingASearchedCity() {

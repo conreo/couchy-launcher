@@ -217,11 +217,7 @@ private fun WeatherChip(
         },
     ) {
         val text = if (weather == null) placeholder?.let { stringResource(it) }
-        else when (display) {
-            WEATHER_DISPLAY_ICON -> null
-            WEATHER_DISPLAY_LOWHIGH -> "${weather.low.roundToInt()}°/${weather.high.roundToInt()}°"
-            else -> "${weather.temp.roundToInt()}°"
-        }
+        else weatherDisplayText(weather, display)
         Row(
             modifier = Modifier.heightIn(min = STATUS_SLOT_SIZE).padding(
                 start = if (weather == null) 10.dp else 0.dp,
@@ -320,4 +316,11 @@ private fun StatusGlyph(icon: ImageVector, contentDescription: String, active: B
             )
         }
     }
+}
+
+
+internal fun weatherDisplayText(weather: WeatherData, display: Int): String? = when (display) {
+    WEATHER_DISPLAY_ICON -> null
+    WEATHER_DISPLAY_LOWHIGH -> "${weather.low.roundToInt()}°/${weather.high.roundToInt()}°"
+    else -> "${weather.temp.roundToInt()}°"
 }

@@ -280,6 +280,7 @@
     <string name="app_content_preview">Prévia do conteúdo dos apps</string>
     <string name="app_content_preview_toggle">Ativar prévias</string>
     <string name="app_content_preview_desc">Mostra imagens de filmes e séries compartilhadas pelo app em destaque. O papel de parede escolhido continua visível quando não há prévia.</string>
+    <string name="wizard_content_preview_help">Apenas as aplicações que suportam visualizações de conteúdo podem mostrar arte de filmes e TV quando realçadas. Esta demonstração utiliza arte de amostra.</string>
     <string name="app_content_preview_trailers">Reproduzir trailers</string>
     <string name="app_content_preview_mute">Silenciar trailers</string>
     <string name="app_content_preview_mute_desc">Silencia os trailers reproduzidos automaticamente. Os trailers iniciados com OK são reproduzidos com som.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Tempo atual</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Mostrar widgets</string>
     <string name="camera_preview_workflow">Fluxo de pré-visualização da câmara</string>
     <string name="camera_preview_trigger_device">Selecionar dispositivo acionador</string>
     <string name="camera_preview_no_trigger_events">Este dispositivo não tem eventos de acionamento compatíveis.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Mostrar entradas de televisão</string>
     <string name="tv_inputs">Entradas de televisão</string>
     <string name="tv_input_open_failed">Utilize o botão Input no comando da TV para abrir esta fonte.</string>
+    <string name="wizard_restore_title">Restaurar um backup Couchy?</string>
+    <string name="wizard_customize_title">Como gostaria de configurar o Couchy?</string>
+    <string name="wizard_customize">Personalizar o meu iniciador</string>
+    <string name="wizard_use_defaults">Usar as configurações padrão</string>
+    <string name="wizard_layout_title">Escolha o layout do ecrã inicial</string>
+    <string name="wizard_show_app_labels">Mostrar rótulos de aplicações</string>
+    <string name="app_labels_description">Mostra o nome da aplicação abaixo do ícone em blocos sem banner.</string>
+    <string name="wizard_apps_title">Organize as suas aplicações</string>
+    <string name="wizard_apps_help">Mantenha as secções atuais e a ordem das aplicações ou reordene as aplicações instaladas.</string>
+    <string name="wizard_smart_home_title">Ligar Home Assistant</string>
+    <string name="wizard_smart_home_help">Emparelhe com o seu telefone e escolha os favoritos. Pode configurar controlos avançados na casa inteligente posteriormente.</string>
+    <string name="wizard_widgets_help">Escolha widgets para adicionar aqui. Pode alterar a sua aparência e layout em Widgets posteriormente. Os seus widgets mostrarão conteúdo ao vivo quando a configuração estiver concluída.</string>
+    <string name="wizard_home_preview">Visualização da tela inicial</string>
+    <string name="wizard_review_backup">Reveja e faça backup das suas configurações</string>
+    <string name="wizard_backup_help">Guarde estas definições localmente ou em Telegram ou continue para a configuração inicial.</string>
+    <string name="wizard_skip_backup">Ignorar backup</string>
+    <string name="wizard_cloud_unavailable">O backup na nuvem Telegram não está disponível nesta versão.</string>
+    <string name="wizard_stay_couchy">Mantenha Couchy como inicializador do ecrã inicial</string>
+    <string name="wizard_return_stock">Voltar ao inicializador original da TV</string>
+    <string name="wizard_fire_confirm_home">Qual o iniciador que abre quando pressiona o botão Home no comando?</string>
+    <string name="wizard_fire_return_stock_help">Abra Home on Fire e desative Replace Home para utilizar o inicializador original do televisor.</string>
+    <string name="wizard_restore_no">Não, continue com a configuração</string>
+    <string name="wizard_restore_yes">Sim, restaurar as definições</string>
 </resources>

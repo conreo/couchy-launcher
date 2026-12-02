@@ -391,6 +391,7 @@
     <string name="app_content_preview">د ایپس څخه مینځپانګې مخکتنه</string>
     <string name="app_content_preview_toggle">د اپلیکیشن مینځپانګې مخکتنه فعاله کړئ</string>
     <string name="app_content_preview_desc">د روښانه شوي ایپ لخوا شریک شوي فلم او تلویزیون هنر وښایاست. ستاسو ټاکل شوی وال پیپر لیدل کیږي کله چې هیڅ مخکتنه شتون نلري.</string>
+    <string name="wizard_content_preview_help">یوازې هغه ایپسونه چې د مینځپانګې مخکتنې ملاتړ کوي کولی شي د فلم او تلویزیون هنر کار وښیې کله چې روښانه شي. دا ډیمو نمونه هنري کار کاروي.</string>
     <string name="app_content_preview_trailers">ټریلرونه پلی کړئ</string>
     <string name="app_content_preview_mute">ټریلر خاموش کړئ</string>
     <string name="app_content_preview_mute_desc">ټریلرونه خاموش کوي چې په اوتومات ډول لوبې کوي. ټریلرونه چې تاسو یې د OK سره پیل کوئ د غږ سره لوبې وکړئ.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">اوسنۍ هوا</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ویجټونه</string>
+    <string name="show_widgets">ویجټونه ښکاره کړئ</string>
     <string name="camera_preview_workflow">د کامرې مخکتنې کاري بهیر</string>
     <string name="camera_preview_trigger_device">پاروونکې وسیله وټاکئ</string>
     <string name="camera_preview_no_trigger_events">د دې وسیلې لپاره ملاتړ شوې پاروونکې پېښه نشته.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">د ټلویزیون معلومات ښکاره کړئ</string>
     <string name="tv_inputs">د تلویزیون معلومات</string>
     <string name="tv_input_open_failed">د دې سرچینې خلاصولو لپاره په خپل تلویزیون ریموټ کې د ان پټ تڼۍ وکاروئ.</string>
+    <string name="wizard_restore_title">د Couchy بیک اپ بحال کړئ؟</string>
+    <string name="wizard_customize_title">تاسو څنګه غواړئ Couchy تنظیم کړئ؟</string>
+    <string name="wizard_customize">زما لانچر تنظیم کړئ</string>
+    <string name="wizard_use_defaults">د ډیفالټ ترتیبات وکاروئ</string>
+    <string name="wizard_layout_title">د کور سکرین ترتیب غوره کړئ</string>
+    <string name="wizard_show_app_labels">د اپلیکیشن لیبل وښایاست</string>
+    <string name="app_labels_description">پرته له بینر څخه په ټایلونو کې د دې آیکون لاندې د ایپ نوم ښیې.</string>
+    <string name="wizard_apps_title">خپل ایپس تنظیم کړئ</string>
+    <string name="wizard_apps_help">اوسنۍ برخې او ایپ ترتیب وساتئ، یا خپل نصب شوي ایپس بیا تنظیم کړئ.</string>
+    <string name="wizard_smart_home_title">نښلول Home Assistant</string>
+    <string name="wizard_smart_home_help">د خپل تلیفون سره جوړه کړئ او غوره انتخاب کړئ. تاسو کولی شئ وروسته په سمارټ کور کې پرمختللي کنټرولونه تنظیم کړئ.</string>
+    <string name="wizard_widgets_help">دلته د اضافه کولو لپاره ویجټونه غوره کړئ. تاسو کولی شئ د دوی بڼه او ترتیب وروسته په ویجټونو کې بدل کړئ. ستاسو ویجټونه به ژوندۍ مینځپانګه وښیې کله چې تنظیم بشپړ شي.</string>
+    <string name="wizard_home_preview">د کور سکرین مخکتنه</string>
+    <string name="wizard_review_backup">خپل ترتیبات بیاکتنه او بیک اپ کړئ</string>
+    <string name="wizard_backup_help">دا ترتیبات په ځایی توګه یا Telegram ته خوندي کړئ، یا د کور ترتیب ته دوام ورکړئ.</string>
+    <string name="wizard_skip_backup">بیک اپ پریږدئ</string>
+    <string name="wizard_cloud_unavailable">Telegram کلاوډ بیک اپ په دې جوړښت کې شتون نلري.</string>
+    <string name="wizard_stay_couchy">Couchy د کور سکرین لانچر په توګه وساتئ</string>
+    <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
+    <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
+    <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
+    <string name="wizard_restore_no">نه، د تنظیم کولو سره دوام ورکړئ</string>
+    <string name="wizard_restore_yes">هو، تنظیمات بحال کړئ</string>
 </resources>

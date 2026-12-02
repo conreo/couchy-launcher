@@ -2,6 +2,8 @@
 <full-backup-content>
     <!-- Telegram sessions are device credentials, never portable settings. -->
     <exclude domain="file" path="tdlib/" />
+    <!-- Launcher preferences can contain a TMDB API key. Use explicit Couchy backups for migration. -->
+    <exclude domain="file" path="datastore/launcher.preferences_pb" />
     <exclude domain="sharedpref" path="home_launcher.xml" />
     <exclude domain="sharedpref" path="home_diagnostics.xml" />
     <exclude domain="sharedpref" path="recommended_downloads.xml" />

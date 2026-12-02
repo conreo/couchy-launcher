@@ -47,6 +47,10 @@ These keep their own licenses, all compatible with GPLv3:
 
 The Icon pack menu bundles thumbnails to identify the packs. The installable packs are downloaded from their publishers. Artwork sources are [Minimalist](https://github.com/hqn-scl/android-tv-minimalist-icon-pack), [Projectivy via Appteka](https://appteka.store/), [Arcticons](https://github.com/Arcticons-Team/Arcticons), and [CoreBuildsApp](https://github.com/brevityA/CoreBuildsApps).
 
+## Setup wizard demo artwork
+
+The offline App content preview demo bundles resized film stills from Blender Foundation’s [Big Buck Bunny](https://studio.blender.org/projects/big-buck-bunny/), [Sintel](https://studio.blender.org/projects/sintel/), and [Tears of Steel](https://studio.blender.org/projects/tears-of-steel/), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). The APK includes the attributions in `assets/wizard-preview-credits.txt`.
+
 ## Content that is *not* distributed
 
 The built-in **aerial wallpapers** stream video owned by **Apple, Amazon** and

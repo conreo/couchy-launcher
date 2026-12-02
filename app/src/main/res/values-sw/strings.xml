@@ -391,6 +391,7 @@
     <string name="app_content_preview">Hakiki maudhui kutoka kwa programu</string>
     <string name="app_content_preview_toggle">Washa onyesho la kukagua maudhui ya programu</string>
     <string name="app_content_preview_desc">Onyesha mchoro wa filamu na TV ulioshirikiwa na programu iliyoangaziwa. Mandhari uliyochagua hubakia kuonekana wakati hakuna onyesho la kuchungulia linalopatikana.</string>
+    <string name="wizard_content_preview_help">Programu zinazoauni onyesho la kuchungulia maudhui pekee ndizo zinazoweza kuonyesha mchoro wa filamu na TV unapoangaziwa. Onyesho hili linatumia sampuli ya mchoro.</string>
     <string name="app_content_preview_trailers">Cheza trela</string>
     <string name="app_content_preview_mute">Nyamazisha trela</string>
     <string name="app_content_preview_mute_desc">Inazima vionjo vinavyocheza kiotomatiki. Trela ​​unazoanza nazo OK hucheza na sauti.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Hali ya hewa ya sasa</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Wijeti</string>
+    <string name="show_widgets">Onyesha wijeti</string>
     <string name="camera_preview_workflow">Mtiririko wa hakikisho la kamera</string>
     <string name="camera_preview_trigger_device">Chagua kifaa cha kuanzisha</string>
     <string name="camera_preview_no_trigger_events">Kifaa hiki hakina matukio yanayoweza kuanzisha kitendo.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Onyesha pembejeo za televisheni</string>
     <string name="tv_inputs">Pembejeo za televisheni</string>
     <string name="tv_input_open_failed">Tumia kitufe cha Kuingiza kwenye kidhibiti chako cha mbali cha TV ili kufungua chanzo hiki.</string>
+    <string name="wizard_restore_title">Ungependa kurejesha nakala rudufu ya Couchy?</string>
+    <string name="wizard_customize_title">Je, ungependa kusanidi vipi Couchy?</string>
+    <string name="wizard_customize">Binafsisha kizindua changu</string>
+    <string name="wizard_use_defaults">Tumia mipangilio chaguo-msingi</string>
+    <string name="wizard_layout_title">Chagua mpangilio wa Skrini ya kwanza</string>
+    <string name="wizard_show_app_labels">Onyesha lebo za programu</string>
+    <string name="app_labels_description">Inaonyesha jina la programu chini ya ikoni yake kwenye vigae bila bango.</string>
+    <string name="wizard_apps_title">Panga programu zako</string>
+    <string name="wizard_apps_help">Weka sehemu za sasa na mpangilio wa programu, au upange upya programu ulizosakinisha.</string>
+    <string name="wizard_smart_home_title">Unganisha Home Assistant</string>
+    <string name="wizard_smart_home_help">Oanisha na simu yako na uchague vipendwa. Unaweza kuweka vidhibiti vya kina kwenye Smart home baadaye.</string>
+    <string name="wizard_widgets_help">Chagua wijeti za kuongeza hapa. Unaweza kubadilisha mwonekano na mpangilio wao katika Wijeti baadaye. Wijeti zako zitaonyesha maudhui ya moja kwa moja usanidi utakapokamilika.</string>
+    <string name="wizard_home_preview">Onyesho la kukagua skrini ya nyumbani</string>
+    <string name="wizard_review_backup">Kagua na uhifadhi nakala za mipangilio yako</string>
+    <string name="wizard_backup_help">Hifadhi mipangilio hii ndani ya nchi au kwenye Telegram, au uendelee na kuweka mipangilio ya Nyumbani.</string>
+    <string name="wizard_skip_backup">Ruka nakala rudufu</string>
+    <string name="wizard_cloud_unavailable">Telegram chelezo ya wingu haipatikani kwenye muundo huu.</string>
+    <string name="wizard_stay_couchy">Weka Couchy kama kizindua skrini ya Nyumbani</string>
+    <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
+    <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
+    <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
+    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
+    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
 </resources>

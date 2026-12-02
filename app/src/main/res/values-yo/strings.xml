@@ -377,6 +377,7 @@
     <string name="app_content_preview">Ṣe awotẹlẹ akoonu lati awọn ohun elo</string>
     <string name="app_content_preview_toggle">Mu awotẹlẹ akoonu app ṣiṣẹ</string>
     <string name="app_content_preview_desc">Ṣafihan fiimu ati iṣẹ ọna TV ti o pin nipasẹ ohun elo ti o ṣe afihan. Iṣẹṣọ ogiri ti o yan yoo wa han nigbati ko si awotẹlẹ.</string>
+    <string name="wizard_content_preview_help">Awọn ohun elo nikan ti o ṣe atilẹyin awọn awotẹlẹ akoonu le ṣafihan fiimu ati iṣẹ ọna TV nigbati o ṣe afihan. demo yii nlo iṣẹ ọna apẹẹrẹ.</string>
     <string name="app_content_preview_trailers">Play tirela</string>
     <string name="app_content_preview_mute">Pa awọn tirela</string>
     <string name="app_content_preview_mute_desc">Mutes tirela ti o mu laifọwọyi. Awọn olutọpa ti o bẹrẹ pẹlu OK ṣere pẹlu ohun.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Oju ojo lọwọlọwọ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Awọn ẹrọ ailorukọ</string>
+    <string name="show_widgets">Ṣe afihan awọn ẹrọ ailorukọ</string>
     <string name="camera_preview_workflow">Ìlànà àwòtẹ́lẹ̀ kámẹ́rà</string>
     <string name="camera_preview_trigger_device">Yan ẹ̀rọ amúnisẹ́</string>
     <string name="camera_preview_no_trigger_events">Ẹ̀rọ yìí kò ní ìṣẹ̀lẹ̀ amúnisẹ́ tí a ṣètìlẹ́yìn fún.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Ṣe afihan awọn igbewọle tẹlifisiọnu</string>
     <string name="tv_inputs">Awọn igbewọle tẹlifisiọnu</string>
     <string name="tv_input_open_failed">Lo bọtini Input lori isakoṣo latọna jijin TV rẹ lati ṣii orisun yii.</string>
+    <string name="wizard_restore_title">Mu pada Couchy afẹyinti bi?</string>
+    <string name="wizard_customize_title">Bawo ni iwọ yoo fẹ lati ṣeto Couchy?</string>
+    <string name="wizard_customize">Ṣe akanṣe ifilọlẹ mi</string>
+    <string name="wizard_use_defaults">Lo awọn eto aiyipada</string>
+    <string name="wizard_layout_title">Yan ifilelẹ ti Iboju ile</string>
+    <string name="wizard_show_app_labels">Ṣe afihan awọn aami app</string>
+    <string name="app_labels_description">Ṣe afihan orukọ app ni isalẹ aami rẹ lori awọn alẹmọ laisi asia kan.</string>
+    <string name="wizard_apps_title">Ṣeto awọn ohun elo rẹ</string>
+    <string name="wizard_apps_help">Jeki awọn apakan lọwọlọwọ ati aṣẹ app, tabi tunto awọn ohun elo ti o fi sii.</string>
+    <string name="wizard_smart_home_title">Sopọ Home Assistant</string>
+    <string name="wizard_smart_home_help">So pọ pẹlu foonu rẹ ki o yan awọn ayanfẹ. O le ṣeto awọn iṣakoso ilọsiwaju ni ile Smart nigbamii.</string>
+    <string name="wizard_widgets_help">Yan awọn ẹrọ ailorukọ lati fi kun nibi. O le yi irisi wọn pada ati ifilelẹ wọn ni Awọn ẹrọ ailorukọ nigbamii. Awọn ẹrọ ailorukọ rẹ yoo ṣafihan akoonu laaye nigbati iṣeto ba ti pari.</string>
+    <string name="wizard_home_preview">Awotẹlẹ iboju ile</string>
+    <string name="wizard_review_backup">Ṣe ayẹwo ati ṣe afẹyinti awọn eto rẹ</string>
+    <string name="wizard_backup_help">Ṣafipamọ awọn eto wọnyi ni agbegbe tabi si Telegram, tabi tẹsiwaju si iṣeto Ile.</string>
+    <string name="wizard_skip_backup">Rekọja afẹyinti</string>
+    <string name="wizard_cloud_unavailable">Telegram afẹyinti awọsanma ko si lori kikọ yii.</string>
+    <string name="wizard_stay_couchy">Jeki Couchy bi ifilọlẹ Iboju ile</string>
+    <string name="wizard_return_stock">Pada si ifilọlẹ atilẹba ti TV</string>
+    <string name="wizard_fire_confirm_home">Iru ifilọlẹ wo ni o ṣii nigbati o tẹ bọtini Ile lori isakoṣo latọna jijin?</string>
+    <string name="wizard_fire_return_stock_help">Ṣii Home on Fire ki o mu Replace Home ṣiṣẹ lati lo ifilọlẹ atilẹba ti TV.</string>
+    <string name="wizard_restore_no">Rara, tẹsiwaju pẹlu iṣeto</string>
+    <string name="wizard_restore_yes">Bẹẹni, mu awọn eto pada</string>
 </resources>

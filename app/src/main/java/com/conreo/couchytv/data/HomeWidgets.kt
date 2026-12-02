@@ -80,6 +80,7 @@ data class HomeWidgetConfig(
     val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
     val textColor: Int = 0,
     val textSize: WidgetTextSize = WidgetTextSize.Medium,
+    val enabled: Boolean = true,
 ) {
     internal val rowCount get() = rows.coerceIn(1, MAX_WIDGET_ROWS)
     internal val columnCount get() = columns.coerceIn(1, MAX_WIDGET_COLUMNS)
@@ -88,7 +89,7 @@ data class HomeWidgetConfig(
     internal val visibleSlots get() = (0 until rowCount).flatMap { row ->
         (0 until columnCount).map { column -> slots[slot(row, column)] }
     }
-    internal val hasWidgets get() = visibleSlots.any { it != null }
+    internal val hasWidgets get() = enabled && visibleSlots.any { it != null }
 }
 
 internal fun LauncherConfig.withUnifiedSceneWidgets(): LauncherConfig {

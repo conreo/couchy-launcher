@@ -280,6 +280,7 @@
     <string name="app_content_preview">Anteprima dei contenuti delle app</string>
     <string name="app_content_preview_toggle">Attiva le anteprime</string>
     <string name="app_content_preview_desc">Mostra immagini di film e serie condivise dall’app evidenziata. Se manca un’anteprima, resta visibile lo sfondo scelto.</string>
+    <string name="wizard_content_preview_help">Solo le app che supportano le anteprime dei contenuti possono mostrare le illustrazioni di film e TV quando evidenziate. Questa demo utilizza immagini di esempio.</string>
     <string name="app_content_preview_trailers">Riproduci i trailer</string>
     <string name="app_content_preview_mute">Disattiva l’audio dei trailer</string>
     <string name="app_content_preview_mute_desc">Disattiva l’audio dei trailer riprodotti automaticamente. I trailer avviati con OK vengono riprodotti con l’audio.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">Meteo attuale</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widget</string>
+    <string name="show_widgets">Mostra widget</string>
     <string name="camera_preview_workflow">Flusso di anteprima della telecamera</string>
     <string name="camera_preview_trigger_device">Seleziona il dispositivo di attivazione</string>
     <string name="camera_preview_no_trigger_events">Nessun evento di attivazione supportato per questo dispositivo.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">Mostra gli ingressi televisivi</string>
     <string name="tv_inputs">Ingressi televisivi</string>
     <string name="tv_input_open_failed">Utilizza il pulsante Ingresso sul telecomando della TV per aprire questa sorgente.</string>
+    <string name="wizard_restore_title">Ripristinare un backup Couchy?</string>
+    <string name="wizard_customize_title">Come desideri configurare Couchy?</string>
+    <string name="wizard_customize">Personalizza il mio launcher</string>
+    <string name="wizard_use_defaults">Utilizza le impostazioni predefinite</string>
+    <string name="wizard_layout_title">Scegli il layout della schermata Home</string>
+    <string name="wizard_show_app_labels">Mostra le etichette delle app</string>
+    <string name="app_labels_description">Mostra il nome dell\'app sotto l\'icona nei riquadri senza banner.</string>
+    <string name="wizard_apps_title">Organizza le tue app</string>
+    <string name="wizard_apps_help">Mantieni le sezioni e l\'ordine delle app correnti oppure riordina le app installate.</string>
+    <string name="wizard_smart_home_title">Connetti Home Assistant</string>
+    <string name="wizard_smart_home_help">Accoppialo con il tuo telefono e scegli i preferiti. Potrai configurare i controlli avanzati in Casa intelligente in un secondo momento.</string>
+    <string name="wizard_widgets_help">Scegli i widget da aggiungere qui. Potrai modificarne l\'aspetto e il layout nei widget in un secondo momento. I tuoi widget mostreranno contenuti live una volta completata la configurazione.</string>
+    <string name="wizard_home_preview">Anteprima della schermata iniziale</string>
+    <string name="wizard_review_backup">Rivedi ed esegui il backup delle tue impostazioni</string>
+    <string name="wizard_backup_help">Salva queste impostazioni localmente o su Telegram oppure continua con la configurazione Home.</string>
+    <string name="wizard_skip_backup">Salta il backup</string>
+    <string name="wizard_cloud_unavailable">Telegram il backup su cloud non è disponibile su questa build.</string>
+    <string name="wizard_stay_couchy">Mantieni Couchy come launcher della schermata Home</string>
+    <string name="wizard_return_stock">Torna al launcher originale della TV</string>
+    <string name="wizard_fire_confirm_home">Quale launcher si apre quando premi il pulsante Home sul telecomando?</string>
+    <string name="wizard_fire_return_stock_help">Apri Home on Fire e disattiva Replace Home per utilizzare il launcher originale del televisore.</string>
+    <string name="wizard_restore_no">No, continua con la configurazione</string>
+    <string name="wizard_restore_yes">Sì, ripristina le impostazioni</string>
 </resources>

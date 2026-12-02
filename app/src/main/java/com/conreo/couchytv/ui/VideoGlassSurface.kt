@@ -32,12 +32,22 @@ internal fun VideoGlassSurface(
     player: ExoPlayer?,
     useFilter: Boolean,
     filterActive: Boolean,
+    texture: Boolean = false,
 ) {
     val host = LocalView.current
     if (Build.VERSION.SDK_INT >= 33 && useFilter && host.isHardwareAccelerated &&
         FilteredVideoSurface(player, filterActive)
     ) return
 
+    if (texture) {
+        AndroidView(
+            factory = { android.view.TextureView(it) },
+            modifier = Modifier.fillMaxSize(),
+            onRelease = { player?.clearVideoTextureView(it) },
+            update = { view -> player?.setVideoTextureView(view) },
+        )
+        return
+    }
     AndroidView(
         factory = ::SurfaceView,
         modifier = Modifier.fillMaxSize(),

@@ -14,15 +14,17 @@ import android.util.LruCache
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.net.URI
-import java.net.URL
 import java.nio.ByteBuffer
 import java.security.MessageDigest
+import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicLong
-import javax.net.ssl.HttpsURLConnection
 import kotlin.math.roundToInt
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.OkHttpClient
+import okhttp3.Request
 
 private const val MIN_WIDTH = 1920
 private const val MIN_HEIGHT = 1080
@@ -61,6 +63,12 @@ internal object TopShelfArtwork {
     private data class Cached(val image: Bitmap, val at: Long, val sharp: Boolean, val usedTmdb: Boolean)
     private data class Feed(val read: Long, val artwork: Set<String>)
 
+    private val artworkClient = OkHttpClient.Builder()
+        .followSslRedirects(false)
+        .connectTimeout(4, TimeUnit.SECONDS)
+        .readTimeout(4, TimeUnit.SECONDS)
+        .callTimeout(8, TimeUnit.SECONDS)
+        .build()
     private val lock = Any()
     private val feedReads = AtomicLong()
     private val active = mutableMapOf<String, Feed>()
@@ -214,12 +222,13 @@ internal object TopShelfArtwork {
         return try {
             val job = currentCoroutineContext()
             val source = if (uri.scheme == "https") {
-                val connection = URL(uri.toString()).openConnection() as HttpsURLConnection
-                val bytes = try {
-                    connection.connectTimeout = 4_000
-                    connection.readTimeout = 4_000
-                    if (connection.responseCode !in 200..299 || connection.contentLength > MAX_ART_BYTES) return null
-                    connection.inputStream.use { input ->
+                val url = uri.toString().toHttpUrlOrNull()?.takeIf {
+                    it.isHttps && it.username.isEmpty() && it.password.isEmpty()
+                } ?: return null
+                val bytes = artworkClient.newCall(Request.Builder().url(url).build()).execute().use { response ->
+                    val body = response.body ?: return null
+                    if (!response.isSuccessful || body.contentLength() > MAX_ART_BYTES) return null
+                    body.byteStream().use { input ->
                         val buffer = ByteArray(16 * 1024)
                         val output = ByteArrayOutputStream()
                         while (true) {
@@ -231,8 +240,6 @@ internal object TopShelfArtwork {
                         }
                         output.toByteArray()
                     }
-                } finally {
-                    connection.disconnect()
                 }
                 ImageDecoder.createSource(ByteBuffer.wrap(bytes))
             } else ImageDecoder.createSource(context.contentResolver, uri)

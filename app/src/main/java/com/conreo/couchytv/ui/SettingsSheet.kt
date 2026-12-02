@@ -910,107 +910,116 @@ private fun DisplayScreen(
     }
     SettingsPage {
         SettingsTitle(stringResource(R.string.item_display))
-        SettingsSectionLabel(stringResource(R.string.section_layout).uppercase())
-        val f = initialFocus()
-        SelectorRow(
-            modifier = Modifier.focusRequester(f),
-            label = stringResource(R.string.view_mode),
-            value = listOf(stringResource(R.string.mode_carousel), stringResource(R.string.mode_grid), stringResource(R.string.mode_dock))[config.layout.coerceIn(0, 2)],
-            description = when (config.layout) {
-                LAYOUT_GRID -> stringResource(R.string.mode_grid_desc)
-                LAYOUT_DOCK -> stringResource(R.string.mode_dock_desc)
-                else -> stringResource(R.string.mode_carousel_desc)
-            },
-            steps = 3,
-            current = config.layout.coerceIn(0, 2),
-            onSelect = { v -> update { it.copy(layout = v) } },
-        )
-        DimmingSelector(config.scrimMode) { mode -> update { it.copy(scrimMode = mode) } }
-        val glassStyle = resolveGlassStyle(config.glassStyle)
-        SelectorRow(
-            label = stringResource(R.string.glass_style),
-            value = stringResource(
-                if (glassStyle == GLASS_STYLE_LIQUID) R.string.glass_liquid else R.string.glass_transparent,
-            ),
-            description = stringResource(R.string.glass_liquid_hint),
-            steps = 2,
-            current = glassStyle,
-            onSelect = { style -> update { it.copy(glassStyle = style) } },
-        )
-        GlassTintSelector(config.glassTintPercent) { percent -> update { it.copy(glassTintPercent = percent) } }
-        val accentIndex = config.accent.coerceIn(ACCENTS.indices)
-        val accent = ACCENTS[accentIndex]
-        SelectorRow(
-            label = stringResource(R.string.accent_color),
-            value = stringResource(accent.label),
-            steps = ACCENTS.size,
-            current = accentIndex,
-            onSelect = { index -> update { it.copy(accent = index) } },
-            swatch = accent.color,
-        )
-        val ringWidthLabels = listOf(R.string.size_s, R.string.size_medium, R.string.size_l)
-        val ringWidthIndex = config.focusRingWidth.coerceIn(ringWidthLabels.indices)
-        SelectorRow(
-            label = stringResource(R.string.focus_ring_width),
-            value = stringResource(ringWidthLabels[ringWidthIndex]),
-            steps = ringWidthLabels.size,
-            current = ringWidthIndex,
-            onSelect = { index -> update { it.copy(focusRingWidth = index) } },
-        )
-        // Section names are only drawn in carousel/grid — hide the toggle in dock.
-        if (config.layout != LAYOUT_DOCK) {
-            SettingsSectionLabel(stringResource(R.string.section_elements).uppercase())
-            SettingsItem(
-                onClick = { update { it.copy(showCategoryNames = !it.showCategoryNames) } },
-                headlineContent = { Text(stringResource(R.string.section_names_label)) },
-                trailingContent = { CheckMark(checked = config.showCategoryNames) },
-            )
-        }
-        SettingsSectionLabel(stringResource(R.string.section_size).uppercase())
-        run {
-            val labels = listOf(stringResource(R.string.scale_auto), "75%", "90%", "100%", "115%", "130%")
-            val idx = config.uiScale.coerceIn(0, labels.size - 1)
-            SelectorRow(
-                label = stringResource(R.string.ui_scale),
-                value = labels[idx],
-                description = if (idx == 0) stringResource(R.string.ui_scale_auto_sub) else null,
-                steps = labels.size,
-                current = idx,
-                onSelect = { v -> update { it.copy(uiScale = v) } },
-            )
-        }
-        SelectorRow(
-            label = stringResource(R.string.roundness),
-            value = listOf(stringResource(R.string.size_xs), stringResource(R.string.size_s), stringResource(R.string.size_n), stringResource(R.string.size_l), stringResource(R.string.size_xl))[config.cornerRadius.coerceIn(0, 4)],
-            steps = 5,
-            current = config.cornerRadius.coerceIn(0, 4),
-            onSelect = { v -> update { it.copy(cornerRadius = v) } },
-        )
-        val iconSizes = listOf(
-            ICON_SCALE_EXTRA_SMALL to R.string.icon_size_extra_small,
-            0 to R.string.icon_size_compact,
-            1 to R.string.size_s,
-            2 to R.string.size_n,
-            3 to R.string.size_l,
-            4 to R.string.size_xl,
-        )
-        val iconSizeIndex = iconSizes.indexOfFirst { it.first == config.iconScale }
-            .takeIf { it >= 0 } ?: (config.iconScale.coerceIn(0, 4) + 1)
-        SelectorRow(
-            label = stringResource(R.string.icon_size),
-            value = stringResource(iconSizes[iconSizeIndex].second),
-            steps = iconSizes.size,
-            current = iconSizeIndex,
-            onSelect = { index -> update { it.copy(iconScale = iconSizes[index].first) } },
-        )
-        SelectorRow(
-            label = stringResource(R.string.spacing),
-            value = listOf(stringResource(R.string.size_xs), stringResource(R.string.size_s), stringResource(R.string.size_n), stringResource(R.string.size_l), stringResource(R.string.size_xl))[config.spacing.coerceIn(0, 4)],
-            steps = 5,
-            current = config.spacing.coerceIn(0, 4),
-            onSelect = { v -> update { it.copy(spacing = v) } },
+        DisplayControls(config, Modifier.focusRequester(initialFocus()), ::update)
+    }
+}
+
+@Composable
+internal fun DisplayControls(
+    config: LauncherConfig,
+    layoutModifier: Modifier,
+    update: ((LauncherConfig) -> LauncherConfig) -> Unit,
+) {
+    SettingsSectionLabel(stringResource(R.string.section_layout).uppercase())
+    SelectorRow(
+        modifier = layoutModifier,
+        label = stringResource(R.string.view_mode),
+        value = listOf(stringResource(R.string.mode_carousel), stringResource(R.string.mode_grid), stringResource(R.string.mode_dock))[config.layout.coerceIn(0, 2)],
+        description = when (config.layout) {
+            LAYOUT_GRID -> stringResource(R.string.mode_grid_desc)
+            LAYOUT_DOCK -> stringResource(R.string.mode_dock_desc)
+            else -> stringResource(R.string.mode_carousel_desc)
+        },
+        steps = 3,
+        current = config.layout.coerceIn(0, 2),
+        onSelect = { v -> update { it.copy(layout = v) } },
+    )
+    DimmingSelector(config.scrimMode) { mode -> update { it.copy(scrimMode = mode) } }
+    val glassStyle = resolveGlassStyle(config.glassStyle)
+    SelectorRow(
+        label = stringResource(R.string.glass_style),
+        value = stringResource(
+            if (glassStyle == GLASS_STYLE_LIQUID) R.string.glass_liquid else R.string.glass_transparent,
+        ),
+        description = stringResource(R.string.glass_liquid_hint),
+        steps = 2,
+        current = glassStyle,
+        onSelect = { style -> update { it.copy(glassStyle = style) } },
+    )
+    GlassTintSelector(config.glassTintPercent) { percent -> update { it.copy(glassTintPercent = percent) } }
+    val accentIndex = config.accent.coerceIn(ACCENTS.indices)
+    val accent = ACCENTS[accentIndex]
+    SelectorRow(
+        label = stringResource(R.string.accent_color),
+        value = stringResource(accent.label),
+        steps = ACCENTS.size,
+        current = accentIndex,
+        onSelect = { index -> update { it.copy(accent = index) } },
+        swatch = accent.color,
+    )
+    val ringWidthLabels = listOf(R.string.size_s, R.string.size_medium, R.string.size_l)
+    val ringWidthIndex = config.focusRingWidth.coerceIn(ringWidthLabels.indices)
+    SelectorRow(
+        label = stringResource(R.string.focus_ring_width),
+        value = stringResource(ringWidthLabels[ringWidthIndex]),
+        steps = ringWidthLabels.size,
+        current = ringWidthIndex,
+        onSelect = { index -> update { it.copy(focusRingWidth = index) } },
+    )
+    SettingsSectionLabel(stringResource(R.string.section_elements).uppercase())
+    AppLabelsSetting(config.showAppLabels) { update { it.copy(showAppLabels = !it.showAppLabels) } }
+    // Section names are only drawn in carousel/grid — hide the toggle in dock.
+    if (config.layout != LAYOUT_DOCK) {
+        SettingsItem(
+            onClick = { update { it.copy(showCategoryNames = !it.showCategoryNames) } },
+            headlineContent = { Text(stringResource(R.string.section_names_label)) },
+            trailingContent = { CheckMark(checked = config.showCategoryNames) },
         )
     }
+    SettingsSectionLabel(stringResource(R.string.section_size).uppercase())
+    run {
+        val labels = listOf(stringResource(R.string.scale_auto), "75%", "90%", "100%", "115%", "130%")
+        val idx = config.uiScale.coerceIn(0, labels.size - 1)
+        SelectorRow(
+            label = stringResource(R.string.ui_scale),
+            value = labels[idx],
+            description = if (idx == 0) stringResource(R.string.ui_scale_auto_sub) else null,
+            steps = labels.size,
+            current = idx,
+            onSelect = { v -> update { it.copy(uiScale = v) } },
+        )
+    }
+    SelectorRow(
+        label = stringResource(R.string.roundness),
+        value = listOf(stringResource(R.string.size_xs), stringResource(R.string.size_s), stringResource(R.string.size_n), stringResource(R.string.size_l), stringResource(R.string.size_xl))[config.cornerRadius.coerceIn(0, 4)],
+        steps = 5,
+        current = config.cornerRadius.coerceIn(0, 4),
+        onSelect = { v -> update { it.copy(cornerRadius = v) } },
+    )
+    val iconSizes = listOf(
+        ICON_SCALE_EXTRA_SMALL to R.string.icon_size_extra_small,
+        0 to R.string.icon_size_compact,
+        1 to R.string.size_s,
+        2 to R.string.size_n,
+        3 to R.string.size_l,
+        4 to R.string.size_xl,
+    )
+    val iconSizeIndex = iconSizes.indexOfFirst { it.first == config.iconScale }
+        .takeIf { it >= 0 } ?: (config.iconScale.coerceIn(0, 4) + 1)
+    SelectorRow(
+        label = stringResource(R.string.icon_size),
+        value = stringResource(iconSizes[iconSizeIndex].second),
+        steps = iconSizes.size,
+        current = iconSizeIndex,
+        onSelect = { index -> update { it.copy(iconScale = iconSizes[index].first) } },
+    )
+    SelectorRow(
+        label = stringResource(R.string.spacing),
+        value = listOf(stringResource(R.string.size_xs), stringResource(R.string.size_s), stringResource(R.string.size_n), stringResource(R.string.size_l), stringResource(R.string.size_xl))[config.spacing.coerceIn(0, 4)],
+        steps = 5,
+        current = config.spacing.coerceIn(0, 4),
+        onSelect = { v -> update { it.copy(spacing = v) } },
+    )
 }
 
 /**

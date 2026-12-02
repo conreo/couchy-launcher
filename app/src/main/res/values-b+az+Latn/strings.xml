@@ -391,6 +391,7 @@
     <string name="app_content_preview">Tətbiqlərdən məzmunu önizləyin</string>
     <string name="app_content_preview_toggle">Tətbiq məzmununun önizləməsini aktivləşdirin</string>
     <string name="app_content_preview_desc">Vurğulanmış tətbiq tərəfindən paylaşılan film və TV sənət əsərlərini göstərin. Seçdiyiniz divar kağızı heç bir önizləmə mövcud olmadıqda görünən qalır.</string>
+    <string name="wizard_content_preview_help">Yalnız məzmunun önizləməsini dəstəkləyən proqramlar vurğulandıqda film və TV sənət əsərlərini göstərə bilər. Bu demo nümunə sənət əsərindən istifadə edir.</string>
     <string name="app_content_preview_trailers">Treylerləri oynayın</string>
     <string name="app_content_preview_mute">Treylerləri susdurun</string>
     <string name="app_content_preview_mute_desc">Avtomatik oynayan treylerləri səssizləşdirir. OK ilə başladığınız treylerlər səslə oynayır.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Cari hava</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Vidjetlər</string>
+    <string name="show_widgets">Vidjetləri göstərin</string>
     <string name="camera_preview_workflow">Kamera önbaxış iş axını</string>
     <string name="camera_preview_trigger_device">Tətikləyici cihazı seçin</string>
     <string name="camera_preview_no_trigger_events">Bu cihaz üçün dəstəklənən tətikləyici hadisə yoxdur.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Televiziya girişlərini göstərin</string>
     <string name="tv_inputs">Televiziya girişləri</string>
     <string name="tv_input_open_failed">Bu mənbəyi açmaq üçün televizorunuzun pultunda Daxiletmə düyməsini istifadə edin.</string>
+    <string name="wizard_restore_title">Couchy yedəkləməsi bərpa edilsin?</string>
+    <string name="wizard_customize_title">Couchy-ı necə qurmaq istərdiniz?</string>
+    <string name="wizard_customize">Başlatıcımı fərdiləşdirin</string>
+    <string name="wizard_use_defaults">Standart parametrlərdən istifadə edin</string>
+    <string name="wizard_layout_title">Əsas ekranın tərtibatını seçin</string>
+    <string name="wizard_show_app_labels">Tətbiq etiketlərini göstərin</string>
+    <string name="app_labels_description">Proqram adını bannersiz plitələrdəki ikonasının altında göstərir.</string>
+    <string name="wizard_apps_title">Tətbiqlərinizi təşkil edin</string>
+    <string name="wizard_apps_help">Cari bölmələri və proqram sırasını qoruyun və ya quraşdırılmış tətbiqlərinizi yenidən sıralayın.</string>
+    <string name="wizard_smart_home_title">Qoşun Home Assistant</string>
+    <string name="wizard_smart_home_help">Telefonunuzla cütləşdirin və sevimliləri seçin. Daha sonra Ağıllı evdə qabaqcıl nəzarətləri quraşdıra bilərsiniz.</string>
+    <string name="wizard_widgets_help">Bura əlavə etmək üçün vidjetləri seçin. Daha sonra Vidcetlərdə onların görünüşünü və tərtibatını dəyişə bilərsiniz. Quraşdırma tamamlandıqda vidcetləriniz canlı məzmun göstərəcək.</string>
+    <string name="wizard_home_preview">Əsas ekrana baxış</string>
+    <string name="wizard_review_backup">Parametrlərinizi nəzərdən keçirin və yedəkləyin</string>
+    <string name="wizard_backup_help">Bu parametrləri yerli və ya Telegram-da yadda saxlayın və ya Ev quraşdırmasına davam edin.</string>
+    <string name="wizard_skip_backup">Yedəkləməni keçin</string>
+    <string name="wizard_cloud_unavailable">Telegram bulud ehtiyat nüsxəsi bu quruluşda əlçatan deyil.</string>
+    <string name="wizard_stay_couchy">Couchy-ı Əsas ekran başlatıcısı kimi saxlayın</string>
+    <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
+    <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
+    <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
+    <string name="wizard_restore_no">Xeyr, quraşdırma ilə davam edin</string>
+    <string name="wizard_restore_yes">Bəli, parametrləri bərpa edin</string>
 </resources>

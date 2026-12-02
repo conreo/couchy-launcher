@@ -280,6 +280,7 @@
     <string name="app_content_preview">ऐप की सामग्री का पूर्वावलोकन</string>
     <string name="app_content_preview_toggle">ऐप का पूर्वावलोकन चालू करें</string>
     <string name="app_content_preview_desc">हाइलाइट किए गए ऐप की साझा की गई फ़िल्मों और टीवी शो की तस्वीरें दिखाएँ। पूर्वावलोकन उपलब्ध न होने पर चुना गया वॉलपेपर दिखता रहेगा।</string>
+    <string name="wizard_content_preview_help">केवल सामग्री पूर्वावलोकन का समर्थन करने वाले ऐप्स ही हाइलाइट होने पर मूवी और टीवी कलाकृति दिखा सकते हैं। यह डेमो नमूना कलाकृति का उपयोग करता है।</string>
     <string name="app_content_preview_trailers">ट्रेलर चलाएँ</string>
     <string name="app_content_preview_mute">ट्रेलर की आवाज़ बंद करें</string>
     <string name="app_content_preview_mute_desc">अपने आप चलने वाले ट्रेलर म्यूट हो जाते हैं। ठीक है दबाकर शुरू किए गए ट्रेलर आवाज़ के साथ चलते हैं।</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">अभी का मौसम</string>
     <string name="widget_wifi">वाई-फ़ाई</string>
     <string name="widgets">विजेट</string>
+    <string name="show_widgets">विजेट दिखाएँ</string>
     <string name="camera_preview_workflow">कैमरा पूर्वावलोकन वर्कफ़्लो</string>
     <string name="camera_preview_trigger_device">ट्रिगर डिवाइस चुनें</string>
     <string name="camera_preview_no_trigger_events">इस डिवाइस के लिए कोई समर्थित ट्रिगर इवेंट नहीं है।</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">टेलीविज़न इनपुट दिखाएँ</string>
     <string name="tv_inputs">टेलीविजन इनपुट</string>
     <string name="tv_input_open_failed">इस स्रोत को खोलने के लिए अपने टीवी रिमोट पर इनपुट बटन का उपयोग करें।</string>
+    <string name="wizard_restore_title">Couchy बैकअप पुनर्स्थापित करें?</string>
+    <string name="wizard_customize_title">आप Couchy कैसे स्थापित करना चाहेंगे?</string>
+    <string name="wizard_customize">मेरे लॉन्चर को अनुकूलित करें</string>
+    <string name="wizard_use_defaults">डिफ़ॉल्ट सेटिंग्स का उपयोग करें</string>
+    <string name="wizard_layout_title">होम स्क्रीन का लेआउट चुनें</string>
+    <string name="wizard_show_app_labels">ऐप लेबल दिखाएं</string>
+    <string name="app_labels_description">बिना किसी बैनर के टाइल्स पर इसके आइकन के नीचे ऐप का नाम दिखाता है।</string>
+    <string name="wizard_apps_title">अपने ऐप्स व्यवस्थित करें</string>
+    <string name="wizard_apps_help">वर्तमान अनुभाग और ऐप क्रम बनाए रखें, या अपने इंस्टॉल किए गए ऐप्स को पुन: व्यवस्थित करें।</string>
+    <string name="wizard_smart_home_title">कनेक्ट करें Home Assistant</string>
+    <string name="wizard_smart_home_help">अपने फ़ोन के साथ युग्मित करें और पसंदीदा चुनें। आप बाद में स्मार्ट होम में उन्नत नियंत्रण सेट कर सकते हैं।</string>
+    <string name="wizard_widgets_help">यहां जोड़ने के लिए विजेट चुनें. आप बाद में विजेट्स में उनका स्वरूप और लेआउट बदल सकते हैं। सेटअप पूरा होने पर आपके विजेट लाइव सामग्री दिखाएंगे।</string>
+    <string name="wizard_home_preview">होम स्क्रीन पूर्वावलोकन</string>
+    <string name="wizard_review_backup">अपनी सेटिंग्स की समीक्षा करें और उसका बैकअप लें</string>
+    <string name="wizard_backup_help">इन सेटिंग्स को स्थानीय रूप से या Telegram में सहेजें, या होम सेटअप पर जारी रखें।</string>
+    <string name="wizard_skip_backup">बैकअप छोड़ें</string>
+    <string name="wizard_cloud_unavailable">Telegram इस बिल्ड पर क्लाउड बैकअप उपलब्ध नहीं है।</string>
+    <string name="wizard_stay_couchy">Couchy को होम स्क्रीन लॉन्चर के रूप में रखें</string>
+    <string name="wizard_return_stock">टीवी के मूल लॉन्चर पर लौटें</string>
+    <string name="wizard_fire_confirm_home">जब आप रिमोट पर होम बटन दबाते हैं तो कौन सा लॉन्चर खुलता है?</string>
+    <string name="wizard_fire_return_stock_help">टीवी के मूल लॉन्चर का उपयोग करने के लिए Home on Fire खोलें और Replace Home को अक्षम करें।</string>
+    <string name="wizard_restore_no">नहीं, सेटअप जारी रखें</string>
+    <string name="wizard_restore_yes">हाँ, सेटिंग्स पुनर्स्थापित करें</string>
 </resources>

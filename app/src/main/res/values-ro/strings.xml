@@ -391,6 +391,7 @@
     <string name="app_content_preview">Previzualizează conținutul din aplicații</string>
     <string name="app_content_preview_toggle">Activați previzualizarea conținutului aplicației</string>
     <string name="app_content_preview_desc">Afișați imagini de film și TV partajate de aplicația evidențiată. Tapetul selectat rămâne vizibil atunci când nu este disponibilă nicio previzualizare.</string>
+    <string name="wizard_content_preview_help">Numai aplicațiile care acceptă previzualizările conținutului pot afișa imagini de film și TV atunci când sunt evidențiate. Această demonstrație folosește exemple de ilustrare.</string>
     <string name="app_content_preview_trailers">Joacă remorci</string>
     <string name="app_content_preview_mute">Dezactivați remorci</string>
     <string name="app_content_preview_mute_desc">Dezactivează remorcile care se redă automat. Trailerele pe care le începeți cu OK joacă cu sunet.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Vremea actuală</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgeturi</string>
+    <string name="show_widgets">Afișați widget-uri</string>
     <string name="camera_preview_workflow">Flux de previzualizare a camerei</string>
     <string name="camera_preview_trigger_device">Alege dispozitivul declanșator</string>
     <string name="camera_preview_no_trigger_events">Acest dispozitiv nu are evenimente declanșatoare acceptate.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Afișați intrările de televiziune</string>
     <string name="tv_inputs">Intrări de televiziune</string>
     <string name="tv_input_open_failed">Utilizați butonul de intrare de pe telecomanda televizorului pentru a deschide această sursă.</string>
+    <string name="wizard_restore_title">Restabiliți o copie de rezervă Couchy?</string>
+    <string name="wizard_customize_title">Cum ați dori să configurați Couchy?</string>
+    <string name="wizard_customize">Personalizează-mi lansatorul</string>
+    <string name="wizard_use_defaults">Utilizați setările implicite</string>
+    <string name="wizard_layout_title">Alegeți aspectul ecranului de pornire</string>
+    <string name="wizard_show_app_labels">Afișați etichetele aplicațiilor</string>
+    <string name="app_labels_description">Afișează numele aplicației sub pictograma acesteia pe plăci fără banner.</string>
+    <string name="wizard_apps_title">Organizați-vă aplicațiile</string>
+    <string name="wizard_apps_help">Păstrați secțiunile curente și ordinea aplicațiilor sau reordonați aplicațiile instalate.</string>
+    <string name="wizard_smart_home_title">Conectați Home Assistant</string>
+    <string name="wizard_smart_home_help">Asociați-vă cu telefonul și alegeți preferatele. Mai târziu, puteți configura comenzi avansate în Smart Home.</string>
+    <string name="wizard_widgets_help">Alegeți widget-uri pe care să le adăugați aici. Le puteți modifica aspectul și aspectul în Widgeturi mai târziu. Widgeturile dvs. vor afișa conținut live când configurarea este finalizată.</string>
+    <string name="wizard_home_preview">Previzualizarea ecranului de pornire</string>
+    <string name="wizard_review_backup">Examinați și faceți copii de rezervă ale setărilor</string>
+    <string name="wizard_backup_help">Salvați aceste setări local sau în Telegram sau continuați la Configurare Acasă.</string>
+    <string name="wizard_skip_backup">Omite backup</string>
+    <string name="wizard_cloud_unavailable">Backup-ul în cloud Telegram nu este disponibil pentru această versiune.</string>
+    <string name="wizard_stay_couchy">Păstrați Couchy ca lansator de ecran de pornire</string>
+    <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
+    <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
+    <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
+    <string name="wizard_restore_no">Nu, continuați cu configurarea</string>
+    <string name="wizard_restore_yes">Da, restabiliți setările</string>
 </resources>

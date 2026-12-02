@@ -391,6 +391,7 @@
     <string name="app_content_preview">پیش نمایش محتوای برنامه ها</string>
     <string name="app_content_preview_toggle">پیش نمایش محتوای برنامه را فعال کنید</string>
     <string name="app_content_preview_desc">نمایش آثار هنری فیلم و تلویزیون به اشتراک گذاشته شده توسط برنامه برجسته. وقتی هیچ پیش نمایشی در دسترس نباشد، کاغذدیواری انتخابی شما قابل مشاهده می ماند.</string>
+    <string name="wizard_content_preview_help">فقط برنامه‌هایی که از پیش‌نمایش محتوا پشتیبانی می‌کنند، می‌توانند آثار هنری فیلم و تلویزیون را در صورت برجسته شدن نشان دهند. این دمو از نمونه کارهای هنری استفاده می کند.</string>
     <string name="app_content_preview_trailers">پخش تریلر</string>
     <string name="app_content_preview_mute">بی‌صدا کردن تریلرها</string>
     <string name="app_content_preview_mute_desc">تریلرهایی که به صورت خودکار پخش می شوند را بی صدا می کند. تریلرهایی که با OK شروع می‌کنید با صدا پخش می‌شوند.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">آب و هوای فعلی</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ابزارک ها</string>
+    <string name="show_widgets">نمایش ویجت ها</string>
     <string name="camera_preview_workflow">گردش کار پیش‌نمایش دوربین</string>
     <string name="camera_preview_trigger_device">انتخاب دستگاه محرک</string>
     <string name="camera_preview_no_trigger_events">این دستگاه رویداد محرک پشتیبانی‌شده‌ای ندارد.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">نمایش ورودی های تلویزیون</string>
     <string name="tv_inputs">ورودی های تلویزیون</string>
     <string name="tv_input_open_failed">برای باز کردن این منبع از دکمه ورودی روی کنترل تلویزیون خود استفاده کنید.</string>
+    <string name="wizard_restore_title">یک نسخه پشتیبان Couchy بازیابی شود؟</string>
+    <string name="wizard_customize_title">چگونه می خواهید Couchy را راه اندازی کنید؟</string>
+    <string name="wizard_customize">لانچر من را سفارشی کنید</string>
+    <string name="wizard_use_defaults">از تنظیمات پیش فرض استفاده کنید</string>
+    <string name="wizard_layout_title">طرح بندی صفحه اصلی را انتخاب کنید</string>
+    <string name="wizard_show_app_labels">نمایش برچسب های برنامه</string>
+    <string name="app_labels_description">نام برنامه را در زیر نماد آن روی کاشی‌ها بدون بنر نشان می‌دهد.</string>
+    <string name="wizard_apps_title">برنامه های خود را سازماندهی کنید</string>
+    <string name="wizard_apps_help">بخش‌های فعلی و ترتیب برنامه‌ها را حفظ کنید یا برنامه‌های نصب‌شده خود را دوباره ترتیب دهید.</string>
+    <string name="wizard_smart_home_title">اتصال Home Assistant</string>
+    <string name="wizard_smart_home_help">با تلفن خود جفت کنید و موارد دلخواه را انتخاب کنید. بعداً می‌توانید کنترل‌های پیشرفته را در خانه هوشمند تنظیم کنید.</string>
+    <string name="wizard_widgets_help">ویجت هایی را برای افزودن در اینجا انتخاب کنید. بعداً می توانید ظاهر و چیدمان آنها را در ابزارک ها تغییر دهید. وقتی راه‌اندازی کامل شد، ویجت‌های شما محتوای زنده را نشان می‌دهند.</string>
+    <string name="wizard_home_preview">پیش نمایش صفحه اصلی</string>
+    <string name="wizard_review_backup">تنظیمات خود را بررسی و پشتیبان بگیرید</string>
+    <string name="wizard_backup_help">این تنظیمات را به صورت محلی یا در Telegram ذخیره کنید یا به تنظیمات Home ادامه دهید.</string>
+    <string name="wizard_skip_backup">رد شدن از پشتیبان گیری</string>
+    <string name="wizard_cloud_unavailable">پشتیبان‌گیری ابری Telegram در این ساختنی در دسترس نیست.</string>
+    <string name="wizard_stay_couchy">Couchy را به عنوان راه‌انداز صفحه اصلی نگه دارید</string>
+    <string name="wizard_return_stock">به لانچر اصلی تلویزیون برگردید</string>
+    <string name="wizard_fire_confirm_home">با فشار دادن دکمه Home روی کنترل از راه دور، کدام لانچر باز می شود؟</string>
+    <string name="wizard_fire_return_stock_help">Home on Fire را باز کنید و Replace Home را غیرفعال کنید تا از راه‌انداز اصلی تلویزیون استفاده کنید.</string>
+    <string name="wizard_restore_no">نه، راه‌اندازی را ادامه دهید</string>
+    <string name="wizard_restore_yes">بله، تنظیمات را بازیابی کنید</string>
 </resources>

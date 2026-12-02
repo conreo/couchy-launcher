@@ -280,6 +280,7 @@
     <string name="app_content_preview">معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_toggle">تفعيل معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_desc">عرض صور الأفلام والمسلسلات التي يشاركها التطبيق المحدد. تظل الخلفية المختارة ظاهرة عند عدم توفر معاينة.</string>
+    <string name="wizard_content_preview_help">يمكن للتطبيقات التي تدعم معاينات المحتوى فقط عرض الأفلام والأعمال الفنية التلفزيونية عند تمييزها. يستخدم هذا العرض التوضيحي عينة من الأعمال الفنية.</string>
     <string name="app_content_preview_trailers">تشغيل المقاطع الدعائية</string>
     <string name="app_content_preview_mute">كتم صوت المقاطع الدعائية</string>
     <string name="app_content_preview_mute_desc">يكتم صوت المقاطع الدعائية التي تبدأ تلقائيًا. تُشغَّل المقاطع التي تبدأها بزر موافق بالصوت.</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">الطقس الآن</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">الأدوات</string>
+    <string name="show_widgets">إظهار الحاجيات</string>
     <string name="camera_preview_workflow">سير عمل معاينة الكاميرا</string>
     <string name="camera_preview_trigger_device">اختر جهاز التشغيل</string>
     <string name="camera_preview_no_trigger_events">لا توجد أحداث تشغيل مدعومة لهذا الجهاز.</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">عرض مدخلات التلفزيون</string>
     <string name="tv_inputs">مدخلات التلفاز</string>
     <string name="tv_input_open_failed">استخدم زر الإدخال الموجود بجهاز التحكم عن بعد الخاص بالتلفزيون لفتح هذا المصدر.</string>
+    <string name="wizard_restore_title">هل تريد استعادة النسخة الاحتياطية Couchy؟</string>
+    <string name="wizard_customize_title">كيف تريد إعداد Couchy؟</string>
+    <string name="wizard_customize">تخصيص قاذفة بلدي</string>
+    <string name="wizard_use_defaults">استخدم الإعدادات الافتراضية</string>
+    <string name="wizard_layout_title">اختر تخطيط الشاشة الرئيسية</string>
+    <string name="wizard_show_app_labels">إظهار تسميات التطبيق</string>
+    <string name="app_labels_description">يظهر اسم التطبيق أسفل أيقونته على المربعات بدون لافتة.</string>
+    <string name="wizard_apps_title">تنظيم تطبيقاتك</string>
+    <string name="wizard_apps_help">احتفظ بالأقسام الحالية وترتيب التطبيقات، أو أعد ترتيب التطبيقات المثبتة.</string>
+    <string name="wizard_smart_home_title">توصيل Home Assistant</string>
+    <string name="wizard_smart_home_help">قم بالاقتران بهاتفك واختر المفضلة. يمكنك إعداد عناصر تحكم متقدمة في المنزل الذكي لاحقًا.</string>
+    <string name="wizard_widgets_help">اختر الأدوات لإضافتها هنا. يمكنك تغيير مظهرها وتخطيطها في الأدوات لاحقًا. ستعرض عناصر واجهة المستخدم الخاصة بك المحتوى المباشر عند اكتمال الإعداد.</string>
+    <string name="wizard_home_preview">معاينة الشاشة الرئيسية</string>
+    <string name="wizard_review_backup">قم بمراجعة الإعدادات الخاصة بك وعمل نسخة احتياطية منها</string>
+    <string name="wizard_backup_help">احفظ هذه الإعدادات محليًا أو في Telegram، أو تابع إلى إعداد المنزل.</string>
+    <string name="wizard_skip_backup">تخطي النسخ الاحتياطي</string>
+    <string name="wizard_cloud_unavailable">Telegram النسخ الاحتياطي السحابي غير متاح في هذا الإصدار.</string>
+    <string name="wizard_stay_couchy">احتفظ بـ Couchy كمشغل للشاشة الرئيسية</string>
+    <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
+    <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
+    <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
+    <string name="wizard_restore_no">لا، تابع الإعداد</string>
+    <string name="wizard_restore_yes">نعم، استعادة الإعدادات</string>
 </resources>

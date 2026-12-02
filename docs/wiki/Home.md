@@ -8,7 +8,7 @@ All illustrations use fictional apps, locations, and devices. The screens are mo
 
 | Start here | What you can learn |
 |---|---|
-| [Install and first-run setup](Install-and-Setup.md) | Sideload the APK, choose a language, and optionally replace Android Home |
+| [Install and first-run setup](Install-and-Setup.md) | Install on Android TV, Google TV, or Fire TV and choose defaults, customization, or restore |
 | [Home, apps, and sections](Home-Apps-and-Sections.md) | Navigate with the remote, organize apps, customize artwork, and lock apps |
 | [Display, wallpaper, and media](Display-and-Wallpaper.md) | Tune layout, glass, focus, aerial playback, and local or SMB media |
 | [Status bar and weather](Status-Bar-and-Weather.md) | Set the clock, VPN shortcut, weather location, and forecast style |

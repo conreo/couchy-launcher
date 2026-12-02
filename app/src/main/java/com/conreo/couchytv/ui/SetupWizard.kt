@@ -1,7 +1,5 @@
 package com.conreo.couchytv.ui
 
-import android.content.Context
-import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -24,12 +22,12 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -44,6 +42,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.tv.material3.Icon
+import androidx.tv.material3.LocalContentColor
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.SurfaceDefaults
@@ -54,115 +53,177 @@ import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.LANGUAGES
 import com.conreo.couchytv.data.LANGUAGE_REGIONS
 import com.conreo.couchytv.data.LauncherConfig
-import com.conreo.couchytv.data.WeatherLocation
+import com.conreo.couchytv.data.AppEntry
+import com.conreo.couchytv.data.ConfigStore
+import com.conreo.couchytv.data.homeAssistantUrl
+import com.conreo.couchytv.data.withWizardDefaults
 import java.io.IOException
 import java.util.Locale
 import kotlinx.coroutines.launch
 
+internal enum class WizardStage {
+    Language, Restore, RestoreSource, Path, Layout, Wallpaper, Apps, Status, Weather, Content, SmartHome, Widgets, Backup, Home;
+
+    val preview: Boolean get() = this in Layout..Backup
+}
+
 @Composable
 internal fun SetupWizard(
     config: LauncherConfig,
+    apps: List<AppEntry>,
+    store: ConfigStore,
     saving: Boolean,
+    rerun: Boolean,
     languageApplied: Boolean,
     useInitialIpLocation: Boolean,
-    onChooseLanguage: suspend (String) -> Unit,
-    onConfigureWeather: suspend (WeatherLocation?) -> Unit,
-    onDone: (pressHome: Boolean, vpnPackage: String?, openHomeOnFire: Boolean) -> Unit,
+    pendingRestoreReview: Long?,
+    isAppLocked: (String) -> Boolean,
+    onDone: (pressHome: Boolean, openHomeOnFire: Boolean) -> Unit,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var step by rememberSaveable { mutableIntStateOf(0) }
-    LaunchedEffect(step) { BetaDiagnostics.event("Setup wizard step=${step + 1}") }
-    var vpnPackage by rememberSaveable { mutableStateOf(config.vpnApp.takeIf { config.showVpnButton }) }
-    var pendingLanguage by rememberSaveable { mutableStateOf<String?>(null) }
+    var route by rememberSaveable { mutableStateOf(arrayListOf(WizardStage.Language.name)) }
+    val stage = WizardStage.valueOf(route.last())
+    var restore by rememberSaveable { mutableStateOf(false) }
+    var customize by rememberSaveable { mutableStateOf(true) }
     var choosingLanguage by rememberSaveable { mutableStateOf(false) }
-    BackHandler(enabled = step == 1 || step == 2) { step-- }
-
-    // Wait for the recreated activity to attach the new resources and direction
-    // before drawing the next question. The pending choice survives recreation.
-    LaunchedEffect(pendingLanguage, config.language, languageApplied) {
-        if (pendingLanguage == config.language && languageApplied) {
-            step = 1
-            pendingLanguage = null
+    var restored by rememberSaveable { mutableStateOf(false) }
+    var defaultsInProgress by remember { mutableStateOf(false) }
+    var weatherDraft by remember { mutableStateOf<WizardWeatherDraft?>(null) }
+    fun next(target: WizardStage) {
+        if (route.last() == stage.name) route = ArrayList(route + target.name)
+    }
+    fun back() {
+        if (route.size > 1 && route.last() == stage.name && pendingRestoreReview == null && !defaultsInProgress) {
+            route = ArrayList(route.dropLast(1))
         }
     }
-    fun selectLanguage(language: String) {
-        if (pendingLanguage != null) return
-        choosingLanguage = false
-        pendingLanguage = language
-        if (language == config.language) return
-        scope.launch {
-            try {
-                onChooseLanguage(language)
-            } catch (_: IOException) {
-                pendingLanguage = null
-                Actions.toast(context, context.getString(R.string.toast_config_save_failed))
-            }
+    LaunchedEffect(stage) { BetaDiagnostics.event("Setup wizard step=${stage.name}") }
+    LaunchedEffect(pendingRestoreReview) {
+        if (pendingRestoreReview != null && stage != WizardStage.RestoreSource) {
+            route = arrayListOf(WizardStage.Language.name, WizardStage.Restore.name, WizardStage.RestoreSource.name)
         }
     }
-
-    WizardPage(step) { openWizardSettings ->
-        when (step) {
-            0 -> {
+    BackHandler(enabled = stage != WizardStage.Language && stage != WizardStage.Home) { back() }
+    WizardPage(
+        step = stage.ordinal,
+        home = stage == WizardStage.Home,
+        preview = if (stage.preview) ({
+            val display = if (stage == WizardStage.Weather) {
+                weatherDraft?.takeIf { it.canContinue(config) }?.applyTo(config)
+                    ?: config.copy(weatherEnabled = false)
+            } else config
+            WizardHomePreview(display, apps, stage, isAppLocked)
+        }) else null,
+    ) { openWizardSettings ->
+        val backAction: (() -> Unit)? = if (stage == WizardStage.Language) null else ::back
+        when (stage) {
+            WizardStage.Language -> {
                 Title(stringResource(R.string.wizard_language_title))
-                val languageFocus = initialFocus()
+                val focus = initialFocus()
                 SettingsItem(
                     onClick = { choosingLanguage = true },
-                    enabled = pendingLanguage == null,
-                    modifier = Modifier.fillMaxWidth().focusRequester(languageFocus),
+                    modifier = Modifier.fillMaxWidth().focusRequester(focus),
                     headlineContent = { Text(languageName(config.language)) },
                     leadingContent = { LanguageFlag(config.language) },
                     trailingContent = { Icon(AppIcons.Down, contentDescription = null) },
                 )
-                SettingsButton(
-                    onClick = { selectLanguage(config.language) },
-                    enabled = pendingLanguage == null,
-                    modifier = Modifier.padding(top = 8.dp),
-                ) { Text(stringResource(R.string.next)) }
+                WizardNavigation(nextEnabled = languageApplied) { next(WizardStage.Restore) }
             }
-            1 -> {
-                Title(stringResource(R.string.wizard_vpn_title))
-                Body(stringResource(R.string.wizard_vpn_body))
-                val vpns = remember(context) { vpnApps(context) }
-                if (vpns.isEmpty()) {
-                    Body(stringResource(R.string.wizard_vpn_none))
-                } else {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        vpns.forEach { (pkg, label) ->
-                            SettingsButton(onClick = {
-                                vpnPackage = pkg
-                                step = 2
-                            }) { Text(label) }
+            WizardStage.Restore -> {
+                Title(stringResource(R.string.wizard_restore_title))
+                val focus = initialFocus()
+                WizardOption(R.string.wizard_restore_no, !restore, modifier = if (!restore) Modifier.focusRequester(focus) else Modifier) { restore = false }
+                WizardOption(R.string.wizard_restore_yes, restore, modifier = if (restore) Modifier.focusRequester(focus) else Modifier) { restore = true }
+                WizardNavigation(backAction) { next(if (restore) WizardStage.RestoreSource else WizardStage.Path) }
+            }
+            WizardStage.RestoreSource -> {
+                WizardBackupStep(store, config, restoring = true, restored = restored, canContinue = languageApplied && pendingRestoreReview == null,
+                    onRestored = { restored = true }, onBack = ::back, onNext = { next(WizardStage.Home) })
+            }
+            WizardStage.Path -> {
+                Title(stringResource(R.string.wizard_customize_title))
+                val focus = initialFocus()
+                WizardOption(R.string.wizard_customize, customize, modifier = if (customize) Modifier.focusRequester(focus) else Modifier) { customize = true }
+                WizardOption(R.string.wizard_use_defaults, !customize, modifier = if (!customize) Modifier.focusRequester(focus) else Modifier) { customize = false }
+                WizardNavigation(backAction, nextEnabled = !defaultsInProgress) {
+                    if (customize) next(WizardStage.Layout)
+                    else if (!defaultsInProgress) {
+                        defaultsInProgress = true
+                        scope.launch {
+                            try {
+                                store.update(LauncherConfig::withWizardDefaults)
+                                next(WizardStage.Home)
+                            } catch (_: IOException) {
+                                Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                            } finally { defaultsInProgress = false }
                         }
                     }
                 }
-                NavRow(backAction = { step = 0 }, nextLabel = stringResource(R.string.wizard_vpn_skip)) {
-                    vpnPackage = null
-                    step = 2
-                }
             }
-            2 -> WizardWeatherStep(
-                config = config,
-                useInitialIpLocation = useInitialIpLocation,
-                onBack = { step = 1 },
-                onSave = onConfigureWeather,
-                onNext = { step = 3 },
+            WizardStage.Weather -> WizardWeatherStep(
+                config, useInitialIpLocation, ::back,
+                onSave = { choice ->
+                    store.saveSetupWeather(choice.enabled && choice.unit != null, choice::applyTo)
+                },
+                draft = weatherDraft, onPreview = { weatherDraft = it },
+            ) { next(WizardStage.Content) }
+            WizardStage.Backup -> {
+                WizardBackupStep(store, config, restoring = false, restored = false, canContinue = true,
+                    onRestored = {}, onBack = ::back, onNext = { next(WizardStage.Home) })
+            }
+            WizardStage.Home -> HomeSetupContent(
+                ::back, saving, openWizardSettings, { onDone(it, false) }, { onDone(false, true) }, rerun,
             )
-            else -> HomeSetupContent(
-                onBack = { step = 2 },
-                saving = saving,
-                openSettings = openWizardSettings,
-                onDone = { pressHome -> onDone(pressHome, vpnPackage, false) },
-                onFireDone = { onDone(false, vpnPackage, true) },
+            else -> {
+                val target = when (stage) {
+                    WizardStage.Layout -> WizardStage.Wallpaper
+                    WizardStage.Wallpaper -> WizardStage.Apps
+                    WizardStage.Apps -> WizardStage.Status
+                    WizardStage.Status -> WizardStage.Content
+                    WizardStage.Content -> WizardStage.SmartHome
+                    WizardStage.SmartHome -> WizardStage.Widgets
+                    else -> WizardStage.Backup
+                }
+                val media = rememberSaveable { mutableStateOf(false) }
+                WizardCustomization(
+                    stage, config, apps, store, media,
+                    onWeather = { next(WizardStage.Weather) },
+                    onBack = ::back,
+                    onNext = { next(target) },
+                )
+            }
+        }
+    }
+    if (choosingLanguage) LanguageDropdown(config.language, { language ->
+        choosingLanguage = false
+        scope.launch {
+            try { store.update { it.copy(language = language) } }
+            catch (_: IOException) { Actions.toast(context, context.getString(R.string.toast_config_save_failed)) }
+        }
+    }) { choosingLanguage = false }
+    if (pendingRestoreReview != null && languageApplied) {
+        key(pendingRestoreReview) {
+            RestorePermissionReview(
+                config,
+                onSmbChanged = { profile -> store.update { it.copy(smbSetup = profile?.setup) } },
+                onHomeAssistantPaired = { server -> store.update { current ->
+                    if (homeAssistantUrl(current.homeAssistant.server) == server)
+                        current.copy(homeAssistant = current.homeAssistant.copy(wasPaired = true))
+                    else current
+                } },
+                onFinished = {
+                    store.finishRestorePermissionReview(pendingRestoreReview)
+                    restored = true
+                },
             )
         }
     }
-    if (choosingLanguage) LanguageDropdown(config.language, ::selectLanguage) { choosingLanguage = false }
 }
 
 @Composable
 internal fun HomeSetupStep(onBack: () -> Unit, onFireDone: () -> Unit, onDone: (Boolean) -> Unit) {
-    WizardPage(step = 3) { openSettings ->
+    WizardPage(step = WizardStage.Home.ordinal, home = true) { openSettings ->
         HomeSetupContent(onBack, saving = false, openSettings = openSettings, onDone = onDone, onFireDone = onFireDone)
     }
 }
@@ -174,15 +235,18 @@ private fun HomeSetupContent(
     openSettings: (String) -> Unit,
     onDone: (Boolean) -> Unit,
     onFireDone: () -> Unit,
+    rerun: Boolean = false,
 ) {
     Title(stringResource(R.string.wizard_home_title))
     if (Actions.isFireTv(LocalContext.current)) {
-        FireHomeSetup(onBack, saving, openSettings, onFireDone, onSkip = { onDone(false) })
+        if (rerun) WizardFireHomeRerun(onBack, saving, openSettings, onFireDone, onDone)
+        else FireHomeSetup(onBack, saving, openSettings, onFireDone, onSkip = { onDone(false) })
         return
     }
     HomeLauncherControls(
         wizardBack = onBack,
         wizardSaving = saving,
+        wizardRerun = rerun,
         onWizardSettings = openSettings,
         onWizardDone = onDone,
     )
@@ -191,6 +255,8 @@ private fun HomeSetupContent(
 @Composable
 private fun WizardPage(
     step: Int,
+    home: Boolean = false,
+    preview: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.((String) -> Unit) -> Unit,
 ) {
     val context = LocalContext.current
@@ -216,7 +282,7 @@ private fun WizardPage(
         }
     }
     val scroll = key(step) { rememberScrollState() }
-    val besideSettings = step == 3 && showingAndroidSettings
+    val besideSettings = home && showingAndroidSettings
     val systemIsRtl =
         context.applicationContext.resources.configuration.layoutDirection == android.view.View.LAYOUT_DIRECTION_RTL
     val alignment = when {
@@ -229,28 +295,30 @@ private fun WizardPage(
         contentAlignment = alignment,
     ) {
         // The native single-pane Settings window occupies the trailing three eighths.
-        val paneWidth = if (besideSettings) maxWidth * (5f / 8f) else 680.dp
+        val paneWidth = if (besideSettings) maxWidth * (5f / 8f) else minOf(maxWidth, 680.dp)
         val horizontalPadding = if (besideSettings) (paneWidth * 0.07f).coerceIn(18.dp, 56.dp) else 36.dp
-        Column(
-            Modifier
-                .width(paneWidth)
-                .padding(horizontal = horizontalPadding, vertical = 16.dp)
-                .verticalScroll(scroll)
-                .padding(vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
+        Row(
+            modifier = if (preview != null) Modifier.fillMaxWidth().padding(horizontal = 24.dp) else Modifier.width(paneWidth),
+            horizontalArrangement = Arrangement.spacedBy(20.dp),
+            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(SettingsControlGap),
+            Column(
+                (if (preview == null) Modifier.fillMaxWidth().padding(horizontal = horizontalPadding)
+                    else Modifier.weight(1f))
+                    .padding(vertical = 16.dp).verticalScroll(scroll).padding(vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
             ) {
-                BrandLogo(Modifier.size(44.dp))
-                Text(
-                    stringResource(R.string.app_name),
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = Color.White,
-                )
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(SettingsControlGap)) {
+                    BrandLogo(Modifier.size(44.dp))
+                    Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineSmall, color = Color.White)
+                }
+                CompositionLocalProvider(LocalContentColor provides Color.White) {
+                    key(step) { content(::openWizardSettings) }
+                }
             }
-            content(::openWizardSettings)
+            if (preview != null) Column(Modifier.weight(1f)) {
+                CompositionLocalProvider(LocalContentColor provides Color.White) { preview() }
+            }
         }
     }
 }
@@ -317,48 +385,23 @@ private fun Title(text: String) {
 }
 
 @Composable
-private fun Body(text: String) {
-    Text(
-        text,
-        style = MaterialTheme.typography.bodyMedium,
-        color = Color.White.copy(alpha = 0.85f),
-    )
-}
-
-@Composable
-private fun NavRow(
-    backAction: (() -> Unit)? = null,
-    nextLabel: String,
-    nextAction: () -> Unit,
+internal fun WizardNavigation(
+    back: (() -> Unit)? = null,
+    nextEnabled: Boolean = true,
+    onNext: () -> Unit,
 ) {
-    // Focus the primary (next) button on entry so every step opens with a
-    // button selected and the D-pad ready.
-    val nextFocus = initialFocus()
-    Row(
-        Modifier.padding(top = 8.dp),
-        horizontalArrangement = Arrangement.spacedBy(SettingsControlGap),
-    ) {
-        if (backAction != null) {
-            SettingsButton(onClick = backAction) { Text(stringResource(R.string.back)) }
-        }
-        SettingsButton(onClick = nextAction, modifier = Modifier.focusRequester(nextFocus)) {
-            Text(nextLabel)
-        }
+    Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(SettingsControlGap)) {
+        if (back != null) SettingsButton(onClick = back) { Text(stringResource(R.string.back)) }
+        SettingsButton(onClick = onNext, enabled = nextEnabled) { Text(stringResource(R.string.next)) }
     }
 }
 
-/* ------------------------------ helpers ------------------------------ */
-
-/** Installed VPN apps = anything implementing android.net.VpnService. */
-private fun vpnApps(context: Context): List<Pair<String, String>> {
-    val pm = context.packageManager
-    return pm.queryIntentServices(Intent("android.net.VpnService"), 0)
-        .mapNotNull { ri ->
-            val si = ri.serviceInfo ?: return@mapNotNull null
-            if (si.packageName == context.packageName) return@mapNotNull null
-            val label = runCatching { ri.loadLabel(pm).toString() }.getOrNull() ?: si.packageName
-            si.packageName to label
-        }
-        .distinctBy { it.first }
-        .sortedBy { it.second.lowercase() }
+@Composable
+internal fun WizardOption(label: Int, checked: Boolean, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    SettingsItem(
+        modifier = modifier,
+        onClick = onClick,
+        headlineContent = { Text(stringResource(label)) },
+        trailingContent = { CheckMark(checked) },
+    )
 }

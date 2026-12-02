@@ -391,6 +391,7 @@
     <string name="app_content_preview">Аппликешнүүдийн агуулгыг урьдчилан үзэх</string>
     <string name="app_content_preview_toggle">Апп контентыг урьдчилан харахыг идэвхжүүлнэ үү</string>
     <string name="app_content_preview_desc">Онцолсон програмын хуваалцсан кино, телевизийн бүтээлийг харуул. Урьдчилан үзэх боломжгүй үед таны сонгосон дэлгэцийн зураг харагдах болно.</string>
+    <string name="wizard_content_preview_help">Зөвхөн контентыг урьдчилан үзэхийг дэмждэг программууд нь тодруулсан үед кино болон телевизийн урлагийн бүтээлүүдийг харуулах боломжтой. Энэхүү үзүүлэнгийн жишээ урлагийн бүтээлийг ашигладаг.</string>
     <string name="app_content_preview_trailers">Трейлер тоглох</string>
     <string name="app_content_preview_mute">Чиргүүлүүдийн дууг хаах</string>
     <string name="app_content_preview_mute_desc">Автоматаар тоглуулдаг трейлерүүдийн дууг хаа. Таны OK-аар эхэлсэн трейлерүүд дуу чимээтэй тоглодог.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Одоогийн цаг агаар</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Виджетүүд</string>
+    <string name="show_widgets">Виджетүүдийг харуулах</string>
     <string name="camera_preview_workflow">Камерын урьдчилан харах үйлдэл</string>
     <string name="camera_preview_trigger_device">Өдөөгч төхөөрөмж сонгох</string>
     <string name="camera_preview_no_trigger_events">Энэ төхөөрөмжид дэмжигдсэн өдөөх үйл явдал алга.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Телевизийн оролтыг харуулах</string>
     <string name="tv_inputs">Телевизийн оролтууд</string>
     <string name="tv_input_open_failed">Энэ эх сурвалжийг нээхийн тулд ТВ-ийн удирдлага дээрх Оруулах товчийг ашиглана уу.</string>
+    <string name="wizard_restore_title">Couchy нөөцлөлтийг сэргээх үү?</string>
+    <string name="wizard_customize_title">Та Couchy-г хэрхэн тохируулахыг хүсэж байна вэ?</string>
+    <string name="wizard_customize">Миний эхлүүлэгчийг өөрчил</string>
+    <string name="wizard_use_defaults">Өгөгдмөл тохиргоог ашиглана уу</string>
+    <string name="wizard_layout_title">Үндсэн дэлгэцийн байршлыг сонгоно уу</string>
+    <string name="wizard_show_app_labels">Програмын шошгыг харуулах</string>
+    <string name="app_labels_description">Хавтан дээрх дүрс тэмдгийн доор програмын нэрийг баннергүйгээр харуулна.</string>
+    <string name="wizard_apps_title">Програмуудаа цэгцлээрэй</string>
+    <string name="wizard_apps_help">Одоогийн хэсгүүд болон програмын дарааллыг хадгалах эсвэл суулгасан програмуудаа дахин эрэмбэлэх.</string>
+    <string name="wizard_smart_home_title">Home Assistant холбох</string>
+    <string name="wizard_smart_home_help">Утастайгаа хослуулж, дуртай зүйлээ сонго. Та дараа нь Ухаалаг гэрт нэмэлт хяналтыг тохируулах боломжтой.</string>
+    <string name="wizard_widgets_help">Энд нэмэх виджетүүдийг сонгоно уу. Та тэдгээрийн харагдах байдал, байршлыг дараа нь Виджетүүдэд өөрчлөх боломжтой. Таны виджетүүд тохиргоо хийж дуусмагц шууд контентыг харуулах болно.</string>
+    <string name="wizard_home_preview">Үндсэн дэлгэцийн урьдчилан харах</string>
+    <string name="wizard_review_backup">Тохиргоогоо хянаж, нөөцлөөрэй</string>
+    <string name="wizard_backup_help">Эдгээр тохиргоог дотооддоо эсвэл Telegram-д хадгалах эсвэл Нүүр хуудасны тохиргоо руу үргэлжлүүлнэ үү.</string>
+    <string name="wizard_skip_backup">Нөөцлөлтийг алгасах</string>
+    <string name="wizard_cloud_unavailable">Telegram үүлэн нөөцлөлтийг энэ бүтэц дээр ашиглах боломжгүй.</string>
+    <string name="wizard_stay_couchy">Couchy-г үндсэн дэлгэцийн эхлүүлэгч болгон хадгална уу</string>
+    <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
+    <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
+    <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
+    <string name="wizard_restore_no">Үгүй, тохиргоогоо үргэлжлүүлнэ үү</string>
+    <string name="wizard_restore_yes">Тийм ээ, тохиргоог сэргээнэ үү</string>
 </resources>

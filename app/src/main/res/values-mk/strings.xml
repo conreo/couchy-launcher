@@ -363,6 +363,7 @@
     <string name="app_content_preview">Преглед на содржината на апликацијата</string>
     <string name="app_content_preview_toggle">Обезбеди прегледување на содржината на апликацијата</string>
     <string name="app_content_preview_desc">Покажете филмски и ТВ уметнички дела споделени од истакнатата апликација.</string>
+    <string name="wizard_content_preview_help">Само апликациите што поддржуваат преглед на содржина може да прикажуваат филмски и ТВ уметнички дела кога се означени. Ова демо користи примерок на уметничко дело.</string>
     <string name="app_content_preview_trailers">Играње на рејлери</string>
     <string name="app_content_preview_mute">Припресници за спиење</string>
     <string name="app_content_preview_mute_desc">Трейлерите кои започнуваат со OK играат со звук.</string>
@@ -533,6 +534,7 @@
     <string name="widget_weather_now">Времето сега</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Виджети</string>
+    <string name="show_widgets">Прикажи виџети</string>
     <string name="camera_preview_workflow">Работниот поток на прегледување на камерата</string>
     <string name="camera_preview_trigger_device">Изберете уред за спуштање</string>
     <string name="camera_preview_no_trigger_events">Нема поддржан предизвик за овој уред.</string>
@@ -594,4 +596,27 @@
     <string name="show_tv_inputs">Прикажи телевизиски влезови</string>
     <string name="tv_inputs">Телевизиски влезови</string>
     <string name="tv_input_open_failed">Користете го копчето Влез на далечинскиот управувач на телевизорот за да го отворите овој извор.</string>
+    <string name="wizard_restore_title">Да се ​​врати резервната копија од Couchy?</string>
+    <string name="wizard_customize_title">Како би сакале да го поставите Couchy?</string>
+    <string name="wizard_customize">Приспособете го мојот фрлач</string>
+    <string name="wizard_use_defaults">Користете стандардни поставки</string>
+    <string name="wizard_layout_title">Изберете го распоредот на почетниот екран</string>
+    <string name="wizard_show_app_labels">Прикажи етикети за апликации</string>
+    <string name="app_labels_description">Го прикажува името на апликацијата под нејзината икона на плочки без банер.</string>
+    <string name="wizard_apps_title">Организирајте ги вашите апликации</string>
+    <string name="wizard_apps_help">Задржете ги тековните делови и редоследот на апликациите или повторно нарачајте ги инсталираните апликации.</string>
+    <string name="wizard_smart_home_title">Поврзете го Home Assistant</string>
+    <string name="wizard_smart_home_help">Спарете се со телефонот и изберете омилени. Може да поставите напредни контроли во Паметниот дом подоцна.</string>
+    <string name="wizard_widgets_help">Изберете виџети за додавање овде. Може да го промените нивниот изглед и распоред во Виџети подоцна. Вашите виџети ќе прикажуваат содржина во живо кога ќе заврши поставувањето.</string>
+    <string name="wizard_home_preview">Преглед на почетниот екран</string>
+    <string name="wizard_review_backup">Прегледајте и направете резервна копија на вашите поставки</string>
+    <string name="wizard_backup_help">Зачувајте ги овие поставки локално или во Telegram или продолжете со Поставување на домот.</string>
+    <string name="wizard_skip_backup">Прескокнете резервна копија</string>
+    <string name="wizard_cloud_unavailable">Бекапот на облакот Telegram е недостапен на оваа верзија.</string>
+    <string name="wizard_stay_couchy">Чувајте го Couchy како стартер на почетниот екран</string>
+    <string name="wizard_return_stock">Вратете се на оригиналниот стартер на телевизорот</string>
+    <string name="wizard_fire_confirm_home">Кој фрлач се отвора кога ќе го притиснете копчето Home на далечинскиот управувач?</string>
+    <string name="wizard_fire_return_stock_help">Отворете Home on Fire и оневозможете го Replace Home за да го користите оригиналниот стартер на телевизорот.</string>
+    <string name="wizard_restore_no">Не, продолжете со поставувањето</string>
+    <string name="wizard_restore_yes">Да, вратете ги поставките</string>
 </resources>

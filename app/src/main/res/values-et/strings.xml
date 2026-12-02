@@ -391,6 +391,7 @@
     <string name="app_content_preview">Rakenduste sisu eelvaade</string>
     <string name="app_content_preview_toggle">Luba rakenduse sisu eelvaade</string>
     <string name="app_content_preview_desc">Näidake esiletõstetud rakenduse jagatud filmide ja telesaadete kunstiteoseid. Teie valitud taustapilt jääb nähtavaks, kui eelvaade pole saadaval.</string>
+    <string name="wizard_content_preview_help">Ainult sisu eelvaateid toetavad rakendused saavad esiletõstmisel näidata filmide ja telesaadete kunstiteoseid. See demo kasutab näidiskunstiteoseid.</string>
     <string name="app_content_preview_trailers">Mängi treilereid</string>
     <string name="app_content_preview_mute">Vaigista treilerid</string>
     <string name="app_content_preview_mute_desc">Vaigistab automaatselt esitatavad treilerid. OK-ga alustatud treilerid mängivad heliga.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Praegune ilm</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Vidinad</string>
+    <string name="show_widgets">Kuva vidinad</string>
     <string name="camera_preview_workflow">Kaamera eelvaate töövoog</string>
     <string name="camera_preview_trigger_device">Vali käivitav seade</string>
     <string name="camera_preview_no_trigger_events">Sellel seadmel pole toetatud käivitussündmusi.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Kuva televiisori sisendid</string>
     <string name="tv_inputs">Televisiooni sisendid</string>
     <string name="tv_input_open_failed">Selle allika avamiseks kasutage teleri kaugjuhtimispuldi sisendnuppu.</string>
+    <string name="wizard_restore_title">Kas taastada Couchy varukoopia?</string>
+    <string name="wizard_customize_title">Kuidas soovite Couchy seadistada?</string>
+    <string name="wizard_customize">Kohandage minu käivitajat</string>
+    <string name="wizard_use_defaults">Kasutage vaikeseadeid</string>
+    <string name="wizard_layout_title">Valige avakuva paigutus</string>
+    <string name="wizard_show_app_labels">Kuva rakenduse sildid</string>
+    <string name="app_labels_description">Kuvab rakenduse nime ikooni all paanidel ilma bännerita.</string>
+    <string name="wizard_apps_title">Korraldage oma rakendused</string>
+    <string name="wizard_apps_help">Säilitage praegused jaotised ja rakenduste järjekord või korraldage installitud rakendused ümber.</string>
+    <string name="wizard_smart_home_title">Ühendage Home Assistant</string>
+    <string name="wizard_smart_home_help">Siduge oma telefoniga ja valige lemmikud. Saate hiljem nutikas kodus seadistada täpsemaid juhtnuppe.</string>
+    <string name="wizard_widgets_help">Valige siia lisatavad vidinad. Nende välimust ja paigutust saate hiljem vidinates muuta. Teie vidinad näitavad reaalajas sisu, kui seadistamine on lõpetatud.</string>
+    <string name="wizard_home_preview">Avakuva eelvaade</string>
+    <string name="wizard_review_backup">Vaadake oma seaded üle ja varundage</string>
+    <string name="wizard_backup_help">Salvestage need sätted lokaalselt või Telegram-sse või jätkake avalehe seadistamisega.</string>
+    <string name="wizard_skip_backup">Jäta varundamine vahele</string>
+    <string name="wizard_cloud_unavailable">Pilvevarundamine Telegram pole selle järgu puhul saadaval.</string>
+    <string name="wizard_stay_couchy">Hoidke Couchy avakuva käivitajana</string>
+    <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
+    <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
+    <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
+    <string name="wizard_restore_no">Ei, jätka seadistamisega</string>
+    <string name="wizard_restore_yes">Jah, taasta seaded</string>
 </resources>

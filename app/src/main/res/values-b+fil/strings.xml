@@ -391,6 +391,7 @@
     <string name="app_content_preview">I-preview ang nilalaman mula sa mga app</string>
     <string name="app_content_preview_toggle">I-enable ang preview ng content ng app</string>
     <string name="app_content_preview_desc">Ipakita ang pelikula at TV artwork na ibinahagi ng naka-highlight na app. Mananatiling nakikita ang iyong napiling wallpaper kapag walang available na preview.</string>
+    <string name="wizard_content_preview_help">Ang mga app lang na sumusuporta sa mga preview ng content ang makakapagpakita ng movie at TV artwork kapag naka-highlight. Gumagamit ang demo na ito ng sample na likhang sining.</string>
     <string name="app_content_preview_trailers">Maglaro ng mga trailer</string>
     <string name="app_content_preview_mute">I-mute ang mga trailer</string>
     <string name="app_content_preview_mute_desc">I-mute ang mga trailer na awtomatikong nagpe-play. Naglalaro nang may tunog ang mga trailer na sinimulan mo sa OK.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Kasalukuyang panahon</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Mga Widget</string>
+    <string name="show_widgets">Ipakita ang mga widget</string>
     <string name="camera_preview_workflow">Workflow ng preview ng camera</string>
     <string name="camera_preview_trigger_device">Piliin ang device na magti-trigger</string>
     <string name="camera_preview_no_trigger_events">Walang sinusuportahang pag-trigger na event para sa device na ito.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Ipakita ang mga input sa telebisyon</string>
     <string name="tv_inputs">Mga input sa telebisyon</string>
     <string name="tv_input_open_failed">Gamitin ang Input button sa iyong TV remote para buksan ang source na ito.</string>
+    <string name="wizard_restore_title">Ibalik ang isang Couchy backup?</string>
+    <string name="wizard_customize_title">Paano mo gustong i-set up ang Couchy?</string>
+    <string name="wizard_customize">I-customize ang aking launcher</string>
+    <string name="wizard_use_defaults">Gamitin ang mga default na setting</string>
+    <string name="wizard_layout_title">Piliin ang layout ng Home screen</string>
+    <string name="wizard_show_app_labels">Ipakita ang mga label ng app</string>
+    <string name="app_labels_description">Ipinapakita ang pangalan ng app sa ibaba ng icon nito sa mga tile na walang banner.</string>
+    <string name="wizard_apps_title">Ayusin ang iyong mga app</string>
+    <string name="wizard_apps_help">Panatilihin ang kasalukuyang mga seksyon at pagkakasunud-sunod ng app, o muling isaayos ang iyong mga naka-install na app.</string>
+    <string name="wizard_smart_home_title">Ikonekta ang Home Assistant</string>
+    <string name="wizard_smart_home_help">Ipares sa iyong telepono at pumili ng mga paborito. Maaari kang mag-set up ng mga advanced na kontrol sa Smart home sa ibang pagkakataon.</string>
+    <string name="wizard_widgets_help">Pumili ng mga widget na idaragdag dito. Maaari mong baguhin ang kanilang hitsura at layout sa Mga Widget sa ibang pagkakataon. Magpapakita ang iyong mga widget ng live na nilalaman kapag kumpleto na ang pag-setup.</string>
+    <string name="wizard_home_preview">Preview ng home screen</string>
+    <string name="wizard_review_backup">Suriin at i-back up ang iyong mga setting</string>
+    <string name="wizard_backup_help">I-save ang mga setting na ito nang lokal o sa Telegram, o magpatuloy sa Home setup.</string>
+    <string name="wizard_skip_backup">Laktawan ang backup</string>
+    <string name="wizard_cloud_unavailable">Telegram cloud backup ay hindi available sa build na ito.</string>
+    <string name="wizard_stay_couchy">Panatilihin ang Couchy bilang launcher ng Home screen</string>
+    <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
+    <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
+    <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
+    <string name="wizard_restore_no">Hindi, magpatuloy sa pag-setup</string>
+    <string name="wizard_restore_yes">Oo, ibalik ang mga setting</string>
 </resources>

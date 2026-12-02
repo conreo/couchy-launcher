@@ -280,6 +280,7 @@
     <string name="app_content_preview">アプリのコンテンツプレビュー</string>
     <string name="app_content_preview_toggle">コンテンツプレビューを有効にする</string>
     <string name="app_content_preview_desc">選択中のアプリが提供する映画やテレビ番組の画像を表示します。プレビューがない場合は、選択した壁紙を表示します。</string>
+    <string name="wizard_content_preview_help">コンテンツ プレビューをサポートするアプリのみが、強調表示されたときに映画やテレビのアートワークを表示できます。このデモではサンプル アートワークを使用しています。</string>
     <string name="app_content_preview_trailers">予告編を再生</string>
     <string name="app_content_preview_mute">予告編をミュート</string>
     <string name="app_content_preview_mute_desc">自動再生される予告編をミュートします。OK ボタンで再生した予告編は音声付きで再生されます。</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">現在の天気</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ウィジェット</string>
+    <string name="show_widgets">ウィジェットを表示する</string>
     <string name="camera_preview_workflow">カメラプレビューの設定</string>
     <string name="camera_preview_trigger_device">トリガー機器を選択</string>
     <string name="camera_preview_no_trigger_events">この機器で利用できるトリガーイベントはありません。</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">テレビ入力を表示する</string>
     <string name="tv_inputs">テレビ入力</string>
     <string name="tv_input_open_failed">テレビのリモコンの入力ボタンを使用して、このソースを開きます。</string>
+    <string name="wizard_restore_title">Couchy バックアップを復元しますか?</string>
+    <string name="wizard_customize_title">Couchyをどのようにセットアップしますか?</string>
+    <string name="wizard_customize">ランチャーをカスタマイズする</string>
+    <string name="wizard_use_defaults">デフォルト設定を使用する</string>
+    <string name="wizard_layout_title">ホーム画面のレイアウトを選択する</string>
+    <string name="wizard_show_app_labels">アプリのラベルを表示する</string>
+    <string name="app_labels_description">バナーのないタイル上のアイコンの下にアプリ名が表示されます。</string>
+    <string name="wizard_apps_title">アプリを整理する</string>
+    <string name="wizard_apps_help">現在のセクションとアプリの順序を維持するか、インストールされているアプリの順序を変更します。</string>
+    <string name="wizard_smart_home_title">Home Assistantを接続します</string>
+    <string name="wizard_smart_home_help">携帯電話とペアリングして、お気に入りを選択してください。後からスマート ホームで高度なコントロールを設定できます。</string>
+    <string name="wizard_widgets_help">ここで追加するウィジェットを選択します。ウィジェットの外観とレイアウトは後で変更できます。セットアップが完了すると、ウィジェットにライブ コンテンツが表示されます。</string>
+    <string name="wizard_home_preview">ホーム画面のプレビュー</string>
+    <string name="wizard_review_backup">設定を確認してバックアップする</string>
+    <string name="wizard_backup_help">これらの設定をローカルまたは Telegram に保存するか、ホーム セットアップに進みます。</string>
+    <string name="wizard_skip_backup">バックアップをスキップする</string>
+    <string name="wizard_cloud_unavailable">Telegram クラウド バックアップはこのビルドでは利用できません。</string>
+    <string name="wizard_stay_couchy">ホーム画面ランチャーはCouchyのままにしておきます</string>
+    <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
+    <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
+    <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
+    <string name="wizard_restore_no">いいえ、セットアップを続行します</string>
+    <string name="wizard_restore_yes">はい、設定を復元します</string>
 </resources>

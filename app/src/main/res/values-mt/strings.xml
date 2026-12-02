@@ -363,6 +363,7 @@
     <string name="app_content_preview">Previżjoni tal-kontenut tal-app</string>
     <string name="app_content_preview_toggle">Agħżel il- preview tal- kontenut tal- app</string>
     <string name="app_content_preview_desc">Jaraw l- art tal- film u tat- TV maqsuma mill- app enfasizzata. Il- wallpaper magħżul tiegħek jibqa \' viżibbli meta ma jkunx disponibbli preview.</string>
+    <string name="wizard_content_preview_help">Apps li jappoġġjaw previews tal-kontenut biss jistgħu juru films u xogħol artistiku tat-TV meta jiġu enfasizzati. Din id-demo tuża kampjun ta\' xogħol tal-arti.</string>
     <string name="app_content_preview_trailers">Trailers tal-logħob</string>
     <string name="app_content_preview_mute">Trajlers mute</string>
     <string name="app_content_preview_mute_desc">It-trailers li tibda b\'OK jimxu bil-ħoss.</string>
@@ -533,6 +534,7 @@
     <string name="widget_weather_now">It-temp issa</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Uri widgets</string>
     <string name="camera_preview_workflow">Profil ta \' xogħol tal- previżjoni tal- kamera</string>
     <string name="camera_preview_trigger_device">Agħżel apparat tat-ttigger</string>
     <string name="camera_preview_no_trigger_events">M\' hemm l- ebda avvenimenti tat- ttigger appoġġjati għal dan id- apparat.</string>
@@ -594,4 +596,27 @@
     <string name="show_tv_inputs">Uri inputs tat-televiżjoni</string>
     <string name="tv_inputs">Inputs tat-televiżjoni</string>
     <string name="tv_input_open_failed">Uża l-buttuna Input fuq il-bogħod tat-TV tiegħek biex tiftaħ dan is-sors.</string>
+    <string name="wizard_restore_title">Irrestawra backup Couchy?</string>
+    <string name="wizard_customize_title">Kif tixtieq twaqqaf Couchy?</string>
+    <string name="wizard_customize">Ippersonalizza l-lanċjar tiegħi</string>
+    <string name="wizard_use_defaults">Uża s-settings default</string>
+    <string name="wizard_layout_title">Agħżel it-tqassim tal-iskrin tad-dar</string>
+    <string name="wizard_show_app_labels">Uri t-tikketti tal-app</string>
+    <string name="app_labels_description">Juri l-isem tal-app taħt l-ikona tagħha fuq il-madum mingħajr banner.</string>
+    <string name="wizard_apps_title">Organizza l-apps tiegħek</string>
+    <string name="wizard_apps_help">Żomm it-taqsimiet attwali u l-ordni tal-app, jew erġa\' ordna l-apps installati tiegħek.</string>
+    <string name="wizard_smart_home_title">Qabbad Home Assistant</string>
+    <string name="wizard_smart_home_help">Agħlaq mat-telefon tiegħek u agħżel il-favoriti. Tista\' twaqqaf kontrolli avvanzati fid-dar Smart aktar tard.</string>
+    <string name="wizard_widgets_help">Agħżel widgets biex iżżid hawn. Tista\' tibdel id-dehra u t-tqassim tagħhom fil-Widgets aktar tard. Il-widgets tiegħek se juru kontenut dirett meta s-setup ikun lest.</string>
+    <string name="wizard_home_preview">Preview tal-iskrin tad-dar</string>
+    <string name="wizard_review_backup">Irrevedi u tagħmel backup tas-settings tiegħek</string>
+    <string name="wizard_backup_help">Issejvja dawn is-settings lokalment jew f\'Telegram, jew kompli fis-setup tad-Dar.</string>
+    <string name="wizard_skip_backup">Aqbeż il-backup</string>
+    <string name="wizard_cloud_unavailable">Telegram backup tas-sħab mhux disponibbli fuq din il-bini.</string>
+    <string name="wizard_stay_couchy">Żomm Couchy bħala l-lanċjar tal-iskrin Home</string>
+    <string name="wizard_return_stock">Irritorna għall-lanċjar oriġinali tat-TV</string>
+    <string name="wizard_fire_confirm_home">Liema launcher jiftaħ meta tagħfas il-buttuna Home fuq ir-remote?</string>
+    <string name="wizard_fire_return_stock_help">Iftaħ Home on Fire u iddiżattiva Replace Home biex tuża l-lanċjar oriġinali tat-TV.</string>
+    <string name="wizard_restore_no">Le, kompli bis-setup</string>
+    <string name="wizard_restore_yes">Iva, irrestawra s-settings</string>
 </resources>

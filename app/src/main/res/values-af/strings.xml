@@ -391,6 +391,7 @@
     <string name="app_content_preview">Voorbeskou inhoud van toepassings</string>
     <string name="app_content_preview_toggle">Aktiveer programinhoudvoorskou</string>
     <string name="app_content_preview_desc">Wys fliek- en TV-kunswerk wat deur die gemerkte toepassing gedeel word. Jou geselekteerde muurpapier bly sigbaar wanneer geen voorskou beskikbaar is nie.</string>
+    <string name="wizard_content_preview_help">Slegs programme wat inhoudvoorskoue ondersteun, kan fliek- en TV-kunswerk wys wanneer dit uitgelig is. Hierdie demonstrasie gebruik voorbeeldkunswerk.</string>
     <string name="app_content_preview_trailers">Speel sleepwaens</string>
     <string name="app_content_preview_mute">Demp sleepwaens</string>
     <string name="app_content_preview_mute_desc">Demp sleepwaens wat outomaties speel. Sleepwaens waarmee jy begin OK speel met klank.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Huidige weer</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Wys legstukke</string>
     <string name="camera_preview_workflow">Kameravoorskou-workvloei</string>
     <string name="camera_preview_trigger_device">Kies snellertoestel</string>
     <string name="camera_preview_no_trigger_events">Geen ondersteunde snellergebeurtenisse vir hierdie toestel nie.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Wys televisie-insette</string>
     <string name="tv_inputs">Televisie-insette</string>
     <string name="tv_input_open_failed">Gebruik die Invoer-knoppie op jou TV-afstandbeheer om hierdie bron oop te maak.</string>
+    <string name="wizard_restore_title">Herstel \'n Couchy rugsteun?</string>
+    <string name="wizard_customize_title">Hoe wil jy Couchy opstel?</string>
+    <string name="wizard_customize">Pas my lanseerder aan</string>
+    <string name="wizard_use_defaults">Gebruik verstekinstellings</string>
+    <string name="wizard_layout_title">Kies die uitleg van die tuisskerm</string>
+    <string name="wizard_show_app_labels">Wys programetikette</string>
+    <string name="app_labels_description">Wys die programnaam onder sy ikoon op teëls sonder \'n banier.</string>
+    <string name="wizard_apps_title">Organiseer jou toepassings</string>
+    <string name="wizard_apps_help">Hou die huidige afdelings en programvolgorde, of herrangskik jou geïnstalleerde programme.</string>
+    <string name="wizard_smart_home_title">Koppel Home Assistant</string>
+    <string name="wizard_smart_home_help">Bind saam met jou foon en kies gunstelinge. Jy kan later gevorderde kontroles in Smart Home opstel.</string>
+    <string name="wizard_widgets_help">Kies legstukke om hier by te voeg. Jy kan hul voorkoms en uitleg later in Widgets verander. Jou legstukke sal regstreekse inhoud wys wanneer opstelling voltooi is.</string>
+    <string name="wizard_home_preview">Voorskou van die tuisskerm</string>
+    <string name="wizard_review_backup">Hersien en rugsteun jou instellings</string>
+    <string name="wizard_backup_help">Stoor hierdie instellings plaaslik of na Telegram, of gaan voort na Tuis-opstelling.</string>
+    <string name="wizard_skip_backup">Slaan rugsteun oor</string>
+    <string name="wizard_cloud_unavailable">Telegram wolkrugsteun is nie op hierdie gebou beskikbaar nie.</string>
+    <string name="wizard_stay_couchy">Hou Couchy as die tuisskerm-lanseerder</string>
+    <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
+    <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
+    <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
+    <string name="wizard_restore_no">Nee, gaan voort met opstelling</string>
+    <string name="wizard_restore_yes">Ja, herstel instellings</string>
 </resources>

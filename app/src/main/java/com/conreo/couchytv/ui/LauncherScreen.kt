@@ -161,7 +161,7 @@ import java.util.Locale
 /** Fixed card widths retained for existing settings and backups. */
 val ICON_SIZES = listOf(120.dp, 150.dp, 190.dp, 230.dp, 270.dp)
 
-private fun dimmingBrush(mode: Int, tintPercent: Int): Brush? {
+internal fun dimmingBrush(mode: Int, tintPercent: Int): Brush? {
     val alpha = glassTintAlpha(tintPercent)
     if (alpha == 0f) return null
     val tint = Color.Black.copy(alpha = alpha)
@@ -371,37 +371,35 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         )
     }
 
+    var rerunWizard by rememberSaveable { mutableStateOf(false) }
     var savingSetup by remember { mutableStateOf(false) }
     var pressHomeAtTick by remember { mutableStateOf<Int?>(null) }
     val showSetupHomePrompt = pressHomeAtTick == homeIntentTick
     LaunchedEffect(homeIntentTick) {
         if (pressHomeAtTick != homeIntentTick) pressHomeAtTick = null
     }
-    if (!config.setupDone) {
+    if (!config.setupDone || rerunWizard) {
         ScaledUi(uiScale) {
             LiteTvTheme(accent = ACCENTS.first().color) {
                 SetupWizard(
                     config = config,
+                    apps = appsOrNull.orEmpty(),
+                    store = store,
                     saving = savingSetup,
+                    rerun = rerunWizard,
                     languageApplied = (activity as? com.conreo.couchytv.MainActivity)?.attachedLanguage == config.language,
                     useInitialIpLocation = useInitialIpLocation,
-                    onChooseLanguage = { language -> store.update { it.copy(language = language) } },
-                    onConfigureWeather = store::saveSetupWeather,
-                    onDone = { pressHome, vpnPackage, openHomeOnFire ->
+                    pendingRestoreReview = pendingRestorePermissionReview,
+                    isAppLocked = parentalState::isLocked,
+                    onDone = { pressHome, openHomeOnFire ->
                         if (!savingSetup) {
                             savingSetup = true
                             scope.launch {
                                 try {
-                                    store.update { current ->
-                                        current.copy(
-                                            setupDone = true,
-                                            showVpnButton = vpnPackage != null,
-                                            vpnApp = vpnPackage.orEmpty(),
-                                        )
-                                    }
-                                    // Android can bring this activity to the front via Home.
-                                    // Commit setup before asking the user to press that button.
-                                    BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome vpnConfigured=${vpnPackage != null}")
+                                    store.update { it.copy(setupDone = true) }
+                                    // Persist completion before the system delivers the Home intent.
+                                    rerunWizard = false
+                                    BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome")
                                     if (pressHome) pressHomeAtTick = homeIntentTick
                                     if (openHomeOnFire) {
                                         BetaDiagnostics.event("Setup handed off Fire TV Home configuration")
@@ -1628,11 +1626,9 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         aerialHttpClient.connectionPool.evictAll()
                         aerialRestart++
                     },
-                    // Runs on LauncherApp's scope, which survives the dialog
-                    // teardown — otherwise the setupDone write gets cancelled.
                     onRerunWizard = {
                         showSettings = false
-                        scope.launch { store.update { it.copy(setupDone = false) } }
+                        rerunWizard = true
                     },
                     onHomeSetupComplete = {
                         showSettings = false
@@ -2219,6 +2215,7 @@ internal fun VideoWallpaper(
     subtitleLanguage: String? = null,
     useGpuGlass: Boolean = false,
     remoteCache: Boolean = false,
+    useTextureSurface: Boolean = false,
     onEnded: () -> Unit = {},
     onAdvanced: () -> Unit = {},
     onReady: (Long) -> Unit = {},
@@ -2494,6 +2491,7 @@ internal fun VideoWallpaper(
             player = activePlayer,
             useFilter = useGpuGlass,
             filterActive = glassActive && firstFrameGen > 0,
+            texture = useTextureSurface,
         )
         if (firstFrameGen > 0 && captions.isNotEmpty()) {
             TrailerCaptions(captions)

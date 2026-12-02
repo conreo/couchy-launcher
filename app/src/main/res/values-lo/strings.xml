@@ -391,6 +391,7 @@
     <string name="app_content_preview">Preview content from apps</string>
     <string name="app_content_preview_toggle">ເປີດໃຊ້ການສະແດງຕົວຢ່າງເນື້ອຫາຂອງແອັບຯ</string>
     <string name="app_content_preview_desc">ສະ​ແດງ​ຮູບ​ເງົາ​ແລະ TV artwork ທີ່​ແບ່ງ​ປັນ​ໂດຍ app ທີ່​ເນັ້ນ​ໃສ່​. ຮູບວໍເປເປີທີ່ເລືອກຂອງເຈົ້າຈະປາກົດຢູ່ເມື່ອບໍ່ມີການເບິ່ງຕົວຢ່າງ.</string>
+    <string name="wizard_content_preview_help">ສະເພາະແອັບທີ່ຮອງຮັບການເບິ່ງຕົວຢ່າງເນື້ອຫາສາມາດສະແດງຮູບເງົາ ແລະງານສິລະປະໂທລະພາບໄດ້ເມື່ອຖືກໄຮໄລ້. ການສາທິດນີ້ໃຊ້ຕົວຢ່າງສິນລະປະ.</string>
     <string name="app_content_preview_trailers">ຫຼິ້ນຕົວຢ່າງ</string>
     <string name="app_content_preview_mute">ປິດສຽງລົດພ່ວງ</string>
     <string name="app_content_preview_mute_desc">ປິດສຽງລົດພ່ວງທີ່ຫຼິ້ນໂດຍອັດຕະໂນມັດ. ຕົວຢ່າງຮູບເງົາທີ່ທ່ານເລີ່ມຕົ້ນດ້ວຍ OK ຫຼິ້ນດ້ວຍສຽງ.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">ສະພາບອາກາດໃນປະຈຸບັນ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ວິດເຈັດ</string>
+    <string name="show_widgets">ສະແດງ widget</string>
     <string name="camera_preview_workflow">ຂັ້ນຕອນເບິ່ງກ້ອງລ່ວງໜ້າ</string>
     <string name="camera_preview_trigger_device">ເລືອກອຸປະກອນຕົວກະຕຸ້ນ</string>
     <string name="camera_preview_no_trigger_events">ອຸປະກອນນີ້ບໍ່ມີເຫດການຕົວກະຕຸ້ນທີ່ຮອງຮັບ.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">ສະແດງລາຍການໂທລະທັດ</string>
     <string name="tv_inputs">ວັດສະດຸປ້ອນໂທລະພາບ</string>
     <string name="tv_input_open_failed">ໃຊ້ປຸ່ມປ້ອນຂໍ້ມູນຢູ່ໃນຣີໂໝດໂທລະທັດຂອງທ່ານເພື່ອເປີດແຫຼ່ງທີ່ມານີ້.</string>
+    <string name="wizard_restore_title">ກູ້ຄືນການສຳຮອງຂໍ້ມູນ Couchy ບໍ?</string>
+    <string name="wizard_customize_title">ທ່ານຕ້ອງການຕັ້ງ Couchy ແນວໃດ?</string>
+    <string name="wizard_customize">ປັບແຕ່ງ launcher ຂອງຂ້ອຍ</string>
+    <string name="wizard_use_defaults">ໃຊ້ການຕັ້ງຄ່າເລີ່ມຕົ້ນ</string>
+    <string name="wizard_layout_title">ເລືອກຮູບແບບຂອງໜ້າຈໍຫຼັກ</string>
+    <string name="wizard_show_app_labels">ສະແດງປ້າຍກຳກັບແອັບ</string>
+    <string name="app_labels_description">ສະ​ແດງ​ໃຫ້​ເຫັນ​ຊື່ app ຂ້າງ​ລຸ່ມ​ນີ້​ໄອ​ຄອນ​ຂອງ​ຕົນ​ຢູ່​ໃນ​ແຜ່ນ​ທີ່​ບໍ່​ມີ​ປ້າຍ​ໂຄ​ສະ​ນາ​.</string>
+    <string name="wizard_apps_title">ຈັດລະບຽບກິດຂອງທ່ານ</string>
+    <string name="wizard_apps_help">ຮັກສາພາກສ່ວນປະຈຸບັນ ແລະຄໍາສັ່ງຂອງແອັບຯ, ຫຼືຈັດລໍາດັບແອັບຯທີ່ຕິດຕັ້ງຂອງທ່ານຄືນໃໝ່.</string>
+    <string name="wizard_smart_home_title">ເຊື່ອມຕໍ່ Home Assistant</string>
+    <string name="wizard_smart_home_help">ຈັບຄູ່ກັບໂທລະສັບຂອງທ່ານ ແລະເລືອກລາຍການທີ່ມັກ. ທ່ານສາມາດຕັ້ງຄ່າການຄວບຄຸມຂັ້ນສູງໃນ Smart home ພາຍຫຼັງ.</string>
+    <string name="wizard_widgets_help">ເລືອກວິດເຈັດເພື່ອເພີ່ມບ່ອນນີ້. ທ່ານສາມາດປ່ຽນຮູບລັກສະນະ ແລະຮູບແບບຂອງພວກມັນໄດ້ໃນ Widgets ພາຍຫຼັງ. ວິດເຈັດຂອງທ່ານຈະສະແດງເນື້ອຫາສົດໆເມື່ອການຕິດຕັ້ງສຳເລັດ.</string>
+    <string name="wizard_home_preview">ຕົວຢ່າງໜ້າຈໍຫຼັກ</string>
+    <string name="wizard_review_backup">ກວດເບິ່ງ ແລະສຳຮອງຂໍ້ມູນການຕັ້ງຄ່າຂອງທ່ານ</string>
+    <string name="wizard_backup_help">ບັນທຶກການຕັ້ງຄ່າເຫຼົ່ານີ້ຢູ່ໃນເຄື່ອງ ຫຼືໄປທີ່ Telegram, ຫຼືສືບຕໍ່ການຕັ້ງຄ່າຫນ້າທໍາອິດ.</string>
+    <string name="wizard_skip_backup">ຂ້າມການສຳຮອງຂໍ້ມູນ</string>
+    <string name="wizard_cloud_unavailable">Telegram ການສຳຮອງຂໍ້ມູນຄລາວບໍ່ສາມາດໃຊ້ໄດ້ໃນການກໍ່ສ້າງນີ້.</string>
+    <string name="wizard_stay_couchy">ຮັກສາ Couchy ເປັນຕົວເປີດໜ້າຈໍຫຼັກ</string>
+    <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
+    <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
+    <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
+    <string name="wizard_restore_no">ບໍ່, ສືບຕໍ່ການຕັ້ງຄ່າ</string>
+    <string name="wizard_restore_yes">ແມ່ນແລ້ວ, ຟື້ນຟູການຕັ້ງຄ່າ</string>
 </resources>

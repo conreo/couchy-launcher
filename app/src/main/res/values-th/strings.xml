@@ -280,6 +280,7 @@
     <string name="app_content_preview">ตัวอย่างเนื้อหาแอป</string>
     <string name="app_content_preview_toggle">เปิดใช้ตัวอย่างเนื้อหา</string>
     <string name="app_content_preview_desc">แสดงภาพภาพยนตร์และรายการทีวีที่แอปที่ไฮไลต์แชร์ไว้ หากไม่มีตัวอย่าง ระบบจะแสดงวอลเปเปอร์ที่เลือกไว้</string>
+    <string name="wizard_content_preview_help">เฉพาะแอพที่รองรับการแสดงตัวอย่างเนื้อหาเท่านั้นที่สามารถแสดงอาร์ตเวิร์คภาพยนตร์และทีวีได้เมื่อถูกไฮไลท์ การสาธิตนี้ใช้งานศิลปะตัวอย่าง</string>
     <string name="app_content_preview_trailers">เล่นตัวอย่างภาพยนตร์</string>
     <string name="app_content_preview_mute">ปิดเสียงตัวอย่าง</string>
     <string name="app_content_preview_mute_desc">ปิดเสียงตัวอย่างที่เล่นอัตโนมัติ ตัวอย่างที่เริ่มเล่นด้วยปุ่มตกลงจะเล่นพร้อมเสียง</string>
@@ -547,6 +548,7 @@
     <string name="widget_weather_now">สภาพอากาศปัจจุบัน</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">วิดเจ็ต</string>
+    <string name="show_widgets">แสดงวิดเจ็ต</string>
     <string name="camera_preview_workflow">เวิร์กโฟลว์ตัวอย่างกล้อง</string>
     <string name="camera_preview_trigger_device">เลือกอุปกรณ์ทริกเกอร์</string>
     <string name="camera_preview_no_trigger_events">อุปกรณ์นี้ไม่มีเหตุการณ์ทริกเกอร์ที่รองรับ</string>
@@ -608,4 +610,27 @@
     <string name="show_tv_inputs">แสดงอินพุตโทรทัศน์</string>
     <string name="tv_inputs">อินพุตโทรทัศน์</string>
     <string name="tv_input_open_failed">ใช้ปุ่มอินพุตบนรีโมททีวีของคุณเพื่อเปิดแหล่งที่มานี้</string>
+    <string name="wizard_restore_title">กู้คืนข้อมูลสำรอง Couchy หรือไม่</string>
+    <string name="wizard_customize_title">คุณต้องการตั้งค่า Couchy อย่างไร</string>
+    <string name="wizard_customize">ปรับแต่งลอนเชอร์ของฉัน</string>
+    <string name="wizard_use_defaults">ใช้การตั้งค่าเริ่มต้น</string>
+    <string name="wizard_layout_title">เลือกเค้าโครงของหน้าจอหลัก</string>
+    <string name="wizard_show_app_labels">แสดงป้ายกำกับแอป</string>
+    <string name="app_labels_description">แสดงชื่อแอปด้านล่างไอคอนบนไทล์โดยไม่มีแบนเนอร์</string>
+    <string name="wizard_apps_title">จัดระเบียบแอปของคุณ</string>
+    <string name="wizard_apps_help">เก็บส่วนปัจจุบันและลำดับแอปไว้ หรือเรียงลำดับแอปที่ติดตั้งใหม่</string>
+    <string name="wizard_smart_home_title">เชื่อมต่อ Home Assistant</string>
+    <string name="wizard_smart_home_help">จับคู่กับโทรศัพท์ของคุณและเลือกรายการโปรด คุณสามารถตั้งค่าการควบคุมขั้นสูงในบ้านอัจฉริยะได้ในภายหลัง</string>
+    <string name="wizard_widgets_help">เลือกวิดเจ็ตที่จะเพิ่มที่นี่ คุณสามารถเปลี่ยนรูปลักษณ์และเค้าโครงในวิดเจ็ตได้ในภายหลัง วิดเจ็ตของคุณจะแสดงเนื้อหาสดเมื่อการตั้งค่าเสร็จสมบูรณ์</string>
+    <string name="wizard_home_preview">การแสดงตัวอย่างหน้าจอหลัก</string>
+    <string name="wizard_review_backup">ตรวจสอบและสำรองการตั้งค่าของคุณ</string>
+    <string name="wizard_backup_help">บันทึกการตั้งค่าเหล่านี้ในเครื่องหรือไปที่ Telegram หรือดำเนินการต่อไปที่การตั้งค่า Home</string>
+    <string name="wizard_skip_backup">ข้ามการสำรองข้อมูล</string>
+    <string name="wizard_cloud_unavailable">การสำรองข้อมูลบนคลาวด์ Telegram ไม่พร้อมใช้งานบนบิลด์นี้</string>
+    <string name="wizard_stay_couchy">ให้ Couchy เป็นตัวเรียกใช้หน้าจอหลัก</string>
+    <string name="wizard_return_stock">กลับไปที่ตัวเรียกใช้งานดั้งเดิมของทีวี</string>
+    <string name="wizard_fire_confirm_home">Launcher ตัวใดที่เปิดขึ้นเมื่อคุณกดปุ่มโฮมบนรีโมท</string>
+    <string name="wizard_fire_return_stock_help">เปิด Home on Fire และปิดการใช้งาน Replace Home เพื่อใช้ Launcher ดั้งเดิมของทีวี</string>
+    <string name="wizard_restore_no">ไม่ ดำเนินการตั้งค่าต่อ</string>
+    <string name="wizard_restore_yes">ใช่ คืนค่าการตั้งค่า</string>
 </resources>

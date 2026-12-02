@@ -116,7 +116,7 @@ internal fun FireHomeSetup(
                 }
                 if (state != RecommendedDownload.Ready) throw IOException("Home on Fire download failed")
             }
-            val installer = downloads.installer(entry)
+            val installer = FireHome.installer(context, downloads)
             lifecycle.withResumed {
                 if (!Actions.isInstalled(context, FireHome.PACKAGE)) context.startActivity(installer)
             }
@@ -161,7 +161,7 @@ internal fun FireHomeSetup(
                 }
             },
             onConfirm = {
-                granted = FireHome.hasGrant(context)
+                granted = FireHome.isOfficial(context) && FireHome.hasGrant(context)
                 if (granted) {
                     phoneStep = false
                     message = null
@@ -170,6 +170,7 @@ internal fun FireHomeSetup(
                 }
             },
             onSkip = onSkip,
+            onBack = onBack,
         )
         return
     }
@@ -251,6 +252,7 @@ internal fun FireHomeSetup(
             Modifier.focusRequester(focus)
         } else Modifier,
     ) { Text(stringResource(R.string.home_keep_current)) }
+    SettingsButton(onClick = onBack, enabled = !busy) { Text(stringResource(R.string.back)) }
 }
 
 @Composable
@@ -261,6 +263,7 @@ private fun FireHomePhoneStep(
     onLocalGrant: () -> Unit,
     onConfirm: () -> Unit,
     onSkip: () -> Unit,
+    onBack: () -> Unit,
 ) {
     val context = LocalContext.current
     var qr by remember { mutableStateOf<ImageBitmap?>(null) }
@@ -309,5 +312,6 @@ private fun FireHomePhoneStep(
             }
         }
         SettingsButton(onClick = onSkip, enabled = !granting) { Text(stringResource(R.string.home_keep_current)) }
+        SettingsButton(onClick = onBack, enabled = !granting) { Text(stringResource(R.string.back)) }
     }
 }

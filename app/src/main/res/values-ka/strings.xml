@@ -391,6 +391,7 @@
     <string name="app_content_preview">გადახედეთ კონტენტს აპებიდან</string>
     <string name="app_content_preview_toggle">აპლიკაციის კონტენტის გადახედვის ჩართვა</string>
     <string name="app_content_preview_desc">მონიშნული აპის მიერ გაზიარებული ფილმებისა და სატელევიზიო ნამუშევრების ჩვენება. თქვენი არჩეული ფონი ხილული რჩება მაშინ, როცა წინასწარი გადახედვა არ არის ხელმისაწვდომი.</string>
+    <string name="wizard_content_preview_help">მხოლოდ აპებს, რომლებიც მხარს უჭერენ კონტენტის გადახედვას, შეუძლიათ აჩვენონ ფილმები და სატელევიზიო ნამუშევრები, როდესაც მონიშნულია. ეს დემო იყენებს ნამუშევრების ნიმუშს.</string>
     <string name="app_content_preview_trailers">ითამაშეთ თრეილერები</string>
     <string name="app_content_preview_mute">თრეილერების დადუმება</string>
     <string name="app_content_preview_mute_desc">დადუმებს თრეილერებს, რომლებიც ავტომატურად უკრავს. თრეილერები, რომლებსაც იწყებთ OK ხმით უკრავთ.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">ამჟამინდელი ამინდი</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ვიჯეტები</string>
+    <string name="show_widgets">ვიჯეტების ჩვენება</string>
     <string name="camera_preview_workflow">კამერის გადახედვის ავტომატიზაცია</string>
     <string name="camera_preview_trigger_device">გამშვები მოწყობილობის არჩევა</string>
     <string name="camera_preview_no_trigger_events">ამ მოწყობილობას მხარდაჭერილი გამშვები მოვლენები არ აქვს.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">სატელევიზიო შეყვანის ჩვენება</string>
     <string name="tv_inputs">ტელევიზიის შეყვანა</string>
     <string name="tv_input_open_failed">გამოიყენეთ შეყვანის ღილაკი ტელევიზორის დისტანციურ პულტზე ამ წყაროს გასახსნელად.</string>
+    <string name="wizard_restore_title">გსურთ Couchy-ის სარეზერვო ასლის აღდგენა?</string>
+    <string name="wizard_customize_title">როგორ გსურთ Couchy-ის დაყენება?</string>
+    <string name="wizard_customize">ჩემი გამშვების მორგება</string>
+    <string name="wizard_use_defaults">გამოიყენეთ ნაგულისხმევი პარამეტრები</string>
+    <string name="wizard_layout_title">აირჩიეთ საწყისი ეკრანის განლაგება</string>
+    <string name="wizard_show_app_labels">აჩვენეთ აპლიკაციების ლეიბლები</string>
+    <string name="app_labels_description">აჩვენებს აპის სახელს მისი ხატის ქვემოთ ფილებზე ბანერის გარეშე.</string>
+    <string name="wizard_apps_title">თქვენი აპების ორგანიზება</string>
+    <string name="wizard_apps_help">შეინახეთ მიმდინარე სექციები და აპების თანმიმდევრობა, ან ხელახლა შეუკვეთეთ დაინსტალირებული აპები.</string>
+    <string name="wizard_smart_home_title">დაკავშირება Home Assistant</string>
+    <string name="wizard_smart_home_help">დააწყვილეთ თქვენი ტელეფონი და აირჩიეთ რჩეულები. მოგვიანებით შეგიძლიათ დააყენოთ გაფართოებული კონტროლი სმარტ სახლში.</string>
+    <string name="wizard_widgets_help">აირჩიეთ ვიჯეტები აქ დასამატებლად. მოგვიანებით შეგიძლიათ შეცვალოთ მათი გარეგნობა და განლაგება ვიჯეტებში. თქვენი ვიჯეტები აჩვენებს პირდაპირ კონტენტს, როდესაც დაყენება დასრულდება.</string>
+    <string name="wizard_home_preview">საწყისი ეკრანის გადახედვა</string>
+    <string name="wizard_review_backup">გადახედეთ და შექმენით თქვენი პარამეტრების სარეზერვო ასლი</string>
+    <string name="wizard_backup_help">შეინახეთ ეს პარამეტრები ადგილობრივად ან Telegram-ში, ან გააგრძელეთ მთავარი დაყენება.</string>
+    <string name="wizard_skip_backup">სარეზერვო ასლის გამოტოვება</string>
+    <string name="wizard_cloud_unavailable">Telegram ღრუბლოვანი სარეზერვო ასლი მიუწვდომელია ამ build-ზე.</string>
+    <string name="wizard_stay_couchy">შეინახეთ Couchy როგორც საწყისი ეკრანის გამშვები</string>
+    <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
+    <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
+    <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
+    <string name="wizard_restore_no">არა, გააგრძელეთ დაყენება</string>
+    <string name="wizard_restore_yes">დიახ, აღადგინეთ პარამეტრები</string>
 </resources>

@@ -329,6 +329,7 @@
     <string name="app_content_preview">Aperçu du contenu des applications</string>
     <string name="app_content_preview_toggle">Activer les aperçus</string>
     <string name="app_content_preview_desc">Affiche les images de films et de séries partagées par l’application sélectionnée. Le fond d’écran choisi reste visible en l’absence d’aperçu.</string>
+    <string name="wizard_content_preview_help">Seules les applications prenant en charge les aperçus de contenu peuvent afficher des illustrations de films et de séries télévisées lorsqu\'elles sont mises en surbrillance. Cette démo utilise des exemples d’illustrations.</string>
     <string name="app_content_preview_trailers">Lire les bandes-annonces</string>
     <string name="app_content_preview_mute">Couper le son des bandes-annonces</string>
     <string name="app_content_preview_mute_desc">Coupe le son des bandes-annonces lancées automatiquement. Celles que vous lancez avec OK sont lues avec le son.</string>
@@ -562,6 +563,7 @@
     <string name="widget_weather_now">Météo actuelle</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Afficher les widgets</string>
     <string name="camera_preview_workflow">Flux de prévisualisation de la caméra</string>
     <string name="camera_preview_trigger_device">Choisir l’appareil déclencheur</string>
     <string name="camera_preview_no_trigger_events">Aucun événement déclencheur compatible pour cet appareil.</string>
@@ -623,4 +625,27 @@
     <string name="show_tv_inputs">Afficher les entrées de télévision</string>
     <string name="tv_inputs">Entrées télévision</string>
     <string name="tv_input_open_failed">Utilisez le bouton Entrée de la télécommande de votre téléviseur pour ouvrir cette source.</string>
+    <string name="wizard_restore_title">Restaurer une sauvegarde Couchy ?</string>
+    <string name="wizard_customize_title">Comment souhaitez-vous configurer Couchy ?</string>
+    <string name="wizard_customize">Personnaliser mon lanceur</string>
+    <string name="wizard_use_defaults">Utiliser les paramètres par défaut</string>
+    <string name="wizard_layout_title">Choisissez la disposition de l\'écran d\'accueil</string>
+    <string name="wizard_show_app_labels">Afficher les étiquettes des applications</string>
+    <string name="app_labels_description">Affiche le nom de l\'application sous son icône sur les vignettes sans bannière.</string>
+    <string name="wizard_apps_title">Organisez vos applications</string>
+    <string name="wizard_apps_help">Conservez les sections actuelles et l\'ordre des applications, ou réorganisez vos applications installées.</string>
+    <string name="wizard_smart_home_title">Connecter Home Assistant</string>
+    <string name="wizard_smart_home_help">Associez-le à votre téléphone et choisissez vos favoris. Vous pourrez configurer des commandes avancées dans Smart Home ultérieurement.</string>
+    <string name="wizard_widgets_help">Choisissez les widgets à ajouter ici. Vous pourrez modifier leur apparence et leur disposition dans les widgets ultérieurement. Vos widgets afficheront du contenu en direct une fois la configuration terminée.</string>
+    <string name="wizard_home_preview">Aperçu de l\'écran d\'accueil</string>
+    <string name="wizard_review_backup">Vérifiez et sauvegardez vos paramètres</string>
+    <string name="wizard_backup_help">Enregistrez ces paramètres localement ou dans Telegram, ou passez à la configuration d\'accueil.</string>
+    <string name="wizard_skip_backup">Ignorer la sauvegarde</string>
+    <string name="wizard_cloud_unavailable">La sauvegarde cloud Telegram n\'est pas disponible sur cette version.</string>
+    <string name="wizard_stay_couchy">Conservez Couchy comme lanceur d\'écran d\'accueil</string>
+    <string name="wizard_return_stock">Revenir au lanceur d\'origine du téléviseur</string>
+    <string name="wizard_fire_confirm_home">Quel lanceur s\'ouvre lorsque vous appuyez sur le bouton Accueil de la télécommande ?</string>
+    <string name="wizard_fire_return_stock_help">Ouvrez Home on Fire et désactivez Replace Home pour utiliser le lanceur d\'origine du téléviseur.</string>
+    <string name="wizard_restore_no">Non, continuez la configuration</string>
+    <string name="wizard_restore_yes">Oui, restaurer les paramètres</string>
 </resources>

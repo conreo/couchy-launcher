@@ -2,6 +2,8 @@
 
 [Wiki home](Home.md)
 
+During setup, choose **Yes, restore settings** to load a local backup or the latest Telegram backup and continue to the Home launcher step. If you customize first, the wizard offers a local or Telegram backup before Home setup. Backups include widget visibility and the optional TMDB API key. Couchy’s own backup and restore is the way to migrate these preferences. [Setup guide](Install-and-Setup.md#complete-the-wizard)
+
 ## Save or restore a local file
 
 | Task | Settings path |

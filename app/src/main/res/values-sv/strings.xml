@@ -391,6 +391,7 @@
     <string name="app_content_preview">Förhandsgranska innehåll från appar</string>
     <string name="app_content_preview_toggle">Aktivera förhandsgranskning av appinnehåll</string>
     <string name="app_content_preview_desc">Visa film- och tv-bilder som delas av den markerade appen. Din valda bakgrund förblir synlig när ingen förhandsvisning är tillgänglig.</string>
+    <string name="wizard_content_preview_help">Endast appar som stöder förhandsgranskning av innehåll kan visa film- och tv-bilder när de är markerade. Denna demo använder exempelkonstverk.</string>
     <string name="app_content_preview_trailers">Spela trailers</string>
     <string name="app_content_preview_mute">Stäng av trailers</string>
     <string name="app_content_preview_mute_desc">Stänger av för trailers som spelas automatiskt. Trailers du startar med OK leker med ljud.</string>
@@ -561,6 +562,7 @@
     <string name="widget_weather_now">Aktuellt väder</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Visa widgets</string>
     <string name="camera_preview_workflow">Automatisering för kameraförhandsvisning</string>
     <string name="camera_preview_trigger_device">Välj utlösande enhet</string>
     <string name="camera_preview_no_trigger_events">Det finns inga utlösarhändelser som stöds för den här enheten.</string>
@@ -622,4 +624,27 @@
     <string name="show_tv_inputs">Visa tv-ingångar</string>
     <string name="tv_inputs">TV-ingångar</string>
     <string name="tv_input_open_failed">Använd ingångsknappen på TV:ns fjärrkontroll för att öppna den här källan.</string>
+    <string name="wizard_restore_title">Återställa en Couchy säkerhetskopia?</string>
+    <string name="wizard_customize_title">Hur skulle du vilja ställa in Couchy?</string>
+    <string name="wizard_customize">Anpassa min launcher</string>
+    <string name="wizard_use_defaults">Använd standardinställningar</string>
+    <string name="wizard_layout_title">Välj layout för startskärmen</string>
+    <string name="wizard_show_app_labels">Visa appetiketter</string>
+    <string name="app_labels_description">Visar appnamnet under dess ikon på brickor utan banner.</string>
+    <string name="wizard_apps_title">Organisera dina appar</string>
+    <string name="wizard_apps_help">Behåll de aktuella avsnitten och appordningen, eller ändra ordningen på dina installerade appar.</string>
+    <string name="wizard_smart_home_title">Anslut Home Assistant</string>
+    <string name="wizard_smart_home_help">Koppla ihop med din telefon och välj favoriter. Du kan ställa in avancerade kontroller i Smart hem senare.</string>
+    <string name="wizard_widgets_help">Välj widgets att lägga till här. Du kan ändra deras utseende och layout i Widgets senare. Dina widgetar kommer att visa liveinnehåll när installationen är klar.</string>
+    <string name="wizard_home_preview">Förhandsvisning på startskärmen</string>
+    <string name="wizard_review_backup">Granska och säkerhetskopiera dina inställningar</string>
+    <string name="wizard_backup_help">Spara dessa inställningar lokalt eller till Telegram eller fortsätt till Home setup.</string>
+    <string name="wizard_skip_backup">Hoppa över säkerhetskopiering</string>
+    <string name="wizard_cloud_unavailable">Telegram molnsäkerhetskopiering är inte tillgänglig på den här versionen.</string>
+    <string name="wizard_stay_couchy">Behåll Couchy som startskärmen på startsidan</string>
+    <string name="wizard_return_stock">Återgå till TV:ns ursprungliga startprogram</string>
+    <string name="wizard_fire_confirm_home">Vilken startare öppnas när du trycker på hemknappen på fjärrkontrollen?</string>
+    <string name="wizard_fire_return_stock_help">Öppna Home on Fire och inaktivera Replace Home för att använda TV:ns ursprungliga startprogram.</string>
+    <string name="wizard_restore_no">Nej, fortsätt med installationen</string>
+    <string name="wizard_restore_yes">Ja, återställ inställningarna</string>
 </resources>

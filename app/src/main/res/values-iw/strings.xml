@@ -363,6 +363,7 @@
     <string name="app_content_preview">תצוגה מקדימה של תוכן מאפליקציות</string>
     <string name="app_content_preview_toggle">הפעלת תצוגה מקדימה</string>
     <string name="app_content_preview_desc">הצגת תמונות של סרטים וסדרות שהאפליקציה המסומנת משתפת. כשאין תצוגה מקדימה, הרקע שנבחר נשאר גלוי.</string>
+    <string name="wizard_content_preview_help">רק אפליקציות התומכות בתצוגות מקדימות של תוכן יכולות להציג גרפיקה של סרטים וטלוויזיה כשהם מודגשים. הדגמה זו משתמשת בגרפיקה לדוגמה.</string>
     <string name="app_content_preview_trailers">ניגון קדימונים</string>
     <string name="app_content_preview_mute">השתקת קדימונים</string>
     <string name="app_content_preview_mute_desc">משתיק קדימונים שמופעלים אוטומטית. קדימונים שמפעילים בלחיצה על אישור מתנגנים עם שמע.</string>
@@ -533,6 +534,7 @@
     <string name="widget_weather_now">מזג האוויר כעת</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">וידג׳טים</string>
+    <string name="show_widgets">הצג ווידג\'טים</string>
     <string name="camera_preview_workflow">תהליך תצוגה מקדימה של מצלמה</string>
     <string name="camera_preview_trigger_device">בחירת מכשיר מפעיל</string>
     <string name="camera_preview_no_trigger_events">אין אירועי הפעלה נתמכים עבור המכשיר הזה.</string>
@@ -594,4 +596,27 @@
     <string name="show_tv_inputs">הצגת כניסות הטלוויזיה</string>
     <string name="tv_inputs">כניסות הטלוויזיה</string>
     <string name="tv_input_open_failed">פתחו את המקור הזה באמצעות כפתור בחירת הכניסה בשלט הטלוויזיה.</string>
+    <string name="wizard_restore_title">לשחזר גיבוי Couchy?</string>
+    <string name="wizard_customize_title">כיצד תרצה להגדיר את Couchy?</string>
+    <string name="wizard_customize">התאם אישית את המשגר שלי</string>
+    <string name="wizard_use_defaults">השתמש בהגדרות ברירת המחדל</string>
+    <string name="wizard_layout_title">בחר את הפריסה של מסך הבית</string>
+    <string name="wizard_show_app_labels">הצג תוויות אפליקציה</string>
+    <string name="app_labels_description">מציג את שם האפליקציה מתחת לסמל שלה על גבי אריחים ללא באנר.</string>
+    <string name="wizard_apps_title">ארגן את האפליקציות שלך</string>
+    <string name="wizard_apps_help">שמור על הקטעים הנוכחיים וסדר האפליקציות, או סדר מחדש את האפליקציות המותקנות שלך.</string>
+    <string name="wizard_smart_home_title">חבר Home Assistant</string>
+    <string name="wizard_smart_home_help">התאם לטלפון שלך ובחר מועדפים. תוכל להגדיר פקדים מתקדמים בבית החכם מאוחר יותר.</string>
+    <string name="wizard_widgets_help">בחר ווידג\'טים להוספה כאן. תוכל לשנות את המראה והפריסה שלהם בווידג\'טים מאוחר יותר. הווידג\'טים שלך יציגו תוכן חי כאשר ההגדרה תושלם.</string>
+    <string name="wizard_home_preview">תצוגה מקדימה של מסך הבית</string>
+    <string name="wizard_review_backup">סקור וגבה את ההגדרות שלך</string>
+    <string name="wizard_backup_help">שמור את ההגדרות הללו באופן מקומי או ב-Telegram, או המשך להגדרות הבית.</string>
+    <string name="wizard_skip_backup">דלג על גיבוי</string>
+    <string name="wizard_cloud_unavailable">גיבוי ענן Telegram אינו זמין בגירסה זו.</string>
+    <string name="wizard_stay_couchy">השאר את Couchy כמפעיל מסך הבית</string>
+    <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
+    <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
+    <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
+    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
+    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
 </resources>
