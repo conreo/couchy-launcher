@@ -380,6 +380,7 @@
     <string name="app_content_preview">એપ્લિકેશનોમાંથી સામગ્રીનું પૂર્વાવલોકન કરો</string>
     <string name="app_content_preview_toggle">એપ્લિકેશન સામગ્રી પૂર્વાવલોકન સક્ષમ કરો</string>
     <string name="app_content_preview_desc">હાઇલાઇટ કરેલ એપ્લિકેશન દ્વારા શેર કરેલ મૂવી અને ટીવી આર્ટવર્ક બતાવો. જ્યારે કોઈ પૂર્વાવલોકન ઉપલબ્ધ ન હોય ત્યારે તમારું પસંદ કરેલ વૉલપેપર દૃશ્યમાન રહે છે.</string>
+    <string name="wizard_content_preview_help">ફક્ત એપ્સ કે જે સામગ્રી પૂર્વાવલોકનોને સમર્થન આપે છે તે જ જ્યારે હાઇલાઇટ કરવામાં આવે ત્યારે મૂવી અને ટીવી આર્ટવર્ક બતાવી શકે છે. આ ડેમો નમૂના આર્ટવર્ક વાપરે છે.</string>
     <string name="app_content_preview_trailers">ટ્રેલર વગાડો</string>
     <string name="app_content_preview_mute">ટ્રેલર્સને મ્યૂટ કરો</string>
     <string name="app_content_preview_mute_desc">આપમેળે ચાલતા ટ્રેલરને મ્યૂટ કરે છે. તમે OK થી શરૂ કરો છો તે ટ્રેલર અવાજ સાથે ચાલે છે.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">જ્યારે આ સેટિંગ બંધ હોય ત્યારે કેટલાક YouTube વીડિયો હજુ પણ સબટાઈટલ બતાવી શકે છે.</string>
     <string name="trailer_subtitles_language">ઉપશીર્ષક ભાષા</string>
     <string name="trailer_fallback">ગુમ થયેલ ટ્રેલર શોધો</string>
-    <string name="trailer_fallback_desc">જ્યારે એપ્લિકેશન કોઈ ટ્રેલર સપ્લાય કરતી નથી ત્યારે TMDB અને YouTube નો ઉપયોગ કરો.</string>
-    <string name="trailer_fallback_credential">TMDB API કી</string>
+    <string name="trailer_fallback_desc">સિનેમેટા સાથે ગુમ થયેલ ટ્રેલર્સ માટે જુઓ. TMDB કી વૈકલ્પિક છે અને બીજી લુકઅપ ઉમેરે છે.</string>
+    <string name="trailer_fallback_credential">TMDB API કી (વૈકલ્પિક)</string>
     <string name="trailer_fallback_credential_desc">તમારી TMDB સેટિંગ્સમાંથી API કી (API રીડ એક્સેસ ટોકન નહીં) કૉપિ કરો. તેને દૂર કરવા માટે ખાલી ફીલ્ડ સાચવો.</string>
     <string name="tmdb_phone_setup">તમારા ફોન સાથે TMDB સેટ કરો</string>
     <string name="tmdb_phone_setup_steps">TMDB ખોલવા માટે સ્કેન કરો અને API કી લેબલવાળી કિંમતની નકલ કરો. API રીડ એક્સેસ ટોકન એક અલગ ફીલ્ડ છે. પછી ટીવી પર TMDB API કી ફીલ્ડ ખોલો અને જોડી કરેલ Google TV ફોન રિમોટનો ઉપયોગ કરીને પેસ્ટ કરો.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">વર્તમાન હવામાન</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">વિજેટ્સ</string>
+    <string name="show_widgets">વિજેટો બતાવો</string>
     <string name="camera_preview_workflow">કૅમેરા પૂર્વાવલોકન કાર્યપ્રવાહ</string>
     <string name="camera_preview_trigger_device">ટ્રિગર ઉપકરણ પસંદ કરો</string>
     <string name="camera_preview_no_trigger_events">આ ઉપકરણ માટે કોઈ સમર્થિત ટ્રિગર ઇવેન્ટ નથી.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">નકલ કરી.</string>
     <string name="fire_home_guide_manual_copy">પસંદ કરેલા આદેશને ટચ કરો અને પકડી રાખો, પછી કૉપિ કરો પર ટૅપ કરો.</string>
     <string name="fire_home_guide_finish">ટીવી પર, પૂર્ણ પસંદ કરો. જ્યારે Couchy પરવાનગીની ચકાસણી કરે, ત્યારે ઓપન Home on Fire પસંદ કરો, તેની ઍક્સેસિબિલિટી સેવાને સક્ષમ કરો અને લક્ષ્ય એપ્લિકેશન તરીકે Couchy Launcher પસંદ કરો.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy બેકઅપ પુનઃસ્થાપિત કરીએ?</string>
+    <string name="wizard_restore_no">ના, સેટઅપ ચાલુ રાખો</string>
+    <string name="wizard_restore_yes">હા, સેટિંગ્સ પુનઃસ્થાપિત કરો</string>
+    <string name="wizard_customize_title">તમે Couchy કેવી રીતે સેટ કરવા માંગો છો?</string>
+    <string name="wizard_customize">મારા લોન્ચરને કસ્ટમાઇઝ કરો</string>
+    <string name="wizard_use_defaults">ડિફૉલ્ટ સેટિંગ્સનો ઉપયોગ કરો</string>
+    <string name="wizard_layout_title">હોમ સ્ક્રીનનું લેઆઉટ પસંદ કરો</string>
+    <string name="wizard_show_app_labels">એપ્લિકેશન લેબલ્સ બતાવો</string>
+    <string name="app_labels_description">બેનર વિના ટાઇલ્સ પર તેના આઇકન નીચે એપ્લિકેશનનું નામ બતાવે છે.</string>
+    <string name="wizard_apps_title">તમારી એપ્લિકેશનો ગોઠવો</string>
+    <string name="wizard_apps_help">વર્તમાન વિભાગો અને એપ્લિકેશનનો ક્રમ રાખો અથવા તમારી ઇન્સ્ટોલ કરેલી એપ્લિકેશનોને ફરીથી ગોઠવો.</string>
+    <string name="wizard_smart_home_title">કનેક્ટ કરો Home Assistant</string>
+    <string name="wizard_smart_home_help">તમારા ફોન સાથે જોડી બનાવો અને મનપસંદ પસંદ કરો. તમે સ્માર્ટ હોમમાં પછીથી અદ્યતન નિયંત્રણો સેટ કરી શકો છો.</string>
+    <string name="wizard_widgets_help">અહીં ઉમેરવા માટે વિજેટ્સ પસંદ કરો. તમે પછીથી વિજેટ્સમાં તેમનો દેખાવ અને લેઆઉટ બદલી શકો છો. સેટઅપ પૂર્ણ થવા પર તમારા વિજેટ્સ લાઇવ કન્ટેન્ટ બતાવશે.</string>
+    <string name="wizard_home_preview">હોમ સ્ક્રીન પૂર્વાવલોકન</string>
+    <string name="wizard_review_backup">તમારી સેટિંગ્સની સમીક્ષા કરો અને બેકઅપ લો</string>
+    <string name="wizard_backup_help">આ સેટિંગ્સને સ્થાનિક રીતે અથવા Telegram માં સાચવો અથવા હોમ સેટઅપ ચાલુ રાખો.</string>
+    <string name="wizard_skip_backup">બેકઅપ છોડો</string>
+    <string name="wizard_cloud_unavailable">Telegram ક્લાઉડ બેકઅપ આ બિલ્ડ પર અનુપલબ્ધ છે.</string>
+    <string name="wizard_stay_couchy">Couchy ને હોમ સ્ક્રીન લોન્ચર તરીકે રાખો</string>
+    <string name="wizard_return_stock">ટીવીના મૂળ લોન્ચર પર પાછા ફરો</string>
+    <string name="wizard_fire_confirm_home">જ્યારે તમે રિમોટ પર હોમ બટન દબાવો છો ત્યારે કયું લોન્ચર ખુલે છે?</string>
+    <string name="wizard_fire_return_stock_help">ટીવીના મૂળ લોન્ચરનો ઉપયોગ કરવા માટે Home on Fire ખોલો અને Replace Home ને અક્ષમ કરો.</string>
 </resources>
