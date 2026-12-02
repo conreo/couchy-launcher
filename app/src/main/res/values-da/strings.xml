@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming video</string>
     <string name="cat_games">Spil</string>
     <string name="cat_music">Musik</string>
     <string name="cat_apps">Apps</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Midnat</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Solnedgang</string>
     <string name="wp_deep">Dyb</string>
     <string name="wp_charcoal">Trækul</string>
-
     <!-- Common -->
     <string name="done">Færdig</string>
     <string name="save">Gem</string>
@@ -22,12 +19,10 @@
     <string name="back">Tilbage</string>
     <string name="off">Fra</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Netværk</string>
     <string name="cd_settings">Indstillinger</string>
     <string name="cd_weather">Vejret</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Åbn</string>
     <string name="menu_reorder">Skift app-rækkefølge</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Luk appen</string>
     <string name="menu_app_info">App info</string>
     <string name="menu_uninstall">Afinstaller</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Appen kunne ikke åbnes</string>
     <string name="toast_no_launchable">Appen har ingen startbar skærm</string>
     <string name="toast_no_store">App Store ikke tilgængelig – installer appen manuelt</string>
     <string name="toast_no_picker">Ingen filvælger-app tilgængelig</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Indstillinger</string>
     <string name="group_content">Indhold</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Kunne ikke indlæse fra Telegram</string>
     <string name="toast_cloud_load_missing">Ingen Couchy-sikkerhedskopi fundet i Telegram Gemte meddelelser</string>
     <string name="item_about">Om</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Layout</string>
     <string name="accent_color">Accent farve</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Stor</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK starter · ⓘ app info · bin afinstallationer</string>
     <string name="no_section">ingen sektion</string>
     <string name="hidden_tag">skjult</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Tilføj sektion</string>
     <string name="new_section">Nyt afsnit</string>
     <string name="rename_section">Omdøb sektion</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Dæmpning</string>
     <string name="dim_top_bottom">Top &amp; bund</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Pauseskærm</string>
     <string name="aerial_install_sub">Ikke installeret – få det fra Play Butik</string>
     <string name="aerial_open_sub">Åbn appen for at administrere dens videoer og indstillinger</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Vis statuslinje</string>
     <string name="show_statusbar_sub">Når den er skjult, skal du trykke på Op fra den øverste række for at se den (MENU åbner også indstillinger)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Dato</string>
     <string name="statusbar_glass">Glas baggrund</string>
     <string name="statusbar_glass_sub">Panelet bag statusikonerne, ligesom docken — følger indstillingen for rundhed</string>
+    <string name="show_tv_inputs">Vis tv-indgange</string>
+    <string name="tv_inputs">Tv-indgange</string>
+    <string name="tv_input_open_failed">Brug Input-knappen på dit TV-fjernbetjening til at åbne denne kilde.</string>
     <string name="show_vpn_button">Vis knappen VPN</string>
     <string name="vpn_opens">VPN-knappen åbnes</string>
     <string name="vpn_system">System VPN indstillinger</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Ingen (brug hver apps eget ikon)</string>
     <string name="icon_pack_match_count">Matcher %1$d af %2$d apps</string>
     <string name="icon_pack_empty">Ingen ikonpakker fundet. Installer en fra F-Droid eller et andet sted, og kom så tilbage hertil.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Version 1.0</string>
     <string name="about_desc">En let, én-skærms launcher til Android TV og Google TV. Ingen annoncer, ingen sporing, ingen baggrundstjenester.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Kør opsætningsguiden igen</string>
     <string name="rerun_wizard_confirm">Kør opsætningsguiden igen?</string>
     <string name="rerun_wizard_sub">Opsætning af standardstarter og tip til første kørsel</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Velkommen til Couchy Launcher</string>
     <string name="wizard_welcome_body">En let, én-skærms launcher: dine apps grupperet efter sektion, dit eget tapet og en ren statusrække med ur, netværk og VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Kopieret.</string>
     <string name="fire_home_guide_manual_copy">Tryk og hold på den valgte kommando, og tryk derefter på Kopier.</string>
     <string name="fire_home_guide_finish">Vælg Udført på tv\'et. Når Couchy bekræfter tilladelsen, skal du vælge Åbn Home on Fire, aktiver dens tilgængelighedstjeneste og vælg Couchy Launcher som målapp.</string>
-    <string name="show_tv_inputs">Vis tv-indgange</string>
-    <string name="tv_inputs">Tv-indgange</string>
-    <string name="tv_input_open_failed">Brug Input-knappen på dit TV-fjernbetjening til at åbne denne kilde.</string>
 </resources>
