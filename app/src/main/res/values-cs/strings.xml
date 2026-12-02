@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streamování videa</string>
     <string name="cat_games">Hry</string>
     <string name="cat_music">Hudba</string>
     <string name="cat_apps">Aplikace</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Půlnoc</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Západ slunce</string>
     <string name="wp_deep">Hluboké</string>
     <string name="wp_charcoal">Dřevěné uhlí</string>
-
     <!-- Common -->
     <string name="done">Hotovo</string>
     <string name="save">Uložit</string>
@@ -22,12 +19,10 @@
     <string name="back">Zpět</string>
     <string name="off">Vypnuto</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Síť</string>
     <string name="cd_settings">Nastavení</string>
     <string name="cd_weather">Počasí</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Otevřít</string>
     <string name="menu_reorder">Změnit pořadí aplikací</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Zavřete aplikaci</string>
     <string name="menu_app_info">Informace o aplikaci</string>
     <string name="menu_uninstall">Odinstalovat</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Aplikaci nelze otevřít</string>
     <string name="toast_no_launchable">Aplikace nemá spouštěcí obrazovku</string>
     <string name="toast_no_store">App Store není k dispozici – nainstalujte aplikaci ručně</string>
     <string name="toast_no_picker">Není k dispozici žádná aplikace pro výběr souborů</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Nastavení</string>
     <string name="group_content">Obsah</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Nelze načíst z Telegram</string>
     <string name="toast_cloud_load_missing">V uložených zprávách Telegram nebyla nalezena žádná záloha Couchy</string>
     <string name="item_about">O</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Rozložení</string>
     <string name="accent_color">Barva přízvuku</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normální</string>
     <string name="size_l">Velký</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">Spuštění OK · ⓘ informace o aplikaci · odinstalace koše</string>
     <string name="no_section">žádná sekce</string>
     <string name="hidden_tag">skryté</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Přidat sekci</string>
     <string name="new_section">Nová sekce</string>
     <string name="rename_section">Přejmenovat sekci</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Stmívání</string>
     <string name="dim_top_bottom">Nahoře a dole</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Spořič obrazovky</string>
     <string name="aerial_install_sub">Není nainstalováno – stáhněte si jej z Obchodu Play</string>
     <string name="aerial_open_sub">Otevřete aplikaci a spravujte její videa a nastavení</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Zobrazit stavový řádek</string>
     <string name="show_statusbar_sub">Když je skrytá, odkryjte ji stisknutím Nahoru z horní řady (MENU také otevře nastavení)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Datum</string>
     <string name="statusbar_glass">Skleněné pozadí</string>
     <string name="statusbar_glass_sub">Panel za stavovými ikonami, jako je dock, se řídí nastavením zaoblení</string>
+    <string name="show_tv_inputs">Zobrazit televizní vstupy</string>
+    <string name="tv_inputs">Televizní vstupy</string>
+    <string name="tv_input_open_failed">Pomocí tlačítka Input na dálkovém ovladači televizoru otevřete tento zdroj.</string>
     <string name="show_vpn_button">Zobrazit tlačítko VPN</string>
     <string name="vpn_opens">Otevře se tlačítko VPN</string>
     <string name="vpn_system">Nastavení systému VPN</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Žádné (použijte vlastní ikonu každé aplikace)</string>
     <string name="icon_pack_match_count">Odpovídá aplikacím %1$d z %2$d</string>
     <string name="icon_pack_empty">Nebyly nalezeny žádné balíčky ikon. Nainstalujte jeden z F-Droid nebo jinde a pak se vraťte sem.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Verze 1.0</string>
     <string name="about_desc">Lehký spouštěč na jedné obrazovce pro Android TV a Google TV. Žádné reklamy, žádné sledování, žádné služby na pozadí.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Spusťte znovu průvodce nastavením</string>
     <string name="rerun_wizard_confirm">Spustit znovu průvodce nastavením?</string>
     <string name="rerun_wizard_sub">Výchozí nastavení spouštěče a tipy pro první spuštění</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Vítejte v Couchy Launcher</string>
     <string name="wizard_welcome_body">Lehký spouštěč na jedné obrazovce: vaše aplikace seskupené podle sekcí, vaše vlastní tapeta a čistý stavový řádek s hodinami, sítí a VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Zkopírováno.</string>
     <string name="fire_home_guide_manual_copy">Dotkněte se a podržte vybraný příkaz a potom klepněte na Kopírovat.</string>
     <string name="fire_home_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, zvolte Otevřít Home on Fire, povolte jeho službu usnadnění a jako cílovou aplikaci vyberte Couchy Launcher.</string>
-    <string name="show_tv_inputs">Zobrazit televizní vstupy</string>
-    <string name="tv_inputs">Televizní vstupy</string>
-    <string name="tv_input_open_failed">Pomocí tlačítka Input na dálkovém ovladači televizoru otevřete tento zdroj.</string>
 </resources>
