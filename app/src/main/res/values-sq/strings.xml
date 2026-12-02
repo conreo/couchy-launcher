@@ -380,6 +380,7 @@
     <string name="app_content_preview">Shikoni paraprakisht përmbajtjen nga aplikacionet</string>
     <string name="app_content_preview_toggle">Aktivizo pamjen paraprake të përmbajtjes së aplikacionit</string>
     <string name="app_content_preview_desc">Shfaq vepra artistike filmash dhe televizive të ndara nga aplikacioni i theksuar. Imazhi i zgjedhur i sfondit mbetet i dukshëm kur nuk ka pamje paraprake.</string>
+    <string name="wizard_content_preview_help">Vetëm aplikacionet që mbështesin pamjet paraprake të përmbajtjes mund të shfaqin vepra artistike të filmave dhe TV kur theksohen. Kjo demonstrim përdor mostrën e veprave artistike.</string>
     <string name="app_content_preview_trailers">Luaj rimorkio</string>
     <string name="app_content_preview_mute">Heshti rimorkiot</string>
     <string name="app_content_preview_mute_desc">Hesht trailerat që luhen automatikisht. Trailerat që filloni me OK luhen me zë.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Disa video YouTube mund të shfaqin akoma titra kur ky cilësim është i çaktivizuar.</string>
     <string name="trailer_subtitles_language">Gjuha e titrave</string>
     <string name="trailer_fallback">Gjeni rimorkiot që mungojnë</string>
-    <string name="trailer_fallback_desc">Përdorni TMDB dhe YouTube kur një aplikacion nuk ofron asnjë rimorkio.</string>
-    <string name="trailer_fallback_credential">TMDB Tasti API</string>
+    <string name="trailer_fallback_desc">Kërkoni trailerat që mungojnë me Cinemeta. Një çelës TMDB është opsional dhe shton një kërkim të dytë.</string>
+    <string name="trailer_fallback_credential">TMDB Tasti API (opsionale)</string>
     <string name="trailer_fallback_credential_desc">Kopjoni çelësin e API-së (jo shenjën e aksesit të leximit të API) nga cilësimet tuaja TMDB. Ruani një fushë të zbrazët për ta hequr atë.</string>
     <string name="tmdb_phone_setup">Konfiguro TMDB me telefonin tënd</string>
     <string name="tmdb_phone_setup_steps">Skanoni për të hapur TMDB dhe kopjoni vlerën e emërtuar \"Çelësi API\". Token API Read Access është një fushë më vete. Më pas hapni fushën e tastit API TMDB në televizor dhe ngjiteni duke përdorur telekomandën e çiftuar të telefonit Google TV.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Moti aktual</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Shfaq miniaplikacionet</string>
     <string name="camera_preview_workflow">Rrjedha e pamjes paraprake të kamerës</string>
     <string name="camera_preview_trigger_device">Zgjidh pajisjen aktivizuese</string>
     <string name="camera_preview_no_trigger_events">Kjo pajisje nuk ka ngjarje aktivizuese të mbështetura.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">E kopjuar.</string>
     <string name="fire_home_guide_manual_copy">Prekni dhe mbani komandën e zgjedhur, më pas prekni Kopjo.</string>
     <string name="fire_home_guide_finish">Në televizor, zgjidhni \"U krye\". Kur Couchy verifikon lejen, zgjidhni Open Home on Fire, aktivizoni shërbimin e tij të aksesueshmërisë dhe zgjidhni Couchy Launcher si aplikacionin e synuar.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Të rivendoset një kopje rezervë e Couchy?</string>
+    <string name="wizard_restore_no">Jo, vazhdoni me konfigurimin</string>
+    <string name="wizard_restore_yes">Po, rivendosni cilësimet</string>
+    <string name="wizard_customize_title">Si dëshironi të konfiguroni Couchy?</string>
+    <string name="wizard_customize">Personalizo lëshuesin tim</string>
+    <string name="wizard_use_defaults">Përdorni cilësimet e paracaktuara</string>
+    <string name="wizard_layout_title">Zgjidhni paraqitjen e ekranit bazë</string>
+    <string name="wizard_show_app_labels">Shfaq etiketat e aplikacioneve</string>
+    <string name="app_labels_description">Shfaq emrin e aplikacionit poshtë ikonës së tij në pllaka pa baner.</string>
+    <string name="wizard_apps_title">Organizoni aplikacionet tuaja</string>
+    <string name="wizard_apps_help">Mbani seksionet aktuale dhe renditjen e aplikacioneve, ose rirenditni aplikacionet tuaja të instaluara.</string>
+    <string name="wizard_smart_home_title">Lidhe Home Assistant</string>
+    <string name="wizard_smart_home_help">Çiftoje me telefonin dhe zgjidh të preferuarat. Më vonë mund të konfigurosh kontrolle të përparuara në Smart Home.</string>
+    <string name="wizard_widgets_help">Zgjidhni miniaplikacionet për të shtuar këtu. Mund të ndryshoni pamjen dhe paraqitjen e tyre në Widget më vonë. Miniaplikacionet tuaja do të shfaqin përmbajtje të drejtpërdrejtë kur të përfundojë konfigurimi.</string>
+    <string name="wizard_home_preview">Pamja paraprake e ekranit bazë</string>
+    <string name="wizard_review_backup">Rishikoni dhe rezervoni cilësimet tuaja</string>
+    <string name="wizard_backup_help">Ruani këto cilësime në nivel lokal ose në Telegram, ose vazhdoni te konfigurimi i Home.</string>
+    <string name="wizard_skip_backup">Kapërce rezervimin</string>
+    <string name="wizard_cloud_unavailable">Rezervimi i resë kompjuterike Telegram nuk ofrohet në këtë ndërtim.</string>
+    <string name="wizard_stay_couchy">Mbajeni Couchy si lëshuesin e ekranit bazë</string>
+    <string name="wizard_return_stock">Kthehuni te lëshuesi origjinal i televizorit</string>
+    <string name="wizard_fire_confirm_home">Cili lëshues hapet kur shtypni butonin Home në telekomandë?</string>
+    <string name="wizard_fire_return_stock_help">Hapni Home on Fire dhe çaktivizoni Replace Home për të përdorur lëshuesin origjinal të televizorit.</string>
 </resources>
