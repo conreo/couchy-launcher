@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">វីដេអូស្ទ្រីម</string>
     <string name="cat_games">ហ្គេម</string>
     <string name="cat_music">តន្ត្រី</string>
     <string name="cat_apps">កម្មវិធី</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">កណ្តាលអធ្រាត្រ</string>
     <string name="wp_aurora">អូរ៉ូរ៉ា</string>
     <string name="wp_sunset">ថ្ងៃលិច</string>
     <string name="wp_deep">ជ្រៅ</string>
     <string name="wp_charcoal">ធ្យូង</string>
-
     <!-- Common -->
     <string name="done">រួចរាល់</string>
     <string name="save">រក្សាទុក</string>
@@ -22,12 +19,10 @@
     <string name="back">ត្រឡប់មកវិញ</string>
     <string name="off">បិទ</string>
     <string name="minutes_short">%1$d នាទី</string>
-
     <!-- Status bar -->
     <string name="cd_network">បណ្តាញ</string>
     <string name="cd_settings">ការកំណត់</string>
     <string name="cd_weather">អាកាសធាតុ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">បើក</string>
     <string name="menu_reorder">ផ្លាស់ប្តូរការបញ្ជាទិញកម្មវិធី</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">បិទកម្មវិធី</string>
     <string name="menu_app_info">ព័ត៌មានកម្មវិធី</string>
     <string name="menu_uninstall">លុបការដំឡើង</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">មិនអាចបើកកម្មវិធីបានទេ។</string>
     <string name="toast_no_launchable">កម្មវិធីមិនមានអេក្រង់ដែលអាចបើកដំណើរការបានទេ។</string>
     <string name="toast_no_store">ហាងកម្មវិធីមិនមានទេ — ដំឡើងកម្មវិធីដោយដៃ</string>
     <string name="toast_no_picker">មិនមានកម្មវិធីជ្រើសរើសឯកសារទេ។</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ការកំណត់</string>
     <string name="group_content">មាតិកា</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">មិនអាចផ្ទុកពី Telegram</string>
     <string name="toast_cloud_load_missing">រកមិនឃើញការបម្រុងទុក Couchy នៅក្នុង Telegram សារដែលបានរក្សាទុកទេ។</string>
     <string name="item_about">អំពី</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ប្លង់</string>
     <string name="accent_color">ពណ៌សង្កត់សំឡេង</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ធម្មតា។</string>
     <string name="size_l">ធំ</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK បើកដំណើរការ · ⓘ ព័ត៌មានកម្មវិធី · bin uninstalls</string>
     <string name="no_section">គ្មានផ្នែក</string>
     <string name="hidden_tag">លាក់</string>
-
     <!-- Settings: sections -->
     <string name="add_section">បន្ថែមផ្នែក</string>
     <string name="new_section">ផ្នែកថ្មី។</string>
     <string name="rename_section">ប្តូរឈ្មោះផ្នែក</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ស្រអាប់</string>
     <string name="dim_top_bottom">ខាងលើ និងខាងក្រោម</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ធាតុរក្សាអេក្រង់</string>
     <string name="aerial_install_sub">មិន​បាន​ដំឡើង — យក​វា​ពី Play Store</string>
     <string name="aerial_open_sub">បើកកម្មវិធីដើម្បីគ្រប់គ្រងវីដេអូ និងការកំណត់របស់វា។</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">បង្ហាញរបារស្ថានភាព</string>
     <string name="show_statusbar_sub">នៅពេលលាក់ សូមចុច Up ពីជួរខាងលើដើម្បីបង្ហាញវា (MENU ក៏បើកការកំណត់)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">កាលបរិច្ឆេទ</string>
     <string name="statusbar_glass">ផ្ទៃខាងក្រោយកញ្ចក់</string>
     <string name="statusbar_glass_sub">បន្ទះនៅពីក្រោយរូបតំណាងស្ថានភាព ដូចជាការចត — ធ្វើតាមការកំណត់ភាពមូល</string>
+    <string name="show_tv_inputs">បង្ហាញធាតុចូលទូរទស្សន៍</string>
+    <string name="tv_inputs">ធាតុចូលទូរទស្សន៍</string>
+    <string name="tv_input_open_failed">ប្រើប៊ូតុងបញ្ចូលនៅលើឧបករណ៍បញ្ជាពីចម្ងាយទូរទស្សន៍របស់អ្នកដើម្បីបើកប្រភពនេះ។</string>
     <string name="show_vpn_button">បង្ហាញប៊ូតុង VPN</string>
     <string name="vpn_opens">ប៊ូតុង VPN បើក</string>
     <string name="vpn_system">ការកំណត់ប្រព័ន្ធ VPN</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">គ្មាន (ប្រើរូបតំណាងផ្ទាល់ខ្លួនរបស់កម្មវិធីនីមួយៗ)</string>
     <string name="icon_pack_match_count">ការប្រកួត %1$d នៃកម្មវិធី %2$d</string>
     <string name="icon_pack_empty">រកមិនឃើញកញ្ចប់រូបតំណាងទេ។ ដំឡើងមួយពី F-Droid ឬកន្លែងផ្សេងទៀត បន្ទាប់មកត្រលប់មកទីនេះ។</string>
-
     <!-- Settings: about -->
     <string name="about_version">កំណែ 1.0</string>
     <string name="about_desc">កម្មវិធីបើកដំណើរការអេក្រង់តែមួយទម្ងន់ស្រាលសម្រាប់ Android TV និង Google TV ។ គ្មានការផ្សាយពាណិជ្ជកម្ម គ្មានការតាមដាន គ្មានសេវាកម្មផ្ទៃខាងក្រោយ។</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ដំណើរការអ្នកជំនួយការដំឡើងម្តងទៀត</string>
     <string name="rerun_wizard_confirm">ដំណើរការអ្នកជំនួយការដំឡើងម្តងទៀត?</string>
     <string name="rerun_wizard_sub">ការដំឡើងកម្មវិធីចាប់ផ្ដើមលំនាំដើម និងគន្លឹះដំណើរការដំបូង</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">សូមស្វាគមន៍មកកាន់ Couchy Launcher</string>
     <string name="wizard_welcome_body">កម្មវិធីបើកដំណើរការអេក្រង់តែមួយទម្ងន់ស្រាល៖ កម្មវិធីរបស់អ្នកដាក់ជាក្រុមតាមផ្នែក ផ្ទាំងរូបភាពផ្ទាល់ខ្លួនរបស់អ្នក និងជួរស្ថានភាពស្អាតជាមួយនាឡិកា បណ្តាញ និង VPN។</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ចម្លង។</string>
     <string name="fire_home_guide_manual_copy">ប៉ះ​ពាក្យ​បញ្ជា​ដែល​បាន​ជ្រើស​ឱ្យ​ជាប់ រួច​ចុច​ចម្លង។</string>
     <string name="fire_home_guide_finish">នៅលើទូរទស្សន៍ សូមជ្រើសរើស រួចរាល់។ នៅពេល Couchy ផ្ទៀងផ្ទាត់ការអនុញ្ញាត ជ្រើសរើស បើក Home on Fire បើកសេវាកម្មភាពងាយស្រួលរបស់វា ហើយជ្រើសរើស Couchy Launcher ជាកម្មវិធីគោលដៅ។</string>
-    <string name="show_tv_inputs">បង្ហាញធាតុចូលទូរទស្សន៍</string>
-    <string name="tv_inputs">ធាតុចូលទូរទស្សន៍</string>
-    <string name="tv_input_open_failed">ប្រើប៊ូតុងបញ្ចូលនៅលើឧបករណ៍បញ្ជាពីចម្ងាយទូរទស្សន៍របស់អ្នកដើម្បីបើកប្រភពនេះ។</string>
 </resources>
