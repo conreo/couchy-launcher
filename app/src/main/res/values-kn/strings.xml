@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ಸ್ಟ್ರೀಮಿಂಗ್ ವೀಡಿಯೊ</string>
     <string name="cat_games">ಆಟಗಳು</string>
     <string name="cat_music">ಸಂಗೀತ</string>
     <string name="cat_apps">ಅಪ್ಲಿಕೇಶನ್ಗಳು</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">ಮಧ್ಯರಾತ್ರಿ</string>
     <string name="wp_aurora">ಅರೋರಾ</string>
     <string name="wp_sunset">ಸೂರ್ಯಾಸ್ತ</string>
     <string name="wp_deep">ಆಳವಾದ</string>
     <string name="wp_charcoal">ಇದ್ದಿಲು</string>
-
     <!-- Common -->
     <string name="done">ಮುಗಿದಿದೆ</string>
     <string name="save">ಉಳಿಸಿ</string>
@@ -22,12 +19,10 @@
     <string name="back">ಹಿಂದೆ</string>
     <string name="off">ಆಫ್</string>
     <string name="minutes_short">%1$d ನಿಮಿಷ</string>
-
     <!-- Status bar -->
     <string name="cd_network">ನೆಟ್ವರ್ಕ್</string>
     <string name="cd_settings">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="cd_weather">ಹವಾಮಾನ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ತೆರೆಯಿರಿ</string>
     <string name="menu_reorder">ಅಪ್ಲಿಕೇಶನ್ ಆದೇಶವನ್ನು ಬದಲಾಯಿಸಿ</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಮುಚ್ಚಿ</string>
     <string name="menu_app_info">ಅಪ್ಲಿಕೇಶನ್ ಮಾಹಿತಿ</string>
     <string name="menu_uninstall">ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="toast_no_launchable">ಅಪ್ಲಿಕೇಶನ್ ಯಾವುದೇ ಲಾಂಚ್ ಮಾಡಬಹುದಾದ ಪರದೆಯನ್ನು ಹೊಂದಿಲ್ಲ</string>
     <string name="toast_no_store">ಆಪ್ ಸ್ಟೋರ್ ಲಭ್ಯವಿಲ್ಲ - ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ಸ್ಥಾಪಿಸಿ</string>
     <string name="toast_no_picker">ಯಾವುದೇ ಫೈಲ್ ಪಿಕರ್ ಅಪ್ಲಿಕೇಶನ್ ಲಭ್ಯವಿಲ್ಲ</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="group_content">ವಿಷಯ</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram ನಿಂದ ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
     <string name="toast_cloud_load_missing">Telegram ಉಳಿಸಿದ ಸಂದೇಶಗಳಲ್ಲಿ ಯಾವುದೇ Couchy ಬ್ಯಾಕಪ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
     <string name="item_about">ಬಗ್ಗೆ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ಲೇಔಟ್</string>
     <string name="accent_color">ಉಚ್ಚಾರಣಾ ಬಣ್ಣ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ಸಾಮಾನ್ಯ</string>
     <string name="size_l">ದೊಡ್ಡದು</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ಪ್ರಾರಂಭಿಸುತ್ತದೆ · ⓘ ಅಪ್ಲಿಕೇಶನ್ ಮಾಹಿತಿ · ಬಿನ್ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್‌ಗಳು</string>
     <string name="no_section">ಯಾವುದೇ ವಿಭಾಗವಿಲ್ಲ</string>
     <string name="hidden_tag">ಮರೆಮಾಡಲಾಗಿದೆ</string>
-
     <!-- Settings: sections -->
     <string name="add_section">ವಿಭಾಗವನ್ನು ಸೇರಿಸಿ</string>
     <string name="new_section">ಹೊಸ ವಿಭಾಗ</string>
     <string name="rename_section">ವಿಭಾಗವನ್ನು ಮರುಹೆಸರಿಸಿ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ಮಬ್ಬಾಗಿಸುವಿಕೆ</string>
     <string name="dim_top_bottom">ಮೇಲ್ಭಾಗ ಮತ್ತು ಕೆಳಗೆ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ಸ್ಕ್ರೀನ್ ಸೇವರ್</string>
     <string name="aerial_install_sub">ಸ್ಥಾಪಿಸಲಾಗಿಲ್ಲ - ಅದನ್ನು ಪ್ಲೇ ಸ್ಟೋರ್‌ನಿಂದ ಪಡೆಯಿರಿ</string>
     <string name="aerial_open_sub">ಅದರ ವೀಡಿಯೊಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಅಪ್ಲಿಕೇಶನ್ ತೆರೆಯಿರಿ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">ಸ್ಥಿತಿ ಪಟ್ಟಿಯನ್ನು ತೋರಿಸಿ</string>
     <string name="show_statusbar_sub">ಮರೆಮಾಡಿದಾಗ, ಅದನ್ನು ಬಹಿರಂಗಪಡಿಸಲು ಮೇಲಿನ ಸಾಲಿನಿಂದ ಮೇಲಕ್ಕೆ ಒತ್ತಿರಿ (ಮೆನು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸಹ ತೆರೆಯುತ್ತದೆ)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">ದಿನಾಂಕ</string>
     <string name="statusbar_glass">ಗಾಜಿನ ಹಿನ್ನೆಲೆ</string>
     <string name="statusbar_glass_sub">ಡಾಕ್‌ನಂತಹ ಸ್ಥಿತಿ ಐಕಾನ್‌ಗಳ ಹಿಂದಿನ ಪ್ಯಾನಲ್ - ರೌಂಡ್‌ನೆಸ್ ಸೆಟ್ಟಿಂಗ್ ಅನ್ನು ಅನುಸರಿಸುತ್ತದೆ</string>
+    <string name="show_tv_inputs">ದೂರದರ್ಶನ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
+    <string name="tv_inputs">ದೂರದರ್ಶನದ ಒಳಹರಿವು</string>
+    <string name="tv_input_open_failed">ಈ ಮೂಲವನ್ನು ತೆರೆಯಲು ನಿಮ್ಮ ಟಿವಿ ರಿಮೋಟ್‌ನಲ್ಲಿ ಇನ್‌ಪುಟ್ ಬಟನ್ ಬಳಸಿ.</string>
     <string name="show_vpn_button">VPN ಬಟನ್ ತೋರಿಸಿ</string>
     <string name="vpn_opens">VPN ಬಟನ್ ತೆರೆಯುತ್ತದೆ</string>
     <string name="vpn_system">ಸಿಸ್ಟಮ್ VPN ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ಯಾವುದೂ ಇಲ್ಲ (ಪ್ರತಿ ಅಪ್ಲಿಕೇಶನ್‌ನ ಸ್ವಂತ ಐಕಾನ್ ಬಳಸಿ)</string>
     <string name="icon_pack_match_count">%2$d ಅಪ್ಲಿಕೇಶನ್‌ಗಳ %1$d ಹೊಂದಾಣಿಕೆಗಳು</string>
     <string name="icon_pack_empty">ಯಾವುದೇ ಐಕಾನ್ ಪ್ಯಾಕ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. F-Droid ಅಥವಾ ಬೇರೆಡೆಯಿಂದ ಒಂದನ್ನು ಸ್ಥಾಪಿಸಿ, ನಂತರ ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ.</string>
-
     <!-- Settings: about -->
     <string name="about_version">ಆವೃತ್ತಿ 1.0</string>
     <string name="about_desc">Android TV ಮತ್ತು Google TV ಗಾಗಿ ಹಗುರವಾದ, ಒಂದು-ಪರದೆಯ ಲಾಂಚರ್. ಜಾಹೀರಾತುಗಳಿಲ್ಲ, ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ, ಹಿನ್ನೆಲೆ ಸೇವೆಗಳಿಲ್ಲ.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ಸೆಟಪ್ ವಿಝಾರ್ಡ್ ಅನ್ನು ಮತ್ತೊಮ್ಮೆ ರನ್ ಮಾಡಿ</string>
     <string name="rerun_wizard_confirm">ಸೆಟಪ್ ವಿಝಾರ್ಡ್ ಅನ್ನು ಮತ್ತೆ ರನ್ ಮಾಡುವುದೇ?</string>
     <string name="rerun_wizard_sub">ಡೀಫಾಲ್ಟ್-ಲಾಂಚರ್ ಸೆಟಪ್ ಮತ್ತು ಮೊದಲ ರನ್ ಸಲಹೆಗಳು</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher ಗೆ ಸುಸ್ವಾಗತ</string>
     <string name="wizard_welcome_body">ಹಗುರವಾದ, ಒಂದು-ಪರದೆಯ ಲಾಂಚರ್: ನಿಮ್ಮ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ವಿಭಾಗದಿಂದ ಗುಂಪು ಮಾಡಲಾಗಿದೆ, ನಿಮ್ಮ ಸ್ವಂತ ವಾಲ್‌ಪೇಪರ್ ಮತ್ತು ಗಡಿಯಾರ, ನೆಟ್‌ವರ್ಕ್ ಮತ್ತು VPN ಜೊತೆಗೆ ಕ್ಲೀನ್ ಸ್ಟೇಟಸ್ ಸಾಲು.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ನಕಲು ಮಾಡಲಾಗಿದೆ.</string>
     <string name="fire_home_guide_manual_copy">ಆಯ್ಕೆಮಾಡಿದ ಆಜ್ಞೆಯನ್ನು ಸ್ಪರ್ಶಿಸಿ ಮತ್ತು ಹಿಡಿದುಕೊಳ್ಳಿ, ನಂತರ ನಕಲಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ.</string>
     <string name="fire_home_guide_finish">ಟಿವಿಯಲ್ಲಿ, ಮುಗಿದಿದೆ ಆಯ್ಕೆಮಾಡಿ. Couchy ಅನುಮತಿಯನ್ನು ಪರಿಶೀಲಿಸಿದಾಗ, ಓಪನ್ Home on Fire ಅನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ಅದರ ಪ್ರವೇಶ ಸೇವೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ಗುರಿ ಅಪ್ಲಿಕೇಶನ್‌ನಂತೆ Couchy Launcher ಆಯ್ಕೆಮಾಡಿ.</string>
-    <string name="show_tv_inputs">ದೂರದರ್ಶನ ಇನ್‌ಪುಟ್‌ಗಳನ್ನು ತೋರಿಸಿ</string>
-    <string name="tv_inputs">ದೂರದರ್ಶನದ ಒಳಹರಿವು</string>
-    <string name="tv_input_open_failed">ಈ ಮೂಲವನ್ನು ತೆರೆಯಲು ನಿಮ್ಮ ಟಿವಿ ರಿಮೋಟ್‌ನಲ್ಲಿ ಇನ್‌ಪುಟ್ ಬಟನ್ ಬಳಸಿ.</string>
 </resources>
