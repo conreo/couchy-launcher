@@ -380,6 +380,7 @@
     <string name="app_content_preview">Previsualitza el contingut de les aplicacions</string>
     <string name="app_content_preview_toggle">Activa la previsualització del contingut de l\'aplicació</string>
     <string name="app_content_preview_desc">Mostra obres d\'art de pel·lícules i televisió compartides per l\'aplicació destacada. El fons de pantalla seleccionat es manté visible quan no hi ha cap previsualització disponible.</string>
+    <string name="wizard_content_preview_help">Només les aplicacions que admeten visualitzacions prèvies de contingut poden mostrar il·lustracions de pel·lícules i televisió quan es destaquen. Aquesta demostració utilitza un exemple d\'il·lustració.</string>
     <string name="app_content_preview_trailers">Reprodueix tràilers</string>
     <string name="app_content_preview_mute">Silencia els tràilers</string>
     <string name="app_content_preview_mute_desc">Silencia els tràilers que es reprodueixen automàticament. Els tràilers que comenceu amb OK juguen amb so.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Alguns vídeos YouTube encara poden mostrar subtítols quan aquesta configuració està desactivada.</string>
     <string name="trailer_subtitles_language">Idioma dels subtítols</string>
     <string name="trailer_fallback">Trobeu tràilers que falten</string>
-    <string name="trailer_fallback_desc">Utilitzeu TMDB i YouTube quan una aplicació no ofereix cap tràiler.</string>
-    <string name="trailer_fallback_credential">TMDB Clau de l\'API</string>
+    <string name="trailer_fallback_desc">Busca tràilers que falten amb Cinemeta. Una clau TMDB és opcional i afegeix una segona cerca.</string>
+    <string name="trailer_fallback_credential">TMDB Clau de l\'API (opcional)</string>
     <string name="trailer_fallback_credential_desc">Copieu la clau de l\'API (no el testimoni d\'accés de lectura de l\'API) des de la vostra configuració TMDB. Desa un camp buit per eliminar-lo.</string>
     <string name="tmdb_phone_setup">Configura TMDB amb el teu telèfon</string>
     <string name="tmdb_phone_setup_steps">Escaneja per obrir TMDB i copia el valor etiquetat Clau API. El testimoni d\'accés de lectura de l\'API és un camp independent. A continuació, obriu el camp de la clau de l\'API TMDB al televisor i enganxeu-lo amb el comandament del telèfon Google TV vinculat.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">El temps actual</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Ginys</string>
+    <string name="show_widgets">Mostra els ginys</string>
     <string name="camera_preview_workflow">Flux de previsualització de la càmera</string>
     <string name="camera_preview_trigger_device">Tria el dispositiu activador</string>
     <string name="camera_preview_no_trigger_events">Aquest dispositiu no ofereix cap esdeveniment activador compatible.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
     <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Voleu restaurar una còpia de seguretat Couchy?</string>
+    <string name="wizard_restore_no">No, continua amb la configuració</string>
+    <string name="wizard_restore_yes">Sí, restaura la configuració</string>
+    <string name="wizard_customize_title">Com us agradaria configurar Couchy?</string>
+    <string name="wizard_customize">Personalitza el meu llançador</string>
+    <string name="wizard_use_defaults">Utilitzeu la configuració predeterminada</string>
+    <string name="wizard_layout_title">Trieu el disseny de la pantalla d\'inici</string>
+    <string name="wizard_show_app_labels">Mostra les etiquetes de les aplicacions</string>
+    <string name="app_labels_description">Mostra el nom de l\'aplicació a sota de la seva icona a les fitxes sense pancarta.</string>
+    <string name="wizard_apps_title">Organitza les teves aplicacions</string>
+    <string name="wizard_apps_help">Manteniu les seccions actuals i l\'ordre de les aplicacions, o reordena les aplicacions instal·lades.</string>
+    <string name="wizard_smart_home_title">Connecta Home Assistant</string>
+    <string name="wizard_smart_home_help">Vincula amb el teu telèfon i tria els preferits. Més endavant pots configurar controls avançats a Smart Home.</string>
+    <string name="wizard_widgets_help">Trieu ginys per afegir aquí. Podeu canviar-ne l\'aparença i la disposició a Widgets més tard. Els vostres ginys mostraran contingut en directe quan finalitzi la configuració.</string>
+    <string name="wizard_home_preview">Vista prèvia de la pantalla d\'inici</string>
+    <string name="wizard_review_backup">Reviseu i feu una còpia de seguretat de la vostra configuració</string>
+    <string name="wizard_backup_help">Deseu aquests paràmetres localment o a Telegram, o continueu a la configuració d\'inici.</string>
+    <string name="wizard_skip_backup">Omet la còpia de seguretat</string>
+    <string name="wizard_cloud_unavailable">La còpia de seguretat al núvol Telegram no està disponible en aquesta compilació.</string>
+    <string name="wizard_stay_couchy">Manteniu Couchy com a llançador de la pantalla d\'inici</string>
+    <string name="wizard_return_stock">Torna al llançador original del televisor</string>
+    <string name="wizard_fire_confirm_home">Quin llançador s\'obre quan premeu el botó d\'inici del comandament a distància?</string>
+    <string name="wizard_fire_return_stock_help">Obriu Home on Fire i desactiveu Replace Home per utilitzar el llançador original del televisor.</string>
 </resources>
