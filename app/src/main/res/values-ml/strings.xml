@@ -380,6 +380,7 @@
     <string name="app_content_preview">ആപ്പുകളിൽ നിന്നുള്ള ഉള്ളടക്കം പ്രിവ്യൂ ചെയ്യുക</string>
     <string name="app_content_preview_toggle">ആപ്പ് ഉള്ളടക്ക പ്രിവ്യൂ പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="app_content_preview_desc">ഹൈലൈറ്റ് ചെയ്‌ത ആപ്പ് പങ്കിട്ട സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കുക. പ്രിവ്യൂ ലഭ്യമല്ലാത്തപ്പോൾ നിങ്ങൾ തിരഞ്ഞെടുത്ത വാൾപേപ്പർ ദൃശ്യമാകും.</string>
+    <string name="wizard_content_preview_help">ഹൈലൈറ്റ് ചെയ്‌തിരിക്കുമ്പോൾ, ഉള്ളടക്ക പ്രിവ്യൂകളെ പിന്തുണയ്‌ക്കുന്ന ആപ്പുകൾക്ക് മാത്രമേ സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കാൻ കഴിയൂ. ഈ ഡെമോ സാമ്പിൾ ആർട്ട് വർക്ക് ഉപയോഗിക്കുന്നു.</string>
     <string name="app_content_preview_trailers">ട്രെയിലറുകൾ പ്ലേ ചെയ്യുക</string>
     <string name="app_content_preview_mute">ട്രെയിലറുകൾ നിശബ്ദമാക്കുക</string>
     <string name="app_content_preview_mute_desc">സ്വയമേവ പ്ലേ ചെയ്യുന്ന ട്രെയിലറുകൾ നിശബ്ദമാക്കുന്നു. നിങ്ങൾ OK എന്ന് തുടങ്ങുന്ന ട്രെയിലറുകൾ ശബ്ദത്തോടെ പ്ലേ ചെയ്യുന്നു.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ഈ ക്രമീകരണം ഓഫായിരിക്കുമ്പോൾ ചില YouTube വീഡിയോകൾ ഇപ്പോഴും സബ്‌ടൈറ്റിലുകൾ കാണിച്ചേക്കാം.</string>
     <string name="trailer_subtitles_language">സബ്ടൈറ്റിൽ ഭാഷ</string>
     <string name="trailer_fallback">വിട്ടുപോയ ട്രെയിലറുകൾ കണ്ടെത്തുക</string>
-    <string name="trailer_fallback_desc">ഒരു ആപ്പ് ട്രെയിലർ നൽകാത്തപ്പോൾ TMDB, YouTube എന്നിവ ഉപയോഗിക്കുക.</string>
-    <string name="trailer_fallback_credential">TMDB API കീ</string>
+    <string name="trailer_fallback_desc">സിനിമാറ്റയ്‌ക്കൊപ്പം നഷ്‌ടമായ ട്രെയിലറുകൾക്കായി തിരയുക. ഒരു TMDB കീ ഓപ്‌ഷണൽ ആണ് കൂടാതെ രണ്ടാമത്തെ ലുക്ക്അപ്പ് ചേർക്കുന്നു.</string>
+    <string name="trailer_fallback_credential">TMDB API കീ (ഓപ്ഷണൽ)</string>
     <string name="trailer_fallback_credential_desc">നിങ്ങളുടെ TMDB ക്രമീകരണങ്ങളിൽ നിന്ന് API കീ (API റീഡ് ആക്‌സസ് ടോക്കൺ അല്ല) പകർത്തുക. അത് നീക്കം ചെയ്യാൻ ഒരു ശൂന്യമായ ഫീൽഡ് സംരക്ഷിക്കുക.</string>
     <string name="tmdb_phone_setup">നിങ്ങളുടെ ഫോൺ ഉപയോഗിച്ച് TMDB സജ്ജീകരിക്കുക</string>
     <string name="tmdb_phone_setup_steps">TMDB തുറക്കാൻ സ്‌കാൻ ചെയ്‌ത് API കീ ലേബൽ ചെയ്‌ത മൂല്യം പകർത്തുക. API റീഡ് ആക്‌സസ് ടോക്കൺ ഒരു പ്രത്യേക ഫീൽഡാണ്. തുടർന്ന് ടിവിയിലെ TMDB API കീ ഫീൽഡ് തുറന്ന് ജോടിയാക്കിയ Google TV ഫോൺ റിമോട്ട് ഉപയോഗിച്ച് ഒട്ടിക്കുക.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">നിലവിലെ കാലാവസ്ഥ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">വിഡ്ജറ്റുകൾ</string>
+    <string name="show_widgets">വിജറ്റുകൾ കാണിക്കുക</string>
     <string name="camera_preview_workflow">ക്യാമറ പ്രിവ്യൂ പ്രവർത്തനക്രമം</string>
     <string name="camera_preview_trigger_device">ട്രിഗർ ഉപകരണം തിരഞ്ഞെടുക്കുക</string>
     <string name="camera_preview_no_trigger_events">ഈ ഉപകരണത്തിന് പിന്തുണയുള്ള ട്രിഗർ ഇവന്റുകളൊന്നുമില്ല.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">പകർത്തി.</string>
     <string name="fire_home_guide_manual_copy">തിരഞ്ഞെടുത്ത കമാൻഡ് സ്‌പർശിച്ച് പിടിക്കുക, തുടർന്ന് പകർത്തുക ടാപ്പുചെയ്യുക.</string>
     <string name="fire_home_guide_finish">ടിവിയിൽ, പൂർത്തിയായത് തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, തുറക്കുക Home on Fire തിരഞ്ഞെടുക്കുക, അതിൻ്റെ പ്രവേശനക്ഷമത സേവനം പ്രവർത്തനക്ഷമമാക്കുക, ടാർഗെറ്റ് ആപ്പായി Couchy Launcher തിരഞ്ഞെടുക്കുക.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">ഒരു Couchy ബാക്കപ്പ് പുനഃസ്ഥാപിക്കണോ?</string>
+    <string name="wizard_restore_no">ഇല്ല, സജ്ജീകരണം തുടരുക</string>
+    <string name="wizard_restore_yes">അതെ, ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
+    <string name="wizard_customize_title">നിങ്ങൾ എങ്ങനെയാണ് Couchy സജ്ജീകരിക്കാൻ ആഗ്രഹിക്കുന്നത്?</string>
+    <string name="wizard_customize">എൻ്റെ ലോഞ്ചർ ഇഷ്ടാനുസൃതമാക്കുക</string>
+    <string name="wizard_use_defaults">സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക</string>
+    <string name="wizard_layout_title">ഹോം സ്ക്രീനിൻ്റെ ലേഔട്ട് തിരഞ്ഞെടുക്കുക</string>
+    <string name="wizard_show_app_labels">ആപ്പ് ലേബലുകൾ കാണിക്കുക</string>
+    <string name="app_labels_description">ബാനർ ഇല്ലാതെ ടൈലുകളിൽ അതിൻ്റെ ഐക്കണിന് താഴെ ആപ്പിൻ്റെ പേര് കാണിക്കുന്നു.</string>
+    <string name="wizard_apps_title">നിങ്ങളുടെ ആപ്പുകൾ ഓർഗനൈസ് ചെയ്യുക</string>
+    <string name="wizard_apps_help">നിലവിലെ വിഭാഗങ്ങളും ആപ്പ് ഓർഡറും സൂക്ഷിക്കുക അല്ലെങ്കിൽ നിങ്ങളുടെ ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾ പുനഃക്രമീകരിക്കുക.</string>
+    <string name="wizard_smart_home_title">Home Assistant ബന്ധിപ്പിക്കുക</string>
+    <string name="wizard_smart_home_help">നിങ്ങളുടെ ഫോണുമായി ജോടിയാക്കുക, പ്രിയപ്പെട്ടവ തിരഞ്ഞെടുക്കുക. നിങ്ങൾക്ക് പിന്നീട് സ്മാർട്ട് ഹോമിൽ വിപുലമായ നിയന്ത്രണങ്ങൾ സജ്ജീകരിക്കാം.</string>
+    <string name="wizard_widgets_help">ഇവിടെ ചേർക്കാൻ വിജറ്റുകൾ തിരഞ്ഞെടുക്കുക. നിങ്ങൾക്ക് പിന്നീട് വിജറ്റുകളിൽ അവയുടെ രൂപവും ലേഔട്ടും മാറ്റാം. സജ്ജീകരണം പൂർത്തിയാകുമ്പോൾ നിങ്ങളുടെ വിജറ്റുകൾ തത്സമയ ഉള്ളടക്കം കാണിക്കും.</string>
+    <string name="wizard_home_preview">ഹോം സ്‌ക്രീൻ പ്രിവ്യൂ</string>
+    <string name="wizard_review_backup">നിങ്ങളുടെ ക്രമീകരണങ്ങൾ അവലോകനം ചെയ്‌ത് ബാക്കപ്പ് ചെയ്യുക</string>
+    <string name="wizard_backup_help">ഈ ക്രമീകരണങ്ങൾ പ്രാദേശികമായോ Telegram എന്നതിലേക്കോ സംരക്ഷിക്കുക, അല്ലെങ്കിൽ ഹോം സജ്ജീകരണത്തിലേക്ക് തുടരുക.</string>
+    <string name="wizard_skip_backup">ബാക്കപ്പ് ഒഴിവാക്കുക</string>
+    <string name="wizard_cloud_unavailable">Telegram ക്ലൗഡ് ബാക്കപ്പ് ഈ ബിൽഡിൽ ലഭ്യമല്ല.</string>
+    <string name="wizard_stay_couchy">ഹോം സ്‌ക്രീൻ ലോഞ്ചറായി Couchy സൂക്ഷിക്കുക</string>
+    <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
+    <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
+    <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
 </resources>
