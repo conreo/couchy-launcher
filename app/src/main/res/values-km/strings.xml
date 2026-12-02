@@ -380,6 +380,7 @@
     <string name="app_content_preview">មើលមាតិកាជាមុនពីកម្មវិធី</string>
     <string name="app_content_preview_toggle">បើកការមើលមាតិកាកម្មវិធីជាមុន</string>
     <string name="app_content_preview_desc">បង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ដែលចែករំលែកដោយកម្មវិធីដែលបានរំលេច។ ផ្ទាំងរូបភាពដែលបានជ្រើសរើសរបស់អ្នកនឹងអាចមើលឃើញនៅពេលដែលមិនមានការមើលជាមុន។</string>
+    <string name="wizard_content_preview_help">មានតែកម្មវិធីដែលគាំទ្រការមើលមាតិកាជាមុនប៉ុណ្ណោះដែលអាចបង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ នៅពេលរំលេច ការបង្ហាញនេះប្រើស្នាដៃសិល្បៈគំរូ។</string>
     <string name="app_content_preview_trailers">លេងឈុតខ្លីៗ</string>
     <string name="app_content_preview_mute">បិទ​សំឡេង​ភាពយន្ត</string>
     <string name="app_content_preview_mute_desc">បិទ​សំឡេង​ភាពយន្ត​ដែល​លេង​ដោយ​ស្វ័យ​ប្រវត្តិ។ ឈុតខ្លីៗដែលអ្នកចាប់ផ្តើមជាមួយ OK លេងជាមួយសំឡេង។</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">វីដេអូ YouTube មួយចំនួនអាចនៅតែបង្ហាញចំណងជើងរង នៅពេលដែលការកំណត់នេះបិទ។</string>
     <string name="trailer_subtitles_language">ភាសាចំណងជើងរង</string>
     <string name="trailer_fallback">ស្វែងរកឈុតខ្លីៗដែលបាត់</string>
-    <string name="trailer_fallback_desc">ប្រើ TMDB និង YouTube នៅពេលដែលកម្មវិធីមួយផ្គត់ផ្គង់គ្មានឈុតខ្លីៗ។</string>
-    <string name="trailer_fallback_credential">TMDB សោ API</string>
+    <string name="trailer_fallback_desc">ស្វែងរកឈុតខ្លីៗដែលបាត់ជាមួយ Cinemeta ។ គ្រាប់ចុច TMDB គឺស្រេចចិត្ត ហើយបន្ថែមការរកមើលទីពីរ។</string>
+    <string name="trailer_fallback_credential">TMDB សោ API (ជាជម្រើស)</string>
     <string name="trailer_fallback_credential_desc">ចម្លង API Key (មិនមែន API Read Access Token) ពីការកំណត់ TMDB របស់អ្នក។ រក្សាទុកវាលទទេដើម្បីលុបវាចេញ។</string>
     <string name="tmdb_phone_setup">ដំឡើង TMDB ជាមួយទូរសព្ទរបស់អ្នក។</string>
     <string name="tmdb_phone_setup_steps">ស្កេនដើម្បីបើក TMDB ហើយចម្លងតម្លៃដែលមានស្លាក API Key ។ API Read Access Token គឺជាវាលដាច់ដោយឡែកមួយ។ បន្ទាប់មកបើកប្រអប់សោ API TMDB នៅលើទូរទស្សន៍ ហើយបិទភ្ជាប់ដោយប្រើឧបករណ៍បញ្ជាពីចម្ងាយទូរសព្ទ Google TV ដែលបានផ្គូផ្គង។</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">អាកាសធាតុបច្ចុប្បន្ន</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ធាតុក្រាហ្វិក</string>
+    <string name="show_widgets">បង្ហាញធាតុក្រាហ្វិក</string>
     <string name="camera_preview_workflow">លំហូរការមើលកាមេរ៉ាជាមុន</string>
     <string name="camera_preview_trigger_device">ជ្រើសរើសឧបករណ៍បញ្ជាចាប់ផ្ដើម</string>
     <string name="camera_preview_no_trigger_events">ឧបករណ៍នេះមិនមានព្រឹត្តិការណ៍បញ្ជាចាប់ផ្ដើមដែលគាំទ្រទេ។</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">ចម្លង។</string>
     <string name="fire_home_guide_manual_copy">ប៉ះ​ពាក្យ​បញ្ជា​ដែល​បាន​ជ្រើស​ឱ្យ​ជាប់ រួច​ចុច​ចម្លង។</string>
     <string name="fire_home_guide_finish">នៅលើទូរទស្សន៍ សូមជ្រើសរើស រួចរាល់។ នៅពេល Couchy ផ្ទៀងផ្ទាត់ការអនុញ្ញាត ជ្រើសរើស បើក Home on Fire បើកសេវាកម្មភាពងាយស្រួលរបស់វា ហើយជ្រើសរើស Couchy Launcher ជាកម្មវិធីគោលដៅ។</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">ស្តារការបម្រុងទុក Couchy ឡើងវិញ?</string>
+    <string name="wizard_restore_no">ទេ សូមបន្តការដំឡើង</string>
+    <string name="wizard_restore_yes">បាទ/ចាស ស្តារការកំណត់ឡើងវិញ</string>
+    <string name="wizard_customize_title">តើអ្នកចង់រៀបចំ Couchy យ៉ាងដូចម្តេច?</string>
+    <string name="wizard_customize">ប្ដូរកម្មវិធីបើកដំណើរការរបស់ខ្ញុំតាមបំណង</string>
+    <string name="wizard_use_defaults">ប្រើការកំណត់លំនាំដើម</string>
+    <string name="wizard_layout_title">ជ្រើសរើសប្លង់នៃអេក្រង់ដើម</string>
+    <string name="wizard_show_app_labels">បង្ហាញស្លាកកម្មវិធី</string>
+    <string name="app_labels_description">បង្ហាញឈ្មោះកម្មវិធីខាងក្រោមរូបតំណាងរបស់វានៅលើក្រឡាដោយគ្មានបដា។</string>
+    <string name="wizard_apps_title">រៀបចំកម្មវិធីរបស់អ្នក។</string>
+    <string name="wizard_apps_help">រក្សាផ្នែកបច្ចុប្បន្ន និងលំដាប់កម្មវិធី ឬតម្រៀបកម្មវិធីដែលបានដំឡើងរបស់អ្នកឡើងវិញ។</string>
+    <string name="wizard_smart_home_title">ភ្ជាប់ Home Assistant</string>
+    <string name="wizard_smart_home_help">ផ្គូផ្គងជាមួយទូរស័ព្ទរបស់អ្នក ហើយជ្រើសរើសចំណូលចិត្ត។ អ្នកអាចដំឡើងការគ្រប់គ្រងកម្រិតខ្ពស់នៅក្នុង Smart home នៅពេលក្រោយ។</string>
+    <string name="wizard_widgets_help">ជ្រើសរើសធាតុក្រាហ្វិកដើម្បីបន្ថែមនៅទីនេះ។ អ្នកអាចផ្លាស់ប្តូររូបរាង និងប្លង់របស់វានៅក្នុង Widgets នៅពេលក្រោយ។ ធាតុក្រាហ្វិករបស់អ្នកនឹងបង្ហាញខ្លឹមសារផ្ទាល់ នៅពេលដែលការដំឡើងបានបញ្ចប់។</string>
+    <string name="wizard_home_preview">ការមើលអេក្រង់ដើម</string>
+    <string name="wizard_review_backup">ពិនិត្យ និងបម្រុងទុកការកំណត់របស់អ្នក។</string>
+    <string name="wizard_backup_help">រក្សាទុកការកំណត់ទាំងនេះក្នុងមូលដ្ឋាន ឬទៅ Telegram ឬបន្តទៅការដំឡើង Home។</string>
+    <string name="wizard_skip_backup">រំលងការបម្រុងទុក</string>
+    <string name="wizard_cloud_unavailable">Telegram ការបម្រុងទុកលើពពកគឺមិនមាននៅលើការបង្កើតនេះទេ។</string>
+    <string name="wizard_stay_couchy">រក្សា Couchy ជាកម្មវិធីបើកអេក្រង់ដើម</string>
+    <string name="wizard_return_stock">ត្រឡប់ទៅកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍វិញ។</string>
+    <string name="wizard_fire_confirm_home">តើកម្មវិធីបើកដំណើរការមួយណាដែលបើកនៅពេលអ្នកចុចប៊ូតុងដើមនៅលើឧបករណ៍បញ្ជាពីចម្ងាយ?</string>
+    <string name="wizard_fire_return_stock_help">បើក Home on Fire ហើយបិទ Replace Home ដើម្បីប្រើកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍។</string>
 </resources>
