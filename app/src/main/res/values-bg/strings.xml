@@ -380,6 +380,7 @@
     <string name="app_content_preview">Преглед на съдържание от приложения</string>
     <string name="app_content_preview_toggle">Активиране на визуализация на съдържанието на приложението</string>
     <string name="app_content_preview_desc">Показвайте филмови и телевизионни произведения на изкуството, споделени от маркираното приложение. Избраният от вас тапет остава видим, когато няма наличен преглед.</string>
+    <string name="wizard_content_preview_help">Само приложения, които поддържат визуализация на съдържание, могат да показват филми и телевизионни произведения на изкуството, когато са маркирани. Тази демонстрация използва примерни произведения на изкуството.</string>
     <string name="app_content_preview_trailers">Пускане на трейлъри</string>
     <string name="app_content_preview_mute">Заглушаване на трейлъри</string>
     <string name="app_content_preview_mute_desc">Заглушава трейлърите, които се възпроизвеждат автоматично. Трейлърите, които започвате с OK, се възпроизвеждат със звук.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Някои YouTube видеоклипове може все още да показват субтитри, когато тази настройка е изключена.</string>
     <string name="trailer_subtitles_language">Език на субтитрите</string>
     <string name="trailer_fallback">Намерете липсващи трейлъри</string>
-    <string name="trailer_fallback_desc">Използвайте TMDB и YouTube, когато дадено приложение не предоставя трейлър.</string>
-    <string name="trailer_fallback_credential">TMDB API ключ</string>
+    <string name="trailer_fallback_desc">Потърсете липсващи трейлъри с Cinemeta. Ключ TMDB не е задължителен и добавя второ търсене.</string>
+    <string name="trailer_fallback_credential">TMDB API ключ (по избор)</string>
     <string name="trailer_fallback_credential_desc">Копирайте API ключа (не API Read Access Token) от вашите TMDB настройки. Запазете празно поле, за да го премахнете.</string>
     <string name="tmdb_phone_setup">Настройте TMDB с вашия телефон</string>
     <string name="tmdb_phone_setup_steps">Сканирайте, за да отворите TMDB и копирайте стойността, обозначена с API ключ. API Read Access Token е отделно поле. След това отворете полето за API ключ TMDB на телевизора и го поставете, като използвате сдвоеното дистанционно за телефон Google TV.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Времето в момента</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Джаджи</string>
+    <string name="show_widgets">Показване на джаджи</string>
     <string name="camera_preview_workflow">Автоматизация за преглед на камерата</string>
     <string name="camera_preview_trigger_device">Избор на задействащо устройство</string>
     <string name="camera_preview_no_trigger_events">Това устройство няма поддържани задействащи събития.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Докоснете и задръжте избраната команда, след което докоснете Копиране.</string>
     <string name="fire_home_guide_finish">На телевизора изберете Готово. Когато Couchy провери разрешението, изберете Отвори Home on Fire, активирайте неговата услуга за достъпност и изберете Couchy Launcher като целево приложение.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Възстановяване на Couchy резервно копие?</string>
+    <string name="wizard_restore_no">Не, продължете с настройката</string>
+    <string name="wizard_restore_yes">Да, възстановяване на настройките</string>
+    <string name="wizard_customize_title">Как искате да настроите Couchy?</string>
+    <string name="wizard_customize">Персонализирайте моя стартер</string>
+    <string name="wizard_use_defaults">Използвайте настройките по подразбиране</string>
+    <string name="wizard_layout_title">Изберете оформлението на началния екран</string>
+    <string name="wizard_show_app_labels">Показване на етикети на приложения</string>
+    <string name="app_labels_description">Показва името на приложението под неговата икона върху плочки без банер.</string>
+    <string name="wizard_apps_title">Организирайте вашите приложения</string>
+    <string name="wizard_apps_help">Запазете текущите секции и реда на приложенията или пренаредете инсталираните си приложения.</string>
+    <string name="wizard_smart_home_title">Свързване Home Assistant</string>
+    <string name="wizard_smart_home_help">Сдвоете с телефона си и изберете любими. Можете да настроите разширени контроли в Smart home по-късно.</string>
+    <string name="wizard_widgets_help">Изберете джаджи, които да добавите тук. Можете да промените техния външен вид и оформление в Widgets по-късно. Вашите приспособления ще показват съдържание на живо, когато настройката приключи.</string>
+    <string name="wizard_home_preview">Визуализация на началния екран</string>
+    <string name="wizard_review_backup">Прегледайте и архивирайте вашите настройки</string>
+    <string name="wizard_backup_help">Запазете тези настройки локално или в Telegram, или продължете към началната настройка.</string>
+    <string name="wizard_skip_backup">Пропуснете архивирането</string>
+    <string name="wizard_cloud_unavailable">Telegram облачно архивиране не е налично за тази компилация.</string>
+    <string name="wizard_stay_couchy">Запазете Couchy като стартер на началния екран</string>
+    <string name="wizard_return_stock">Върнете се към оригиналния стартер на телевизора</string>
+    <string name="wizard_fire_confirm_home">Кой стартер се отваря, когато натиснете бутона Home на дистанционното?</string>
+    <string name="wizard_fire_return_stock_help">Отворете Home on Fire и деактивирайте Replace Home, за да използвате оригиналния стартер на телевизора.</string>
 </resources>
