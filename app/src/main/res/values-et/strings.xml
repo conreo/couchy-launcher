@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Video voogesitus</string>
     <string name="cat_games">Mängud</string>
     <string name="cat_music">Muusika</string>
     <string name="cat_apps">Rakendused</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Kesköö</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Päikeseloojang</string>
     <string name="wp_deep">Sügav</string>
     <string name="wp_charcoal">Süsi</string>
-
     <!-- Common -->
     <string name="done">Valmis</string>
     <string name="save">Salvesta</string>
@@ -22,12 +19,10 @@
     <string name="back">Tagasi</string>
     <string name="off">Väljas</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Võrk</string>
     <string name="cd_settings">Seaded</string>
     <string name="cd_weather">Ilm</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Avatud</string>
     <string name="menu_reorder">Muutke rakenduste järjekorda</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Sulgege rakendus</string>
     <string name="menu_app_info">Rakenduse teave</string>
     <string name="menu_uninstall">Desinstallige</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Rakendust ei saanud avada</string>
     <string name="toast_no_launchable">Rakendusel pole käivitatavat ekraani</string>
     <string name="toast_no_store">Rakendustepood pole saadaval – installige rakendus käsitsi</string>
     <string name="toast_no_picker">Failivalija rakendus pole saadaval</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Seaded</string>
     <string name="group_content">Sisu</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Ei saanud laadida saidilt Telegram</string>
     <string name="toast_cloud_load_missing">Salvestatud Telegram sõnumitest ei leitud Couchy varukoopiat</string>
     <string name="item_about">Umbes</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Paigutus</string>
     <string name="accent_color">Aktsentvärv</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Tavaline</string>
     <string name="size_l">Suur</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK käivitub · ⓘ rakenduse teave · prügikasti desinstallimised</string>
     <string name="no_section">sektsiooni pole</string>
     <string name="hidden_tag">peidetud</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Lisa jaotis</string>
     <string name="new_section">Uus jaotis</string>
     <string name="rename_section">Nimeta jaotis ümber</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Hämardamine</string>
     <string name="dim_top_bottom">Ülemine ja alumine</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Ekraanisäästja</string>
     <string name="aerial_install_sub">Pole installitud – hankige see Play poest</string>
     <string name="aerial_open_sub">Avage rakendus, et hallata selle videoid ja seadeid</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Kuva olekuriba</string>
     <string name="show_statusbar_sub">Kui see on peidetud, vajutage selle kuvamiseks ülemisest reast üles (MENÜÜ avab ka seaded)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Kuupäev</string>
     <string name="statusbar_glass">Klaasist taust</string>
     <string name="statusbar_glass_sub">Olekuikoonide taga olev paneel, nagu dokk, järgib ümaruse seadistust</string>
+    <string name="show_tv_inputs">Kuva televiisori sisendid</string>
+    <string name="tv_inputs">Televisiooni sisendid</string>
+    <string name="tv_input_open_failed">Selle allika avamiseks kasutage teleri kaugjuhtimispuldi sisendnuppu.</string>
     <string name="show_vpn_button">Näita nuppu VPN</string>
     <string name="vpn_opens">Nupp VPN avaneb</string>
     <string name="vpn_system">Süsteemi VPN seaded</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Puudub (kasutage iga rakenduse ikooni)</string>
     <string name="icon_pack_match_count">Vastab %1$d / %2$d rakendustele</string>
     <string name="icon_pack_empty">Ikoonipakette ei leitud. Installige see saidilt F-Droid või mujalt, seejärel tulge siia tagasi.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versioon 1.0</string>
     <string name="about_desc">Kerge ühe ekraaniga käivitusseade Android TV ja Google TV jaoks. Pole reklaame, pole jälgimist ega taustateenuseid.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Käivitage häälestusviisard uuesti</string>
     <string name="rerun_wizard_confirm">Kas käivitada häälestusviisard uuesti?</string>
     <string name="rerun_wizard_sub">Käivitusprogrammi vaikeseaded ja näpunäited esmakordseks käivitamiseks</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Tere tulemast rakendusse Couchy Launcher</string>
     <string name="wizard_welcome_body">Kerge, ühe ekraaniga käivitusprogramm: jaotiste kaupa rühmitatud rakendused, teie enda taustapilt ja puhas olekurida kella, võrgu ja VPN-ga.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Kopeeritud.</string>
     <string name="fire_home_guide_manual_copy">Puudutage ja hoidke valitud käsku, seejärel puudutage Kopeeri.</string>
     <string name="fire_home_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Ava Home on Fire, lubage selle juurdepääsetavuse teenus ja valige sihtrakenduseks Couchy Launcher.</string>
-    <string name="show_tv_inputs">Kuva televiisori sisendid</string>
-    <string name="tv_inputs">Televisiooni sisendid</string>
-    <string name="tv_input_open_failed">Selle allika avamiseks kasutage teleri kaugjuhtimispuldi sisendnuppu.</string>
 </resources>
