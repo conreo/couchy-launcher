@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Video axını</string>
     <string name="cat_games">Oyunlar</string>
     <string name="cat_music">Musiqi</string>
     <string name="cat_apps">Proqramlar</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Gecə yarısı</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Gün batımı</string>
     <string name="wp_deep">Dərin</string>
     <string name="wp_charcoal">Kömür</string>
-
     <!-- Common -->
     <string name="done">Bitdi</string>
     <string name="save">Saxla</string>
@@ -22,12 +19,10 @@
     <string name="back">Geri</string>
     <string name="off">Söndür</string>
     <string name="minutes_short">%1$d dəq</string>
-
     <!-- Status bar -->
     <string name="cd_network">Şəbəkə</string>
     <string name="cd_settings">Parametrlər</string>
     <string name="cd_weather">Hava</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Açıq</string>
     <string name="menu_reorder">Tətbiq sırasını dəyişdirin</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Proqramı bağlayın</string>
     <string name="menu_app_info">Tətbiq məlumatı</string>
     <string name="menu_uninstall">Silin</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Proqramı açmaq mümkün olmadı</string>
     <string name="toast_no_launchable">Proqramın işə salınan ekranı yoxdur</string>
     <string name="toast_no_store">Tətbiq mağazası mövcud deyil — proqramı əl ilə quraşdırın</string>
     <string name="toast_no_picker">Heç bir fayl seçmə proqramı əlçatan deyil</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Parametrlər</string>
     <string name="group_content">Məzmun</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram-dan yükləmək mümkün olmadı</string>
     <string name="toast_cloud_load_missing">Telegram Saxlanmış Mesajlarda Couchy ehtiyat nüsxəsi tapılmadı</string>
     <string name="item_about">Haqqında</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Layout</string>
     <string name="accent_color">Vurğu rəngi</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Böyük</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK işə salır · ⓘ proqram məlumatı · zibil qutusunu silir</string>
     <string name="no_section">bölmə yoxdur</string>
     <string name="hidden_tag">gizli</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Bölmə əlavə edin</string>
     <string name="new_section">Yeni bölmə</string>
     <string name="rename_section">Bölmənin adını dəyişdirin</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Qaralma</string>
     <string name="dim_top_bottom">Üst və alt</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Ekran qoruyucu</string>
     <string name="aerial_install_sub">Quraşdırılmayıb — onu Play Store-dan əldə edin</string>
     <string name="aerial_open_sub">Videolarını və parametrlərini idarə etmək üçün proqramı açın</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Status panelini göstərin</string>
     <string name="show_statusbar_sub">Gizlətdikdə, onu aşkar etmək üçün yuxarı cərgədə Yuxarı basın (MENU parametrləri də açır)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Tarix</string>
     <string name="statusbar_glass">Şüşə fon</string>
     <string name="statusbar_glass_sub">Dok kimi status ikonlarının arxasındakı panel — yuvarlaqlıq parametrini izləyir</string>
+    <string name="show_tv_inputs">Televiziya girişlərini göstərin</string>
+    <string name="tv_inputs">Televiziya girişləri</string>
+    <string name="tv_input_open_failed">Bu mənbəyi açmaq üçün televizorunuzun pultunda Daxiletmə düyməsini istifadə edin.</string>
     <string name="show_vpn_button">VPN düyməsini göstərin</string>
     <string name="vpn_opens">VPN düyməsi açılır</string>
     <string name="vpn_system">Sistem VPN parametrləri</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Heç biri (hər tətbiqin öz ikonasından istifadə edin)</string>
     <string name="icon_pack_match_count">%2$d tətbiqlərinin %1$d-a uyğun gəlir</string>
     <string name="icon_pack_empty">Heç bir ikon paketi tapılmadı. F-Droid və ya başqa yerdən birini quraşdırın, sonra bura qayıdın.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versiya 1.0</string>
     <string name="about_desc">Android TV və Google TV üçün yüngül, bir ekran başlatma qurğusu. Heç bir reklam, izləmə, arxa plan xidmətləri yoxdur.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Quraşdırma sehrbazını yenidən işə salın</string>
     <string name="rerun_wizard_confirm">Quraşdırma sehrbazı yenidən işə salınsın?</string>
     <string name="rerun_wizard_sub">Defolt başlatma qurğusunun quraşdırılması və ilk işə salınma məsləhətləri</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher-a xoş gəlmisiniz</string>
     <string name="wizard_welcome_body">Yüngül, bir ekran başlatma cihazı: bölmələr üzrə qruplaşdırılmış proqramlarınız, öz divar kağızı və saat, şəbəkə və VPN ilə təmiz status sırası.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilmiş əmrə toxunub saxlayın, sonra Kopyalayın.</string>
     <string name="fire_home_guide_finish">TV-də Bitti seçin. Couchy icazəni təsdiqlədikdə, Açın Home on Fire seçin, onun əlçatanlıq xidmətini aktivləşdirin və hədəf tətbiq kimi Couchy Launcher seçin.</string>
-    <string name="show_tv_inputs">Televiziya girişlərini göstərin</string>
-    <string name="tv_inputs">Televiziya girişləri</string>
-    <string name="tv_input_open_failed">Bu mənbəyi açmaq üçün televizorunuzun pultunda Daxiletmə düyməsini istifadə edin.</string>
 </resources>
