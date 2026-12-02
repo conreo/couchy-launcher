@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">ストリーミング</string>
     <string name="cat_games">ゲーム</string>
     <string name="cat_music">音楽</string>
     <string name="cat_apps">アプリ</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">ミッドナイト</string>
     <string name="wp_aurora">オーロラ</string>
     <string name="wp_sunset">サンセット</string>
     <string name="wp_deep">ディープ</string>
     <string name="wp_charcoal">チャコール</string>
-
+    <!-- Common -->
     <string name="done">完了</string>
     <string name="save">保存</string>
     <string name="cancel">キャンセル</string>
@@ -19,10 +19,11 @@
     <string name="back">戻る</string>
     <string name="off">オフ</string>
     <string name="minutes_short">%1$d分</string>
+    <!-- Status bar -->
     <string name="cd_network">ネットワーク</string>
     <string name="cd_settings">設定</string>
-
     <string name="cd_weather">天気</string>
+    <!-- Long-press menu -->
     <string name="menu_open">開く</string>
     <string name="menu_reorder">並べ替え</string>
     <string name="menu_hide">ランチャーから非表示</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">名前を変更</string>
     <string name="menu_change_icon">アイコンを変更…</string>
     <string name="menu_reset_appearance">外観をリセット</string>
+    <string name="icon_source_photo">写真…</string>
+    <string name="icon_source_app">別のアプリのアイコン…</string>
+    <string name="icon_source_pack">アイコンパック…</string>
+    <string name="icon_pick_apps_title">アプリのアイコンを選択</string>
+    <string name="icon_pick_choose_pack">アイコンパックを選択</string>
+    <string name="icon_pick_search_hint">検索</string>
+    <string name="icon_pick_empty">アイコンが見つかりません</string>
     <string name="menu_close">閉じる</string>
     <string name="menu_app_info">アプリ情報</string>
     <string name="menu_uninstall">アンインストール</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">アプリを開けませんでした</string>
     <string name="toast_no_launchable">このアプリには起動画面がありません</string>
     <string name="toast_no_store">アプリストアが利用できません — 手動でインストールしてください</string>
     <string name="toast_no_picker">ファイル選択アプリがありません</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">設定</string>
     <string name="group_content">コンテンツ</string>
     <string name="group_appearance">外観</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">アプリを起動、情報ページを開く</string>
     <string name="item_launcher_settings">ランチャー設定</string>
     <string name="item_launcher_settings_sub">言語、設定の保存と復元</string>
-    <string name="item_save_config">設定を保存</string>
-    <string name="item_save_config_sub">設定、カテゴリ、レイアウトをファイルにエクスポート</string>
-    <string name="item_load_config">設定を読み込む</string>
-    <string name="item_load_config_sub">保存ファイルから設定を復元</string>
-    <string name="toast_config_saved">設定を保存しました</string>
-    <string name="toast_config_save_failed">設定を保存できませんでした</string>
-    <string name="toast_config_loaded">設定を読み込みました — 再起動推奨</string>
-    <string name="toast_config_bad">無効または破損したバックアップファイル</string>
     <string name="item_android_settings">Android設定</string>
     <string name="item_android_settings_sub">このデバイスのシステム設定を開く</string>
     <string name="item_sections">セクション</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Open-Meteoの予報、初期設定はオフ</string>
     <string name="item_icon_pack">アイコンパック</string>
     <string name="item_icon_pack_sub">バナーのないアプリにアイコンパックを使用</string>
+    <string name="item_language">言語</string>
+    <string name="item_language_sub">インターフェースの言語</string>
+    <string name="lang_system">システムのデフォルト</string>
+    <string name="item_save_config">設定を保存</string>
+    <string name="item_save_config_sub">設定、カテゴリ、レイアウトをファイルにエクスポート</string>
+    <string name="item_load_config">設定を読み込む</string>
+    <string name="item_load_config_sub">保存ファイルから設定を復元</string>
+    <string name="item_save_local">デバイスに保存</string>
+    <string name="item_save_local_sub">ダウンロードにCouchyBackup.jsonを保存します</string>
+    <string name="item_save_cloud">クラウドに保存</string>
+    <string name="item_save_cloud_sub">Telegramの保存済みメッセージにバックアップを送信します</string>
+    <string name="item_load_local">ローカルファイルから復元</string>
+    <string name="item_load_local_sub">このデバイスまたはUSBのJSONバックアップを選択します</string>
+    <string name="item_load_cloud">クラウドから復元</string>
+    <string name="item_load_cloud_sub">Telegramの保存済みメッセージから最新のCouchyバックアップを読み込みます</string>
+    <string name="cloud_signed_in">%1$sとして接続済み</string>
+    <string name="cloud_sign_in_hint">スマートフォンのTelegramでQRコードをスキャンしてください</string>
+    <string name="cloud_disconnect">Telegramの接続を解除</string>
+    <string name="cloud_disconnect_sub">このテレビのTelegramログインを削除します</string>
+    <string name="cloud_auth_title">Telegramを接続</string>
+    <string name="cloud_auth_body">スマートフォンでTelegram → 設定 → デバイス → デスクトップデバイスをリンクを開き、コードをスキャンします。</string>
+    <string name="cloud_auth_qr_cd">Telegramログイン用QRコード</string>
+    <string name="cloud_auth_waiting">Telegramを待っています…</string>
+    <string name="cloud_auth_password_title">2段階認証</string>
+    <string name="cloud_auth_password_body">テレビをリンクするにはクラウドパスワードを入力してください。</string>
+    <string name="cloud_auth_password_hint">ヒント：%1$s</string>
+    <string name="cloud_auth_password_submit">続行</string>
+    <string name="cloud_auth_2fa_wrong">パスワードが承認されませんでした。再試行してください。</string>
+    <string name="cloud_auth_unsupported">追加の認証が必要です。Telegramを開いているスマートフォンを使用してください。</string>
+    <string name="cloud_auth_fail">Telegramへのログインを開始できませんでした</string>
+    <string name="cloud_not_configured">このビルドではクラウドバックアップが設定されていません</string>
+    <string name="toast_config_saved">設定を保存しました</string>
+    <string name="toast_config_saved_local">Downloads/CouchyBackup.jsonに保存しました</string>
+    <string name="toast_config_saved_path">%1$sに保存しました</string>
+    <string name="toast_config_missing">バックアップファイルが見つかりません：%1$s</string>
+    <string name="toast_backup_need_action">saveまたはrestoreを指定してください（README参照）。</string>
+    <string name="toast_config_saved_cloud">Telegramの保存済みメッセージに設定を保存しました</string>
+    <string name="toast_config_save_failed">設定を保存できませんでした</string>
+    <string name="toast_config_loaded">設定を読み込みました — 再起動推奨</string>
+    <string name="toast_config_bad">無効または破損したバックアップファイル</string>
+    <string name="toast_cloud_save_fail">Telegramに保存できませんでした</string>
+    <string name="toast_cloud_load_fail">Telegramから読み込めませんでした</string>
+    <string name="toast_cloud_load_missing">Telegramの保存済みメッセージにCouchyのバックアップがありません</string>
     <string name="item_about">について</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">レイアウト</string>
     <string name="accent_color">アクセントカラー</string>
     <string name="accent_blue">青</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">要素</string>
     <string name="section_names_label">セクション名</string>
     <string name="section_size">サイズ — 行にはサイズと間隔が許す限りのアイコンが収まります</string>
+    <string name="ui_scale">インターフェースの倍率</string>
+    <string name="scale_auto">自動</string>
+    <string name="ui_scale_auto_sub">高DPIのテレビでインターフェースを縮小し、どの端末でも同じ見え方にします</string>
     <string name="roundness">丸み</string>
     <string name="icon_size">アイコンサイズ</string>
     <string name="icon_size_extra_small">極小</string>
@@ -118,15 +164,15 @@
     <string name="size_n">標準</string>
     <string name="size_l">大</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OKで起動 · ⓘ 情報 · ゴミ箱でアンインストール</string>
     <string name="no_section">セクションなし</string>
     <string name="hidden_tag">非表示</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">セクションを追加</string>
     <string name="new_section">新しいセクション</string>
     <string name="rename_section">セクション名を変更</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">暗化</string>
     <string name="dim_top_bottom">上部 &amp; 下部</string>
     <string name="dim_top">上部</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">スクリーンセーバー</string>
     <string name="aerial_install_sub">未インストール — Playストアから入手</string>
     <string name="aerial_open_sub">アプリを開いて動画と設定を管理</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">ステータスバーを表示</string>
     <string name="show_statusbar_sub">非表示時は、最上段から上キーで表示（MENUでも設定を開けます）</string>
     <string name="clock_24h">24時間表示</string>
     <string name="date_label">日付</string>
     <string name="statusbar_glass">ガラス背景</string>
     <string name="statusbar_glass_sub">ドックのようなステータスアイコン背後のパネル — 丸み設定に追従</string>
+    <string name="show_tv_inputs">テレビ入力を表示する</string>
+    <string name="tv_inputs">テレビ入力</string>
+    <string name="tv_input_open_failed">テレビのリモコンの入力ボタンを使用して、このソースを開きます。</string>
     <string name="show_vpn_button">VPNボタンを表示</string>
     <string name="vpn_opens">VPNボタンで開く</string>
     <string name="vpn_system">システムVPN設定</string>
     <string name="vpn_dialog_title">VPNボタンで開く…</string>
-
-
     <string name="weather_hint">初期設定ではオフ。有効にするとOpen-Meteo(キー・アカウント・広告なし)から取得します。</string>
     <string name="weather_enable">天気を表示</string>
     <string name="weather_source">位置情報の取得元</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">天気アプリを開く</string>
     <string name="weather_app_opens">天気アプリ</string>
     <string name="weather_forecast_title">天気予報</string>
+    <string name="weather_kind_clear">快晴</string>
+    <string name="weather_kind_partly_cloudy">晴れ時々曇り</string>
+    <string name="weather_kind_cloudy">曇り</string>
+    <string name="weather_kind_fog">霧</string>
+    <string name="weather_kind_rain">雨</string>
+    <string name="weather_kind_snow">雪</string>
+    <string name="weather_kind_storm">雷雨</string>
     <string name="icon_pack_available">ダウンロード可能</string>
     <string name="icon_pack_hint">他のアプリと同様にインストールされたアイコンパック(Nova/ADW互換、例: ProjectivyIconPack)は自動的に検出されます。</string>
     <string name="icon_pack_none">なし(各アプリ本来のアイコンを使用)</string>
     <string name="icon_pack_match_count">%2$d個中%1$d個のアプリに一致</string>
     <string name="icon_pack_empty">アイコンパックが見つかりません。F-Droidなどからインストールしてから、ここに戻ってきてください。</string>
+    <!-- Settings: about -->
     <string name="about_version">バージョン 1.0</string>
     <string name="about_desc">Android TVおよびGoogle TV向けの軽量シングルスクリーンランチャー。\n\n広告なし · トラッキングなし · バックグラウンドサービスなし。ネットワークは内蔵空撮壁紙のストリーミングにのみ使用。すべての設定はこのデバイス上の単一のローカルファイルに保存されます。</string>
     <string name="about_foss">フリー＆オープンソース</string>
     <string name="about_license">GNU General Public License v3.0（GPLv3）の下でライセンスされています。Couchy Launcherを自由に使用、研究、共有、改変できます。</string>
+    <string name="about_source">ソースコード</string>
     <string name="about_thirdparty">空撮動画：Apple、Amazon、コミュニティコレクション、所有者からストリーミング。</string>
     <string name="rerun_wizard">セットアップウィザードを再実行</string>
     <string name="rerun_wizard_confirm">セットアップウィザードをもう一度実行しますか？</string>
     <string name="rerun_wizard_sub">デフォルトランチャーの設定と初回ヒント</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcherへようこそ</string>
     <string name="wizard_welcome_body">軽量シングルスクリーンランチャー：アプリをセクション別に整理、お好みの壁紙、時計・ネットワーク・VPN付きのクリーンなステータスバー。</string>
     <string name="wizard_privacy_body">プライバシー — Couchyは位置情報やマイクの権限を要求しません。オンライン機能は任意です。高度なホーム切り替えには、テレビのデバッグに対する承認が必要です。</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">ヒント:\n• アプリ上でOK長押しでオプション — 移動、非表示、アプリ情報、強制停止、アンインストール\n• 最上段から上キーでVPN、ネットワーク、時計、設定にアクセス\n• 歯車アイコンでランチャー設定を開く：壁紙、セクション、表示など</string>
     <string name="wizard_rerun_note">このウィザードは設定 &gt; についてからいつでも再実行できます。</string>
     <string name="wizard_start">Couchyを使い始める</string>
-    <string name="ui_scale">インターフェースの倍率</string>
-    <string name="scale_auto">自動</string>
-    <string name="ui_scale_auto_sub">高DPIのテレビでインターフェースを縮小し、どの端末でも同じ見え方にします</string>
-    <string name="item_language">言語</string>
-    <string name="item_language_sub">インターフェースの言語</string>
-    <string name="lang_system">システムのデフォルト</string>
     <string name="cat_all_apps">すべてのアプリ</string>
     <string name="all_apps_sub">インストール済みの全アプリを自動表示</string>
     <string name="cd_move_up">上へ移動</string>
     <string name="cd_move_down">下へ移動</string>
     <string name="cd_delete_section">セクションを削除</string>
-    <string name="about_source">ソースコード</string>
+    <string name="weather_invalid_input">有効な座標、郵便番号、または2文字の国コードを入力してください。</string>
+    <string name="icon_save_failed">選んだ画像を保存できませんでした</string>
+    <string name="home_launcher_title">ホーム画面</string>
+    <string name="home_current">現在のホーム画面：%1$s</string>
+    <string name="home_not_selected">未選択</string>
+    <string name="home_open_debugging">デバッグ設定を開く</string>
+    <string name="home_use_couchy">Couchyをホーム画面にする</string>
+    <string name="home_restore_stock">停止中のシステムランチャーを復元</string>
+    <string name="home_restore_stock_sub">Couchyが記録したコンポーネントを復元します。その後、別のランチャーを選べます。</string>
+    <string name="home_confirm_title">%1$sをホーム画面にしますか？</string>
+    <string name="home_confirm_switch">テレビのデバッグ機能で切り替えます。停止中のランチャーは切り替え前に復元されます。</string>
+    <string name="home_confirm_pause">Couchyがホーム画面になります。復元情報を保存してから既知の標準コンポーネントを停止します。</string>
+    <string name="home_confirm_action">変更を適用</string>
+    <string name="home_connecting">テレビのデバッグ機能に接続中… 許可画面が表示されたら承認してください。最大45秒かかります。</string>
+    <string name="home_change_done">ホーム画面を変更し、確認しました。</string>
+    <string name="home_change_failed">ホーム画面を変更できませんでした。ネットワークADBを確認し、必要に応じて停止中のランチャーを復元してください。</string>
+    <string name="home_error_removed">選択したランチャーはインストールされていません。</string>
+    <string name="home_error_user">現在のテレビのユーザーを特定できませんでした。</string>
+    <string name="home_error_rejected">テレビが変更を拒否しました。Androidの選択画面を使用するか、ファームウェアを確認してください。</string>
+    <string name="home_error_not_saved">復元情報を保存できません。標準ランチャーは停止しません。</string>
+    <string name="home_connection_timeout">テレビのデバッグ接続がタイムアウトしました。ネットワーク経由のADBデバッグを有効にし、Couchyを許可してから再試行してください。</string>
+    <string name="home_keep_current">現在のランチャーを維持</string>
+    <string name="home_stock_still_active">標準ランチャーがまだ有効です。</string>
+    <string name="home_wizard_debug_needed">ネットワークADBを有効にして、もう一度「Couchyをホーム画面にする」を選択してください。現在のランチャーを維持して後で変更することもできます。</string>
+    <string name="home_press_home_title">リモコンのホームボタンを押す</string>
+    <string name="home_press_home_body">ホームボタンでCouchyが開くことを確認してください。</string>
+    <string name="home_debug_export">デバッグログをエクスポート</string>
+    <string name="home_debug_export_sub">問題調査用にホーム画面の切り替え情報を保存します。</string>
+    <string name="home_debug_downloads">ダウンロードにログを保存しました：%1$s</string>
+    <string name="home_debug_exported">デバッグログを保存しました</string>
+    <string name="home_debug_export_failed">デバッグログを保存できませんでした</string>
+    <string name="weather_loading_short">天気…</string>
+    <string name="weather_unavailable_short">天気情報を利用できません</string>
+    <string name="weather_loading">予報を読み込み中…</string>
+    <string name="weather_location_missing">天気を読み込むには有効な地点を設定してください。</string>
+    <string name="weather_ip_rate_limited">IPによる位置検索が制限されています。Couchyは次回起動時に再試行します。すぐに設定するには都市名で検索してください。</string>
+    <string name="weather_location_failed">地点を特定できませんでした。設定を確認するか、座標を手入力してください。</string>
+    <string name="weather_forecast_failed">予報を読み込めませんでした。テレビのインターネット接続を確認して再試行してください。</string>
+    <string name="weather_retry">天気情報を再読み込み</string>
+    <string name="weather_find_city">都市名で検索</string>
+    <string name="weather_find_city_sub">Open-Meteoで検索し、予報地点を保存します。</string>
+    <string name="weather_city_search">検索</string>
+    <string name="weather_city_invalid">2〜80文字の都市名を入力してください。</string>
+    <string name="weather_city_searching">都市を検索中…</string>
+    <string name="weather_city_no_matches">見つかりません。都市名と国名をカンマで区切って入力してください。</string>
+    <string name="weather_city_failed">都市の検索に失敗しました。接続を確認して再試行してください。</string>
+    <string name="weather_city_choose">都市を選択</string>
+    <string name="weather_city_search_again">再検索</string>
+    <string name="weather_using_saved_ip_city">前回保存したIPによる位置情報を使用します。このセッション中は再検索しません。</string>
+    <string name="weather_ip_city">予報地点：%1$s</string>
+    <string name="weather_ip_enable">IPアドレスで位置を推定</string>
     <string name="weather_forecast_hourly">これから6時間</string>
     <string name="weather_forecast_daily">これから7日間</string>
     <string name="weather_forecast_no_data">予報を取得できません</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">試行回数が多すぎます。30秒お待ちください。</string>
     <string name="parental_pin_unavailable">PINを確認できません。</string>
     <string name="parental_pin_erase">消去</string>
-    <string name="home_open_debugging">デバッグ設定を開く</string>
-    <string name="home_connection_timeout">テレビのデバッグ接続がタイムアウトしました。ネットワーク経由のADBデバッグを有効にし、Couchyを許可してから再試行してください。</string>
-    <string name="weather_kind_clear">快晴</string>
-    <string name="weather_kind_partly_cloudy">晴れ時々曇り</string>
-    <string name="weather_kind_cloudy">曇り</string>
-    <string name="weather_kind_fog">霧</string>
-    <string name="weather_kind_rain">雨</string>
-    <string name="weather_kind_snow">雪</string>
-    <string name="weather_kind_storm">雷雨</string>
-    <string name="weather_find_city">都市名で検索</string>
-    <string name="weather_find_city_sub">Open-Meteoで検索し、予報地点を保存します。</string>
-    <string name="weather_city_searching">都市を検索中…</string>
-    <string name="weather_city_invalid">2〜80文字の都市名を入力してください。</string>
-    <string name="weather_city_no_matches">見つかりません。都市名と国名をカンマで区切って入力してください。</string>
-    <string name="weather_city_failed">都市の検索に失敗しました。接続を確認して再試行してください。</string>
-    <string name="weather_city_choose">都市を選択</string>
-    <string name="weather_city_search">検索</string>
-    <string name="weather_city_search_again">再検索</string>
-    <string name="weather_loading">予報を読み込み中…</string>
-    <string name="weather_loading_short">天気…</string>
-    <string name="weather_unavailable_short">天気情報を利用できません</string>
-    <string name="weather_retry">天気情報を再読み込み</string>
-    <string name="weather_location_missing">天気を読み込むには有効な地点を設定してください。</string>
-    <string name="weather_invalid_input">有効な座標、郵便番号、または2文字の国コードを入力してください。</string>
-    <string name="weather_location_failed">地点を特定できませんでした。設定を確認するか、座標を手入力してください。</string>
-    <string name="weather_forecast_failed">予報を読み込めませんでした。テレビのインターネット接続を確認して再試行してください。</string>
-    <string name="weather_ip_enable">IPアドレスで位置を推定</string>
-    <string name="weather_ip_rate_limited">IPによる位置検索が制限されています。Couchyは次回起動時に再試行します。すぐに設定するには都市名で検索してください。</string>
-    <string name="weather_ip_city">予報地点：%1$s</string>
-    <string name="weather_using_saved_ip_city">前回保存したIPによる位置情報を使用します。このセッション中は再検索しません。</string>
-    <string name="home_launcher_title">ホーム画面</string>
-    <string name="home_current">現在のホーム画面：%1$s</string>
-    <string name="home_not_selected">未選択</string>
-    <string name="home_use_couchy">Couchyをホーム画面にする</string>
-    <string name="home_restore_stock">停止中のシステムランチャーを復元</string>
-    <string name="home_restore_stock_sub">Couchyが記録したコンポーネントを復元します。その後、別のランチャーを選べます。</string>
-    <string name="home_confirm_title">%1$sをホーム画面にしますか？</string>
-    <string name="home_confirm_switch">テレビのデバッグ機能で切り替えます。停止中のランチャーは切り替え前に復元されます。</string>
-    <string name="home_confirm_pause">Couchyがホーム画面になります。復元情報を保存してから既知の標準コンポーネントを停止します。</string>
-    <string name="home_confirm_action">変更を適用</string>
-    <string name="home_connecting">テレビのデバッグ機能に接続中… 許可画面が表示されたら承認してください。最大45秒かかります。</string>
-    <string name="home_change_done">ホーム画面を変更し、確認しました。</string>
-    <string name="home_change_failed">ホーム画面を変更できませんでした。ネットワークADBを確認し、必要に応じて停止中のランチャーを復元してください。</string>
-    <string name="home_error_removed">選択したランチャーはインストールされていません。</string>
-    <string name="home_error_user">現在のテレビのユーザーを特定できませんでした。</string>
-    <string name="home_error_rejected">テレビが変更を拒否しました。Androidの選択画面を使用するか、ファームウェアを確認してください。</string>
-    <string name="home_error_not_saved">復元情報を保存できません。標準ランチャーは停止しません。</string>
-    <string name="home_keep_current">現在のランチャーを維持</string>
-    <string name="home_stock_still_active">標準ランチャーがまだ有効です。</string>
-    <string name="home_wizard_debug_needed">ネットワークADBを有効にして、もう一度「Couchyをホーム画面にする」を選択してください。現在のランチャーを維持して後で変更することもできます。</string>
-    <string name="home_press_home_title">リモコンのホームボタンを押す</string>
-    <string name="home_press_home_body">ホームボタンでCouchyが開くことを確認してください。</string>
-    <string name="home_debug_export">デバッグログをエクスポート</string>
-    <string name="home_debug_export_sub">問題調査用にホーム画面の切り替え情報を保存します。</string>
-    <string name="home_debug_downloads">ダウンロードにログを保存しました：%1$s</string>
-    <string name="home_debug_exported">デバッグログを保存しました</string>
-    <string name="home_debug_export_failed">デバッグログを保存できませんでした</string>
-    <string name="cloud_auth_2fa_wrong">パスワードが承認されませんでした。再試行してください。</string>
-    <string name="cloud_auth_body">スマートフォンでTelegram → 設定 → デバイス → デスクトップデバイスをリンクを開き、コードをスキャンします。</string>
-    <string name="cloud_auth_fail">Telegramへのログインを開始できませんでした</string>
-    <string name="cloud_auth_password_body">テレビをリンクするにはクラウドパスワードを入力してください。</string>
-    <string name="cloud_auth_password_hint">ヒント：%1$s</string>
-    <string name="cloud_auth_password_submit">続行</string>
-    <string name="cloud_auth_password_title">2段階認証</string>
-    <string name="cloud_auth_qr_cd">Telegramログイン用QRコード</string>
-    <string name="cloud_auth_title">Telegramを接続</string>
-    <string name="cloud_auth_unsupported">追加の認証が必要です。Telegramを開いているスマートフォンを使用してください。</string>
-    <string name="cloud_auth_waiting">Telegramを待っています…</string>
-    <string name="cloud_disconnect">Telegramの接続を解除</string>
-    <string name="cloud_disconnect_sub">このテレビのTelegramログインを削除します</string>
-    <string name="cloud_not_configured">このビルドではクラウドバックアップが設定されていません</string>
-    <string name="cloud_sign_in_hint">スマートフォンのTelegramでQRコードをスキャンしてください</string>
-    <string name="cloud_signed_in">%1$sとして接続済み</string>
-    <string name="icon_pick_apps_title">アプリのアイコンを選択</string>
-    <string name="icon_pick_choose_pack">アイコンパックを選択</string>
-    <string name="icon_pick_empty">アイコンが見つかりません</string>
-    <string name="icon_pick_search_hint">検索</string>
-    <string name="icon_save_failed">選んだ画像を保存できませんでした</string>
-    <string name="icon_source_app">別のアプリのアイコン…</string>
-    <string name="icon_source_pack">アイコンパック…</string>
-    <string name="icon_source_photo">写真…</string>
-    <string name="item_load_cloud">クラウドから復元</string>
-    <string name="item_load_cloud_sub">Telegramの保存済みメッセージから最新のCouchyバックアップを読み込みます</string>
-    <string name="item_load_local">ローカルファイルから復元</string>
-    <string name="item_load_local_sub">このデバイスまたはUSBのJSONバックアップを選択します</string>
-    <string name="item_save_cloud">クラウドに保存</string>
-    <string name="item_save_cloud_sub">Telegramの保存済みメッセージにバックアップを送信します</string>
-    <string name="item_save_local">デバイスに保存</string>
-    <string name="item_save_local_sub">ダウンロードにCouchyBackup.jsonを保存します</string>
-    <string name="toast_backup_need_action">saveまたはrestoreを指定してください（README参照）。</string>
-    <string name="toast_cloud_load_fail">Telegramから読み込めませんでした</string>
-    <string name="toast_cloud_load_missing">Telegramの保存済みメッセージにCouchyのバックアップがありません</string>
-    <string name="toast_cloud_save_fail">Telegramに保存できませんでした</string>
-    <string name="toast_config_missing">バックアップファイルが見つかりません：%1$s</string>
-    <string name="toast_config_saved_cloud">Telegramの保存済みメッセージに設定を保存しました</string>
-    <string name="toast_config_saved_local">Downloads/CouchyBackup.jsonに保存しました</string>
-    <string name="toast_config_saved_path">%1$sに保存しました</string>
     <string name="icon_source_library">ライブラリから選択</string>
     <string name="icon_library_search_hint">英語のアイコン名で検索</string>
     <string name="icon_library_loading">アイコンライブラリを読み込み中…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">コピーされました。</string>
     <string name="fire_home_guide_manual_copy">選択したコマンドを長押しし、「コピー」をタップします。</string>
     <string name="fire_home_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認したら、Home on Fire を開くを選択し、アクセシビリティ サービスを有効にして、ターゲット アプリとして Couchy Launcher を選択します。</string>
-    <string name="show_tv_inputs">テレビ入力を表示する</string>
-    <string name="tv_inputs">テレビ入力</string>
-    <string name="tv_input_open_failed">テレビのリモコンの入力ボタンを使用して、このソースを開きます。</string>
 </resources>
