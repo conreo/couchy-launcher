@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ஸ்ட்ரீமிங் வீடியோ</string>
     <string name="cat_games">விளையாட்டுகள்</string>
     <string name="cat_music">இசை</string>
     <string name="cat_apps">பயன்பாடுகள்</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">நள்ளிரவு</string>
     <string name="wp_aurora">அரோரா</string>
     <string name="wp_sunset">சூரிய அஸ்தமனம்</string>
     <string name="wp_deep">ஆழமான</string>
     <string name="wp_charcoal">கரி</string>
-
     <!-- Common -->
     <string name="done">முடிந்தது</string>
     <string name="save">சேமிக்கவும்</string>
@@ -22,12 +19,10 @@
     <string name="back">மீண்டும்</string>
     <string name="off">ஆஃப்</string>
     <string name="minutes_short">%1$d நிமிடம்</string>
-
     <!-- Status bar -->
     <string name="cd_network">நெட்வொர்க்</string>
     <string name="cd_settings">அமைப்புகள்</string>
     <string name="cd_weather">வானிலை</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">திற</string>
     <string name="menu_reorder">பயன்பாட்டின் வரிசையை மாற்றவும்</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">பயன்பாட்டை மூடு</string>
     <string name="menu_app_info">பயன்பாட்டுத் தகவல்</string>
     <string name="menu_uninstall">நிறுவல் நீக்கவும்</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">பயன்பாட்டைத் திறக்க முடியவில்லை</string>
     <string name="toast_no_launchable">ஆப்ஸில் தொடங்கக்கூடிய திரை இல்லை</string>
     <string name="toast_no_store">ஆப் ஸ்டோர் கிடைக்கவில்லை - பயன்பாட்டை கைமுறையாக நிறுவவும்</string>
     <string name="toast_no_picker">கோப்புத் தேர்வி பயன்பாடு இல்லை</string>
-
     <!-- Settings: main -->
     <string name="settings_title">அமைப்புகள்</string>
     <string name="group_content">உள்ளடக்கம்</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram இலிருந்து ஏற்ற முடியவில்லை</string>
     <string name="toast_cloud_load_missing">Telegram சேமித்த செய்திகளில் Couchy காப்புப்பிரதி இல்லை</string>
     <string name="item_about">பற்றி</string>
-
     <!-- Settings: display -->
     <string name="section_layout">தளவமைப்பு</string>
     <string name="accent_color">உச்சரிப்பு நிறம்</string>
@@ -172,17 +164,14 @@
     <string name="size_n">இயல்பானது</string>
     <string name="size_l">பெரியது</string>
     <string name="size_xl">எக்ஸ்எல்</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK துவக்குகிறது · ⓘ பயன்பாட்டுத் தகவல் · பின் நிறுவல் நீக்கம்</string>
     <string name="no_section">பிரிவு இல்லை</string>
     <string name="hidden_tag">மறைக்கப்பட்டுள்ளது</string>
-
     <!-- Settings: sections -->
     <string name="add_section">பகுதியைச் சேர்க்கவும்</string>
     <string name="new_section">புதிய பிரிவு</string>
     <string name="rename_section">பிரிவின் பெயரை மாற்றவும்</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">மங்கலானது</string>
     <string name="dim_top_bottom">மேல் மற்றும் கீழ்</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ஸ்கிரீன்சேவர்</string>
     <string name="aerial_install_sub">நிறுவப்படவில்லை - Play Store இலிருந்து பெறவும்</string>
     <string name="aerial_open_sub">அதன் வீடியோக்கள் மற்றும் அமைப்புகளை நிர்வகிக்க, பயன்பாட்டைத் திறக்கவும்</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">நிலைப் பட்டியைக் காட்டு</string>
     <string name="show_statusbar_sub">மறைக்கப்பட்டால், அதை வெளிப்படுத்த மேல் வரிசையில் இருந்து மேலே அழுத்தவும் (மெனு அமைப்புகளையும் திறக்கும்)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">தேதி</string>
     <string name="statusbar_glass">கண்ணாடி பின்னணி</string>
     <string name="statusbar_glass_sub">ஸ்டேட்டஸ் ஐகான்களுக்குப் பின்னால் உள்ள பேனல், டாக் போன்றது - வட்டத்தன்மை அமைப்பைப் பின்பற்றுகிறது</string>
+    <string name="show_tv_inputs">தொலைக்காட்சி உள்ளீடுகளைக் காட்டு</string>
+    <string name="tv_inputs">தொலைக்காட்சி உள்ளீடுகள்</string>
+    <string name="tv_input_open_failed">இந்த மூலத்தைத் திறக்க, உங்கள் டிவி ரிமோட்டில் உள்ள உள்ளீடு பொத்தானைப் பயன்படுத்தவும்.</string>
     <string name="show_vpn_button">VPN பொத்தானைக் காட்டு</string>
     <string name="vpn_opens">VPN பொத்தான் திறக்கிறது</string>
     <string name="vpn_system">கணினி VPN அமைப்புகள்</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">எதுவும் இல்லை (ஒவ்வொரு பயன்பாட்டின் சொந்த ஐகானைப் பயன்படுத்தவும்)</string>
     <string name="icon_pack_match_count">%2$d பயன்பாடுகளில் %1$d பொருந்தும்</string>
     <string name="icon_pack_empty">ஐகான் பேக்குகள் எதுவும் இல்லை. F-Droid அல்லது வேறு இடத்திலிருந்து ஒன்றை நிறுவி, பிறகு இங்கு வரவும்.</string>
-
     <!-- Settings: about -->
     <string name="about_version">பதிப்பு 1.0</string>
     <string name="about_desc">Android TV மற்றும் Google TV க்கான இலகுரக, ஒரு திரை துவக்கி. விளம்பரங்கள் இல்லை, கண்காணிப்பு இல்லை, பின்னணி சேவைகள் இல்லை.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">அமைவு வழிகாட்டியை மீண்டும் இயக்கவும்</string>
     <string name="rerun_wizard_confirm">அமைவு வழிகாட்டியை மீண்டும் இயக்கவா?</string>
     <string name="rerun_wizard_sub">இயல்புநிலை துவக்கி அமைப்பு மற்றும் முதல் ரன் குறிப்புகள்</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher க்கு வரவேற்கிறோம்</string>
     <string name="wizard_welcome_body">இலகுரக, ஒரு-திரை துவக்கி: உங்கள் பயன்பாடுகள் பிரிவு, உங்கள் சொந்த வால்பேப்பர் மற்றும் கடிகாரம், நெட்வொர்க் மற்றும் VPN கொண்ட சுத்தமான நிலை வரிசையின் அடிப்படையில் குழுவாக்கப்பட்டுள்ளது.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">நகலெடுக்கப்பட்டது.</string>
     <string name="fire_home_guide_manual_copy">தேர்ந்தெடுக்கப்பட்ட கட்டளையைத் தொட்டுப் பிடிக்கவும், பின்னர் நகலெடு என்பதைத் தட்டவும்.</string>
     <string name="fire_home_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​திற Home on Fire என்பதைத் தேர்வுசெய்து, அதன் அணுகல்தன்மை சேவையை இயக்கி, இலக்கு பயன்பாடாக Couchy Launcher என்பதைத் தேர்ந்தெடுக்கவும்.</string>
-    <string name="show_tv_inputs">தொலைக்காட்சி உள்ளீடுகளைக் காட்டு</string>
-    <string name="tv_inputs">தொலைக்காட்சி உள்ளீடுகள்</string>
-    <string name="tv_input_open_failed">இந்த மூலத்தைத் திறக்க, உங்கள் டிவி ரிமோட்டில் உள்ள உள்ளீடு பொத்தானைப் பயன்படுத்தவும்.</string>
 </resources>

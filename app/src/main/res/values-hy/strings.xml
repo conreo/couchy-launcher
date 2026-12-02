@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Տեսանյութի հոսք</string>
     <string name="cat_games">Խաղեր</string>
     <string name="cat_music">Երաժշտություն</string>
     <string name="cat_apps">Հավելվածներ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Կեսգիշեր</string>
     <string name="wp_aurora">Ավրորա</string>
     <string name="wp_sunset">Մայրամուտ</string>
     <string name="wp_deep">Խոր</string>
     <string name="wp_charcoal">Ածուխ</string>
-
     <!-- Common -->
     <string name="done">Կատարված է</string>
     <string name="save">Պահպանել</string>
@@ -22,12 +19,10 @@
     <string name="back">Ետ</string>
     <string name="off">Անջատված</string>
     <string name="minutes_short">%1$d ր</string>
-
     <!-- Status bar -->
     <string name="cd_network">Ցանց</string>
     <string name="cd_settings">Կարգավորումներ</string>
     <string name="cd_weather">Եղանակ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Բաց</string>
     <string name="menu_reorder">Փոխել հավելվածի կարգը</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Փակեք հավելվածը</string>
     <string name="menu_app_info">Հավելվածի տվյալներ</string>
     <string name="menu_uninstall">Տեղահանել</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Չհաջողվեց բացել հավելվածը</string>
     <string name="toast_no_launchable">Հավելվածը գործարկվող էկրան չունի</string>
     <string name="toast_no_store">Հավելվածների խանութը հասանելի չէ. տեղադրել հավելվածը ձեռքով</string>
     <string name="toast_no_picker">Ֆայլ ընտրող հավելված չկա</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Կարգավորումներ</string>
     <string name="group_content">Բովանդակություն</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Չհաջողվեց բեռնել Telegram-ից</string>
     <string name="toast_cloud_load_missing">Telegram Պահված հաղորդագրություններում Couchy պահուստավորում չի գտնվել</string>
     <string name="item_about">Մոտ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Դասավորություն</string>
     <string name="accent_color">Առոգանության գույն</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Նորմալ</string>
     <string name="size_l">Մեծ</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK-ը գործարկվում է · ⓘ հավելվածի տեղեկություններ</string>
     <string name="no_section">ոչ մի հատված</string>
     <string name="hidden_tag">թաքնված</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Ավելացնել բաժին</string>
     <string name="new_section">Նոր բաժին</string>
     <string name="rename_section">Վերանվանել բաժինը</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Մթագնում</string>
     <string name="dim_top_bottom">Վերև և ներքև</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Էկրանապահ</string>
     <string name="aerial_install_sub">Տեղադրված չէ. ստացեք այն Play Store-ից</string>
     <string name="aerial_open_sub">Բացեք հավելվածը՝ դրա տեսանյութերն ու կարգավորումները կառավարելու համար</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Ցույց տալ կարգավիճակի տողը</string>
     <string name="show_statusbar_sub">Երբ թաքնված է, սեղմեք վերևի տողից՝ այն բացահայտելու համար (MENU-ն նաև բացում է կարգավորումները)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Ամսաթիվ</string>
     <string name="statusbar_glass">Ապակե ֆոն</string>
     <string name="statusbar_glass_sub">Կարգավիճակի պատկերակների հետևում գտնվող վահանակը, ինչպես նավահանգիստը, հետևում է կլորության պարամետրին</string>
+    <string name="show_tv_inputs">Ցույց տալ հեռուստատեսային մուտքերը</string>
+    <string name="tv_inputs">Հեռուստատեսային մուտքեր</string>
+    <string name="tv_input_open_failed">Այս աղբյուրը բացելու համար օգտագործեք ձեր հեռուստացույցի հեռակառավարման վահանակի Մուտք կոճակը:</string>
     <string name="show_vpn_button">Ցույց տալ VPN կոճակը</string>
     <string name="vpn_opens">VPN կոճակը բացվում է</string>
     <string name="vpn_system">Համակարգի VPN կարգավորումներ</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Ոչ մեկը (օգտագործեք յուրաքանչյուր հավելվածի սեփական պատկերակը)</string>
     <string name="icon_pack_match_count">Համապատասխանում է %1$d-ին %2$d հավելվածներից</string>
     <string name="icon_pack_empty">Սրբապատկերների փաթեթներ չեն գտնվել: Տեղադրեք մեկը F-Droid-ից կամ այլ տեղից, այնուհետև վերադարձեք այստեղ:</string>
-
     <!-- Settings: about -->
     <string name="about_version">Տարբերակ 1.0</string>
     <string name="about_desc">Թեթև, մեկ էկրանով գործարկիչ Android TV և Google TV-ի համար: Ոչ գովազդ, ոչ հետևում, ոչ ֆոնային ծառայություններ:</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Կրկին գործարկեք տեղադրման հրաշագործը</string>
     <string name="rerun_wizard_confirm">Կրկին գործարկե՞լ տեղադրման մոգը:</string>
     <string name="rerun_wizard_sub">Կանխադրված գործարկիչի կարգավորում և առաջին գործարկման խորհուրդներ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Բարի գալուստ Couchy Launcher</string>
     <string name="wizard_welcome_body">Թեթև, մեկ էկրանով գործարկիչ. ձեր հավելվածները խմբավորված ըստ բաժինների, ձեր սեփական պաստառները և մաքուր կարգավիճակի տող՝ ժամացույցով, ցանցով և VPN-ով:</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Պատճենվել է։</string>
     <string name="fire_home_guide_manual_copy">Հպեք և պահեք ընտրված հրամանը, այնուհետև կտտացրեք Պատճենել:</string>
     <string name="fire_home_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված: Երբ Couchy-ը հաստատի թույլտվությունը, ընտրեք Բաց Home on Fire-ը, միացրեք դրա հասանելիության ծառայությունը և ընտրեք Couchy Launcher որպես թիրախային հավելված:</string>
-    <string name="show_tv_inputs">Ցույց տալ հեռուստատեսային մուտքերը</string>
-    <string name="tv_inputs">Հեռուստատեսային մուտքեր</string>
-    <string name="tv_input_open_failed">Այս աղբյուրը բացելու համար օգտագործեք ձեր հեռուստացույցի հեռակառավարման վահանակի Մուտք կոճակը:</string>
 </resources>

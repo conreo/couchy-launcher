@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ვიდეოს სტრიმინგი</string>
     <string name="cat_games">თამაშები</string>
     <string name="cat_music">მუსიკა</string>
     <string name="cat_apps">აპები</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">შუაღამე</string>
     <string name="wp_aurora">ავრორა</string>
     <string name="wp_sunset">მზის ჩასვლა</string>
     <string name="wp_deep">ღრმა</string>
     <string name="wp_charcoal">ნახშირი</string>
-
     <!-- Common -->
     <string name="done">შესრულებულია</string>
     <string name="save">შენახვა</string>
@@ -22,12 +19,10 @@
     <string name="back">უკან</string>
     <string name="off">გამორთულია</string>
     <string name="minutes_short">%1$d წთ</string>
-
     <!-- Status bar -->
     <string name="cd_network">ქსელი</string>
     <string name="cd_settings">პარამეტრები</string>
     <string name="cd_weather">ამინდი</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">გახსენით</string>
     <string name="menu_reorder">შეცვალეთ აპლიკაციის რიგი</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">დახურეთ აპლიკაცია</string>
     <string name="menu_app_info">აპლიკაციის ინფორმაცია</string>
     <string name="menu_uninstall">დეინსტალაცია</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">აპის გახსნა ვერ მოხერხდა</string>
     <string name="toast_no_launchable">აპს არ აქვს გასაშვები ეკრანი</string>
     <string name="toast_no_store">App Store მიუწვდომელია — დააინსტალირეთ აპლიკაცია ხელით</string>
     <string name="toast_no_picker">ფაილის ამომრჩევი აპი მიუწვდომელია</string>
-
     <!-- Settings: main -->
     <string name="settings_title">პარამეტრები</string>
     <string name="group_content">შინაარსი</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram-დან ჩატვირთვა ვერ მოხერხდა</string>
     <string name="toast_cloud_load_missing">Couchy სარეზერვო ასლი ვერ მოიძებნა Telegram შენახულ შეტყობინებებში</string>
     <string name="item_about">შესახებ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">განლაგება</string>
     <string name="accent_color">აქცენტის ფერი</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ნორმალური</string>
     <string name="size_l">დიდი</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK გაშვება · ⓘ აპის ინფორმაცია · ურნის დეინსტალაცია</string>
     <string name="no_section">განყოფილება არ არის</string>
     <string name="hidden_tag">დამალული</string>
-
     <!-- Settings: sections -->
     <string name="add_section">განყოფილების დამატება</string>
     <string name="new_section">ახალი განყოფილება</string>
     <string name="rename_section">განყოფილების გადარქმევა</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ჩაბნელება</string>
     <string name="dim_top_bottom">ზედა და ქვედა</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ეკრანმზოგი</string>
     <string name="aerial_install_sub">არ არის დაინსტალირებული — მიიღეთ ის Play Store-დან</string>
     <string name="aerial_open_sub">გახსენით აპი მისი ვიდეოებისა და პარამეტრების სამართავად</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">სტატუსის ზოლის ჩვენება</string>
     <string name="show_statusbar_sub">დამალვისას დააჭირეთ ზევით ზედა მწკრივიდან გამოსავლენად (MENU ასევე ხსნის პარამეტრებს)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">თარიღი</string>
     <string name="statusbar_glass">შუშის ფონი</string>
     <string name="statusbar_glass_sub">პანელი სტატუსის ხატულების უკან, დოკის მსგავსად — მიჰყვება დამრგვალების პარამეტრს</string>
+    <string name="show_tv_inputs">სატელევიზიო შეყვანის ჩვენება</string>
+    <string name="tv_inputs">ტელევიზიის შეყვანა</string>
+    <string name="tv_input_open_failed">გამოიყენეთ შეყვანის ღილაკი ტელევიზორის დისტანციურ პულტზე ამ წყაროს გასახსნელად.</string>
     <string name="show_vpn_button">VPN ღილაკის ჩვენება</string>
     <string name="vpn_opens">VPN ღილაკი იხსნება</string>
     <string name="vpn_system">სისტემის VPN პარამეტრები</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">არცერთი (გამოიყენეთ თითოეული აპლიკაციის საკუთარი ხატულა)</string>
     <string name="icon_pack_match_count">შეესაბამება %1$d %2$d აპებიდან</string>
     <string name="icon_pack_empty">ხატების პაკეტები ვერ მოიძებნა. დააინსტალირეთ ერთი F-Droid-დან ან სხვაგან, შემდეგ დაბრუნდით აქ.</string>
-
     <!-- Settings: about -->
     <string name="about_version">ვერსია 1.0</string>
     <string name="about_desc">მსუბუქი, ერთი ეკრანიანი გამშვები Android TV და Google TV-ისთვის. არც რეკლამები, არც თვალთვალი, არც ფონური სერვისები.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ხელახლა გაუშვით დაყენების ოსტატი</string>
     <string name="rerun_wizard_confirm">ხელახლა გაუშვათ დაყენების ოსტატი?</string>
     <string name="rerun_wizard_sub">ნაგულისხმევი გამშვების დაყენება და პირველი გაშვების რჩევები</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">კეთილი იყოს თქვენი მობრძანება Couchy Launcher-ში</string>
     <string name="wizard_welcome_body">მსუბუქი, ერთი ეკრანის გამშვები: თქვენი აპები დაჯგუფებული განყოფილებების მიხედვით, თქვენი საკუთარი ფონი და სუფთა სტატუსის მწკრივი საათით, ქსელით და VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">კოპირებულია.</string>
     <string name="fire_home_guide_manual_copy">ხანგრძლივად შეეხეთ არჩეულ ბრძანებას, შემდეგ შეეხეთ კოპირებას.</string>
     <string name="fire_home_guide_finish">ტელევიზორში აირჩიეთ შესრულებულია. როდესაც Couchy დაადასტურებს ნებართვას, აირჩიეთ გახსნა Home on Fire, ჩართეთ მისი ხელმისაწვდომობის სერვისი და აირჩიეთ Couchy Launcher, როგორც სამიზნე აპლიკაცია.</string>
-    <string name="show_tv_inputs">სატელევიზიო შეყვანის ჩვენება</string>
-    <string name="tv_inputs">ტელევიზიის შეყვანა</string>
-    <string name="tv_input_open_failed">გამოიყენეთ შეყვანის ღილაკი ტელევიზორის დისტანციურ პულტზე ამ წყაროს გასახსნელად.</string>
 </resources>

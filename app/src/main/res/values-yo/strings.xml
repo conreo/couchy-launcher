@@ -189,7 +189,7 @@
     <string name="aerial_src_all">Gbogbo</string>
     <string name="aerial_src_apple">Apu</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Agbegbe %1$d</string>
+    <string name="aerial_src_community">Agbegbe %1$d</string>
     <string name="color_gradient">Didiwọn awọ</string>
     <string name="preset_label">Tito awọ</string>
     <string name="pick_video">Yan fidio kan…</string>
@@ -242,6 +242,9 @@
     <string name="date_label">Ọjọ</string>
     <string name="statusbar_glass">Gilasi abẹlẹ</string>
     <string name="statusbar_glass_sub">Igbimọ lẹhin awọn aami ipo, bii ibi iduro - tẹle eto iyipo</string>
+    <string name="show_tv_inputs">Ṣe afihan awọn igbewọle tẹlifisiọnu</string>
+    <string name="tv_inputs">Awọn igbewọle tẹlifisiọnu</string>
+    <string name="tv_input_open_failed">Lo bọtini Input lori isakoṣo latọna jijin TV rẹ lati ṣii orisun yii.</string>
     <string name="show_vpn_button">Fi bọtini VPN han</string>
     <string name="vpn_opens">Bọtini VPN ṣii</string>
     <string name="vpn_system">Eto VPN eto</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Ti daakọ.</string>
     <string name="fire_home_guide_manual_copy">Fọwọkan mọlẹ pipaṣẹ ti o yan, lẹhinna tẹ Daakọ ni kia kia.</string>
     <string name="fire_home_guide_finish">Lori TV, yan Ti ṣee. Nigbati Couchy ba jẹrisi igbanilaaye, yan Ṣii Home on Fire, mu iṣẹ iraye si, ko si yan Couchy Launcher gẹgẹbi ohun elo ibi-afẹde.</string>
-    <string name="show_tv_inputs">Ṣe afihan awọn igbewọle tẹlifisiọnu</string>
-    <string name="tv_inputs">Awọn igbewọle tẹlifisiọnu</string>
-    <string name="tv_input_open_failed">Lo bọtini Input lori isakoṣo latọna jijin TV rẹ lati ṣii orisun yii.</string>
 </resources>

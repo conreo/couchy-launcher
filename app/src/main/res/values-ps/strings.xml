@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">خپرونه ویډیو</string>
     <string name="cat_games">لوبې</string>
     <string name="cat_music">موسیقي</string>
     <string name="cat_apps">ایپس</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">نیمه شپه</string>
     <string name="wp_aurora">اورورا</string>
     <string name="wp_sunset">لمر</string>
     <string name="wp_deep">ژور</string>
     <string name="wp_charcoal">چارکول</string>
-
     <!-- Common -->
     <string name="done">ترسره شو</string>
     <string name="save">خوندي کړئ</string>
@@ -22,12 +19,10 @@
     <string name="back">شاته</string>
     <string name="off">بند</string>
     <string name="minutes_short">%1$d دقیقې</string>
-
     <!-- Status bar -->
     <string name="cd_network">شبکه</string>
     <string name="cd_settings">ترتیبات</string>
     <string name="cd_weather">هوا</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">خلاص</string>
     <string name="menu_reorder">د اپلیکیشن ترتیب بدل کړئ</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">اپلیکیشن بند کړئ</string>
     <string name="menu_app_info">د اپلیکیشن معلومات</string>
     <string name="menu_uninstall">غیر نصب کړئ</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">اپلیکیشن خلاص نشو</string>
     <string name="toast_no_launchable">ایپ د لانچ وړ سکرین نلري</string>
     <string name="toast_no_store">د اپلیکیشن پلورنځی شتون نلري - ایپ په لاسي ډول نصب کړئ</string>
     <string name="toast_no_picker">د فایل غوره کونکي ایپ شتون نلري</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ترتیبات</string>
     <string name="group_content">منځپانګه</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">له Telegram څخه بار نشو کولی</string>
     <string name="toast_cloud_load_missing">په Telegram خوندي شوي پیغامونو کې هیڅ Couchy بیک اپ ونه موندل شو</string>
     <string name="item_about">په اړه</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ترتیب</string>
     <string name="accent_color">د تلفظ رنګ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">نورمال</string>
     <string name="size_l">لوی</string>
     <string name="size_xl">ایکس ایل</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK پیل کوي · ⓘ د اپلیکیشن معلومات · غیر نصب کول</string>
     <string name="no_section">هیڅ برخه</string>
     <string name="hidden_tag">پټ</string>
-
     <!-- Settings: sections -->
     <string name="add_section">برخه اضافه کړئ</string>
     <string name="new_section">نوې برخه</string>
     <string name="rename_section">د برخې نوم بدل کړئ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">کموالی</string>
     <string name="dim_top_bottom">پورته او ښکته</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">سکرین سیور</string>
     <string name="aerial_install_sub">نصب شوی نه دی - دا د Play Store څخه ترلاسه کړئ</string>
     <string name="aerial_open_sub">د دې ویډیوګانو او تنظیماتو اداره کولو لپاره ایپ خلاص کړئ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">د وضعیت بار ښکاره کړئ</string>
     <string name="show_statusbar_sub">کله چې پټ وي، د پورته قطار څخه پورته فشار ورکړئ ترڅو ښکاره شي (MENU هم تنظیمات خلاصوي)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">نیټه</string>
     <string name="statusbar_glass">د شیشې پس منظر</string>
     <string name="statusbar_glass_sub">د حالت عکسونو شاته پینل ، لکه ډاک - د ګردي ترتیب تعقیبوي</string>
+    <string name="show_tv_inputs">د ټلویزیون معلومات ښکاره کړئ</string>
+    <string name="tv_inputs">د تلویزیون معلومات</string>
+    <string name="tv_input_open_failed">د دې سرچینې خلاصولو لپاره په خپل تلویزیون ریموټ کې د ان پټ تڼۍ وکاروئ.</string>
     <string name="show_vpn_button">د VPN تڼۍ ښکاره کړئ</string>
     <string name="vpn_opens">VPN تڼۍ خلاصیږي</string>
     <string name="vpn_system">سیسټم VPN ترتیبات</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">هیڅ نه (د هر اپلیکیشن خپل آیکون وکاروئ)</string>
     <string name="icon_pack_match_count">د %2$d ایپسونو %1$d سره سمون لري</string>
     <string name="icon_pack_empty">د آئیکون کڅوړې ندي موندل شوي. یو له F-Droid یا بل ځای څخه نصب کړئ، بیا دلته راشئ.</string>
-
     <!-- Settings: about -->
     <string name="about_version">نسخه 1.0</string>
     <string name="about_desc">یو لږ وزن لرونکی، د Android TV او Google TV لپاره یو سکرین لانچر. نه اعلانونه، نه تعقیب، نه د شالید خدمتونه.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">بیا د تنظیم کولو وزرډ چل کړئ</string>
     <string name="rerun_wizard_confirm">د سیټ اپ وزرډ بیا چل کړئ؟</string>
     <string name="rerun_wizard_sub">د ډیفالټ لانچر تنظیم کول او د لومړي چلولو لارښوونې</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">ښه راغلاست Couchy Launcher</string>
     <string name="wizard_welcome_body">یو لږ وزن لرونکی، یو سکرین لانچر: ستاسو ایپس د برخې په واسطه ګروپ شوي، ستاسو خپل وال پیپر، او د ساعت، شبکې او VPN سره د پاک حالت قطار.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">کاپي.</string>
     <string name="fire_home_guide_manual_copy">غوره شوي کمانډ ته لمس او ونیسئ ، بیا کاپي ټایپ کړئ.</string>
     <string name="fire_home_guide_finish">په تلویزیون کې، بشپړ شوی غوره کړئ. کله چې Couchy اجازه تایید کړي، خلاص Home on Fire غوره کړئ، د لاسرسي خدمت فعال کړئ، او د هدف ایپ په توګه Couchy Launcher غوره کړئ.</string>
-    <string name="show_tv_inputs">د ټلویزیون معلومات ښکاره کړئ</string>
-    <string name="tv_inputs">د تلویزیون معلومات</string>
-    <string name="tv_input_open_failed">د دې سرچینې خلاصولو لپاره په خپل تلویزیون ریموټ کې د ان پټ تڼۍ وکاروئ.</string>
 </resources>

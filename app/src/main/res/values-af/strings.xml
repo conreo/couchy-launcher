@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Stroom video</string>
     <string name="cat_games">Speletjies</string>
     <string name="cat_music">Musiek</string>
     <string name="cat_apps">Toepassings</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Middernag</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Sonsondergang</string>
     <string name="wp_deep">Diep</string>
     <string name="wp_charcoal">Houtskool</string>
-
     <!-- Common -->
     <string name="done">Klaar</string>
     <string name="save">Stoor</string>
@@ -22,12 +19,10 @@
     <string name="back">Terug</string>
     <string name="off">Af</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Netwerk</string>
     <string name="cd_settings">Instellings</string>
     <string name="cd_weather">Weer</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Maak oop</string>
     <string name="menu_reorder">Verander programvolgorde</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Maak die toepassing toe</string>
     <string name="menu_app_info">App inligting</string>
     <string name="menu_uninstall">Deïnstalleer</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Kon nie program oopmaak nie</string>
     <string name="toast_no_launchable">App het geen beginbare skerm nie</string>
     <string name="toast_no_store">Toepassingswinkel nie beskikbaar nie — installeer die toepassing met die hand</string>
     <string name="toast_no_picker">Geen lêerkieserprogram beskikbaar nie</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Instellings</string>
     <string name="group_content">Inhoud</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Kon nie vanaf Telegram laai nie</string>
     <string name="toast_cloud_load_missing">Geen Couchy rugsteun gevind in Telegram gestoorde boodskappe</string>
     <string name="item_about">Oor</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Uitleg</string>
     <string name="accent_color">Aksentkleur</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normaal</string>
     <string name="size_l">Groot</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK begin · ⓘ programinligting · bin-deïnstallasies</string>
     <string name="no_section">geen afdeling nie</string>
     <string name="hidden_tag">versteek</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Voeg afdeling by</string>
     <string name="new_section">Nuwe afdeling</string>
     <string name="rename_section">Hernoem afdeling</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Verduistering</string>
     <string name="dim_top_bottom">Bo en onder</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Skermbeveiliging</string>
     <string name="aerial_install_sub">Nie geïnstalleer nie – kry dit van die Play Winkel af</string>
     <string name="aerial_open_sub">Maak die toepassing oop om sy video\'s en instellings te bestuur</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Wys statusbalk</string>
     <string name="show_statusbar_sub">As dit versteek is, druk op vanaf die boonste ry om dit te openbaar (MENU maak ook instellings oop)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Datum</string>
     <string name="statusbar_glass">Glas agtergrond</string>
     <string name="statusbar_glass_sub">Paneel agter die statusikone, soos die beskuldigdebank - volg die rondheidinstelling</string>
+    <string name="show_tv_inputs">Wys televisie-insette</string>
+    <string name="tv_inputs">Televisie-insette</string>
+    <string name="tv_input_open_failed">Gebruik die Invoer-knoppie op jou TV-afstandbeheer om hierdie bron oop te maak.</string>
     <string name="show_vpn_button">Wys VPN-knoppie</string>
     <string name="vpn_opens">VPN-knoppie maak oop</string>
     <string name="vpn_system">Stelsel VPN instellings</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Geen (gebruik elke toepassing se eie ikoon)</string>
     <string name="icon_pack_match_count">Pas by %1$d van %2$d programme</string>
     <string name="icon_pack_empty">Geen ikoonpakkette gevind nie. Installeer een vanaf F-Droid of elders, en kom dan terug hierheen.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Weergawe 1.0</string>
     <string name="about_desc">\'n Liggewig eenskermlanseerder vir Android TV en Google TV. Geen advertensies, geen dop, geen agtergronddienste nie.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Voer die opstellingsassistent weer uit</string>
     <string name="rerun_wizard_confirm">Begin die opstellingsassistent weer?</string>
     <string name="rerun_wizard_sub">Verstek-lanseerder-opstelling en wenke vir die eerste keer</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Welkom by Couchy Launcher</string>
     <string name="wizard_welcome_body">\'n Liggewig, eenskerm-lanseerder: jou toepassings gegroepeer volgens afdeling, jou eie muurpapier en \'n skoon statusry met klok, netwerk en VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Gekopieer.</string>
     <string name="fire_home_guide_manual_copy">Raak en hou die geselekteerde opdrag, tik dan op Kopieer.</string>
     <string name="fire_home_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Maak oop Home on Fire, aktiveer sy toeganklikheiddiens en kies Couchy Launcher as die teikentoepassing.</string>
-    <string name="show_tv_inputs">Wys televisie-insette</string>
-    <string name="tv_inputs">Televisie-insette</string>
-    <string name="tv_input_open_failed">Gebruik die Invoer-knoppie op jou TV-afstandbeheer om hierdie bron oop te maak.</string>
 </resources>

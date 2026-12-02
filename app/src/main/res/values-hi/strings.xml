@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">स्ट्रीमिंग</string>
     <string name="cat_games">गेम्स</string>
     <string name="cat_music">संगीत</string>
     <string name="cat_apps">ऐप्स</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">मिडनाइट</string>
     <string name="wp_aurora">ऑरोरा</string>
     <string name="wp_sunset">सनसेट</string>
     <string name="wp_deep">डीप</string>
     <string name="wp_charcoal">चारकोल</string>
-
+    <!-- Common -->
     <string name="done">पूर्ण</string>
     <string name="save">सहेजें</string>
     <string name="cancel">रद्द करें</string>
@@ -19,10 +19,11 @@
     <string name="back">पीछे</string>
     <string name="off">बंद</string>
     <string name="minutes_short">%1$d मिनट</string>
+    <!-- Status bar -->
     <string name="cd_network">नेटवर्क</string>
     <string name="cd_settings">सेटिंग्स</string>
-
     <string name="cd_weather">मौसम</string>
+    <!-- Long-press menu -->
     <string name="menu_open">खोलें</string>
     <string name="menu_reorder">क्रम बदलें</string>
     <string name="menu_hide">लॉन्चर से छिपाएँ</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">नाम बदलें</string>
     <string name="menu_change_icon">आइकन बदलें…</string>
     <string name="menu_reset_appearance">रूप रीसेट करें</string>
+    <string name="icon_source_photo">फ़ोटो…</string>
+    <string name="icon_source_app">दूसरे ऐप का आइकन…</string>
+    <string name="icon_source_pack">आइकन पैक…</string>
+    <string name="icon_pick_apps_title">ऐप का आइकन चुनें</string>
+    <string name="icon_pick_choose_pack">आइकन पैक चुनें</string>
+    <string name="icon_pick_search_hint">खोजें</string>
+    <string name="icon_pick_empty">कोई आइकन नहीं मिला</string>
     <string name="menu_close">बंद करें</string>
     <string name="menu_app_info">ऐप की जानकारी</string>
     <string name="menu_uninstall">अनइंस्टॉल करें</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">ऐप नहीं खुल सका</string>
     <string name="toast_no_launchable">ऐप में कोई लॉन्च स्क्रीन नहीं है</string>
     <string name="toast_no_store">ऐप स्टोर उपलब्ध नहीं — मैन्युअल रूप से इंस्टॉल करें</string>
     <string name="toast_no_picker">कोई फ़ाइल चयनकर्ता उपलब्ध नहीं</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">सेटिंग्स</string>
     <string name="group_content">सामग्री</string>
     <string name="group_appearance">दिखावट</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">कोई भी ऐप लॉन्च करें, उसका जानकारी पृष्ठ खोलें</string>
     <string name="item_launcher_settings">लॉन्चर सेटिंग्स</string>
     <string name="item_launcher_settings_sub">भाषा, कॉन्फ़िगरेशन सहेजें और पुनर्स्थापित करें</string>
-    <string name="item_save_config">कॉन्फ़िगरेशन सहेजें</string>
-    <string name="item_save_config_sub">सेटिंग्स, श्रेणियां और लेआउट फ़ाइल में निर्यात करें</string>
-    <string name="item_load_config">कॉन्फ़िगरेशन लोड करें</string>
-    <string name="item_load_config_sub">सहेजी गई फ़ाइल से सेटिंग्स पुनर्स्थापित करें</string>
-    <string name="toast_config_saved">कॉन्फ़िगरेशन सहेजा गया</string>
-    <string name="toast_config_save_failed">कॉन्फ़िगरेशन सहेजा नहीं जा सका</string>
-    <string name="toast_config_loaded">कॉन्फ़िगरेशन लोड — पुनः आरंभ आवश्यक</string>
-    <string name="toast_config_bad">अमान्य बैकअप फ़ाइल</string>
     <string name="item_android_settings">Android सेटिंग्स</string>
     <string name="item_android_settings_sub">इस डिवाइस की सिस्टम सेटिंग्स खोलें</string>
     <string name="item_sections">अनुभाग</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Open-Meteo पूर्वानुमान, डिफ़ॉल्ट रूप से बंद</string>
     <string name="item_icon_pack">आइकन पैक</string>
     <string name="item_icon_pack_sub">बिना बैनर वाले ऐप्स के लिए इंस्टॉल किया गया आइकन पैक इस्तेमाल करें</string>
+    <string name="item_language">भाषा</string>
+    <string name="item_language_sub">इंटरफ़ेस की भाषा</string>
+    <string name="lang_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="item_save_config">कॉन्फ़िगरेशन सहेजें</string>
+    <string name="item_save_config_sub">सेटिंग्स, श्रेणियां और लेआउट फ़ाइल में निर्यात करें</string>
+    <string name="item_load_config">कॉन्फ़िगरेशन लोड करें</string>
+    <string name="item_load_config_sub">सहेजी गई फ़ाइल से सेटिंग्स पुनर्स्थापित करें</string>
+    <string name="item_save_local">डिवाइस पर सेव करें</string>
+    <string name="item_save_local_sub">डाउनलोड में CouchyBackup.json सेव करें</string>
+    <string name="item_save_cloud">क्लाउड में सेव करें</string>
+    <string name="item_save_cloud_sub">Telegram के सेव किए गए संदेशों में बैकअप भेजें</string>
+    <string name="item_load_local">स्थानीय फ़ाइल से वापस लाएँ</string>
+    <string name="item_load_local_sub">इस डिवाइस या USB से JSON बैकअप चुनें</string>
+    <string name="item_load_cloud">क्लाउड से वापस लाएँ</string>
+    <string name="item_load_cloud_sub">Telegram के सेव किए गए संदेशों से नवीनतम Couchy बैकअप लोड करें</string>
+    <string name="cloud_signed_in">%1$s के रूप में कनेक्ट है</string>
+    <string name="cloud_sign_in_hint">फ़ोन पर Telegram से QR कोड स्कैन करें</string>
+    <string name="cloud_disconnect">Telegram डिस्कनेक्ट करें</string>
+    <string name="cloud_disconnect_sub">टीवी से Telegram साइन-इन हटाएँ</string>
+    <string name="cloud_auth_title">Telegram कनेक्ट करें</string>
+    <string name="cloud_auth_body">फ़ोन पर Telegram → सेटिंग → डिवाइस → डेस्कटॉप डिवाइस लिंक करें खोलें और कोड स्कैन करें।</string>
+    <string name="cloud_auth_qr_cd">Telegram साइन-इन QR कोड</string>
+    <string name="cloud_auth_waiting">Telegram का इंतज़ार हो रहा है…</string>
+    <string name="cloud_auth_password_title">दो चरणों में पुष्टि</string>
+    <string name="cloud_auth_password_body">टीवी लिंक करने के लिए क्लाउड पासवर्ड डालें।</string>
+    <string name="cloud_auth_password_hint">संकेत: %1$s</string>
+    <string name="cloud_auth_password_submit">जारी रखें</string>
+    <string name="cloud_auth_2fa_wrong">पासवर्ड स्वीकार नहीं हुआ। फिर कोशिश करें।</string>
+    <string name="cloud_auth_unsupported">इस खाते को अतिरिक्त पुष्टि चाहिए। ऐसा फ़ोन इस्तेमाल करें जिस पर Telegram खुला हो।</string>
+    <string name="cloud_auth_fail">Telegram में साइन इन शुरू नहीं हो सका</string>
+    <string name="cloud_not_configured">इस बिल्ड में क्लाउड बैकअप कॉन्फ़िगर नहीं है</string>
+    <string name="toast_config_saved">कॉन्फ़िगरेशन सहेजा गया</string>
+    <string name="toast_config_saved_local">Downloads/CouchyBackup.json में सेव है</string>
+    <string name="toast_config_saved_path">%1$s में सेव है</string>
+    <string name="toast_config_missing">बैकअप फ़ाइल नहीं मिली: %1$s</string>
+    <string name="toast_backup_need_action">save या restore दें (README देखें)।</string>
+    <string name="toast_config_saved_cloud">कॉन्फ़िगरेशन Telegram के सेव किए गए संदेशों में सेव है</string>
+    <string name="toast_config_save_failed">कॉन्फ़िगरेशन सहेजा नहीं जा सका</string>
+    <string name="toast_config_loaded">कॉन्फ़िगरेशन लोड — पुनः आरंभ आवश्यक</string>
+    <string name="toast_config_bad">अमान्य बैकअप फ़ाइल</string>
+    <string name="toast_cloud_save_fail">Telegram में सेव नहीं किया जा सका</string>
+    <string name="toast_cloud_load_fail">Telegram से लोड नहीं किया जा सका</string>
+    <string name="toast_cloud_load_missing">Telegram के सेव किए गए संदेशों में Couchy बैकअप नहीं मिला</string>
     <string name="item_about">के बारे में</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">लेआउट</string>
     <string name="accent_color">एक्सेंट रंग</string>
     <string name="accent_blue">नीला</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">तत्व</string>
     <string name="section_names_label">अनुभाग के नाम</string>
     <string name="section_size">आकार — प्रत्येक पंक्ति में उतने आइकन आते हैं जितने आकार + अंतराल अनुमति दें</string>
+    <string name="ui_scale">इंटरफ़ेस स्केल</string>
+    <string name="scale_auto">स्वतः</string>
+    <string name="ui_scale_auto_sub">हाई-DPI टीवी को छोटा करता है ताकि इंटरफ़ेस हर डिवाइस पर एक जैसा दिखे</string>
     <string name="roundness">गोलाई</string>
     <string name="icon_size">आइकन का आकार</string>
     <string name="icon_size_extra_small">बहुत छोटा</string>
@@ -118,15 +164,15 @@
     <string name="size_n">सामान्य</string>
     <string name="size_l">बड़ा</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK लॉन्च करता है · ⓘ जानकारी · बिन अनइंस्टॉल करता है</string>
     <string name="no_section">कोई अनुभाग नहीं</string>
     <string name="hidden_tag">छिपा हुआ</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">अनुभाग जोड़ें</string>
     <string name="new_section">नया अनुभाग</string>
     <string name="rename_section">अनुभाग का नाम बदलें</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">मंदता</string>
     <string name="dim_top_bottom">ऊपर &amp; नीचे</string>
     <string name="dim_top">ऊपर</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">स्क्रीनसेवर</string>
     <string name="aerial_install_sub">इंस्टॉल नहीं — Play Store से प्राप्त करें</string>
     <string name="aerial_open_sub">वीडियो और सेटिंग्स प्रबंधित करने के लिए ऐप खोलें</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">स्टेटस बार दिखाएँ</string>
     <string name="show_statusbar_sub">छिपा होने पर, दिखाने के लिए ऊपरी पंक्ति से ऊपर दबाएँ (MENU भी सेटिंग्स खोलता है)</string>
     <string name="clock_24h">24-घंटे की घड़ी</string>
     <string name="date_label">दिनांक</string>
     <string name="statusbar_glass">काँच की पृष्ठभूमि</string>
     <string name="statusbar_glass_sub">डॉक की तरह स्टेटस आइकन के पीछे पैनल — गोलाई सेटिंग का अनुसरण करता है</string>
+    <string name="show_tv_inputs">टेलीविज़न इनपुट दिखाएँ</string>
+    <string name="tv_inputs">टेलीविजन इनपुट</string>
+    <string name="tv_input_open_failed">इस स्रोत को खोलने के लिए अपने टीवी रिमोट पर इनपुट बटन का उपयोग करें।</string>
     <string name="show_vpn_button">VPN बटन दिखाएँ</string>
     <string name="vpn_opens">VPN बटन खोलता है</string>
     <string name="vpn_system">सिस्टम VPN सेटिंग्स</string>
     <string name="vpn_dialog_title">VPN बटन खोलता है…</string>
-
-
     <string name="weather_hint">डिफ़ॉल्ट रूप से बंद। सक्षम करने पर Open-Meteo से डेटा लिया जाता है (कोई key, खाता या विज्ञापन नहीं)।</string>
     <string name="weather_enable">मौसम दिखाएं</string>
     <string name="weather_source">स्थान स्रोत</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">मौसम ऐप खोलें</string>
     <string name="weather_app_opens">मौसम ऐप</string>
     <string name="weather_forecast_title">मौसम का पूर्वानुमान</string>
+    <string name="weather_kind_clear">साफ़</string>
+    <string name="weather_kind_partly_cloudy">आंशिक बादल</string>
+    <string name="weather_kind_cloudy">बादल</string>
+    <string name="weather_kind_fog">कोहरा</string>
+    <string name="weather_kind_rain">बारिश</string>
+    <string name="weather_kind_snow">बर्फ़बारी</string>
+    <string name="weather_kind_storm">आँधी-तूफ़ान</string>
     <string name="icon_pack_available">डाउनलोड के लिए उपलब्ध</string>
     <string name="icon_pack_hint">किसी भी अन्य ऐप की तरह इंस्टॉल किए गए आइकन पैक (Nova/ADW-संगत, जैसे ProjectivyIconPack) स्वतः पहचाने जाते हैं।</string>
     <string name="icon_pack_none">कोई नहीं (हर ऐप का अपना आइकन)</string>
     <string name="icon_pack_match_count">%2$d में से %1$d ऐप्स से मेल खाता है</string>
     <string name="icon_pack_empty">कोई आइकन पैक नहीं मिला। F-Droid या कहीं और से एक इंस्टॉल करें, फिर यहां वापस आएं।</string>
+    <!-- Settings: about -->
     <string name="about_version">संस्करण 1.0</string>
     <string name="about_desc">Android TV और Google TV के लिए एक हल्का, एकल-स्क्रीन लॉन्चर।\n\nकोई विज्ञापन नहीं · कोई ट्रैकिंग नहीं · कोई बैकग्राउंड सेवाएँ नहीं। नेटवर्क का उपयोग केवल अंतर्निहित हवाई वॉलपेपर स्ट्रीम करने के लिए किया जाता है। आपकी सभी सेटिंग्स इस डिवाइस पर एक स्थानीय फ़ाइल में रहती हैं।</string>
     <string name="about_foss">मुक्त &amp; ओपन सोर्स</string>
     <string name="about_license">GNU General Public License v3.0 (GPLv3) के तहत लाइसेंस प्राप्त। आप Couchy Launcher का उपयोग, अध्ययन, साझा और संशोधन करने के लिए स्वतंत्र हैं।</string>
+    <string name="about_source">सोर्स कोड</string>
     <string name="about_thirdparty">हवाई वीडियो: Apple, Amazon और समुदाय संग्रह, उनके मालिकों से स्ट्रीम किए गए।</string>
     <string name="rerun_wizard">सेटअप विज़ार्ड फिर से चलाएँ</string>
     <string name="rerun_wizard_confirm">क्या सेटअप विज़ार्ड फिर से चलाना है?</string>
     <string name="rerun_wizard_sub">डिफ़ॉल्ट लॉन्चर सेटअप और पहली बार की युक्तियाँ</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher में आपका स्वागत है</string>
     <string name="wizard_welcome_body">एक हल्का, एकल-स्क्रीन लॉन्चर: आपके ऐप्स अनुभाग द्वारा समूहित, आपका अपना वॉलपेपर, और घड़ी, नेटवर्क और VPN के साथ एक साफ़ स्टेटस बार।</string>
     <string name="wizard_privacy_body">गोपनीयता — Couchy स्थान या माइक्रोफ़ोन की अनुमति नहीं माँगता। ऑनलाइन सुविधाएँ वैकल्पिक हैं। उन्नत होम बदलाव के लिए टीवी डीबगिंग की आपकी स्वीकृति आवश्यक है।</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">सुझाव:\n• विकल्पों के लिए किसी भी ऐप पर OK दबाकर रखें — स्थानांतरित करें, छिपाएँ, ऐप की जानकारी, बलपूर्वक रोकें, अनइंस्टॉल करें\n• VPN, नेटवर्क, घड़ी और सेटिंग्स तक पहुँचने के लिए ऊपरी पंक्ति से ऊपर दबाएँ\n• गियर आइकन लॉन्चर सेटिंग्स खोलता है: वॉलपेपर, अनुभाग, डिस्प्ले और अधिक</string>
     <string name="wizard_rerun_note">आप इस विज़ार्ड को कभी भी सेटिंग्स &gt; के बारे में से फिर से चला सकते हैं।</string>
     <string name="wizard_start">Couchy का उपयोग शुरू करें</string>
-    <string name="ui_scale">इंटरफ़ेस स्केल</string>
-    <string name="scale_auto">स्वतः</string>
-    <string name="ui_scale_auto_sub">हाई-DPI टीवी को छोटा करता है ताकि इंटरफ़ेस हर डिवाइस पर एक जैसा दिखे</string>
-    <string name="item_language">भाषा</string>
-    <string name="item_language_sub">इंटरफ़ेस की भाषा</string>
-    <string name="lang_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="cat_all_apps">सभी ऐप्स</string>
     <string name="all_apps_sub">हर इंस्टॉल किया गया ऐप, स्वतः भरता है</string>
     <string name="cd_move_up">ऊपर ले जाएँ</string>
     <string name="cd_move_down">नीचे ले जाएँ</string>
     <string name="cd_delete_section">सेक्शन हटाएँ</string>
-    <string name="about_source">सोर्स कोड</string>
+    <string name="weather_invalid_input">मान्य निर्देशांक, डाक कोड या दो अक्षरों का देश कोड डालें।</string>
+    <string name="icon_save_failed">चुनी गई तस्वीर सेव नहीं हो सकी</string>
+    <string name="home_launcher_title">होम लॉन्चर</string>
+    <string name="home_current">मौजूदा होम: %1$s</string>
+    <string name="home_not_selected">चुना नहीं गया</string>
+    <string name="home_open_debugging">डीबगिंग की सेटिंग खोलें</string>
+    <string name="home_use_couchy">Couchy को होम बनाएँ</string>
+    <string name="home_restore_stock">रोके गए सिस्टम लॉन्चर बहाल करें</string>
+    <string name="home_restore_stock_sub">Couchy के दर्ज किए घटक बहाल करें। इसके बाद दूसरा होम चुन सकते हैं।</string>
+    <string name="home_confirm_title">%1$s को होम बनाएँ?</string>
+    <string name="home_confirm_switch">यह बदलाव टीवी डीबगिंग से होगा। Couchy पहले रोके गए सिस्टम लॉन्चर बहाल करेगा।</string>
+    <string name="home_confirm_pause">Couchy होम बन जाएगा। बहाली की जानकारी सेव करने के बाद पहचाने गए घटक रोके जाएँगे।</string>
+    <string name="home_confirm_action">बदलाव लागू करें</string>
+    <string name="home_connecting">टीवी डीबगिंग से जुड़ रहा है… पूछे जाने पर टीवी पर अनुमति दें। इसमें 45 सेकंड लग सकते हैं।</string>
+    <string name="home_change_done">होम की सेटिंग बदलकर जाँच ली गई हैं।</string>
+    <string name="home_change_failed">होम नहीं बदला जा सका। नेटवर्क ADB जाँचें और फिर कोशिश करें। ज़रूरत हो तो रोके गए लॉन्चर बहाल करें।</string>
+    <string name="home_error_removed">चुना गया लॉन्चर अब इंस्टॉल नहीं है।</string>
+    <string name="home_error_user">टीवी के सक्रिय उपयोगकर्ता की पहचान नहीं हो सकी।</string>
+    <string name="home_error_rejected">टीवी ने बदलाव स्वीकार नहीं किया। Android का चयन इस्तेमाल करें या फ़र्मवेयर जाँचें।</string>
+    <string name="home_error_not_saved">बहाली की जानकारी सेव नहीं हुई। सिस्टम लॉन्चर को रोका नहीं जाएगा।</string>
+    <string name="home_connection_timeout">टीवी डीबगिंग का समय समाप्त हो गया। नेटवर्क ADB डीबगिंग चालू करें, Couchy को अनुमति दें और फिर कोशिश करें।</string>
+    <string name="home_keep_current">मौजूदा लॉन्चर रखें</string>
+    <string name="home_stock_still_active">डिफ़ॉल्ट लॉन्चर अभी सक्रिय है।</string>
+    <string name="home_wizard_debug_needed">टीवी पर नेटवर्क ADB चालू करें और Couchy को होम बनाएँ फिर चुनें। आप मौजूदा लॉन्चर रखकर बाद में भी बदल सकते हैं।</string>
+    <string name="home_press_home_title">रिमोट पर होम दबाएँ</string>
+    <string name="home_press_home_body">जाँचें कि होम बटन Couchy खोलता है।</string>
+    <string name="home_debug_export">डीबग लॉग निर्यात करें</string>
+    <string name="home_debug_export_sub">समस्या की जाँच के लिए होम बदलाव की जानकारी सेव करें।</string>
+    <string name="home_debug_downloads">डीबग लॉग डाउनलोड में सेव है: %1$s</string>
+    <string name="home_debug_exported">डीबग लॉग सेव हो गया</string>
+    <string name="home_debug_export_failed">डीबग लॉग सेव नहीं हो सका</string>
+    <string name="weather_loading_short">मौसम…</string>
+    <string name="weather_unavailable_short">मौसम उपलब्ध नहीं है</string>
+    <string name="weather_loading">पूर्वानुमान लोड हो रहा है…</string>
+    <string name="weather_location_missing">मौसम लोड करने के लिए मान्य स्थान सेट करें।</string>
+    <string name="weather_ip_rate_limited">IP से स्थान की खोज सीमा पूरी हो गई। Couchy अगले लॉन्च पर फिर कोशिश करेगा। अभी शहर से खोजें।</string>
+    <string name="weather_location_failed">स्थान नहीं मिला। सेटिंग जाँचें या निर्देशांक खुद डालें।</string>
+    <string name="weather_forecast_failed">पूर्वानुमान लोड नहीं हुआ। टीवी का इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="weather_retry">मौसम फिर लोड करें</string>
+    <string name="weather_find_city">शहर के अनुसार खोजें</string>
+    <string name="weather_find_city_sub">Open-Meteo में खोजें और मौसम का स्थान सेव करें।</string>
+    <string name="weather_city_search">खोजें</string>
+    <string name="weather_city_invalid">शहर का नाम 2 से 80 वर्णों में डालें।</string>
+    <string name="weather_city_searching">शहर खोजे जा रहे हैं…</string>
+    <string name="weather_city_no_matches">कोई नतीजा नहीं। शहर और देश के बीच कॉमा लगाकर खोजें।</string>
+    <string name="weather_city_failed">शहर की खोज विफल रही। कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="weather_city_choose">अपना शहर चुनें</string>
+    <string name="weather_city_search_again">फिर खोजें</string>
+    <string name="weather_using_saved_ip_city">पिछला सेव किया गया IP स्थान इस्तेमाल हो रहा है। इस सत्र में और IP खोज नहीं होगी।</string>
+    <string name="weather_ip_city">पूर्वानुमान का स्थान: %1$s</string>
+    <string name="weather_ip_enable">स्थान के लिए अपना IP इस्तेमाल करें</string>
     <string name="weather_forecast_hourly">अगले 6 घंटे</string>
     <string name="weather_forecast_daily">अगले 7 दिन</string>
     <string name="weather_forecast_no_data">पूर्वानुमान उपलब्ध नहीं है</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">बहुत ज़्यादा कोशिशें। 30 सेकंड इंतज़ार करें।</string>
     <string name="parental_pin_unavailable">पिन की पुष्टि उपलब्ध नहीं है।</string>
     <string name="parental_pin_erase">मिटाएँ</string>
-    <string name="home_open_debugging">डीबगिंग की सेटिंग खोलें</string>
-    <string name="home_connection_timeout">टीवी डीबगिंग का समय समाप्त हो गया। नेटवर्क ADB डीबगिंग चालू करें, Couchy को अनुमति दें और फिर कोशिश करें।</string>
-    <string name="weather_kind_clear">साफ़</string>
-    <string name="weather_kind_partly_cloudy">आंशिक बादल</string>
-    <string name="weather_kind_cloudy">बादल</string>
-    <string name="weather_kind_fog">कोहरा</string>
-    <string name="weather_kind_rain">बारिश</string>
-    <string name="weather_kind_snow">बर्फ़बारी</string>
-    <string name="weather_kind_storm">आँधी-तूफ़ान</string>
-    <string name="weather_find_city">शहर के अनुसार खोजें</string>
-    <string name="weather_find_city_sub">Open-Meteo में खोजें और मौसम का स्थान सेव करें।</string>
-    <string name="weather_city_searching">शहर खोजे जा रहे हैं…</string>
-    <string name="weather_city_invalid">शहर का नाम 2 से 80 वर्णों में डालें।</string>
-    <string name="weather_city_no_matches">कोई नतीजा नहीं। शहर और देश के बीच कॉमा लगाकर खोजें।</string>
-    <string name="weather_city_failed">शहर की खोज विफल रही। कनेक्शन जाँचें और फिर कोशिश करें।</string>
-    <string name="weather_city_choose">अपना शहर चुनें</string>
-    <string name="weather_city_search">खोजें</string>
-    <string name="weather_city_search_again">फिर खोजें</string>
-    <string name="weather_loading">पूर्वानुमान लोड हो रहा है…</string>
-    <string name="weather_loading_short">मौसम…</string>
-    <string name="weather_unavailable_short">मौसम उपलब्ध नहीं है</string>
-    <string name="weather_retry">मौसम फिर लोड करें</string>
-    <string name="weather_location_missing">मौसम लोड करने के लिए मान्य स्थान सेट करें।</string>
-    <string name="weather_invalid_input">मान्य निर्देशांक, डाक कोड या दो अक्षरों का देश कोड डालें।</string>
-    <string name="weather_location_failed">स्थान नहीं मिला। सेटिंग जाँचें या निर्देशांक खुद डालें।</string>
-    <string name="weather_forecast_failed">पूर्वानुमान लोड नहीं हुआ। टीवी का इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</string>
-    <string name="weather_ip_enable">स्थान के लिए अपना IP इस्तेमाल करें</string>
-    <string name="weather_ip_rate_limited">IP से स्थान की खोज सीमा पूरी हो गई। Couchy अगले लॉन्च पर फिर कोशिश करेगा। अभी शहर से खोजें।</string>
-    <string name="weather_ip_city">पूर्वानुमान का स्थान: %1$s</string>
-    <string name="weather_using_saved_ip_city">पिछला सेव किया गया IP स्थान इस्तेमाल हो रहा है। इस सत्र में और IP खोज नहीं होगी।</string>
-    <string name="home_launcher_title">होम लॉन्चर</string>
-    <string name="home_current">मौजूदा होम: %1$s</string>
-    <string name="home_not_selected">चुना नहीं गया</string>
-    <string name="home_use_couchy">Couchy को होम बनाएँ</string>
-    <string name="home_restore_stock">रोके गए सिस्टम लॉन्चर बहाल करें</string>
-    <string name="home_restore_stock_sub">Couchy के दर्ज किए घटक बहाल करें। इसके बाद दूसरा होम चुन सकते हैं।</string>
-    <string name="home_confirm_title">%1$s को होम बनाएँ?</string>
-    <string name="home_confirm_switch">यह बदलाव टीवी डीबगिंग से होगा। Couchy पहले रोके गए सिस्टम लॉन्चर बहाल करेगा।</string>
-    <string name="home_confirm_pause">Couchy होम बन जाएगा। बहाली की जानकारी सेव करने के बाद पहचाने गए घटक रोके जाएँगे।</string>
-    <string name="home_confirm_action">बदलाव लागू करें</string>
-    <string name="home_connecting">टीवी डीबगिंग से जुड़ रहा है… पूछे जाने पर टीवी पर अनुमति दें। इसमें 45 सेकंड लग सकते हैं।</string>
-    <string name="home_change_done">होम की सेटिंग बदलकर जाँच ली गई हैं।</string>
-    <string name="home_change_failed">होम नहीं बदला जा सका। नेटवर्क ADB जाँचें और फिर कोशिश करें। ज़रूरत हो तो रोके गए लॉन्चर बहाल करें।</string>
-    <string name="home_error_removed">चुना गया लॉन्चर अब इंस्टॉल नहीं है।</string>
-    <string name="home_error_user">टीवी के सक्रिय उपयोगकर्ता की पहचान नहीं हो सकी।</string>
-    <string name="home_error_rejected">टीवी ने बदलाव स्वीकार नहीं किया। Android का चयन इस्तेमाल करें या फ़र्मवेयर जाँचें।</string>
-    <string name="home_error_not_saved">बहाली की जानकारी सेव नहीं हुई। सिस्टम लॉन्चर को रोका नहीं जाएगा।</string>
-    <string name="home_keep_current">मौजूदा लॉन्चर रखें</string>
-    <string name="home_stock_still_active">डिफ़ॉल्ट लॉन्चर अभी सक्रिय है।</string>
-    <string name="home_wizard_debug_needed">टीवी पर नेटवर्क ADB चालू करें और Couchy को होम बनाएँ फिर चुनें। आप मौजूदा लॉन्चर रखकर बाद में भी बदल सकते हैं।</string>
-    <string name="home_press_home_title">रिमोट पर होम दबाएँ</string>
-    <string name="home_press_home_body">जाँचें कि होम बटन Couchy खोलता है।</string>
-    <string name="home_debug_export">डीबग लॉग निर्यात करें</string>
-    <string name="home_debug_export_sub">समस्या की जाँच के लिए होम बदलाव की जानकारी सेव करें।</string>
-    <string name="home_debug_downloads">डीबग लॉग डाउनलोड में सेव है: %1$s</string>
-    <string name="home_debug_exported">डीबग लॉग सेव हो गया</string>
-    <string name="home_debug_export_failed">डीबग लॉग सेव नहीं हो सका</string>
-    <string name="cloud_auth_2fa_wrong">पासवर्ड स्वीकार नहीं हुआ। फिर कोशिश करें।</string>
-    <string name="cloud_auth_body">फ़ोन पर Telegram → सेटिंग → डिवाइस → डेस्कटॉप डिवाइस लिंक करें खोलें और कोड स्कैन करें।</string>
-    <string name="cloud_auth_fail">Telegram में साइन इन शुरू नहीं हो सका</string>
-    <string name="cloud_auth_password_body">टीवी लिंक करने के लिए क्लाउड पासवर्ड डालें।</string>
-    <string name="cloud_auth_password_hint">संकेत: %1$s</string>
-    <string name="cloud_auth_password_submit">जारी रखें</string>
-    <string name="cloud_auth_password_title">दो चरणों में पुष्टि</string>
-    <string name="cloud_auth_qr_cd">Telegram साइन-इन QR कोड</string>
-    <string name="cloud_auth_title">Telegram कनेक्ट करें</string>
-    <string name="cloud_auth_unsupported">इस खाते को अतिरिक्त पुष्टि चाहिए। ऐसा फ़ोन इस्तेमाल करें जिस पर Telegram खुला हो।</string>
-    <string name="cloud_auth_waiting">Telegram का इंतज़ार हो रहा है…</string>
-    <string name="cloud_disconnect">Telegram डिस्कनेक्ट करें</string>
-    <string name="cloud_disconnect_sub">टीवी से Telegram साइन-इन हटाएँ</string>
-    <string name="cloud_not_configured">इस बिल्ड में क्लाउड बैकअप कॉन्फ़िगर नहीं है</string>
-    <string name="cloud_sign_in_hint">फ़ोन पर Telegram से QR कोड स्कैन करें</string>
-    <string name="cloud_signed_in">%1$s के रूप में कनेक्ट है</string>
-    <string name="icon_pick_apps_title">ऐप का आइकन चुनें</string>
-    <string name="icon_pick_choose_pack">आइकन पैक चुनें</string>
-    <string name="icon_pick_empty">कोई आइकन नहीं मिला</string>
-    <string name="icon_pick_search_hint">खोजें</string>
-    <string name="icon_save_failed">चुनी गई तस्वीर सेव नहीं हो सकी</string>
-    <string name="icon_source_app">दूसरे ऐप का आइकन…</string>
-    <string name="icon_source_pack">आइकन पैक…</string>
-    <string name="icon_source_photo">फ़ोटो…</string>
-    <string name="item_load_cloud">क्लाउड से वापस लाएँ</string>
-    <string name="item_load_cloud_sub">Telegram के सेव किए गए संदेशों से नवीनतम Couchy बैकअप लोड करें</string>
-    <string name="item_load_local">स्थानीय फ़ाइल से वापस लाएँ</string>
-    <string name="item_load_local_sub">इस डिवाइस या USB से JSON बैकअप चुनें</string>
-    <string name="item_save_cloud">क्लाउड में सेव करें</string>
-    <string name="item_save_cloud_sub">Telegram के सेव किए गए संदेशों में बैकअप भेजें</string>
-    <string name="item_save_local">डिवाइस पर सेव करें</string>
-    <string name="item_save_local_sub">डाउनलोड में CouchyBackup.json सेव करें</string>
-    <string name="toast_backup_need_action">save या restore दें (README देखें)।</string>
-    <string name="toast_cloud_load_fail">Telegram से लोड नहीं किया जा सका</string>
-    <string name="toast_cloud_load_missing">Telegram के सेव किए गए संदेशों में Couchy बैकअप नहीं मिला</string>
-    <string name="toast_cloud_save_fail">Telegram में सेव नहीं किया जा सका</string>
-    <string name="toast_config_missing">बैकअप फ़ाइल नहीं मिली: %1$s</string>
-    <string name="toast_config_saved_cloud">कॉन्फ़िगरेशन Telegram के सेव किए गए संदेशों में सेव है</string>
-    <string name="toast_config_saved_local">Downloads/CouchyBackup.json में सेव है</string>
-    <string name="toast_config_saved_path">%1$s में सेव है</string>
     <string name="icon_source_library">लाइब्रेरी से चुनें</string>
     <string name="icon_library_search_hint">आइकन के नाम अंग्रेज़ी में खोजें</string>
     <string name="icon_library_loading">आइकन लाइब्रेरी लोड हो रही है…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">नकल की गई.</string>
     <string name="fire_home_guide_manual_copy">चयनित कमांड को स्पर्श करके रखें, फिर कॉपी पर टैप करें।</string>
     <string name="fire_home_guide_finish">टीवी पर, हो गया चुनें. जब Couchy अनुमति को सत्यापित करता है, तो ओपन Home on Fire चुनें, इसकी पहुंच सेवा सक्षम करें, और लक्ष्य ऐप के रूप में Couchy Launcher चुनें।</string>
-    <string name="show_tv_inputs">टेलीविज़न इनपुट दिखाएँ</string>
-    <string name="tv_inputs">टेलीविजन इनपुट</string>
-    <string name="tv_input_open_failed">इस स्रोत को खोलने के लिए अपने टीवी रिमोट पर इनपुट बटन का उपयोग करें।</string>
 </resources>

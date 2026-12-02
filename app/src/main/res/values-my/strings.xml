@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">လွှင့်ဗီဒီယို</string>
     <string name="cat_games">ဂိမ်းများ</string>
     <string name="cat_music">ဂီတ</string>
     <string name="cat_apps">အက်ပ်များ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">ညသန်းခေါင်</string>
     <string name="wp_aurora">ရင်ခုန်တယ်။</string>
     <string name="wp_sunset">နေဝင်ချိန်</string>
     <string name="wp_deep">နက်နဲသည်။</string>
     <string name="wp_charcoal">မီးသွေး</string>
-
     <!-- Common -->
     <string name="done">ပြီးပြီ။</string>
     <string name="save">သိမ်းဆည်းပါ။</string>
@@ -22,12 +19,10 @@
     <string name="back">ကျော</string>
     <string name="off">ပိတ်သည်။</string>
     <string name="minutes_short">%1$d မိနစ်</string>
-
     <!-- Status bar -->
     <string name="cd_network">ကွန်ရက်</string>
     <string name="cd_settings">ဆက်တင်များ</string>
     <string name="cd_weather">ရာသီဥတု</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ဖွင့်သည်။</string>
     <string name="menu_reorder">အက်ပ်အမှာစာပြောင်းပါ။</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">အက်ပ်ကို ပိတ်ပါ။</string>
     <string name="menu_app_info">အက်ပ်အချက်အလက်</string>
     <string name="menu_uninstall">ဖြုတ်ပါ။</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">အက်ပ်ကို ဖွင့်၍မရပါ။</string>
     <string name="toast_no_launchable">အက်ပ်တွင် စတင်အသုံးပြုနိုင်သည့် မျက်နှာပြင်မရှိပါ။</string>
     <string name="toast_no_store">အက်ပ်စတိုးကို မရရှိနိုင်ပါ — အက်ပ်ကို ကိုယ်တိုင်ထည့်သွင်းပါ။</string>
     <string name="toast_no_picker">ဖိုင်ရွေးချယ်မှုအက်ပ်ကို မရနိုင်ပါ။</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ဆက်တင်များ</string>
     <string name="group_content">အကြောင်းအရာ</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram မှ တင်၍မရပါ</string>
     <string name="toast_cloud_load_missing">Telegram သိမ်းဆည်းထားသော မက်ဆေ့ဂျ်များတွင် Couchy မိတ္တူကို ရှာမတွေ့ပါ။</string>
     <string name="item_about">အကြောင်း</string>
-
     <!-- Settings: display -->
     <string name="section_layout">အပြင်အဆင်</string>
     <string name="accent_color">လေယူလေသိမ်းအရောင်</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ပုံမှန်</string>
     <string name="size_l">ကြီးမားသည်။</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK လွှင့်တင်သည် · ⓘ အက်ပ်အချက်အလက် · ဘင်ကို ပြန်ဖြုတ်သည်။</string>
     <string name="no_section">အပိုင်းမရှိ။</string>
     <string name="hidden_tag">ဝှက်ထားသည်။</string>
-
     <!-- Settings: sections -->
     <string name="add_section">အပိုင်းထည့်ပါ။</string>
     <string name="new_section">ကဏ္ဍသစ်</string>
     <string name="rename_section">အပိုင်းကို အမည်ပြောင်းပါ။</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">မှိန်မှိန်</string>
     <string name="dim_top_bottom">အပေါ်နှင့်အောက်ခြေ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Screensaver</string>
     <string name="aerial_install_sub">ထည့်သွင်းမထားပါ — Play Store မှ ရယူပါ။</string>
     <string name="aerial_open_sub">၎င်း၏ဗီဒီယိုများနှင့် ဆက်တင်များကို စီမံခန့်ခွဲရန် အက်ပ်ကိုဖွင့်ပါ။</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">အခြေအနေဘားကိုပြပါ။</string>
     <string name="show_statusbar_sub">ဝှက်ထားသည့်အခါ၊ ၎င်းကိုဖော်ပြရန် အပေါ်ဆုံးအတန်းမှ Up ကိုနှိပ်ပါ (MENU သည်လည်း ဆက်တင်များကိုဖွင့်သည်)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">ရက်စွဲ</string>
     <string name="statusbar_glass">မှန်နောက်ခံ</string>
     <string name="statusbar_glass_sub">အထိုင်ကဲ့သို့ အခြေအနေအိုင်ကွန်များ၏ နောက်ကွယ်ရှိ အကန့်အား — အဝိုင်းဆက်တင်ကို လိုက်နာသည်။</string>
+    <string name="show_tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများကို ပြသပါ။</string>
+    <string name="tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများ</string>
+    <string name="tv_input_open_failed">ဤရင်းမြစ်ကိုဖွင့်ရန် သင့် TV အဝေးထိန်းခလုတ်ကို ထည့်သွင်းပါ။</string>
     <string name="show_vpn_button">VPN ခလုတ်ကို ပြပါ။</string>
     <string name="vpn_opens">VPN ခလုတ်ပွင့်လာသည်။</string>
     <string name="vpn_system">စနစ် VPN ဆက်တင်များ</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">မရှိပါ (အက်ပ်တစ်ခုစီ၏ ကိုယ်ပိုင်အိုင်ကွန်ကို အသုံးပြုပါ)</string>
     <string name="icon_pack_match_count">%2$d အက်ပ်များ၏ %1$d နှင့် ကိုက်ညီမှုများ</string>
     <string name="icon_pack_empty">icon packs မတွေ့ပါ။ F-Droid သို့မဟုတ် အခြားနေရာမှ တစ်ခုကို ထည့်သွင်းပါ၊ ထို့နောက် ဤနေရာတွင် ပြန်လာပါ။</string>
-
     <!-- Settings: about -->
     <string name="about_version">ဗားရှင်း 1.0</string>
     <string name="about_desc">Android TV နှင့် Google TV အတွက် ပေါ့ပါးပြီး မျက်နှာပြင်တစ်ခုတည်း လောင်ချာ။ ကြော်ငြာမရှိ၊ ခြေရာခံခြင်းမရှိ၊ နောက်ခံဝန်ဆောင်မှုများမရှိပါ။</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">စနစ်ထည့်သွင်းမှု ဝစ်ဆာကို ထပ်မံလုပ်ဆောင်ပါ။</string>
     <string name="rerun_wizard_confirm">စနစ်ထည့်သွင်းမှု ဝစ်ဆာကို ပြန်ဖွင့်မလား။</string>
     <string name="rerun_wizard_sub">ပုံသေဖွင့်ပေးသည့် စနစ်ထည့်သွင်းခြင်းနှင့် ပထမဦးစွာ လုပ်ဆောင်ခြင်းဆိုင်ရာ အကြံပြုချက်များ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher မှကြိုဆိုပါတယ်</string>
     <string name="wizard_welcome_body">ပေါ့ပါးသော၊ မျက်နှာပြင်တစ်ခုတည်း လောင်ချာ- ကဏ္ဍအလိုက် အုပ်စုဖွဲ့ထားသော သင့်အက်ပ်များ၊ သင့်ကိုယ်ပိုင်နောက်ခံပုံနှင့် နာရီ၊ ကွန်ရက်နှင့် VPN တို့ပါရှိသော သန့်ရှင်းသော အခြေအနေအတန်းတစ်ခု။</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ကူးယူသည်။</string>
     <string name="fire_home_guide_manual_copy">ရွေးချယ်ထားသော အမိန့်ကို နှိပ်ပြီး ဖိထားပါ၊ ထို့နောက် Copy ကိုနှိပ်ပါ။</string>
     <string name="fire_home_guide_finish">TV တွင် Done ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသည့်အခါ၊ Open Home on Fire ကိုရွေးချယ်ပါ၊ ၎င်း၏ဝင်ရောက်နိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ကာ Couchy Launcher ကို ပစ်မှတ်အက်ပ်အဖြစ် ရွေးချယ်ပါ။</string>
-    <string name="show_tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများကို ပြသပါ။</string>
-    <string name="tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများ</string>
-    <string name="tv_input_open_failed">ဤရင်းမြစ်ကိုဖွင့်ရန် သင့် TV အဝေးထိန်းခလုတ်ကို ထည့်သွင်းပါ။</string>
 </resources>

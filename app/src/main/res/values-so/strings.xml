@@ -1,14 +1,17 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Muuqaalka qulqulaya</string>
     <string name="cat_games">Ciyaaraha</string>
     <string name="cat_music">Muusikada</string>
     <string name="cat_apps">Codsiyada</string>
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">saqdii dhexe</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Qorrax dhac</string>
     <string name="wp_deep">Qoto dheer</string>
     <string name="wp_charcoal">Qalabka loo yaqaan \'coal\'</string>
+    <!-- Common -->
     <string name="done">Waa la sameeyay</string>
     <string name="save">Keydso</string>
     <string name="cancel">Jooji</string>
@@ -16,9 +19,11 @@
     <string name="back">Dib u noqoshada</string>
     <string name="off">Isku day</string>
     <string name="minutes_short">%1$d daqiiqo</string>
+    <!-- Status bar -->
     <string name="cd_network">Shabakadda</string>
     <string name="cd_settings">Goobaha</string>
     <string name="cd_weather">Cimilada</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Fur</string>
     <string name="menu_reorder">Dib u habeynta</string>
     <string name="menu_hide">Ka qarso rakibidda</string>
@@ -37,10 +42,12 @@
     <string name="menu_close">Ku dhawaada</string>
     <string name="menu_app_info">Macluumaadka codsiga</string>
     <string name="menu_uninstall">Ka saarista</string>
+    <!-- Toasts -->
     <string name="toast_cannot_open">Ma furi karin app</string>
     <string name="toast_no_launchable">Barnaamijku ma laha shaashad la bilaabi karo</string>
     <string name="toast_no_store">App Store aan la heli karin — ku rakib app gacanta</string>
     <string name="toast_no_picker">Ma jiro barnaamij fayl-bixiye la heli karo</string>
+    <!-- Settings: main -->
     <string name="settings_title">Goobaha</string>
     <string name="group_content">Waxyaabaha ku jira</string>
     <string name="group_appearance">Muuqaalka</string>
@@ -106,6 +113,7 @@
     <string name="toast_cloud_load_fail">Ma buuxin karin Telegram</string>
     <string name="toast_cloud_load_missing">No Couchy taageerada waxaa laga helay Telegram Saved Messages</string>
     <string name="item_about">Ku saabsan</string>
+    <!-- Settings: display -->
     <string name="section_layout">Qaab dhismeedka</string>
     <string name="accent_color">Midabka afka</string>
     <string name="accent_blue">Cagaaran</string>
@@ -156,12 +164,15 @@
     <string name="size_n">Waa caadi</string>
     <string name="size_l">Waa mid weyn</string>
     <string name="size_xl">XL</string>
+    <!-- Settings: app list -->
     <string name="app_hint">OK bilowga · app info · bin disinstallations</string>
     <string name="no_section">ma jiro qaybo</string>
     <string name="hidden_tag">qarsoon</string>
+    <!-- Settings: sections -->
     <string name="add_section">Ku dar qaybta</string>
     <string name="new_section">Qaybta cusub</string>
     <string name="rename_section">Qeybta magacaabista</string>
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Qalabka hoos u dhaca</string>
     <string name="dim_top_bottom">Dusha sare &amp; hoose</string>
     <string name="dim_top">Dusha sare</string>
@@ -224,12 +235,16 @@
     <string name="screensaver_section">Qalabka lagu ilaaliyo shaashadda</string>
     <string name="aerial_install_sub">Lama rakibay — ka hel Play Store</string>
     <string name="aerial_open_sub">Fur barnaamijka si aad u maamusho fiidiyowyada iyo goobaha</string>
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Muuji bar xaaladda</string>
     <string name="show_statusbar_sub">Marka la qariyo, riix Up safka ugu sareeya si aad u muujiso (MENU sidoo kale furayaa goobaha)</string>
     <string name="clock_24h">saacadaha 24-ka saac</string>
     <string name="date_label">Taariikhda</string>
     <string name="statusbar_glass">Kaabayaasha shaashadda</string>
     <string name="statusbar_glass_sub">Panel ka dambeeya calaamadaha xaaladda, sida dock — raacayaa go\'aanka wareegsan</string>
+    <string name="show_tv_inputs">Muuji agabka telefishanka</string>
+    <string name="tv_inputs">Waxyaalaha telefishinka</string>
+    <string name="tv_input_open_failed">Isticmaal badhanka gelinta ee fogaanta TV-ga si aad u furto ishan.</string>
     <string name="show_vpn_button">Muuji badhanka VPN</string>
     <string name="vpn_opens">VPN badhanka waa la furayaa</string>
     <string name="vpn_system">Goobaha nidaamka VPN</string>
@@ -272,6 +287,7 @@
     <string name="icon_pack_none">Waxba ma jiraan (isticmaal astaanta app kasta)</string>
     <string name="icon_pack_match_count">Waxay la mid tahay %1$d oo ka mid ah barnaamijyada %2$d</string>
     <string name="icon_pack_empty">Ma helin xirmooyinka astaamaha. ka rakib mid F-Droid ama meel kale, kadibna halkan ku soo noqo.</string>
+    <!-- Settings: about -->
     <string name="about_version">Nooca 1.0</string>
     <string name="about_desc">Qalab fudud oo hal shaashad leh oo loogu talagalay Android TV iyo Google TV.</string>
     <string name="about_foss">Bilaash &amp; il furan</string>
@@ -281,6 +297,7 @@
     <string name="rerun_wizard">Ku dhaji mar kale sixirka dejinta</string>
     <string name="rerun_wizard_confirm">Mar kale ma qabtaa sixirka qaabeynta?</string>
     <string name="rerun_wizard_sub">Qalabinta bilowga caadiga ah iyo talooyinka ugu horreeya</string>
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Ku soo dhawow Couchy Launcher</string>
     <string name="wizard_welcome_body">Qalab fudud oo hal shaashad leh: barnaamijyadaada loo ururiyay qaybo, waraaqahaaga muuqaalka ah, iyo saf xaalad nadiif ah oo leh saacadda, shabakadda iyo VPN.</string>
     <string name="wizard_privacy_body">Arrimaha Khaaska ah — Couchy ma codsato meel ama oggolaansho makarafoonka. Tilmaamaha internetka waa ikhtiyaar. Isbedelka Advanced Home wuxuu u baahan yahay ogolaanshahaada qalabka TV-ga.</string>
@@ -591,7 +608,4 @@
     <string name="fire_home_guide_copied">la guuriyay</string>
     <string name="fire_home_guide_manual_copy">Taabo oo hay amarka la doortay, ka dibna taabo Nuqul.</string>
     <string name="fire_home_guide_finish">TV-ga, dooro La sameeyay. Marka Couchy uu xaqiijiyo oggolaanshaha, dooro Furan Home on Fire, awood adeeg gelitaankeeda, oo dooro Couchy Launcher sidii abka bartilmaameedka ah.</string>
-    <string name="show_tv_inputs">Muuji agabka telefishanka</string>
-    <string name="tv_inputs">Waxyaalaha telefishinka</string>
-    <string name="tv_input_open_failed">Isticmaal badhanka gelinta ee fogaanta TV-ga si aad u furto ishan.</string>
 </resources>

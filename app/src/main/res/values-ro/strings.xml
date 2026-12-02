@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming video</string>
     <string name="cat_games">Jocuri</string>
     <string name="cat_music">Muzica</string>
     <string name="cat_apps">Aplicații</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Miezul nopții</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Apus de soare</string>
     <string name="wp_deep">Adânc</string>
     <string name="wp_charcoal">Cărbune</string>
-
     <!-- Common -->
     <string name="done">Gata</string>
     <string name="save">Salvați</string>
@@ -22,12 +19,10 @@
     <string name="back">Înapoi</string>
     <string name="off">Oprit</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Rețea</string>
     <string name="cd_settings">Setări</string>
     <string name="cd_weather">Vremea</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Deschide</string>
     <string name="menu_reorder">Schimbați ordinea aplicației</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Închideți aplicația</string>
     <string name="menu_app_info">Informații despre aplicație</string>
     <string name="menu_uninstall">Dezinstalează</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Aplicația nu a putut fi deschisă</string>
     <string name="toast_no_launchable">Aplicația nu are ecran care poate fi lansat</string>
     <string name="toast_no_store">Magazinul de aplicații nu este disponibil — instalați manual aplicația</string>
     <string name="toast_no_picker">Nu este disponibilă nicio aplicație de selectare a fișierelor</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Setări</string>
     <string name="group_content">Conținut</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Nu s-a putut încărca de la Telegram</string>
     <string name="toast_cloud_load_missing">Nu a fost găsită nicio copie de rezervă Couchy în mesajele salvate Telegram.</string>
     <string name="item_about">Despre</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Aspect</string>
     <string name="accent_color">Culoare de accent</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Mare</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK lansează · ⓘ informații despre aplicație · dezinstalează bin</string>
     <string name="no_section">nicio sectiune</string>
     <string name="hidden_tag">ascuns</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Adăugați o secțiune</string>
     <string name="new_section">Secțiune nouă</string>
     <string name="rename_section">Redenumiți secțiunea</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Dimmering</string>
     <string name="dim_top_bottom">Sus și jos</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Screensaver</string>
     <string name="aerial_install_sub">Neinstalat - obțineți-l din Magazinul Play</string>
     <string name="aerial_open_sub">Deschideți aplicația pentru a-și gestiona videoclipurile și setările</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Afișează bara de stare</string>
     <string name="show_statusbar_sub">Când este ascuns, apăsați în sus din rândul de sus pentru a-l dezvălui (MENIU deschide și setări)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Data</string>
     <string name="statusbar_glass">Fundal de sticlă</string>
     <string name="statusbar_glass_sub">Panoul din spatele pictogramelor de stare, cum ar fi andocarea, urmează setarea de rotunjime</string>
+    <string name="show_tv_inputs">Afișați intrările de televiziune</string>
+    <string name="tv_inputs">Intrări de televiziune</string>
+    <string name="tv_input_open_failed">Utilizați butonul de intrare de pe telecomanda televizorului pentru a deschide această sursă.</string>
     <string name="show_vpn_button">Afișați butonul VPN.</string>
     <string name="vpn_opens">Se deschide butonul VPN.</string>
     <string name="vpn_system">Setări de sistem VPN.</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Niciuna (folosește pictograma fiecărei aplicații)</string>
     <string name="icon_pack_match_count">Se potrivește cu %1$d din aplicațiile %2$d.</string>
     <string name="icon_pack_empty">Nu s-au găsit pachete de pictograme. Instalați unul din F-Droid sau din altă parte, apoi reveniți aici.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versiunea 1.0</string>
     <string name="about_desc">Un lansator ușor, cu un singur ecran pentru Android TV și Google TV. Fără reclame, fără urmărire, fără servicii de fundal.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Rulați din nou vrăjitorul de configurare</string>
     <string name="rerun_wizard_confirm">Rulați din nou expertul de configurare?</string>
     <string name="rerun_wizard_sub">Configurarea lansatorului implicit și sfaturi pentru prima rulare</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Bun venit la Couchy Launcher</string>
     <string name="wizard_welcome_body">Un lansator ușor, cu un singur ecran: aplicațiile dvs. grupate pe secțiuni, propriul dvs. tapet și un rând de stare curat cu ceas, rețea și VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Atingeți lung comanda selectată, apoi atingeți Copiere.</string>
     <string name="fire_home_guide_finish">Pe televizor, selectați Terminat. Când Couchy verifică permisiunea, alegeți Deschideți Home on Fire, activați serviciul său de accesibilitate și selectați Couchy Launcher ca aplicație țintă.</string>
-    <string name="show_tv_inputs">Afișați intrările de televiziune</string>
-    <string name="tv_inputs">Intrări de televiziune</string>
-    <string name="tv_input_open_failed">Utilizați butonul de intrare de pe telecomanda televizorului pentru a deschide această sursă.</string>
 </resources>

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">البث</string>
     <string name="cat_games">ألعاب</string>
     <string name="cat_music">موسيقى</string>
     <string name="cat_apps">تطبيقات</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">منتصف الليل</string>
     <string name="wp_aurora">الشفق</string>
     <string name="wp_sunset">غروب الشمس</string>
     <string name="wp_deep">عميق</string>
     <string name="wp_charcoal">فحمي</string>
-
+    <!-- Common -->
     <string name="done">تم</string>
     <string name="save">حفظ</string>
     <string name="cancel">إلغاء</string>
@@ -19,10 +19,11 @@
     <string name="back">رجوع</string>
     <string name="off">إيقاف</string>
     <string name="minutes_short">%1$d د</string>
+    <!-- Status bar -->
     <string name="cd_network">الشبكة</string>
     <string name="cd_settings">الإعدادات</string>
-
     <string name="cd_weather">الطقس</string>
+    <!-- Long-press menu -->
     <string name="menu_open">فتح</string>
     <string name="menu_reorder">إعادة الترتيب</string>
     <string name="menu_hide">إخفاء من المشغّل</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">إعادة تسمية</string>
     <string name="menu_change_icon">تغيير الأيقونة…</string>
     <string name="menu_reset_appearance">إعادة ضبط المظهر</string>
+    <string name="icon_source_photo">صورة…</string>
+    <string name="icon_source_app">أيقونة تطبيق آخر…</string>
+    <string name="icon_source_pack">حزمة أيقونات…</string>
+    <string name="icon_pick_apps_title">اختيار أيقونة التطبيق</string>
+    <string name="icon_pick_choose_pack">اختيار حزمة أيقونات</string>
+    <string name="icon_pick_search_hint">بحث</string>
+    <string name="icon_pick_empty">لم يتم العثور على أيقونات</string>
     <string name="menu_close">إغلاق</string>
     <string name="menu_app_info">معلومات التطبيق</string>
     <string name="menu_uninstall">إلغاء التثبيت</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">تعذر فتح التطبيق</string>
     <string name="toast_no_launchable">التطبيق لا يحتوي على شاشة قابلة للتشغيل</string>
     <string name="toast_no_store">متجر التطبيقات غير متاح — قم بتثبيت التطبيق يدويًا</string>
     <string name="toast_no_picker">لا يتوفر تطبيق لاختيار الملفات</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">الإعدادات</string>
     <string name="group_content">المحتوى</string>
     <string name="group_appearance">المظهر</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">تشغيل أي تطبيق، فتح صفحة معلوماته</string>
     <string name="item_launcher_settings">إعدادات المشغل</string>
     <string name="item_launcher_settings_sub">اللغة، حفظ واستعادة الإعدادات</string>
-    <string name="item_save_config">حفظ الإعدادات</string>
-    <string name="item_save_config_sub">تصدير الإعدادات والفئات والتخطيط كملف</string>
-    <string name="item_load_config">تحميل الإعدادات</string>
-    <string name="item_load_config_sub">استعادة الإعدادات من ملف محفوظ مسبقًا</string>
-    <string name="toast_config_saved">تم حفظ الإعدادات</string>
-    <string name="toast_config_save_failed">تعذّر حفظ الإعدادات</string>
-    <string name="toast_config_loaded">تم تحميل الإعدادات — قد تحتاج إعادة التشغيل</string>
-    <string name="toast_config_bad">ملف النسخ الاحتياطي غير صالح أو تالف</string>
     <string name="item_android_settings">إعدادات Android</string>
     <string name="item_android_settings_sub">فتح إعدادات النظام لهذا الجهاز</string>
     <string name="item_sections">الأقسام</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">توقعات Open-Meteo، معطّلة افتراضيًا</string>
     <string name="item_icon_pack">حزمة الأيقونات</string>
     <string name="item_icon_pack_sub">استخدام حزمة أيقونات للتطبيقات التي لا تملك شعارًا</string>
+    <string name="item_language">اللغة</string>
+    <string name="item_language_sub">لغة الواجهة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="item_save_config">حفظ الإعدادات</string>
+    <string name="item_save_config_sub">تصدير الإعدادات والفئات والتخطيط كملف</string>
+    <string name="item_load_config">تحميل الإعدادات</string>
+    <string name="item_load_config_sub">استعادة الإعدادات من ملف محفوظ مسبقًا</string>
+    <string name="item_save_local">الحفظ محليًا</string>
+    <string name="item_save_local_sub">حفظ CouchyBackup.json في التنزيلات</string>
+    <string name="item_save_cloud">الحفظ في السحابة</string>
+    <string name="item_save_cloud_sub">إرسال نسخة احتياطية إلى الرسائل المحفوظة في Telegram</string>
+    <string name="item_load_local">الاستعادة من ملف محلي</string>
+    <string name="item_load_local_sub">اختيار نسخة JSON من الجهاز أو USB</string>
+    <string name="item_load_cloud">الاستعادة من السحابة</string>
+    <string name="item_load_cloud_sub">تحميل أحدث نسخة Couchy من الرسائل المحفوظة في Telegram</string>
+    <string name="cloud_signed_in">تم الاتصال باسم %1$s</string>
+    <string name="cloud_sign_in_hint">امسح رمز QR باستخدام Telegram على هاتفك</string>
+    <string name="cloud_disconnect">قطع اتصال Telegram</string>
+    <string name="cloud_disconnect_sub">إزالة تسجيل دخول Telegram من التلفزيون</string>
+    <string name="cloud_auth_title">ربط Telegram</string>
+    <string name="cloud_auth_body">افتح Telegram على الهاتف ← الإعدادات ← الأجهزة ← ربط جهاز كمبيوتر، ثم امسح الرمز.</string>
+    <string name="cloud_auth_qr_cd">رمز QR لتسجيل الدخول إلى Telegram</string>
+    <string name="cloud_auth_waiting">بانتظار Telegram…</string>
+    <string name="cloud_auth_password_title">التحقق بخطوتين</string>
+    <string name="cloud_auth_password_body">أدخل كلمة مرور الحساب السحابية لربط هذا التلفزيون.</string>
+    <string name="cloud_auth_password_hint">تلميح: %1$s</string>
+    <string name="cloud_auth_password_submit">متابعة</string>
+    <string name="cloud_auth_2fa_wrong">لم تُقبل كلمة المرور. حاول مجددًا.</string>
+    <string name="cloud_auth_unsupported">يتطلب الحساب تحققًا إضافيًا. استخدم هاتفًا مفتوحًا عليه Telegram.</string>
+    <string name="cloud_auth_fail">تعذر بدء تسجيل الدخول إلى Telegram</string>
+    <string name="cloud_not_configured">النسخ الاحتياطي السحابي غير مُعد في هذا الإصدار</string>
+    <string name="toast_config_saved">تم حفظ الإعدادات</string>
+    <string name="toast_config_saved_local">حُفظ الملف في Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">حُفظ الملف في %1$s</string>
+    <string name="toast_config_missing">ملف النسخة الاحتياطية غير موجود: %1$s</string>
+    <string name="toast_backup_need_action">حدّد save أو restore (راجع README).</string>
+    <string name="toast_config_saved_cloud">حُفظت الإعدادات في الرسائل المحفوظة في Telegram</string>
+    <string name="toast_config_save_failed">تعذّر حفظ الإعدادات</string>
+    <string name="toast_config_loaded">تم تحميل الإعدادات — قد تحتاج إعادة التشغيل</string>
+    <string name="toast_config_bad">ملف النسخ الاحتياطي غير صالح أو تالف</string>
+    <string name="toast_cloud_save_fail">تعذر الحفظ في Telegram</string>
+    <string name="toast_cloud_load_fail">تعذر التحميل من Telegram</string>
+    <string name="toast_cloud_load_missing">لا توجد نسخة Couchy في الرسائل المحفوظة في Telegram</string>
     <string name="item_about">حول</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">التخطيط</string>
     <string name="accent_color">لون التمييز</string>
     <string name="accent_blue">أزرق</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">العناصر</string>
     <string name="section_names_label">أسماء الأقسام</string>
     <string name="section_size">الحجم — كل صف يتسع لأكبر عدد من الأيقونات حسب الحجم + التباعد</string>
+    <string name="ui_scale">حجم الواجهة</string>
+    <string name="scale_auto">تلقائي</string>
+    <string name="ui_scale_auto_sub">يُصغّر واجهة أجهزة التلفزيون عالية الدقة لتبدو متماثلة على كل جهاز</string>
     <string name="roundness">الاستدارة</string>
     <string name="icon_size">حجم الأيقونة</string>
     <string name="icon_size_extra_small">صغير جدًا</string>
@@ -118,15 +164,15 @@
     <string name="size_n">عادي</string>
     <string name="size_l">كبير</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK للتشغيل · ⓘ معلومات · سلة المهملات لإلغاء التثبيت</string>
     <string name="no_section">بدون قسم</string>
     <string name="hidden_tag">مخفي</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">إضافة قسم</string>
     <string name="new_section">قسم جديد</string>
     <string name="rename_section">إعادة تسمية القسم</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">تعتيم</string>
     <string name="dim_top_bottom">أعلى &amp; أسفل</string>
     <string name="dim_top">أعلى</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">شاشة التوقف</string>
     <string name="aerial_install_sub">غير مثبت — احصل عليه من متجر Play</string>
     <string name="aerial_open_sub">افتح التطبيق لإدارة فيديوهاته وإعداداته</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">إظهار شريط الحالة</string>
     <string name="show_statusbar_sub">عند الإخفاء، اضغط أعلى من الصف العلوي لإظهاره (MENU يفتح الإعدادات أيضًا)</string>
     <string name="clock_24h">ساعة 24 ساعة</string>
     <string name="date_label">التاريخ</string>
     <string name="statusbar_glass">خلفية زجاجية</string>
     <string name="statusbar_glass_sub">لوحة خلف أيقونات الحالة، مثل الرصيف — تتبع إعداد الاستدارة</string>
+    <string name="show_tv_inputs">عرض مدخلات التلفزيون</string>
+    <string name="tv_inputs">مدخلات التلفاز</string>
+    <string name="tv_input_open_failed">استخدم زر الإدخال الموجود بجهاز التحكم عن بعد الخاص بالتلفزيون لفتح هذا المصدر.</string>
     <string name="show_vpn_button">إظهار زر VPN</string>
     <string name="vpn_opens">زر VPN يفتح</string>
     <string name="vpn_system">إعدادات VPN النظام</string>
     <string name="vpn_dialog_title">زر VPN يفتح…</string>
-
-
     <string name="weather_hint">معطّل افتراضيًا. عند التفعيل يتم الاتصال بخدمة Open-Meteo (بدون مفتاح أو حساب أو إعلانات).</string>
     <string name="weather_enable">إظهار الطقس</string>
     <string name="weather_source">مصدر الموقع</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">فتح تطبيق الطقس</string>
     <string name="weather_app_opens">تطبيق الطقس</string>
     <string name="weather_forecast_title">توقعات الطقس</string>
+    <string name="weather_kind_clear">الصحو</string>
+    <string name="weather_kind_partly_cloudy">غائم جزئيًا</string>
+    <string name="weather_kind_cloudy">غائم</string>
+    <string name="weather_kind_fog">ضباب</string>
+    <string name="weather_kind_rain">مطر</string>
+    <string name="weather_kind_snow">ثلج</string>
+    <string name="weather_kind_storm">عاصفة</string>
     <string name="icon_pack_available">متاحة للتنزيل</string>
     <string name="icon_pack_hint">يتم اكتشاف حزم الأيقونات المثبَّتة مثل أي تطبيق آخر (متوافقة مع Nova/ADW، مثل ProjectivyIconPack) تلقائيًا.</string>
     <string name="icon_pack_none">بلا (أيقونة كل تطبيق الخاصة به)</string>
     <string name="icon_pack_match_count">يطابق %1$d من %2$d تطبيقات</string>
     <string name="icon_pack_empty">لم يتم العثور على أي حزمة أيقونات. ثبّت واحدة من F-Droid أو مصدر آخر ثم عد إلى هنا.</string>
+    <!-- Settings: about -->
     <string name="about_version">الإصدار 1.0</string>
     <string name="about_desc">مشغّل خفيف بشاشة واحدة لأجهزة Android TV و Google TV.\n\nبدون إعلانات · بدون تتبع · بدون خدمات خلفية. يُستخدم الاتصال بالشبكة فقط لبث الخلفيات الجوية المدمجة. جميع إعداداتك تعيش في ملف محلي واحد على هذا الجهاز.</string>
     <string name="about_foss">حر &amp; مفتوح المصدر</string>
     <string name="about_license">مرخص بموجب رخصة GNU General Public License v3.0 (GPLv3). أنت حر في استخدام ودراسة ومشاركة وتعديل Couchy Launcher.</string>
+    <string name="about_source">الكود المصدري</string>
     <string name="about_thirdparty">الفيديوهات الجوية: مجموعات Apple و Amazon والمجتمع، يتم بثها من مالكيها.</string>
     <string name="rerun_wizard">إعادة تشغيل معالج الإعداد</string>
     <string name="rerun_wizard_confirm">هل تريد تشغيل معالج الإعداد مرة أخرى؟</string>
     <string name="rerun_wizard_sub">إعداد المشغّل الافتراضي ونصائح البداية</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">مرحبًا بك في Couchy Launcher</string>
     <string name="wizard_welcome_body">مشغّل خفيف بشاشة واحدة: تطبيقاتك مجمعة حسب القسم، خلفيتك الخاصة، وشريط حالة نظيف مع الساعة والشبكة و VPN.</string>
     <string name="wizard_privacy_body">الخصوصية — لا يطلب Couchy إذن الموقع أو الميكروفون. الميزات المتصلة بالإنترنت اختيارية. يتطلب التبديل المتقدم للشاشة الرئيسية موافقتك على تصحيح أخطاء التلفزيون.</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">نصائح:\n• اضغط مطولاً على OK على أي تطبيق للخيارات — نقل، إخفاء، معلومات التطبيق، إيقاف إجباري، إلغاء التثبيت\n• اضغط أعلى من الصف العلوي للوصول إلى VPN والشبكة والساعة والإعدادات\n• الترس يفتح إعدادات المشغّل: الخلفية، الأقسام، العرض والمزيد</string>
     <string name="wizard_rerun_note">يمكنك إعادة تشغيل هذا المعالج في أي وقت من الإعدادات &gt; حول.</string>
     <string name="wizard_start">ابدأ باستخدام Couchy</string>
-    <string name="ui_scale">حجم الواجهة</string>
-    <string name="scale_auto">تلقائي</string>
-    <string name="ui_scale_auto_sub">يُصغّر واجهة أجهزة التلفزيون عالية الدقة لتبدو متماثلة على كل جهاز</string>
-    <string name="item_language">اللغة</string>
-    <string name="item_language_sub">لغة الواجهة</string>
-    <string name="lang_system">لغة النظام</string>
     <string name="cat_all_apps">كل التطبيقات</string>
     <string name="all_apps_sub">كل تطبيق مثبَّت، يُملأ تلقائيًا</string>
     <string name="cd_move_up">تحريك لأعلى</string>
     <string name="cd_move_down">تحريك لأسفل</string>
     <string name="cd_delete_section">حذف القسم</string>
-    <string name="about_source">الكود المصدري</string>
+    <string name="weather_invalid_input">أدخل إحداثيات أو رمزًا بريديًا أو رمز دولة من حرفين.</string>
+    <string name="icon_save_failed">تعذر حفظ الصورة المختارة</string>
+    <string name="home_launcher_title">واجهة الشاشة الرئيسية</string>
+    <string name="home_current">الواجهة الحالية: %1$s</string>
+    <string name="home_not_selected">لم يتم الاختيار</string>
+    <string name="home_open_debugging">فتح إعدادات تصحيح الأخطاء</string>
+    <string name="home_use_couchy">استخدام Couchy للشاشة الرئيسية</string>
+    <string name="home_restore_stock">استعادة واجهات النظام الموقوفة مؤقتًا</string>
+    <string name="home_restore_stock_sub">استعد المكونات التي سجلها Couchy ثم اختر واجهة أخرى إذا أردت.</string>
+    <string name="home_confirm_title">استخدام %1$s للشاشة الرئيسية؟</string>
+    <string name="home_confirm_switch">يتم التبديل بتصحيح أخطاء التلفزيون. يستعيد Couchy الواجهات الموقوفة قبل التبديل.</string>
+    <string name="home_confirm_pause">سيصبح Couchy الواجهة الرئيسية. تُوقف المكونات المعروفة بعد حفظ معلومات الاستعادة.</string>
+    <string name="home_confirm_action">تطبيق التغيير</string>
+    <string name="home_connecting">جارٍ الاتصال بتصحيح الأخطاء… وافق على الطلب إن ظهر. قد يستغرق ذلك حتى 45 ثانية.</string>
+    <string name="home_change_done">تم تحديث الواجهة الرئيسية والتحقق منها.</string>
+    <string name="home_change_failed">تعذر تبديل الواجهة. تحقق من ADB عبر الشبكة وحاول مجددًا. استعد الواجهات الموقوفة عند الحاجة.</string>
+    <string name="home_error_removed">الواجهة المختارة لم تعد مثبّتة.</string>
+    <string name="home_error_user">تعذر تحديد مستخدم التلفزيون الحالي.</string>
+    <string name="home_error_rejected">رفض التلفزيون التغيير. جرّب أداة الاختيار في Android أو تحقق من البرنامج الثابت.</string>
+    <string name="home_error_not_saved">تعذر حفظ معلومات الاستعادة. لن يتم إيقاف واجهة النظام.</string>
+    <string name="home_connection_timeout">انتهت مهلة تصحيح الأخطاء. فعّل تصحيح أخطاء ADB عبر الشبكة واسمح لـ Couchy ثم أعد المحاولة.</string>
+    <string name="home_keep_current">الإبقاء على الواجهة الحالية</string>
+    <string name="home_stock_still_active">واجهة النظام الأصلية لا تزال نشطة.</string>
+    <string name="home_wizard_debug_needed">فعّل ADB عبر الشبكة ثم اختر استخدام Couchy للشاشة الرئيسية مجددًا. يمكنك إبقاء الواجهة الحالية وتغييرها لاحقًا.</string>
+    <string name="home_press_home_title">اضغط زر الشاشة الرئيسية في جهاز التحكم</string>
+    <string name="home_press_home_body">تأكد من أن الزر يفتح Couchy.</string>
+    <string name="home_debug_export">تصدير سجل تصحيح الأخطاء</string>
+    <string name="home_debug_export_sub">احفظ تفاصيل تبديل الواجهة لتشخيص المشكلات.</string>
+    <string name="home_debug_downloads">حُفظ السجل في التنزيلات: %1$s</string>
+    <string name="home_debug_exported">تم حفظ السجل</string>
+    <string name="home_debug_export_failed">تعذر حفظ السجل</string>
+    <string name="weather_loading_short">الطقس…</string>
+    <string name="weather_unavailable_short">الطقس غير متاح</string>
+    <string name="weather_loading">جارٍ تحميل التوقعات…</string>
+    <string name="weather_location_missing">اضبط موقعًا صالحًا لتحميل الطقس.</string>
+    <string name="weather_ip_rate_limited">تم بلوغ حد طلبات تحديد الموقع عبر IP. سيحاول Couchy عند التشغيل التالي. يمكنك البحث حسب المدينة الآن.</string>
+    <string name="weather_location_failed">تعذر تحديد الموقع. تحقق من الإعدادات أو جرّب إدخال الإحداثيات يدويًا.</string>
+    <string name="weather_forecast_failed">تعذر تحميل التوقعات. تحقق من اتصال التلفزيون بالإنترنت وحاول مجددًا.</string>
+    <string name="weather_retry">إعادة تحميل الطقس</string>
+    <string name="weather_find_city">البحث حسب المدينة</string>
+    <string name="weather_find_city_sub">ابحث في Open-Meteo واحفظ موقع التوقعات.</string>
+    <string name="weather_city_search">بحث</string>
+    <string name="weather_city_invalid">أدخل اسم مدينة من حرفين إلى 80 حرفًا.</string>
+    <string name="weather_city_searching">جارٍ البحث عن المدن…</string>
+    <string name="weather_city_no_matches">لم يتم العثور على نتائج. جرّب اسم المدينة والدولة مفصولين بفاصلة.</string>
+    <string name="weather_city_failed">تعذر البحث عن المدينة. تحقق من الاتصال وحاول مجددًا.</string>
+    <string name="weather_city_choose">اختر مدينتك</string>
+    <string name="weather_city_search_again">البحث مجددًا</string>
+    <string name="weather_using_saved_ip_city">يتم استخدام آخر موقع محفوظ عبر IP. لن يتم البحث مجددًا في هذه الجلسة.</string>
+    <string name="weather_ip_city">موقع التوقعات: %1$s</string>
+    <string name="weather_ip_enable">استخدام عنوان IP لتحديد الموقع</string>
     <string name="weather_forecast_hourly">الساعات الست القادمة</string>
     <string name="weather_forecast_daily">الأيام السبعة القادمة</string>
     <string name="weather_forecast_no_data">التوقعات غير متاحة</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">محاولات كثيرة. انتظر 30 ثانية.</string>
     <string name="parental_pin_unavailable">يتعذر التحقق من رقم PIN.</string>
     <string name="parental_pin_erase">حذف</string>
-    <string name="home_open_debugging">فتح إعدادات تصحيح الأخطاء</string>
-    <string name="home_connection_timeout">انتهت مهلة تصحيح الأخطاء. فعّل تصحيح أخطاء ADB عبر الشبكة واسمح لـ Couchy ثم أعد المحاولة.</string>
-    <string name="weather_kind_clear">الصحو</string>
-    <string name="weather_kind_partly_cloudy">غائم جزئيًا</string>
-    <string name="weather_kind_cloudy">غائم</string>
-    <string name="weather_kind_fog">ضباب</string>
-    <string name="weather_kind_rain">مطر</string>
-    <string name="weather_kind_snow">ثلج</string>
-    <string name="weather_kind_storm">عاصفة</string>
-    <string name="weather_find_city">البحث حسب المدينة</string>
-    <string name="weather_find_city_sub">ابحث في Open-Meteo واحفظ موقع التوقعات.</string>
-    <string name="weather_city_searching">جارٍ البحث عن المدن…</string>
-    <string name="weather_city_invalid">أدخل اسم مدينة من حرفين إلى 80 حرفًا.</string>
-    <string name="weather_city_no_matches">لم يتم العثور على نتائج. جرّب اسم المدينة والدولة مفصولين بفاصلة.</string>
-    <string name="weather_city_failed">تعذر البحث عن المدينة. تحقق من الاتصال وحاول مجددًا.</string>
-    <string name="weather_city_choose">اختر مدينتك</string>
-    <string name="weather_city_search">بحث</string>
-    <string name="weather_city_search_again">البحث مجددًا</string>
-    <string name="weather_loading">جارٍ تحميل التوقعات…</string>
-    <string name="weather_loading_short">الطقس…</string>
-    <string name="weather_unavailable_short">الطقس غير متاح</string>
-    <string name="weather_retry">إعادة تحميل الطقس</string>
-    <string name="weather_location_missing">اضبط موقعًا صالحًا لتحميل الطقس.</string>
-    <string name="weather_invalid_input">أدخل إحداثيات أو رمزًا بريديًا أو رمز دولة من حرفين.</string>
-    <string name="weather_location_failed">تعذر تحديد الموقع. تحقق من الإعدادات أو جرّب إدخال الإحداثيات يدويًا.</string>
-    <string name="weather_forecast_failed">تعذر تحميل التوقعات. تحقق من اتصال التلفزيون بالإنترنت وحاول مجددًا.</string>
-    <string name="weather_ip_enable">استخدام عنوان IP لتحديد الموقع</string>
-    <string name="weather_ip_rate_limited">تم بلوغ حد طلبات تحديد الموقع عبر IP. سيحاول Couchy عند التشغيل التالي. يمكنك البحث حسب المدينة الآن.</string>
-    <string name="weather_ip_city">موقع التوقعات: %1$s</string>
-    <string name="weather_using_saved_ip_city">يتم استخدام آخر موقع محفوظ عبر IP. لن يتم البحث مجددًا في هذه الجلسة.</string>
-    <string name="home_launcher_title">واجهة الشاشة الرئيسية</string>
-    <string name="home_current">الواجهة الحالية: %1$s</string>
-    <string name="home_not_selected">لم يتم الاختيار</string>
-    <string name="home_use_couchy">استخدام Couchy للشاشة الرئيسية</string>
-    <string name="home_restore_stock">استعادة واجهات النظام الموقوفة مؤقتًا</string>
-    <string name="home_restore_stock_sub">استعد المكونات التي سجلها Couchy ثم اختر واجهة أخرى إذا أردت.</string>
-    <string name="home_confirm_title">استخدام %1$s للشاشة الرئيسية؟</string>
-    <string name="home_confirm_switch">يتم التبديل بتصحيح أخطاء التلفزيون. يستعيد Couchy الواجهات الموقوفة قبل التبديل.</string>
-    <string name="home_confirm_pause">سيصبح Couchy الواجهة الرئيسية. تُوقف المكونات المعروفة بعد حفظ معلومات الاستعادة.</string>
-    <string name="home_confirm_action">تطبيق التغيير</string>
-    <string name="home_connecting">جارٍ الاتصال بتصحيح الأخطاء… وافق على الطلب إن ظهر. قد يستغرق ذلك حتى 45 ثانية.</string>
-    <string name="home_change_done">تم تحديث الواجهة الرئيسية والتحقق منها.</string>
-    <string name="home_change_failed">تعذر تبديل الواجهة. تحقق من ADB عبر الشبكة وحاول مجددًا. استعد الواجهات الموقوفة عند الحاجة.</string>
-    <string name="home_error_removed">الواجهة المختارة لم تعد مثبّتة.</string>
-    <string name="home_error_user">تعذر تحديد مستخدم التلفزيون الحالي.</string>
-    <string name="home_error_rejected">رفض التلفزيون التغيير. جرّب أداة الاختيار في Android أو تحقق من البرنامج الثابت.</string>
-    <string name="home_error_not_saved">تعذر حفظ معلومات الاستعادة. لن يتم إيقاف واجهة النظام.</string>
-    <string name="home_keep_current">الإبقاء على الواجهة الحالية</string>
-    <string name="home_stock_still_active">واجهة النظام الأصلية لا تزال نشطة.</string>
-    <string name="home_wizard_debug_needed">فعّل ADB عبر الشبكة ثم اختر استخدام Couchy للشاشة الرئيسية مجددًا. يمكنك إبقاء الواجهة الحالية وتغييرها لاحقًا.</string>
-    <string name="home_press_home_title">اضغط زر الشاشة الرئيسية في جهاز التحكم</string>
-    <string name="home_press_home_body">تأكد من أن الزر يفتح Couchy.</string>
-    <string name="home_debug_export">تصدير سجل تصحيح الأخطاء</string>
-    <string name="home_debug_export_sub">احفظ تفاصيل تبديل الواجهة لتشخيص المشكلات.</string>
-    <string name="home_debug_downloads">حُفظ السجل في التنزيلات: %1$s</string>
-    <string name="home_debug_exported">تم حفظ السجل</string>
-    <string name="home_debug_export_failed">تعذر حفظ السجل</string>
-    <string name="cloud_auth_2fa_wrong">لم تُقبل كلمة المرور. حاول مجددًا.</string>
-    <string name="cloud_auth_body">افتح Telegram على الهاتف ← الإعدادات ← الأجهزة ← ربط جهاز كمبيوتر، ثم امسح الرمز.</string>
-    <string name="cloud_auth_fail">تعذر بدء تسجيل الدخول إلى Telegram</string>
-    <string name="cloud_auth_password_body">أدخل كلمة مرور الحساب السحابية لربط هذا التلفزيون.</string>
-    <string name="cloud_auth_password_hint">تلميح: %1$s</string>
-    <string name="cloud_auth_password_submit">متابعة</string>
-    <string name="cloud_auth_password_title">التحقق بخطوتين</string>
-    <string name="cloud_auth_qr_cd">رمز QR لتسجيل الدخول إلى Telegram</string>
-    <string name="cloud_auth_title">ربط Telegram</string>
-    <string name="cloud_auth_unsupported">يتطلب الحساب تحققًا إضافيًا. استخدم هاتفًا مفتوحًا عليه Telegram.</string>
-    <string name="cloud_auth_waiting">بانتظار Telegram…</string>
-    <string name="cloud_disconnect">قطع اتصال Telegram</string>
-    <string name="cloud_disconnect_sub">إزالة تسجيل دخول Telegram من التلفزيون</string>
-    <string name="cloud_not_configured">النسخ الاحتياطي السحابي غير مُعد في هذا الإصدار</string>
-    <string name="cloud_sign_in_hint">امسح رمز QR باستخدام Telegram على هاتفك</string>
-    <string name="cloud_signed_in">تم الاتصال باسم %1$s</string>
-    <string name="icon_pick_apps_title">اختيار أيقونة التطبيق</string>
-    <string name="icon_pick_choose_pack">اختيار حزمة أيقونات</string>
-    <string name="icon_pick_empty">لم يتم العثور على أيقونات</string>
-    <string name="icon_pick_search_hint">بحث</string>
-    <string name="icon_save_failed">تعذر حفظ الصورة المختارة</string>
-    <string name="icon_source_app">أيقونة تطبيق آخر…</string>
-    <string name="icon_source_pack">حزمة أيقونات…</string>
-    <string name="icon_source_photo">صورة…</string>
-    <string name="item_load_cloud">الاستعادة من السحابة</string>
-    <string name="item_load_cloud_sub">تحميل أحدث نسخة Couchy من الرسائل المحفوظة في Telegram</string>
-    <string name="item_load_local">الاستعادة من ملف محلي</string>
-    <string name="item_load_local_sub">اختيار نسخة JSON من الجهاز أو USB</string>
-    <string name="item_save_cloud">الحفظ في السحابة</string>
-    <string name="item_save_cloud_sub">إرسال نسخة احتياطية إلى الرسائل المحفوظة في Telegram</string>
-    <string name="item_save_local">الحفظ محليًا</string>
-    <string name="item_save_local_sub">حفظ CouchyBackup.json في التنزيلات</string>
-    <string name="toast_backup_need_action">حدّد save أو restore (راجع README).</string>
-    <string name="toast_cloud_load_fail">تعذر التحميل من Telegram</string>
-    <string name="toast_cloud_load_missing">لا توجد نسخة Couchy في الرسائل المحفوظة في Telegram</string>
-    <string name="toast_cloud_save_fail">تعذر الحفظ في Telegram</string>
-    <string name="toast_config_missing">ملف النسخة الاحتياطية غير موجود: %1$s</string>
-    <string name="toast_config_saved_cloud">حُفظت الإعدادات في الرسائل المحفوظة في Telegram</string>
-    <string name="toast_config_saved_local">حُفظ الملف في Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">حُفظ الملف في %1$s</string>
     <string name="icon_source_library">اختيار من المكتبة</string>
     <string name="icon_library_search_hint">ابحث عن أسماء الأيقونات بالإنجليزية</string>
     <string name="icon_library_loading">جارٍ تحميل مكتبة الأيقونات…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">منقول.</string>
     <string name="fire_home_guide_manual_copy">المس الأمر المحدد مع الاستمرار، ثم اضغط على \"نسخ\".</string>
     <string name="fire_home_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، اختر فتح Home on Fire، وقم بتمكين خدمة الوصول الخاصة به، وحدد Couchy Launcher باعتباره التطبيق المستهدف.</string>
-    <string name="show_tv_inputs">عرض مدخلات التلفزيون</string>
-    <string name="tv_inputs">مدخلات التلفاز</string>
-    <string name="tv_input_open_failed">استخدم زر الإدخال الموجود بجهاز التحكم عن بعد الخاص بالتلفزيون لفتح هذا المصدر.</string>
 </resources>

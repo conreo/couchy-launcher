@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">වීඩියෝ ප්‍රවාහය</string>
     <string name="cat_games">ක්රීඩා</string>
     <string name="cat_music">සංගීතය</string>
     <string name="cat_apps">යෙදුම්</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">මධ්‍යම රාත්‍රිය</string>
     <string name="wp_aurora">අරෝරා</string>
     <string name="wp_sunset">හිරු බැස යෑම</string>
     <string name="wp_deep">ගැඹුරු</string>
     <string name="wp_charcoal">අඟුරු</string>
-
     <!-- Common -->
     <string name="done">කළා</string>
     <string name="save">සුරකින්න</string>
@@ -22,12 +19,10 @@
     <string name="back">ආපසු</string>
     <string name="off">අක්රියයි</string>
     <string name="minutes_short">%1$d මිනි</string>
-
     <!-- Status bar -->
     <string name="cd_network">ජාලය</string>
     <string name="cd_settings">සැකසීම්</string>
     <string name="cd_weather">කාලගුණය</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">විවෘත කරන්න</string>
     <string name="menu_reorder">යෙදුම් අනුපිළිවෙල වෙනස් කරන්න</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">යෙදුම වසන්න</string>
     <string name="menu_app_info">යෙදුම් තොරතුරු</string>
     <string name="menu_uninstall">අස්ථාපනය කරන්න</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">යෙදුම විවෘත කිරීමට නොහැකි විය</string>
     <string name="toast_no_launchable">App has no launchable screen</string>
     <string name="toast_no_store">යෙදුම් ගබඩාව නොමැත - යෙදුම අතින් ස්ථාපනය කරන්න</string>
     <string name="toast_no_picker">No file picker app available</string>
-
     <!-- Settings: main -->
     <string name="settings_title">සැකසීම්</string>
     <string name="group_content">අන්තර්ගතය</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Could not load from Telegram</string>
     <string name="toast_cloud_load_missing">No Couchy backup found in Telegram Saved Messages</string>
     <string name="item_about">ගැන</string>
-
     <!-- Settings: display -->
     <string name="section_layout">පිරිසැලසුම</string>
     <string name="accent_color">උච්චාරණ වර්ණය</string>
@@ -172,17 +164,14 @@
     <string name="size_n">සාමාන්යයි</string>
     <string name="size_l">විශාල</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK දියත් කරයි · ⓘ යෙදුම් තොරතුරු · බින් අස්ථාපනය කරයි</string>
     <string name="no_section">අංශයක් නැත</string>
     <string name="hidden_tag">සැඟවී ඇත</string>
-
     <!-- Settings: sections -->
     <string name="add_section">කොටස එකතු කරන්න</string>
     <string name="new_section">නව අංශය</string>
     <string name="rename_section">කොටස නැවත නම් කරන්න</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">අඳුරු වීම</string>
     <string name="dim_top_bottom">ඉහළ සහ පහළ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">තිර සුරැකුම</string>
     <string name="aerial_install_sub">ස්ථාපනය කර නැත - එය Play Store වෙතින් ලබා ගන්න</string>
     <string name="aerial_open_sub">එහි වීඩියෝ සහ සැකසීම් කළමනාකරණය කිරීමට යෙදුම විවෘත කරන්න</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">තත්ව තීරුව පෙන්වන්න</string>
     <string name="show_statusbar_sub">සැඟවුණු විට, එය හෙළි කිරීමට ඉහළ පේළියේ සිට ඉහළට ඔබන්න (MENU ද සැකසුම් විවෘත කරයි)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">දිනය</string>
     <string name="statusbar_glass">වීදුරු පසුබිම</string>
     <string name="statusbar_glass_sub">තටාකය වැනි තත්ත්‍ව නිරූපක පිටුපස පැනලය - වටකුරු සැකසුම අනුගමනය කරයි</string>
+    <string name="show_tv_inputs">රූපවාහිනී ආදාන පෙන්වන්න</string>
+    <string name="tv_inputs">රූපවාහිනී ආදාන</string>
+    <string name="tv_input_open_failed">මෙම මූලාශ්‍රය විවෘත කිරීමට ඔබේ TV දුරස්ථ පාලකයේ ආදාන බොත්තම භාවිත කරන්න.</string>
     <string name="show_vpn_button">VPN බොත්තම පෙන්වන්න</string>
     <string name="vpn_opens">VPN බොත්තම විවෘත වේ</string>
     <string name="vpn_system">පද්ධති VPN සැකසුම්</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">කිසිවක් නැත (එක් එක් යෙදුමේ ම අයිකනය භාවිතා කරන්න)</string>
     <string name="icon_pack_match_count">%2$d යෙදුම් වල %1$d ගැලපේ</string>
     <string name="icon_pack_empty">අයිකන ඇසුරුම් හමු නොවිණි. F-Droid හෝ වෙනත් තැනකින් එකක් ස්ථාපනය කරන්න, ඉන්පසු මෙහි ආපසු එන්න.</string>
-
     <!-- Settings: about -->
     <string name="about_version">අනුවාදය 1.0</string>
     <string name="about_desc">Android TV සහ Google TV සඳහා සැහැල්ලු, එක්-තිර දියත් කිරීමක්. දැන්වීම් නැත, ලුහුබැඳීම් නැත, පසුබිම් සේවා නොමැත.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">සැකසුම් විශාරද නැවත ධාවනය කරන්න</string>
     <string name="rerun_wizard_confirm">සැකසුම් විශාරද නැවත ක්‍රියාත්මක කරන්නද?</string>
     <string name="rerun_wizard_sub">පෙරනිමි-දියත් කිරීමේ සැකසුම සහ පළමු ධාවන ඉඟි</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher වෙත සාදරයෙන් පිළිගනිමු</string>
     <string name="wizard_welcome_body">සැහැල්ලු, එක්-තිර දියත් කිරීමක්: ඔබේ යෙදුම් කොටස් අනුව කාණ්ඩ කර ඇත, ඔබේම බිතුපත, සහ ඔරලෝසුව, ජාලය සහ VPN සහිත පිරිසිදු තත්ව පේළියක්.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">පිටපත් කර ඇත.</string>
     <string name="fire_home_guide_manual_copy">තෝරාගත් විධානය ස්පර්ශ කර අල්ලාගෙන සිටින්න, ඉන්පසු පිටපත් කරන්න තට්ටු කරන්න.</string>
     <string name="fire_home_guide_finish">රූපවාහිනියේ, අවසන් තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, විවෘත Home on Fire තෝරන්න, එහි ප්‍රවේශ්‍යතා සේවාව සබල කර, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න.</string>
-    <string name="show_tv_inputs">රූපවාහිනී ආදාන පෙන්වන්න</string>
-    <string name="tv_inputs">රූපවාහිනී ආදාන</string>
-    <string name="tv_input_open_failed">මෙම මූලාශ්‍රය විවෘත කිරීමට ඔබේ TV දුරස්ථ පාලකයේ ආදාන බොත්තම භාවිත කරන්න.</string>
 </resources>

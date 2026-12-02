@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">స్ట్రీమింగ్ వీడియో</string>
     <string name="cat_games">ఆటలు</string>
     <string name="cat_music">సంగీతం</string>
     <string name="cat_apps">యాప్‌లు</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">అర్ధరాత్రి</string>
     <string name="wp_aurora">అరోరా</string>
     <string name="wp_sunset">సూర్యాస్తమయం</string>
     <string name="wp_deep">లోతైన</string>
     <string name="wp_charcoal">బొగ్గు</string>
-
     <!-- Common -->
     <string name="done">పూర్తయింది</string>
     <string name="save">సేవ్ చేయండి</string>
@@ -22,12 +19,10 @@
     <string name="back">వెనుకకు</string>
     <string name="off">ఆఫ్</string>
     <string name="minutes_short">%1$d నిమి</string>
-
     <!-- Status bar -->
     <string name="cd_network">నెట్‌వర్క్</string>
     <string name="cd_settings">సెట్టింగ్‌లు</string>
     <string name="cd_weather">వాతావరణం</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">తెరవండి</string>
     <string name="menu_reorder">యాప్ క్రమాన్ని మార్చండి</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">యాప్‌ను మూసివేయండి</string>
     <string name="menu_app_info">యాప్ సమాచారం</string>
     <string name="menu_uninstall">అన్‌ఇన్‌స్టాల్ చేయండి</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">యాప్‌ను తెరవడం సాధ్యపడలేదు</string>
     <string name="toast_no_launchable">యాప్‌కు లాంచ్ చేయదగిన స్క్రీన్ లేదు</string>
     <string name="toast_no_store">యాప్ స్టోర్ అందుబాటులో లేదు - యాప్‌ను మాన్యువల్‌గా ఇన్‌స్టాల్ చేయండి</string>
     <string name="toast_no_picker">ఫైల్ పికర్ యాప్ అందుబాటులో లేదు</string>
-
     <!-- Settings: main -->
     <string name="settings_title">సెట్టింగ్‌లు</string>
     <string name="group_content">కంటెంట్</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram నుండి లోడ్ చేయడం సాధ్యపడలేదు</string>
     <string name="toast_cloud_load_missing">Telegram సేవ్ చేసిన సందేశాలలో Couchy బ్యాకప్ కనుగొనబడలేదు</string>
     <string name="item_about">గురించి</string>
-
     <!-- Settings: display -->
     <string name="section_layout">లేఅవుట్</string>
     <string name="accent_color">యాస రంగు</string>
@@ -172,17 +164,14 @@
     <string name="size_n">సాధారణ</string>
     <string name="size_l">పెద్దది</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ప్రారంభించబడింది · ⓘ యాప్ సమాచారం · బిన్ అన్‌ఇన్‌స్టాల్‌లు</string>
     <string name="no_section">విభాగం లేదు</string>
     <string name="hidden_tag">దాచబడింది</string>
-
     <!-- Settings: sections -->
     <string name="add_section">విభాగాన్ని జోడించండి</string>
     <string name="new_section">కొత్త విభాగం</string>
     <string name="rename_section">విభాగం పేరు మార్చండి</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">మసకబారుతోంది</string>
     <string name="dim_top_bottom">ఎగువ &amp; దిగువ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">స్క్రీన్సేవర్</string>
     <string name="aerial_install_sub">ఇన్‌స్టాల్ చేయలేదు — ప్లే స్టోర్ నుండి పొందండి</string>
     <string name="aerial_open_sub">దాని వీడియోలు మరియు సెట్టింగ్‌లను నిర్వహించడానికి యాప్‌ను తెరవండి</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">స్థితి పట్టీని చూపు</string>
     <string name="show_statusbar_sub">దాచినప్పుడు, దానిని బహిర్గతం చేయడానికి ఎగువ అడ్డు వరుస నుండి పైకి నొక్కండి (మెనూ సెట్టింగ్‌లను కూడా తెరుస్తుంది)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">తేదీ</string>
     <string name="statusbar_glass">గాజు నేపథ్యం</string>
     <string name="statusbar_glass_sub">డాక్ వంటి స్థితి చిహ్నాల వెనుక ప్యానెల్ — రౌండ్‌నెస్ సెట్టింగ్‌ను అనుసరిస్తుంది</string>
+    <string name="show_tv_inputs">టెలివిజన్ ఇన్‌పుట్‌లను చూపించు</string>
+    <string name="tv_inputs">టెలివిజన్ ఇన్‌పుట్‌లు</string>
+    <string name="tv_input_open_failed">ఈ మూలాన్ని తెరవడానికి మీ టీవీ రిమోట్‌లోని ఇన్‌పుట్ బటన్‌ను ఉపయోగించండి.</string>
     <string name="show_vpn_button">VPN బటన్‌ను చూపు</string>
     <string name="vpn_opens">VPN బటన్ తెరవబడుతుంది</string>
     <string name="vpn_system">సిస్టమ్ VPN సెట్టింగ్‌లు</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ఏదీ లేదు (ప్రతి యాప్ యొక్క స్వంత చిహ్నాన్ని ఉపయోగించండి)</string>
     <string name="icon_pack_match_count">%2$d యాప్‌లలో %1$d మ్యాచ్‌లు</string>
     <string name="icon_pack_empty">ఐకాన్ ప్యాక్‌లు ఏవీ కనుగొనబడలేదు. F-Droid లేదా మరెక్కడైనా ఒకటి ఇన్‌స్టాల్ చేసి, మళ్లీ ఇక్కడికి రండి.</string>
-
     <!-- Settings: about -->
     <string name="about_version">వెర్షన్ 1.0</string>
     <string name="about_desc">Android TV మరియు Google TV కోసం తేలికైన, ఒక-స్క్రీన్ లాంచర్. ప్రకటనలు లేవు, ట్రాకింగ్ లేదు, నేపథ్య సేవలు లేవు.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">సెటప్ విజార్డ్‌ని మళ్లీ రన్ చేయండి</string>
     <string name="rerun_wizard_confirm">సెటప్ విజార్డ్‌ని మళ్లీ అమలు చేయాలా?</string>
     <string name="rerun_wizard_sub">డిఫాల్ట్-లాంచర్ సెటప్ మరియు మొదటి-పరుగు చిట్కాలు</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcherకి స్వాగతం</string>
     <string name="wizard_welcome_body">తేలికైన, వన్-స్క్రీన్ లాంచర్: మీ యాప్‌లు విభాగం, మీ స్వంత వాల్‌పేపర్ మరియు గడియారం, నెట్‌వర్క్ మరియు VPNతో క్లీన్ స్టేటస్ వరుస ఆధారంగా సమూహం చేయబడ్డాయి.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">కాపీ చేయబడింది.</string>
     <string name="fire_home_guide_manual_copy">ఎంచుకున్న ఆదేశాన్ని తాకి, పట్టుకోండి, ఆపై కాపీని నొక్కండి.</string>
     <string name="fire_home_guide_finish">టీవీలో, పూర్తయింది ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, తెరువు Home on Fireని ఎంచుకుని, దాని ప్రాప్యత సేవను ప్రారంభించి, Couchy Launcherని లక్ష్య యాప్‌గా ఎంచుకోండి.</string>
-    <string name="show_tv_inputs">టెలివిజన్ ఇన్‌పుట్‌లను చూపించు</string>
-    <string name="tv_inputs">టెలివిజన్ ఇన్‌పుట్‌లు</string>
-    <string name="tv_input_open_failed">ఈ మూలాన్ని తెరవడానికి మీ టీవీ రిమోట్‌లోని ఇన్‌పుట్ బటన్‌ను ఉపయోగించండి.</string>
 </resources>

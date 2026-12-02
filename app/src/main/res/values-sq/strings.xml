@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Transmetimi i videos</string>
     <string name="cat_games">Lojëra</string>
     <string name="cat_music">Muzikë</string>
     <string name="cat_apps">Aplikacionet</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Mesnata</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Perëndimi i diellit</string>
     <string name="wp_deep">E thellë</string>
     <string name="wp_charcoal">qymyr druri</string>
-
     <!-- Common -->
     <string name="done">U krye</string>
     <string name="save">Ruaj</string>
@@ -22,12 +19,10 @@
     <string name="back">Mbrapa</string>
     <string name="off">Joaktiv</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Rrjeti</string>
     <string name="cd_settings">Cilësimet</string>
     <string name="cd_weather">Moti</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Hapur</string>
     <string name="menu_reorder">Ndrysho rendin e aplikacionit</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Mbyllni aplikacionin</string>
     <string name="menu_app_info">Informacioni i aplikacionit</string>
     <string name="menu_uninstall">Çinstaloni</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Aplikacioni nuk mund të hapej</string>
     <string name="toast_no_launchable">Aplikacioni nuk ka ekran të lëshueshëm</string>
     <string name="toast_no_store">Dyqani i aplikacioneve nuk disponohet — instaloni aplikacionin manualisht</string>
     <string name="toast_no_picker">Nuk disponohet asnjë aplikacion për përzgjedhjen e skedarëve</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Cilësimet</string>
     <string name="group_content">përmbajtja</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Nuk mund të ngarkohej nga Telegram</string>
     <string name="toast_cloud_load_missing">Nuk u gjet asnjë kopje rezervë e Couchy në Mesazhet e ruajtura të Telegram</string>
     <string name="item_about">Rreth</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Paraqitja</string>
     <string name="accent_color">Ngjyra e theksit</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normale</string>
     <string name="size_l">I madh</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">Nis OK · ⓘ informacionet e aplikacionit · çinstalohet koshi</string>
     <string name="no_section">asnjë seksion</string>
     <string name="hidden_tag">të fshehura</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Shto seksion</string>
     <string name="new_section">Seksion i ri</string>
     <string name="rename_section">Riemërto seksionin</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Zbehja</string>
     <string name="dim_top_bottom">Sipër dhe poshtë</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Mbrojtësi i ekranit</string>
     <string name="aerial_install_sub">Nuk është instaluar — merrni atë nga Play Store</string>
     <string name="aerial_open_sub">Hap aplikacionin për të menaxhuar videot dhe cilësimet e tij</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Shfaq shiritin e statusit</string>
     <string name="show_statusbar_sub">Kur fshihet, shtypni lart nga rreshti i sipërm për ta zbuluar (MENU hap gjithashtu cilësimet)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Data</string>
     <string name="statusbar_glass">Sfondi prej xhami</string>
     <string name="statusbar_glass_sub">Paneli pas ikonave të statusit, si dok - ndjek cilësimin e rrumbullakësisë</string>
+    <string name="show_tv_inputs">Shfaq hyrjet televizive</string>
+    <string name="tv_inputs">Inputet televizive</string>
+    <string name="tv_input_open_failed">Përdorni butonin e hyrjes në telekomandën e televizorit për të hapur këtë burim.</string>
     <string name="show_vpn_button">Shfaq butonin VPN</string>
     <string name="vpn_opens">Hapet butoni VPN</string>
     <string name="vpn_system">Cilësimet e sistemit VPN</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Asnjë (përdor ikonën e secilit aplikacion)</string>
     <string name="icon_pack_match_count">Përputhet me %1$d e aplikacioneve %2$d</string>
     <string name="icon_pack_empty">Nuk u gjet asnjë paketë ikonash. Instaloni një nga F-Droid ose diku tjetër, më pas kthehuni këtu.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versioni 1.0</string>
     <string name="about_desc">Një lëshues i lehtë me një ekran për Android TV dhe Google TV. Pa reklama, pa gjurmim, pa shërbime në sfond.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Ekzekutoni përsëri magjistarin e konfigurimit</string>
     <string name="rerun_wizard_confirm">Të ekzekutohet përsëri magjistari i konfigurimit?</string>
     <string name="rerun_wizard_sub">Konfigurimi i parazgjedhur i lëshuesit dhe këshilla për ekzekutimin e parë</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Mirë se vini në Couchy Launcher</string>
     <string name="wizard_welcome_body">Një lëshues i lehtë, me një ekran: aplikacionet tuaja të grupuara sipas seksioneve, sfondin tuaj dhe një rresht statusi të pastër me orë, rrjet dhe VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">E kopjuar.</string>
     <string name="fire_home_guide_manual_copy">Prekni dhe mbani komandën e zgjedhur, më pas prekni Kopjo.</string>
     <string name="fire_home_guide_finish">Në televizor, zgjidhni \"U krye\". Kur Couchy verifikon lejen, zgjidhni Open Home on Fire, aktivizoni shërbimin e tij të aksesueshmërisë dhe zgjidhni Couchy Launcher si aplikacionin e synuar.</string>
-    <string name="show_tv_inputs">Shfaq hyrjet televizive</string>
-    <string name="tv_inputs">Inputet televizive</string>
-    <string name="tv_input_open_failed">Përdorni butonin e hyrjes në telekomandën e televizorit për të hapur këtë burim.</string>
 </resources>

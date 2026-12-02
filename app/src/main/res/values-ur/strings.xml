@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">سٹریمنگ ویڈیو</string>
     <string name="cat_games">گیمز</string>
     <string name="cat_music">موسیقی</string>
     <string name="cat_apps">ایپس</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">آدھی رات</string>
     <string name="wp_aurora">ارورہ</string>
     <string name="wp_sunset">غروب آفتاب</string>
     <string name="wp_deep">گہرا</string>
     <string name="wp_charcoal">چارکول</string>
-
     <!-- Common -->
     <string name="done">ہو گیا</string>
     <string name="save">محفوظ کریں۔</string>
@@ -22,12 +19,10 @@
     <string name="back">پیچھے</string>
     <string name="off">آف</string>
     <string name="minutes_short">%1$d منٹ</string>
-
     <!-- Status bar -->
     <string name="cd_network">نیٹ ورک</string>
     <string name="cd_settings">ترتیبات</string>
     <string name="cd_weather">موسم</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">کھولیں۔</string>
     <string name="menu_reorder">ایپ آرڈر کو تبدیل کریں۔</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">ایپ بند کریں۔</string>
     <string name="menu_app_info">ایپ کی معلومات</string>
     <string name="menu_uninstall">ان انسٹال کریں۔</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">ایپ نہیں کھول سکی</string>
     <string name="toast_no_launchable">ایپ میں لانچ کے قابل اسکرین نہیں ہے۔</string>
     <string name="toast_no_store">ایپ اسٹور دستیاب نہیں ہے — ایپ کو دستی طور پر انسٹال کریں۔</string>
     <string name="toast_no_picker">کوئی فائل چننے والا ایپ دستیاب نہیں ہے۔</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ترتیبات</string>
     <string name="group_content">مواد</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram سے لوڈ نہیں ہو سکا</string>
     <string name="toast_cloud_load_missing">Telegram محفوظ کردہ پیغامات میں کوئی Couchy بیک اپ نہیں ملا</string>
     <string name="item_about">کے بارے میں</string>
-
     <!-- Settings: display -->
     <string name="section_layout">لے آؤٹ</string>
     <string name="accent_color">لہجے کا رنگ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">نارمل</string>
     <string name="size_l">بڑا</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK لانچ کرتا ہے · ⓘ ایپ کی معلومات · بِن اَن انسٹال کرتا ہے۔</string>
     <string name="no_section">کوئی سیکشن نہیں</string>
     <string name="hidden_tag">چھپا ہوا</string>
-
     <!-- Settings: sections -->
     <string name="add_section">سیکشن شامل کریں۔</string>
     <string name="new_section">نیا سیکشن</string>
     <string name="rename_section">سیکشن کا نام تبدیل کریں۔</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">مدھم کرنا</string>
     <string name="dim_top_bottom">اوپر اور نیچے</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">اسکرین سیور</string>
     <string name="aerial_install_sub">انسٹال نہیں ہوا — اسے پلے اسٹور سے حاصل کریں۔</string>
     <string name="aerial_open_sub">اس کی ویڈیوز اور سیٹنگز کا نظم کرنے کے لیے ایپ کو کھولیں۔</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">اسٹیٹس بار دکھائیں۔</string>
     <string name="show_statusbar_sub">جب پوشیدہ ہو تو اسے ظاہر کرنے کے لیے اوپر والی قطار سے اوپر کی طرف دبائیں (MENU ترتیبات بھی کھولتا ہے)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">تاریخ</string>
     <string name="statusbar_glass">شیشے کا پس منظر</string>
     <string name="statusbar_glass_sub">اسٹیٹس آئیکنز کے پیچھے پینل، گودی کی طرح - گول پن کی ترتیب کی پیروی کرتا ہے۔</string>
+    <string name="show_tv_inputs">ٹیلی ویژن ان پٹ دکھائیں۔</string>
+    <string name="tv_inputs">ٹیلی ویژن کی معلومات</string>
+    <string name="tv_input_open_failed">اس سورس کو کھولنے کے لیے اپنے TV ریموٹ پر ان پٹ بٹن استعمال کریں۔</string>
     <string name="show_vpn_button">VPN بٹن دکھائیں۔</string>
     <string name="vpn_opens">VPN بٹن کھلتا ہے۔</string>
     <string name="vpn_system">سسٹم VPN کی ترتیبات</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">کوئی نہیں (ہر ایپ کا اپنا آئیکن استعمال کریں)</string>
     <string name="icon_pack_match_count">%2$d ایپس کے %1$d سے مماثل ہے۔</string>
     <string name="icon_pack_empty">کوئی آئیکن پیک نہیں ملا۔ F-Droid یا کسی اور جگہ سے انسٹال کریں، پھر یہاں واپس آئیں۔</string>
-
     <!-- Settings: about -->
     <string name="about_version">ورژن 1.0</string>
     <string name="about_desc">Android TV اور Google TV کے لیے ہلکا پھلکا، ایک اسکرین لانچر۔ کوئی اشتہار نہیں، کوئی ٹریکنگ نہیں، کوئی پس منظر کی خدمات نہیں۔</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">سیٹ اپ وزرڈ دوبارہ چلائیں۔</string>
     <string name="rerun_wizard_confirm">سیٹ اپ وزرڈ دوبارہ چلائیں؟</string>
     <string name="rerun_wizard_sub">ڈیفالٹ لانچر سیٹ اپ اور پہلے چلانے کی تجاویز</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher میں خوش آمدید</string>
     <string name="wizard_welcome_body">ایک ہلکا پھلکا، ایک اسکرین لانچر: آپ کی ایپس کو سیکشن کے لحاظ سے گروپ کیا گیا، آپ کے اپنے وال پیپر، اور گھڑی، نیٹ ورک اور VPN کے ساتھ ایک صاف سٹیٹس قطار۔</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">کاپی</string>
     <string name="fire_home_guide_manual_copy">منتخب کردہ کمانڈ کو ٹچ کریں اور دبائے رکھیں، پھر کاپی پر ٹیپ کریں۔</string>
     <string name="fire_home_guide_finish">TV پر منتخب کریں مکمل۔ جب Couchy اجازت کی تصدیق کرتا ہے، کھولیں Home on Fire کو منتخب کریں، اس کی ایکسیسبیلٹی سروس کو فعال کریں، اور Couchy Launcher کو ہدف ایپ کے بطور منتخب کریں۔</string>
-    <string name="show_tv_inputs">ٹیلی ویژن ان پٹ دکھائیں۔</string>
-    <string name="tv_inputs">ٹیلی ویژن کی معلومات</string>
-    <string name="tv_input_open_failed">اس سورس کو کھولنے کے لیے اپنے TV ریموٹ پر ان پٹ بٹن استعمال کریں۔</string>
 </resources>

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Game</string>
     <string name="cat_music">Musik</string>
     <string name="cat_apps">Aplikasi</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Tengah Malam</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Senja</string>
     <string name="wp_deep">Dalam</string>
     <string name="wp_charcoal">Arang</string>
-
+    <!-- Common -->
     <string name="done">Selesai</string>
     <string name="save">Simpan</string>
     <string name="cancel">Batal</string>
@@ -19,10 +19,11 @@
     <string name="back">Kembali</string>
     <string name="off">Mati</string>
     <string name="minutes_short">%1$d mnt</string>
+    <!-- Status bar -->
     <string name="cd_network">Jaringan</string>
     <string name="cd_settings">Pengaturan</string>
-
     <string name="cd_weather">Cuaca</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Buka</string>
     <string name="menu_reorder">Atur ulang urutan</string>
     <string name="menu_hide">Sembunyikan dari launcher</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">Ganti nama</string>
     <string name="menu_change_icon">Ubah ikon…</string>
     <string name="menu_reset_appearance">Setel ulang tampilan</string>
+    <string name="icon_source_photo">Foto…</string>
+    <string name="icon_source_app">Ikon aplikasi lain…</string>
+    <string name="icon_source_pack">Paket ikon…</string>
+    <string name="icon_pick_apps_title">Pilih ikon aplikasi</string>
+    <string name="icon_pick_choose_pack">Pilih paket ikon</string>
+    <string name="icon_pick_search_hint">Cari</string>
+    <string name="icon_pick_empty">Tidak ada ikon</string>
     <string name="menu_close">Tutup</string>
     <string name="menu_app_info">Info aplikasi</string>
     <string name="menu_uninstall">Copot pemasangan</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Tidak dapat membuka aplikasi</string>
     <string name="toast_no_launchable">Aplikasi tidak memiliki layar yang dapat diluncurkan</string>
     <string name="toast_no_store">Toko aplikasi tidak tersedia — instal aplikasi secara manual</string>
     <string name="toast_no_picker">Tidak ada aplikasi pemilih file</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Pengaturan</string>
     <string name="group_content">Konten</string>
     <string name="group_appearance">Tampilan</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">Luncurkan aplikasi apa pun, buka halaman infonya</string>
     <string name="item_launcher_settings">Pengaturan Launcher</string>
     <string name="item_launcher_settings_sub">Bahasa, simpan &amp; pulihkan konfigurasi</string>
-    <string name="item_save_config">Simpan konfigurasi</string>
-    <string name="item_save_config_sub">Ekspor pengaturan, kategori, dan tata letak ke file</string>
-    <string name="item_load_config">Muat konfigurasi</string>
-    <string name="item_load_config_sub">Pulihkan pengaturan dari file tersimpan</string>
-    <string name="toast_config_saved">Konfigurasi disimpan</string>
-    <string name="toast_config_save_failed">Konfigurasi tidak dapat disimpan</string>
-    <string name="toast_config_loaded">Konfigurasi dimuat — mulai ulang disarankan</string>
-    <string name="toast_config_bad">File cadangan tidak valid atau rusak</string>
     <string name="item_android_settings">Pengaturan Android</string>
     <string name="item_android_settings_sub">Buka pengaturan sistem perangkat ini</string>
     <string name="item_sections">Bagian</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Prakiraan Open-Meteo, nonaktif secara default</string>
     <string name="item_icon_pack">Paket ikon</string>
     <string name="item_icon_pack_sub">Gunakan paket ikon terpasang untuk aplikasi tanpa banner</string>
+    <string name="item_language">Bahasa</string>
+    <string name="item_language_sub">Bahasa antarmuka</string>
+    <string name="lang_system">Default sistem</string>
+    <string name="item_save_config">Simpan konfigurasi</string>
+    <string name="item_save_config_sub">Ekspor pengaturan, kategori, dan tata letak ke file</string>
+    <string name="item_load_config">Muat konfigurasi</string>
+    <string name="item_load_config_sub">Pulihkan pengaturan dari file tersimpan</string>
+    <string name="item_save_local">Simpan di perangkat</string>
+    <string name="item_save_local_sub">Tulis CouchyBackup.json ke Unduhan</string>
+    <string name="item_save_cloud">Simpan di cloud</string>
+    <string name="item_save_cloud_sub">Kirim cadangan ke Pesan Tersimpan di Telegram</string>
+    <string name="item_load_local">Pulihkan dari berkas lokal</string>
+    <string name="item_load_local_sub">Pilih cadangan JSON dari perangkat ini atau USB</string>
+    <string name="item_load_cloud">Pulihkan dari cloud</string>
+    <string name="item_load_cloud_sub">Muat cadangan Couchy terbaru dari Pesan Tersimpan di Telegram</string>
+    <string name="cloud_signed_in">Terhubung sebagai %1$s</string>
+    <string name="cloud_sign_in_hint">Pindai kode QR dengan Telegram di ponsel</string>
+    <string name="cloud_disconnect">Putuskan Telegram</string>
+    <string name="cloud_disconnect_sub">Hapus login Telegram di TV ini</string>
+    <string name="cloud_auth_title">Hubungkan Telegram</string>
+    <string name="cloud_auth_body">Di ponsel, buka Telegram → Pengaturan → Perangkat → Hubungkan Perangkat Desktop, lalu pindai kode.</string>
+    <string name="cloud_auth_qr_cd">Kode QR login Telegram</string>
+    <string name="cloud_auth_waiting">Menunggu Telegram…</string>
+    <string name="cloud_auth_password_title">Verifikasi dua langkah</string>
+    <string name="cloud_auth_password_body">Masukkan kata sandi cloud untuk menautkan TV ini.</string>
+    <string name="cloud_auth_password_hint">Petunjuk: %1$s</string>
+    <string name="cloud_auth_password_submit">Lanjutkan</string>
+    <string name="cloud_auth_2fa_wrong">Kata sandi ditolak. Coba lagi.</string>
+    <string name="cloud_auth_unsupported">Akun ini memerlukan verifikasi tambahan. Gunakan ponsel dengan Telegram terbuka.</string>
+    <string name="cloud_auth_fail">Tidak dapat memulai login Telegram</string>
+    <string name="cloud_not_configured">Pencadangan cloud belum dikonfigurasi di versi ini</string>
+    <string name="toast_config_saved">Konfigurasi disimpan</string>
+    <string name="toast_config_saved_local">Disimpan ke Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">Disimpan ke %1$s</string>
+    <string name="toast_config_missing">Berkas cadangan tidak ditemukan: %1$s</string>
+    <string name="toast_backup_need_action">Tentukan save atau restore (lihat README).</string>
+    <string name="toast_config_saved_cloud">Konfigurasi disimpan di Pesan Tersimpan Telegram</string>
+    <string name="toast_config_save_failed">Konfigurasi tidak dapat disimpan</string>
+    <string name="toast_config_loaded">Konfigurasi dimuat — mulai ulang disarankan</string>
+    <string name="toast_config_bad">File cadangan tidak valid atau rusak</string>
+    <string name="toast_cloud_save_fail">Gagal menyimpan ke Telegram</string>
+    <string name="toast_cloud_load_fail">Gagal memuat dari Telegram</string>
+    <string name="toast_cloud_load_missing">Tidak ada cadangan Couchy di Pesan Tersimpan Telegram</string>
     <string name="item_about">Tentang</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Tata letak</string>
     <string name="accent_color">Warna aksen</string>
     <string name="accent_blue">Biru</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">Elemen</string>
     <string name="section_names_label">Nama bagian</string>
     <string name="section_size">Ukuran — setiap baris memuat ikon sebanyak yang diizinkan ukuran + jarak</string>
+    <string name="ui_scale">Skala antarmuka</string>
+    <string name="scale_auto">Otomatis</string>
+    <string name="ui_scale_auto_sub">Memadatkan TV DPI tinggi agar antarmuka terlihat sama di setiap perangkat</string>
     <string name="roundness">Kelengkungan</string>
     <string name="icon_size">Ukuran ikon</string>
     <string name="icon_size_extra_small">Sangat kecil</string>
@@ -118,15 +164,15 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Besar</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK meluncurkan · ⓘ info · tong sampah mencopot</string>
     <string name="no_section">tanpa bagian</string>
     <string name="hidden_tag">tersembunyi</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Tambah bagian</string>
     <string name="new_section">Bagian baru</string>
     <string name="rename_section">Ganti nama bagian</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Peredupan</string>
     <string name="dim_top_bottom">Atas &amp; bawah</string>
     <string name="dim_top">Atas</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">Screensaver</string>
     <string name="aerial_install_sub">Belum terinstal — dapatkan dari Play Store</string>
     <string name="aerial_open_sub">Buka aplikasi untuk mengelola video dan pengaturannya</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Tampilkan status bar</string>
     <string name="show_statusbar_sub">Saat tersembunyi, tekan Atas dari baris teratas untuk menampilkan (MENU juga membuka pengaturan)</string>
     <string name="clock_24h">Jam 24 jam</string>
     <string name="date_label">Tanggal</string>
     <string name="statusbar_glass">Latar kaca</string>
     <string name="statusbar_glass_sub">Panel di belakang ikon status, seperti dock — mengikuti pengaturan kelengkungan</string>
+    <string name="show_tv_inputs">Tampilkan masukan televisi</string>
+    <string name="tv_inputs">Masukan televisi</string>
+    <string name="tv_input_open_failed">Gunakan tombol Input pada remote TV Anda untuk membuka sumber ini.</string>
     <string name="show_vpn_button">Tampilkan tombol VPN</string>
     <string name="vpn_opens">Tombol VPN membuka</string>
     <string name="vpn_system">Pengaturan VPN sistem</string>
     <string name="vpn_dialog_title">Tombol VPN membuka…</string>
-
-
     <string name="weather_hint">Nonaktif secara default. Saat diaktifkan, mengambil data dari Open-Meteo (tanpa kunci, akun, atau iklan).</string>
     <string name="weather_enable">Tampilkan cuaca</string>
     <string name="weather_source">Sumber lokasi</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">Buka aplikasi cuaca</string>
     <string name="weather_app_opens">Aplikasi cuaca</string>
     <string name="weather_forecast_title">Prakiraan cuaca</string>
+    <string name="weather_kind_clear">Cerah</string>
+    <string name="weather_kind_partly_cloudy">Berawan sebagian</string>
+    <string name="weather_kind_cloudy">Berawan</string>
+    <string name="weather_kind_fog">Kabut</string>
+    <string name="weather_kind_rain">Hujan</string>
+    <string name="weather_kind_snow">Salju</string>
+    <string name="weather_kind_storm">Badai</string>
     <string name="icon_pack_available">Tersedia untuk diunduh</string>
     <string name="icon_pack_hint">Paket ikon yang dipasang seperti aplikasi lain (kompatibel Nova/ADW, mis. ProjectivyIconPack) akan terdeteksi otomatis.</string>
     <string name="icon_pack_none">Tidak ada (ikon bawaan tiap aplikasi)</string>
     <string name="icon_pack_match_count">Cocok dengan %1$d dari %2$d aplikasi</string>
     <string name="icon_pack_empty">Tidak ada paket ikon ditemukan. Pasang salah satu dari F-Droid atau sumber lain, lalu kembali ke sini.</string>
+    <!-- Settings: about -->
     <string name="about_version">Versi 1.0</string>
     <string name="about_desc">Launcher ringan satu layar untuk Android TV dan Google TV.\n\nTanpa iklan · tanpa pelacakan · tanpa layanan latar belakang. Jaringan hanya digunakan untuk streaming wallpaper udara bawaan. Semua pengaturan Anda disimpan dalam satu file lokal di perangkat ini.</string>
     <string name="about_foss">Bebas &amp; sumber terbuka</string>
     <string name="about_license">Dilisensikan di bawah GNU General Public License v3.0 (GPLv3). Anda bebas menggunakan, mempelajari, membagikan, dan memodifikasi Couchy Launcher.</string>
+    <string name="about_source">Kode sumber</string>
     <string name="about_thirdparty">Video udara: koleksi Apple, Amazon, dan komunitas, streaming dari pemiliknya.</string>
     <string name="rerun_wizard">Jalankan wizard penyiapan lagi</string>
     <string name="rerun_wizard_confirm">Jalankan lagi wizard penyiapan?</string>
     <string name="rerun_wizard_sub">Penyiapan launcher default dan tips pertama kali</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Selamat datang di Couchy Launcher</string>
     <string name="wizard_welcome_body">Launcher ringan satu layar: aplikasi Anda dikelompokkan berdasarkan bagian, wallpaper Anda sendiri, dan status bar bersih dengan jam, jaringan, dan VPN.</string>
     <string name="wizard_privacy_body">Privasi — Couchy tidak meminta izin lokasi atau mikrofon. Fitur daring bersifat opsional. Pergantian layar utama lanjutan memerlukan persetujuan Anda untuk debugging TV.</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">Tips:\n• Tahan OK pada aplikasi apa pun untuk opsi — pindahkan, sembunyikan, info aplikasi, paksa berhenti, copot pemasangan\n• Tekan Atas dari baris teratas untuk mengakses VPN, jaringan, jam, dan pengaturan\n• Ikon roda gigi membuka pengaturan launcher: wallpaper, bagian, tampilan, dan lainnya</string>
     <string name="wizard_rerun_note">Anda dapat menjalankan wizard ini lagi kapan saja dari Pengaturan &gt; Tentang.</string>
     <string name="wizard_start">Mulai menggunakan Couchy</string>
-    <string name="ui_scale">Skala antarmuka</string>
-    <string name="scale_auto">Otomatis</string>
-    <string name="ui_scale_auto_sub">Memadatkan TV DPI tinggi agar antarmuka terlihat sama di setiap perangkat</string>
-    <string name="item_language">Bahasa</string>
-    <string name="item_language_sub">Bahasa antarmuka</string>
-    <string name="lang_system">Default sistem</string>
     <string name="cat_all_apps">Semua aplikasi</string>
     <string name="all_apps_sub">Setiap aplikasi terpasang, terisi otomatis</string>
     <string name="cd_move_up">Naikkan</string>
     <string name="cd_move_down">Turunkan</string>
     <string name="cd_delete_section">Hapus bagian</string>
-    <string name="about_source">Kode sumber</string>
+    <string name="weather_invalid_input">Masukkan koordinat, kode pos, atau kode negara dua huruf yang valid.</string>
+    <string name="icon_save_failed">Gambar yang dipilih tidak dapat disimpan</string>
+    <string name="home_launcher_title">Peluncur layar utama</string>
+    <string name="home_current">Layar utama saat ini: %1$s</string>
+    <string name="home_not_selected">Belum dipilih</string>
+    <string name="home_open_debugging">Buka setelan debugging</string>
+    <string name="home_use_couchy">Gunakan Couchy sebagai layar utama</string>
+    <string name="home_restore_stock">Pulihkan peluncur sistem yang dijeda</string>
+    <string name="home_restore_stock_sub">Pulihkan komponen yang dicatat Couchy, lalu pilih peluncur lain jika perlu.</string>
+    <string name="home_confirm_title">Gunakan %1$s sebagai layar utama?</string>
+    <string name="home_confirm_switch">Perubahan menggunakan debugging TV. Couchy memulihkan peluncur yang dijeda sebelum beralih.</string>
+    <string name="home_confirm_pause">Couchy akan menjadi peluncur. Komponen bawaan yang dikenal dijeda setelah data pemulihan disimpan.</string>
+    <string name="home_confirm_action">Terapkan perubahan</string>
+    <string name="home_connecting">Menghubungkan ke debugging TV… Setujui perintah jika muncul. Proses dapat memakan waktu hingga 45 detik.</string>
+    <string name="home_change_done">Setelan layar utama diperbarui dan diperiksa.</string>
+    <string name="home_change_failed">Gagal mengganti peluncur. Periksa ADB jaringan dan coba lagi. Pulihkan peluncur yang dijeda bila perlu.</string>
+    <string name="home_error_removed">Peluncur yang dipilih sudah tidak terpasang.</string>
+    <string name="home_error_user">Pengguna aktif TV tidak dapat diketahui.</string>
+    <string name="home_error_rejected">TV menolak perubahan. Coba pemilih Android atau periksa firmware.</string>
+    <string name="home_error_not_saved">Data pemulihan tidak dapat disimpan. Peluncur sistem tidak akan dijeda.</string>
+    <string name="home_connection_timeout">Waktu debugging TV habis. Aktifkan debugging ADB melalui jaringan, izinkan Couchy, lalu coba lagi.</string>
+    <string name="home_keep_current">Pertahankan peluncur saat ini</string>
+    <string name="home_stock_still_active">Peluncur bawaan masih aktif.</string>
+    <string name="home_wizard_debug_needed">Aktifkan ADB jaringan, lalu pilih lagi Gunakan Couchy sebagai layar utama. Anda juga dapat mempertahankan peluncur saat ini dan beralih nanti.</string>
+    <string name="home_press_home_title">Tekan Home di remote</string>
+    <string name="home_press_home_body">Pastikan tombol Home membuka Couchy.</string>
+    <string name="home_debug_export">Ekspor log debugging</string>
+    <string name="home_debug_export_sub">Simpan detail perubahan peluncur untuk pemecahan masalah.</string>
+    <string name="home_debug_downloads">Log debugging disimpan di Unduhan: %1$s</string>
+    <string name="home_debug_exported">Log debugging disimpan</string>
+    <string name="home_debug_export_failed">Log debugging tidak dapat disimpan</string>
+    <string name="weather_loading_short">Cuaca…</string>
+    <string name="weather_unavailable_short">Cuaca tidak tersedia</string>
+    <string name="weather_loading">Memuat prakiraan…</string>
+    <string name="weather_location_missing">Tetapkan lokasi yang valid untuk memuat cuaca.</string>
+    <string name="weather_ip_rate_limited">Batas pencarian lokasi IP tercapai. Couchy akan mencoba lagi saat dibuka berikutnya. Cari berdasarkan kota untuk menentukan lokasi sekarang.</string>
+    <string name="weather_location_failed">Lokasi tidak ditemukan. Periksa setelan atau masukkan koordinat secara manual.</string>
+    <string name="weather_forecast_failed">Prakiraan tidak dapat dimuat. Periksa internet TV dan coba lagi.</string>
+    <string name="weather_retry">Muat ulang cuaca</string>
+    <string name="weather_find_city">Cari berdasarkan kota</string>
+    <string name="weather_find_city_sub">Cari di Open-Meteo dan simpan lokasi prakiraan.</string>
+    <string name="weather_city_search">Cari</string>
+    <string name="weather_city_invalid">Masukkan nama kota sepanjang 2–80 karakter.</string>
+    <string name="weather_city_searching">Mencari kota…</string>
+    <string name="weather_city_no_matches">Tidak ada hasil. Coba masukkan kota dan negara, dipisahkan koma.</string>
+    <string name="weather_city_failed">Pencarian kota gagal. Periksa koneksi dan coba lagi.</string>
+    <string name="weather_city_choose">Pilih kota Anda</string>
+    <string name="weather_city_search_again">Cari lagi</string>
+    <string name="weather_using_saved_ip_city">Menggunakan lokasi IP terakhir yang disimpan. Tidak ada pencarian IP lain dalam sesi ini.</string>
+    <string name="weather_ip_city">Lokasi prakiraan: %1$s</string>
+    <string name="weather_ip_enable">Gunakan IP Anda untuk lokasi</string>
     <string name="weather_forecast_hourly">6 jam ke depan</string>
     <string name="weather_forecast_daily">7 hari ke depan</string>
     <string name="weather_forecast_no_data">Prakiraan tidak tersedia</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">Terlalu banyak percobaan. Tunggu 30 detik.</string>
     <string name="parental_pin_unavailable">PIN tidak dapat diverifikasi.</string>
     <string name="parental_pin_erase">Hapus</string>
-    <string name="home_open_debugging">Buka setelan debugging</string>
-    <string name="home_connection_timeout">Waktu debugging TV habis. Aktifkan debugging ADB melalui jaringan, izinkan Couchy, lalu coba lagi.</string>
-    <string name="weather_kind_clear">Cerah</string>
-    <string name="weather_kind_partly_cloudy">Berawan sebagian</string>
-    <string name="weather_kind_cloudy">Berawan</string>
-    <string name="weather_kind_fog">Kabut</string>
-    <string name="weather_kind_rain">Hujan</string>
-    <string name="weather_kind_snow">Salju</string>
-    <string name="weather_kind_storm">Badai</string>
-    <string name="weather_find_city">Cari berdasarkan kota</string>
-    <string name="weather_find_city_sub">Cari di Open-Meteo dan simpan lokasi prakiraan.</string>
-    <string name="weather_city_searching">Mencari kota…</string>
-    <string name="weather_city_invalid">Masukkan nama kota sepanjang 2–80 karakter.</string>
-    <string name="weather_city_no_matches">Tidak ada hasil. Coba masukkan kota dan negara, dipisahkan koma.</string>
-    <string name="weather_city_failed">Pencarian kota gagal. Periksa koneksi dan coba lagi.</string>
-    <string name="weather_city_choose">Pilih kota Anda</string>
-    <string name="weather_city_search">Cari</string>
-    <string name="weather_city_search_again">Cari lagi</string>
-    <string name="weather_loading">Memuat prakiraan…</string>
-    <string name="weather_loading_short">Cuaca…</string>
-    <string name="weather_unavailable_short">Cuaca tidak tersedia</string>
-    <string name="weather_retry">Muat ulang cuaca</string>
-    <string name="weather_location_missing">Tetapkan lokasi yang valid untuk memuat cuaca.</string>
-    <string name="weather_invalid_input">Masukkan koordinat, kode pos, atau kode negara dua huruf yang valid.</string>
-    <string name="weather_location_failed">Lokasi tidak ditemukan. Periksa setelan atau masukkan koordinat secara manual.</string>
-    <string name="weather_forecast_failed">Prakiraan tidak dapat dimuat. Periksa internet TV dan coba lagi.</string>
-    <string name="weather_ip_enable">Gunakan IP Anda untuk lokasi</string>
-    <string name="weather_ip_rate_limited">Batas pencarian lokasi IP tercapai. Couchy akan mencoba lagi saat dibuka berikutnya. Cari berdasarkan kota untuk menentukan lokasi sekarang.</string>
-    <string name="weather_ip_city">Lokasi prakiraan: %1$s</string>
-    <string name="weather_using_saved_ip_city">Menggunakan lokasi IP terakhir yang disimpan. Tidak ada pencarian IP lain dalam sesi ini.</string>
-    <string name="home_launcher_title">Peluncur layar utama</string>
-    <string name="home_current">Layar utama saat ini: %1$s</string>
-    <string name="home_not_selected">Belum dipilih</string>
-    <string name="home_use_couchy">Gunakan Couchy sebagai layar utama</string>
-    <string name="home_restore_stock">Pulihkan peluncur sistem yang dijeda</string>
-    <string name="home_restore_stock_sub">Pulihkan komponen yang dicatat Couchy, lalu pilih peluncur lain jika perlu.</string>
-    <string name="home_confirm_title">Gunakan %1$s sebagai layar utama?</string>
-    <string name="home_confirm_switch">Perubahan menggunakan debugging TV. Couchy memulihkan peluncur yang dijeda sebelum beralih.</string>
-    <string name="home_confirm_pause">Couchy akan menjadi peluncur. Komponen bawaan yang dikenal dijeda setelah data pemulihan disimpan.</string>
-    <string name="home_confirm_action">Terapkan perubahan</string>
-    <string name="home_connecting">Menghubungkan ke debugging TV… Setujui perintah jika muncul. Proses dapat memakan waktu hingga 45 detik.</string>
-    <string name="home_change_done">Setelan layar utama diperbarui dan diperiksa.</string>
-    <string name="home_change_failed">Gagal mengganti peluncur. Periksa ADB jaringan dan coba lagi. Pulihkan peluncur yang dijeda bila perlu.</string>
-    <string name="home_error_removed">Peluncur yang dipilih sudah tidak terpasang.</string>
-    <string name="home_error_user">Pengguna aktif TV tidak dapat diketahui.</string>
-    <string name="home_error_rejected">TV menolak perubahan. Coba pemilih Android atau periksa firmware.</string>
-    <string name="home_error_not_saved">Data pemulihan tidak dapat disimpan. Peluncur sistem tidak akan dijeda.</string>
-    <string name="home_keep_current">Pertahankan peluncur saat ini</string>
-    <string name="home_stock_still_active">Peluncur bawaan masih aktif.</string>
-    <string name="home_wizard_debug_needed">Aktifkan ADB jaringan, lalu pilih lagi Gunakan Couchy sebagai layar utama. Anda juga dapat mempertahankan peluncur saat ini dan beralih nanti.</string>
-    <string name="home_press_home_title">Tekan Home di remote</string>
-    <string name="home_press_home_body">Pastikan tombol Home membuka Couchy.</string>
-    <string name="home_debug_export">Ekspor log debugging</string>
-    <string name="home_debug_export_sub">Simpan detail perubahan peluncur untuk pemecahan masalah.</string>
-    <string name="home_debug_downloads">Log debugging disimpan di Unduhan: %1$s</string>
-    <string name="home_debug_exported">Log debugging disimpan</string>
-    <string name="home_debug_export_failed">Log debugging tidak dapat disimpan</string>
-    <string name="cloud_auth_2fa_wrong">Kata sandi ditolak. Coba lagi.</string>
-    <string name="cloud_auth_body">Di ponsel, buka Telegram → Pengaturan → Perangkat → Hubungkan Perangkat Desktop, lalu pindai kode.</string>
-    <string name="cloud_auth_fail">Tidak dapat memulai login Telegram</string>
-    <string name="cloud_auth_password_body">Masukkan kata sandi cloud untuk menautkan TV ini.</string>
-    <string name="cloud_auth_password_hint">Petunjuk: %1$s</string>
-    <string name="cloud_auth_password_submit">Lanjutkan</string>
-    <string name="cloud_auth_password_title">Verifikasi dua langkah</string>
-    <string name="cloud_auth_qr_cd">Kode QR login Telegram</string>
-    <string name="cloud_auth_title">Hubungkan Telegram</string>
-    <string name="cloud_auth_unsupported">Akun ini memerlukan verifikasi tambahan. Gunakan ponsel dengan Telegram terbuka.</string>
-    <string name="cloud_auth_waiting">Menunggu Telegram…</string>
-    <string name="cloud_disconnect">Putuskan Telegram</string>
-    <string name="cloud_disconnect_sub">Hapus login Telegram di TV ini</string>
-    <string name="cloud_not_configured">Pencadangan cloud belum dikonfigurasi di versi ini</string>
-    <string name="cloud_sign_in_hint">Pindai kode QR dengan Telegram di ponsel</string>
-    <string name="cloud_signed_in">Terhubung sebagai %1$s</string>
-    <string name="icon_pick_apps_title">Pilih ikon aplikasi</string>
-    <string name="icon_pick_choose_pack">Pilih paket ikon</string>
-    <string name="icon_pick_empty">Tidak ada ikon</string>
-    <string name="icon_pick_search_hint">Cari</string>
-    <string name="icon_save_failed">Gambar yang dipilih tidak dapat disimpan</string>
-    <string name="icon_source_app">Ikon aplikasi lain…</string>
-    <string name="icon_source_pack">Paket ikon…</string>
-    <string name="icon_source_photo">Foto…</string>
-    <string name="item_load_cloud">Pulihkan dari cloud</string>
-    <string name="item_load_cloud_sub">Muat cadangan Couchy terbaru dari Pesan Tersimpan di Telegram</string>
-    <string name="item_load_local">Pulihkan dari berkas lokal</string>
-    <string name="item_load_local_sub">Pilih cadangan JSON dari perangkat ini atau USB</string>
-    <string name="item_save_cloud">Simpan di cloud</string>
-    <string name="item_save_cloud_sub">Kirim cadangan ke Pesan Tersimpan di Telegram</string>
-    <string name="item_save_local">Simpan di perangkat</string>
-    <string name="item_save_local_sub">Tulis CouchyBackup.json ke Unduhan</string>
-    <string name="toast_backup_need_action">Tentukan save atau restore (lihat README).</string>
-    <string name="toast_cloud_load_fail">Gagal memuat dari Telegram</string>
-    <string name="toast_cloud_load_missing">Tidak ada cadangan Couchy di Pesan Tersimpan Telegram</string>
-    <string name="toast_cloud_save_fail">Gagal menyimpan ke Telegram</string>
-    <string name="toast_config_missing">Berkas cadangan tidak ditemukan: %1$s</string>
-    <string name="toast_config_saved_cloud">Konfigurasi disimpan di Pesan Tersimpan Telegram</string>
-    <string name="toast_config_saved_local">Disimpan ke Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">Disimpan ke %1$s</string>
     <string name="icon_source_library">Pilih dari pustaka</string>
     <string name="icon_library_search_hint">Cari nama ikon dalam bahasa Inggris</string>
     <string name="icon_library_loading">Memuat pustaka ikon…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan perintah yang dipilih, lalu ketuk Salin.</string>
     <string name="fire_home_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Buka Home on Fire, aktifkan layanan aksesibilitasnya, dan pilih Couchy Launcher sebagai aplikasi target.</string>
-    <string name="show_tv_inputs">Tampilkan masukan televisi</string>
-    <string name="tv_inputs">Masukan televisi</string>
-    <string name="tv_input_open_failed">Gunakan tombol Input pada remote TV Anda untuk membuka sumber ini.</string>
 </resources>

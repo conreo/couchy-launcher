@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">വീഡിയോ സ്ട്രീം ചെയ്യുന്നു</string>
     <string name="cat_games">ഗെയിമുകൾ</string>
     <string name="cat_music">സംഗീതം</string>
     <string name="cat_apps">ആപ്പുകൾ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">അർദ്ധരാത്രി</string>
     <string name="wp_aurora">അറോറ</string>
     <string name="wp_sunset">സൂര്യാസ്തമയം</string>
     <string name="wp_deep">ആഴത്തിലുള്ള</string>
     <string name="wp_charcoal">കരി</string>
-
     <!-- Common -->
     <string name="done">ചെയ്തു</string>
     <string name="save">സംരക്ഷിക്കുക</string>
@@ -22,12 +19,10 @@
     <string name="back">തിരികെ</string>
     <string name="off">ഓഫ്</string>
     <string name="minutes_short">%1$d മിനിറ്റ്</string>
-
     <!-- Status bar -->
     <string name="cd_network">നെറ്റ്വർക്ക്</string>
     <string name="cd_settings">ക്രമീകരണങ്ങൾ</string>
     <string name="cd_weather">കാലാവസ്ഥ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">തുറക്കുക</string>
     <string name="menu_reorder">ആപ്പ് ഓർഡർ മാറ്റുക</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">ആപ്പ് അടയ്‌ക്കുക</string>
     <string name="menu_app_info">ആപ്പ് വിവരം</string>
     <string name="menu_uninstall">അൺഇൻസ്റ്റാൾ ചെയ്യുക</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">ആപ്പ് തുറക്കാനായില്ല</string>
     <string name="toast_no_launchable">ആപ്പിന് സമാരംഭിക്കാവുന്ന സ്‌ക്രീൻ ഇല്ല</string>
     <string name="toast_no_store">ആപ്പ് സ്റ്റോർ ലഭ്യമല്ല - ആപ്പ് സ്വമേധയാ ഇൻസ്റ്റാൾ ചെയ്യുക</string>
     <string name="toast_no_picker">ഫയൽ പിക്കർ ആപ്പൊന്നും ലഭ്യമല്ല</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
     <string name="group_content">ഉള്ളടക്കം</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram എന്നതിൽ നിന്ന് ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല</string>
     <string name="toast_cloud_load_missing">Telegram സംരക്ഷിച്ച സന്ദേശങ്ങളിൽ Couchy ബാക്കപ്പൊന്നും കണ്ടെത്തിയില്ല</string>
     <string name="item_about">കുറിച്ച്</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ലേഔട്ട്</string>
     <string name="accent_color">ആക്സൻ്റ് നിറം</string>
@@ -172,17 +164,14 @@
     <string name="size_n">സാധാരണ</string>
     <string name="size_l">വലിയ</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ലോഞ്ച് ചെയ്യുന്നു · ⓘ ആപ്പ് വിവരം · ബിൻ അൺഇൻസ്റ്റാളുകൾ</string>
     <string name="no_section">വിഭാഗമില്ല</string>
     <string name="hidden_tag">മറഞ്ഞിരിക്കുന്നു</string>
-
     <!-- Settings: sections -->
     <string name="add_section">വിഭാഗം ചേർക്കുക</string>
     <string name="new_section">പുതിയ വിഭാഗം</string>
     <string name="rename_section">വിഭാഗത്തിൻ്റെ പേര് മാറ്റുക</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">മങ്ങുന്നു</string>
     <string name="dim_top_bottom">മുകളിലും താഴെയും</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">സ്ക്രീൻസേവർ</string>
     <string name="aerial_install_sub">ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല - പ്ലേ സ്റ്റോറിൽ നിന്ന് ഇത് നേടുക</string>
     <string name="aerial_open_sub">വീഡിയോകളും ക്രമീകരണങ്ങളും മാനേജ് ചെയ്യാൻ ആപ്പ് തുറക്കുക</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">സ്റ്റാറ്റസ് ബാർ കാണിക്കുക</string>
     <string name="show_statusbar_sub">മറച്ചിരിക്കുമ്പോൾ, അത് വെളിപ്പെടുത്തുന്നതിന് മുകളിലെ വരിയിൽ നിന്ന് മുകളിലേക്ക് അമർത്തുക (മെനു ക്രമീകരണങ്ങളും തുറക്കുന്നു)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">തീയതി</string>
     <string name="statusbar_glass">ഗ്ലാസ് പശ്ചാത്തലം</string>
     <string name="statusbar_glass_sub">സ്റ്റാറ്റസ് ഐക്കണുകൾക്ക് പിന്നിലെ പാനൽ, ഡോക്ക് പോലെ - വൃത്താകൃതിയിലുള്ള ക്രമീകരണം പിന്തുടരുന്നു</string>
+    <string name="show_tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ കാണിക്കുക</string>
+    <string name="tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ</string>
+    <string name="tv_input_open_failed">ഈ ഉറവിടം തുറക്കാൻ നിങ്ങളുടെ ടിവി റിമോട്ടിലെ ഇൻപുട്ട് ബട്ടൺ ഉപയോഗിക്കുക.</string>
     <string name="show_vpn_button">VPN ബട്ടൺ കാണിക്കുക</string>
     <string name="vpn_opens">VPN ബട്ടൺ തുറക്കുന്നു</string>
     <string name="vpn_system">സിസ്റ്റം VPN ക്രമീകരണങ്ങൾ</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ഒന്നുമില്ല (ഓരോ ആപ്പിൻ്റെയും സ്വന്തം ഐക്കൺ ഉപയോഗിക്കുക)</string>
     <string name="icon_pack_match_count">%2$d ആപ്പുകളുടെ %1$d പൊരുത്തപ്പെടുന്നു</string>
     <string name="icon_pack_empty">ഐക്കൺ പായ്ക്കുകളൊന്നും കണ്ടെത്തിയില്ല. F-Droid അല്ലെങ്കിൽ മറ്റെവിടെയെങ്കിലും നിന്ന് ഒരെണ്ണം ഇൻസ്റ്റാൾ ചെയ്യുക, തുടർന്ന് ഇങ്ങോട്ട് മടങ്ങുക.</string>
-
     <!-- Settings: about -->
     <string name="about_version">പതിപ്പ് 1.0</string>
     <string name="about_desc">Android TV, Google TV എന്നിവയ്‌ക്കായുള്ള ഭാരം കുറഞ്ഞ, ഒറ്റ സ്‌ക്രീൻ ലോഞ്ചർ. പരസ്യങ്ങളില്ല, ട്രാക്കിംഗില്ല, പശ്ചാത്തല സേവനങ്ങളില്ല.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">സജ്ജീകരണ വിസാർഡ് വീണ്ടും പ്രവർത്തിപ്പിക്കുക</string>
     <string name="rerun_wizard_confirm">സജ്ജീകരണ വിസാർഡ് വീണ്ടും പ്രവർത്തിപ്പിക്കണോ?</string>
     <string name="rerun_wizard_sub">ഡിഫോൾട്ട് ലോഞ്ചർ സജ്ജീകരണവും ആദ്യ റൺ നുറുങ്ങുകളും</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher എന്നതിലേക്ക് സ്വാഗതം</string>
     <string name="wizard_welcome_body">ഭാരം കുറഞ്ഞതും ഒറ്റ സ്‌ക്രീൻ ലോഞ്ചർ: നിങ്ങളുടെ ആപ്‌സ് വിഭാഗം അനുസരിച്ച് ഗ്രൂപ്പ് ചെയ്‌തിരിക്കുന്നു, നിങ്ങളുടെ സ്വന്തം വാൾപേപ്പർ, ക്ലോക്ക്, നെറ്റ്‌വർക്ക്, VPN എന്നിവയുള്ള ഒരു ക്ലീൻ സ്റ്റാറ്റസ് വരി.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">പകർത്തി.</string>
     <string name="fire_home_guide_manual_copy">തിരഞ്ഞെടുത്ത കമാൻഡ് സ്‌പർശിച്ച് പിടിക്കുക, തുടർന്ന് പകർത്തുക ടാപ്പുചെയ്യുക.</string>
     <string name="fire_home_guide_finish">ടിവിയിൽ, പൂർത്തിയായത് തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, തുറക്കുക Home on Fire തിരഞ്ഞെടുക്കുക, അതിൻ്റെ പ്രവേശനക്ഷമത സേവനം പ്രവർത്തനക്ഷമമാക്കുക, ടാർഗെറ്റ് ആപ്പായി Couchy Launcher തിരഞ്ഞെടുക്കുക.</string>
-    <string name="show_tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ കാണിക്കുക</string>
-    <string name="tv_inputs">ടെലിവിഷൻ ഇൻപുട്ടുകൾ</string>
-    <string name="tv_input_open_failed">ഈ ഉറവിടം തുറക്കാൻ നിങ്ങളുടെ ടിവി റിമോട്ടിലെ ഇൻപുട്ട് ബട്ടൺ ഉപയോഗിക്കുക.</string>
 </resources>

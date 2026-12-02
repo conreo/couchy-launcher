@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">የዥረት ቪዲዮ</string>
     <string name="cat_games">ጨዋታዎች</string>
     <string name="cat_music">ሙዚቃ</string>
     <string name="cat_apps">መተግበሪያዎች</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">እኩለ ሌሊት</string>
     <string name="wp_aurora">አውሮራ</string>
     <string name="wp_sunset">ጀንበር ስትጠልቅ</string>
     <string name="wp_deep">ጥልቅ</string>
     <string name="wp_charcoal">ከሰል</string>
-
     <!-- Common -->
     <string name="done">ተከናውኗል</string>
     <string name="save">አስቀምጥ</string>
@@ -22,12 +19,10 @@
     <string name="back">ተመለስ</string>
     <string name="off">ጠፍቷል</string>
     <string name="minutes_short">%1$d ደቂቃ</string>
-
     <!-- Status bar -->
     <string name="cd_network">አውታረ መረብ</string>
     <string name="cd_settings">ቅንብሮች</string>
     <string name="cd_weather">የአየር ሁኔታ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ክፈት</string>
     <string name="menu_reorder">የመተግበሪያ ቅደም ተከተል ለውጥ</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">መተግበሪያውን ዝጋ</string>
     <string name="menu_app_info">የመተግበሪያ መረጃ</string>
     <string name="menu_uninstall">አራግፍ</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">መተግበሪያን መክፈት አልተቻለም</string>
     <string name="toast_no_launchable">መተግበሪያ ምንም ሊጀመር የሚችል ማያ ገጽ የለውም</string>
     <string name="toast_no_store">የመተግበሪያ መደብር አይገኝም - መተግበሪያውን እራስዎ ይጫኑት።</string>
     <string name="toast_no_picker">ምንም ፋይል መራጭ መተግበሪያ አይገኝም</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ቅንብሮች</string>
     <string name="group_content">ይዘት</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">ከ Telegram መጫን አልተቻለም</string>
     <string name="toast_cloud_load_missing">በTelegram የተቀመጡ መልዕክቶች ውስጥ ምንም Couchy ምትኬ አልተገኘም።</string>
     <string name="item_about">ስለ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">አቀማመጥ</string>
     <string name="accent_color">የአነጋገር ቀለም</string>
@@ -172,17 +164,14 @@
     <string name="size_n">መደበኛ</string>
     <string name="size_l">ትልቅ</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ይጀምራል · ⓘ መተግበሪያ መረጃ · ቢን ማራገፎች</string>
     <string name="no_section">ክፍል የለም</string>
     <string name="hidden_tag">ተደብቋል</string>
-
     <!-- Settings: sections -->
     <string name="add_section">ክፍል ጨምር</string>
     <string name="new_section">አዲስ ክፍል</string>
     <string name="rename_section">ክፍልን እንደገና ይሰይሙ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">መፍዘዝ</string>
     <string name="dim_top_bottom">ከላይ እና ከታች</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ስክሪን ቆጣቢ</string>
     <string name="aerial_install_sub">አልተጫነም - ከፕሌይ ስቶር ያግኙት።</string>
     <string name="aerial_open_sub">ቪዲዮዎቹን እና ቅንብሮቹን ለማስተዳደር መተግበሪያውን ይክፈቱ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">የሁኔታ አሞሌ አሳይ</string>
     <string name="show_statusbar_sub">ሲደበቅ እሱን ለመግለጥ ከላይኛው ረድፍ ወደ ላይ ይጫኑ (MENU ደግሞ ቅንጅቶችን ይከፍታል)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">ቀን</string>
     <string name="statusbar_glass">የመስታወት ዳራ</string>
     <string name="statusbar_glass_sub">ከሁኔታ አዶዎች በስተጀርባ ያለው ፓነል፣ ልክ እንደ መትከያ - የዙሪያ ቅንብሩን ይከተላል</string>
+    <string name="show_tv_inputs">የቴሌቪዥን ግብዓቶችን አሳይ</string>
+    <string name="tv_inputs">የቴሌቪዥን ግብዓቶች</string>
+    <string name="tv_input_open_failed">ይህንን ምንጭ ለመክፈት በቲቪ የርቀት መቆጣጠሪያዎ ላይ ያለውን የግቤት ቁልፍ ይጠቀሙ።</string>
     <string name="show_vpn_button">የ VPN ቁልፍ አሳይ</string>
     <string name="vpn_opens">VPN ቁልፍ ይከፈታል።</string>
     <string name="vpn_system">የስርዓት VPN ቅንብሮች</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ምንም (የእያንዳንዱ መተግበሪያ የራሱን አዶ ይጠቀሙ)</string>
     <string name="icon_pack_match_count">ከ %2$d መተግበሪያዎች %1$d ጋር ይዛመዳል</string>
     <string name="icon_pack_empty">ምንም የአዶ ጥቅሎች አልተገኙም። አንዱን ከ F-Droid ወይም ሌላ ቦታ ይጫኑ፣ ከዚያ ወደዚህ ይመለሱ።</string>
-
     <!-- Settings: about -->
     <string name="about_version">ስሪት 1.0</string>
     <string name="about_desc">ለAndroid TV እና Google TV ቀላል ክብደት ያለው ባለ አንድ ስክሪን አስጀማሪ። ምንም ማስታወቂያ የለም፣ ምንም ክትትል የለም፣ ምንም የጀርባ አገልግሎት የለም።</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">የማዋቀር አዋቂን እንደገና ያሂዱ</string>
     <string name="rerun_wizard_confirm">የማዋቀር አዋቂውን እንደገና ያሂዱ?</string>
     <string name="rerun_wizard_sub">ነባሪ-አስጀማሪ ማዋቀር እና የመጀመሪያ አሂድ ጠቃሚ ምክሮች</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">እንኳን ወደ Couchy Launcher በደህና መጡ</string>
     <string name="wizard_welcome_body">ቀላል ክብደት ያለው ባለ አንድ ስክሪን አስጀማሪ፡ የእርስዎ መተግበሪያዎች በክፍል የተከፋፈሉ፣ የእራስዎ ልጣፍ እና ንጹህ የሁኔታ ረድፍ በሰዓት፣ አውታረ መረብ እና VPN።</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ተገልብጧል።</string>
     <string name="fire_home_guide_manual_copy">የተመረጠውን ትዕዛዝ ይንኩ እና ይያዙ እና ከዚያ ቅዳ የሚለውን ይንኩ።</string>
     <string name="fire_home_guide_finish">በቴሌቪዥኑ ላይ፣ ተከናውኗል የሚለውን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ ክፈት Home on Fire የሚለውን ምረጥ፣ የተደራሽነት አገልግሎቱን አንቃ እና Couchy Launcher እንደ ኢላማ መተግበሪያ ምረጥ።</string>
-    <string name="show_tv_inputs">የቴሌቪዥን ግብዓቶችን አሳይ</string>
-    <string name="tv_inputs">የቴሌቪዥን ግብዓቶች</string>
-    <string name="tv_input_open_failed">ይህንን ምንጭ ለመክፈት በቲቪ የርቀት መቆጣጠሪያዎ ላይ ያለውን የግቤት ቁልፍ ይጠቀሙ።</string>
 </resources>

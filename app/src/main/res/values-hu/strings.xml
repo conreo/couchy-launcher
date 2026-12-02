@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming videó</string>
     <string name="cat_games">Játékok</string>
     <string name="cat_music">Zene</string>
     <string name="cat_apps">Alkalmazások elemre</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Éjfél</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Naplemente</string>
     <string name="wp_deep">Mély</string>
     <string name="wp_charcoal">Faszén</string>
-
     <!-- Common -->
     <string name="done">Kész</string>
     <string name="save">Mentés</string>
@@ -22,12 +19,10 @@
     <string name="back">Vissza</string>
     <string name="off">Ki</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Hálózat</string>
     <string name="cd_settings">Beállítások elemre</string>
     <string name="cd_weather">Időjárás</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Nyissa meg</string>
     <string name="menu_reorder">Alkalmazások sorrendjének módosítása</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Zárja be az alkalmazást</string>
     <string name="menu_app_info">Alkalmazásinformációk</string>
     <string name="menu_uninstall">Eltávolítás</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Nem sikerült megnyitni az alkalmazást</string>
     <string name="toast_no_launchable">Az alkalmazásnak nincs indítható képernyője</string>
     <string name="toast_no_store">Az App Store nem érhető el – telepítse manuálisan az alkalmazást</string>
     <string name="toast_no_picker">Nem érhető el fájlválasztó alkalmazás</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Beállítások elemre</string>
     <string name="group_content">Tartalom</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Nem sikerült betölteni innen: Telegram</string>
     <string name="toast_cloud_load_missing">Nem található Couchy biztonsági másolat a Telegram mentett üzenetekben</string>
     <string name="item_about">Körülbelül</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Elrendezés</string>
     <string name="accent_color">Kiemelt szín</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normális</string>
     <string name="size_l">Nagy</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">A OK elindul · ⓘ alkalmazásinformáció · bin eltávolítások</string>
     <string name="no_section">nincs szakasz</string>
     <string name="hidden_tag">rejtett</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Szakasz hozzáadása</string>
     <string name="new_section">Új szakasz</string>
     <string name="rename_section">Szakasz átnevezése</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Sötétítés</string>
     <string name="dim_top_bottom">Felső és alsó</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Képernyővédő</string>
     <string name="aerial_install_sub">Nincs telepítve – szerezze be a Play Áruházból</string>
     <string name="aerial_open_sub">Nyissa meg az alkalmazást a videók és beállítások kezeléséhez</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Állapotsor megjelenítése</string>
     <string name="show_statusbar_sub">Ha rejtett, nyomja meg a Fel gombot a felső sorban, hogy felfedje (a MENU a beállításokat is megnyitja)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Dátum</string>
     <string name="statusbar_glass">Üveg háttér</string>
     <string name="statusbar_glass_sub">Az állapotikonok mögötti panel, mint a dokkoló, követi a kerekség beállítását</string>
+    <string name="show_tv_inputs">TV bemenetek megjelenítése</string>
+    <string name="tv_inputs">Televíziós bemenetek</string>
+    <string name="tv_input_open_failed">A forrás megnyitásához használja a TV távirányítóján található Bemenet gombot.</string>
     <string name="show_vpn_button">A VPN gomb megjelenítése</string>
     <string name="vpn_opens">A VPN gomb megnyílik</string>
     <string name="vpn_system">Rendszer VPN beállításai</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Nincs (mindegyik alkalmazás saját ikonját használja)</string>
     <string name="icon_pack_match_count">Megfelel a %1$d/%2$d alkalmazásoknak</string>
     <string name="icon_pack_empty">Nem található ikoncsomag. Telepítsen egyet a F-Droid-ról vagy máshonnan, majd térjen vissza ide.</string>
-
     <!-- Settings: about -->
     <string name="about_version">1.0 verzió</string>
     <string name="about_desc">Könnyű, egyképernyős indító a Android TV és Google TV számára. Nincsenek hirdetések, nincs nyomon követés, nincsenek háttérszolgáltatások.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Futtassa újra a telepítővarázslót</string>
     <string name="rerun_wizard_confirm">Futtassa újra a telepítővarázslót?</string>
     <string name="rerun_wizard_sub">Alapértelmezett indítóbeállítás és tippek az első futtatáshoz</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Üdvözli a Couchy Launcher</string>
     <string name="wizard_welcome_body">Könnyű, egyképernyős indító: az alkalmazásai szakaszok szerint csoportosítva, saját háttérkép, valamint tiszta állapotsor órával, hálózattal és VPN-val.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Másolva.</string>
     <string name="fire_home_guide_manual_copy">Érintse meg és tartsa lenyomva a kiválasztott parancsot, majd koppintson a Másolás elemre.</string>
     <string name="fire_home_guide_finish">A TV-n válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Home on Fire megnyitása lehetőséget, engedélyezze a kisegítő lehetőségeket, és válassza ki a Couchy Launcher alkalmazást célalkalmazásként.</string>
-    <string name="show_tv_inputs">TV bemenetek megjelenítése</string>
-    <string name="tv_inputs">Televíziós bemenetek</string>
-    <string name="tv_input_open_failed">A forrás megnyitásához használja a TV távirányítóján található Bemenet gombot.</string>
 </resources>

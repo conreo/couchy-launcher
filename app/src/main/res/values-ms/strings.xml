@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Menstrim video</string>
     <string name="cat_games">Permainan</string>
     <string name="cat_music">Muzik</string>
     <string name="cat_apps">Apl</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">tengah malam</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">matahari terbenam</string>
     <string name="wp_deep">Dalam</string>
     <string name="wp_charcoal">arang</string>
-
     <!-- Common -->
     <string name="done">Selesai</string>
     <string name="save">Jimat</string>
@@ -22,12 +19,10 @@
     <string name="back">belakang</string>
     <string name="off">Mati</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Rangkaian</string>
     <string name="cd_settings">tetapan</string>
     <string name="cd_weather">Cuaca</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Buka</string>
     <string name="menu_reorder">Tukar susunan apl</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Tutup apl</string>
     <string name="menu_app_info">Maklumat apl</string>
     <string name="menu_uninstall">Nyahpasang</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Tidak dapat membuka apl</string>
     <string name="toast_no_launchable">Apl tidak mempunyai skrin yang boleh dilancarkan</string>
     <string name="toast_no_store">App store tidak tersedia — pasang apl secara manual</string>
     <string name="toast_no_picker">Tiada apl pemilih fail tersedia</string>
-
     <!-- Settings: main -->
     <string name="settings_title">tetapan</string>
     <string name="group_content">kandungan</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Tidak dapat memuatkan dari Telegram</string>
     <string name="toast_cloud_load_missing">Tiada sandaran Couchy ditemui dalam Telegram Mesej Disimpan</string>
     <string name="item_about">Tentang</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Susun atur</string>
     <string name="accent_color">Warna aksen</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Biasalah</string>
     <string name="size_l">besar</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK dilancarkan · ⓘ maklumat apl · penyahpasangan tong</string>
     <string name="no_section">tiada seksyen</string>
     <string name="hidden_tag">tersembunyi</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Tambah bahagian</string>
     <string name="new_section">Bahagian baharu</string>
     <string name="rename_section">Namakan semula bahagian</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Peredupan</string>
     <string name="dim_top_bottom">Atas &amp; bawah</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Penjimat skrin</string>
     <string name="aerial_install_sub">Tidak dipasang — dapatkannya daripada Gedung Play</string>
     <string name="aerial_open_sub">Buka apl untuk mengurus video dan tetapannya</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Tunjukkan bar status</string>
     <string name="show_statusbar_sub">Apabila tersembunyi, tekan Atas dari baris atas untuk mendedahkannya (MENU juga membuka tetapan)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">tarikh</string>
     <string name="statusbar_glass">Latar belakang kaca</string>
     <string name="statusbar_glass_sub">Panel di belakang ikon status, seperti dok — mengikut tetapan kebulatan</string>
+    <string name="show_tv_inputs">Tunjukkan input televisyen</string>
+    <string name="tv_inputs">Input televisyen</string>
+    <string name="tv_input_open_failed">Gunakan butang Input pada alat kawalan jauh TV anda untuk membuka sumber ini.</string>
     <string name="show_vpn_button">Tunjukkan butang VPN.</string>
     <string name="vpn_opens">Butang VPN dibuka</string>
     <string name="vpn_system">Tetapan sistem VPN.</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Tiada (gunakan ikon setiap apl sendiri)</string>
     <string name="icon_pack_match_count">Padanan %1$d daripada apl %2$d.</string>
     <string name="icon_pack_empty">Tiada pek ikon ditemui. Pasang satu daripada F-Droid atau tempat lain, kemudian kembali ke sini.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versi 1.0</string>
     <string name="about_desc">Pelancar satu skrin yang ringan untuk Android TV dan Google TV. Tiada iklan, tiada penjejakan, tiada perkhidmatan latar belakang.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Jalankan wizard persediaan sekali lagi</string>
     <string name="rerun_wizard_confirm">Jalankan wizard persediaan sekali lagi?</string>
     <string name="rerun_wizard_sub">Persediaan pelancar lalai dan petua jalan pertama</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Selamat datang ke Couchy Launcher</string>
     <string name="wizard_welcome_body">Pelancar satu skrin yang ringan: apl anda dikumpulkan mengikut bahagian, kertas dinding anda sendiri dan baris status bersih dengan jam, rangkaian dan VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
     <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
-    <string name="show_tv_inputs">Tunjukkan input televisyen</string>
-    <string name="tv_inputs">Input televisyen</string>
-    <string name="tv_input_open_failed">Gunakan butang Input pada alat kawalan jauh TV anda untuk membuka sumber ini.</string>
 </resources>

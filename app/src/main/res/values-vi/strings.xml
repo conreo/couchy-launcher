@@ -189,7 +189,7 @@
     <string name="aerial_src_all">Tất cả</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Cộng đồng %1$d</string>
+    <string name="aerial_src_community">Cộng đồng %1$d</string>
     <string name="color_gradient">Dải màu</string>
     <string name="preset_label">Màu đặt trước</string>
     <string name="pick_video">Chọn video…</string>
@@ -242,6 +242,9 @@
     <string name="date_label">Ngày</string>
     <string name="statusbar_glass">Nền kính</string>
     <string name="statusbar_glass_sub">Bảng sau biểu tượng trạng thái, như dock — theo cài đặt độ bo tròn</string>
+    <string name="show_tv_inputs">Hiển thị đầu vào truyền hình</string>
+    <string name="tv_inputs">Đầu vào tivi</string>
+    <string name="tv_input_open_failed">Sử dụng nút Đầu vào trên điều khiển TV của bạn để mở nguồn này.</string>
     <string name="show_vpn_button">Hiện nút VPN</string>
     <string name="vpn_opens">Nút VPN mở</string>
     <string name="vpn_system">Cài đặt VPN hệ thống</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Đã sao chép.</string>
     <string name="fire_home_guide_manual_copy">Chạm và giữ lệnh đã chọn, sau đó chạm vào Sao chép.</string>
     <string name="fire_home_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Mở Home on Fire, bật dịch vụ trợ năng của nó và chọn Couchy Launcher làm ứng dụng đích.</string>
-    <string name="show_tv_inputs">Hiển thị đầu vào truyền hình</string>
-    <string name="tv_inputs">Đầu vào tivi</string>
-    <string name="tv_input_open_failed">Sử dụng nút Đầu vào trên điều khiển TV của bạn để mở nguồn này.</string>
 </resources>
