@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Видео дамжуулж байна</string>
     <string name="cat_games">Тоглоомууд</string>
     <string name="cat_music">Хөгжим</string>
     <string name="cat_apps">Програмууд</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Шөнө дунд</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Нар жаргах</string>
     <string name="wp_deep">Гүн</string>
     <string name="wp_charcoal">Нүүрс</string>
-
     <!-- Common -->
     <string name="done">Дууслаа</string>
     <string name="save">Хадгалах</string>
@@ -22,12 +19,10 @@
     <string name="back">Буцах</string>
     <string name="off">Унтраах</string>
     <string name="minutes_short">%1$d мин</string>
-
     <!-- Status bar -->
     <string name="cd_network">Сүлжээ</string>
     <string name="cd_settings">Тохиргоо</string>
     <string name="cd_weather">Цаг агаар</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Нээлттэй</string>
     <string name="menu_reorder">Програмын дарааллыг өөрчлөх</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Програмыг хаа</string>
     <string name="menu_app_info">Програмын мэдээлэл</string>
     <string name="menu_uninstall">Устгах</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Програмыг нээж чадсангүй</string>
     <string name="toast_no_launchable">Апп-д эхлүүлэх боломжтой дэлгэц байхгүй байна</string>
     <string name="toast_no_store">Апп дэлгүүр байхгүй — програмыг гараар суулгана уу</string>
     <string name="toast_no_picker">Файл сонгогч програм байхгүй байна</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Тохиргоо</string>
     <string name="group_content">Агуулга</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram-аас ачаалж чадсангүй</string>
     <string name="toast_cloud_load_missing">Telegram Хадгалсан Мессеж дотор Couchy нөөц олдсонгүй</string>
     <string name="item_about">тухай</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Зохион байгуулалт</string>
     <string name="accent_color">Өргөлтийн өнгө</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Ердийн</string>
     <string name="size_l">Том</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK эхлүүлнэ · ⓘ програмын мэдээлэл · хогийн савыг устгадаг</string>
     <string name="no_section">хэсэг байхгүй</string>
     <string name="hidden_tag">далд</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Хэсэг нэмэх</string>
     <string name="new_section">Шинэ хэсэг</string>
     <string name="rename_section">Хэсгийн нэрийг өөрчлөх</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Бүдгэрэх</string>
     <string name="dim_top_bottom">Дээд ба доод</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Дэлгэц амраагч</string>
     <string name="aerial_install_sub">Суулгаагүй байна - Play Store-оос аваарай</string>
     <string name="aerial_open_sub">Видео болон тохиргоог нь удирдахын тулд програмыг нээнэ үү</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Статус мөрийг харуулах</string>
     <string name="show_statusbar_sub">Нуусан үед дээд эгнээний Дээш товчийг дарж нээнэ үү (ЦЭС мөн тохиргоог нээнэ)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Огноо</string>
     <string name="statusbar_glass">Шилэн дэвсгэр</string>
     <string name="statusbar_glass_sub">Док гэх мэт төлөвийн дүрсний ард байрлах самбар нь бөөрөнхий тохиргоог дагадаг</string>
+    <string name="show_tv_inputs">Телевизийн оролтыг харуулах</string>
+    <string name="tv_inputs">Телевизийн оролтууд</string>
+    <string name="tv_input_open_failed">Энэ эх сурвалжийг нээхийн тулд ТВ-ийн удирдлага дээрх Оруулах товчийг ашиглана уу.</string>
     <string name="show_vpn_button">VPN товчийг харуулах</string>
     <string name="vpn_opens">VPN товчлуур нээгдэнэ</string>
     <string name="vpn_system">Системийн VPN тохиргоо</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Байхгүй (апп тус бүрийн өөрийн дүрсийг ашиглах)</string>
     <string name="icon_pack_match_count">%2$d програмын %1$d-тай таарч байна</string>
     <string name="icon_pack_empty">Ямар ч дүрсний багц олдсонгүй. F-Droid эсвэл өөр газраас нэгийг суулгаад энд буцаж ирээрэй.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Хувилбар 1.0</string>
     <string name="about_desc">Android TV болон Google TV-д зориулсан хөнгөн жинтэй, нэг дэлгэцтэй эхлүүлэгч. Зар сурталчилгаа байхгүй, мөрдөхгүй, суурь үйлчилгээ байхгүй.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Тохируулгын хөтөчийг дахин ажиллуулна уу</string>
     <string name="rerun_wizard_confirm">Тохируулгын хөтөчийг дахин ажиллуулах уу?</string>
     <string name="rerun_wizard_sub">Өгөгдмөл эхлүүлэгчийн тохиргоо болон анх удаа ажиллуулах зөвлөмжүүд</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher-д тавтай морил</string>
     <string name="wizard_welcome_body">Хөнгөн жинтэй, нэг дэлгэцтэй эхлүүлэгч: хэсэгчлэн бүлэглэсэн програмууд, өөрийн дэлгэцийн зураг, цаг, сүлжээ болон VPN бүхий цэвэр статусын мөр.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Хууллаа.</string>
     <string name="fire_home_guide_manual_copy">Сонгосон командыг удаан дарж, дараа нь Хуулахыг товшино уу.</string>
     <string name="fire_home_guide_finish">On the TV, select Done. Couchy зөвшөөрлийг баталгаажуулах үед Нээлттэй Home on Fire-г сонгоод, түүний хүртээмжийн үйлчилгээг идэвхжүүлж, зорилтот апп болгон Couchy Launcher-г сонгоно уу.</string>
-    <string name="show_tv_inputs">Телевизийн оролтыг харуулах</string>
-    <string name="tv_inputs">Телевизийн оролтууд</string>
-    <string name="tv_input_open_failed">Энэ эх сурвалжийг нээхийн тулд ТВ-ийн удирдлага дээрх Оруулах товчийг ашиглана уу.</string>
 </resources>
