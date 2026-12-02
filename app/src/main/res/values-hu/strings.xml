@@ -380,6 +380,7 @@
     <string name="app_content_preview">Az alkalmazásokból származó tartalom előnézete</string>
     <string name="app_content_preview_toggle">Alkalmazástartalom előnézetének engedélyezése</string>
     <string name="app_content_preview_desc">A kiemelt alkalmazás által megosztott filmek és tévéműsorok megjelenítése. A kiválasztott háttérkép látható marad, ha nem érhető el előnézet.</string>
+    <string name="wizard_content_preview_help">Csak a tartalom előnézetét támogató alkalmazások jeleníthetnek meg film- és tévéműalkotásokat kiemelve. Ez a demó minta grafikát használ.</string>
     <string name="app_content_preview_trailers">Előzetesek lejátszása</string>
     <string name="app_content_preview_mute">Előzetesek némítása</string>
     <string name="app_content_preview_mute_desc">Elnémítja az automatikusan lejátszott előzeteseket. A OK-val kezdődő előzetesek hanggal játszanak.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Előfordulhat, hogy egyes YouTube videók még mindig tartalmaznak feliratot, ha ez a beállítás ki van kapcsolva.</string>
     <string name="trailer_subtitles_language">Felirat nyelve</string>
     <string name="trailer_fallback">Keresse meg a hiányzó pótkocsikat</string>
-    <string name="trailer_fallback_desc">Használja a TMDB és a YouTube billentyűket, ha egy alkalmazás nem biztosít előzetest.</string>
-    <string name="trailer_fallback_credential">TMDB API-kulcs</string>
+    <string name="trailer_fallback_desc">Keressen hiányzó előzeteseket a Cinemetával. A TMDB gomb nem kötelező, és egy második keresést ad hozzá.</string>
+    <string name="trailer_fallback_credential">TMDB API-kulcs (opcionális)</string>
     <string name="trailer_fallback_credential_desc">Másolja ki az API kulcsot (nem az API Read Access Tokent) a TMDB beállításaiból. Az eltávolításhoz mentsen el egy üres mezőt.</string>
     <string name="tmdb_phone_setup">Állítsa be a TMDB-t a telefonjával</string>
     <string name="tmdb_phone_setup_steps">Szkennelje be a TMDB megnyitásához, és másolja ki az API-kulcs feliratú értéket. Az API Read Access Token egy külön mező. Ezután nyissa meg a TMDB API kulcs mezőt a tévén, és illessze be a párosított Google TV telefon távirányítójával.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Jelenlegi időjárás</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgetek</string>
+    <string name="show_widgets">Widgetek megjelenítése</string>
     <string name="camera_preview_workflow">Kamera-előnézet automatizálása</string>
     <string name="camera_preview_trigger_device">Eseményt indító eszköz kiválasztása</string>
     <string name="camera_preview_no_trigger_events">Ehhez az eszközhöz nincs támogatott indítóesemény.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Másolva.</string>
     <string name="fire_home_guide_manual_copy">Érintse meg és tartsa lenyomva a kiválasztott parancsot, majd koppintson a Másolás elemre.</string>
     <string name="fire_home_guide_finish">A TV-n válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Home on Fire megnyitása lehetőséget, engedélyezze a kisegítő lehetőségeket, és válassza ki a Couchy Launcher alkalmazást célalkalmazásként.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Visszaállít egy Couchy biztonsági másolatot?</string>
+    <string name="wizard_restore_no">Nem, folytassa a beállítással</string>
+    <string name="wizard_restore_yes">Igen, állítsa vissza a beállításokat</string>
+    <string name="wizard_customize_title">Hogyan szeretné beállítani a Couchy-t?</string>
+    <string name="wizard_customize">Az indító testreszabása</string>
+    <string name="wizard_use_defaults">Használja az alapértelmezett beállításokat</string>
+    <string name="wizard_layout_title">Válassza ki a kezdőképernyő elrendezését</string>
+    <string name="wizard_show_app_labels">Alkalmazáscímkék megjelenítése</string>
+    <string name="app_labels_description">Megjeleníti az alkalmazás nevét az ikonja alatt szalaghirdetés nélküli csempéken.</string>
+    <string name="wizard_apps_title">Rendszerezze alkalmazásait</string>
+    <string name="wizard_apps_help">Tartsa meg a jelenlegi szakaszokat és alkalmazások sorrendjét, vagy rendezze át újra a telepített alkalmazásokat.</string>
+    <string name="wizard_smart_home_title">Csatlakozás Home Assistant</string>
+    <string name="wizard_smart_home_help">Párosítsa telefonjával, és válassza ki kedvenceit. Később beállíthat speciális vezérlőket az Intelligens otthonban.</string>
+    <string name="wizard_widgets_help">Válassza ki a hozzáadni kívánt modulokat. Később megváltoztathatja megjelenésüket és elrendezésüket a Widgetekben. A modulok élő tartalmat jelenítenek meg, ha a beállítás befejeződött.</string>
+    <string name="wizard_home_preview">Kezdőképernyő előnézete</string>
+    <string name="wizard_review_backup">Tekintse át és készítsen biztonsági másolatot a beállításokról</string>
+    <string name="wizard_backup_help">Mentse el ezeket a beállításokat helyileg vagy a Telegram-ba, vagy folytassa az Otthoni beállításokkal.</string>
+    <string name="wizard_skip_backup">Biztonsági mentés kihagyása</string>
+    <string name="wizard_cloud_unavailable">A Telegram felhőalapú biztonsági mentés nem érhető el ezen a builden.</string>
+    <string name="wizard_stay_couchy">A Couchy maradjon a kezdőképernyő indítójaként</string>
+    <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
+    <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
+    <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
 </resources>
