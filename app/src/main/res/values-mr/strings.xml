@@ -380,6 +380,7 @@
     <string name="app_content_preview">ॲप्समधील सामग्रीचे पूर्वावलोकन करा</string>
     <string name="app_content_preview_toggle">ॲप सामग्री पूर्वावलोकन सक्षम करा</string>
     <string name="app_content_preview_desc">हायलाइट केलेल्या ॲपद्वारे शेअर केलेले चित्रपट आणि टीव्ही आर्टवर्क दाखवा. कोणतेही पूर्वावलोकन उपलब्ध नसताना तुमचा निवडलेला वॉलपेपर दृश्यमान राहतो.</string>
+    <string name="wizard_content_preview_help">केवळ सामग्री पूर्वावलोकनांना समर्थन देणारे ॲप्स हायलाइट केल्यावर चित्रपट आणि टीव्ही कलाकृती दर्शवू शकतात. हा डेमो नमुना कलाकृती वापरतो.</string>
     <string name="app_content_preview_trailers">ट्रेलर प्ले करा</string>
     <string name="app_content_preview_mute">ट्रेलर निःशब्द करा</string>
     <string name="app_content_preview_mute_desc">आपोआप प्ले होणारे ट्रेलर म्यूट करते. तुम्ही OK ने सुरू केलेले ट्रेलर आवाजाने प्ले करतात.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">हे सेटिंग बंद असताना काही YouTube व्हिडिओ अजूनही उपशीर्षके दर्शवू शकतात.</string>
     <string name="trailer_subtitles_language">उपशीर्षक भाषा</string>
     <string name="trailer_fallback">गहाळ ट्रेलर शोधा</string>
-    <string name="trailer_fallback_desc">जेव्हा ॲप ट्रेलर पुरवत नाही तेव्हा TMDB आणि YouTube वापरा.</string>
-    <string name="trailer_fallback_credential">TMDB API की</string>
+    <string name="trailer_fallback_desc">Cinemeta सह गहाळ ट्रेलर शोधा. एक TMDB की पर्यायी आहे आणि दुसरी लुकअप जोडते.</string>
+    <string name="trailer_fallback_credential">TMDB API की (पर्यायी)</string>
     <string name="trailer_fallback_credential_desc">तुमच्या TMDB सेटिंग्जमधून API की (एपीआय रीड ॲक्सेस टोकन नाही) कॉपी करा. ते काढण्यासाठी रिक्त फील्ड जतन करा.</string>
     <string name="tmdb_phone_setup">तुमच्या फोनसह TMDB सेट करा</string>
     <string name="tmdb_phone_setup_steps">TMDB उघडण्यासाठी स्कॅन करा आणि API की लेबल केलेले मूल्य कॉपी करा. API Read Access टोकन हे एक वेगळे फील्ड आहे. नंतर टीव्हीवर TMDB API की फील्ड उघडा आणि जोडलेले Google TV फोन रिमोट वापरून पेस्ट करा.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">सध्याचे हवामान</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">विजेट्स</string>
+    <string name="show_widgets">विजेट दाखवा</string>
     <string name="camera_preview_workflow">कॅमेरा पूर्वदृश्य कार्यप्रवाह</string>
     <string name="camera_preview_trigger_device">ट्रिगर डिव्हाइस निवडा</string>
     <string name="camera_preview_no_trigger_events">या डिव्हाइससाठी समर्थित ट्रिगर इव्हेंट नाहीत.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">कॉपी केले.</string>
     <string name="fire_home_guide_manual_copy">निवडलेल्या आदेशाला स्पर्श करा आणि धरून ठेवा, नंतर कॉपी करा वर टॅप करा.</string>
     <string name="fire_home_guide_finish">टीव्हीवर, पूर्ण झाले निवडा. जेव्हा Couchy परवानगीची पडताळणी करते, तेव्हा उघडा Home on Fire निवडा, तिची प्रवेशयोग्यता सेवा सक्षम करा आणि लक्ष्य ॲप म्हणून Couchy Launcher निवडा.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy बॅकअप रिस्टोअर करायचा?</string>
+    <string name="wizard_restore_no">नाही, सेटअप सुरू ठेवा</string>
+    <string name="wizard_restore_yes">होय, सेटिंग्ज पुनर्संचयित करा</string>
+    <string name="wizard_customize_title">तुम्हाला Couchy कसे सेट करायचे आहे?</string>
+    <string name="wizard_customize">माझे लाँचर सानुकूलित करा</string>
+    <string name="wizard_use_defaults">डीफॉल्ट सेटिंग्ज वापरा</string>
+    <string name="wizard_layout_title">होम स्क्रीनचा लेआउट निवडा</string>
+    <string name="wizard_show_app_labels">ॲप लेबल दाखवा</string>
+    <string name="app_labels_description">बॅनरशिवाय टाइलवर ॲपचे नाव त्याच्या चिन्हाखाली दाखवते.</string>
+    <string name="wizard_apps_title">तुमचे ॲप्स व्यवस्थापित करा</string>
+    <string name="wizard_apps_help">वर्तमान विभाग आणि ॲप ऑर्डर ठेवा किंवा तुमचे इंस्टॉल केलेले ॲप्स पुन्हा क्रमाने लावा.</string>
+    <string name="wizard_smart_home_title">कनेक्ट करा Home Assistant</string>
+    <string name="wizard_smart_home_help">तुमच्या फोनसह पेअर करा आणि आवडी निवडा. तुम्ही स्मार्ट होममध्ये नंतर प्रगत नियंत्रणे सेट करू शकता.</string>
+    <string name="wizard_widgets_help">येथे जोडण्यासाठी विजेट निवडा. तुम्ही नंतर विजेट्समध्ये त्यांचे स्वरूप आणि लेआउट बदलू शकता. सेटअप पूर्ण झाल्यावर तुमचे विजेट थेट सामग्री दाखवतील.</string>
+    <string name="wizard_home_preview">होम स्क्रीन पूर्वावलोकन</string>
+    <string name="wizard_review_backup">तुमच्या सेटिंग्जचे पुनरावलोकन करा आणि बॅकअप घ्या</string>
+    <string name="wizard_backup_help">या सेटिंग्ज स्थानिक पातळीवर किंवा Telegram मध्ये सेव्ह करा किंवा होम सेटअप सुरू ठेवा.</string>
+    <string name="wizard_skip_backup">बॅकअप वगळा</string>
+    <string name="wizard_cloud_unavailable">Telegram क्लाउड बॅकअप या बिल्डवर अनुपलब्ध आहे.</string>
+    <string name="wizard_stay_couchy">होम स्क्रीन लाँचर म्हणून Couchy ठेवा</string>
+    <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
+    <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
+    <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
 </resources>
