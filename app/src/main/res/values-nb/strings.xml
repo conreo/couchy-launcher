@@ -380,6 +380,7 @@
     <string name="app_content_preview">Forhåndsvis innhold fra apper</string>
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning av appinnhold</string>
     <string name="app_content_preview_desc">Vis film- og TV-kunstverk delt av den uthevede appen. Bakgrunnen du har valgt forblir synlig når ingen forhåndsvisning er tilgjengelig.</string>
+    <string name="wizard_content_preview_help">Bare apper som støtter forhåndsvisning av innhold kan vise film- og TV-grafikk når de er uthevet. Denne demoen bruker eksempler på kunstverk.</string>
     <string name="app_content_preview_trailers">Spill trailere</string>
     <string name="app_content_preview_mute">Demp trailere</string>
     <string name="app_content_preview_mute_desc">Demper trailere som spilles av automatisk. Trailere du starter med OK leker med lyd.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Noen YouTube-videoer kan fortsatt vise undertekster når denne innstillingen er av.</string>
     <string name="trailer_subtitles_language">Undertekstspråk</string>
     <string name="trailer_fallback">Finn manglende tilhengere</string>
-    <string name="trailer_fallback_desc">Bruk TMDB og YouTube når en app ikke har tilhenger.</string>
-    <string name="trailer_fallback_credential">TMDB API-nøkkel</string>
+    <string name="trailer_fallback_desc">Se etter manglende trailere med Cinemeta. En TMDB-tast er valgfri og legger til et nytt oppslag.</string>
+    <string name="trailer_fallback_credential">TMDB API-nøkkel (valgfritt)</string>
     <string name="trailer_fallback_credential_desc">Kopier API-nøkkelen (ikke API-lesetilgangstoken) fra TMDB-innstillingene. Lagre et tomt felt for å fjerne det.</string>
     <string name="tmdb_phone_setup">Sett opp TMDB med telefonen</string>
     <string name="tmdb_phone_setup_steps">Skann for å åpne TMDB og kopier verdien merket API-nøkkel. API-lesetilgangstoken er et eget felt. Åpne deretter TMDB API-nøkkelfeltet på TV-en og lim inn med den sammenkoblede Google TV-telefonfjernkontrollen.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Nåværende vær</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Vis widgets</string>
     <string name="camera_preview_workflow">Automatisk kameraforhåndsvisning</string>
     <string name="camera_preview_trigger_device">Velg utløserenhet</string>
     <string name="camera_preview_no_trigger_events">Ingen støttede utløserhendelser for denne enheten.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Kopiert.</string>
     <string name="fire_home_guide_manual_copy">Trykk og hold den valgte kommandoen, og trykk deretter på Kopier.</string>
     <string name="fire_home_guide_finish">Velg Ferdig på TV-en. Når Couchy bekrefter tillatelsen, velg Åpne Home on Fire, aktiver tilgjengelighetstjenesten og velg Couchy Launcher som målappen.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Gjenopprette en Couchy-sikkerhetskopi?</string>
+    <string name="wizard_restore_no">Nei, fortsett med oppsettet</string>
+    <string name="wizard_restore_yes">Ja, gjenopprett innstillinger</string>
+    <string name="wizard_customize_title">Hvordan vil du sette opp Couchy?</string>
+    <string name="wizard_customize">Tilpass startprogrammet mitt</string>
+    <string name="wizard_use_defaults">Bruk standardinnstillinger</string>
+    <string name="wizard_layout_title">Velg oppsettet for startskjermen</string>
+    <string name="wizard_show_app_labels">Vis appetiketter</string>
+    <string name="app_labels_description">Viser appnavnet under ikonet på fliser uten banner.</string>
+    <string name="wizard_apps_title">Organiser appene dine</string>
+    <string name="wizard_apps_help">Behold gjeldende seksjoner og apprekkefølge, eller omorganiser de installerte appene dine.</string>
+    <string name="wizard_smart_home_title">Koble til Home Assistant</string>
+    <string name="wizard_smart_home_help">Par med telefonen din og velg favoritter. Du kan sette opp avanserte kontroller i Smart home senere.</string>
+    <string name="wizard_widgets_help">Velg widgets å legge til her. Du kan endre utseende og layout i Widgets senere. Dine widgeter vil vise direkteinnhold når oppsettet er fullført.</string>
+    <string name="wizard_home_preview">Forhåndsvisning av startskjermen</string>
+    <string name="wizard_review_backup">Se gjennom og sikkerhetskopier innstillingene dine</string>
+    <string name="wizard_backup_help">Lagre disse innstillingene lokalt eller til Telegram, eller fortsett til hjemmeoppsett.</string>
+    <string name="wizard_skip_backup">Hopp over sikkerhetskopiering</string>
+    <string name="wizard_cloud_unavailable">Telegram skysikkerhetskopiering er utilgjengelig på denne versjonen.</string>
+    <string name="wizard_stay_couchy">Behold Couchy som startskjermstarter</string>
+    <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
+    <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
+    <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
 </resources>
