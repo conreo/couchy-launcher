@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming videa</string>
     <string name="cat_games">Igre</string>
     <string name="cat_music">Glazba</string>
     <string name="cat_apps">aplikacije</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Ponoć</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Zalazak sunca</string>
     <string name="wp_deep">duboko</string>
     <string name="wp_charcoal">Drveni ugljen</string>
-
     <!-- Common -->
     <string name="done">Gotovo</string>
     <string name="save">spremiti</string>
@@ -22,12 +19,10 @@
     <string name="back">natrag</string>
     <string name="off">Isključeno</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">mreža</string>
     <string name="cd_settings">postavke</string>
     <string name="cd_weather">Vrijeme</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Otvoreno</string>
     <string name="menu_reorder">Promjena redoslijeda aplikacija</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Zatvorite aplikaciju</string>
     <string name="menu_app_info">Informacije o aplikaciji</string>
     <string name="menu_uninstall">Deinstaliraj</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Nije moguće otvoriti aplikaciju</string>
     <string name="toast_no_launchable">Aplikacija nema zaslon za pokretanje</string>
     <string name="toast_no_store">Trgovina aplikacija nije dostupna — instalirajte aplikaciju ručno</string>
     <string name="toast_no_picker">Nije dostupna aplikacija za odabir datoteka</string>
-
     <!-- Settings: main -->
     <string name="settings_title">postavke</string>
     <string name="group_content">Sadržaj</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Nije moguće učitati iz Telegram</string>
     <string name="toast_cloud_load_missing">Couchy sigurnosna kopija nije pronađena u Telegram spremljenim porukama</string>
     <string name="item_about">O</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Izgled</string>
     <string name="accent_color">Boja akcenta</string>
@@ -172,17 +164,14 @@
     <string name="size_n">normalno</string>
     <string name="size_l">velika</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK pokreće · ⓘ informacije o aplikaciji · deinstaliranja spremnika</string>
     <string name="no_section">nema odjeljka</string>
     <string name="hidden_tag">skriveni</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Dodaj odjeljak</string>
     <string name="new_section">Novi odjeljak</string>
     <string name="rename_section">Preimenuj odjeljak</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Zatamnjenje</string>
     <string name="dim_top_bottom">Vrh &amp; dno</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Čuvar zaslona</string>
     <string name="aerial_install_sub">Nije instalirano — preuzmite ga iz Trgovine Play</string>
     <string name="aerial_open_sub">Otvorite aplikaciju za upravljanje njezinim videozapisima i postavkama</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Prikaži statusnu traku</string>
     <string name="show_statusbar_sub">Kada je skriven, pritisnite Gore iz gornjeg retka da biste ga otkrili (IZBORNIK također otvara postavke)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Datum</string>
     <string name="statusbar_glass">Staklena pozadina</string>
     <string name="statusbar_glass_sub">Ploča iza statusnih ikona, poput priključne stanice — prati postavku zaobljenosti</string>
+    <string name="show_tv_inputs">Prikaži televizijske ulaze</string>
+    <string name="tv_inputs">Televizijski ulazi</string>
+    <string name="tv_input_open_failed">Za otvaranje ovog izvora upotrijebite gumb Ulaz na daljinskom upravljaču TV-a.</string>
     <string name="show_vpn_button">Prikaži gumb VPN.</string>
     <string name="vpn_opens">Otvara se gumb VPN.</string>
     <string name="vpn_system">Postavke sustava VPN.</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Ništa (koristite vlastitu ikonu svake aplikacije)</string>
     <string name="icon_pack_match_count">Odgovara %1$d od %2$d aplikacija</string>
     <string name="icon_pack_empty">Nema pronađenih paketa ikona. Instalirajte jedan iz F-Droid ili negdje drugdje, a zatim se vratite ovamo.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Verzija 1.0</string>
     <string name="about_desc">Lagani pokretač s jednim zaslonom za Android TV i Google TV. Nema oglasa, nema praćenja, nema pozadinskih usluga.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Ponovno pokrenite čarobnjaka za postavljanje</string>
     <string name="rerun_wizard_confirm">Ponovno pokrenuti čarobnjaka za postavljanje?</string>
     <string name="rerun_wizard_sub">Postavljanje zadanog pokretača i savjeti za prvo pokretanje</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Dobrodošli u Couchy Launcher</string>
     <string name="wizard_welcome_body">Lagani pokretač na jednom zaslonu: vaše aplikacije grupirane po odjeljcima, vaša vlastita pozadina i čisti red statusa sa satom, mrežom i VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu naredbu, zatim dodirnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dopuštenje, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
-    <string name="show_tv_inputs">Prikaži televizijske ulaze</string>
-    <string name="tv_inputs">Televizijski ulazi</string>
-    <string name="tv_input_open_failed">Za otvaranje ovog izvora upotrijebite gumb Ulaz na daljinskom upravljaču TV-a.</string>
 </resources>
