@@ -380,6 +380,7 @@
     <string name="app_content_preview">Ilovalardagi kontentni oldindan ko\'rish</string>
     <string name="app_content_preview_toggle">Ilova kontentini oldindan ko‘rishni yoqish</string>
     <string name="app_content_preview_desc">Ajratilgan ilova tomonidan baham koʻrilgan film va teledasturlarni koʻrsatish. Tanlangan fon rasmi oldindan ko‘rish imkoni bo‘lmaganda ko‘rinadigan bo‘lib qoladi.</string>
+    <string name="wizard_content_preview_help">Faqat kontentni oldindan ko\'rishni qo\'llab-quvvatlaydigan ilovalar ajratib ko\'rsatilganda film va TV san\'at asarlarini ko\'rsatishi mumkin. Bu demo namuna sanʼat asaridan foydalanadi.</string>
     <string name="app_content_preview_trailers">Treylerlarni o\'ynang</string>
     <string name="app_content_preview_mute">Treylerlar ovozini o\'chirish</string>
     <string name="app_content_preview_mute_desc">Avtomatik o\'ynaladigan treylerlarning ovozini o\'chiradi. OK bilan boshlangan treylerlar ovoz bilan ijro etiladi.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Bu sozlama oʻchirilgan boʻlsa ham, baʼzi YouTube videolarida taglavhalar koʻrsatilishi mumkin.</string>
     <string name="trailer_subtitles_language">Subtitr tili</string>
     <string name="trailer_fallback">Yo\'qolgan treylerlarni toping</string>
-    <string name="trailer_fallback_desc">Ilova treyler bermasa, TMDB va YouTube dan foydalaning.</string>
-    <string name="trailer_fallback_credential">TMDB API kaliti</string>
+    <string name="trailer_fallback_desc">Cinemeta bilan etishmayotgan treylerlarni qidiring. TMDB tugmasi ixtiyoriy va ikkinchi qidiruvni qo\'shadi.</string>
+    <string name="trailer_fallback_credential">TMDB API kaliti (ixtiyoriy)</string>
     <string name="trailer_fallback_credential_desc">TMDB sozlamalaringizdan API kalitini (API oʻqishga kirish tokeni emas) nusxa oling. O\'chirish uchun bo\'sh maydonni saqlang.</string>
     <string name="tmdb_phone_setup">Telefoningiz bilan TMDB ni sozlang</string>
     <string name="tmdb_phone_setup_steps">TMDB ni ochish uchun skanerlang va API kaliti bilan belgilangan qiymatdan nusxa oling. API Read Access Token alohida maydondir. Keyin televizorda TMDB API kalit maydonini oching va ulangan Google TV telefon pultidan foydalanib joylashtiring.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Hozirgi ob-havo</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Vidjetlar</string>
+    <string name="show_widgets">Vidjetlarni ko\'rsatish</string>
     <string name="camera_preview_workflow">Kamera ko‘rigini ishga tushirish</string>
     <string name="camera_preview_trigger_device">Ishga tushiruvchi qurilmani tanlang</string>
     <string name="camera_preview_no_trigger_events">Bu qurilmada qo‘llab-quvvatlanadigan hodisalar yo‘q.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Ko‘chirildi.</string>
     <string name="fire_home_guide_manual_copy">Tanlangan buyruqni bosing va ushlab turing, so‘ng Nusxa olish ga teging.</string>
     <string name="fire_home_guide_finish">Televizorda Bajarildi-ni tanlang. Couchy ruxsatni tekshirganda, Ochish Home on Fire ni tanlang, uning qulaylik xizmatini yoqing va maqsadli ilova sifatida Couchy Launcher ni tanlang.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy zaxira nusxasi tiklansinmi?</string>
+    <string name="wizard_restore_no">Yo\'q, sozlashni davom eting</string>
+    <string name="wizard_restore_yes">Ha, sozlamalarni tiklang</string>
+    <string name="wizard_customize_title">Couchy qanday sozlanmoqchi?</string>
+    <string name="wizard_customize">Mening ishga tushirgichimni sozlang</string>
+    <string name="wizard_use_defaults">Standart sozlamalardan foydalaning</string>
+    <string name="wizard_layout_title">Asosiy ekranning tartibini tanlang</string>
+    <string name="wizard_show_app_labels">Ilova yorliqlarini ko\'rsatish</string>
+    <string name="app_labels_description">Ilova nomini bannersiz plitkalardagi belgisi ostida ko‘rsatadi.</string>
+    <string name="wizard_apps_title">Ilovalaringizni tartibga soling</string>
+    <string name="wizard_apps_help">Joriy bo\'limlar va ilovalar tartibini saqlang yoki o\'rnatilgan ilovalarni qayta tartiblang.</string>
+    <string name="wizard_smart_home_title">Ulanish Home Assistant</string>
+    <string name="wizard_smart_home_help">Telefoningiz bilan ulang va sevimlilarni tanlang. Keyinchalik Smart uyda kengaytirilgan boshqaruvlarni sozlashingiz mumkin.</string>
+    <string name="wizard_widgets_help">Bu yerga qo‘shiladigan vidjetlarni tanlang. Keyinchalik Vidjetlarda ularning koʻrinishi va tartibini oʻzgartirishingiz mumkin. Sozlash tugallangach, vidjetlaringiz jonli kontentni ko‘rsatadi.</string>
+    <string name="wizard_home_preview">Bosh ekranni oldindan ko\'rish</string>
+    <string name="wizard_review_backup">Sozlamalaringizni ko\'rib chiqing va zaxiralang</string>
+    <string name="wizard_backup_help">Ushbu sozlamalarni mahalliy yoki Telegram ga saqlang yoki Uy sozlamalariga oʻting.</string>
+    <string name="wizard_skip_backup">Zaxira nusxasini o‘tkazib yuborish</string>
+    <string name="wizard_cloud_unavailable">Bu tuzilmada Telegram bulutli zaxira nusxasi mavjud emas.</string>
+    <string name="wizard_stay_couchy">Couchy asosiy ekranni ishga tushirgich sifatida saqlang</string>
+    <string name="wizard_return_stock">Televizorning asl ishga tushirgichiga qayting</string>
+    <string name="wizard_fire_confirm_home">Pultdagi “Uy” tugmasini bosganingizda qaysi ishga tushirish moslamasi ochiladi?</string>
+    <string name="wizard_fire_return_stock_help">Televizorning asl ishga tushirgichidan foydalanish uchun Home on Fire ni oching va Replace Home ni oʻchiring.</string>
 </resources>
