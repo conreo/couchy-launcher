@@ -43,7 +43,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **App order:** Hold OK on an app and choose **Move**. Couchy opens a grid from the top in every layout, including Dock. Press OK to pick up an app, move it with the D-pad, and press OK again to drop it. You can move apps within or between sections, then press Back to save and exit.
 - **Sections** you rename, reorder and fill. An app can appear in several. In **Settings → Sections**, select a section to rename it or choose an icon from the built-in library. For **All apps**, use the pencil next to the toggle. To move apps between sections, use **Apps reorder mode**. New installs go to the first section.
 - **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
-- **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Play MP4 and live HLS directly, choose a subtitle language, or use TMDB to look up missing trailers. [Set up App Content Preview](#app-content-preview).
+- **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. In **1.3.4-beta.1**, Cinemeta looks up higher-quality artwork and missing trailers without an API key or access token. TMDB is an optional fallback. Play MP4 and live HLS directly and choose a subtitle language. [Set up App Content Preview](#app-content-preview).
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
 - **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
@@ -97,13 +97,19 @@ Turn on **Include subtitles for trailers** to show captions when a trailer provi
 
 In Dock mode, highlight an app with a preview and press **Up** to slide the collapsed dock off screen. **Left** and **Right** switch preview items, including during playback. The glass dots show the item count while artwork is visible. The tray stays visible over full-screen posters. When **Play trailers** is off, a glass hint across from the tray shows when **OK** can play the selected trailer. Playback returns to the same poster when it ends. Press **Up** again to focus the tray, or press **Down** or **Back** to return to the dock.
 
-### Find missing trailers with TMDB
+### Artwork and trailer lookups
 
-In **App Content Preview**, open **TMDB API key**. Copy the value labeled **API Key** (the v3 key) from your TMDB API settings. The **API Read Access Token** is a separate field. Save the API key, then switch on **Find missing trailers**. [Open TMDB API settings](https://www.themoviedb.org/settings/api). The fallback runs when a listing has no playable publisher trailer. It can use a recognized MyKo or TMDB ID, an IMDb ID, or an exact movie or series title. When the listing supplies a release year, Couchy also verifies that it matches. Ambiguous matches are skipped. Couchy keeps the artwork visible while preparing the player and returns to it if a trailer fails. Apps that share no eligible Android TV listings continue to show the selected wallpaper. YouTube trailers fill the player area with standard playback controls hidden. The video can still include its own black bars or branding.
+In **1.3.4-beta.1**, Cinemeta is the primary lookup service for artwork and trailers. It works without an account, API key, or access token. TMDB is used only as a fallback when Cinemeta has no suitable result and you have saved a TMDB API key.
 
-Choose **Set up TMDB with your phone** to scan a QR code that opens the official TMDB API settings page. On compatible TVs, use the paired [Google TV phone remote](https://support.google.com/googletv/answer/11136134) to paste the copied API key into Couchy. The QR code contains only the TMDB page URL.
+**Artwork.** Couchy prefers app-provided landscape backdrops at 1920 × 1080 or higher. For smaller images or portrait posters, it looks for a full-HD backdrop and title logo through Cinemeta. It matches by IMDb ID where available, or by an unambiguous exact title and release year. If the lookups find no suitable replacement, Couchy keeps the best artwork published by the app. Couchy caches up to 10 previews per app and removes artwork for items that leave its preview list.
 
-The fallback is off by default. Enabling it sends the listing ID or title and year to TMDB and opens matched videos in YouTube’s embedded player. The setting and key are included in local and Telegram backups. Treat backup files as private. To remove the key, save an empty field.
+**Trailers.** Couchy plays a supported trailer supplied by the app first. Turn on **Find missing trailers** to search Cinemeta when a listing has no playable trailer. YouTube trailers use YouTube’s embedded player.
+
+On stable **1.3.3**, enter your TMDB API key before enabling **Find missing trailers**. The keyless Cinemeta lookup is available on the Beta channel.
+
+To add the optional TMDB fallback, open **App Content Preview → TMDB API key (optional)** and copy the value labeled **API Key** from your [TMDB API settings](https://www.themoviedb.org/settings/api). **Set up TMDB with your phone** opens that page via QR code. You can paste the key with a paired Google TV phone remote. Save an empty field to remove the key. The setting and key are included in backups.
+
+Cinemeta receives the IMDb ID or exact title used for the lookup. If you add a key, TMDB can receive the listing ID or title and release year for its fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta)
 
 ### Publishing artwork and trailers from an Android TV app
 
@@ -118,15 +124,29 @@ Include any title or logo you want displayed in the preview artwork. Publish the
 
 ## Install
 
-Couchy Launcher requires **Android 9 (API 28) or newer**. For compatible Fire OS 7 and 8 devices, see [Fire TV setup](#fire-tv-setup).
-
 [Download the latest signed APK](https://github.com/dikodahan/couchy-launcher/releases/latest/download/Couchy-Launcher.apk).
 
 ### Install with Downloader
 
-1. **Get the APK.** Open **Downloader** on your TV, enter code **`5058414`** to download the latest release, and follow the on-screen installation prompts.
-2. **Enable Developer options on the TV.** In **Settings → System → About** (sometimes **Device Preferences → About**), select **Android TV OS build** seven times. Open **Developer options** and find your TV's debugging option. For a network connection, put the computer and TV on the same local network.
-3. **Open Couchy Launcher** from your TV's apps list. On first launch, a short startup video plays before the setup wizard. Press **Back** to go straight to setup. To make it your Home launcher, see [Set or switch the Home launcher](#set-or-switch-the-home-launcher).
+The same APK works on **Android TV and Google TV running Android 9 (API 28) or newer** and on **compatible Fire TV devices running Fire OS 7 or 8**. Open **Downloader** on your TV, enter code **`5058414`**, and follow the installation prompts. If the TV asks, allow Downloader to install apps.
+
+Open **Couchy Launcher** from the TV’s apps list. A short startup video plays before the setup wizard. Press **Back** to skip the video. If you want the remote’s Home button to open Couchy, follow the steps for your TV below.
+
+### Android TV and Google TV setup
+
+Use **Use Couchy as Home** in the final wizard step to set Couchy as the device’s Home launcher. If the wizard asks for debugging, use its buttons to open Android settings. To reveal **Developer options**, select **Android TV OS build** seven times under **Settings → System → About** (on some TVs, **Settings → Device Preferences → About**). Then enable **USB debugging** and follow the wizard’s prompts. After the switch is verified, press **Home** on the remote. See [Set or switch the Home launcher](#set-or-switch-the-home-launcher) for switching back and troubleshooting.
+
+### Fire TV setup
+
+Fire TV uses **Home on Fire** to redirect the remote’s Home button to Couchy.
+
+On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+
+Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
+
+In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+
+Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
 
 ---
 
@@ -156,17 +176,9 @@ Each `adbCommands` entry needs a `name` object with an English `en` label and ei
 
 Commands appear under **ADB Commands** with the built-in terminal icon. Select an action to review its exact commands, then choose **Run command**. Couchy runs each step in numeric order in its own shell and stops at the first failure. Changes made by completed steps stay in effect. Commands run on that TV with Android’s ADB shell permissions. Enable network ADB debugging and approve Couchy when Android prompts. Review commands from hosted catalogs before running them.
 
-## Fire TV setup
-
-On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
-
-Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
-
-In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
-
-Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
-
 ## Set or switch the Home launcher
+
+These Home switching and recovery steps apply to Android TV and Google TV. For Fire TV, follow [Fire TV setup](#fire-tv-setup).
 
 Setup starts in the TV’s system language. Keep **System language** or pick a language from the dropdown to continue setup in that language. Then choose whether to show a VPN button and enable weather. Weather starts off. On first launch, Couchy estimates your location from the public IP and defaults to Fahrenheit in the United States and its territories, Palau, the Marshall Islands, and the Federated States of Micronesia. It defaults to Celsius everywhere else or when the lookup fails. The wizard preselects the estimated location when available. Confirm it, search for a different city, or leave weather off. Couchy saves that location for future forecasts. You can change it later in **Settings → Weather**. At the final step, Couchy checks for network ADB. If it is off, use the wizard’s **Enable Developer options** and **Enable ADB debugging** buttons to open Android settings. Once Couchy detects the listener, **Use Couchy as Home** becomes available. You can also choose **Keep current launcher**. If Couchy verifies the switch, press Home on your remote to open Couchy Home. Setup is already saved at that point. If the TV keeps a known stock launcher active after accepting the switch, Couchy offers to pause it after you confirm. Later, open **Settings → Launcher settings → Home launcher** and choose **Switch to** followed by the other launcher’s name.
 
