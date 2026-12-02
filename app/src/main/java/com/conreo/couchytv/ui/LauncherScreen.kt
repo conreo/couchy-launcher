@@ -880,10 +880,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         }
     }
     val playsWallpaperVideo = readyForVideo && wallpaperVideo != null && videoAvailable && !coolingDown
-    val fallbackCredential = config.appContentPreviewTmdbCredential.takeIf {
-        config.appContentPreviewFallback && it.isNotEmpty()
-    }
-    val deck = rememberAppContentPreview(previewPackage, config.appContentPreviewTrailers, fallbackCredential)
+    val tmdbCredential = config.appContentPreviewTmdbCredential.takeIf(String::isNotEmpty)
+    val deck = rememberAppContentPreview(
+        previewPackage, config.appContentPreviewTrailers, tmdbCredential, config.appContentPreviewFallback,
+    )
     fun returnToDock() {
         deck?.stopManualTrailer()
         if (immersiveTray) dockGroup.requestFocus()
@@ -1094,6 +1094,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         config.homeAssistant.includeRoomName, homeWidgetRefresh, parentalState::isLocked,
                         liquidGlass = widgetLiquidGlass,
                         smbSetup = config.smbSetup,
+                        tmdbCredential = tmdbCredential,
                         reorder = reorder,
                         onLongSelect = if (reorder == null) ({ slot -> widgetMenuSlot = slot }) else null,
                         onSelect = onSelect,

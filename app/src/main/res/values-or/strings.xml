@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ଏହି ସେଟିଂ ବନ୍ଦ ଥିବାବେଳେ କିଛି YouTube ଭିଡିଓଗୁଡ଼ିକ ସବ୍ଟାଇଟ୍ ଦେଖାଇପାରେ |</string>
     <string name="trailer_subtitles_language">ସବ୍ଟାଇଟ୍ ଭାଷା |</string>
     <string name="trailer_fallback">ନିଖୋଜ ଟ୍ରେଲରଗୁଡିକ ଖୋଜ |</string>
-    <string name="trailer_fallback_desc">ଯେତେବେଳେ ଏକ ଆପ୍ କ trail ଣସି ଟ୍ରେଲର ଯୋଗାଏ ନାହିଁ TMDB ଏବଂ YouTube ବ୍ୟବହାର କରନ୍ତୁ |</string>
-    <string name="trailer_fallback_credential">TMDB API କି |</string>
+    <string name="trailer_fallback_desc">ସିନେମାଟା ସହିତ ନିଖୋଜ ଟ୍ରେଲରଗୁଡିକ ଖୋଜ | ଏକ TMDB ଚାବି ଇଚ୍ଛାଧୀନ ଏବଂ ଦ୍ୱିତୀୟ ସନ୍ଧାନ ଯୋଗ କରେ |</string>
+    <string name="trailer_fallback_credential">TMDB API କି | (ବ al କଳ୍ପିକ)</string>
     <string name="trailer_fallback_credential_desc">ଆପଣଙ୍କର TMDB ସେଟିଂସମୂହରୁ API କୀ (API ପଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ ନୁହେଁ) କପି କରନ୍ତୁ | ଏହାକୁ ହଟାଇବା ପାଇଁ ଏକ ଖାଲି କ୍ଷେତ୍ର ସଞ୍ଚୟ କରନ୍ତୁ |</string>
     <string name="tmdb_phone_setup">ଆପଣଙ୍କ ଫୋନ୍ ସହିତ TMDB ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
     <string name="tmdb_phone_setup_steps">TMDB ଖୋଲିବାକୁ ସ୍କାନ୍ କରନ୍ତୁ ଏବଂ API କି ନାମକ ମୂଲ୍ୟକୁ କପି କରନ୍ତୁ | API ପଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ ହେଉଛି ଏକ ପୃଥକ କ୍ଷେତ୍ର | ତା’ପରେ ଟିଭିରେ TMDB API କି ଫିଲ୍ଡ ଖୋଲ ଏବଂ ଯୋଡି ହୋଇଥିବା Google TV ଫୋନ୍ ରିମୋଟ୍ ବ୍ୟବହାର କରି ପେଷ୍ଟ କର |</string>

@@ -387,8 +387,8 @@
     <string name="trailer_include_subtitles_desc">Bu sozlama oʻchirilgan boʻlsa ham, baʼzi YouTube videolarida taglavhalar koʻrsatilishi mumkin.</string>
     <string name="trailer_subtitles_language">Subtitr tili</string>
     <string name="trailer_fallback">Yo\'qolgan treylerlarni toping</string>
-    <string name="trailer_fallback_desc">Ilova treyler bermasa, TMDB va YouTube dan foydalaning.</string>
-    <string name="trailer_fallback_credential">TMDB API kaliti</string>
+    <string name="trailer_fallback_desc">Cinemeta bilan etishmayotgan treylerlarni qidiring. TMDB tugmasi ixtiyoriy va ikkinchi qidiruvni qo\'shadi.</string>
+    <string name="trailer_fallback_credential">TMDB API kaliti (ixtiyoriy)</string>
     <string name="trailer_fallback_credential_desc">TMDB sozlamalaringizdan API kalitini (API oʻqishga kirish tokeni emas) nusxa oling. O\'chirish uchun bo\'sh maydonni saqlang.</string>
     <string name="tmdb_phone_setup">Telefoningiz bilan TMDB ni sozlang</string>
     <string name="tmdb_phone_setup_steps">TMDB ni ochish uchun skanerlang va API kaliti bilan belgilangan qiymatdan nusxa oling. API Read Access Token alohida maydondir. Keyin televizorda TMDB API kalit maydonini oching va ulangan Google TV telefon pultidan foydalanib joylashtiring.</string>

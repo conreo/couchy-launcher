@@ -40,7 +40,7 @@ internal data class TrailerLookup(
     val originalTitleField get() = if (film) "original_title" else "original_name"
 }
 
-private val imdbPattern = Regex("(?i)(?:imdb:)?(tt[0-9]{7,})")
+private val imdbPattern = Regex("(?i)(?:imdb:)?(tt[0-9]{7,12})(?:(?::[0-9]+:[0-9]+)|(?:_s[0-9]+e[0-9]+))?")
 private val tmdbPattern = Regex("(?i)tmdb:(?:(movie|tv):)?([0-9]+)")
 private val myKoPattern = Regex("myko:(?:watch:)?(movie|tv):([0-9]+)(?::s[0-9]+e[0-9]+)?")
 
@@ -51,13 +51,15 @@ internal fun trailerLookup(
     contentId: String?,
     title: String?,
     releaseDate: String?,
+    providerId: String? = null,
 ): TrailerLookup? {
     val kind = if (film) "movie" else "tv"
     val explicit = contentId?.let(tmdbPattern::matchEntire)
     val myKo = contentId?.takeIf { packageName == "com.myko.tv" }?.let(myKoPattern::matchEntire)
     val id = (explicit ?: myKo)?.takeIf { it.groupValues[1].let { type -> type.isEmpty() || type.equals(kind, true) } }
         ?.groupValues?.get(2)?.toIntOrNull()?.takeIf { it > 0 }
-    val imdbId = contentId?.let(imdbPattern::matchEntire)?.groupValues?.get(1)?.lowercase()
+    val imdbId = (contentId?.let(imdbPattern::matchEntire) ?: providerId?.let(imdbPattern::matchEntire))
+        ?.groupValues?.get(1)?.lowercase()
     // Android TV uses Title for the series name on episodic records. The
     // record's release date can describe a season or episode instead.
     val safeTitle = title?.trim()?.takeIf { it.isNotEmpty() && it.length <= 160 }
@@ -106,6 +108,16 @@ internal object TrailerFallback {
         return ids
     }
 
+    suspend fun artwork(lookup: TrailerLookup, credential: String, language: String): PreviewArtworkLinks? {
+        val id = lookup.tmdbId ?: resolve(lookup) { route, parameters ->
+            request(route, credential, *parameters.toTypedArray())
+        } ?: return null
+        val response = request("${lookup.mediaType}/$id/images", credential,
+            "include_image_language" to listOf(language, "en", "null").distinct().joinToString(","))
+            ?: return null
+        return tmdbPreviewArtwork(response, language)
+    }
+
     private suspend fun request(
         route: String,
         credential: String,
@@ -117,26 +129,42 @@ internal object TrailerFallback {
         val builder = Request.Builder().header("Accept", "application/json")
         if (apiKeyPattern.matches(credential)) url.addQueryParameter("api_key", credential)
         else builder.header("Authorization", "Bearer $credential")
-        val call = client.newCall(builder.url(url.build()).build())
-        return suspendCancellableCoroutine { continuation ->
-            continuation.invokeOnCancellation { call.cancel() }
-            call.enqueue(object : Callback {
-                override fun onFailure(call: Call, e: IOException) = continuation.resume(null)
-
-                override fun onResponse(call: Call, response: Response) {
-                    val data = response.use {
-                        runCatching {
-                            if (!response.isSuccessful) return@runCatching null
-                            val source = response.body?.source() ?: return@runCatching null
-                            if (source.request(512 * 1024L + 1)) return@runCatching null
-                            Json.parseToJsonElement(source.readUtf8()).jsonObject
-                        }.getOrNull()
-                    }
-                    continuation.resume(data)
-                }
-            })
-        }
+        return readPreviewJson(client.newCall(builder.url(url.build()).build()))
     }
+}
+
+internal suspend fun readPreviewJson(call: Call): JsonObject? = suspendCancellableCoroutine { continuation ->
+    continuation.invokeOnCancellation { call.cancel() }
+    call.enqueue(object : Callback {
+        override fun onFailure(call: Call, e: IOException) = continuation.resume(null)
+
+        override fun onResponse(call: Call, response: Response) {
+            val data = response.use {
+                runCatching {
+                    if (!response.isSuccessful) return@runCatching null
+                    val source = response.body?.source() ?: return@runCatching null
+                    if (source.request(512 * 1024L + 1)) return@runCatching null
+                    Json.parseToJsonElement(source.readUtf8()).jsonObject
+                }.getOrNull()
+            }
+            continuation.resume(data)
+        }
+    })
+}
+
+internal fun tmdbPreviewArtwork(response: JsonObject, language: String): PreviewArtworkLinks? {
+    fun dim(image: JsonObject, name: String) = (image[name] as? JsonPrimitive)?.intOrNull ?: 0
+    fun url(image: JsonObject, size: String): String? =
+        image.string("file_path")?.takeIf { it.matches(Regex("/[A-Za-z0-9_-]+[.](jpg|jpeg|png|webp)")) }
+            ?.let { "https://image.tmdb.org/t/p/$size$it" }
+    val backdrop = response.items("backdrops").firstNotNullOfOrNull { image ->
+        if (dim(image, "width") >= 1920 && dim(image, "height") >= 1080 &&
+            dim(image, "width") > dim(image, "height")) url(image, "original") else null
+    } ?: return null
+    val logo = response.items("logos").sortedBy {
+        when (it.string("iso_639_1")) { language -> 0; "en" -> 1; null -> 2; else -> 3 }
+    }.firstNotNullOfOrNull { url(it, "w500") }
+    return PreviewArtworkLinks(backdrop, logo)
 }
 
 internal typealias TrailerApiRequest = suspend (String, List<Pair<String, String>>) -> JsonObject?
@@ -177,6 +205,6 @@ private suspend fun resolve(lookup: TrailerLookup, request: TrailerApiRequest): 
         .mapNotNull(JsonObject::tmdbId).distinct().singleOrNull()
 }
 
-private fun JsonObject.string(name: String): String? = (get(name) as? JsonPrimitive)?.contentOrNull
+internal fun JsonObject.string(name: String): String? = (get(name) as? JsonPrimitive)?.contentOrNull
 private fun JsonObject.tmdbId(): Int? = (get("id") as? JsonPrimitive)?.intOrNull?.takeIf { it > 0 }
-private fun JsonObject.items(name: String) = (get(name) as? JsonArray).orEmpty().mapNotNull { it as? JsonObject }
+internal fun JsonObject.items(name: String) = (get(name) as? JsonArray).orEmpty().mapNotNull { it as? JsonObject }

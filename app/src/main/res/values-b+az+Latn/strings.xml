@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Bu ayar deaktiv olduqda bəzi YouTube videoları hələ də subtitrləri göstərə bilər.</string>
     <string name="trailer_subtitles_language">Altyazı dili</string>
     <string name="trailer_fallback">Çatışmayan qoşquları tapın</string>
-    <string name="trailer_fallback_desc">Proqram heç bir treyler təqdim etmədikdə TMDB və YouTube istifadə edin.</string>
-    <string name="trailer_fallback_credential">TMDB API açarı</string>
+    <string name="trailer_fallback_desc">Cinemeta ilə çatışmayan treylerləri axtarın. TMDB düyməsi isteğe bağlıdır və ikinci axtarış əlavə edir.</string>
+    <string name="trailer_fallback_credential">TMDB API açarı (isteğe bağlı)</string>
     <string name="trailer_fallback_credential_desc">API Açarını (API Read Access Token deyil) TMDB parametrlərinizdən kopyalayın. Silmək üçün boş sahəni yadda saxlayın.</string>
     <string name="tmdb_phone_setup">Telefonunuzla TMDB qurun</string>
     <string name="tmdb_phone_setup_steps">TMDB açmaq üçün skan edin və API Açar etiketli dəyəri kopyalayın. API Read Access Token ayrı bir sahədir. Sonra televizorda TMDB API açarı sahəsini açın və qoşalaşmış Google TV telefon pultundan istifadə edərək yapışdırın.</string>

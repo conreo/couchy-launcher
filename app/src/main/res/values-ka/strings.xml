@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ზოგიერთ YouTube ვიდეოს შეიძლება კვლავ აჩვენოს სუბტიტრები, როდესაც ეს პარამეტრი გამორთულია.</string>
     <string name="trailer_subtitles_language">სუბტიტრების ენა</string>
     <string name="trailer_fallback">იპოვნეთ დაკარგული მისაბმელი</string>
-    <string name="trailer_fallback_desc">გამოიყენეთ TMDB და YouTube, როდესაც აპლიკაცია არ აწვდის თრეილერს.</string>
-    <string name="trailer_fallback_credential">TMDB API გასაღები</string>
+    <string name="trailer_fallback_desc">მოძებნეთ დაკარგული თრეილერები Cinemeta-სთან ერთად. TMDB გასაღები არჩევითია და ამატებს მეორე ძიებას.</string>
+    <string name="trailer_fallback_credential">TMDB API გასაღები (სურვილისამებრ)</string>
     <string name="trailer_fallback_credential_desc">დააკოპირეთ API გასაღები (არა API Read Access Token) თქვენი TMDB პარამეტრებიდან. შეინახეთ ცარიელი ველი მის მოსაშორებლად.</string>
     <string name="tmdb_phone_setup">დააყენეთ TMDB თქვენი ტელეფონით</string>
     <string name="tmdb_phone_setup_steps">სკანირება TMDB-ის გასახსნელად და დააკოპირეთ მნიშვნელობა, სახელწოდებით API Key. API Read Access Token არის ცალკე ველი. შემდეგ გახსენით TMDB API გასაღების ველი ტელევიზორზე და ჩასვით დაწყვილებული Google TV ტელეფონის დისტანციური მართვის გამოყენებით.</string>

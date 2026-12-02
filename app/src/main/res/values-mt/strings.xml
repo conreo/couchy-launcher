@@ -373,8 +373,8 @@
     <string name="trailer_include_subtitles_desc">Xi YouTube vidjows jistgħu għadhom juru sottotitoli meta dan is- setting ikun off.</string>
     <string name="trailer_subtitles_language">Lingwa tas-sottotitolu</string>
     <string name="trailer_fallback">Sib trailers nieqsa</string>
-    <string name="trailer_fallback_desc">Uża TMDB u YouTube meta app ma tipprovdi l- ebda trailer.</string>
-    <string name="trailer_fallback_credential">TMDB Klawż API</string>
+    <string name="trailer_fallback_desc">Fittex għal karrijiet neqsin ma\' Cinemeta. Ċavetta TMDB hija fakultattiva u żżid it-tieni tfittxija.</string>
+    <string name="trailer_fallback_credential">TMDB Klawż API (mhux obbligatorja)</string>
     <string name="trailer_fallback_credential_desc">Kopja l- API Key (mhux il- API Read Access Token) mill- settings TMDB tiegħek. Żomm qasam vojt biex tneħħih.</string>
     <string name="tmdb_phone_setup">Agħmel TMDB bl-telefon tiegħek</string>
     <string name="tmdb_phone_setup_steps">Scanning biex tiftaħ TMDB u tikkopja l-valur ittikkettat API Key. L-API Read Access Token huwa qasam separat. Imbagħad tiftaħ il-qasam tas-silta tal-API TMDB fuq it-TV u żamm bl-użu tar-remote tat-telefown imgħaqqad Google TV.</string>

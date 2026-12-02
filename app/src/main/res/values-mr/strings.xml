@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">हे सेटिंग बंद असताना काही YouTube व्हिडिओ अजूनही उपशीर्षके दर्शवू शकतात.</string>
     <string name="trailer_subtitles_language">उपशीर्षक भाषा</string>
     <string name="trailer_fallback">गहाळ ट्रेलर शोधा</string>
-    <string name="trailer_fallback_desc">जेव्हा ॲप ट्रेलर पुरवत नाही तेव्हा TMDB आणि YouTube वापरा.</string>
-    <string name="trailer_fallback_credential">TMDB API की</string>
+    <string name="trailer_fallback_desc">Cinemeta सह गहाळ ट्रेलर शोधा. एक TMDB की पर्यायी आहे आणि दुसरी लुकअप जोडते.</string>
+    <string name="trailer_fallback_credential">TMDB API की (पर्यायी)</string>
     <string name="trailer_fallback_credential_desc">तुमच्या TMDB सेटिंग्जमधून API की (एपीआय रीड ॲक्सेस टोकन नाही) कॉपी करा. ते काढण्यासाठी रिक्त फील्ड जतन करा.</string>
     <string name="tmdb_phone_setup">तुमच्या फोनसह TMDB सेट करा</string>
     <string name="tmdb_phone_setup_steps">TMDB उघडण्यासाठी स्कॅन करा आणि API की लेबल केलेले मूल्य कॉपी करा. API Read Access टोकन हे एक वेगळे फील्ड आहे. नंतर टीव्हीवर TMDB API की फील्ड उघडा आणि जोडलेले Google TV फोन रिमोट वापरून पेस्ट करा.</string>

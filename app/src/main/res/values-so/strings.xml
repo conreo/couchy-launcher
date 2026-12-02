@@ -373,8 +373,8 @@
     <string name="trailer_include_subtitles_desc">Qaar ka mid ah YouTube fiidiyowyada ayaa wali muujin kara subtitles marka goobtan la joojiyo.</string>
     <string name="trailer_subtitles_language">Luqadda cinwaanada</string>
     <string name="trailer_fallback">Raadi baabuurta la waayay</string>
-    <string name="trailer_fallback_desc">Isticmaal TMDB iyo YouTube marka barnaamijka uusan helin trailer.</string>
-    <string name="trailer_fallback_credential">TMDB Furaha API</string>
+    <string name="trailer_fallback_desc">Ka raadi raadraacyo maqan oo leh Cinemeta. Furaha TMDB waa ikhtiyaari wuxuuna ku darayaa baaritaan labaad.</string>
+    <string name="trailer_fallback_credential">TMDB Furaha API (ikhtiyaar)</string>
     <string name="trailer_fallback_credential_desc">Nuqul Furaha API (oo aan ahayn lambarka helitaanka akhriska API) ee goobahaaga TMDB. Badbaadi goob madhan si aad u tirtirto.</string>
     <string name="tmdb_phone_setup">Telefoonkaaga ku dheji TMDB</string>
     <string name="tmdb_phone_setup_steps">Scan si aad u furto TMDB oo nuqul qiimaha calaamadeeyay API Key. The API Read Access Token waa berrin gooni ah. Ka dibna furo barta TMDB API key on TV iyo ku dheji iyadoo la isticmaalayo lamaanaha Google TV telefoonka fog.</string>

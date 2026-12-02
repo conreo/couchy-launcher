@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Kai kuriuose YouTube vaizdo įrašuose vis tiek gali būti rodomi subtitrai, kai šis nustatymas išjungtas.</string>
     <string name="trailer_subtitles_language">Subtitrų kalba</string>
     <string name="trailer_fallback">Raskite trūkstamas priekabas</string>
-    <string name="trailer_fallback_desc">Naudokite TMDB ir YouTube, kai programa nepateikia anonso.</string>
-    <string name="trailer_fallback_credential">TMDB API raktas</string>
+    <string name="trailer_fallback_desc">Ieškokite trūkstamų anonsų su „Cinemeta“. Klavišas TMDB yra neprivalomas ir prideda antrąją peržiūrą.</string>
+    <string name="trailer_fallback_credential">TMDB API raktas (neprivaloma)</string>
     <string name="trailer_fallback_credential_desc">Nukopijuokite API raktą (ne API skaitymo prieigos prieigos raktą) iš TMDB nustatymų. Išsaugokite tuščią lauką, kad jį pašalintumėte.</string>
     <string name="tmdb_phone_setup">Nustatykite TMDB savo telefone</string>
     <string name="tmdb_phone_setup_steps">Nuskaitykite, kad atidarytumėte TMDB ir nukopijuokite reikšmę, pažymėtą API raktu. API skaitymo prieigos raktas yra atskiras laukas. Tada atidarykite TMDB API rakto lauką televizoriuje ir įklijuokite naudodami suporuotą Google TV telefono nuotolinio valdymo pultą.</string>

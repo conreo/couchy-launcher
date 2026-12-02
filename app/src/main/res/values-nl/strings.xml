@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">Sommige YouTube-video’s kunnen ondertiteling tonen als deze instelling uitstaat.</string>
     <string name="trailer_subtitles_language">Taal van de ondertiteling</string>
     <string name="trailer_fallback">Ontbrekende trailers zoeken</string>
-    <string name="trailer_fallback_desc">Gebruik TMDB en YouTube als een app geen trailer levert.</string>
-    <string name="trailer_fallback_credential">TMDB-API-sleutel</string>
+    <string name="trailer_fallback_desc">Zoek naar ontbrekende trailers met Cinemeta. Een TMDB-sleutel is optioneel en voegt een tweede zoekopdracht toe.</string>
+    <string name="trailer_fallback_credential">TMDB-API-sleutel (optioneel)</string>
     <string name="trailer_fallback_credential_desc">Kopieer de API Key (niet de API Read Access Token) uit je TMDB-instellingen. Laat het veld leeg en sla op om de sleutel te verwijderen.</string>
     <string name="tmdb_phone_setup">TMDB instellen met je telefoon</string>
     <string name="tmdb_phone_setup_steps">Scan de code om TMDB te openen en kopieer API Key in plaats van API Read Access Token. Open het sleutelveld op de tv en plak de sleutel met de Google TV-afstandsbediening op je gekoppelde telefoon.</string>

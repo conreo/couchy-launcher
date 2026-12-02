@@ -387,8 +387,8 @@
     <string name="trailer_include_subtitles_desc">Деякі відео YouTube все ще можуть відображати субтитри, якщо це налаштування вимкнено.</string>
     <string name="trailer_subtitles_language">Мова субтитрів</string>
     <string name="trailer_fallback">Знайти відсутні трейлери</string>
-    <string name="trailer_fallback_desc">Використовуйте TMDB і YouTube, якщо програма не надає трейлера.</string>
-    <string name="trailer_fallback_credential">TMDB Ключ API</string>
+    <string name="trailer_fallback_desc">Шукайте відсутні трейлери за допомогою Cinemeta. Ключ TMDB необов’язковий і додає другий пошук.</string>
+    <string name="trailer_fallback_credential">TMDB Ключ API (необов’язково)</string>
     <string name="trailer_fallback_credential_desc">Скопіюйте ключ API (а не маркер доступу для читання API) із ваших налаштувань TMDB. Збережіть порожнє поле, щоб видалити його.</string>
     <string name="tmdb_phone_setup">Налаштуйте TMDB за допомогою телефону</string>
     <string name="tmdb_phone_setup_steps">Відскануйте, щоб відкрити TMDB, і скопіюйте значення, позначене ключем API. Маркер доступу для читання API є окремим полем. Потім відкрийте поле ключа API TMDB на телевізорі та вставте його за допомогою сполученого пульта дистанційного керування Google TV.</string>

@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ഈ ക്രമീകരണം ഓഫായിരിക്കുമ്പോൾ ചില YouTube വീഡിയോകൾ ഇപ്പോഴും സബ്‌ടൈറ്റിലുകൾ കാണിച്ചേക്കാം.</string>
     <string name="trailer_subtitles_language">സബ്ടൈറ്റിൽ ഭാഷ</string>
     <string name="trailer_fallback">വിട്ടുപോയ ട്രെയിലറുകൾ കണ്ടെത്തുക</string>
-    <string name="trailer_fallback_desc">ഒരു ആപ്പ് ട്രെയിലർ നൽകാത്തപ്പോൾ TMDB, YouTube എന്നിവ ഉപയോഗിക്കുക.</string>
-    <string name="trailer_fallback_credential">TMDB API കീ</string>
+    <string name="trailer_fallback_desc">സിനിമാറ്റയ്‌ക്കൊപ്പം നഷ്‌ടമായ ട്രെയിലറുകൾക്കായി തിരയുക. ഒരു TMDB കീ ഓപ്‌ഷണൽ ആണ് കൂടാതെ രണ്ടാമത്തെ ലുക്ക്അപ്പ് ചേർക്കുന്നു.</string>
+    <string name="trailer_fallback_credential">TMDB API കീ (ഓപ്ഷണൽ)</string>
     <string name="trailer_fallback_credential_desc">നിങ്ങളുടെ TMDB ക്രമീകരണങ്ങളിൽ നിന്ന് API കീ (API റീഡ് ആക്‌സസ് ടോക്കൺ അല്ല) പകർത്തുക. അത് നീക്കം ചെയ്യാൻ ഒരു ശൂന്യമായ ഫീൽഡ് സംരക്ഷിക്കുക.</string>
     <string name="tmdb_phone_setup">നിങ്ങളുടെ ഫോൺ ഉപയോഗിച്ച് TMDB സജ്ജീകരിക്കുക</string>
     <string name="tmdb_phone_setup_steps">TMDB തുറക്കാൻ സ്‌കാൻ ചെയ്‌ത് API കീ ലേബൽ ചെയ്‌ത മൂല്യം പകർത്തുക. API റീഡ് ആക്‌സസ് ടോക്കൺ ഒരു പ്രത്യേക ഫീൽഡാണ്. തുടർന്ന് ടിവിയിലെ TMDB API കീ ഫീൽഡ് തുറന്ന് ജോടിയാക്കിയ Google TV ഫോൺ റിമോട്ട് ഉപയോഗിച്ച് ഒട്ടിക്കുക.</string>

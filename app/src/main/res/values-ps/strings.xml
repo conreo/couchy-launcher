@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ځینې ​​YouTube ویډیوګانې بیا هم فرعي سرلیکونه ښیې کله چې دا ترتیب بند وي.</string>
     <string name="trailer_subtitles_language">د فرعي سرلیک ژبه</string>
     <string name="trailer_fallback">ورک شوي ټریلرونه ومومئ</string>
-    <string name="trailer_fallback_desc">TMDB او YouTube وکاروئ کله چې یو اپلیکیشن هیڅ ټریلر نه ورکوي.</string>
-    <string name="trailer_fallback_credential">TMDB API کیلي</string>
+    <string name="trailer_fallback_desc">د سینماټا سره د ورک شوي ټریلرونو لپاره وګورئ. A TMDB کیلي اختیاري ده او دوهم لټون اضافه کوي.</string>
+    <string name="trailer_fallback_credential">TMDB API کیلي (اختیاري)</string>
     <string name="trailer_fallback_credential_desc">د API کیلي کاپي کړئ (نه د API لوستلو لاسرسي نښه) ستاسو د TMDB ترتیباتو څخه. د لرې کولو لپاره خالي ساحه خوندي کړئ.</string>
     <string name="tmdb_phone_setup">د خپل تلیفون سره TMDB تنظیم کړئ</string>
     <string name="tmdb_phone_setup_steps">د خلاصولو لپاره سکین کړئ TMDB او د API کیلي لیبل شوي ارزښت کاپي کړئ. د API لوستلو لاسرسي ټوکن یو جلا ساحه ده. بیا په تلویزیون کې د TMDB API کلیدي ساحه پرانیزئ او د جوړ شوي Google TV تلیفون ریموټ په کارولو سره پیسټ کړئ.</string>

@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Maaaring magpakita pa rin ng mga subtitle ang ilang YouTube video kapag naka-off ang setting na ito.</string>
     <string name="trailer_subtitles_language">wika ng subtitle</string>
     <string name="trailer_fallback">Maghanap ng mga nawawalang trailer</string>
-    <string name="trailer_fallback_desc">Gamitin ang TMDB at YouTube kapag ang isang app ay nagbibigay ng walang trailer.</string>
-    <string name="trailer_fallback_credential">TMDB API key</string>
+    <string name="trailer_fallback_desc">Maghanap ng mga nawawalang trailer sa Cinemeta. Ang isang TMDB key ay opsyonal at nagdaragdag ng pangalawang lookup.</string>
+    <string name="trailer_fallback_credential">TMDB API key (opsyonal)</string>
     <string name="trailer_fallback_credential_desc">Kopyahin ang API Key (hindi ang API Read Access Token) mula sa iyong mga setting ng TMDB. Mag-save ng walang laman na field para maalis ito.</string>
     <string name="tmdb_phone_setup">I-set up ang TMDB gamit ang iyong telepono</string>
     <string name="tmdb_phone_setup_steps">I-scan para buksan ang TMDB at kopyahin ang value na may label na API Key. Ang API Read Access Token ay isang hiwalay na field. Pagkatapos ay buksan ang TMDB API key field sa TV at i-paste gamit ang nakapares na remote ng telepono ng Google TV.</string>

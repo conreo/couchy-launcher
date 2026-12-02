@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Előfordulhat, hogy egyes YouTube videók még mindig tartalmaznak feliratot, ha ez a beállítás ki van kapcsolva.</string>
     <string name="trailer_subtitles_language">Felirat nyelve</string>
     <string name="trailer_fallback">Keresse meg a hiányzó pótkocsikat</string>
-    <string name="trailer_fallback_desc">Használja a TMDB és a YouTube billentyűket, ha egy alkalmazás nem biztosít előzetest.</string>
-    <string name="trailer_fallback_credential">TMDB API-kulcs</string>
+    <string name="trailer_fallback_desc">Keressen hiányzó előzeteseket a Cinemetával. A TMDB gomb nem kötelező, és egy második keresést ad hozzá.</string>
+    <string name="trailer_fallback_credential">TMDB API-kulcs (opcionális)</string>
     <string name="trailer_fallback_credential_desc">Másolja ki az API kulcsot (nem az API Read Access Tokent) a TMDB beállításaiból. Az eltávolításhoz mentsen el egy üres mezőt.</string>
     <string name="tmdb_phone_setup">Állítsa be a TMDB-t a telefonjával</string>
     <string name="tmdb_phone_setup_steps">Szkennelje be a TMDB megnyitásához, és másolja ki az API-kulcs feliratú értéket. Az API Read Access Token egy külön mező. Ezután nyissa meg a TMDB API kulcs mezőt a tévén, és illessze be a párosított Google TV telefon távirányítójával.</string>

@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ఈ సెట్టింగ్ ఆఫ్‌లో ఉన్నప్పుడు కొన్ని YouTube వీడియోలు ఇప్పటికీ ఉపశీర్షికలను చూపవచ్చు.</string>
     <string name="trailer_subtitles_language">ఉపశీర్షిక భాష</string>
     <string name="trailer_fallback">తప్పిపోయిన ట్రైలర్‌లను కనుగొనండి</string>
-    <string name="trailer_fallback_desc">యాప్ ట్రయిలర్‌ను సరఫరా చేయనప్పుడు TMDB మరియు YouTube ఉపయోగించండి.</string>
-    <string name="trailer_fallback_credential">TMDB API కీ</string>
+    <string name="trailer_fallback_desc">Cinemeta ద్వారా మిస్ అయిన ట్రైలర్‌ల కోసం వెతకండి. ఒక TMDB కీ ఐచ్ఛికం మరియు రెండవ శోధనను జోడిస్తుంది.</string>
+    <string name="trailer_fallback_credential">TMDB API కీ (ఐచ్ఛికం)</string>
     <string name="trailer_fallback_credential_desc">మీ TMDB సెట్టింగ్‌ల నుండి API కీని (API రీడ్ యాక్సెస్ టోకెన్ కాదు) కాపీ చేయండి. దాన్ని తీసివేయడానికి ఖాళీ ఫీల్డ్‌ను సేవ్ చేయండి.</string>
     <string name="tmdb_phone_setup">మీ ఫోన్‌తో TMDBని సెటప్ చేయండి</string>
     <string name="tmdb_phone_setup_steps">TMDBని తెరవడానికి స్కాన్ చేయండి మరియు API కీ లేబుల్ చేయబడిన విలువను కాపీ చేయండి. API రీడ్ యాక్సెస్ టోకెన్ ఒక ప్రత్యేక ఫీల్డ్. ఆపై TVలో TMDB API కీ ఫీల్డ్‌ని తెరిచి, జత చేసిన Google TV ఫోన్ రిమోట్‌ని ఉపయోగించి అతికించండి.</string>

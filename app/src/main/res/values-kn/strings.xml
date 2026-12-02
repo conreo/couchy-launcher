@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ಈ ಸೆಟ್ಟಿಂಗ್ ಆಫ್ ಆಗಿರುವಾಗಲೂ ಕೆಲವು YouTube ವೀಡಿಯೊಗಳು ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ತೋರಿಸಬಹುದು.</string>
     <string name="trailer_subtitles_language">ಉಪಶೀರ್ಷಿಕೆ ಭಾಷೆ</string>
     <string name="trailer_fallback">ಕಾಣೆಯಾದ ಟ್ರೇಲರ್‌ಗಳನ್ನು ಹುಡುಕಿ</string>
-    <string name="trailer_fallback_desc">ಅಪ್ಲಿಕೇಶನ್ ಯಾವುದೇ ಟ್ರೇಲರ್ ಅನ್ನು ಪೂರೈಸದಿದ್ದಾಗ TMDB ಮತ್ತು YouTube ಬಳಸಿ.</string>
-    <string name="trailer_fallback_credential">TMDB API ಕೀ</string>
+    <string name="trailer_fallback_desc">ಸಿನೆಮೆಟಾದಲ್ಲಿ ಕಾಣೆಯಾದ ಟ್ರೇಲರ್‌ಗಳಿಗಾಗಿ ನೋಡಿ. ಎ TMDB ಕೀಲಿಯು ಐಚ್ಛಿಕವಾಗಿರುತ್ತದೆ ಮತ್ತು ಎರಡನೇ ಲುಕಪ್ ಅನ್ನು ಸೇರಿಸುತ್ತದೆ.</string>
+    <string name="trailer_fallback_credential">TMDB API ಕೀ (ಐಚ್ಛಿಕ)</string>
     <string name="trailer_fallback_credential_desc">ನಿಮ್ಮ TMDB ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ API ಕೀಯನ್ನು (API ಓದಲು ಪ್ರವೇಶ ಟೋಕನ್ ಅಲ್ಲ) ನಕಲಿಸಿ. ಅದನ್ನು ತೆಗೆದುಹಾಕಲು ಖಾಲಿ ಕ್ಷೇತ್ರವನ್ನು ಉಳಿಸಿ.</string>
     <string name="tmdb_phone_setup">ನಿಮ್ಮ ಫೋನ್‌ನೊಂದಿಗೆ TMDB ಅನ್ನು ಹೊಂದಿಸಿ</string>
     <string name="tmdb_phone_setup_steps">TMDB ತೆರೆಯಲು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಮತ್ತು API ಕೀ ಲೇಬಲ್ ಮಾಡಲಾದ ಮೌಲ್ಯವನ್ನು ನಕಲಿಸಿ. API ಓದಲು ಪ್ರವೇಶ ಟೋಕನ್ ಪ್ರತ್ಯೇಕ ಕ್ಷೇತ್ರವಾಗಿದೆ. ನಂತರ ಟಿವಿಯಲ್ಲಿ TMDB API ಕೀ ಕ್ಷೇತ್ರವನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು ಜೋಡಿಯಾಗಿರುವ Google TV ಫೋನ್ ರಿಮೋಟ್ ಬಳಸಿ ಅಂಟಿಸಿ.</string>

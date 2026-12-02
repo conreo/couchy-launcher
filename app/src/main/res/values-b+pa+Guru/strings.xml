@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ਕੁਝ YouTube ਵੀਡੀਓ ਅਜੇ ਵੀ ਉਪਸਿਰਲੇਖ ਦਿਖਾ ਸਕਦੇ ਹਨ ਜਦੋਂ ਇਹ ਸੈਟਿੰਗ ਬੰਦ ਹੁੰਦੀ ਹੈ।</string>
     <string name="trailer_subtitles_language">ਉਪਸਿਰਲੇਖ ਭਾਸ਼ਾ</string>
     <string name="trailer_fallback">ਗੁੰਮ ਹੋਏ ਟ੍ਰੇਲਰ ਲੱਭੋ</string>
-    <string name="trailer_fallback_desc">ਜਦੋਂ ਕੋਈ ਐਪ ਕੋਈ ਟ੍ਰੇਲਰ ਸਪਲਾਈ ਨਹੀਂ ਕਰਦੀ ਹੈ ਤਾਂ TMDB ਅਤੇ YouTube ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
-    <string name="trailer_fallback_credential">TMDB API ਕੁੰਜੀ</string>
+    <string name="trailer_fallback_desc">ਸਿਨੇਮੇਟਾ ਦੇ ਨਾਲ ਗੁੰਮ ਹੋਏ ਟ੍ਰੇਲਰ ਦੇਖੋ। ਇੱਕ TMDB ਕੁੰਜੀ ਵਿਕਲਪਿਕ ਹੈ ਅਤੇ ਇੱਕ ਦੂਜੀ ਖੋਜ ਜੋੜਦੀ ਹੈ।</string>
+    <string name="trailer_fallback_credential">TMDB API ਕੁੰਜੀ (ਵਿਕਲਪਿਕ)</string>
     <string name="trailer_fallback_credential_desc">ਆਪਣੀਆਂ TMDB ਸੈਟਿੰਗਾਂ ਤੋਂ API ਕੁੰਜੀ (ਏਪੀਆਈ ਰੀਡ ਐਕਸੈਸ ਟੋਕਨ ਨਹੀਂ) ਕਾਪੀ ਕਰੋ। ਇਸਨੂੰ ਹਟਾਉਣ ਲਈ ਇੱਕ ਖਾਲੀ ਖੇਤਰ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।</string>
     <string name="tmdb_phone_setup">ਆਪਣੇ ਫ਼ੋਨ ਨਾਲ TMDB ਸੈੱਟਅੱਪ ਕਰੋ</string>
     <string name="tmdb_phone_setup_steps">TMDB ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਸਕੈਨ ਕਰੋ ਅਤੇ API ਕੁੰਜੀ ਲੇਬਲ ਵਾਲੇ ਮੁੱਲ ਨੂੰ ਕਾਪੀ ਕਰੋ। API ਰੀਡ ਐਕਸੈਸ ਟੋਕਨ ਇੱਕ ਵੱਖਰਾ ਖੇਤਰ ਹੈ। ਫਿਰ ਟੀਵੀ \'ਤੇ TMDB API ਕੁੰਜੀ ਖੇਤਰ ਖੋਲ੍ਹੋ ਅਤੇ ਪੇਅਰ ਕੀਤੇ Google TV ਫ਼ੋਨ ਰਿਮੋਟ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪੇਸਟ ਕਰੋ।</string>

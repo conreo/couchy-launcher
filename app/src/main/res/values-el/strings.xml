@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Ορισμένα βίντεο YouTube ενδέχεται να εξακολουθούν να εμφανίζουν υπότιτλους όταν αυτή η ρύθμιση είναι απενεργοποιημένη.</string>
     <string name="trailer_subtitles_language">Γλώσσα υποτίτλων</string>
     <string name="trailer_fallback">Βρείτε τρέιλερ που λείπουν</string>
-    <string name="trailer_fallback_desc">Χρησιμοποιήστε το TMDB και το YouTube όταν μια εφαρμογή δεν παρέχει τρέιλερ.</string>
-    <string name="trailer_fallback_credential">TMDB Κλειδί API</string>
+    <string name="trailer_fallback_desc">Αναζητήστε τρέιλερ που λείπουν με το Cinemeta. Ένα κλειδί TMDB είναι προαιρετικό και προσθέτει μια δεύτερη αναζήτηση.</string>
+    <string name="trailer_fallback_credential">TMDB Κλειδί API (προαιρετικό)</string>
     <string name="trailer_fallback_credential_desc">Αντιγράψτε το κλειδί API (όχι το API Read Access Token) από τις ρυθμίσεις σας TMDB. Αποθηκεύστε ένα κενό πεδίο για να το αφαιρέσετε.</string>
     <string name="tmdb_phone_setup">Ρυθμίστε το TMDB με το τηλέφωνό σας</string>
     <string name="tmdb_phone_setup_steps">Σαρώστε για να ανοίξετε το TMDB και αντιγράψτε την τιμή με την ένδειξη API Key. Το API Read Access Access Token είναι ξεχωριστό πεδίο. Στη συνέχεια, ανοίξτε το πεδίο κλειδιού API TMDB στην τηλεόραση και επικολλήστε χρησιμοποιώντας το αντιστοιχισμένο τηλεχειριστήριο τηλεφώνου Google TV.</string>

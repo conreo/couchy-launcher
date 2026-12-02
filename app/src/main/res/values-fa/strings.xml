@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">برخی از ویدیوهای YouTube ممکن است همچنان زیرنویس را زمانی که این تنظیم خاموش است نشان دهند.</string>
     <string name="trailer_subtitles_language">زبان زیرنویس</string>
     <string name="trailer_fallback">تریلرهای گم شده را پیدا کنید</string>
-    <string name="trailer_fallback_desc">زمانی که یک برنامه تریلر ارائه نمی کند، از TMDB و YouTube استفاده کنید.</string>
-    <string name="trailer_fallback_credential">TMDB کلید API</string>
+    <string name="trailer_fallback_desc">با Cinemeta به دنبال تریلرهای گم شده بگردید. کلید TMDB اختیاری است و جستجوی دوم را اضافه می کند.</string>
+    <string name="trailer_fallback_credential">TMDB کلید API (اختیاری)</string>
     <string name="trailer_fallback_credential_desc">کلید API (نه نشانه API Read Access) را از تنظیمات TMDB خود کپی کنید. برای حذف یک فیلد خالی ذخیره کنید.</string>
     <string name="tmdb_phone_setup">TMDB را با تلفن خود تنظیم کنید</string>
     <string name="tmdb_phone_setup_steps">اسکن کنید تا TMDB باز شود و مقدار برچسب API Key را کپی کنید. API Read Access Token یک فیلد جداگانه است. سپس فیلد کلید API TMDB را در تلویزیون باز کنید و با استفاده از کنترل از راه دور تلفن جفت شده Google TV جای‌گذاری کنید.</string>

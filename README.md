@@ -97,13 +97,15 @@ Turn on **Include subtitles for trailers** to show captions when a trailer provi
 
 In Dock mode, highlight an app with a preview and press **Up** to slide the collapsed dock off screen. **Left** and **Right** switch preview items, including during playback. The glass dots show the item count while artwork is visible. The tray stays visible over full-screen posters. When **Play trailers** is off, a glass hint across from the tray shows when **OK** can play the selected trailer. Playback returns to the same poster when it ends. Press **Up** again to focus the tray, or press **Down** or **Back** to return to the dock.
 
-### Find missing trailers with TMDB
+### Artwork and trailer fallback
 
-In **App Content Preview**, open **TMDB API key**. Copy the value labeled **API Key** (the v3 key) from your TMDB API settings. The **API Read Access Token** is a separate field. Save the API key, then switch on **Find missing trailers**. [Open TMDB API settings](https://www.themoviedb.org/settings/api). The fallback runs when a listing has no playable publisher trailer. It can use a recognized MyKo or TMDB ID, an IMDb ID, or an exact movie or series title. When the listing supplies a release year, Couchy also verifies that it matches. Ambiguous matches are skipped. Couchy keeps the artwork visible while preparing the player and returns to it if a trailer fails. Apps that share no eligible Android TV listings continue to show the selected wallpaper. YouTube trailers fill the player area with standard playback controls hidden. The video can still include its own black bars or branding.
+Couchy uses a full-HD landscape backdrop published by the app first. For smaller artwork or portrait posters, it tries Cinemeta for a 1920 × 1080 backdrop and title logo. It matches an IMDb ID where available, or an unambiguous exact title and release year. If Cinemeta has no suitable backdrop, Couchy uses TMDB when an API key is set. Otherwise it keeps the best artwork published by the app. The launcher keeps up to 10 cached previews per app and removes artwork for items that leave its preview list.
 
-Choose **Set up TMDB with your phone** to scan a QR code that opens the official TMDB API settings page. On compatible TVs, use the paired [Google TV phone remote](https://support.google.com/googletv/answer/11136134) to paste the copied API key into Couchy. The QR code contains only the TMDB page URL.
+When **Find missing trailers** is on, Couchy tries Cinemeta when the app does not supply a playable trailer. A saved TMDB key adds a second lookup. YouTube trailers use YouTube’s embedded player.
 
-The fallback is off by default. Enabling it sends the listing ID or title and year to TMDB and opens matched videos in YouTube’s embedded player. The setting and key are included in local and Telegram backups. Treat backup files as private. To remove the key, save an empty field.
+To add the optional TMDB fallback, open **App Content Preview → TMDB API key (optional)** and copy the value labeled **API Key** from your [TMDB API settings](https://www.themoviedb.org/settings/api). **Set up TMDB with your phone** opens that page via QR code. You can paste the key with a paired Google TV phone remote. Save an empty field to remove the key. The setting and key are included in backups.
+
+Cinemeta receives the IMDb ID or exact title used for the lookup. If you add a key, TMDB can receive the listing ID or title and release year for its fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta)
 
 ### Publishing artwork and trailers from an Android TV app
 

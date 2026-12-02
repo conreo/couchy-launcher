@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Sesetengah video YouTube mungkin masih menunjukkan sari kata apabila tetapan ini dimatikan.</string>
     <string name="trailer_subtitles_language">bahasa sari kata</string>
     <string name="trailer_fallback">Cari treler yang hilang</string>
-    <string name="trailer_fallback_desc">Gunakan TMDB dan YouTube apabila apl tidak membekalkan treler.</string>
-    <string name="trailer_fallback_credential">TMDB Kunci API</string>
+    <string name="trailer_fallback_desc">Cari treler yang hilang dengan Cinemeta. Kunci TMDB adalah pilihan dan menambah carian kedua.</string>
+    <string name="trailer_fallback_credential">TMDB Kunci API (pilihan)</string>
     <string name="trailer_fallback_credential_desc">Salin Kunci API (bukan Token Akses Baca API) daripada tetapan TMDB anda. Simpan medan kosong untuk mengalih keluarnya.</string>
     <string name="tmdb_phone_setup">Sediakan TMDB dengan telefon anda</string>
     <string name="tmdb_phone_setup_steps">Imbas untuk membuka TMDB dan salin nilai berlabel API Key. Token Akses Baca API ialah medan yang berasingan. Kemudian buka medan kunci API TMDB pada TV dan tampal menggunakan alat kawalan jauh telefon Google TV yang dipasangkan.</string>

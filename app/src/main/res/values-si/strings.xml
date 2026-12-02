@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">මෙම සැකසීම අක්‍රිය විට සමහර YouTube වීඩියෝ තවමත් උපසිරැසි පෙන්විය හැක.</string>
     <string name="trailer_subtitles_language">උපසිරැසි භාෂාව</string>
     <string name="trailer_fallback">නැතිවූ ට්‍රේලර් සොයන්න</string>
-    <string name="trailer_fallback_desc">යෙදුමක් ට්‍රේලරයක් සපයන්නේ නැති විට TMDB සහ YouTube භාවිත කරන්න.</string>
-    <string name="trailer_fallback_credential">TMDB API යතුර</string>
+    <string name="trailer_fallback_desc">Cinemeta සමඟ නැතිවූ ට්‍රේලර් සොයන්න. TMDB යතුරක් විකල්ප නොවන අතර දෙවන සෙවීමක් එක් කරයි.</string>
+    <string name="trailer_fallback_credential">TMDB API යතුර (විකල්ප)</string>
     <string name="trailer_fallback_credential_desc">ඔබගේ TMDB සිටුවම් වලින් API යතුර (API කියවීමට ප්‍රවේශ ටෝකනය නොවේ) පිටපත් කරන්න. එය ඉවත් කිරීමට හිස් ක්ෂේත්රයක් සුරකින්න.</string>
     <string name="tmdb_phone_setup">ඔබගේ දුරකථනය සමඟ TMDB පිහිටුවන්න</string>
     <string name="tmdb_phone_setup_steps">TMDB විවෘත කිරීමට ස්කෑන් කර API යතුර ලේබල් කර ඇති අගය පිටපත් කරන්න. API Read Access Token යනු වෙනම ක්ෂේත්‍රයකි. ඉන්පසු රූපවාහිනියේ TMDB API යතුරු ක්ෂේත්‍රය විවෘත කර යුගල කළ Google TV දුරකථන දුරස්ථ පාලකය භාවිතයෙන් අලවන්න.</string>

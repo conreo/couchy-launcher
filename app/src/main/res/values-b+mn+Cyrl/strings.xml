@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Зарим YouTube видеонууд энэ тохиргоог унтраасан үед хадмалтай хэвээр байж болно.</string>
     <string name="trailer_subtitles_language">Хадмал орчуулгын хэл</string>
     <string name="trailer_fallback">Алга болсон чиргүүлийг олоорой</string>
-    <string name="trailer_fallback_desc">Апп нь чиргүүлийг өгөхгүй үед TMDB болон YouTube-г ашиглана уу.</string>
-    <string name="trailer_fallback_credential">TMDB API түлхүүр</string>
+    <string name="trailer_fallback_desc">Cinemeta-тай хамт алга болсон трейлерүүдийг хайж олоорой. TMDB товчлуур нь нэмэлт бөгөөд хоёр дахь хайлтыг нэмнэ.</string>
+    <string name="trailer_fallback_credential">TMDB API түлхүүр (заавал биш)</string>
     <string name="trailer_fallback_credential_desc">Өөрийн TMDB тохиргооноос API түлхүүрийг (API Read Access Token биш) хуулна уу. Үүнийг арилгахын тулд хоосон талбарыг хадгална уу.</string>
     <string name="tmdb_phone_setup">TMDB-г утсандаа тохируулна уу</string>
     <string name="tmdb_phone_setup_steps">TMDB-г нээхийн тулд сканнердаж, API Түлхүүр шошготой утгыг хуулна. API Read Access Token нь тусдаа талбар юм. Дараа нь зурагт дээрх TMDB API түлхүүрийн талбарыг нээж, холбосон Google TV утасны удирдлага ашиглан буулгана уу.</string>

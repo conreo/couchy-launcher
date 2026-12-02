@@ -1,9 +1,7 @@
 package com.conreo.couchytv.ui
 
-import android.content.Context
 import android.net.Uri
 import android.util.Log
-import android.util.LruCache
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
@@ -29,8 +27,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import com.conreo.couchytv.data.Cinemeta
 import com.conreo.couchytv.data.AppPreviewProgram
 import com.conreo.couchytv.data.TopShelf
+import com.conreo.couchytv.data.TopShelfArtwork
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.TrailerFallback
 import com.conreo.couchytv.data.publisherYouTubeId
@@ -111,26 +111,22 @@ internal class AppPreviewDeck {
 internal fun rememberAppContentPreview(
     packageName: String?,
     playTrailers: Boolean,
-    fallbackCredential: String?,
+    tmdbCredential: String?,
+    findMissingTrailers: Boolean,
 ): AppPreviewDeck? {
-    val cache = remember {
-        object : LruCache<Pair<String, Uri>, ImageBitmap>(16 * 1024 * 1024) {
-            override fun sizeOf(key: Pair<String, Uri>, value: ImageBitmap) = value.width * value.height * 4
-        }
-    }
     if (packageName == null) return null
     return key(packageName) {
         val context = LocalContext.current.applicationContext
         val lifecycle = LocalLifecycleOwner.current.lifecycle
-        val deck = remember(playTrailers, fallbackCredential) { AppPreviewDeck() }
-        LaunchedEffect(packageName, lifecycle, playTrailers, fallbackCredential) {
+        val deck = remember(playTrailers, tmdbCredential, findMissingTrailers) { AppPreviewDeck() }
+        LaunchedEffect(packageName, lifecycle, playTrailers, tmdbCredential, findMissingTrailers) {
             lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
                 try {
                     // Fast D-pad movement should never query or download artwork.
                     delay(400)
                     val programs = withContext(Dispatchers.IO) {
                         readPreview {
-                            TopShelf.programs(context, packageName, includeTrailers = true, includeFallback = fallbackCredential != null)
+                            TopShelf.programs(context, packageName, includeTrailers = true, includeFallback = true)
                         }
                     }
                     val slides = programs.orEmpty().toMutableList()
@@ -138,7 +134,7 @@ internal fun rememberAppContentPreview(
                         "fallbackCandidates=${slides.count { it.fallback != null }}")
                     Log.d("CouchyPreview", "$packageName: ${slides.size} listings, " +
                         "${slides.count { it.trailer != null }} publisher trailers, " +
-                        "${slides.count { it.fallback != null }} TMDB candidates")
+                        "${slides.count { it.fallback != null }} metadata candidates")
                     coroutineScope {
                         // Preload one upcoming image. Keep earlier images in the
                         // bounded cache so a larger deck never pins all its bitmaps.
@@ -147,9 +143,7 @@ internal fun rememberAppContentPreview(
                             pending?.takeIf { it.first == program }?.let { return it.second }
                             pending?.second?.cancel()
                             val load = async(Dispatchers.IO) {
-                                val key = packageName to program.images.first()
-                                cache.get(key) ?: program.images.firstNotNullOfOrNull { loadPreview(context, it) }
-                                    ?.also { cache.put(key, it) }
+                                readPreview { TopShelfArtwork.load(context, packageName, program, tmdbCredential)?.asImageBitmap() }
                             }
                             pending = program to load
                             return load
@@ -169,7 +163,7 @@ internal fun rememberAppContentPreview(
                                 }
                                 val trailer = program.trailer
                                 val lookup = program.fallback
-                                val hasTrailer = trailer != null || lookup != null
+                                val hasTrailer = trailer != null || (lookup != null && findMissingTrailers)
                                 val manual = manualRequested
                                 val still = AppPreviewSlide(image, manualTrailerAvailable = !playTrailers && !manual)
                                 deck.index = index
@@ -194,13 +188,20 @@ internal fun rememberAppContentPreview(
                                         trailer != null -> play(uri = trailer)
                                         else -> false
                                     }
-                                    if (!played && lookup != null && fallbackCredential != null) {
-                                        val ids = readPreview { TrailerFallback.youtubeTrailers(lookup, fallbackCredential) }.orEmpty()
-                                        Log.d("CouchyPreview", "$packageName: ${ids.size} TMDB trailer matches")
+                                    if (!played && lookup != null && findMissingTrailers) {
+                                        val ids = readPreview { Cinemeta.lookup(lookup)?.trailers }.orEmpty()
                                         for (id in ids) {
                                             if (id == publisherId) continue
                                             played = play(youtubeId = id)
                                             if (played) break
+                                        }
+                                        if (!played && tmdbCredential != null) {
+                                            val backup = readPreview { TrailerFallback.youtubeTrailers(lookup, tmdbCredential) }.orEmpty()
+                                            for (id in backup) {
+                                                if (id == publisherId || id in ids) continue
+                                                played = play(youtubeId = id)
+                                                if (played) break
+                                            }
                                         }
                                     }
                                 }
@@ -284,9 +285,6 @@ internal fun AppPreviewArtwork(artwork: ImageBitmap, matte: Brush, modifier: Mod
         Image(artwork, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
     }
 }
-
-private suspend fun loadPreview(context: Context, uri: Uri): ImageBitmap? =
-    readPreview { TopShelf.load(context, uri)?.asImageBitmap() }
 
 private suspend fun <T> readPreview(block: suspend () -> T): T? = try {
     block()

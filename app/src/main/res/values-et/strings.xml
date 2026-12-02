@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Mõnel YouTube videol võidakse siiski kuvada subtiitreid, kui see seade on välja lülitatud.</string>
     <string name="trailer_subtitles_language">Subtiitrite keel</string>
     <string name="trailer_fallback">Otsige üles puuduvad haagised</string>
-    <string name="trailer_fallback_desc">Kasutage TMDB ja YouTube, kui rakendus ei paku treilerit.</string>
-    <string name="trailer_fallback_credential">TMDB API võti</string>
+    <string name="trailer_fallback_desc">Otsige Cinemetaga puuduvaid treilereid. Klahv TMDB on valikuline ja lisab teise otsingu.</string>
+    <string name="trailer_fallback_credential">TMDB API võti (valikuline)</string>
     <string name="trailer_fallback_credential_desc">Kopeerige oma TMDB seadetest API võti (mitte API lugemise juurdepääsuluba). Selle eemaldamiseks salvestage tühi väli.</string>
     <string name="tmdb_phone_setup">Seadistage TMDB oma telefoniga</string>
     <string name="tmdb_phone_setup_steps">Skannige, et avada TMDB ja kopeerida API-võtmega väärtus. API Read Access Token on eraldi väli. Seejärel avage teleris API võtme väli TMDB ja kleepige see seotud Google TV telefoni kaugjuhtimispuldi abil.</string>

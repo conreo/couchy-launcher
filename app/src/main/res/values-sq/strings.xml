@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Disa video YouTube mund të shfaqin akoma titra kur ky cilësim është i çaktivizuar.</string>
     <string name="trailer_subtitles_language">Gjuha e titrave</string>
     <string name="trailer_fallback">Gjeni rimorkiot që mungojnë</string>
-    <string name="trailer_fallback_desc">Përdorni TMDB dhe YouTube kur një aplikacion nuk ofron asnjë rimorkio.</string>
-    <string name="trailer_fallback_credential">TMDB Tasti API</string>
+    <string name="trailer_fallback_desc">Kërkoni trailerat që mungojnë me Cinemeta. Një çelës TMDB është opsional dhe shton një kërkim të dytë.</string>
+    <string name="trailer_fallback_credential">TMDB Tasti API (opsionale)</string>
     <string name="trailer_fallback_credential_desc">Kopjoni çelësin e API-së (jo shenjën e aksesit të leximit të API) nga cilësimet tuaja TMDB. Ruani një fushë të zbrazët për ta hequr atë.</string>
     <string name="tmdb_phone_setup">Konfiguro TMDB me telefonin tënd</string>
     <string name="tmdb_phone_setup_steps">Skanoni për të hapur TMDB dhe kopjoni vlerën e emërtuar \"Çelësi API\". Token API Read Access është një fushë më vete. Më pas hapni fushën e tastit API TMDB në televizor dhe ngjiteni duke përdorur telekomandën e çiftuar të telefonit Google TV.</string>

@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">វីដេអូ YouTube មួយចំនួនអាចនៅតែបង្ហាញចំណងជើងរង នៅពេលដែលការកំណត់នេះបិទ។</string>
     <string name="trailer_subtitles_language">ភាសាចំណងជើងរង</string>
     <string name="trailer_fallback">ស្វែងរកឈុតខ្លីៗដែលបាត់</string>
-    <string name="trailer_fallback_desc">ប្រើ TMDB និង YouTube នៅពេលដែលកម្មវិធីមួយផ្គត់ផ្គង់គ្មានឈុតខ្លីៗ។</string>
-    <string name="trailer_fallback_credential">TMDB សោ API</string>
+    <string name="trailer_fallback_desc">ស្វែងរកឈុតខ្លីៗដែលបាត់ជាមួយ Cinemeta ។ គ្រាប់ចុច TMDB គឺស្រេចចិត្ត ហើយបន្ថែមការរកមើលទីពីរ។</string>
+    <string name="trailer_fallback_credential">TMDB សោ API (ជាជម្រើស)</string>
     <string name="trailer_fallback_credential_desc">ចម្លង API Key (មិនមែន API Read Access Token) ពីការកំណត់ TMDB របស់អ្នក។ រក្សាទុកវាលទទេដើម្បីលុបវាចេញ។</string>
     <string name="tmdb_phone_setup">ដំឡើង TMDB ជាមួយទូរសព្ទរបស់អ្នក។</string>
     <string name="tmdb_phone_setup_steps">ស្កេនដើម្បីបើក TMDB ហើយចម្លងតម្លៃដែលមានស្លាក API Key ។ API Read Access Token គឺជាវាលដាច់ដោយឡែកមួយ។ បន្ទាប់មកបើកប្រអប់សោ API TMDB នៅលើទូរទស្សន៍ ហើយបិទភ្ជាប់ដោយប្រើឧបករណ៍បញ្ជាពីចម្ងាយទូរសព្ទ Google TV ដែលបានផ្គូផ្គង។</string>

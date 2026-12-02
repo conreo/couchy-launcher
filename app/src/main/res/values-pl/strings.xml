@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">Niektóre filmy z YouTube mogą wyświetlać napisy mimo wyłączenia tej opcji.</string>
     <string name="trailer_subtitles_language">Język napisów</string>
     <string name="trailer_fallback">Szukaj brakujących zwiastunów</string>
-    <string name="trailer_fallback_desc">Używaj TMDB i YouTube, gdy aplikacja nie udostępnia zwiastuna.</string>
-    <string name="trailer_fallback_credential">Klucz API TMDB</string>
+    <string name="trailer_fallback_desc">Wyszukuj brakujące zwiastuny w Cinemeta. Opcjonalny klucz API TMDB umożliwia dodatkowe wyszukiwanie.</string>
+    <string name="trailer_fallback_credential">Klucz API TMDB (opcjonalnie)</string>
     <string name="trailer_fallback_credential_desc">Skopiuj klucz API Key (nie token API Read Access Token) z ustawień TMDB. Aby usunąć klucz, zostaw pole puste i zapisz.</string>
     <string name="tmdb_phone_setup">Skonfiguruj TMDB telefonem</string>
     <string name="tmdb_phone_setup_steps">Zeskanuj kod, aby otworzyć TMDB, i skopiuj API Key zamiast API Read Access Token. Otwórz pole klucza na telewizorze i wklej go za pomocą pilota Google TV na sparowanym telefonie.</string>

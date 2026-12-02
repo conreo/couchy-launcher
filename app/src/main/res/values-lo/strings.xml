@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ບາງວິດີໂອ YouTube ອາດຈະຍັງສະແດງຄໍາບັນຍາຍເມື່ອການຕັ້ງຄ່ານີ້ປິດຢູ່.</string>
     <string name="trailer_subtitles_language">ພາສາຍ່ອຍ</string>
     <string name="trailer_fallback">ຊອກຫາຕົວຢ່າງທີ່ຂາດຫາຍໄປ</string>
-    <string name="trailer_fallback_desc">ໃຊ້ TMDB ແລະ YouTube ເມື່ອແອັບໃດສະໜອງໃຫ້ບໍ່ມີຕົວຢ່າງ.</string>
-    <string name="trailer_fallback_credential">TMDB ລະຫັດ API</string>
+    <string name="trailer_fallback_desc">ຊອກຫາຕົວຢ່າງທີ່ຂາດຫາຍໄປດ້ວຍ Cinemeta. ກະແຈ TMDB ເປັນທາງເລືອກ ແລະເພີ່ມການຄົ້ນຫາທີສອງ.</string>
+    <string name="trailer_fallback_credential">TMDB ລະຫັດ API (ທາງເລືອກ)</string>
     <string name="trailer_fallback_credential_desc">ສຳເນົາ API Key (ບໍ່ແມ່ນ API Read Access Token) ຈາກການຕັ້ງຄ່າ TMDB ຂອງທ່ານ. ບັນທຶກຊ່ອງຫວ່າງເພື່ອເອົາມັນອອກ.</string>
     <string name="tmdb_phone_setup">ຕັ້ງຄ່າ TMDB ກັບໂທລະສັບຂອງທ່ານ</string>
     <string name="tmdb_phone_setup_steps">ສະແກນເພື່ອເປີດ TMDB ແລະສຳເນົາຄ່າ API Key ທີ່ມີປ້າຍກຳກັບ. API Read Access Token ແມ່ນຊ່ອງຂໍ້ມູນແຍກຕ່າງຫາກ. ຈາກນັ້ນເປີດຊ່ອງຂໍ້ມູນລະຫັດ API TMDB ໃນໂທລະພາບ ແລະວາງໂດຍໃຊ້ຣີໂມດໂທລະສັບ Google TV ທີ່ຈັບຄູ່ແລ້ວ.</string>

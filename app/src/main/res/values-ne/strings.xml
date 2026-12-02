@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">यो सेटिङ बन्द हुँदा केही YouTube भिडियोहरूले अझै पनि उपशीर्षकहरू देखाउन सक्छन्।</string>
     <string name="trailer_subtitles_language">उपशीर्षक भाषा</string>
     <string name="trailer_fallback">हराएको ट्रेलरहरू फेला पार्नुहोस्</string>
-    <string name="trailer_fallback_desc">कुनै एपले ट्रेलर उपलब्ध नगर्दा TMDB र YouTube प्रयोग गर्नुहोस्।</string>
-    <string name="trailer_fallback_credential">TMDB API कुञ्जी</string>
+    <string name="trailer_fallback_desc">Cinemeta को साथ हराइरहेको ट्रेलरहरू खोज्नुहोस्। A TMDB कुञ्जी ऐच्छिक छ र दोस्रो लुकअप थप्छ।</string>
+    <string name="trailer_fallback_credential">TMDB API कुञ्जी (वैकल्पिक)</string>
     <string name="trailer_fallback_credential_desc">तपाईंको TMDB सेटिङहरूबाट API कुञ्जी (एपीआई पढ्न पहुँच टोकन होइन) प्रतिलिपि गर्नुहोस्। यसलाई हटाउन खाली क्षेत्र बचत गर्नुहोस्।</string>
     <string name="tmdb_phone_setup">आफ्नो फोनसँग TMDB सेटअप गर्नुहोस्</string>
     <string name="tmdb_phone_setup_steps">TMDB खोल्न स्क्यान गर्नुहोस् र API कुञ्जी लेबल गरिएको मान प्रतिलिपि गर्नुहोस्। API Read Access टोकन एउटा छुट्टै क्षेत्र हो। त्यसपछि टिभीमा TMDB API कुञ्जी फिल्ड खोल्नुहोस् र जोडिएको Google TV फोन रिमोट प्रयोग गरेर टाँस्नुहोस्।</string>

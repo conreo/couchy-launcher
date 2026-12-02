@@ -373,8 +373,8 @@
     <string name="trailer_include_subtitles_desc">חלק מסרטוני YouTube עשויים להציג כתוביות גם כשההגדרה כבויה.</string>
     <string name="trailer_subtitles_language">שפת הכתוביות</string>
     <string name="trailer_fallback">חיפוש קדימונים חסרים</string>
-    <string name="trailer_fallback_desc">שימוש ב־TMDB וב־YouTube כשהאפליקציה אינה מספקת קדימון.</string>
-    <string name="trailer_fallback_credential">מפתח API של TMDB</string>
+    <string name="trailer_fallback_desc">חיפוש קדימונים חסרים באמצעות Cinemeta. אפשר להוסיף מפתח TMDB לחיפוש נוסף.</string>
+    <string name="trailer_fallback_credential">מפתח API של TMDB (אופציונלי)</string>
     <string name="trailer_fallback_credential_desc">יש להעתיק את API Key (ולא את API Read Access Token) מהגדרות TMDB. כדי להסיר את המפתח, יש לשמור את השדה ריק.</string>
     <string name="tmdb_phone_setup">הגדרת TMDB בעזרת הטלפון</string>
     <string name="tmdb_phone_setup_steps">יש לסרוק את הקוד כדי לפתוח את TMDB ולהעתיק את API Key במקום API Read Access Token. לאחר מכן יש לפתוח את שדה המפתח בטלוויזיה ולהדביק באמצעות שלט Google TV בטלפון המקושר.</string>

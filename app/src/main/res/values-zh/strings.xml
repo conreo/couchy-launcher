@@ -387,8 +387,8 @@
     <string name="trailer_include_subtitles_desc">关闭此设置后，某些 YouTube 视频仍可能显示字幕。</string>
     <string name="trailer_subtitles_language">字幕语言</string>
     <string name="trailer_fallback">查找缺失的预告片</string>
-    <string name="trailer_fallback_desc">应用未提供预告片时，使用 TMDB 和 YouTube 查找。</string>
-    <string name="trailer_fallback_credential">TMDB API 密钥</string>
+    <string name="trailer_fallback_desc">使用 Cinemeta 查找缺失的预告片。可选填 TMDB API 密钥以便进一步查找。</string>
+    <string name="trailer_fallback_credential">TMDB API 密钥 （可选）</string>
     <string name="trailer_fallback_credential_desc">从 TMDB 设置中复制 API Key（不是 API Read Access Token）。要移除密钥，请清空该字段并保存。</string>
     <string name="tmdb_phone_setup">使用手机设置 TMDB</string>
     <string name="tmdb_phone_setup_steps">扫码打开 TMDB，复制 API Key，而非 API Read Access Token。然后在电视上打开密钥输入框，使用已配对手机上的 Google TV 遥控器粘贴。</string>

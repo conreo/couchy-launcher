@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Wasu bidiyoyin YouTube na iya har yanzu suna nuna juzu\'i lokacin da wannan saitin ya kashe.</string>
     <string name="trailer_subtitles_language">Harshen taken</string>
     <string name="trailer_fallback">Nemo tirela da suka ɓace</string>
-    <string name="trailer_fallback_desc">Yi amfani da TMDB da YouTube lokacin da app bai samar da tirela ba.</string>
-    <string name="trailer_fallback_credential">TMDB API key</string>
+    <string name="trailer_fallback_desc">Nemo tirela da suka ɓace tare da Cinemeta. Maɓalli TMDB zaɓi ne kuma yana ƙara dubawa na biyu.</string>
+    <string name="trailer_fallback_credential">TMDB API key (na zaɓi)</string>
     <string name="trailer_fallback_credential_desc">Kwafi maɓallin API (ba API Read Access Token) daga saitunanku TMDB. Ajiye fili mara komai don cire shi.</string>
     <string name="tmdb_phone_setup">Saita TMDB tare da wayarka</string>
     <string name="tmdb_phone_setup_steps">Duba don buɗe TMDB kuma kwafi ƙimar da aka yiwa lakabin Maɓallin API. Alamar Samun Karatun API wani fili ne daban. Sannan bude filin makullin API na TMDB akan TV sannan a liƙa ta amfani da ramut ɗin waya Google TV.</string>

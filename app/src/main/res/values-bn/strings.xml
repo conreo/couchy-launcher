@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">এই সেটিং বন্ধ থাকা অবস্থায় কিছু YouTube ভিডিও সাবটাইটেল দেখাতে পারে।</string>
     <string name="trailer_subtitles_language">সাবটাইটেল ভাষা</string>
     <string name="trailer_fallback">অনুপস্থিত ট্রেলার খুঁজুন</string>
-    <string name="trailer_fallback_desc">যখন কোনো অ্যাপ কোনো ট্রেলার সরবরাহ করে না তখন TMDB এবং YouTube ব্যবহার করুন।</string>
-    <string name="trailer_fallback_credential">TMDB API কী</string>
+    <string name="trailer_fallback_desc">Cinemeta সহ অনুপস্থিত ট্রেলার খুঁজুন. একটি TMDB কী ঐচ্ছিক এবং একটি দ্বিতীয় লুকআপ যোগ করে৷</string>
+    <string name="trailer_fallback_credential">TMDB API কী (ঐচ্ছিক)</string>
     <string name="trailer_fallback_credential_desc">আপনার TMDB সেটিংস থেকে API কী (এপিআই রিড অ্যাক্সেস টোকেন নয়) অনুলিপি করুন। এটি সরাতে একটি খালি ক্ষেত্র সংরক্ষণ করুন।</string>
     <string name="tmdb_phone_setup">আপনার ফোনের সাথে TMDB সেট আপ করুন</string>
     <string name="tmdb_phone_setup_steps">TMDB খুলতে স্ক্যান করুন এবং API কী লেবেলযুক্ত মানটি অনুলিপি করুন। API রিড অ্যাক্সেস টোকেন একটি পৃথক ক্ষেত্র। তারপর টিভিতে TMDB API কী ক্ষেত্রটি খুলুন এবং পেয়ার করা Google TV ফোন রিমোট ব্যবহার করে পেস্ট করুন।</string>

@@ -373,8 +373,8 @@
     <string name="trailer_include_subtitles_desc">Некои YouTube видеа може да се уште покажуваат субтитри кога оваа поставка е исклучена.</string>
     <string name="trailer_subtitles_language">Јазичка на субтитрите</string>
     <string name="trailer_fallback">Најдете недостасувачки прилежници</string>
-    <string name="trailer_fallback_desc">Користете ги TMDB и YouTube кога апликацијата не обезбедува превозник.</string>
-    <string name="trailer_fallback_credential">TMDB API клуч</string>
+    <string name="trailer_fallback_desc">Побарајте приколки што недостасуваат со Cinemeta. Копчето TMDB е опционално и додава второ пребарување.</string>
+    <string name="trailer_fallback_credential">TMDB API клуч (опционално)</string>
     <string name="trailer_fallback_credential_desc">Копирајте ја клучот на API (не го означувате знакот за пристап до API) од поставките TMDB. Заштедете празно поле за отстранување.</string>
     <string name="tmdb_phone_setup">Постави TMDB со твојот телефон.</string>
     <string name="tmdb_phone_setup_steps">Скенирајте за да го отворите TMDB и копирајте ја вредноста означена како API Key. API Read Access Token е посебно поле. Потоа отворете го полето за клучот на TMDB на телевизорот и залепете го со спарениот далечински управувач на Google TV на телефонот.</string>

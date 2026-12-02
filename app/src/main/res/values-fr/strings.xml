@@ -339,8 +339,8 @@
     <string name="trailer_include_subtitles_desc">Certaines vidéos YouTube peuvent afficher des sous-titres même si ce réglage est désactivé.</string>
     <string name="trailer_subtitles_language">Langue des sous-titres</string>
     <string name="trailer_fallback">Rechercher les bandes-annonces manquantes</string>
-    <string name="trailer_fallback_desc">Utilise TMDB et YouTube quand une application ne propose pas de bande-annonce.</string>
-    <string name="trailer_fallback_credential">Clé API de TMDB</string>
+    <string name="trailer_fallback_desc">Recherche les bandes-annonces manquantes avec Cinemeta. Une clé TMDB facultative permet une seconde recherche.</string>
+    <string name="trailer_fallback_credential">Clé API de TMDB (facultative)</string>
     <string name="trailer_fallback_credential_desc">Copiez la clé API Key (et non le jeton API Read Access Token) depuis vos paramètres TMDB. Pour supprimer la clé, laissez le champ vide et enregistrez.</string>
     <string name="tmdb_phone_setup">Configurer TMDB avec votre téléphone</string>
     <string name="tmdb_phone_setup_steps">Scannez le code pour ouvrir TMDB et copiez API Key plutôt que API Read Access Token. Ouvrez ensuite le champ de la clé sur le téléviseur et collez-la avec la télécommande Google TV de votre téléphone associé.</string>

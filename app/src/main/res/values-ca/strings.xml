@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Alguns vídeos YouTube encara poden mostrar subtítols quan aquesta configuració està desactivada.</string>
     <string name="trailer_subtitles_language">Idioma dels subtítols</string>
     <string name="trailer_fallback">Trobeu tràilers que falten</string>
-    <string name="trailer_fallback_desc">Utilitzeu TMDB i YouTube quan una aplicació no ofereix cap tràiler.</string>
-    <string name="trailer_fallback_credential">TMDB Clau de l\'API</string>
+    <string name="trailer_fallback_desc">Busca tràilers que falten amb Cinemeta. Una clau TMDB és opcional i afegeix una segona cerca.</string>
+    <string name="trailer_fallback_credential">TMDB Clau de l\'API (opcional)</string>
     <string name="trailer_fallback_credential_desc">Copieu la clau de l\'API (no el testimoni d\'accés de lectura de l\'API) des de la vostra configuració TMDB. Desa un camp buit per eliminar-lo.</string>
     <string name="tmdb_phone_setup">Configura TMDB amb el teu telèfon</string>
     <string name="tmdb_phone_setup_steps">Escaneja per obrir TMDB i copia el valor etiquetat Clau API. El testimoni d\'accés de lectura de l\'API és un camp independent. A continuació, obriu el camp de la clau de l\'API TMDB al televisor i enganxeu-lo amb el comandament del telèfon Google TV vinculat.</string>

@@ -411,8 +411,8 @@
     <string name="trailer_include_subtitles_desc">Some YouTube videos may still show subtitles when this setting is off.</string>
     <string name="trailer_subtitles_language">Subtitle language</string>
     <string name="trailer_fallback">Find missing trailers</string>
-    <string name="trailer_fallback_desc">Use TMDB and YouTube when an app supplies no trailer.</string>
-    <string name="trailer_fallback_credential">TMDB API key</string>
+    <string name="trailer_fallback_desc">Look for missing trailers with Cinemeta. A TMDB key is optional and adds a second lookup.</string>
+    <string name="trailer_fallback_credential">TMDB API key (optional)</string>
     <string name="trailer_fallback_credential_desc">Copy the API Key (not the API Read Access Token) from your TMDB settings. Save an empty field to remove it.</string>
     <string name="tmdb_phone_setup">Set up TMDB with your phone</string>
     <string name="tmdb_phone_setup_steps">Scan to open TMDB and copy the value labeled API Key. The API Read Access Token is a separate field. Then open the TMDB API key field on the TV and paste using the paired Google TV phone remote.</string>

@@ -61,7 +61,7 @@ data class LauncherConfig(
     val appContentPreviewMuted: Boolean = true,
     val appContentPreviewSubtitles: Boolean = false,
     val appContentPreviewSubtitleLanguage: String = "",
-    val appContentPreviewFallback: Boolean = false,
+    val appContentPreviewFallback: Boolean = true,
     val appContentPreviewTmdbCredential: String = "",
     /** Original single-file selection, kept for older settings and backups. */
     val videoUri: String = "",

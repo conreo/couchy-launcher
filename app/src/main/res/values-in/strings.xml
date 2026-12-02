@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">Sebagian video YouTube masih dapat menampilkan takarir saat setelan ini dinonaktifkan.</string>
     <string name="trailer_subtitles_language">Bahasa takarir</string>
     <string name="trailer_fallback">Cari trailer yang tidak tersedia</string>
-    <string name="trailer_fallback_desc">Gunakan TMDB dan YouTube jika aplikasi tidak menyediakan trailer.</string>
-    <string name="trailer_fallback_credential">Kunci API TMDB</string>
+    <string name="trailer_fallback_desc">Cari trailer yang belum tersedia dengan Cinemeta. Kunci TMDB opsional memungkinkan pencarian cadangan.</string>
+    <string name="trailer_fallback_credential">Kunci API TMDB (opsional)</string>
     <string name="trailer_fallback_credential_desc">Salin API Key (bukan API Read Access Token) dari setelan TMDB Anda. Untuk menghapus kunci, kosongkan kolom lalu simpan.</string>
     <string name="tmdb_phone_setup">Siapkan TMDB dengan ponsel</string>
     <string name="tmdb_phone_setup_steps">Pindai untuk membuka TMDB dan salin API Key, bukan API Read Access Token. Buka kolom kunci di TV dan tempelkan melalui remote Google TV di ponsel yang tersambung.</string>

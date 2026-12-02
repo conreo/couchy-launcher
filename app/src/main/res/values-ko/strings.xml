@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">이 설정을 꺼도 일부 YouTube 동영상에 자막이 표시될 수 있습니다.</string>
     <string name="trailer_subtitles_language">자막 언어</string>
     <string name="trailer_fallback">없는 예고편 찾기</string>
-    <string name="trailer_fallback_desc">앱이 예고편을 제공하지 않으면 TMDB와 YouTube를 사용합니다.</string>
-    <string name="trailer_fallback_credential">TMDB API 키</string>
+    <string name="trailer_fallback_desc">Cinemeta로 누락된 예고편을 찾아보세요. TMDB 키는 선택 사항이며 두 번째 조회를 추가합니다.</string>
+    <string name="trailer_fallback_credential">TMDB API 키 (선택사항)</string>
     <string name="trailer_fallback_credential_desc">TMDB 설정에서 API Key(API Read Access Token이 아님)를 복사하세요. 키를 삭제하려면 입력란을 비운 뒤 저장하세요.</string>
     <string name="tmdb_phone_setup">휴대전화로 TMDB 설정</string>
     <string name="tmdb_phone_setup_steps">코드를 스캔해 TMDB를 열고 API Read Access Token 대신 API Key를 복사하세요. TV에서 키 입력란을 열고 연결된 휴대전화의 Google TV 리모컨으로 붙여넣으세요.</string>

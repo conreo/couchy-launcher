@@ -305,8 +305,8 @@
     <string name="trailer_include_subtitles_desc">Algunos vídeos de YouTube pueden mostrar subtítulos aunque este ajuste esté desactivado.</string>
     <string name="trailer_subtitles_language">Idioma de los subtítulos</string>
     <string name="trailer_fallback">Buscar tráilers faltantes</string>
-    <string name="trailer_fallback_desc">Usa TMDB y YouTube cuando una app no ofrece un tráiler.</string>
-    <string name="trailer_fallback_credential">Clave API de TMDB</string>
+    <string name="trailer_fallback_desc">Busque avances faltantes con Cinemeta. Una tecla TMDB es opcional y agrega una segunda búsqueda.</string>
+    <string name="trailer_fallback_credential">Clave API de TMDB (opcional)</string>
     <string name="trailer_fallback_credential_desc">Copia la clave API Key (no el API Read Access Token) de tus ajustes de TMDB. Para eliminarla, deja el campo vacío y guarda.</string>
     <string name="tmdb_phone_setup">Configurar TMDB con el teléfono</string>
     <string name="tmdb_phone_setup_steps">Escanea el código para abrir TMDB y copia API Key en lugar de API Read Access Token. Luego abre el campo de la clave en el televisor y pégala con el mando de Google TV de tu teléfono vinculado.</string>

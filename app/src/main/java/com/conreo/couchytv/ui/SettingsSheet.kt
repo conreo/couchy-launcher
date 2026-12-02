@@ -2663,12 +2663,7 @@ private fun AppContentPreviewScreen(
         SettingsItem(
             enabled = config.appContentPreviewEnabled,
             onClick = {
-                if (config.appContentPreviewTmdbCredential.isEmpty()) {
-                    credentialError = null
-                    editingCredential = true
-                } else {
-                    scope.launch { store.update { it.copy(appContentPreviewFallback = !it.appContentPreviewFallback) } }
-                }
+                scope.launch { store.update { it.copy(appContentPreviewFallback = !it.appContentPreviewFallback) } }
             },
             headlineContent = { Text(stringResource(R.string.trailer_fallback)) },
             supportingContent = { Text(stringResource(R.string.trailer_fallback_desc)) },
@@ -2724,7 +2719,6 @@ private fun AppContentPreviewScreen(
                             store.update {
                                 it.copy(
                                     appContentPreviewTmdbCredential = credential,
-                                    appContentPreviewFallback = it.appContentPreviewFallback && credential.isNotEmpty(),
                                 )
                             }
                             editingCredential = false

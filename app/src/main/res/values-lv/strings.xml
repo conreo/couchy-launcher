@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Dažos YouTube videoklipos joprojām var tikt rādīti subtitri, ja šis iestatījums ir izslēgts.</string>
     <string name="trailer_subtitles_language">Subtitru valoda</string>
     <string name="trailer_fallback">Atrodiet trūkstošās piekabes</string>
-    <string name="trailer_fallback_desc">Izmantojiet TMDB un YouTube, ja lietotne nepiegādā reklāmkadrus.</string>
-    <string name="trailer_fallback_credential">TMDB API atslēga</string>
+    <string name="trailer_fallback_desc">Meklējiet trūkstošos treilerus ar Cinemeta. Taustiņš TMDB nav obligāts, un tas pievieno otru meklēšanu.</string>
+    <string name="trailer_fallback_credential">TMDB API atslēga (neobligāti)</string>
     <string name="trailer_fallback_credential_desc">Kopējiet API atslēgu (nevis API lasīšanas piekļuves pilnvaru) no TMDB iestatījumiem. Saglabājiet tukšu lauku, lai to noņemtu.</string>
     <string name="tmdb_phone_setup">Iestatiet TMDB ar tālruni</string>
     <string name="tmdb_phone_setup_steps">Skenējiet, lai atvērtu TMDB, un kopējiet vērtību, kas apzīmēta ar API atslēgu. API lasīšanas piekļuves pilnvara ir atsevišķs lauks. Pēc tam televizorā atveriet TMDB API atslēgas lauku un ielīmējiet, izmantojot pārī savienoto Google TV tālruņa tālvadības pulti.</string>

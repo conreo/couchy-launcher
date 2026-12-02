@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Някои YouTube видеоклипове може все още да показват субтитри, когато тази настройка е изключена.</string>
     <string name="trailer_subtitles_language">Език на субтитрите</string>
     <string name="trailer_fallback">Намерете липсващи трейлъри</string>
-    <string name="trailer_fallback_desc">Използвайте TMDB и YouTube, когато дадено приложение не предоставя трейлър.</string>
-    <string name="trailer_fallback_credential">TMDB API ключ</string>
+    <string name="trailer_fallback_desc">Потърсете липсващи трейлъри с Cinemeta. Ключ TMDB не е задължителен и добавя второ търсене.</string>
+    <string name="trailer_fallback_credential">TMDB API ключ (по избор)</string>
     <string name="trailer_fallback_credential_desc">Копирайте API ключа (не API Read Access Token) от вашите TMDB настройки. Запазете празно поле, за да го премахнете.</string>
     <string name="tmdb_phone_setup">Настройте TMDB с вашия телефон</string>
     <string name="tmdb_phone_setup_steps">Сканирайте, за да отворите TMDB и копирайте стойността, обозначена с API ключ. API Read Access Token е отделно поле. След това отворете полето за API ключ TMDB на телевизора и го поставете, като използвате сдвоеното дистанционно за телефон Google TV.</string>

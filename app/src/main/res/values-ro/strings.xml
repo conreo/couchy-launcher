@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Unele videoclipuri YouTube pot afișa în continuare subtitrări când această setare este dezactivată.</string>
     <string name="trailer_subtitles_language">Limba subtitrare</string>
     <string name="trailer_fallback">Găsiți remorci lipsă</string>
-    <string name="trailer_fallback_desc">Folosiți TMDB și YouTube când o aplicație nu furnizează niciun trailer.</string>
-    <string name="trailer_fallback_credential">TMDB Cheie API</string>
+    <string name="trailer_fallback_desc">Căutați trailere lipsă cu Cinemeta. O cheie TMDB este opțională și adaugă o a doua căutare.</string>
+    <string name="trailer_fallback_credential">TMDB Cheie API (opțional)</string>
     <string name="trailer_fallback_credential_desc">Copiați cheia API (nu API Read Access Token) din setările TMDB. Salvați un câmp gol pentru a-l elimina.</string>
     <string name="tmdb_phone_setup">Configurați TMDB cu telefonul dvs</string>
     <string name="tmdb_phone_setup_steps">Scanați pentru a deschide TMDB și copiați valoarea etichetată Cheia API. API Read Access Token este un câmp separat. Apoi deschideți câmpul TMDB API key pe televizor și inserați folosind telecomanda telefonului asociat Google TV.</string>

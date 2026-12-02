@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ဤဆက်တင်ကို ပိတ်ထားသည့်အခါ အချို့သော YouTube ဗီဒီယိုများသည် စာတန်းထိုးများကို ပြသနိုင်သေးသည်။</string>
     <string name="trailer_subtitles_language">စာတန်းထိုးဘာသာစကား</string>
     <string name="trailer_fallback">ပျောက်ဆုံးနေသော အမြည်းများကို ရှာပါ။</string>
-    <string name="trailer_fallback_desc">အပလီကေးရှင်းတစ်ခုမှ နောက်တွဲယာဉ်ကို မပံ့ပိုးသည့်အခါ TMDB နှင့် YouTube ကို အသုံးပြုပါ။</string>
-    <string name="trailer_fallback_credential">TMDB API သော့</string>
+    <string name="trailer_fallback_desc">Cinemeta ဖြင့် ပျောက်ဆုံးနေသော နမူနာများကို ရှာဖွေပါ။ TMDB သော့သည် စိတ်ကြိုက်ရွေးချယ်နိုင်ပြီး ဒုတိယရှာဖွေမှုကို ပေါင်းထည့်သည်။</string>
+    <string name="trailer_fallback_credential">TMDB API သော့ (ချန်လှပ်ထားနိုင်သည်)</string>
     <string name="trailer_fallback_credential_desc">သင်၏ TMDB ဆက်တင်များမှ API ကီး (API Read Access Token မဟုတ်ဘဲ) ကို ကူးယူပါ။ ၎င်းကိုဖယ်ရှားရန် ကွက်လပ်တစ်ခုကို သိမ်းဆည်းပါ။</string>
     <string name="tmdb_phone_setup">သင့်ဖုန်းဖြင့် TMDB ကို စနစ်ထည့်သွင်းပါ။</string>
     <string name="tmdb_phone_setup_steps">TMDB ကိုဖွင့်ရန် စကင်န်ဖတ်ပြီး တံဆိပ်တပ်ထားသော API ကီးတန်ဖိုးကို ကူးယူပါ။ API Read Access Token သည် သီးခြားအကွက်တစ်ခုဖြစ်သည်။ ထို့နောက် TV ရှိ TMDB API သော့အကွက်ကိုဖွင့်ပြီး တွဲထားသော Google TV ဖုန်းအဝေးထိန်းကို အသုံးပြု၍ ကူးထည့်ပါ။</string>

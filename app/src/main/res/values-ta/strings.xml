@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">இந்த அமைப்பு முடக்கப்பட்டிருக்கும்போதும் சில YouTube வீடியோக்கள் வசனங்களைக் காட்டக்கூடும்.</string>
     <string name="trailer_subtitles_language">வசன மொழி</string>
     <string name="trailer_fallback">விடுபட்ட டிரெய்லர்களைக் கண்டறியவும்</string>
-    <string name="trailer_fallback_desc">பயன்பாடு டிரெய்லரை வழங்காதபோது TMDB மற்றும் YouTube ஐப் பயன்படுத்தவும்.</string>
-    <string name="trailer_fallback_credential">TMDB API விசை</string>
+    <string name="trailer_fallback_desc">சினிமெட்டாவில் காணாமல் போன டிரெய்லர்களைத் தேடுங்கள். ஒரு TMDB விசை விருப்பமானது மற்றும் இரண்டாவது தேடலைச் சேர்க்கிறது.</string>
+    <string name="trailer_fallback_credential">TMDB API விசை (விரும்பினால்)</string>
     <string name="trailer_fallback_credential_desc">உங்கள் TMDB அமைப்புகளிலிருந்து API விசையை (API வாசிப்பு அணுகல் டோக்கன் அல்ல) நகலெடுக்கவும். அதை அகற்ற வெற்று புலத்தை சேமிக்கவும்.</string>
     <string name="tmdb_phone_setup">உங்கள் தொலைபேசியுடன் TMDB ஐ அமைக்கவும்</string>
     <string name="tmdb_phone_setup_steps">TMDB ஐத் திறக்க ஸ்கேன் செய்து, API விசை என்று பெயரிடப்பட்ட மதிப்பை நகலெடுக்கவும். API வாசிப்பு அணுகல் டோக்கன் ஒரு தனி புலமாகும். டிவியில் TMDB API விசை புலத்தைத் திறந்து, இணைக்கப்பட்ட Google TV ஃபோன் ரிமோட்டைப் பயன்படுத்தி ஒட்டவும்.</string>

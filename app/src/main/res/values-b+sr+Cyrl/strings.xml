@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Неки YouTube видео снимци могу и даље приказивати титлове када је ово подешавање искључено.</string>
     <string name="trailer_subtitles_language">Језик титла</string>
     <string name="trailer_fallback">Пронађите приколице које недостају</string>
-    <string name="trailer_fallback_desc">Користите TMDB и YouTube када апликација не даје трејлер.</string>
-    <string name="trailer_fallback_credential">TMDB АПИ кључ</string>
+    <string name="trailer_fallback_desc">Потражите нестале трејлере са Цинеметом. Тастер TMDB је опционалан и додаје другу претрагу.</string>
+    <string name="trailer_fallback_credential">TMDB АПИ кључ (опционо)</string>
     <string name="trailer_fallback_credential_desc">Копирајте АПИ кључ (не АПИ токен за приступ читању) из подешавања TMDB. Сачувајте празно поље да бисте га уклонили.</string>
     <string name="tmdb_phone_setup">Подесите TMDB са својим телефоном</string>
     <string name="tmdb_phone_setup_steps">Скенирајте да бисте отворили TMDB и копирајте вредност означену АПИ кључем. Токен приступа за читање АПИ-ја је посебно поље. Затим отворите поље TMDB АПИ кључ на ТВ-у и налепите помоћу упареног Google TV даљинског управљача за телефон.</string>

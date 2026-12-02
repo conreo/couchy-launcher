@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Nekateri videoposnetki YouTube morda še vedno prikazujejo podnapise, ko je ta nastavitev izklopljena.</string>
     <string name="trailer_subtitles_language">Jezik podnapisov</string>
     <string name="trailer_fallback">Poiščite manjkajoče napovednike</string>
-    <string name="trailer_fallback_desc">Uporabite TMDB in YouTube, ko aplikacija ne nudi napovednika.</string>
-    <string name="trailer_fallback_credential">TMDB API ključ</string>
+    <string name="trailer_fallback_desc">Poiščite manjkajoče napovednike s Cinemeto. Ključ TMDB ni obvezen in doda drugo iskanje.</string>
+    <string name="trailer_fallback_credential">TMDB API ključ (neobvezno)</string>
     <string name="trailer_fallback_credential_desc">Kopirajte ključ API (ne API Read Access Token) iz vaših nastavitev TMDB. Shranite prazno polje, da ga odstranite.</string>
     <string name="tmdb_phone_setup">Nastavite TMDB s svojim telefonom</string>
     <string name="tmdb_phone_setup_steps">Skenirajte, da odprete TMDB in kopirate vrednost z oznako API Key. API Read Access Token je ločeno polje. Nato odprite polje za ključ API TMDB na televizorju in prilepite s seznanjenim daljinskim upravljalnikom telefona Google TV.</string>

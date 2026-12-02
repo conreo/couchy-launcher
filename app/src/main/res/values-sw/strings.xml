@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Baadhi ya video za YouTube bado zinaweza kuonyesha manukuu wakati mpangilio huu umezimwa.</string>
     <string name="trailer_subtitles_language">Lugha ya manukuu</string>
     <string name="trailer_fallback">Tafuta trela zinazokosekana</string>
-    <string name="trailer_fallback_desc">Tumia TMDB na YouTube wakati programu haitoi trela.</string>
-    <string name="trailer_fallback_credential">TMDB Kitufe cha API</string>
+    <string name="trailer_fallback_desc">Tafuta trela zinazokosekana na Cinemeta. Kitufe cha TMDB ni cha hiari na kinaongeza utafutaji wa pili.</string>
+    <string name="trailer_fallback_credential">TMDB Kitufe cha API (si lazima)</string>
     <string name="trailer_fallback_credential_desc">Nakili Ufunguo wa API (sio Tokeni ya Kufikia Kusoma ya API) kutoka kwa mipangilio yako ya TMDB. Hifadhi sehemu tupu ili kuiondoa.</string>
     <string name="tmdb_phone_setup">Sanidi TMDB ukitumia simu yako</string>
     <string name="tmdb_phone_setup_steps">Changanua ili kufungua TMDB na unakili thamani iliyoandikwa Ufunguo wa API. Tokeni ya Ufikiaji wa Kusoma ya API ni sehemu tofauti. Kisha fungua sehemu ya kitufe cha TMDB API kwenye TV na ubandike kwa kutumia kidhibiti cha mbali cha simu Google TV kilichooanishwa.</string>

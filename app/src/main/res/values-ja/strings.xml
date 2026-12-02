@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">この設定をオフにしても、一部の YouTube 動画では字幕が表示されることがあります。</string>
     <string name="trailer_subtitles_language">字幕の言語</string>
     <string name="trailer_fallback">予告編がない場合に検索</string>
-    <string name="trailer_fallback_desc">アプリに予告編がない場合、TMDB と YouTube を使用します。</string>
-    <string name="trailer_fallback_credential">TMDB の API キー</string>
+    <string name="trailer_fallback_desc">予告編がない場合は Cinemeta で検索します。TMDB API キーを追加すると、TMDB でも検索できます。</string>
+    <string name="trailer_fallback_credential">TMDB の API キー （オプション）</string>
     <string name="trailer_fallback_credential_desc">TMDB の設定から API Key（API Read Access Token ではありません）をコピーしてください。キーを削除するには、欄を空にして保存してください。</string>
     <string name="tmdb_phone_setup">スマートフォンで TMDB を設定</string>
     <string name="tmdb_phone_setup_steps">コードを読み取って TMDB を開き、API Read Access Token ではなく API Key をコピーします。テレビでキーの入力欄を開き、ペアリングしたスマートフォンの Google TV リモコンを使って貼り付けてください。</string>

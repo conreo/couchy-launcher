@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Որոշ YouTube տեսանյութեր դեռ կարող են ցուցադրել ենթագրեր, երբ այս կարգավորումն անջատված է:</string>
     <string name="trailer_subtitles_language">Ենթագրերի լեզու</string>
     <string name="trailer_fallback">Գտեք անհայտ կորած կցասայլեր</string>
-    <string name="trailer_fallback_desc">Օգտագործեք TMDB և YouTube, երբ հավելվածը թրեյլեր չի տրամադրում:</string>
-    <string name="trailer_fallback_credential">TMDB API բանալի</string>
+    <string name="trailer_fallback_desc">Փնտրեք կորած թրեյլերներ Cinemeta-ի հետ: TMDB բանալին ընտրովի է և ավելացնում է երկրորդ որոնումը:</string>
+    <string name="trailer_fallback_credential">TMDB API բանալի (ըստ ցանկության)</string>
     <string name="trailer_fallback_credential_desc">Պատճենեք API բանալին (ոչ թե API Read Access Token) ձեր TMDB կարգավորումներից: Պահպանեք դատարկ դաշտ՝ այն հեռացնելու համար:</string>
     <string name="tmdb_phone_setup">Կարգավորեք TMDB-ը ձեր հեռախոսով</string>
     <string name="tmdb_phone_setup_steps">Սկանավորեք՝ բացելու TMDB և պատճենեք API բանալի պիտակավորված արժեքը: API Read Access Token-ը առանձին դաշտ է: Այնուհետև բացեք TMDB API բանալի դաշտը հեռուստացույցի վրա և տեղադրեք զուգակցված Google TV հեռախոսի հեռակառավարման վահանակի միջոցով:</string>

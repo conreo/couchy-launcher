@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">જ્યારે આ સેટિંગ બંધ હોય ત્યારે કેટલાક YouTube વીડિયો હજુ પણ સબટાઈટલ બતાવી શકે છે.</string>
     <string name="trailer_subtitles_language">ઉપશીર્ષક ભાષા</string>
     <string name="trailer_fallback">ગુમ થયેલ ટ્રેલર શોધો</string>
-    <string name="trailer_fallback_desc">જ્યારે એપ્લિકેશન કોઈ ટ્રેલર સપ્લાય કરતી નથી ત્યારે TMDB અને YouTube નો ઉપયોગ કરો.</string>
-    <string name="trailer_fallback_credential">TMDB API કી</string>
+    <string name="trailer_fallback_desc">સિનેમેટા સાથે ગુમ થયેલ ટ્રેલર્સ માટે જુઓ. TMDB કી વૈકલ્પિક છે અને બીજી લુકઅપ ઉમેરે છે.</string>
+    <string name="trailer_fallback_credential">TMDB API કી (વૈકલ્પિક)</string>
     <string name="trailer_fallback_credential_desc">તમારી TMDB સેટિંગ્સમાંથી API કી (API રીડ એક્સેસ ટોકન નહીં) કૉપિ કરો. તેને દૂર કરવા માટે ખાલી ફીલ્ડ સાચવો.</string>
     <string name="tmdb_phone_setup">તમારા ફોન સાથે TMDB સેટ કરો</string>
     <string name="tmdb_phone_setup_steps">TMDB ખોલવા માટે સ્કેન કરો અને API કી લેબલવાળી કિંમતની નકલ કરો. API રીડ એક્સેસ ટોકન એક અલગ ફીલ્ડ છે. પછી ટીવી પર TMDB API કી ફીલ્ડ ખોલો અને જોડી કરેલ Google TV ફોન રિમોટનો ઉપયોગ કરીને પેસ્ટ કરો.</string>

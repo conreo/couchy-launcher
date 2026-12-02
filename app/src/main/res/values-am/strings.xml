@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">ይህ ቅንብር ሲጠፋ አንዳንድ YouTube ቪዲዮዎች አሁንም የትርጉም ጽሑፎችን ሊያሳዩ ይችላሉ።</string>
     <string name="trailer_subtitles_language">የግርጌ ጽሑፍ ቋንቋ</string>
     <string name="trailer_fallback">የጎደሉ የፊልም ማስታወቂያዎችን ያግኙ</string>
-    <string name="trailer_fallback_desc">አንድ መተግበሪያ ምንም የፊልም ማስታወቂያ ሲያቀርብ TMDB እና YouTube ይጠቀሙ።</string>
-    <string name="trailer_fallback_credential">TMDB ኤፒአይ ቁልፍ</string>
+    <string name="trailer_fallback_desc">የጎደሉ የፊልም ማስታወቂያዎችን በCinemeta ይፈልጉ። የ TMDB ቁልፍ አማራጭ ነው እና ሁለተኛ ፍለጋን ይጨምራል።</string>
+    <string name="trailer_fallback_credential">TMDB ኤፒአይ ቁልፍ (አማራጭ)</string>
     <string name="trailer_fallback_credential_desc">ከTMDB ቅንጅቶችዎ የኤፒአይ ቁልፍን (የ API Read Access Token ሳይሆን) ይቅዱ። እሱን ለማስወገድ ባዶ መስክ ያስቀምጡ።</string>
     <string name="tmdb_phone_setup">TMDBን በስልክዎ ያዋቅሩ</string>
     <string name="tmdb_phone_setup_steps">TMDB ለመክፈት ይቃኙ እና የተሰየመውን የኤፒአይ ቁልፍ ይቅዱ። የ API Read Access Token የተለየ መስክ ነው። ከዚያ የTMDB API ቁልፍ መስኩን በቴሌቪዥኑ ላይ ይክፈቱ እና የተጣመረውን Google TV የስልክ ሪሞትን በመጠቀም ይለጥፉ።</string>

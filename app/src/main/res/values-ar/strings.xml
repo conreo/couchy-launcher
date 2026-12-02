@@ -290,8 +290,8 @@
     <string name="trailer_include_subtitles_desc">قد تعرض بعض فيديوهات YouTube الترجمة حتى عند إيقاف هذا الإعداد.</string>
     <string name="trailer_subtitles_language">لغة الترجمة</string>
     <string name="trailer_fallback">العثور على المقاطع الدعائية الناقصة</string>
-    <string name="trailer_fallback_desc">استخدام TMDB وYouTube عندما لا يوفر التطبيق مقطعًا دعائيًا.</string>
-    <string name="trailer_fallback_credential">مفتاح TMDB API</string>
+    <string name="trailer_fallback_desc">ابحث عن المقاطع الدعائية المفقودة باستخدام Cinemeta. يمكنك إضافة مفتاح TMDB اختياري لإجراء بحث ثانٍ.</string>
+    <string name="trailer_fallback_credential">مفتاح TMDB API (اختياري)</string>
     <string name="trailer_fallback_credential_desc">انسخ API Key (وليس API Read Access Token) من إعدادات TMDB. احفظ الحقل فارغًا لإزالة المفتاح.</string>
     <string name="tmdb_phone_setup">إعداد TMDB باستخدام الهاتف</string>
     <string name="tmdb_phone_setup_steps">امسح الرمز لفتح TMDB وانسخ API Key بدلًا من API Read Access Token. ثم افتح حقل المفتاح على التلفاز والصقه باستخدام جهاز التحكم في Google TV على هاتفك المقترن.</string>

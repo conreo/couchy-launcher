@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Noen YouTube-videoer kan fortsatt vise undertekster når denne innstillingen er av.</string>
     <string name="trailer_subtitles_language">Undertekstspråk</string>
     <string name="trailer_fallback">Finn manglende tilhengere</string>
-    <string name="trailer_fallback_desc">Bruk TMDB og YouTube når en app ikke har tilhenger.</string>
-    <string name="trailer_fallback_credential">TMDB API-nøkkel</string>
+    <string name="trailer_fallback_desc">Se etter manglende trailere med Cinemeta. En TMDB-tast er valgfri og legger til et nytt oppslag.</string>
+    <string name="trailer_fallback_credential">TMDB API-nøkkel (valgfritt)</string>
     <string name="trailer_fallback_credential_desc">Kopier API-nøkkelen (ikke API-lesetilgangstoken) fra TMDB-innstillingene. Lagre et tomt felt for å fjerne det.</string>
     <string name="tmdb_phone_setup">Sett opp TMDB med telefonen</string>
     <string name="tmdb_phone_setup_steps">Skann for å åpne TMDB og kopier verdien merket API-nøkkel. API-lesetilgangstoken er et eget felt. Åpne deretter TMDB API-nøkkelfeltet på TV-en og lim inn med den sammenkoblede Google TV-telefonfjernkontrollen.</string>

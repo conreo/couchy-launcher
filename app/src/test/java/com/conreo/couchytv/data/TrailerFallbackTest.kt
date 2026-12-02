@@ -98,8 +98,11 @@ class TrailerFallbackTest {
         val legacy = ConfigBackup.decode("""{"categories":[{"id":"apps","name":"Apps"}]}""")
         assertFalse(legacy.appContentPreviewSubtitles)
         assertTrue(legacy.appContentPreviewSubtitleLanguage.isEmpty())
-        assertFalse(legacy.appContentPreviewFallback)
+        assertTrue(legacy.appContentPreviewFallback)
         assertTrue(legacy.appContentPreviewTmdbCredential.isEmpty())
+        assertEquals(legacy, ConfigBackup.decode(ConfigBackup.encode(legacy)))
+        val disabled = legacy.copy(appContentPreviewFallback = false)
+        assertEquals(disabled, ConfigBackup.decode(ConfigBackup.encode(disabled)))
     }
 
     private fun json(text: String) = Json.parseToJsonElement(text).jsonObject

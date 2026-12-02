@@ -71,7 +71,6 @@ object ConfigBackup {
             require(config.appContentPreviewTmdbCredential.isEmpty() ||
                 validTmdbCredential(config.appContentPreviewTmdbCredential))
             require(config.appContentPreviewSubtitleLanguage in LANGUAGES)
-            require(!config.appContentPreviewFallback || config.appContentPreviewTmdbCredential.isNotEmpty())
             require(config.smbSetup?.isStorable() != false)
             require(config.homeAssistant.server.isEmpty() || homeAssistantUrl(config.homeAssistant.server) != null)
             require((!config.homeAssistant.enabled && config.homeAssistant.wasPaired != true) || config.homeAssistant.server.isNotEmpty())

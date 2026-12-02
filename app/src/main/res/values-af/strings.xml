@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Sommige YouTube video\'s sal dalk steeds onderskrifte wys wanneer hierdie instelling af is.</string>
     <string name="trailer_subtitles_language">Onderskrif taal</string>
     <string name="trailer_fallback">Vind vermiste sleepwaens</string>
-    <string name="trailer_fallback_desc">Gebruik TMDB en YouTube wanneer \'n toepassing geen sleepwa verskaf nie.</string>
-    <string name="trailer_fallback_credential">TMDB API-sleutel</string>
+    <string name="trailer_fallback_desc">Soek vermiste sleepwaens met Cinemeta. \'n TMDB-sleutel is opsioneel en voeg \'n tweede soektog by.</string>
+    <string name="trailer_fallback_credential">TMDB API-sleutel (opsioneel)</string>
     <string name="trailer_fallback_credential_desc">Kopieer die API-sleutel (nie die API-leestoegangtoken nie) vanaf jou TMDB-instellings. Stoor \'n leë veld om dit te verwyder.</string>
     <string name="tmdb_phone_setup">Stel TMDB op met jou foon</string>
     <string name="tmdb_phone_setup_steps">Skandeer om TMDB oop te maak en kopieer die waarde gemerk API-sleutel. Die API Leestoegang Token is \'n aparte veld. Maak dan die TMDB API-sleutelveld op die TV oop en plak met die gepaarde Google TV-foonafstandbeheer.</string>

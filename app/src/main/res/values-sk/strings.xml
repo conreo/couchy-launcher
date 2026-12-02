@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Niektoré videá YouTube môžu stále zobrazovať titulky, keď je toto nastavenie vypnuté.</string>
     <string name="trailer_subtitles_language">Jazyk titulkov</string>
     <string name="trailer_fallback">Nájdite chýbajúce prívesy</string>
-    <string name="trailer_fallback_desc">Keď aplikácia neposkytuje žiadnu upútavku, použite TMDB a YouTube.</string>
-    <string name="trailer_fallback_credential">TMDB API kľúč</string>
+    <string name="trailer_fallback_desc">Hľadajte chýbajúce upútavky s Cinemetou. Kláves TMDB je voliteľný a pridáva druhé vyhľadávanie.</string>
+    <string name="trailer_fallback_credential">TMDB API kľúč (voliteľné)</string>
     <string name="trailer_fallback_credential_desc">Skopírujte API Key (nie API Read Access Token) z vašich nastavení TMDB. Uložte prázdne pole, aby ste ho odstránili.</string>
     <string name="tmdb_phone_setup">Nastavte TMDB pomocou telefónu</string>
     <string name="tmdb_phone_setup_steps">Naskenovaním otvorte TMDB a skopírujte hodnotu označenú API Key. API Read Access Token je samostatné pole. Potom otvorte pole kľúča API TMDB na televízore a prilepte ho pomocou diaľkového ovládača spárovaného telefónu Google TV.</string>

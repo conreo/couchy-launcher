@@ -387,8 +387,8 @@
     <string name="trailer_include_subtitles_desc">Diẹ ninu awọn fidio YouTube le tun ṣafihan awọn atunkọ nigbati eto yii ba wa ni pipa.</string>
     <string name="trailer_subtitles_language">Ede atunkọ</string>
     <string name="trailer_fallback">Wa awọn tirela ti o padanu</string>
-    <string name="trailer_fallback_desc">Lo TMDB ati YouTube nigbati ohun elo kan ko pese tirela.</string>
-    <string name="trailer_fallback_credential">TMDB API bọtini</string>
+    <string name="trailer_fallback_desc">Wa awọn tirela ti o padanu pẹlu Cinemeta. Bọtini TMDB jẹ iyan ati ṣafikun wiwa keji.</string>
+    <string name="trailer_fallback_credential">TMDB API bọtini (aṣayan)</string>
     <string name="trailer_fallback_credential_desc">Daakọ Key API (kii ṣe Àmi Wiwọle Ka API) lati awọn eto TMDB rẹ. Fi aaye ṣofo pamọ lati yọ kuro.</string>
     <string name="tmdb_phone_setup">Ṣeto TMDB pẹlu foonu rẹ</string>
     <string name="tmdb_phone_setup_steps">Ṣiṣayẹwo lati ṣii TMDB ati daakọ iye ti a samisi Key API. Àmi Wiwọle Ka API jẹ aaye ọtọtọ. Lẹhinna ṣii aaye bọtini API TMDB lori TV ki o lẹẹmọ ni lilo isakoṣo latọna jijin Google TV foonu.</string>

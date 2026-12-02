@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Joissakin YouTube-videoissa saattaa silti näkyä tekstitys, kun tämä asetus on pois päältä.</string>
     <string name="trailer_subtitles_language">Tekstityksen kieli</string>
     <string name="trailer_fallback">Etsi puuttuvat trailerit</string>
-    <string name="trailer_fallback_desc">Käytä TMDB ja YouTube, kun sovellus ei toimita traileria.</string>
-    <string name="trailer_fallback_credential">TMDB API-avain</string>
+    <string name="trailer_fallback_desc">Etsi puuttuvia trailereita Cinemetalla. TMDB-näppäin on valinnainen ja lisää toisen haun.</string>
+    <string name="trailer_fallback_credential">TMDB API-avain (valinnainen)</string>
     <string name="trailer_fallback_credential_desc">Kopioi API-avain (ei API Read Access Token) TMDB-asetuksistasi. Tallenna tyhjä kenttä poistaaksesi sen.</string>
     <string name="tmdb_phone_setup">Määritä TMDB puhelimellasi</string>
     <string name="tmdb_phone_setup_steps">Skannaa avataksesi TMDB ja kopioi API-avain. API Read Access Token on erillinen kenttä. Avaa sitten television TMDB API-avainkenttä ja liitä pariksi liitetyn Google TV-puhelimen kaukosäätimellä.</string>

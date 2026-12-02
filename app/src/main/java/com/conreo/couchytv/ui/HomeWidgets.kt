@@ -85,6 +85,7 @@ import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfiles
 import com.conreo.couchytv.data.SmbSetup
 import com.conreo.couchytv.data.TopShelf
+import com.conreo.couchytv.data.TopShelfArtwork
 import com.conreo.couchytv.data.VPN_WIDGET_SYSTEM
 import com.conreo.couchytv.data.WIDGET_HEIGHTS_DP
 import com.conreo.couchytv.data.WallpaperThumbnails
@@ -587,6 +588,7 @@ internal fun HomeWidgets(
     isAppLocked: (String) -> Boolean,
     liquidGlass: Boolean,
     smbSetup: SmbSetup?,
+    tmdbCredential: String?,
     reorder: WidgetReorderDisplay? = null,
     onLongSelect: ((Int) -> Unit)? = null,
     onSelect: (Int, WidgetSpec) -> Unit,
@@ -628,6 +630,7 @@ internal fun HomeWidgets(
                             if (reorder?.focusSlot == slot) modifier.focusRequester(reorder.focus) else modifier,
                             spec, net, weather, city, h24, app,
                             app?.let { isAppLocked(it.pkg) } ?: false, thumbnails, type, smbSetup,
+                            tmdbCredential = tmdbCredential,
                             cameraClient = homeAssistant?.takeIf { spec.camera?.matches(it) == true },
                             moving = moving,
                             smartHomeGrid = smartHomeGrid,
@@ -661,6 +664,7 @@ private fun WidgetTile(
     thumbnails: WallpaperThumbnails,
     type: WidgetType,
     smbSetup: SmbSetup?,
+    tmdbCredential: String?,
     cameraClient: HomeAssistant?,
     moving: Boolean,
     smartHomeGrid: SmartHomeWidgetGrid,
@@ -671,7 +675,7 @@ private fun WidgetTile(
 ) {
     val art = when (spec.kind) {
         WidgetKind.Photos -> widgetPhoto(spec.target, smbSetup, thumbnails)
-        WidgetKind.TopShelf -> if (app != null && !locked) widgetTopShelf(app.pkg) else null
+        WidgetKind.TopShelf -> if (app != null && !locked) widgetTopShelf(app.pkg, tmdbCredential) else null
         else -> null
     }
     val shape = SmoothCornerShape(LocalCornerRadius.current + 4.dp)
@@ -1007,18 +1011,18 @@ private fun widgetPhoto(target: String, smbSetup: SmbSetup?, thumbnails: Wallpap
 }
 
 @Composable
-private fun widgetTopShelf(packageName: String): ImageBitmap? {
+private fun widgetTopShelf(packageName: String, tmdbCredential: String?): ImageBitmap? {
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
-    val bitmap by produceState<ImageBitmap?>(null, packageName, lifecycle) {
+    val bitmap by produceState<ImageBitmap?>(null, packageName, lifecycle, tmdbCredential) {
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             try {
-                val items = withContext(Dispatchers.IO) { TopShelf.programs(context, packageName, false, false) }
+                val items = withContext(Dispatchers.IO) { TopShelf.programs(context, packageName, includeTrailers = false, includeFallback = true) }
                 if (items.isEmpty()) return@repeatOnLifecycle
                 var index = 0
                 while (true) {
                     val picture = withContext(Dispatchers.IO) {
-                        items[index].images.firstNotNullOfOrNull { uri -> TopShelf.load(context, uri) }
+                        TopShelfArtwork.load(context, packageName, items[index], tmdbCredential)
                     }
                     if (picture != null) value = picture.asImageBitmap()
                     if (items.size == 1) break

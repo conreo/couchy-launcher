@@ -401,8 +401,8 @@
     <string name="trailer_include_subtitles_desc">Кейбір YouTube бейнелері бұл параметр өшірулі кезде әлі де субтитрлерді көрсетуі мүмкін.</string>
     <string name="trailer_subtitles_language">Субтитр тілі</string>
     <string name="trailer_fallback">Жоғалған трейлерлерді табыңыз</string>
-    <string name="trailer_fallback_desc">Қолданба трейлер бермеген кезде TMDB және YouTube пайдаланыңыз.</string>
-    <string name="trailer_fallback_credential">TMDB API кілті</string>
+    <string name="trailer_fallback_desc">Cinemeta көмегімен жетіспейтін трейлерлерді іздеңіз. TMDB пернесі қосымша болып табылады және екінші іздеуді қосады.</string>
+    <string name="trailer_fallback_credential">TMDB API кілті (міндетті емес)</string>
     <string name="trailer_fallback_credential_desc">TMDB параметрлерінен API кілтін (API Read Access Token емес) көшіріңіз. Жою үшін бос өрісті сақтаңыз.</string>
     <string name="tmdb_phone_setup">Телефонмен TMDB орнатыңыз</string>
     <string name="tmdb_phone_setup_steps">TMDB ашу үшін сканерлеп, API кілті белгіленген мәнді көшіріңіз. API Read Access Token - бұл бөлек өріс. Содан кейін теледидардағы TMDB API кілт өрісін ашып, жұптастырылған Google TV телефонның қашықтан басқару пультін пайдаланып қойыңыз.</string>

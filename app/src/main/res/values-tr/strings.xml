@@ -387,8 +387,8 @@
     <string name="trailer_include_subtitles_desc">Bu ayar kapalı olsa bile bazı YouTube videoları altyazı gösterebilir.</string>
     <string name="trailer_subtitles_language">Altyazı dili</string>
     <string name="trailer_fallback">Eksik fragmanları bul</string>
-    <string name="trailer_fallback_desc">Uygulama fragman sunmadığında TMDB ve YouTube’u kullan.</string>
-    <string name="trailer_fallback_credential">TMDB API anahtarı</string>
+    <string name="trailer_fallback_desc">Cinemeta ile eksik fragmanları arayın. TMDB tuşu isteğe bağlıdır ve ikinci bir arama ekler.</string>
+    <string name="trailer_fallback_credential">TMDB API anahtarı (isteğe bağlı)</string>
     <string name="trailer_fallback_credential_desc">TMDB ayarlarından API Key değerini kopyalayın (API Read Access Token değil). Anahtarı kaldırmak için alanı boş bırakıp kaydedin.</string>
     <string name="tmdb_phone_setup">TMDB’yi telefonla ayarla</string>
     <string name="tmdb_phone_setup_steps">TMDB sayfasını açmak için kodu tarayın ve API Read Access Token yerine API Key değerini kopyalayın. TV’de anahtar alanını açıp eşleştirilmiş telefonunuzdaki Google TV kumandasıyla yapıştırın.</string>
