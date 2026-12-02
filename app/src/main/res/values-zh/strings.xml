@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <!-- 默认分类名称（首次安装） -->
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">流媒体</string>
     <string name="cat_games">游戏</string>
     <string name="cat_music">音乐</string>
     <string name="cat_apps">应用</string>
-
-    <!-- 壁纸预设名称 -->
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">午夜</string>
     <string name="wp_aurora">极光</string>
     <string name="wp_sunset">日落</string>
     <string name="wp_deep">深海</string>
     <string name="wp_charcoal">墨炭</string>
-
-    <!-- 通用 -->
+    <!-- Common -->
     <string name="done">完成</string>
     <string name="save">保存</string>
     <string name="cancel">取消</string>
@@ -22,13 +19,11 @@
     <string name="back">返回</string>
     <string name="off">关闭</string>
     <string name="minutes_short">%1$d 分钟</string>
-
-    <!-- 状态栏 -->
+    <!-- Status bar -->
     <string name="cd_network">网络</string>
     <string name="cd_settings">设置</string>
-
     <string name="cd_weather">天气</string>
-    <!-- 长按菜单 -->
+    <!-- Long-press menu -->
     <string name="menu_open">打开</string>
     <string name="menu_reorder">调整顺序</string>
     <string name="menu_hide">从启动器隐藏</string>
@@ -37,17 +32,22 @@
     <string name="menu_rename">重命名</string>
     <string name="menu_change_icon">更改图标…</string>
     <string name="menu_reset_appearance">重置外观</string>
+    <string name="icon_source_photo">照片…</string>
+    <string name="icon_source_app">其他应用的图标…</string>
+    <string name="icon_source_pack">图标包…</string>
+    <string name="icon_pick_apps_title">选择应用图标</string>
+    <string name="icon_pick_choose_pack">选择图标包</string>
+    <string name="icon_pick_search_hint">搜索</string>
+    <string name="icon_pick_empty">未找到图标</string>
     <string name="menu_close">关闭</string>
     <string name="menu_app_info">应用信息</string>
     <string name="menu_uninstall">卸载</string>
-
-    <!-- 提示消息 -->
+    <!-- Toasts -->
     <string name="toast_cannot_open">无法打开应用</string>
     <string name="toast_no_launchable">该应用无可启动界面</string>
     <string name="toast_no_store">应用商店不可用 — 请手动安装应用</string>
     <string name="toast_no_picker">没有可用的文件选择器</string>
-
-    <!-- 设置：主界面 -->
+    <!-- Settings: main -->
     <string name="settings_title">设置</string>
     <string name="group_content">内容</string>
     <string name="group_appearance">外观</string>
@@ -56,6 +56,22 @@
     <string name="item_app_sub">启动任意应用，打开其信息页面</string>
     <string name="item_launcher_settings">启动器设置</string>
     <string name="item_launcher_settings_sub">语言、保存和恢复配置</string>
+    <string name="item_android_settings">Android 设置</string>
+    <string name="item_android_settings_sub">打开此设备的系统设置</string>
+    <string name="item_sections">分类</string>
+    <string name="item_display">显示</string>
+    <string name="item_display_sub">布局模式、名称、图标大小、间距</string>
+    <string name="item_wallpaper">壁纸</string>
+    <string name="item_wallpaper_sub">静态颜色或照片，或动态视频</string>
+    <string name="item_statusbar">状态栏</string>
+    <string name="item_statusbar_sub">可见性、时钟格式、VPN 应用</string>
+    <string name="item_weather">天气</string>
+    <string name="item_weather_sub">Open-Meteo 预报，默认关闭</string>
+    <string name="item_icon_pack">图标包</string>
+    <string name="item_icon_pack_sub">为没有横幅图的应用使用图标包</string>
+    <string name="item_language">语言</string>
+    <string name="item_language_sub">界面语言</string>
+    <string name="lang_system">系统默认</string>
     <string name="item_save_config">保存配置</string>
     <string name="item_save_config_sub">导出设置、分类和布局</string>
     <string name="item_load_config">加载配置</string>
@@ -96,22 +112,8 @@
     <string name="toast_cloud_save_fail">无法保存到 Telegram</string>
     <string name="toast_cloud_load_fail">无法从 Telegram 加载</string>
     <string name="toast_cloud_load_missing">Telegram 收藏夹中没有 Couchy 备份</string>
-    <string name="item_android_settings">Android 设置</string>
-    <string name="item_android_settings_sub">打开此设备的系统设置</string>
-    <string name="item_sections">分类</string>
-    <string name="item_display">显示</string>
-    <string name="item_display_sub">布局模式、名称、图标大小、间距</string>
-    <string name="item_wallpaper">壁纸</string>
-    <string name="item_wallpaper_sub">静态颜色或照片，或动态视频</string>
-    <string name="item_statusbar">状态栏</string>
-    <string name="item_statusbar_sub">可见性、时钟格式、VPN 应用</string>
-    <string name="item_weather">天气</string>
-    <string name="item_weather_sub">Open-Meteo 预报，默认关闭</string>
-    <string name="item_icon_pack">图标包</string>
-    <string name="item_icon_pack_sub">为没有横幅图的应用使用图标包</string>
     <string name="item_about">关于</string>
-
-    <!-- 设置：显示 -->
+    <!-- Settings: display -->
     <string name="section_layout">布局</string>
     <string name="accent_color">强调色</string>
     <string name="accent_blue">蓝色</string>
@@ -149,6 +151,9 @@
     <string name="section_elements">元素</string>
     <string name="section_names_label">分类名称</string>
     <string name="section_size">大小 — 每行显示尽可能多的图标</string>
+    <string name="ui_scale">界面缩放</string>
+    <string name="scale_auto">自动</string>
+    <string name="ui_scale_auto_sub">在高 DPI 电视上压缩界面，使其在各设备上显示一致</string>
     <string name="roundness">圆角</string>
     <string name="icon_size">图标大小</string>
     <string name="icon_size_extra_small">超小</string>
@@ -159,18 +164,15 @@
     <string name="size_n">正常</string>
     <string name="size_l">大</string>
     <string name="size_xl">极大</string>
-
-    <!-- 设置：应用列表 -->
+    <!-- Settings: app list -->
     <string name="app_hint">OK 启动 · ⓘ 应用信息 · 垃圾桶卸载</string>
     <string name="no_section">无分类</string>
     <string name="hidden_tag">已隐藏</string>
-
-    <!-- 设置：分类 -->
+    <!-- Settings: sections -->
     <string name="add_section">添加分类</string>
     <string name="new_section">新分类</string>
     <string name="rename_section">重命名分类</string>
-
-    <!-- 设置：壁纸 -->
+    <!-- Settings: wallpaper -->
     <string name="dim_label">暗化</string>
     <string name="dim_top_bottom">顶部 &amp; 底部</string>
     <string name="dim_top">顶部</string>
@@ -187,7 +189,7 @@
     <string name="aerial_src_all">全部</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">社区 %1$d</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">社区 %1$d</string>
     <string name="color_gradient">颜色渐变</string>
     <string name="preset_label">颜色预设</string>
     <string name="pick_video">选择视频…</string>
@@ -233,8 +235,7 @@
     <string name="screensaver_section">屏保</string>
     <string name="aerial_install_sub">未安装 — 从 Play Store 获取</string>
     <string name="aerial_open_sub">打开应用管理其视频和设置</string>
-
-    <!-- 设置：状态栏 -->
+    <!-- Settings: status bar -->
     <string name="show_statusbar">显示状态栏</string>
     <string name="show_statusbar_sub">隐藏后，从顶行按上键可显示（MENU 也可打开设置）</string>
     <string name="clock_24h">24 小时制</string>
@@ -245,8 +246,6 @@
     <string name="vpn_opens">VPN 按钮打开</string>
     <string name="vpn_system">系统 VPN 设置</string>
     <string name="vpn_dialog_title">VPN 按钮打开…</string>
-
-
     <string name="weather_hint">默认关闭。启用后会从 Open-Meteo 获取数据（无需密钥、账号，无广告）。</string>
     <string name="weather_enable">显示天气</string>
     <string name="weather_source">位置来源</string>
@@ -273,22 +272,29 @@
     <string name="weather_click_app">打开天气应用</string>
     <string name="weather_app_opens">天气应用</string>
     <string name="weather_forecast_title">天气预报</string>
+    <string name="weather_kind_clear">晴朗</string>
+    <string name="weather_kind_partly_cloudy">局部多云</string>
+    <string name="weather_kind_cloudy">阴天</string>
+    <string name="weather_kind_fog">雾</string>
+    <string name="weather_kind_rain">雨</string>
+    <string name="weather_kind_snow">雪</string>
+    <string name="weather_kind_storm">雷暴</string>
     <string name="icon_pack_available">可供下载</string>
     <string name="icon_pack_hint">像安装其他应用一样安装的图标包（兼容 Nova/ADW，例如 ProjectivyIconPack）会被自动检测到。</string>
     <string name="icon_pack_none">无（使用每个应用自带的图标）</string>
     <string name="icon_pack_match_count">匹配 %2$d 个应用中的 %1$d 个</string>
     <string name="icon_pack_empty">未找到图标包。请从 F-Droid 或其他来源安装一个，然后再回到这里。</string>
-    <!-- 设置：关于 -->
+    <!-- Settings: about -->
     <string name="about_version">版本 1.0</string>
     <string name="about_desc">一款适用于 Android TV 和 Google TV 的轻量级单屏启动器。\n\n无广告 · 无跟踪 · 无后台服务。网络仅用于串流内置航拍壁纸。您的所有设置均保存在此设备上的单个本地文件中。</string>
     <string name="about_foss">自由开源</string>
     <string name="about_license">基于 GNU General Public License v3.0（GPLv3）许可。您可以自由使用、研究、分享和修改 Couchy Launcher。</string>
+    <string name="about_source">源代码</string>
     <string name="about_thirdparty">航拍视频：Apple、Amazon 和社区合集，从其所有者处串流。</string>
     <string name="rerun_wizard">重新运行设置向导</string>
     <string name="rerun_wizard_confirm">要重新运行设置向导吗？</string>
     <string name="rerun_wizard_sub">默认启动器设置和首次使用提示</string>
-
-    <!-- 设置向导 -->
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">欢迎使用 Couchy 启动器</string>
     <string name="wizard_welcome_body">一款轻量级单屏启动器：按分类整理您的应用，自定义壁纸，以及带有时钟、网络和 VPN 的简洁状态栏。</string>
     <string name="wizard_privacy_body">隐私说明 — Couchy 不请求位置或麦克风权限。在线功能为可选项。高级主屏幕切换需要您批准电视调试。</string>
@@ -301,20 +307,62 @@
     <string name="wizard_tips">提示：\n• 在任何应用上长按 OK 查看选项 — 移动、隐藏、应用信息、强制停止、卸载\n• 从顶行按上键访问 VPN、网络、时钟和设置\n• 齿轮图标打开启动器设置：壁纸、分类、显示等</string>
     <string name="wizard_rerun_note">您可以随时从设置 &gt; 关于重新运行此向导。</string>
     <string name="wizard_start">开始使用 Couchy</string>
-    <string name="ui_scale">界面缩放</string>
-    <string name="scale_auto">自动</string>
-    <string name="ui_scale_auto_sub">在高 DPI 电视上压缩界面，使其在各设备上显示一致</string>
-    <string name="item_language">语言</string>
-    <string name="item_language_sub">界面语言</string>
-    <string name="lang_system">系统默认</string>
     <string name="cat_all_apps">全部应用</string>
     <string name="all_apps_sub">所有已安装的应用，自动填充</string>
     <string name="cd_move_up">上移</string>
     <string name="cd_move_down">下移</string>
     <string name="cd_delete_section">删除分区</string>
-    <string name="about_source">源代码</string>
     <string name="weather_invalid_input">请输入有效坐标、邮政编码或两位国家代码</string>
     <string name="icon_save_failed">无法保存所选图片</string>
+    <string name="home_launcher_title">主屏幕启动器</string>
+    <string name="home_current">当前主屏幕：%1$s</string>
+    <string name="home_not_selected">未选择</string>
+    <string name="home_open_debugging">打开调试设置</string>
+    <string name="home_use_couchy">将 Couchy 设为主屏幕</string>
+    <string name="home_restore_stock">恢复已暂停的系统启动器</string>
+    <string name="home_restore_stock_sub">恢复 Couchy 记录的系统组件，之后可按需选择其他启动器。</string>
+    <string name="home_confirm_title">将 %1$s 设为主屏幕吗？</string>
+    <string name="home_confirm_switch">通过电视调试切换主屏幕。切换前会恢复 Couchy 暂停的启动器。</string>
+    <string name="home_confirm_pause">Couchy 将成为主屏幕。保存恢复信息后，将暂停已知的默认启动器组件。</string>
+    <string name="home_confirm_action">应用更改</string>
+    <string name="home_connecting">正在连接电视调试… 如果出现提示，请允许调试。最长可能需要 45 秒。</string>
+    <string name="home_change_done">主屏幕已更改并验证。</string>
+    <string name="home_change_failed">无法切换主屏幕。请检查网络 ADB，必要时恢复已暂停的启动器。</string>
+    <string name="home_error_removed">所选启动器已卸载。</string>
+    <string name="home_error_user">无法识别电视的当前用户。</string>
+    <string name="home_error_rejected">电视拒绝更改。请使用 Android 选择器或检查固件。</string>
+    <string name="home_error_not_saved">无法保存恢复信息。默认启动器不会被暂停。</string>
+    <string name="home_connection_timeout">电视调试连接超时。请启用网络 ADB 调试，授权 Couchy 后重试。</string>
+    <string name="home_keep_current">保留当前启动器</string>
+    <string name="home_stock_still_active">默认启动器仍在运行。</string>
+    <string name="home_wizard_debug_needed">启用网络 ADB 后重新选择将 Couchy 设为主屏幕。也可以保留当前启动器，稍后在设置中更改。</string>
+    <string name="home_press_home_title">按遥控器的主屏幕键</string>
+    <string name="home_press_home_body">确认主屏幕键能打开 Couchy。</string>
+    <string name="home_debug_export">导出调试日志</string>
+    <string name="home_debug_export_sub">保存主屏幕切换信息，以便排查问题。</string>
+    <string name="home_debug_downloads">调试日志已保存到下载目录：%1$s</string>
+    <string name="home_debug_exported">已保存调试日志</string>
+    <string name="home_debug_export_failed">无法保存调试日志</string>
+    <string name="weather_loading_short">天气…</string>
+    <string name="weather_unavailable_short">天气不可用</string>
+    <string name="weather_loading">正在加载天气预报…</string>
+    <string name="weather_location_missing">请设置有效地点以加载天气。</string>
+    <string name="weather_ip_rate_limited">IP 位置查询次数已达上限。Couchy 会在下次启动时重试。你也可以现在按城市查找。</string>
+    <string name="weather_location_failed">无法确定地点。请检查设置或手动输入坐标。</string>
+    <string name="weather_forecast_failed">无法加载预报。请检查电视的网络连接后重试。</string>
+    <string name="weather_retry">重新加载天气</string>
+    <string name="weather_find_city">按城市查找</string>
+    <string name="weather_find_city_sub">在 Open-Meteo 中搜索并保存预报地点。</string>
+    <string name="weather_city_search">搜索</string>
+    <string name="weather_city_invalid">请输入 2 至 80 个字符的城市名称。</string>
+    <string name="weather_city_searching">正在查找城市…</string>
+    <string name="weather_city_no_matches">没有匹配结果。请尝试用逗号分隔城市和国家名称。</string>
+    <string name="weather_city_failed">城市搜索失败。请检查网络连接后重试。</string>
+    <string name="weather_city_choose">选择城市</string>
+    <string name="weather_city_search_again">重新搜索</string>
+    <string name="weather_using_saved_ip_city">正在使用最近保存的 IP 位置。本次使用期间不会再次查询 IP。</string>
+    <string name="weather_ip_city">预报地点：%1$s</string>
+    <string name="weather_ip_enable">使用 IP 地址确定位置</string>
     <string name="weather_forecast_hourly">未来 6 小时</string>
     <string name="weather_forecast_daily">未来 7 天</string>
     <string name="weather_forecast_no_data">预报暂不可用</string>
@@ -367,69 +415,6 @@
     <string name="parental_pin_wait">尝试次数过多，请等待 30 秒。</string>
     <string name="parental_pin_unavailable">无法验证 PIN。</string>
     <string name="parental_pin_erase">删除</string>
-    <string name="home_open_debugging">打开调试设置</string>
-    <string name="home_connection_timeout">电视调试连接超时。请启用网络 ADB 调试，授权 Couchy 后重试。</string>
-    <string name="weather_kind_clear">晴朗</string>
-    <string name="weather_kind_partly_cloudy">局部多云</string>
-    <string name="weather_kind_cloudy">阴天</string>
-    <string name="weather_kind_fog">雾</string>
-    <string name="weather_kind_rain">雨</string>
-    <string name="weather_kind_snow">雪</string>
-    <string name="weather_kind_storm">雷暴</string>
-    <string name="weather_find_city">按城市查找</string>
-    <string name="weather_find_city_sub">在 Open-Meteo 中搜索并保存预报地点。</string>
-    <string name="weather_city_searching">正在查找城市…</string>
-    <string name="weather_city_invalid">请输入 2 至 80 个字符的城市名称。</string>
-    <string name="weather_city_no_matches">没有匹配结果。请尝试用逗号分隔城市和国家名称。</string>
-    <string name="weather_city_failed">城市搜索失败。请检查网络连接后重试。</string>
-    <string name="weather_city_choose">选择城市</string>
-    <string name="weather_city_search">搜索</string>
-    <string name="weather_city_search_again">重新搜索</string>
-    <string name="weather_loading">正在加载天气预报…</string>
-    <string name="weather_loading_short">天气…</string>
-    <string name="weather_unavailable_short">天气不可用</string>
-    <string name="weather_retry">重新加载天气</string>
-    <string name="weather_location_missing">请设置有效地点以加载天气。</string>
-    <string name="weather_location_failed">无法确定地点。请检查设置或手动输入坐标。</string>
-    <string name="weather_forecast_failed">无法加载预报。请检查电视的网络连接后重试。</string>
-    <string name="weather_ip_enable">使用 IP 地址确定位置</string>
-    <string name="weather_ip_rate_limited">IP 位置查询次数已达上限。Couchy 会在下次启动时重试。你也可以现在按城市查找。</string>
-    <string name="weather_ip_city">预报地点：%1$s</string>
-    <string name="weather_using_saved_ip_city">正在使用最近保存的 IP 位置。本次使用期间不会再次查询 IP。</string>
-    <string name="home_launcher_title">主屏幕启动器</string>
-    <string name="home_current">当前主屏幕：%1$s</string>
-    <string name="home_not_selected">未选择</string>
-    <string name="home_use_couchy">将 Couchy 设为主屏幕</string>
-    <string name="home_restore_stock">恢复已暂停的系统启动器</string>
-    <string name="home_restore_stock_sub">恢复 Couchy 记录的系统组件，之后可按需选择其他启动器。</string>
-    <string name="home_confirm_title">将 %1$s 设为主屏幕吗？</string>
-    <string name="home_confirm_switch">通过电视调试切换主屏幕。切换前会恢复 Couchy 暂停的启动器。</string>
-    <string name="home_confirm_pause">Couchy 将成为主屏幕。保存恢复信息后，将暂停已知的默认启动器组件。</string>
-    <string name="home_confirm_action">应用更改</string>
-    <string name="home_connecting">正在连接电视调试… 如果出现提示，请允许调试。最长可能需要 45 秒。</string>
-    <string name="home_change_done">主屏幕已更改并验证。</string>
-    <string name="home_change_failed">无法切换主屏幕。请检查网络 ADB，必要时恢复已暂停的启动器。</string>
-    <string name="home_error_removed">所选启动器已卸载。</string>
-    <string name="home_error_user">无法识别电视的当前用户。</string>
-    <string name="home_error_rejected">电视拒绝更改。请使用 Android 选择器或检查固件。</string>
-    <string name="home_error_not_saved">无法保存恢复信息。默认启动器不会被暂停。</string>
-    <string name="home_keep_current">保留当前启动器</string>
-    <string name="home_stock_still_active">默认启动器仍在运行。</string>
-    <string name="home_wizard_debug_needed">启用网络 ADB 后重新选择将 Couchy 设为主屏幕。也可以保留当前启动器，稍后在设置中更改。</string>
-    <string name="home_press_home_title">按遥控器的主屏幕键</string>
-    <string name="home_press_home_body">确认主屏幕键能打开 Couchy。</string>
-    <string name="home_debug_export">导出调试日志</string>
-    <string name="home_debug_export_sub">保存主屏幕切换信息，以便排查问题。</string>
-    <string name="home_debug_downloads">调试日志已保存到下载目录：%1$s</string>
-    <string name="home_debug_exported">已保存调试日志</string>
-    <string name="home_debug_export_failed">无法保存调试日志</string>
-    <string name="icon_pick_apps_title">选择应用图标</string>
-    <string name="icon_pick_choose_pack">选择图标包</string>
-    <string name="icon_pick_empty">未找到图标</string>
-    <string name="icon_pick_search_hint">搜索</string>
-    <string name="icon_source_app">其他应用的图标…</string>
-    <string name="icon_source_pack">图标包…</string>
-    <string name="icon_source_photo">照片…</string>
     <string name="icon_source_library">从图标库选择</string>
     <string name="icon_library_search_hint">用英文搜索图标名称</string>
     <string name="icon_library_loading">正在加载图标库…</string>
