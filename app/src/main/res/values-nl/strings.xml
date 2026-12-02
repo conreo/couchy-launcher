@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Games</string>
     <string name="cat_music">Muziek</string>
     <string name="cat_apps">Apps</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Middernacht</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Zonsondergang</string>
     <string name="wp_deep">Diep</string>
     <string name="wp_charcoal">Houtskool</string>
-
+    <!-- Common -->
     <string name="done">Klaar</string>
     <string name="save">Opslaan</string>
     <string name="cancel">Annuleren</string>
@@ -19,10 +19,11 @@
     <string name="back">Terug</string>
     <string name="off">Uit</string>
     <string name="minutes_short">%1$d min</string>
+    <!-- Status bar -->
     <string name="cd_network">Netwerk</string>
     <string name="cd_settings">Instellingen</string>
-
     <string name="cd_weather">Weer</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Openen</string>
     <string name="menu_reorder">Volgorde wijzigen</string>
     <string name="menu_hide">Verbergen uit launcher</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">Hernoemen</string>
     <string name="menu_change_icon">Pictogram wijzigen…</string>
     <string name="menu_reset_appearance">Uiterlijk herstellen</string>
+    <string name="icon_source_photo">Foto…</string>
+    <string name="icon_source_app">Pictogram van een andere app…</string>
+    <string name="icon_source_pack">Pictogrampakket…</string>
+    <string name="icon_pick_apps_title">App-pictogram kiezen</string>
+    <string name="icon_pick_choose_pack">Pictogrampakket kiezen</string>
+    <string name="icon_pick_search_hint">Zoeken</string>
+    <string name="icon_pick_empty">Geen pictogrammen gevonden</string>
     <string name="menu_close">Sluiten</string>
     <string name="menu_app_info">App-info</string>
     <string name="menu_uninstall">Verwijderen</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Kon app niet openen</string>
     <string name="toast_no_launchable">App heeft geen startbaar scherm</string>
     <string name="toast_no_store">App-winkel niet beschikbaar — installeer de app handmatig</string>
     <string name="toast_no_picker">Geen bestandskiezer-app beschikbaar</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Instellingen</string>
     <string name="group_content">Inhoud</string>
     <string name="group_appearance">Uiterlijk</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">Start elke app, open de info-pagina</string>
     <string name="item_launcher_settings">Launcher-instellingen</string>
     <string name="item_launcher_settings_sub">Taal, configuratie opslaan en herstellen</string>
-    <string name="item_save_config">Configuratie opslaan</string>
-    <string name="item_save_config_sub">Instellingen, categorieën en lay-out exporteren</string>
-    <string name="item_load_config">Configuratie laden</string>
-    <string name="item_load_config_sub">Instellingen herstellen uit bestand</string>
-    <string name="toast_config_saved">Configuratie opgeslagen</string>
-    <string name="toast_config_save_failed">Configuratie kan niet worden opgeslagen</string>
-    <string name="toast_config_loaded">Configuratie geladen — herstart aanbevolen</string>
-    <string name="toast_config_bad">Ongeldig of beschadigd back-upbestand</string>
     <string name="item_android_settings">Android-instellingen</string>
     <string name="item_android_settings_sub">Open de systeeminstellingen van dit apparaat</string>
     <string name="item_sections">Secties</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Open-Meteo-voorspelling, standaard uit</string>
     <string name="item_icon_pack">Pictogrampakket</string>
     <string name="item_icon_pack_sub">Gebruik een pictogrampakket voor apps zonder banner</string>
+    <string name="item_language">Taal</string>
+    <string name="item_language_sub">Taal van de interface</string>
+    <string name="lang_system">Systeemstandaard</string>
+    <string name="item_save_config">Configuratie opslaan</string>
+    <string name="item_save_config_sub">Instellingen, categorieën en lay-out exporteren</string>
+    <string name="item_load_config">Configuratie laden</string>
+    <string name="item_load_config_sub">Instellingen herstellen uit bestand</string>
+    <string name="item_save_local">Lokaal opslaan</string>
+    <string name="item_save_local_sub">Sla CouchyBackup.json op in Downloads van dit apparaat</string>
+    <string name="item_save_cloud">Opslaan in de cloud</string>
+    <string name="item_save_cloud_sub">Verstuur een back-up naar Opgeslagen berichten van Telegram</string>
+    <string name="item_load_local">Herstellen vanuit een lokaal bestand</string>
+    <string name="item_load_local_sub">Kies een JSON-back-up op dit apparaat of USB</string>
+    <string name="item_load_cloud">Herstellen vanuit de cloud</string>
+    <string name="item_load_cloud_sub">Laad de laatste Couchy-back-up uit Opgeslagen berichten van Telegram</string>
+    <string name="cloud_signed_in">Verbonden als %1$s</string>
+    <string name="cloud_sign_in_hint">Scan de QR-code met Telegram op je telefoon</string>
+    <string name="cloud_disconnect">Telegram ontkoppelen</string>
+    <string name="cloud_disconnect_sub">Verwijder de Telegram-aanmelding op deze tv</string>
+    <string name="cloud_auth_title">Telegram verbinden</string>
+    <string name="cloud_auth_body">Open op je telefoon Telegram → Instellingen → Apparaten → Desktopapparaat koppelen en scan de code.</string>
+    <string name="cloud_auth_qr_cd">QR-code voor Telegram-aanmelding</string>
+    <string name="cloud_auth_waiting">Wachten op Telegram…</string>
+    <string name="cloud_auth_password_title">Verificatie in twee stappen</string>
+    <string name="cloud_auth_password_body">Voer het cloudwachtwoord in om deze tv te koppelen.</string>
+    <string name="cloud_auth_password_hint">Hint: %1$s</string>
+    <string name="cloud_auth_password_submit">Doorgaan</string>
+    <string name="cloud_auth_2fa_wrong">Wachtwoord geweigerd. Probeer het opnieuw.</string>
+    <string name="cloud_auth_unsupported">Dit account vereist extra verificatie. Gebruik een telefoon waarop Telegram open is.</string>
+    <string name="cloud_auth_fail">Telegram-aanmelding kon niet worden gestart</string>
+    <string name="cloud_not_configured">Cloudback-up is in deze versie niet geconfigureerd</string>
+    <string name="toast_config_saved">Configuratie opgeslagen</string>
+    <string name="toast_config_saved_local">Opgeslagen in Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">Opgeslagen in %1$s</string>
+    <string name="toast_config_missing">Back-upbestand niet gevonden: %1$s</string>
+    <string name="toast_backup_need_action">Geef save of restore op (zie README).</string>
+    <string name="toast_config_saved_cloud">Configuratie opgeslagen in Opgeslagen berichten van Telegram</string>
+    <string name="toast_config_save_failed">Configuratie kan niet worden opgeslagen</string>
+    <string name="toast_config_loaded">Configuratie geladen — herstart aanbevolen</string>
+    <string name="toast_config_bad">Ongeldig of beschadigd back-upbestand</string>
+    <string name="toast_cloud_save_fail">Opslaan in Telegram is mislukt</string>
+    <string name="toast_cloud_load_fail">Laden vanuit Telegram is mislukt</string>
+    <string name="toast_cloud_load_missing">Geen Couchy-back-up gevonden in Opgeslagen berichten van Telegram</string>
     <string name="item_about">Over</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Lay-out</string>
     <string name="accent_color">Accentkleur</string>
     <string name="accent_blue">Blauw</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">Elementen</string>
     <string name="section_names_label">Sectienamen</string>
     <string name="section_size">Grootte — elke rij past zoveel pictogrammen als grootte + afstand toelaten</string>
+    <string name="ui_scale">Interfaceschaal</string>
+    <string name="scale_auto">Auto</string>
+    <string name="ui_scale_auto_sub">Verkleint high-dpi-tv\'s zodat de interface op elk apparaat hetzelfde oogt</string>
     <string name="roundness">Ronding</string>
     <string name="icon_size">Pictogramgrootte</string>
     <string name="icon_size_extra_small">Extra klein</string>
@@ -118,15 +164,15 @@
     <string name="size_n">Normaal</string>
     <string name="size_l">Groot</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK start · ⓘ info · prullenbak verwijdert</string>
     <string name="no_section">geen sectie</string>
     <string name="hidden_tag">verborgen</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Sectie toevoegen</string>
     <string name="new_section">Nieuwe sectie</string>
     <string name="rename_section">Sectie hernoemen</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Dimmen</string>
     <string name="dim_top_bottom">Boven &amp; onder</string>
     <string name="dim_top">Boven</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">Schermbeveiliging</string>
     <string name="aerial_install_sub">Niet geïnstalleerd — download uit de Play Store</string>
     <string name="aerial_open_sub">Open de app om video\'s en instellingen te beheren</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Toon statusbalk</string>
     <string name="show_statusbar_sub">Indien verborgen, druk Omhoog vanaf de bovenste rij om te tonen (MENU opent ook instellingen)</string>
     <string name="clock_24h">24-uursklok</string>
     <string name="date_label">Datum</string>
     <string name="statusbar_glass">Glazen achtergrond</string>
     <string name="statusbar_glass_sub">Paneel achter de statuspictogrammen, zoals het dock — volgt de rondingsinstelling</string>
+    <string name="show_tv_inputs">Televisie-ingangen weergeven</string>
+    <string name="tv_inputs">Televisie-ingangen</string>
+    <string name="tv_input_open_failed">Gebruik de knop Invoer op de afstandsbediening van uw tv om deze bron te openen.</string>
     <string name="show_vpn_button">Toon VPN-knop</string>
     <string name="vpn_opens">VPN-knop opent</string>
     <string name="vpn_system">Systeem VPN-instellingen</string>
     <string name="vpn_dialog_title">VPN-knop opent…</string>
-
-
     <string name="weather_hint">Standaard uitgeschakeld. Haalt bij inschakelen gegevens op van Open-Meteo (geen sleutel, account of advertenties).</string>
     <string name="weather_enable">Weer tonen</string>
     <string name="weather_source">Locatiebron</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">Weer-app openen</string>
     <string name="weather_app_opens">Weer-app</string>
     <string name="weather_forecast_title">Weersverwachting</string>
+    <string name="weather_kind_clear">Helder</string>
+    <string name="weather_kind_partly_cloudy">Gedeeltelijk bewolkt</string>
+    <string name="weather_kind_cloudy">Bewolkt</string>
+    <string name="weather_kind_fog">Mist</string>
+    <string name="weather_kind_rain">Regen</string>
+    <string name="weather_kind_snow">Sneeuw</string>
+    <string name="weather_kind_storm">Onweer</string>
     <string name="icon_pack_available">Beschikbaar om te downloaden</string>
     <string name="icon_pack_hint">Pictogrampakketten die zoals elke andere app zijn geïnstalleerd (Nova/ADW-compatibel, bijv. ProjectivyIconPack) worden automatisch gedetecteerd.</string>
     <string name="icon_pack_none">Geen (eigen pictogram per app)</string>
     <string name="icon_pack_match_count">Komt overeen met %1$d van %2$d apps</string>
     <string name="icon_pack_empty">Geen pictogrampakket gevonden. Installeer er een via F-Droid of elders en kom dan hier terug.</string>
+    <!-- Settings: about -->
     <string name="about_version">Versie 1.0</string>
     <string name="about_desc">Een lichte, enkel-scherm launcher voor Android TV en Google TV.\n\nGeen advertenties · geen tracking · geen achtergrondservices. Netwerktoegang wordt alleen gebruikt om de ingebouwde luchtachtergronden te streamen. Al je instellingen staan in één lokaal bestand op dit apparaat.</string>
     <string name="about_foss">Vrij &amp; open source</string>
     <string name="about_license">Gelicentieerd onder de GNU General Public License v3.0 (GPLv3). Je bent vrij om Couchy Launcher te gebruiken, bestuderen, delen en wijzigen.</string>
+    <string name="about_source">Broncode</string>
     <string name="about_thirdparty">Luchtvideo\'s: Apple-, Amazon- en communitycollecties, gestreamd van hun eigenaars.</string>
     <string name="rerun_wizard">Installatiewizard opnieuw uitvoeren</string>
     <string name="rerun_wizard_confirm">De installatiewizard opnieuw starten?</string>
     <string name="rerun_wizard_sub">Standaardlauncher instellen en eerste gebruikstips</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Welkom bij Couchy Launcher</string>
     <string name="wizard_welcome_body">Een lichte, enkel-scherm launcher: je apps gegroepeerd per sectie, je eigen achtergrond en een schone statusbalk met klok, netwerk en VPN.</string>
     <string name="wizard_privacy_body">Privacy — Couchy vraagt geen locatie- of microfoonrechten. Onlinefuncties zijn optioneel. Geavanceerd wisselen van startscherm vereist uw toestemming voor tv-debugging.</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">Tips:\n• Houd OK ingedrukt op een app voor opties — verplaatsen, verbergen, app-info, geforceerd stoppen, verwijderen\n• Druk Omhoog vanaf de bovenste rij om VPN, netwerk, klok en instellingen te bereiken\n• Het tandwiel opent de launcher-instellingen: achtergrond, secties, weergave en meer</string>
     <string name="wizard_rerun_note">Je kunt deze wizard op elk moment opnieuw uitvoeren via Instellingen &gt; Over.</string>
     <string name="wizard_start">Begin met Couchy</string>
-    <string name="ui_scale">Interfaceschaal</string>
-    <string name="scale_auto">Auto</string>
-    <string name="ui_scale_auto_sub">Verkleint high-dpi-tv\'s zodat de interface op elk apparaat hetzelfde oogt</string>
-    <string name="item_language">Taal</string>
-    <string name="item_language_sub">Taal van de interface</string>
-    <string name="lang_system">Systeemstandaard</string>
     <string name="cat_all_apps">Alle apps</string>
     <string name="all_apps_sub">Elke geïnstalleerde app, automatisch gevuld</string>
     <string name="cd_move_up">Omhoog</string>
     <string name="cd_move_down">Omlaag</string>
     <string name="cd_delete_section">Sectie verwijderen</string>
-    <string name="about_source">Broncode</string>
+    <string name="weather_invalid_input">Voer geldige coördinaten, een postcode of een landcode van twee letters in.</string>
+    <string name="icon_save_failed">De geselecteerde afbeelding kon niet worden opgeslagen</string>
+    <string name="home_launcher_title">Startscherm</string>
+    <string name="home_current">Huidig startscherm: %1$s</string>
+    <string name="home_not_selected">Niet geselecteerd</string>
+    <string name="home_open_debugging">Foutopsporingsinstellingen openen</string>
+    <string name="home_use_couchy">Couchy als startscherm gebruiken</string>
+    <string name="home_restore_stock">Gepauzeerde systeemlaunchers herstellen</string>
+    <string name="home_restore_stock_sub">Herstel de door Couchy opgeslagen onderdelen. Kies daarna zo nodig een andere launcher.</string>
+    <string name="home_confirm_title">%1$s gebruiken als startscherm?</string>
+    <string name="home_confirm_switch">De wijziging gebruikt tv-foutopsporing. Couchy herstelt gepauzeerde launchers voor het wisselen.</string>
+    <string name="home_confirm_pause">Couchy wordt het startscherm. Bekende onderdelen worden na het opslaan van herstelgegevens gepauzeerd.</string>
+    <string name="home_confirm_action">Wijziging toepassen</string>
+    <string name="home_connecting">Verbinding met de tv… Geef toestemming als daarom wordt gevraagd. Dit kan tot 45 seconden duren.</string>
+    <string name="home_change_done">Startscherm aangepast en gecontroleerd.</string>
+    <string name="home_change_failed">Het wisselen is mislukt. Controleer ADB via het netwerk en probeer opnieuw. Herstel zo nodig gepauzeerde launchers.</string>
+    <string name="home_error_removed">De gekozen launcher is niet meer geïnstalleerd.</string>
+    <string name="home_error_user">De actieve tv-gebruiker kon niet worden bepaald.</string>
+    <string name="home_error_rejected">De tv heeft de wijziging geweigerd. Probeer de Android-kiezer of controleer de firmware.</string>
+    <string name="home_error_not_saved">Herstelgegevens konden niet worden opgeslagen. De standaardlauncher blijft actief.</string>
+    <string name="home_connection_timeout">Er trad een time-out op bij de tv-verbinding. Schakel ADB-foutopsporing via het netwerk in, geef Couchy toestemming en probeer opnieuw.</string>
+    <string name="home_keep_current">Huidige launcher behouden</string>
+    <string name="home_stock_still_active">De standaardlauncher is nog actief.</string>
+    <string name="home_wizard_debug_needed">Schakel ADB via het netwerk in en kies opnieuw Couchy als startscherm gebruiken. Je kunt de huidige launcher behouden en later wisselen.</string>
+    <string name="home_press_home_title">Druk op Home op de afstandsbediening</string>
+    <string name="home_press_home_body">Controleer of de Home-knop Couchy opent.</string>
+    <string name="home_debug_export">Foutopsporingslogboek exporteren</string>
+    <string name="home_debug_export_sub">Sla gegevens over de wissel op om problemen te onderzoeken.</string>
+    <string name="home_debug_downloads">Logboek opgeslagen in Downloads: %1$s</string>
+    <string name="home_debug_exported">Logboek opgeslagen</string>
+    <string name="home_debug_export_failed">Logboek kon niet worden opgeslagen</string>
+    <string name="weather_loading_short">Weer…</string>
+    <string name="weather_unavailable_short">Weer niet beschikbaar</string>
+    <string name="weather_loading">Verwachting laden…</string>
+    <string name="weather_location_missing">Stel een geldige locatie in om het weer te laden.</string>
+    <string name="weather_ip_rate_limited">De limiet voor IP-locaties is bereikt. Couchy probeert het bij de volgende start opnieuw. Zoek nu op plaats om een locatie in te stellen.</string>
+    <string name="weather_location_failed">Locatie niet gevonden. Controleer je instellingen of voer coördinaten in.</string>
+    <string name="weather_forecast_failed">De verwachting kon niet worden geladen. Controleer de internetverbinding van de tv en probeer het opnieuw.</string>
+    <string name="weather_retry">Weer opnieuw laden</string>
+    <string name="weather_find_city">Zoeken op plaats</string>
+    <string name="weather_find_city_sub">Zoek in Open-Meteo en sla een weerlocatie op.</string>
+    <string name="weather_city_search">Zoeken</string>
+    <string name="weather_city_invalid">Voer een plaatsnaam van 2–80 tekens in.</string>
+    <string name="weather_city_searching">Plaatsen zoeken…</string>
+    <string name="weather_city_no_matches">Geen resultaten. Probeer de plaats en het land, gescheiden door een komma.</string>
+    <string name="weather_city_failed">Zoeken naar de plaats is mislukt. Controleer de verbinding en probeer het opnieuw.</string>
+    <string name="weather_city_choose">Kies je plaats</string>
+    <string name="weather_city_search_again">Opnieuw zoeken</string>
+    <string name="weather_using_saved_ip_city">De laatst opgeslagen IP-locatie wordt gebruikt. Er volgt geen nieuwe IP-zoekopdracht in deze sessie.</string>
+    <string name="weather_ip_city">Weerlocatie: %1$s</string>
+    <string name="weather_ip_enable">Je IP-adres gebruiken voor je locatie</string>
     <string name="weather_forecast_hourly">Komende 6 uur</string>
     <string name="weather_forecast_daily">Komende 7 dagen</string>
     <string name="weather_forecast_no_data">Verwachting niet beschikbaar</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">Te veel pogingen. Wacht 30 seconden.</string>
     <string name="parental_pin_unavailable">De pincode kan niet worden geverifieerd.</string>
     <string name="parental_pin_erase">Wissen</string>
-    <string name="home_open_debugging">Foutopsporingsinstellingen openen</string>
-    <string name="home_connection_timeout">Er trad een time-out op bij de tv-verbinding. Schakel ADB-foutopsporing via het netwerk in, geef Couchy toestemming en probeer opnieuw.</string>
-    <string name="weather_kind_clear">Helder</string>
-    <string name="weather_kind_partly_cloudy">Gedeeltelijk bewolkt</string>
-    <string name="weather_kind_cloudy">Bewolkt</string>
-    <string name="weather_kind_fog">Mist</string>
-    <string name="weather_kind_rain">Regen</string>
-    <string name="weather_kind_snow">Sneeuw</string>
-    <string name="weather_kind_storm">Onweer</string>
-    <string name="weather_find_city">Zoeken op plaats</string>
-    <string name="weather_find_city_sub">Zoek in Open-Meteo en sla een weerlocatie op.</string>
-    <string name="weather_city_searching">Plaatsen zoeken…</string>
-    <string name="weather_city_invalid">Voer een plaatsnaam van 2–80 tekens in.</string>
-    <string name="weather_city_no_matches">Geen resultaten. Probeer de plaats en het land, gescheiden door een komma.</string>
-    <string name="weather_city_failed">Zoeken naar de plaats is mislukt. Controleer de verbinding en probeer het opnieuw.</string>
-    <string name="weather_city_choose">Kies je plaats</string>
-    <string name="weather_city_search">Zoeken</string>
-    <string name="weather_city_search_again">Opnieuw zoeken</string>
-    <string name="weather_loading">Verwachting laden…</string>
-    <string name="weather_loading_short">Weer…</string>
-    <string name="weather_unavailable_short">Weer niet beschikbaar</string>
-    <string name="weather_retry">Weer opnieuw laden</string>
-    <string name="weather_location_missing">Stel een geldige locatie in om het weer te laden.</string>
-    <string name="weather_invalid_input">Voer geldige coördinaten, een postcode of een landcode van twee letters in.</string>
-    <string name="weather_location_failed">Locatie niet gevonden. Controleer je instellingen of voer coördinaten in.</string>
-    <string name="weather_forecast_failed">De verwachting kon niet worden geladen. Controleer de internetverbinding van de tv en probeer het opnieuw.</string>
-    <string name="weather_ip_enable">Je IP-adres gebruiken voor je locatie</string>
-    <string name="weather_ip_rate_limited">De limiet voor IP-locaties is bereikt. Couchy probeert het bij de volgende start opnieuw. Zoek nu op plaats om een locatie in te stellen.</string>
-    <string name="weather_ip_city">Weerlocatie: %1$s</string>
-    <string name="weather_using_saved_ip_city">De laatst opgeslagen IP-locatie wordt gebruikt. Er volgt geen nieuwe IP-zoekopdracht in deze sessie.</string>
-    <string name="home_launcher_title">Startscherm</string>
-    <string name="home_current">Huidig startscherm: %1$s</string>
-    <string name="home_not_selected">Niet geselecteerd</string>
-    <string name="home_use_couchy">Couchy als startscherm gebruiken</string>
-    <string name="home_restore_stock">Gepauzeerde systeemlaunchers herstellen</string>
-    <string name="home_restore_stock_sub">Herstel de door Couchy opgeslagen onderdelen. Kies daarna zo nodig een andere launcher.</string>
-    <string name="home_confirm_title">%1$s gebruiken als startscherm?</string>
-    <string name="home_confirm_switch">De wijziging gebruikt tv-foutopsporing. Couchy herstelt gepauzeerde launchers voor het wisselen.</string>
-    <string name="home_confirm_pause">Couchy wordt het startscherm. Bekende onderdelen worden na het opslaan van herstelgegevens gepauzeerd.</string>
-    <string name="home_confirm_action">Wijziging toepassen</string>
-    <string name="home_connecting">Verbinding met de tv… Geef toestemming als daarom wordt gevraagd. Dit kan tot 45 seconden duren.</string>
-    <string name="home_change_done">Startscherm aangepast en gecontroleerd.</string>
-    <string name="home_change_failed">Het wisselen is mislukt. Controleer ADB via het netwerk en probeer opnieuw. Herstel zo nodig gepauzeerde launchers.</string>
-    <string name="home_error_removed">De gekozen launcher is niet meer geïnstalleerd.</string>
-    <string name="home_error_user">De actieve tv-gebruiker kon niet worden bepaald.</string>
-    <string name="home_error_rejected">De tv heeft de wijziging geweigerd. Probeer de Android-kiezer of controleer de firmware.</string>
-    <string name="home_error_not_saved">Herstelgegevens konden niet worden opgeslagen. De standaardlauncher blijft actief.</string>
-    <string name="home_keep_current">Huidige launcher behouden</string>
-    <string name="home_stock_still_active">De standaardlauncher is nog actief.</string>
-    <string name="home_wizard_debug_needed">Schakel ADB via het netwerk in en kies opnieuw Couchy als startscherm gebruiken. Je kunt de huidige launcher behouden en later wisselen.</string>
-    <string name="home_press_home_title">Druk op Home op de afstandsbediening</string>
-    <string name="home_press_home_body">Controleer of de Home-knop Couchy opent.</string>
-    <string name="home_debug_export">Foutopsporingslogboek exporteren</string>
-    <string name="home_debug_export_sub">Sla gegevens over de wissel op om problemen te onderzoeken.</string>
-    <string name="home_debug_downloads">Logboek opgeslagen in Downloads: %1$s</string>
-    <string name="home_debug_exported">Logboek opgeslagen</string>
-    <string name="home_debug_export_failed">Logboek kon niet worden opgeslagen</string>
-    <string name="cloud_auth_2fa_wrong">Wachtwoord geweigerd. Probeer het opnieuw.</string>
-    <string name="cloud_auth_body">Open op je telefoon Telegram → Instellingen → Apparaten → Desktopapparaat koppelen en scan de code.</string>
-    <string name="cloud_auth_fail">Telegram-aanmelding kon niet worden gestart</string>
-    <string name="cloud_auth_password_body">Voer het cloudwachtwoord in om deze tv te koppelen.</string>
-    <string name="cloud_auth_password_hint">Hint: %1$s</string>
-    <string name="cloud_auth_password_submit">Doorgaan</string>
-    <string name="cloud_auth_password_title">Verificatie in twee stappen</string>
-    <string name="cloud_auth_qr_cd">QR-code voor Telegram-aanmelding</string>
-    <string name="cloud_auth_title">Telegram verbinden</string>
-    <string name="cloud_auth_unsupported">Dit account vereist extra verificatie. Gebruik een telefoon waarop Telegram open is.</string>
-    <string name="cloud_auth_waiting">Wachten op Telegram…</string>
-    <string name="cloud_disconnect">Telegram ontkoppelen</string>
-    <string name="cloud_disconnect_sub">Verwijder de Telegram-aanmelding op deze tv</string>
-    <string name="cloud_not_configured">Cloudback-up is in deze versie niet geconfigureerd</string>
-    <string name="cloud_sign_in_hint">Scan de QR-code met Telegram op je telefoon</string>
-    <string name="cloud_signed_in">Verbonden als %1$s</string>
-    <string name="icon_pick_apps_title">App-pictogram kiezen</string>
-    <string name="icon_pick_choose_pack">Pictogrampakket kiezen</string>
-    <string name="icon_pick_empty">Geen pictogrammen gevonden</string>
-    <string name="icon_pick_search_hint">Zoeken</string>
-    <string name="icon_save_failed">De geselecteerde afbeelding kon niet worden opgeslagen</string>
-    <string name="icon_source_app">Pictogram van een andere app…</string>
-    <string name="icon_source_pack">Pictogrampakket…</string>
-    <string name="icon_source_photo">Foto…</string>
-    <string name="item_load_cloud">Herstellen vanuit de cloud</string>
-    <string name="item_load_cloud_sub">Laad de laatste Couchy-back-up uit Opgeslagen berichten van Telegram</string>
-    <string name="item_load_local">Herstellen vanuit een lokaal bestand</string>
-    <string name="item_load_local_sub">Kies een JSON-back-up op dit apparaat of USB</string>
-    <string name="item_save_cloud">Opslaan in de cloud</string>
-    <string name="item_save_cloud_sub">Verstuur een back-up naar Opgeslagen berichten van Telegram</string>
-    <string name="item_save_local">Lokaal opslaan</string>
-    <string name="item_save_local_sub">Sla CouchyBackup.json op in Downloads van dit apparaat</string>
-    <string name="toast_backup_need_action">Geef save of restore op (zie README).</string>
-    <string name="toast_cloud_load_fail">Laden vanuit Telegram is mislukt</string>
-    <string name="toast_cloud_load_missing">Geen Couchy-back-up gevonden in Opgeslagen berichten van Telegram</string>
-    <string name="toast_cloud_save_fail">Opslaan in Telegram is mislukt</string>
-    <string name="toast_config_missing">Back-upbestand niet gevonden: %1$s</string>
-    <string name="toast_config_saved_cloud">Configuratie opgeslagen in Opgeslagen berichten van Telegram</string>
-    <string name="toast_config_saved_local">Opgeslagen in Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">Opgeslagen in %1$s</string>
     <string name="icon_source_library">Uit bibliotheek kiezen</string>
     <string name="icon_library_search_hint">Zoek op Engelse pictogramnamen</string>
     <string name="icon_library_loading">Pictogrambibliotheek laden…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Gekopieerd.</string>
     <string name="fire_home_guide_manual_copy">Houd uw vinger op de geselecteerde opdracht en tik vervolgens op Kopiëren.</string>
     <string name="fire_home_guide_finish">Selecteer Gereed op de tv. Wanneer Couchy de toestemming verifieert, kiest u Open Home on Fire, schakelt u de toegankelijkheidsservice in en selecteert u Couchy Launcher als de doelapp.</string>
-    <string name="show_tv_inputs">Televisie-ingangen weergeven</string>
-    <string name="tv_inputs">Televisie-ingangen</string>
-    <string name="tv_input_open_failed">Gebruik de knop Invoer op de afstandsbediening van uw tv om deze bron te openen.</string>
 </resources>
