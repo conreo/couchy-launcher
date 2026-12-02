@@ -380,6 +380,7 @@
     <string name="app_content_preview">Προεπισκόπηση περιεχομένου από εφαρμογές</string>
     <string name="app_content_preview_toggle">Ενεργοποίηση προεπισκόπησης περιεχομένου εφαρμογής</string>
     <string name="app_content_preview_desc">Εμφάνιση καλλιτεχνικών ταινιών και τηλεοπτικών έργων που μοιράζονται η επισημασμένη εφαρμογή. Η επιλεγμένη ταπετσαρία σας παραμένει ορατή όταν δεν είναι διαθέσιμη προεπισκόπηση.</string>
+    <string name="wizard_content_preview_help">Μόνο οι εφαρμογές που υποστηρίζουν προεπισκοπήσεις περιεχομένου μπορούν να εμφανίζουν έργα τέχνης ταινιών και τηλεόρασης όταν επισημαίνονται. Αυτή η επίδειξη χρησιμοποιεί δείγματα έργων τέχνης.</string>
     <string name="app_content_preview_trailers">Παίξτε τρέιλερ</string>
     <string name="app_content_preview_mute">Σίγαση τρέιλερ</string>
     <string name="app_content_preview_mute_desc">Σίγαση τρέιλερ που παίζουν αυτόματα. Τα τρέιλερ που ξεκινάτε με το OK παίζουν με ήχο.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Ορισμένα βίντεο YouTube ενδέχεται να εξακολουθούν να εμφανίζουν υπότιτλους όταν αυτή η ρύθμιση είναι απενεργοποιημένη.</string>
     <string name="trailer_subtitles_language">Γλώσσα υποτίτλων</string>
     <string name="trailer_fallback">Βρείτε τρέιλερ που λείπουν</string>
-    <string name="trailer_fallback_desc">Χρησιμοποιήστε το TMDB και το YouTube όταν μια εφαρμογή δεν παρέχει τρέιλερ.</string>
-    <string name="trailer_fallback_credential">TMDB Κλειδί API</string>
+    <string name="trailer_fallback_desc">Αναζητήστε τρέιλερ που λείπουν με το Cinemeta. Ένα κλειδί TMDB είναι προαιρετικό και προσθέτει μια δεύτερη αναζήτηση.</string>
+    <string name="trailer_fallback_credential">TMDB Κλειδί API (προαιρετικό)</string>
     <string name="trailer_fallback_credential_desc">Αντιγράψτε το κλειδί API (όχι το API Read Access Token) από τις ρυθμίσεις σας TMDB. Αποθηκεύστε ένα κενό πεδίο για να το αφαιρέσετε.</string>
     <string name="tmdb_phone_setup">Ρυθμίστε το TMDB με το τηλέφωνό σας</string>
     <string name="tmdb_phone_setup_steps">Σαρώστε για να ανοίξετε το TMDB και αντιγράψτε την τιμή με την ένδειξη API Key. Το API Read Access Access Token είναι ξεχωριστό πεδίο. Στη συνέχεια, ανοίξτε το πεδίο κλειδιού API TMDB στην τηλεόραση και επικολλήστε χρησιμοποιώντας το αντιστοιχισμένο τηλεχειριστήριο τηλεφώνου Google TV.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Τρέχον καιρός</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgets</string>
+    <string name="show_widgets">Εμφάνιση γραφικών στοιχείων</string>
     <string name="camera_preview_workflow">Ροή προεπισκόπησης κάμερας</string>
     <string name="camera_preview_trigger_device">Επιλογή συσκευής ενεργοποίησης</string>
     <string name="camera_preview_no_trigger_events">Δεν υπάρχουν υποστηριζόμενα συμβάντα ενεργοποίησης για αυτή τη συσκευή.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Αντιγράφηκε.</string>
     <string name="fire_home_guide_manual_copy">Αγγίξτε παρατεταμένα την επιλεγμένη εντολή και μετά πατήστε Αντιγραφή.</string>
     <string name="fire_home_guide_finish">Στην τηλεόραση, επιλέξτε Τέλος. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Άνοιγμα Home on Fire, ενεργοποιήστε την υπηρεσία προσβασιμότητας και επιλέξτε Couchy Launcher ως την εφαρμογή-στόχο.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Επαναφορά αντιγράφου ασφαλείας Couchy;</string>
+    <string name="wizard_restore_no">Όχι, συνεχίστε με τη ρύθμιση</string>
+    <string name="wizard_restore_yes">Ναι, επαναφέρετε τις ρυθμίσεις</string>
+    <string name="wizard_customize_title">Πώς θα θέλατε να ρυθμίσετε το Couchy;</string>
+    <string name="wizard_customize">Προσαρμογή του εκκινητή μου</string>
+    <string name="wizard_use_defaults">Χρησιμοποιήστε τις προεπιλεγμένες ρυθμίσεις</string>
+    <string name="wizard_layout_title">Επιλέξτε τη διάταξη της αρχικής οθόνης</string>
+    <string name="wizard_show_app_labels">Εμφάνιση ετικετών εφαρμογών</string>
+    <string name="app_labels_description">Εμφανίζει το όνομα της εφαρμογής κάτω από το εικονίδιο της σε πλακίδια χωρίς banner.</string>
+    <string name="wizard_apps_title">Οργανώστε τις εφαρμογές σας</string>
+    <string name="wizard_apps_help">Διατηρήστε τις τρέχουσες ενότητες και σειρά εφαρμογών ή αναδιατάξτε τις εγκατεστημένες εφαρμογές σας.</string>
+    <string name="wizard_smart_home_title">Σύνδεση Home Assistant</string>
+    <string name="wizard_smart_home_help">Κάντε σύζευξη με το τηλέφωνό σας και επιλέξτε αγαπημένα. Μπορείτε να ρυθμίσετε σύνθετα στοιχεία ελέγχου στο Έξυπνο σπίτι αργότερα.</string>
+    <string name="wizard_widgets_help">Επιλέξτε γραφικά στοιχεία για προσθήκη εδώ. Μπορείτε να αλλάξετε την εμφάνιση και τη διάταξή τους στα Widgets αργότερα. Τα γραφικά στοιχεία σας θα εμφανίζουν ζωντανό περιεχόμενο όταν ολοκληρωθεί η ρύθμιση.</string>
+    <string name="wizard_home_preview">Προεπισκόπηση αρχικής οθόνης</string>
+    <string name="wizard_review_backup">Ελέγξτε και δημιουργήστε αντίγραφα ασφαλείας των ρυθμίσεών σας</string>
+    <string name="wizard_backup_help">Αποθηκεύστε αυτές τις ρυθμίσεις τοπικά ή στο Telegram ή συνεχίστε στην αρχική ρύθμιση.</string>
+    <string name="wizard_skip_backup">Παράλειψη δημιουργίας αντιγράφων ασφαλείας</string>
+    <string name="wizard_cloud_unavailable">Το αντίγραφο ασφαλείας cloud Telegram δεν είναι διαθέσιμο σε αυτήν την έκδοση.</string>
+    <string name="wizard_stay_couchy">Διατηρήστε το Couchy ως εκκίνηση αρχικής οθόνης</string>
+    <string name="wizard_return_stock">Επιστρέψτε στον αρχικό εκκινητή της τηλεόρασης</string>
+    <string name="wizard_fire_confirm_home">Ποιος εκκινητής ανοίγει όταν πατάτε το κουμπί Home στο τηλεχειριστήριο;</string>
+    <string name="wizard_fire_return_stock_help">Ανοίξτε το Home on Fire και απενεργοποιήστε το Replace Home για να χρησιμοποιήσετε την αρχική εκκίνηση της τηλεόρασης.</string>
 </resources>
