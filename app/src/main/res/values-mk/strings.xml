@@ -1,14 +1,17 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Стријминг</string>
     <string name="cat_games">Игри</string>
     <string name="cat_music">Музика</string>
     <string name="cat_apps">Апликации</string>
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">По полноќ</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Запад на сонце</string>
     <string name="wp_deep">Глубоко</string>
     <string name="wp_charcoal">Углина од дрво</string>
+    <!-- Common -->
     <string name="done">Свршено</string>
     <string name="save">Сочувајте</string>
     <string name="cancel">Отфрлање</string>
@@ -16,9 +19,11 @@
     <string name="back">Се враќаме.</string>
     <string name="off">Излегувам.</string>
     <string name="minutes_short">%1$d минути</string>
+    <!-- Status bar -->
     <string name="cd_network">Мрежа</string>
     <string name="cd_settings">Настройки</string>
     <string name="cd_weather">Времето</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Отвори</string>
     <string name="menu_reorder">Пренаредување</string>
     <string name="menu_hide">Скријте се од ланчерот</string>
@@ -37,10 +42,12 @@
     <string name="menu_close">Блиску</string>
     <string name="menu_app_info">Информации за апликацијата</string>
     <string name="menu_uninstall">Деинсталирање</string>
+    <!-- Toasts -->
     <string name="toast_cannot_open">Не може да се отвори апликација</string>
     <string name="toast_no_launchable">Апликацијата нема лансирачки екран</string>
     <string name="toast_no_store">App Store не е достапна — инсталирајте ја апликацијата рачно</string>
     <string name="toast_no_picker">Нема апликација за избор на датотеки достапна</string>
+    <!-- Settings: main -->
     <string name="settings_title">Настройки</string>
     <string name="group_content">Содржина</string>
     <string name="group_appearance">Изглед</string>
@@ -106,6 +113,7 @@
     <string name="toast_cloud_load_fail">Не можело да се зареди од Telegram</string>
     <string name="toast_cloud_load_missing">Не Couchy резервна помош пронајдена во Telegram Спасени пораки</string>
     <string name="item_about">Околу</string>
+    <!-- Settings: display -->
     <string name="section_layout">Дизајнот</string>
     <string name="accent_color">Цвет на акцентот</string>
     <string name="accent_blue">Сини</string>
@@ -156,12 +164,15 @@
     <string name="size_n">Нормално</string>
     <string name="size_l">Големи</string>
     <string name="size_xl">XL</string>
+    <!-- Settings: app list -->
     <string name="app_hint">OK лансирање · информација за апликациите · деинсталирање на бинот</string>
     <string name="no_section">без секција</string>
     <string name="hidden_tag">скриен</string>
+    <!-- Settings: sections -->
     <string name="add_section">Додадете дел</string>
     <string name="new_section">Нов дел</string>
     <string name="rename_section">Раздел за преименување</string>
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Осамување</string>
     <string name="dim_top_bottom">Горниот и долниот дел</string>
     <string name="dim_top">На врвот</string>
@@ -224,12 +235,16 @@
     <string name="screensaver_section">Зачувач на екрани</string>
     <string name="aerial_install_sub">Не е инсталиран — доставете го од Play Store</string>
     <string name="aerial_open_sub">Отворете ја апликацијата за управување со нејзините видеа и поставки</string>
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Покажете ја лентата за статус</string>
     <string name="show_statusbar_sub">Кога е скриен, притиснете го од горниот ред за да го откриете (МЕНУ исто така ги отвора поставките)</string>
     <string name="clock_24h">Часовник од 24 часа</string>
     <string name="date_label">Дата</string>
     <string name="statusbar_glass">Шклона позадина</string>
     <string name="statusbar_glass_sub">Панелот зад иконите за статус, како што е докот — следи поставката на кругливост</string>
+    <string name="show_tv_inputs">Прикажи телевизиски влезови</string>
+    <string name="tv_inputs">Телевизиски влезови</string>
+    <string name="tv_input_open_failed">Користете го копчето Влез на далечинскиот управувач на телевизорот за да го отворите овој извор.</string>
     <string name="show_vpn_button">Покажете го копчето VPN</string>
     <string name="vpn_opens">VPN копче се отвора.</string>
     <string name="vpn_system">Настройки на системот VPN</string>
@@ -272,6 +287,7 @@
     <string name="icon_pack_none">Ниту еден (искументирајте ја иконата на секоја апликација)</string>
     <string name="icon_pack_match_count">Совпаѓа со %1$d од %2$d апликации</string>
     <string name="icon_pack_empty">Инсталирај еден од Ф-Дроид или друго место, а потоа врати се тука.</string>
+    <!-- Settings: about -->
     <string name="about_version">Верзија 1.0</string>
     <string name="about_desc">Лесен ланчер со еден екран за Android TV и Google TV.</string>
     <string name="about_foss">Бесплатен и отворен извор</string>
@@ -281,6 +297,7 @@
     <string name="rerun_wizard">Повторно стартирајте го ветерот за настройка</string>
     <string name="rerun_wizard_confirm">Повторно ја извршуваш магијата за поставување?</string>
     <string name="rerun_wizard_sub">Наредна поставка на ланчерот и совети за прв пат</string>
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Добредојдовте на Couchy Launcher</string>
     <string name="wizard_welcome_body">Лесен стартер со еден екран: вашите апликации групирани по секција, сопствени ѕидови и чист ред на статус со часовник, мрежа и VPN.</string>
     <string name="wizard_privacy_body">Приватност — Couchy не бара дозвола за локација или микрофон. Онлине функциите се опционални.</string>
