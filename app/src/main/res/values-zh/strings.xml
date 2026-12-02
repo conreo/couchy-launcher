@@ -380,6 +380,7 @@
     <string name="app_content_preview">应用内容预览</string>
     <string name="app_content_preview_toggle">启用应用内容预览</string>
     <string name="app_content_preview_desc">显示当前高亮应用分享的影视图片。没有预览时，仍显示所选壁纸。</string>
+    <string name="wizard_content_preview_help">只有支持内容预览的应用程序才能在突出显示时显示电影和电视艺术作品。该演示使用示例图稿。</string>
     <string name="app_content_preview_trailers">播放预告片</string>
     <string name="app_content_preview_mute">将预告片静音</string>
     <string name="app_content_preview_mute_desc">将自动播放的预告片静音。按确定键手动播放的预告片会有声音。</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">关闭此设置后，某些 YouTube 视频仍可能显示字幕。</string>
     <string name="trailer_subtitles_language">字幕语言</string>
     <string name="trailer_fallback">查找缺失的预告片</string>
-    <string name="trailer_fallback_desc">应用未提供预告片时，使用 TMDB 和 YouTube 查找。</string>
-    <string name="trailer_fallback_credential">TMDB API 密钥</string>
+    <string name="trailer_fallback_desc">使用 Cinemeta 查找缺失的预告片。可选填 TMDB API 密钥以便进一步查找。</string>
+    <string name="trailer_fallback_credential">TMDB API 密钥 （可选）</string>
     <string name="trailer_fallback_credential_desc">从 TMDB 设置中复制 API Key（不是 API Read Access Token）。要移除密钥，请清空该字段并保存。</string>
     <string name="tmdb_phone_setup">使用手机设置 TMDB</string>
     <string name="tmdb_phone_setup_steps">扫码打开 TMDB，复制 API Key，而非 API Read Access Token。然后在电视上打开密钥输入框，使用已配对手机上的 Google TV 遥控器粘贴。</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">实时天气</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">小组件</string>
+    <string name="show_widgets">显示小部件</string>
     <string name="camera_preview_workflow">摄像头预览工作流</string>
     <string name="camera_preview_trigger_device">选择触发设备</string>
     <string name="camera_preview_no_trigger_events">此设备没有支持的触发事件。</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">已复制。</string>
     <string name="fire_home_guide_manual_copy">触摸并按住所选命令，然后点击复制。</string>
     <string name="fire_home_guide_finish">在电视上，选择“完成”。当Couchy验证权限后，选择打开Home on Fire，启用其无障碍服务，并选择Couchy Launcher作为目标应用程序。</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">恢复Couchy备份？</string>
+    <string name="wizard_restore_no">否，继续设置</string>
+    <string name="wizard_restore_yes">是的，恢复设置</string>
+    <string name="wizard_customize_title">您想如何设置Couchy？</string>
+    <string name="wizard_customize">自定义我的启动器</string>
+    <string name="wizard_use_defaults">使用默认设置</string>
+    <string name="wizard_layout_title">选择主屏幕的布局</string>
+    <string name="wizard_show_app_labels">显示应用标签</string>
+    <string name="app_labels_description">在不带横幅的磁贴上的图标下方显示应用程序名称。</string>
+    <string name="wizard_apps_title">整理您的应用程序</string>
+    <string name="wizard_apps_help">保留当前部分和应用程序顺序，或重新排序已安装的应用程序。</string>
+    <string name="wizard_smart_home_title">连接Home Assistant</string>
+    <string name="wizard_smart_home_help">与您的手机配对并选择最喜欢的。您可以稍后在智能家居中设置高级控制。</string>
+    <string name="wizard_widgets_help">选择要在此处添加的小部件。您可以稍后在小部件中更改它们的外观和布局。设置完成后，您的小部件将显示实时内容。</string>
+    <string name="wizard_home_preview">主屏幕预览</string>
+    <string name="wizard_review_backup">检查并备份您的设置</string>
+    <string name="wizard_backup_help">将这些设置保存到本地或 Telegram，或继续进行主页设置。</string>
+    <string name="wizard_skip_backup">跳过备份</string>
+    <string name="wizard_cloud_unavailable">Telegram 云备份在此版本上不可用。</string>
+    <string name="wizard_stay_couchy">将 Couchy 保留为主屏幕启动器</string>
+    <string name="wizard_return_stock">返回电视原来的启动器</string>
+    <string name="wizard_fire_confirm_home">当您按下遥控器上的“主页”按钮时会打开哪个启动器？</string>
+    <string name="wizard_fire_return_stock_help">打开Home on Fire并禁用Replace Home以使用电视的原始启动器。</string>
 </resources>
