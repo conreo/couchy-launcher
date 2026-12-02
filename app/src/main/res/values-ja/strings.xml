@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">コピーされました。</string>
     <string name="fire_home_guide_manual_copy">選択したコマンドを長押しし、「コピー」をタップします。</string>
     <string name="fire_home_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認したら、Home on Fire を開くを選択し、アクセシビリティ サービスを有効にして、ターゲット アプリとして Couchy Launcher を選択します。</string>
-    <string name="show_tv_inputs">テレビ入力を表示する</string>
-    <string name="tv_inputs">テレビ入力</string>
-    <string name="tv_input_open_failed">テレビのリモコンの入力ボタンを使用して、このソースを開きます。</string>
     <string name="wizard_restore_title">Couchy バックアップを復元しますか?</string>
     <string name="wizard_customize_title">Couchyをどのようにセットアップしますか?</string>
     <string name="wizard_customize">ランチャーをカスタマイズする</string>

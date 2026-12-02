@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Kopiert.</string>
     <string name="fire_home_guide_manual_copy">Berühren und halten Sie den ausgewählten Befehl und tippen Sie dann auf Kopieren.</string>
     <string name="fire_home_guide_finish">Wählen Sie auf dem Fernseher „Fertig“. Wenn Couchy die Berechtigung überprüft, wählen Sie „Home on Fire öffnen“, aktivieren Sie den Eingabehilfedienst und wählen Sie Couchy Launcher als Ziel-App aus.</string>
-    <string name="show_tv_inputs">Fernseheingänge anzeigen</string>
-    <string name="tv_inputs">Fernseheingänge</string>
-    <string name="tv_input_open_failed">Verwenden Sie die Eingabetaste auf Ihrer TV-Fernbedienung, um diese Quelle zu öffnen.</string>
     <string name="wizard_restore_title">Ein Couchy-Backup wiederherstellen?</string>
     <string name="wizard_customize_title">Wie möchten Sie Couchy einrichten?</string>
     <string name="wizard_customize">Passen Sie meinen Launcher an</string>

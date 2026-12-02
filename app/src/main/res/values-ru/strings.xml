@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Скопировано.</string>
     <string name="fire_home_guide_manual_copy">Коснитесь и удерживайте выбранную команду, затем коснитесь «Копировать».</string>
     <string name="fire_home_guide_finish">На телевизоре выберите «Готово». Когда Couchy проверит разрешение, выберите «Открыть Home on Fire, включите его службу специальных возможностей и выберите Couchy Launcher в качестве целевого приложения.</string>
-    <string name="show_tv_inputs">Показать телевизионные входы</string>
-    <string name="tv_inputs">Телевизионные входы</string>
-    <string name="tv_input_open_failed">Используйте кнопку «Вход» на пульте телевизора, чтобы открыть этот источник.</string>
     <string name="wizard_restore_title">Восстановить резервную копию Couchy?</string>
     <string name="wizard_customize_title">Как бы вы хотели настроить Couchy?</string>
     <string name="wizard_customize">Настроить мой лаунчер</string>

@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Докоснете и задръжте избраната команда, след което докоснете Копиране.</string>
     <string name="fire_home_guide_finish">На телевизора изберете Готово. Когато Couchy провери разрешението, изберете Отвори Home on Fire, активирайте неговата услуга за достъпност и изберете Couchy Launcher като целево приложение.</string>
-    <string name="show_tv_inputs">Показване на телевизионни входове</string>
-    <string name="tv_inputs">Телевизионни входове</string>
-    <string name="tv_input_open_failed">Използвайте бутона Input на дистанционното управление на телевизора, за да отворите този източник.</string>
     <string name="wizard_restore_title">Възстановяване на Couchy резервно копие?</string>
     <string name="wizard_customize_title">Как искате да настроите Couchy?</string>
     <string name="wizard_customize">Персонализирайте моя стартер</string>

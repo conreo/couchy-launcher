@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilmiş əmrə toxunub saxlayın, sonra Kopyalayın.</string>
     <string name="fire_home_guide_finish">TV-də Bitti seçin. Couchy icazəni təsdiqlədikdə, Açın Home on Fire seçin, onun əlçatanlıq xidmətini aktivləşdirin və hədəf tətbiq kimi Couchy Launcher seçin.</string>
-    <string name="show_tv_inputs">Televiziya girişlərini göstərin</string>
-    <string name="tv_inputs">Televiziya girişləri</string>
-    <string name="tv_input_open_failed">Bu mənbəyi açmaq üçün televizorunuzun pultunda Daxiletmə düyməsini istifadə edin.</string>
     <string name="wizard_restore_title">Couchy yedəkləməsi bərpa edilsin?</string>
     <string name="wizard_customize_title">Couchy-ı necə qurmaq istərdiniz?</string>
     <string name="wizard_customize">Başlatıcımı fərdiləşdirin</string>

@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan perintah yang dipilih, lalu ketuk Salin.</string>
     <string name="fire_home_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Buka Home on Fire, aktifkan layanan aksesibilitasnya, dan pilih Couchy Launcher sebagai aplikasi target.</string>
-    <string name="show_tv_inputs">Tampilkan masukan televisi</string>
-    <string name="tv_inputs">Masukan televisi</string>
-    <string name="tv_input_open_failed">Gunakan tombol Input pada remote TV Anda untuk membuka sumber ini.</string>
     <string name="wizard_restore_title">Pulihkan cadangan Couchy?</string>
     <string name="wizard_customize_title">Bagaimana Anda ingin menyiapkan Couchy?</string>
     <string name="wizard_customize">Sesuaikan peluncur saya</string>

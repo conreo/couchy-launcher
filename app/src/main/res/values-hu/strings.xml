@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Másolva.</string>
     <string name="fire_home_guide_manual_copy">Érintse meg és tartsa lenyomva a kiválasztott parancsot, majd koppintson a Másolás elemre.</string>
     <string name="fire_home_guide_finish">A TV-n válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Home on Fire megnyitása lehetőséget, engedélyezze a kisegítő lehetőségeket, és válassza ki a Couchy Launcher alkalmazást célalkalmazásként.</string>
-    <string name="show_tv_inputs">TV bemenetek megjelenítése</string>
-    <string name="tv_inputs">Televíziós bemenetek</string>
-    <string name="tv_input_open_failed">A forrás megnyitásához használja a TV távirányítóján található Bemenet gombot.</string>
     <string name="wizard_restore_title">Visszaállít egy Couchy biztonsági másolatot?</string>
     <string name="wizard_customize_title">Hogyan szeretné beállítani a Couchy-t?</string>
     <string name="wizard_customize">Az indító testreszabása</string>

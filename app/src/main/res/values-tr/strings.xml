@@ -189,7 +189,7 @@
     <string name="aerial_src_all">Tümü</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Topluluk %1$d</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Topluluk %1$d</string>
     <string name="color_gradient">Renk geçişi</string>
     <string name="preset_label">Renk ön ayarı</string>
     <string name="pick_video">Video seç…</string>
@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilen komuta dokunup basılı tutun, ardından Kopyala\'ya dokunun.</string>
     <string name="fire_home_guide_finish">TV\'de Bitti\'yi seçin. Couchy izni doğruladığında, Home on Fire\'i Aç\'ı seçin, erişilebilirlik hizmetini etkinleştirin ve hedef uygulama olarak Couchy Launcher\'yi seçin.</string>
-    <string name="show_tv_inputs">Televizyon girişlerini göster</string>
-    <string name="tv_inputs">Televizyon girişleri</string>
-    <string name="tv_input_open_failed">Bu kaynağı açmak için TV\'nizin uzaktan kumandasındaki Giriş düğmesini kullanın.</string>
     <string name="wizard_restore_title">Couchy yedeği geri yüklensin mi?</string>
     <string name="wizard_customize_title">Couchy\'ı nasıl kurmak istersiniz?</string>
     <string name="wizard_customize">Başlatıcımı özelleştir</string>

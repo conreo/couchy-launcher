@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">નકલ કરી.</string>
     <string name="fire_home_guide_manual_copy">પસંદ કરેલા આદેશને ટચ કરો અને પકડી રાખો, પછી કૉપિ કરો પર ટૅપ કરો.</string>
     <string name="fire_home_guide_finish">ટીવી પર, પૂર્ણ પસંદ કરો. જ્યારે Couchy પરવાનગીની ચકાસણી કરે, ત્યારે ઓપન Home on Fire પસંદ કરો, તેની ઍક્સેસિબિલિટી સેવાને સક્ષમ કરો અને લક્ષ્ય એપ્લિકેશન તરીકે Couchy Launcher પસંદ કરો.</string>
-    <string name="show_tv_inputs">ટેલિવિઝન ઇનપુટ્સ બતાવો</string>
-    <string name="tv_inputs">ટેલિવિઝન ઇનપુટ્સ</string>
-    <string name="tv_input_open_failed">આ સ્ત્રોત ખોલવા માટે તમારા ટીવી રિમોટ પર ઇનપુટ બટનનો ઉપયોગ કરો.</string>
     <string name="wizard_restore_title">Couchy બેકઅપ પુનઃસ્થાપિત કરીએ?</string>
     <string name="wizard_customize_title">તમે Couchy કેવી રીતે સેટ કરવા માંગો છો?</string>
     <string name="wizard_customize">મારા લોન્ચરને કસ્ટમાઇઝ કરો</string>

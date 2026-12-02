@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Kopeeritud.</string>
     <string name="fire_home_guide_manual_copy">Puudutage ja hoidke valitud käsku, seejärel puudutage Kopeeri.</string>
     <string name="fire_home_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Ava Home on Fire, lubage selle juurdepääsetavuse teenus ja valige sihtrakenduseks Couchy Launcher.</string>
-    <string name="show_tv_inputs">Kuva televiisori sisendid</string>
-    <string name="tv_inputs">Televisiooni sisendid</string>
-    <string name="tv_input_open_failed">Selle allika avamiseks kasutage teleri kaugjuhtimispuldi sisendnuppu.</string>
     <string name="wizard_restore_title">Kas taastada Couchy varukoopia?</string>
     <string name="wizard_customize_title">Kuidas soovite Couchy seadistada?</string>
     <string name="wizard_customize">Kohandage minu käivitajat</string>

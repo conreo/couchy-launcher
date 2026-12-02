@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Αντιγράφηκε.</string>
     <string name="fire_home_guide_manual_copy">Αγγίξτε παρατεταμένα την επιλεγμένη εντολή και μετά πατήστε Αντιγραφή.</string>
     <string name="fire_home_guide_finish">Στην τηλεόραση, επιλέξτε Τέλος. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Άνοιγμα Home on Fire, ενεργοποιήστε την υπηρεσία προσβασιμότητας και επιλέξτε Couchy Launcher ως την εφαρμογή-στόχο.</string>
-    <string name="show_tv_inputs">Εμφάνιση εισόδων τηλεόρασης</string>
-    <string name="tv_inputs">Είσοδοι τηλεόρασης</string>
-    <string name="tv_input_open_failed">Χρησιμοποιήστε το κουμπί Εισόδου στο τηλεχειριστήριο της τηλεόρασής σας για να ανοίξετε αυτήν την πηγή.</string>
     <string name="wizard_restore_title">Επαναφορά αντιγράφου ασφαλείας Couchy;</string>
     <string name="wizard_customize_title">Πώς θα θέλατε να ρυθμίσετε το Couchy;</string>
     <string name="wizard_customize">Προσαρμογή του εκκινητή μου</string>

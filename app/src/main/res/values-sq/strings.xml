@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">E kopjuar.</string>
     <string name="fire_home_guide_manual_copy">Prekni dhe mbani komandën e zgjedhur, më pas prekni Kopjo.</string>
     <string name="fire_home_guide_finish">Në televizor, zgjidhni \"U krye\". Kur Couchy verifikon lejen, zgjidhni Open Home on Fire, aktivizoni shërbimin e tij të aksesueshmërisë dhe zgjidhni Couchy Launcher si aplikacionin e synuar.</string>
-    <string name="show_tv_inputs">Shfaq hyrjet televizive</string>
-    <string name="tv_inputs">Inputet televizive</string>
-    <string name="tv_input_open_failed">Përdorni butonin e hyrjes në telekomandën e televizorit për të hapur këtë burim.</string>
     <string name="wizard_restore_title">Të rivendoset një kopje rezervë e Couchy?</string>
     <string name="wizard_customize_title">Si dëshironi të konfiguroni Couchy?</string>
     <string name="wizard_customize">Personalizo lëshuesin tim</string>

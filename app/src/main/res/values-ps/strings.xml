@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">کاپي.</string>
     <string name="fire_home_guide_manual_copy">غوره شوي کمانډ ته لمس او ونیسئ ، بیا کاپي ټایپ کړئ.</string>
     <string name="fire_home_guide_finish">په تلویزیون کې، بشپړ شوی غوره کړئ. کله چې Couchy اجازه تایید کړي، خلاص Home on Fire غوره کړئ، د لاسرسي خدمت فعال کړئ، او د هدف ایپ په توګه Couchy Launcher غوره کړئ.</string>
-    <string name="show_tv_inputs">د ټلویزیون معلومات ښکاره کړئ</string>
-    <string name="tv_inputs">د تلویزیون معلومات</string>
-    <string name="tv_input_open_failed">د دې سرچینې خلاصولو لپاره په خپل تلویزیون ریموټ کې د ان پټ تڼۍ وکاروئ.</string>
     <string name="wizard_restore_title">د Couchy بیک اپ بحال کړئ؟</string>
     <string name="wizard_customize_title">تاسو څنګه غواړئ Couchy تنظیم کړئ؟</string>
     <string name="wizard_customize">زما لانچر تنظیم کړئ</string>

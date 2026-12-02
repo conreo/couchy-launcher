@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">ကူးယူသည်။</string>
     <string name="fire_home_guide_manual_copy">ရွေးချယ်ထားသော အမိန့်ကို နှိပ်ပြီး ဖိထားပါ၊ ထို့နောက် Copy ကိုနှိပ်ပါ။</string>
     <string name="fire_home_guide_finish">TV တွင် Done ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသည့်အခါ၊ Open Home on Fire ကိုရွေးချယ်ပါ၊ ၎င်း၏ဝင်ရောက်နိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ကာ Couchy Launcher ကို ပစ်မှတ်အက်ပ်အဖြစ် ရွေးချယ်ပါ။</string>
-    <string name="show_tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများကို ပြသပါ။</string>
-    <string name="tv_inputs">ရုပ်မြင်သံကြား သွင်းအားစုများ</string>
-    <string name="tv_input_open_failed">ဤရင်းမြစ်ကိုဖွင့်ရန် သင့် TV အဝေးထိန်းခလုတ်ကို ထည့်သွင်းပါ။</string>
     <string name="wizard_restore_title">Couchy မိတ္တူကို ပြန်ယူလိုပါသလား။</string>
     <string name="wizard_customize_title">Couchy ကို သင်မည်ကဲ့သို့ သတ်မှတ်လိုသနည်း။</string>
     <string name="wizard_customize">ကျွန်ုပ်၏ launcher ကို စိတ်ကြိုက်ပြင်ဆင်ပါ။</string>

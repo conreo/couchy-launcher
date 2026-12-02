@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Skopiowano.</string>
     <string name="fire_home_guide_manual_copy">Dotknij i przytrzymaj wybrane polecenie, a następnie stuknij opcję Kopiuj.</string>
     <string name="fire_home_guide_finish">Na telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz opcję Otwórz Home on Fire, włącz usługę ułatwień dostępu i wybierz Couchy Launcher jako aplikację docelową.</string>
-    <string name="show_tv_inputs">Pokaż wejścia telewizyjne</string>
-    <string name="tv_inputs">Wejścia telewizyjne</string>
-    <string name="tv_input_open_failed">Aby otworzyć to źródło, użyj przycisku wejścia na pilocie telewizora.</string>
     <string name="wizard_restore_title">Przywrócić kopię zapasową Couchy?</string>
     <string name="wizard_customize_title">Jak chcesz skonfigurować Couchy?</string>
     <string name="wizard_customize">Dostosuj mój program uruchamiający</string>

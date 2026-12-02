@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Kopioitu.</string>
     <string name="fire_home_guide_manual_copy">Kosketa ja pidä valittua komentoa ja napauta sitten Kopioi.</string>
     <string name="fire_home_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Avaa Home on Fire, ota sen esteettömyyspalvelu käyttöön ja valitse Couchy Launcher kohdesovellukseksi.</string>
-    <string name="show_tv_inputs">Näytä television tulot</string>
-    <string name="tv_inputs">Televisiotulot</string>
-    <string name="tv_input_open_failed">Avaa tämä lähde television kaukosäätimen Input-painikkeella.</string>
     <string name="wizard_restore_title">Palautetaanko Couchy-varmuuskopio?</string>
     <string name="wizard_customize_title">Kuinka haluat määrittää Couchy?</string>
     <string name="wizard_customize">Mukauta kantorakettiani</string>

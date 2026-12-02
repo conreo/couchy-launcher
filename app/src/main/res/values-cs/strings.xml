@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Zkopírováno.</string>
     <string name="fire_home_guide_manual_copy">Dotkněte se a podržte vybraný příkaz a potom klepněte na Kopírovat.</string>
     <string name="fire_home_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, zvolte Otevřít Home on Fire, povolte jeho službu usnadnění a jako cílovou aplikaci vyberte Couchy Launcher.</string>
-    <string name="show_tv_inputs">Zobrazit televizní vstupy</string>
-    <string name="tv_inputs">Televizní vstupy</string>
-    <string name="tv_input_open_failed">Pomocí tlačítka Input na dálkovém ovladači televizoru otevřete tento zdroj.</string>
     <string name="wizard_restore_title">Obnovit zálohu Couchy?</string>
     <string name="wizard_customize_title">Jak chcete nastavit Couchy?</string>
     <string name="wizard_customize">Přizpůsobit můj spouštěč</string>

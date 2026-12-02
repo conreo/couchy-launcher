@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
     <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
-    <string name="show_tv_inputs">Mostra les entrades de televisió</string>
-    <string name="tv_inputs">Entrades de televisió</string>
-    <string name="tv_input_open_failed">Utilitzeu el botó d\'entrada del comandament del televisor per obrir aquesta font.</string>
     <string name="wizard_restore_title">Voleu restaurar una còpia de seguretat Couchy?</string>
     <string name="wizard_customize_title">Com us agradaria configurar Couchy?</string>
     <string name="wizard_customize">Personalitza el meu llançador</string>

@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Допрете и задржете ја избраната команда, па допрете Копирај.</string>
     <string name="fire_home_guide_finish">На ТВ, изберете Готово. Кога Couchy ќе ја потврди дозволата, изберете Отвори Home on Fire, овозможете ја нејзината услуга за пристапност и изберете Couchy Launcher како целна апликација.</string>
-    <string name="show_tv_inputs">Прикажи телевизиски влезови</string>
-    <string name="tv_inputs">Телевизиски влезови</string>
-    <string name="tv_input_open_failed">Користете го копчето Влез на далечинскиот управувач на телевизорот за да го отворите овој извор.</string>
     <string name="wizard_restore_title">Да се ​​врати резервната копија од Couchy?</string>
     <string name="wizard_customize_title">Како би сакале да го поставите Couchy?</string>
     <string name="wizard_customize">Приспособете го мојот фрлач</string>

@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">کپی شد.</string>
     <string name="fire_home_guide_manual_copy">فرمان انتخاب شده را لمس کرده و نگه دارید، سپس روی Copy ضربه بزنید.</string>
     <string name="fire_home_guide_finish">در تلویزیون، انجام شد را انتخاب کنید. وقتی Couchy مجوز را تأیید کرد، باز Home on Fire را انتخاب کنید، سرویس دسترسی آن را فعال کنید و Couchy Launcher را به عنوان برنامه هدف انتخاب کنید.</string>
-    <string name="show_tv_inputs">نمایش ورودی های تلویزیون</string>
-    <string name="tv_inputs">ورودی های تلویزیون</string>
-    <string name="tv_input_open_failed">برای باز کردن این منبع از دکمه ورودی روی کنترل تلویزیون خود استفاده کنید.</string>
     <string name="wizard_restore_title">یک نسخه پشتیبان Couchy بازیابی شود؟</string>
     <string name="wizard_customize_title">چگونه می خواهید Couchy را راه اندازی کنید؟</string>
     <string name="wizard_customize">لانچر من را سفارشی کنید</string>

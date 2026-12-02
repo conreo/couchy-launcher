@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Պատճենվել է։</string>
     <string name="fire_home_guide_manual_copy">Հպեք և պահեք ընտրված հրամանը, այնուհետև կտտացրեք Պատճենել:</string>
     <string name="fire_home_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված: Երբ Couchy-ը հաստատի թույլտվությունը, ընտրեք Բաց Home on Fire-ը, միացրեք դրա հասանելիության ծառայությունը և ընտրեք Couchy Launcher որպես թիրախային հավելված:</string>
-    <string name="show_tv_inputs">Ցույց տալ հեռուստատեսային մուտքերը</string>
-    <string name="tv_inputs">Հեռուստատեսային մուտքեր</string>
-    <string name="tv_input_open_failed">Այս աղբյուրը բացելու համար օգտագործեք ձեր հեռուստացույցի հեռակառավարման վահանակի Մուտք կոճակը:</string>
     <string name="wizard_restore_title">Վերականգնե՞լ Couchy կրկնօրինակը:</string>
     <string name="wizard_customize_title">Ինչպե՞ս կցանկանայիք կարգավորել Couchy-ը:</string>
     <string name="wizard_customize">Անհատականացրեք իմ գործարկիչը</string>

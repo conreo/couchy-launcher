@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">کاپی</string>
     <string name="fire_home_guide_manual_copy">منتخب کردہ کمانڈ کو ٹچ کریں اور دبائے رکھیں، پھر کاپی پر ٹیپ کریں۔</string>
     <string name="fire_home_guide_finish">TV پر منتخب کریں مکمل۔ جب Couchy اجازت کی تصدیق کرتا ہے، کھولیں Home on Fire کو منتخب کریں، اس کی ایکسیسبیلٹی سروس کو فعال کریں، اور Couchy Launcher کو ہدف ایپ کے بطور منتخب کریں۔</string>
-    <string name="show_tv_inputs">ٹیلی ویژن ان پٹ دکھائیں۔</string>
-    <string name="tv_inputs">ٹیلی ویژن کی معلومات</string>
-    <string name="tv_input_open_failed">اس سورس کو کھولنے کے لیے اپنے TV ریموٹ پر ان پٹ بٹن استعمال کریں۔</string>
     <string name="wizard_restore_title">ایک Couchy بیک اپ بحال کریں؟</string>
     <string name="wizard_customize_title">آپ Couchy کو کیسے ترتیب دینا چاہیں گے؟</string>
     <string name="wizard_customize">میرے لانچر کو حسب ضرورت بنائیں</string>

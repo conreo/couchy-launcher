@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">ចម្លង។</string>
     <string name="fire_home_guide_manual_copy">ប៉ះ​ពាក្យ​បញ្ជា​ដែល​បាន​ជ្រើស​ឱ្យ​ជាប់ រួច​ចុច​ចម្លង។</string>
     <string name="fire_home_guide_finish">នៅលើទូរទស្សន៍ សូមជ្រើសរើស រួចរាល់។ នៅពេល Couchy ផ្ទៀងផ្ទាត់ការអនុញ្ញាត ជ្រើសរើស បើក Home on Fire បើកសេវាកម្មភាពងាយស្រួលរបស់វា ហើយជ្រើសរើស Couchy Launcher ជាកម្មវិធីគោលដៅ។</string>
-    <string name="show_tv_inputs">បង្ហាញធាតុចូលទូរទស្សន៍</string>
-    <string name="tv_inputs">ធាតុចូលទូរទស្សន៍</string>
-    <string name="tv_input_open_failed">ប្រើប៊ូតុងបញ្ចូលនៅលើឧបករណ៍បញ្ជាពីចម្ងាយទូរទស្សន៍របស់អ្នកដើម្បីបើកប្រភពនេះ។</string>
     <string name="wizard_restore_title">ស្តារការបម្រុងទុក Couchy ឡើងវិញ?</string>
     <string name="wizard_customize_title">តើអ្នកចង់រៀបចំ Couchy យ៉ាងដូចម្តេច?</string>
     <string name="wizard_customize">ប្ដូរកម្មវិធីបើកដំណើរការរបស់ខ្ញុំតាមបំណង</string>

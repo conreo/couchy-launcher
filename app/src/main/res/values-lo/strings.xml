@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">ສຳເນົາແລ້ວ.</string>
     <string name="fire_home_guide_manual_copy">ແຕະຄຳສັ່ງທີ່ເລືອກຄ້າງໄວ້, ຈາກນັ້ນແຕະ ສຳເນົາ.</string>
     <string name="fire_home_guide_finish">ໃນໂທລະພາບ, ເລືອກ Done. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກເປີດ Home on Fire, ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງມັນ, ແລະເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ.</string>
-    <string name="show_tv_inputs">ສະແດງລາຍການໂທລະທັດ</string>
-    <string name="tv_inputs">ວັດສະດຸປ້ອນໂທລະພາບ</string>
-    <string name="tv_input_open_failed">ໃຊ້ປຸ່ມປ້ອນຂໍ້ມູນຢູ່ໃນຣີໂໝດໂທລະທັດຂອງທ່ານເພື່ອເປີດແຫຼ່ງທີ່ມານີ້.</string>
     <string name="wizard_restore_title">ກູ້ຄືນການສຳຮອງຂໍ້ມູນ Couchy ບໍ?</string>
     <string name="wizard_customize_title">ທ່ານຕ້ອງການຕັ້ງ Couchy ແນວໃດ?</string>
     <string name="wizard_customize">ປັບແຕ່ງ launcher ຂອງຂ້ອຍ</string>

@@ -610,9 +610,6 @@
     <string name="fire_home_guide_copied">Gekopieer.</string>
     <string name="fire_home_guide_manual_copy">Raak en hou die geselekteerde opdrag, tik dan op Kopieer.</string>
     <string name="fire_home_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Maak oop Home on Fire, aktiveer sy toeganklikheiddiens en kies Couchy Launcher as die teikentoepassing.</string>
-    <string name="show_tv_inputs">Wys televisie-insette</string>
-    <string name="tv_inputs">Televisie-insette</string>
-    <string name="tv_input_open_failed">Gebruik die Invoer-knoppie op jou TV-afstandbeheer om hierdie bron oop te maak.</string>
     <string name="wizard_restore_title">Herstel \'n Couchy rugsteun?</string>
     <string name="wizard_customize_title">Hoe wil jy Couchy opstel?</string>
     <string name="wizard_customize">Pas my lanseerder aan</string>
