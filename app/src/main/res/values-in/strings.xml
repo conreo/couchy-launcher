@@ -380,6 +380,7 @@
     <string name="app_content_preview">Pratinjau konten aplikasi</string>
     <string name="app_content_preview_toggle">Aktifkan pratinjau</string>
     <string name="app_content_preview_desc">Tampilkan gambar film dan acara TV dari aplikasi yang disorot. Wallpaper pilihan tetap terlihat jika pratinjau tidak tersedia.</string>
+    <string name="wizard_content_preview_help">Hanya aplikasi yang mendukung pratinjau konten yang dapat menampilkan karya seni film dan TV saat disorot. Demo ini menggunakan contoh karya seni.</string>
     <string name="app_content_preview_trailers">Putar trailer</string>
     <string name="app_content_preview_mute">Bisukan trailer</string>
     <string name="app_content_preview_mute_desc">Membisukan cuplikan yang diputar otomatis. Cuplikan yang Anda mulai dengan OK diputar dengan suara.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Sebagian video YouTube masih dapat menampilkan takarir saat setelan ini dinonaktifkan.</string>
     <string name="trailer_subtitles_language">Bahasa takarir</string>
     <string name="trailer_fallback">Cari trailer yang tidak tersedia</string>
-    <string name="trailer_fallback_desc">Gunakan TMDB dan YouTube jika aplikasi tidak menyediakan trailer.</string>
-    <string name="trailer_fallback_credential">Kunci API TMDB</string>
+    <string name="trailer_fallback_desc">Cari trailer yang belum tersedia dengan Cinemeta. Kunci TMDB opsional memungkinkan pencarian cadangan.</string>
+    <string name="trailer_fallback_credential">Kunci API TMDB (opsional)</string>
     <string name="trailer_fallback_credential_desc">Salin API Key (bukan API Read Access Token) dari setelan TMDB Anda. Untuk menghapus kunci, kosongkan kolom lalu simpan.</string>
     <string name="tmdb_phone_setup">Siapkan TMDB dengan ponsel</string>
     <string name="tmdb_phone_setup_steps">Pindai untuk membuka TMDB dan salin API Key, bukan API Read Access Token. Buka kolom kunci di TV dan tempelkan melalui remote Google TV di ponsel yang tersambung.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Cuaca saat ini</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widget</string>
+    <string name="show_widgets">Tampilkan widget</string>
     <string name="camera_preview_workflow">Alur pratinjau kamera</string>
     <string name="camera_preview_trigger_device">Pilih perangkat pemicu</string>
     <string name="camera_preview_no_trigger_events">Tidak ada peristiwa pemicu yang didukung untuk perangkat ini.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan perintah yang dipilih, lalu ketuk Salin.</string>
     <string name="fire_home_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Buka Home on Fire, aktifkan layanan aksesibilitasnya, dan pilih Couchy Launcher sebagai aplikasi target.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Pulihkan cadangan Couchy?</string>
+    <string name="wizard_restore_no">Tidak, lanjutkan dengan penyiapan</string>
+    <string name="wizard_restore_yes">Ya, pulihkan pengaturan</string>
+    <string name="wizard_customize_title">Bagaimana Anda ingin menyiapkan Couchy?</string>
+    <string name="wizard_customize">Sesuaikan peluncur saya</string>
+    <string name="wizard_use_defaults">Gunakan pengaturan default</string>
+    <string name="wizard_layout_title">Pilih tata letak layar Beranda</string>
+    <string name="wizard_show_app_labels">Tampilkan label aplikasi</string>
+    <string name="app_labels_description">Menampilkan nama aplikasi di bawah ikonnya pada ubin tanpa spanduk.</string>
+    <string name="wizard_apps_title">Atur aplikasi Anda</string>
+    <string name="wizard_apps_help">Pertahankan urutan bagian dan aplikasi saat ini, atau susun ulang aplikasi yang diinstal.</string>
+    <string name="wizard_smart_home_title">Hubungkan Home Assistant</string>
+    <string name="wizard_smart_home_help">Sandingkan dengan ponsel Anda dan pilih favorit. Anda dapat mengatur kontrol lanjutan di Smart home nanti.</string>
+    <string name="wizard_widgets_help">Pilih widget untuk ditambahkan di sini. Anda dapat mengubah tampilan dan tata letaknya di Widget nanti. Widget Anda akan menampilkan konten langsung saat penyiapan selesai.</string>
+    <string name="wizard_home_preview">Pratinjau layar beranda</string>
+    <string name="wizard_review_backup">Tinjau dan buat cadangan pengaturan Anda</string>
+    <string name="wizard_backup_help">Simpan pengaturan ini secara lokal atau ke Telegram, atau lanjutkan ke Pengaturan rumah.</string>
+    <string name="wizard_skip_backup">Lewati pencadangan</string>
+    <string name="wizard_cloud_unavailable">Cadangan cloud Telegram tidak tersedia pada build ini.</string>
+    <string name="wizard_stay_couchy">Pertahankan Couchy sebagai peluncur layar Utama</string>
+    <string name="wizard_return_stock">Kembali ke peluncur asli TV</string>
+    <string name="wizard_fire_confirm_home">Peluncur mana yang terbuka saat Anda menekan tombol Beranda di remote?</string>
+    <string name="wizard_fire_return_stock_help">Buka Home on Fire dan nonaktifkan Replace Home untuk menggunakan peluncur asli TV.</string>
 </resources>
