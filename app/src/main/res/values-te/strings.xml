@@ -380,6 +380,7 @@
     <string name="app_content_preview">యాప్‌ల నుండి కంటెంట్‌ను ప్రివ్యూ చేయండి</string>
     <string name="app_content_preview_toggle">యాప్ కంటెంట్ ప్రివ్యూని ప్రారంభించండి</string>
     <string name="app_content_preview_desc">హైలైట్ చేసిన యాప్ ద్వారా షేర్ చేయబడిన సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌ని చూపండి. ప్రివ్యూ అందుబాటులో లేనప్పుడు మీరు ఎంచుకున్న వాల్‌పేపర్ కనిపిస్తుంది.</string>
+    <string name="wizard_content_preview_help">కంటెంట్ ప్రివ్యూలను సపోర్ట్ చేసే యాప్‌లు మాత్రమే హైలైట్ చేసినప్పుడు సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌లను చూపగలవు. ఈ డెమో నమూనా కళాకృతిని ఉపయోగిస్తుంది.</string>
     <string name="app_content_preview_trailers">ట్రైలర్‌లను ప్లే చేయండి</string>
     <string name="app_content_preview_mute">ట్రైలర్‌లను మ్యూట్ చేయండి</string>
     <string name="app_content_preview_mute_desc">ఆటోమేటిక్‌గా ప్లే అయ్యే ట్రైలర్‌లను మ్యూట్ చేస్తుంది. మీరు OKతో ప్రారంభించే ట్రైలర్‌లు ధ్వనితో ప్లే అవుతాయి.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ఈ సెట్టింగ్ ఆఫ్‌లో ఉన్నప్పుడు కొన్ని YouTube వీడియోలు ఇప్పటికీ ఉపశీర్షికలను చూపవచ్చు.</string>
     <string name="trailer_subtitles_language">ఉపశీర్షిక భాష</string>
     <string name="trailer_fallback">తప్పిపోయిన ట్రైలర్‌లను కనుగొనండి</string>
-    <string name="trailer_fallback_desc">యాప్ ట్రయిలర్‌ను సరఫరా చేయనప్పుడు TMDB మరియు YouTube ఉపయోగించండి.</string>
-    <string name="trailer_fallback_credential">TMDB API కీ</string>
+    <string name="trailer_fallback_desc">Cinemeta ద్వారా మిస్ అయిన ట్రైలర్‌ల కోసం వెతకండి. ఒక TMDB కీ ఐచ్ఛికం మరియు రెండవ శోధనను జోడిస్తుంది.</string>
+    <string name="trailer_fallback_credential">TMDB API కీ (ఐచ్ఛికం)</string>
     <string name="trailer_fallback_credential_desc">మీ TMDB సెట్టింగ్‌ల నుండి API కీని (API రీడ్ యాక్సెస్ టోకెన్ కాదు) కాపీ చేయండి. దాన్ని తీసివేయడానికి ఖాళీ ఫీల్డ్‌ను సేవ్ చేయండి.</string>
     <string name="tmdb_phone_setup">మీ ఫోన్‌తో TMDBని సెటప్ చేయండి</string>
     <string name="tmdb_phone_setup_steps">TMDBని తెరవడానికి స్కాన్ చేయండి మరియు API కీ లేబుల్ చేయబడిన విలువను కాపీ చేయండి. API రీడ్ యాక్సెస్ టోకెన్ ఒక ప్రత్యేక ఫీల్డ్. ఆపై TVలో TMDB API కీ ఫీల్డ్‌ని తెరిచి, జత చేసిన Google TV ఫోన్ రిమోట్‌ని ఉపయోగించి అతికించండి.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">ప్రస్తుత వాతావరణం</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">విడ్జెట్‌లు</string>
+    <string name="show_widgets">విడ్జెట్‌లను చూపించు</string>
     <string name="camera_preview_workflow">కెమెరా ప్రివ్యూ కార్యప్రవాహం</string>
     <string name="camera_preview_trigger_device">ట్రిగర్ పరికరాన్ని ఎంచుకోండి</string>
     <string name="camera_preview_no_trigger_events">ఈ పరికరానికి మద్దతున్న ట్రిగర్ ఈవెంట్‌లు లేవు.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">కాపీ చేయబడింది.</string>
     <string name="fire_home_guide_manual_copy">ఎంచుకున్న ఆదేశాన్ని తాకి, పట్టుకోండి, ఆపై కాపీని నొక్కండి.</string>
     <string name="fire_home_guide_finish">టీవీలో, పూర్తయింది ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, తెరువు Home on Fireని ఎంచుకుని, దాని ప్రాప్యత సేవను ప్రారంభించి, Couchy Launcherని లక్ష్య యాప్‌గా ఎంచుకోండి.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy బ్యాకప్‌ని పునరుద్ధరించాలా?</string>
+    <string name="wizard_restore_no">లేదు, సెటప్‌తో కొనసాగండి</string>
+    <string name="wizard_restore_yes">అవును, సెట్టింగ్‌లను పునరుద్ధరించండి</string>
+    <string name="wizard_customize_title">మీరు Couchyని ఎలా సెటప్ చేయాలనుకుంటున్నారు?</string>
+    <string name="wizard_customize">నా లాంచర్‌ని అనుకూలీకరించండి</string>
+    <string name="wizard_use_defaults">డిఫాల్ట్ సెట్టింగ్‌లను ఉపయోగించండి</string>
+    <string name="wizard_layout_title">హోమ్ స్క్రీన్ లేఅవుట్‌ని ఎంచుకోండి</string>
+    <string name="wizard_show_app_labels">యాప్ లేబుల్‌లను చూపండి</string>
+    <string name="app_labels_description">బ్యానర్ లేకుండా టైల్స్‌పై యాప్ పేరును దాని చిహ్నం క్రింద చూపుతుంది.</string>
+    <string name="wizard_apps_title">మీ యాప్‌లను నిర్వహించండి</string>
+    <string name="wizard_apps_help">ప్రస్తుత విభాగాలు మరియు యాప్ క్రమాన్ని ఉంచండి లేదా మీ ఇన్‌స్టాల్ చేసిన యాప్‌లను మళ్లీ ఆర్డర్ చేయండి.</string>
+    <string name="wizard_smart_home_title">కనెక్ట్ చేయండి Home Assistant</string>
+    <string name="wizard_smart_home_help">మీ ఫోన్‌తో జత చేయండి మరియు ఇష్టమైన వాటిని ఎంచుకోండి. మీరు తర్వాత స్మార్ట్ హోమ్‌లో అధునాతన నియంత్రణలను సెటప్ చేయవచ్చు.</string>
+    <string name="wizard_widgets_help">ఇక్కడ జోడించడానికి విడ్జెట్‌లను ఎంచుకోండి. మీరు వారి రూపాన్ని మరియు లేఅవుట్‌ను తర్వాత విడ్జెట్‌లలో మార్చవచ్చు. సెటప్ పూర్తయినప్పుడు మీ విడ్జెట్‌లు ప్రత్యక్ష కంటెంట్‌ను చూపుతాయి.</string>
+    <string name="wizard_home_preview">హోమ్ స్క్రీన్ ప్రివ్యూ</string>
+    <string name="wizard_review_backup">మీ సెట్టింగ్‌లను సమీక్షించండి మరియు బ్యాకప్ చేయండి</string>
+    <string name="wizard_backup_help">ఈ సెట్టింగ్‌లను స్థానికంగా లేదా Telegramకి సేవ్ చేయండి లేదా హోమ్ సెటప్‌కు కొనసాగండి.</string>
+    <string name="wizard_skip_backup">బ్యాకప్ దాటవేయి</string>
+    <string name="wizard_cloud_unavailable">ఈ బిల్డ్‌లో Telegram క్లౌడ్ బ్యాకప్ అందుబాటులో లేదు.</string>
+    <string name="wizard_stay_couchy">Couchyని హోమ్ స్క్రీన్ లాంచర్‌గా ఉంచండి</string>
+    <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
+    <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
+    <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
 </resources>
