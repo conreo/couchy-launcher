@@ -8,7 +8,7 @@
 
 ![License](https://img.shields.io/badge/license-GPLv3-blue)
 ![Platform](https://img.shields.io/badge/Android%20TV%20·%20Google%20TV-3DDC84?logo=android&logoColor=white)
-![Languages](https://img.shields.io/badge/languages-69-orange)
+![Languages](https://img.shields.io/badge/languages-72-orange)
 
 [Install](#install) · [User wiki](docs/wiki/Home.md) · [Contributing](CONTRIBUTING.md) · [Licensing](LICENSING.md)
 
