@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Streaming</string>
     <string name="cat_games">Jogos</string>
     <string name="cat_music">Música</string>
     <string name="cat_apps">Aplicativos</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Meia-noite</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Pôr do sol</string>
     <string name="wp_deep">Profundo</string>
     <string name="wp_charcoal">Carvão</string>
-
+    <!-- Common -->
     <string name="done">Concluído</string>
     <string name="save">Salvar</string>
     <string name="cancel">Cancelar</string>
@@ -19,10 +19,11 @@
     <string name="back">Voltar</string>
     <string name="off">Desligado</string>
     <string name="minutes_short">%1$d min</string>
+    <!-- Status bar -->
     <string name="cd_network">Rede</string>
     <string name="cd_settings">Configurações</string>
-
     <string name="cd_weather">Clima</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Abrir</string>
     <string name="menu_reorder">Reordenar</string>
     <string name="menu_hide">Ocultar do launcher</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">Renomear</string>
     <string name="menu_change_icon">Alterar ícone…</string>
     <string name="menu_reset_appearance">Repor aparência</string>
+    <string name="icon_source_photo">Foto…</string>
+    <string name="icon_source_app">Ícone de outro app…</string>
+    <string name="icon_source_pack">Pacote de ícones…</string>
+    <string name="icon_pick_apps_title">Escolher ícone do app</string>
+    <string name="icon_pick_choose_pack">Escolher pacote de ícones</string>
+    <string name="icon_pick_search_hint">Buscar</string>
+    <string name="icon_pick_empty">Nenhum ícone encontrado</string>
     <string name="menu_close">Fechar</string>
     <string name="menu_app_info">Info do app</string>
     <string name="menu_uninstall">Desinstalar</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Não foi possível abrir o app</string>
     <string name="toast_no_launchable">O app não tem tela inicial</string>
     <string name="toast_no_store">Loja de apps indisponível — instale o app manualmente</string>
     <string name="toast_no_picker">Nenhum seletor de arquivos disponível</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Configurações</string>
     <string name="group_content">Conteúdo</string>
     <string name="group_appearance">Aparência</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">Iniciar qualquer app, abrir sua página de info</string>
     <string name="item_launcher_settings">Configurações do Launcher</string>
     <string name="item_launcher_settings_sub">Idioma, salvar e restaurar configuração</string>
-    <string name="item_save_config">Salvar configuração</string>
-    <string name="item_save_config_sub">Exportar configurações, categorias e layout</string>
-    <string name="item_load_config">Carregar configuração</string>
-    <string name="item_load_config_sub">Restaurar configurações de arquivo salvo</string>
-    <string name="toast_config_saved">Configuração salva</string>
-    <string name="toast_config_save_failed">Não foi possível salvar a configuração</string>
-    <string name="toast_config_loaded">Configuração carregada — reiniciar recomendado</string>
-    <string name="toast_config_bad">Arquivo de backup inválido ou corrompido</string>
     <string name="item_android_settings">Configurações Android</string>
     <string name="item_android_settings_sub">Abrir as configurações do sistema deste dispositivo</string>
     <string name="item_sections">Seções</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Previsão Open-Meteo, desativado por padrão</string>
     <string name="item_icon_pack">Pacote de ícones</string>
     <string name="item_icon_pack_sub">Usar um pacote de ícones para apps sem banner</string>
+    <string name="item_language">Idioma</string>
+    <string name="item_language_sub">Idioma da interface</string>
+    <string name="lang_system">Padrão do sistema</string>
+    <string name="item_save_config">Salvar configuração</string>
+    <string name="item_save_config_sub">Exportar configurações, categorias e layout</string>
+    <string name="item_load_config">Carregar configuração</string>
+    <string name="item_load_config_sub">Restaurar configurações de arquivo salvo</string>
+    <string name="item_save_local">Salvar localmente</string>
+    <string name="item_save_local_sub">Salvar CouchyBackup.json em Downloads deste dispositivo</string>
+    <string name="item_save_cloud">Salvar na nuvem</string>
+    <string name="item_save_cloud_sub">Enviar um backup para Mensagens Salvas do Telegram</string>
+    <string name="item_load_local">Restaurar de um arquivo local</string>
+    <string name="item_load_local_sub">Escolher um backup JSON do dispositivo ou USB</string>
+    <string name="item_load_cloud">Restaurar da nuvem</string>
+    <string name="item_load_cloud_sub">Carregar o backup mais recente nos Mensagens Salvas do Telegram</string>
+    <string name="cloud_signed_in">Conectado como %1$s</string>
+    <string name="cloud_sign_in_hint">Escaneie o código QR com o Telegram no celular</string>
+    <string name="cloud_disconnect">Desconectar Telegram</string>
+    <string name="cloud_disconnect_sub">Remover o login do Telegram desta TV</string>
+    <string name="cloud_auth_title">Conectar Telegram</string>
+    <string name="cloud_auth_body">No celular, abra Telegram → Configurações → Dispositivos → Vincular dispositivo e escaneie o código.</string>
+    <string name="cloud_auth_qr_cd">Código QR de login do Telegram</string>
+    <string name="cloud_auth_waiting">Aguardando o Telegram…</string>
+    <string name="cloud_auth_password_title">Verificação em duas etapas</string>
+    <string name="cloud_auth_password_body">Digite a senha da nuvem para conectar esta TV.</string>
+    <string name="cloud_auth_password_hint">Dica: %1$s</string>
+    <string name="cloud_auth_password_submit">Continuar</string>
+    <string name="cloud_auth_2fa_wrong">Senha recusada. Tente novamente.</string>
+    <string name="cloud_auth_unsupported">Esta conta exige outra verificação. Use um celular com o Telegram aberto.</string>
+    <string name="cloud_auth_fail">Não foi possível iniciar o login no Telegram</string>
+    <string name="cloud_not_configured">O backup na nuvem não está configurado nesta versão</string>
+    <string name="toast_config_saved">Configuração salva</string>
+    <string name="toast_config_saved_local">Salvo em Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">Salvo em %1$s</string>
+    <string name="toast_config_missing">Arquivo de backup não encontrado: %1$s</string>
+    <string name="toast_backup_need_action">Informe save ou restore (consulte o README).</string>
+    <string name="toast_config_saved_cloud">Configuração salva em Mensagens Salvas do Telegram</string>
+    <string name="toast_config_save_failed">Não foi possível salvar a configuração</string>
+    <string name="toast_config_loaded">Configuração carregada — reiniciar recomendado</string>
+    <string name="toast_config_bad">Arquivo de backup inválido ou corrompido</string>
+    <string name="toast_cloud_save_fail">Não foi possível salvar no Telegram</string>
+    <string name="toast_cloud_load_fail">Não foi possível carregar do Telegram</string>
+    <string name="toast_cloud_load_missing">Nenhum backup do Couchy em Mensagens Salvas do Telegram</string>
     <string name="item_about">Sobre</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Layout</string>
     <string name="accent_color">Cor de destaque</string>
     <string name="accent_blue">Azul</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">Elementos</string>
     <string name="section_names_label">Nomes das seções</string>
     <string name="section_size">Tamanho — cada linha cabe quantos ícones o tamanho + espaçamento permitirem</string>
+    <string name="ui_scale">Escala da interface</string>
+    <string name="scale_auto">Automático</string>
+    <string name="ui_scale_auto_sub">Compacta TVs de alta densidade para a interface ficar igual em todos os dispositivos</string>
     <string name="roundness">Arredondamento</string>
     <string name="icon_size">Tamanho do ícone</string>
     <string name="icon_size_extra_small">Extra pequeno</string>
@@ -118,15 +164,15 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Grande</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK inicia · ⓘ info · lixeira desinstala</string>
     <string name="no_section">sem seção</string>
     <string name="hidden_tag">oculto</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Adicionar seção</string>
     <string name="new_section">Nova seção</string>
     <string name="rename_section">Renomear seção</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Escurecimento</string>
     <string name="dim_top_bottom">Superior &amp; inferior</string>
     <string name="dim_top">Superior</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">Protetor de tela</string>
     <string name="aerial_install_sub">Não instalado — obtenha na Play Store</string>
     <string name="aerial_open_sub">Abra o app para gerenciar seus vídeos e configurações</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Mostrar barra de status</string>
     <string name="show_statusbar_sub">Quando oculta, pressione Cima a partir da linha superior para revelar (MENU também abre configurações)</string>
     <string name="clock_24h">Relógio 24h</string>
     <string name="date_label">Data</string>
     <string name="statusbar_glass">Fundo de vidro</string>
     <string name="statusbar_glass_sub">Painel atrás dos ícones de status, como o dock — segue a configuração de arredondamento</string>
+    <string name="show_tv_inputs">Mostrar entradas de televisão</string>
+    <string name="tv_inputs">Entradas de televisão</string>
+    <string name="tv_input_open_failed">Utilize o botão Input no comando da TV para abrir esta fonte.</string>
     <string name="show_vpn_button">Mostrar botão VPN</string>
     <string name="vpn_opens">Botão VPN abre</string>
     <string name="vpn_system">Configurações de VPN do sistema</string>
     <string name="vpn_dialog_title">Botão VPN abre…</string>
-
-
     <string name="weather_hint">Desativado por padrão. Consulta o Open-Meteo (sem chave, sem conta, sem anúncios) quando ativado.</string>
     <string name="weather_enable">Mostrar clima</string>
     <string name="weather_source">Origem da localização</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">Abrir app de clima</string>
     <string name="weather_app_opens">App de clima</string>
     <string name="weather_forecast_title">Previsão do tempo</string>
+    <string name="weather_kind_clear">Céu limpo</string>
+    <string name="weather_kind_partly_cloudy">Parcialmente nublado</string>
+    <string name="weather_kind_cloudy">Nublado</string>
+    <string name="weather_kind_fog">Neblina</string>
+    <string name="weather_kind_rain">Chuva</string>
+    <string name="weather_kind_snow">Neve</string>
+    <string name="weather_kind_storm">Tempestade</string>
     <string name="icon_pack_available">Disponíveis para download</string>
     <string name="icon_pack_hint">Pacotes de ícones instalados como qualquer outro app (compatíveis com Nova/ADW, ex. ProjectivyIconPack) são detetados automaticamente.</string>
     <string name="icon_pack_none">Nenhum (ícone próprio de cada app)</string>
     <string name="icon_pack_match_count">Corresponde a %1$d de %2$d apps</string>
     <string name="icon_pack_empty">Nenhum pacote de ícones encontrado. Instale um a partir do F-Droid ou de outro lugar e volte aqui.</string>
+    <!-- Settings: about -->
     <string name="about_version">Versão 1.0</string>
     <string name="about_desc">Um launcher leve de tela única para Android TV e Google TV.\n\nSem anúncios · sem rastreamento · sem serviços em segundo plano. A rede é usada apenas para transmitir os papéis de parede aéreos integrados. Todas as suas configurações vivem em um único arquivo local neste dispositivo.</string>
     <string name="about_foss">Livre &amp; código aberto</string>
     <string name="about_license">Licenciado sob a GNU General Public License v3.0 (GPLv3). Você é livre para usar, estudar, compartilhar e modificar o Couchy Launcher.</string>
+    <string name="about_source">Código-fonte</string>
     <string name="about_thirdparty">Vídeos aéreos: coleções Apple, Amazon e da comunidade, transmitidos de seus proprietários.</string>
     <string name="rerun_wizard">Executar assistente novamente</string>
     <string name="rerun_wizard_confirm">Executar o assistente de configuração novamente?</string>
     <string name="rerun_wizard_sub">Configuração do launcher padrão e dicas iniciais</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Bem-vindo ao Couchy Launcher</string>
     <string name="wizard_welcome_body">Um launcher leve de tela única: seus apps agrupados por seção, seu próprio papel de parede e uma barra de status limpa com relógio, rede e VPN.</string>
     <string name="wizard_privacy_body">Privacidade — O Couchy não solicita permissões de localização ou microfone. Os recursos online são opcionais. A troca avançada da tela inicial exige sua aprovação da depuração da TV.</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">Dicas:\n• Segure OK em qualquer app para opções — mover, ocultar, info do app, forçar parada, desinstalar\n• Pressione Cima a partir da linha superior para acessar VPN, rede, relógio e configurações\n• A engrenagem abre as configurações do launcher: papel de parede, seções, tela e mais</string>
     <string name="wizard_rerun_note">Você pode executar este assistente novamente a qualquer momento em Configurações &gt; Sobre.</string>
     <string name="wizard_start">Começar a usar o Couchy</string>
-    <string name="ui_scale">Escala da interface</string>
-    <string name="scale_auto">Automático</string>
-    <string name="ui_scale_auto_sub">Compacta TVs de alta densidade para a interface ficar igual em todos os dispositivos</string>
-    <string name="item_language">Idioma</string>
-    <string name="item_language_sub">Idioma da interface</string>
-    <string name="lang_system">Padrão do sistema</string>
     <string name="cat_all_apps">Todos os apps</string>
     <string name="all_apps_sub">Todos os apps instalados, preenchido automaticamente</string>
     <string name="cd_move_up">Mover para cima</string>
     <string name="cd_move_down">Mover para baixo</string>
     <string name="cd_delete_section">Excluir seção</string>
-    <string name="about_source">Código-fonte</string>
+    <string name="weather_invalid_input">Digite coordenadas, um CEP ou um código de país de duas letras válidos.</string>
+    <string name="icon_save_failed">Não foi possível salvar a imagem</string>
+    <string name="home_launcher_title">Tela inicial</string>
+    <string name="home_current">Tela inicial atual: %1$s</string>
+    <string name="home_not_selected">Não selecionado</string>
+    <string name="home_open_debugging">Abrir as configurações de depuração</string>
+    <string name="home_use_couchy">Usar Couchy como tela inicial</string>
+    <string name="home_restore_stock">Restaurar launchers do sistema pausados</string>
+    <string name="home_restore_stock_sub">Restaure os componentes registrados pelo Couchy. Depois, escolha outro launcher se quiser trocar.</string>
+    <string name="home_confirm_title">Usar %1$s como tela inicial?</string>
+    <string name="home_confirm_switch">A troca usa a depuração da TV. O Couchy restaura os launchers pausados antes da troca.</string>
+    <string name="home_confirm_pause">O Couchy será o launcher. Os componentes conhecidos serão pausados após o salvamento das informações de recuperação.</string>
+    <string name="home_confirm_action">Aplicar alteração</string>
+    <string name="home_connecting">Conectando à depuração da TV… Aceite a solicitação se ela aparecer. Pode levar até 45 segundos.</string>
+    <string name="home_change_done">Tela inicial atualizada e verificada.</string>
+    <string name="home_change_failed">Não foi possível trocar a tela inicial. Verifique o ADB pela rede e tente novamente. Restaure launchers pausados, se necessário.</string>
+    <string name="home_error_removed">O launcher selecionado não está mais instalado.</string>
+    <string name="home_error_user">Não foi possível identificar o usuário ativo.</string>
+    <string name="home_error_rejected">A TV rejeitou a troca. Tente o seletor do Android ou verifique o firmware.</string>
+    <string name="home_error_not_saved">Não foi possível salvar as informações de recuperação. O launcher original não será pausado.</string>
+    <string name="home_connection_timeout">O tempo de depuração se esgotou. Ative a depuração ADB pela rede, autorize o Couchy e tente novamente.</string>
+    <string name="home_keep_current">Manter o launcher atual</string>
+    <string name="home_stock_still_active">O launcher original ainda está ativo.</string>
+    <string name="home_wizard_debug_needed">Ative o ADB pela rede e selecione novamente Usar Couchy como tela inicial. Você pode manter o launcher atual e trocar depois.</string>
+    <string name="home_press_home_title">Pressione Início no controle remoto</string>
+    <string name="home_press_home_body">Confira se o botão Início abre o Couchy.</string>
+    <string name="home_debug_export">Exportar registro de depuração</string>
+    <string name="home_debug_export_sub">Salve os detalhes da troca para diagnosticar problemas.</string>
+    <string name="home_debug_downloads">Registro salvo em Downloads: %1$s</string>
+    <string name="home_debug_exported">Registro salvo</string>
+    <string name="home_debug_export_failed">Não foi possível salvar o registro</string>
+    <string name="weather_loading_short">Tempo…</string>
+    <string name="weather_unavailable_short">Tempo indisponível</string>
+    <string name="weather_loading">Carregando previsão…</string>
+    <string name="weather_location_missing">Defina um local válido para carregar a previsão.</string>
+    <string name="weather_ip_rate_limited">O limite de consultas por IP foi atingido. Couchy tentará novamente na próxima abertura. Busque por cidade para definir um local agora.</string>
+    <string name="weather_location_failed">Não foi possível encontrar o local. Verifique os ajustes ou informe as coordenadas manualmente.</string>
+    <string name="weather_forecast_failed">Não foi possível carregar a previsão. Verifique a conexão da TV e tente novamente.</string>
+    <string name="weather_retry">Recarregar previsão</string>
+    <string name="weather_find_city">Buscar por cidade</string>
+    <string name="weather_find_city_sub">Busque no Open-Meteo e salve um local para a previsão.</string>
+    <string name="weather_city_search">Buscar</string>
+    <string name="weather_city_invalid">Digite um nome de cidade de 2 a 80 caracteres.</string>
+    <string name="weather_city_searching">Buscando cidades…</string>
+    <string name="weather_city_no_matches">Nenhum resultado. Tente a cidade e o país separados por vírgula.</string>
+    <string name="weather_city_failed">A busca da cidade falhou. Verifique a conexão e tente novamente.</string>
+    <string name="weather_city_choose">Escolha sua cidade</string>
+    <string name="weather_city_search_again">Buscar novamente</string>
+    <string name="weather_using_saved_ip_city">Usando o último local por IP salvo. Não haverá outra consulta por IP nesta sessão.</string>
+    <string name="weather_ip_city">Local da previsão: %1$s</string>
+    <string name="weather_ip_enable">Usar seu IP para localização</string>
     <string name="weather_forecast_hourly">Próximas 6 horas</string>
     <string name="weather_forecast_daily">Próximos 7 dias</string>
     <string name="weather_forecast_no_data">Previsão indisponível</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">Muitas tentativas. Aguarde 30 segundos.</string>
     <string name="parental_pin_unavailable">Não foi possível verificar o PIN.</string>
     <string name="parental_pin_erase">Apagar</string>
-    <string name="home_open_debugging">Abrir as configurações de depuração</string>
-    <string name="home_connection_timeout">O tempo de depuração se esgotou. Ative a depuração ADB pela rede, autorize o Couchy e tente novamente.</string>
-    <string name="weather_kind_clear">Céu limpo</string>
-    <string name="weather_kind_partly_cloudy">Parcialmente nublado</string>
-    <string name="weather_kind_cloudy">Nublado</string>
-    <string name="weather_kind_fog">Neblina</string>
-    <string name="weather_kind_rain">Chuva</string>
-    <string name="weather_kind_snow">Neve</string>
-    <string name="weather_kind_storm">Tempestade</string>
-    <string name="weather_find_city">Buscar por cidade</string>
-    <string name="weather_find_city_sub">Busque no Open-Meteo e salve um local para a previsão.</string>
-    <string name="weather_city_searching">Buscando cidades…</string>
-    <string name="weather_city_invalid">Digite um nome de cidade de 2 a 80 caracteres.</string>
-    <string name="weather_city_no_matches">Nenhum resultado. Tente a cidade e o país separados por vírgula.</string>
-    <string name="weather_city_failed">A busca da cidade falhou. Verifique a conexão e tente novamente.</string>
-    <string name="weather_city_choose">Escolha sua cidade</string>
-    <string name="weather_city_search">Buscar</string>
-    <string name="weather_city_search_again">Buscar novamente</string>
-    <string name="weather_loading">Carregando previsão…</string>
-    <string name="weather_loading_short">Tempo…</string>
-    <string name="weather_unavailable_short">Tempo indisponível</string>
-    <string name="weather_retry">Recarregar previsão</string>
-    <string name="weather_location_missing">Defina um local válido para carregar a previsão.</string>
-    <string name="weather_invalid_input">Digite coordenadas, um CEP ou um código de país de duas letras válidos.</string>
-    <string name="weather_location_failed">Não foi possível encontrar o local. Verifique os ajustes ou informe as coordenadas manualmente.</string>
-    <string name="weather_forecast_failed">Não foi possível carregar a previsão. Verifique a conexão da TV e tente novamente.</string>
-    <string name="weather_ip_enable">Usar seu IP para localização</string>
-    <string name="weather_ip_rate_limited">O limite de consultas por IP foi atingido. Couchy tentará novamente na próxima abertura. Busque por cidade para definir um local agora.</string>
-    <string name="weather_ip_city">Local da previsão: %1$s</string>
-    <string name="weather_using_saved_ip_city">Usando o último local por IP salvo. Não haverá outra consulta por IP nesta sessão.</string>
-    <string name="home_launcher_title">Tela inicial</string>
-    <string name="home_current">Tela inicial atual: %1$s</string>
-    <string name="home_not_selected">Não selecionado</string>
-    <string name="home_use_couchy">Usar Couchy como tela inicial</string>
-    <string name="home_restore_stock">Restaurar launchers do sistema pausados</string>
-    <string name="home_restore_stock_sub">Restaure os componentes registrados pelo Couchy. Depois, escolha outro launcher se quiser trocar.</string>
-    <string name="home_confirm_title">Usar %1$s como tela inicial?</string>
-    <string name="home_confirm_switch">A troca usa a depuração da TV. O Couchy restaura os launchers pausados antes da troca.</string>
-    <string name="home_confirm_pause">O Couchy será o launcher. Os componentes conhecidos serão pausados após o salvamento das informações de recuperação.</string>
-    <string name="home_confirm_action">Aplicar alteração</string>
-    <string name="home_connecting">Conectando à depuração da TV… Aceite a solicitação se ela aparecer. Pode levar até 45 segundos.</string>
-    <string name="home_change_done">Tela inicial atualizada e verificada.</string>
-    <string name="home_change_failed">Não foi possível trocar a tela inicial. Verifique o ADB pela rede e tente novamente. Restaure launchers pausados, se necessário.</string>
-    <string name="home_error_removed">O launcher selecionado não está mais instalado.</string>
-    <string name="home_error_user">Não foi possível identificar o usuário ativo.</string>
-    <string name="home_error_rejected">A TV rejeitou a troca. Tente o seletor do Android ou verifique o firmware.</string>
-    <string name="home_error_not_saved">Não foi possível salvar as informações de recuperação. O launcher original não será pausado.</string>
-    <string name="home_keep_current">Manter o launcher atual</string>
-    <string name="home_stock_still_active">O launcher original ainda está ativo.</string>
-    <string name="home_wizard_debug_needed">Ative o ADB pela rede e selecione novamente Usar Couchy como tela inicial. Você pode manter o launcher atual e trocar depois.</string>
-    <string name="home_press_home_title">Pressione Início no controle remoto</string>
-    <string name="home_press_home_body">Confira se o botão Início abre o Couchy.</string>
-    <string name="home_debug_export">Exportar registro de depuração</string>
-    <string name="home_debug_export_sub">Salve os detalhes da troca para diagnosticar problemas.</string>
-    <string name="home_debug_downloads">Registro salvo em Downloads: %1$s</string>
-    <string name="home_debug_exported">Registro salvo</string>
-    <string name="home_debug_export_failed">Não foi possível salvar o registro</string>
-    <string name="cloud_auth_2fa_wrong">Senha recusada. Tente novamente.</string>
-    <string name="cloud_auth_body">No celular, abra Telegram → Configurações → Dispositivos → Vincular dispositivo e escaneie o código.</string>
-    <string name="cloud_auth_fail">Não foi possível iniciar o login no Telegram</string>
-    <string name="cloud_auth_password_body">Digite a senha da nuvem para conectar esta TV.</string>
-    <string name="cloud_auth_password_hint">Dica: %1$s</string>
-    <string name="cloud_auth_password_submit">Continuar</string>
-    <string name="cloud_auth_password_title">Verificação em duas etapas</string>
-    <string name="cloud_auth_qr_cd">Código QR de login do Telegram</string>
-    <string name="cloud_auth_title">Conectar Telegram</string>
-    <string name="cloud_auth_unsupported">Esta conta exige outra verificação. Use um celular com o Telegram aberto.</string>
-    <string name="cloud_auth_waiting">Aguardando o Telegram…</string>
-    <string name="cloud_disconnect">Desconectar Telegram</string>
-    <string name="cloud_disconnect_sub">Remover o login do Telegram desta TV</string>
-    <string name="cloud_not_configured">O backup na nuvem não está configurado nesta versão</string>
-    <string name="cloud_sign_in_hint">Escaneie o código QR com o Telegram no celular</string>
-    <string name="cloud_signed_in">Conectado como %1$s</string>
-    <string name="icon_pick_apps_title">Escolher ícone do app</string>
-    <string name="icon_pick_choose_pack">Escolher pacote de ícones</string>
-    <string name="icon_pick_empty">Nenhum ícone encontrado</string>
-    <string name="icon_pick_search_hint">Buscar</string>
-    <string name="icon_save_failed">Não foi possível salvar a imagem</string>
-    <string name="icon_source_app">Ícone de outro app…</string>
-    <string name="icon_source_pack">Pacote de ícones…</string>
-    <string name="icon_source_photo">Foto…</string>
-    <string name="item_load_cloud">Restaurar da nuvem</string>
-    <string name="item_load_cloud_sub">Carregar o backup mais recente nos Mensagens Salvas do Telegram</string>
-    <string name="item_load_local">Restaurar de um arquivo local</string>
-    <string name="item_load_local_sub">Escolher um backup JSON do dispositivo ou USB</string>
-    <string name="item_save_cloud">Salvar na nuvem</string>
-    <string name="item_save_cloud_sub">Enviar um backup para Mensagens Salvas do Telegram</string>
-    <string name="item_save_local">Salvar localmente</string>
-    <string name="item_save_local_sub">Salvar CouchyBackup.json em Downloads deste dispositivo</string>
-    <string name="toast_backup_need_action">Informe save ou restore (consulte o README).</string>
-    <string name="toast_cloud_load_fail">Não foi possível carregar do Telegram</string>
-    <string name="toast_cloud_load_missing">Nenhum backup do Couchy em Mensagens Salvas do Telegram</string>
-    <string name="toast_cloud_save_fail">Não foi possível salvar no Telegram</string>
-    <string name="toast_config_missing">Arquivo de backup não encontrado: %1$s</string>
-    <string name="toast_config_saved_cloud">Configuração salva em Mensagens Salvas do Telegram</string>
-    <string name="toast_config_saved_local">Salvo em Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">Salvo em %1$s</string>
     <string name="icon_source_library">Escolher da biblioteca</string>
     <string name="icon_library_search_hint">Pesquisar nomes de ícones em inglês</string>
     <string name="icon_library_loading">Carregando biblioteca de ícones…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Copiado.</string>
     <string name="fire_home_guide_manual_copy">Toque e mantenha o comando selecionado e toque em Copiar.</string>
     <string name="fire_home_guide_finish">No televisor, selecione Concluído. Quando Couchy verificar a permissão, escolha Abrir Home on Fire, ative o seu serviço de acessibilidade e selecione Couchy Launcher como aplicação de destino.</string>
-    <string name="show_tv_inputs">Mostrar entradas de televisão</string>
-    <string name="tv_inputs">Entradas de televisão</string>
-    <string name="tv_input_open_failed">Utilize o botão Input no comando da TV para abrir esta fonte.</string>
 </resources>
