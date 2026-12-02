@@ -380,6 +380,7 @@
     <string name="app_content_preview">Pratonton kandungan daripada apl</string>
     <string name="app_content_preview_toggle">Dayakan pratonton kandungan apl</string>
     <string name="app_content_preview_desc">Tunjukkan karya seni filem dan TV yang dikongsi oleh apl yang diserlahkan. Kertas dinding pilihan anda kekal kelihatan apabila tiada pratonton tersedia.</string>
+    <string name="wizard_content_preview_help">Hanya apl yang menyokong pratonton kandungan boleh memaparkan filem dan karya seni TV apabila diserlahkan. Demo ini menggunakan contoh karya seni.</string>
     <string name="app_content_preview_trailers">Main treler</string>
     <string name="app_content_preview_mute">Redamkan treler</string>
     <string name="app_content_preview_mute_desc">Membisukan treler yang dimainkan secara automatik. Treler yang anda mulakan dengan OK dimainkan dengan bunyi.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Sesetengah video YouTube mungkin masih menunjukkan sari kata apabila tetapan ini dimatikan.</string>
     <string name="trailer_subtitles_language">bahasa sari kata</string>
     <string name="trailer_fallback">Cari treler yang hilang</string>
-    <string name="trailer_fallback_desc">Gunakan TMDB dan YouTube apabila apl tidak membekalkan treler.</string>
-    <string name="trailer_fallback_credential">TMDB Kunci API</string>
+    <string name="trailer_fallback_desc">Cari treler yang hilang dengan Cinemeta. Kunci TMDB adalah pilihan dan menambah carian kedua.</string>
+    <string name="trailer_fallback_credential">TMDB Kunci API (pilihan)</string>
     <string name="trailer_fallback_credential_desc">Salin Kunci API (bukan Token Akses Baca API) daripada tetapan TMDB anda. Simpan medan kosong untuk mengalih keluarnya.</string>
     <string name="tmdb_phone_setup">Sediakan TMDB dengan telefon anda</string>
     <string name="tmdb_phone_setup_steps">Imbas untuk membuka TMDB dan salin nilai berlabel API Key. Token Akses Baca API ialah medan yang berasingan. Kemudian buka medan kunci API TMDB pada TV dan tampal menggunakan alat kawalan jauh telefon Google TV yang dipasangkan.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Cuaca semasa</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widget</string>
+    <string name="show_widgets">Tunjukkan widget</string>
     <string name="camera_preview_workflow">Aliran kerja pratonton kamera</string>
     <string name="camera_preview_trigger_device">Pilih peranti pencetus</string>
     <string name="camera_preview_no_trigger_events">Tiada peristiwa pencetus yang disokong untuk peranti ini.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
     <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Pulihkan sandaran Couchy?</string>
+    <string name="wizard_restore_no">Tidak, teruskan dengan persediaan</string>
+    <string name="wizard_restore_yes">Ya, pulihkan tetapan</string>
+    <string name="wizard_customize_title">Bagaimanakah anda ingin menyediakan Couchy?</string>
+    <string name="wizard_customize">Sesuaikan pelancar saya</string>
+    <string name="wizard_use_defaults">Gunakan tetapan lalai</string>
+    <string name="wizard_layout_title">Pilih reka letak skrin Utama</string>
+    <string name="wizard_show_app_labels">Tunjukkan label apl</string>
+    <string name="app_labels_description">Menunjukkan nama apl di bawah ikonnya pada jubin tanpa sepanduk.</string>
+    <string name="wizard_apps_title">Susun apl anda</string>
+    <string name="wizard_apps_help">Simpan bahagian semasa dan susunan apl atau susun semula apl anda yang dipasang.</string>
+    <string name="wizard_smart_home_title">Sambung Home Assistant</string>
+    <string name="wizard_smart_home_help">Gandingkan dengan telefon anda dan pilih kegemaran. Anda boleh menyediakan kawalan lanjutan dalam Rumah Pintar kemudian.</string>
+    <string name="wizard_widgets_help">Pilih widget untuk ditambahkan di sini. Anda boleh menukar penampilan dan reka letak mereka dalam Widget kemudian. Widget anda akan memaparkan kandungan langsung apabila persediaan selesai.</string>
+    <string name="wizard_home_preview">Pratonton skrin utama</string>
+    <string name="wizard_review_backup">Semak dan sandarkan tetapan anda</string>
+    <string name="wizard_backup_help">Simpan tetapan ini secara setempat atau ke Telegram, atau teruskan ke persediaan Laman Utama.</string>
+    <string name="wizard_skip_backup">Langkau sandaran</string>
+    <string name="wizard_cloud_unavailable">Sandaran awan Telegram tidak tersedia pada binaan ini.</string>
+    <string name="wizard_stay_couchy">Kekalkan Couchy sebagai pelancar skrin Utama</string>
+    <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
+    <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
+    <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
 </resources>
