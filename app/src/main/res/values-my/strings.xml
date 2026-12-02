@@ -380,6 +380,7 @@
     <string name="app_content_preview">အက်ပ်များမှ အကြောင်းအရာများကို အစမ်းကြည့်ရှုပါ။</string>
     <string name="app_content_preview_toggle">အက်ပ်အကြောင်းအရာ အစမ်းကြည့်ရှုခြင်းကို ဖွင့်ပါ။</string>
     <string name="app_content_preview_desc">အသားပေးထားသော အက်ပ်မှ မျှဝေထားသော ရုပ်ရှင်နှင့် တီဗီ အနုပညာလက်ရာကို ပြသပါ။ အစမ်းကြည့်ရှုမှုမရရှိနိုင်သောအခါတွင် သင်ရွေးချယ်ထားသော နောက်ခံပုံသည် မြင်နိုင်မည်ဖြစ်သည်။</string>
+    <string name="wizard_content_preview_help">အကြောင်းအရာ အစမ်းကြည့်ရှုမှုများကို ပံ့ပိုးပေးသည့် အက်ပ်များကသာ မီးမောင်းထိုးပြထားချိန်တွင် ရုပ်ရှင်နှင့် TV အနုပညာလက်ရာများကို ပြသနိုင်သည်။ ဤသရုပ်ပြပုံသည် နမူနာလက်ရာကို အသုံးပြုထားသည်။</string>
     <string name="app_content_preview_trailers">အမြည်းများဖွင့်ပါ။</string>
     <string name="app_content_preview_mute">အမြည်းများကို အသံတိတ်</string>
     <string name="app_content_preview_mute_desc">အလိုအလျောက်ဖွင့်ပေးသော ဇာတ်ကားနမူနာများကို အသံပိတ်ပါ။ သင် OK ဖြင့် စတင်သည့် နမူနာများ။</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ဤဆက်တင်ကို ပိတ်ထားသည့်အခါ အချို့သော YouTube ဗီဒီယိုများသည် စာတန်းထိုးများကို ပြသနိုင်သေးသည်။</string>
     <string name="trailer_subtitles_language">စာတန်းထိုးဘာသာစကား</string>
     <string name="trailer_fallback">ပျောက်ဆုံးနေသော အမြည်းများကို ရှာပါ။</string>
-    <string name="trailer_fallback_desc">အပလီကေးရှင်းတစ်ခုမှ နောက်တွဲယာဉ်ကို မပံ့ပိုးသည့်အခါ TMDB နှင့် YouTube ကို အသုံးပြုပါ။</string>
-    <string name="trailer_fallback_credential">TMDB API သော့</string>
+    <string name="trailer_fallback_desc">Cinemeta ဖြင့် ပျောက်ဆုံးနေသော နမူနာများကို ရှာဖွေပါ။ TMDB သော့သည် စိတ်ကြိုက်ရွေးချယ်နိုင်ပြီး ဒုတိယရှာဖွေမှုကို ပေါင်းထည့်သည်။</string>
+    <string name="trailer_fallback_credential">TMDB API သော့ (ချန်လှပ်ထားနိုင်သည်)</string>
     <string name="trailer_fallback_credential_desc">သင်၏ TMDB ဆက်တင်များမှ API ကီး (API Read Access Token မဟုတ်ဘဲ) ကို ကူးယူပါ။ ၎င်းကိုဖယ်ရှားရန် ကွက်လပ်တစ်ခုကို သိမ်းဆည်းပါ။</string>
     <string name="tmdb_phone_setup">သင့်ဖုန်းဖြင့် TMDB ကို စနစ်ထည့်သွင်းပါ။</string>
     <string name="tmdb_phone_setup_steps">TMDB ကိုဖွင့်ရန် စကင်န်ဖတ်ပြီး တံဆိပ်တပ်ထားသော API ကီးတန်ဖိုးကို ကူးယူပါ။ API Read Access Token သည် သီးခြားအကွက်တစ်ခုဖြစ်သည်။ ထို့နောက် TV ရှိ TMDB API သော့အကွက်ကိုဖွင့်ပြီး တွဲထားသော Google TV ဖုန်းအဝေးထိန်းကို အသုံးပြု၍ ကူးထည့်ပါ။</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">လက်ရှိရာသီဥတု</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ဝစ်ဂျက်များ</string>
+    <string name="show_widgets">ဝစ်ဂျက်များကို ပြပါ။</string>
     <string name="camera_preview_workflow">ကင်မရာ အစမ်းကြည့် လုပ်ငန်းစဉ်</string>
     <string name="camera_preview_trigger_device">အစပျိုးစက်ကို ရွေးပါ</string>
     <string name="camera_preview_no_trigger_events">ဤစက်အတွက် ပံ့ပိုးထားသည့် အစပျိုးဖြစ်ရပ် မရှိပါ။</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">ကူးယူသည်။</string>
     <string name="fire_home_guide_manual_copy">ရွေးချယ်ထားသော အမိန့်ကို နှိပ်ပြီး ဖိထားပါ၊ ထို့နောက် Copy ကိုနှိပ်ပါ။</string>
     <string name="fire_home_guide_finish">TV တွင် Done ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသည့်အခါ၊ Open Home on Fire ကိုရွေးချယ်ပါ၊ ၎င်း၏ဝင်ရောက်နိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ကာ Couchy Launcher ကို ပစ်မှတ်အက်ပ်အဖြစ် ရွေးချယ်ပါ။</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy မိတ္တူကို ပြန်ယူလိုပါသလား။</string>
+    <string name="wizard_restore_no">မဟုတ်ပါ၊ စနစ်ထည့်သွင်းမှုကို ဆက်လုပ်ပါ။</string>
+    <string name="wizard_restore_yes">ဟုတ်ကဲ့၊ ဆက်တင်များကို ပြန်လည်ရယူပါ။</string>
+    <string name="wizard_customize_title">Couchy ကို သင်မည်ကဲ့သို့ သတ်မှတ်လိုသနည်း။</string>
+    <string name="wizard_customize">ကျွန်ုပ်၏ launcher ကို စိတ်ကြိုက်ပြင်ဆင်ပါ။</string>
+    <string name="wizard_use_defaults">မူရင်းဆက်တင်များကို အသုံးပြုပါ။</string>
+    <string name="wizard_layout_title">ပင်မစခရင်၏ အပြင်အဆင်ကို ရွေးပါ။</string>
+    <string name="wizard_show_app_labels">အက်ပ်အညွှန်းများကို ပြပါ။</string>
+    <string name="app_labels_description">နဖူးစည်းမပါဘဲ အကွက်များပေါ်ရှိ ၎င်း၏အိုင်ကွန်အောက်တွင် အက်ပ်အမည်ကို ပြသည်။</string>
+    <string name="wizard_apps_title">သင့်အက်ပ်များကို စုစည်းပါ။</string>
+    <string name="wizard_apps_help">လက်ရှိကဏ္ဍများနှင့် အက်ပ်အမှာစာများကို သိမ်းဆည်းထားပါ သို့မဟုတ် သင့်ထည့်သွင်းထားသည့်အက်ပ်များကို ပြန်လည်စီစစ်ပါ။</string>
+    <string name="wizard_smart_home_title">Home Assistant ချိတ်ဆက်ရန်</string>
+    <string name="wizard_smart_home_help">သင့်ဖုန်းနှင့်တွဲပြီး စိတ်ကြိုက်များကို ရွေးချယ်ပါ။ နောက်ပိုင်းတွင် Smart home တွင် အဆင့်မြင့်ထိန်းချုပ်မှုများကို သင်ထည့်သွင်းနိုင်ပါသည်။</string>
+    <string name="wizard_widgets_help">ဤနေရာတွင် ထည့်ရန် ဝစ်ဂျက်များကို ရွေးပါ။ Widgets တွင် ၎င်းတို့၏ အသွင်အပြင်နှင့် အပြင်အဆင်ကို နောက်ပိုင်းတွင် သင်ပြောင်းနိုင်သည်။ စနစ်ထည့်သွင်းမှုပြီးသွားသောအခါ သင်၏ဝစ်ဂျက်များသည် တိုက်ရိုက်အကြောင်းအရာကို ပြသပါမည်။</string>
+    <string name="wizard_home_preview">ပင်မစခရင်ကို အစမ်းကြည့်ရှုခြင်း။</string>
+    <string name="wizard_review_backup">သင့်ဆက်တင်များကို ပြန်လည်သုံးသပ်ပြီး အရန်သိမ်းပါ။</string>
+    <string name="wizard_backup_help">ဤဆက်တင်များကို စက်တွင်း သို့မဟုတ် Telegram တွင် သိမ်းဆည်းပါ သို့မဟုတ် ပင်မစနစ်ထည့်သွင်းခြင်းသို့ ဆက်လက်လုပ်ဆောင်ပါ။</string>
+    <string name="wizard_skip_backup">အရန်သိမ်းခြင်းကို ကျော်ပါ။</string>
+    <string name="wizard_cloud_unavailable">Telegram cloud မိတ္တူကို ဤတည်ဆောက်မှုတွင် မရနိုင်ပါ။</string>
+    <string name="wizard_stay_couchy">Couchy ကို ပင်မမျက်နှာပြင် လောင်ချာအဖြစ် ထားပါ။</string>
+    <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
+    <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
+    <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
 </resources>
