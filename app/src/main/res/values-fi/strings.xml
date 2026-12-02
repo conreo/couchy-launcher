@@ -380,6 +380,7 @@
     <string name="app_content_preview">Esikatsele sovellusten sisältöä</string>
     <string name="app_content_preview_toggle">Ota sovelluksen sisällön esikatselu käyttöön</string>
     <string name="app_content_preview_desc">Näytä korostetun sovelluksen jakamat elokuva- ja TV-kuvat. Valitsemasi taustakuva pysyy näkyvissä, kun esikatselua ei ole saatavilla.</string>
+    <string name="wizard_content_preview_help">Vain sisällön esikatselua tukevat sovellukset voivat näyttää elokuva- ja TV-kuvia korostettuina. Tässä esittelyssä käytetään esimerkkitaideteoksia.</string>
     <string name="app_content_preview_trailers">Toista trailereita</string>
     <string name="app_content_preview_mute">Mykistä trailerit</string>
     <string name="app_content_preview_mute_desc">Mykistää automaattisesti toistuvat trailerit. OK:lla aloittamasi trailerit soittavat äänellä.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Joissakin YouTube-videoissa saattaa silti näkyä tekstitys, kun tämä asetus on pois päältä.</string>
     <string name="trailer_subtitles_language">Tekstityksen kieli</string>
     <string name="trailer_fallback">Etsi puuttuvat trailerit</string>
-    <string name="trailer_fallback_desc">Käytä TMDB ja YouTube, kun sovellus ei toimita traileria.</string>
-    <string name="trailer_fallback_credential">TMDB API-avain</string>
+    <string name="trailer_fallback_desc">Etsi puuttuvia trailereita Cinemetalla. TMDB-näppäin on valinnainen ja lisää toisen haun.</string>
+    <string name="trailer_fallback_credential">TMDB API-avain (valinnainen)</string>
     <string name="trailer_fallback_credential_desc">Kopioi API-avain (ei API Read Access Token) TMDB-asetuksistasi. Tallenna tyhjä kenttä poistaaksesi sen.</string>
     <string name="tmdb_phone_setup">Määritä TMDB puhelimellasi</string>
     <string name="tmdb_phone_setup_steps">Skannaa avataksesi TMDB ja kopioi API-avain. API Read Access Token on erillinen kenttä. Avaa sitten television TMDB API-avainkenttä ja liitä pariksi liitetyn Google TV-puhelimen kaukosäätimellä.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Tämänhetkinen sää</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgetit</string>
+    <string name="show_widgets">Näytä widgetit</string>
     <string name="camera_preview_workflow">Kameran esikatselun automaatio</string>
     <string name="camera_preview_trigger_device">Valitse laukaiseva laite</string>
     <string name="camera_preview_no_trigger_events">Tällä laitteella ei ole tuettuja laukaisutapahtumia.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Kopioitu.</string>
     <string name="fire_home_guide_manual_copy">Kosketa ja pidä valittua komentoa ja napauta sitten Kopioi.</string>
     <string name="fire_home_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Avaa Home on Fire, ota sen esteettömyyspalvelu käyttöön ja valitse Couchy Launcher kohdesovellukseksi.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Palautetaanko Couchy-varmuuskopio?</string>
+    <string name="wizard_restore_no">Ei, jatka asennusta</string>
+    <string name="wizard_restore_yes">Kyllä, palauta asetukset</string>
+    <string name="wizard_customize_title">Kuinka haluat määrittää Couchy?</string>
+    <string name="wizard_customize">Mukauta kantorakettiani</string>
+    <string name="wizard_use_defaults">Käytä oletusasetuksia</string>
+    <string name="wizard_layout_title">Valitse aloitusnäytön asettelu</string>
+    <string name="wizard_show_app_labels">Näytä sovellusten tunnisteet</string>
+    <string name="app_labels_description">Näyttää sovelluksen nimen sen kuvakkeen alla ruuduissa ilman banneria.</string>
+    <string name="wizard_apps_title">Järjestä sovelluksesi</string>
+    <string name="wizard_apps_help">Säilytä nykyiset osiot ja sovellusten järjestys tai järjestele asennetut sovellukset uudelleen.</string>
+    <string name="wizard_smart_home_title">Yhdistä Home Assistant</string>
+    <string name="wizard_smart_home_help">Muodosta laitepari puhelimesi kanssa ja valitse suosikkisi. Voit määrittää älykkään kodin lisäsäätimiä myöhemmin.</string>
+    <string name="wizard_widgets_help">Valitse tähän lisättävät widgetit. Voit muuttaa niiden ulkoasua ja asettelua widgeteissä myöhemmin. Widgetisi näyttävät live-sisältöä, kun asennus on valmis.</string>
+    <string name="wizard_home_preview">Aloitusnäytön esikatselu</string>
+    <string name="wizard_review_backup">Tarkista ja varmuuskopioi asetuksesi</string>
+    <string name="wizard_backup_help">Tallenna nämä asetukset paikallisesti tai kohtaan Telegram tai jatka Koti-asetuksiin.</string>
+    <string name="wizard_skip_backup">Ohita varmuuskopiointi</string>
+    <string name="wizard_cloud_unavailable">Telegram pilvivarmuuskopiointi ei ole käytettävissä tässä koontiversiossa.</string>
+    <string name="wizard_stay_couchy">Pidä Couchy aloitusnäytön käynnistysohjelmana</string>
+    <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
+    <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
+    <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
 </resources>
