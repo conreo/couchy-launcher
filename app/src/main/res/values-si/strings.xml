@@ -380,6 +380,7 @@
     <string name="app_content_preview">යෙදුම් වෙතින් අන්තර්ගතය පෙරදසුන් කරන්න</string>
     <string name="app_content_preview_toggle">යෙදුම් අන්තර්ගත පෙරදසුන සබල කරන්න</string>
     <string name="app_content_preview_desc">උද්දීපනය කළ යෙදුම මගින් බෙදා ගත් චිත්‍රපට සහ රූපවාහිනී කලා නිර්මාණ පෙන්වන්න. පෙරදසුනක් නොමැති විට ඔබේ තෝරාගත් බිතුපත දෘශ්‍යමානව පවතී.</string>
+    <string name="wizard_content_preview_help">උද්දීපනය කළ විට චිත්‍රපට සහ රූපවාහිනී කලා නිර්මාණ පෙන්විය හැක්කේ අන්තර්ගත පෙරදසුන් සඳහා සහය දක්වන යෙදුම්වලට පමණි. මෙම ආදර්ශනය නියැදි කලා කෘති භාවිතා කරයි.</string>
     <string name="app_content_preview_trailers">ට්‍රේලර් වාදනය කරන්න</string>
     <string name="app_content_preview_mute">ට්‍රේලර් නිශ්ශබ්ද කරන්න</string>
     <string name="app_content_preview_mute_desc">ස්වයංක්‍රීයව වාදනය වන ට්‍රේලර් නිශ්ශබ්ද කරයි. ඔබ OK සමඟින් ආරම්භ කරන ට්‍රේලර් ශබ්දය සමඟ වාදනය කරයි.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">මෙම සැකසීම අක්‍රිය විට සමහර YouTube වීඩියෝ තවමත් උපසිරැසි පෙන්විය හැක.</string>
     <string name="trailer_subtitles_language">උපසිරැසි භාෂාව</string>
     <string name="trailer_fallback">නැතිවූ ට්‍රේලර් සොයන්න</string>
-    <string name="trailer_fallback_desc">යෙදුමක් ට්‍රේලරයක් සපයන්නේ නැති විට TMDB සහ YouTube භාවිත කරන්න.</string>
-    <string name="trailer_fallback_credential">TMDB API යතුර</string>
+    <string name="trailer_fallback_desc">Cinemeta සමඟ නැතිවූ ට්‍රේලර් සොයන්න. TMDB යතුරක් විකල්ප නොවන අතර දෙවන සෙවීමක් එක් කරයි.</string>
+    <string name="trailer_fallback_credential">TMDB API යතුර (විකල්ප)</string>
     <string name="trailer_fallback_credential_desc">ඔබගේ TMDB සිටුවම් වලින් API යතුර (API කියවීමට ප්‍රවේශ ටෝකනය නොවේ) පිටපත් කරන්න. එය ඉවත් කිරීමට හිස් ක්ෂේත්රයක් සුරකින්න.</string>
     <string name="tmdb_phone_setup">ඔබගේ දුරකථනය සමඟ TMDB පිහිටුවන්න</string>
     <string name="tmdb_phone_setup_steps">TMDB විවෘත කිරීමට ස්කෑන් කර API යතුර ලේබල් කර ඇති අගය පිටපත් කරන්න. API Read Access Token යනු වෙනම ක්ෂේත්‍රයකි. ඉන්පසු රූපවාහිනියේ TMDB API යතුරු ක්ෂේත්‍රය විවෘත කර යුගල කළ Google TV දුරකථන දුරස්ථ පාලකය භාවිතයෙන් අලවන්න.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">වත්මන් කාලගුණය</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">විජට්</string>
+    <string name="show_widgets">විජට් පෙන්වන්න</string>
     <string name="camera_preview_workflow">කැමරා පෙරදසුන් ක්‍රියාවලිය</string>
     <string name="camera_preview_trigger_device">ප්‍රේරක උපාංගය තෝරන්න</string>
     <string name="camera_preview_no_trigger_events">මෙම උපාංගයට සහය දක්වන ප්‍රේරක සිදුවීම් නැත.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">පිටපත් කර ඇත.</string>
     <string name="fire_home_guide_manual_copy">තෝරාගත් විධානය ස්පර්ශ කර අල්ලාගෙන සිටින්න, ඉන්පසු පිටපත් කරන්න තට්ටු කරන්න.</string>
     <string name="fire_home_guide_finish">රූපවාහිනියේ, අවසන් තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, විවෘත Home on Fire තෝරන්න, එහි ප්‍රවේශ්‍යතා සේවාව සබල කර, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Couchy උපස්ථයක් ප්‍රතිසාධනය කරන්නද?</string>
+    <string name="wizard_restore_no">නැත, පිහිටුවීම දිගටම කරගෙන යන්න</string>
+    <string name="wizard_restore_yes">ඔව්, සැකසුම් ප්‍රතිසාධනය කරන්න</string>
+    <string name="wizard_customize_title">ඔබ Couchy පිහිටුවීමට කැමති කෙසේද?</string>
+    <string name="wizard_customize">මගේ දියත් කිරීම අභිරුචිකරණය කරන්න</string>
+    <string name="wizard_use_defaults">පෙරනිමි සැකසුම් භාවිතා කරන්න</string>
+    <string name="wizard_layout_title">මුල් තිරයේ පිරිසැලසුම තෝරන්න</string>
+    <string name="wizard_show_app_labels">යෙදුම් ලේබල පෙන්වන්න</string>
+    <string name="app_labels_description">බැනරයක් නොමැතිව ටයිල් මත එහි නිරූපකයට පහළින් යෙදුමේ නම පෙන්වයි.</string>
+    <string name="wizard_apps_title">ඔබගේ යෙදුම් සංවිධානය කරන්න</string>
+    <string name="wizard_apps_help">වත්මන් කොටස් සහ යෙදුම් අනුපිළිවෙල තබා ගන්න, නැතහොත් ඔබේ ස්ථාපිත යෙදුම් නැවත ඇණවුම් කරන්න.</string>
+    <string name="wizard_smart_home_title">සම්බන්ධ කරන්න Home Assistant</string>
+    <string name="wizard_smart_home_help">ඔබගේ දුරකථනය සමඟ යුගල කර ප්‍රියතමයන් තෝරන්න. ඔබට පසුව Smart home හි උසස් පාලන පිහිටුවිය හැක.</string>
+    <string name="wizard_widgets_help">මෙහි එක් කිරීමට විජට් තෝරන්න. ඔබට පසුව විජට් තුළ ඔවුන්ගේ පෙනුම සහ පිරිසැලසුම වෙනස් කළ හැක. පිහිටුවීම සම්පූර්ණ වූ විට ඔබේ විජට් සජීවී අන්තර්ගතය පෙන්වයි.</string>
+    <string name="wizard_home_preview">මුල් තිර පෙරදසුන</string>
+    <string name="wizard_review_backup">ඔබගේ සැකසුම් සමාලෝචනය කර උපස්ථ කරන්න</string>
+    <string name="wizard_backup_help">මෙම සැකසීම් ස්ථානීයව හෝ Telegram වෙත සුරකින්න, නැතහොත් මුල් පිටුව පිහිටුවීමට යන්න.</string>
+    <string name="wizard_skip_backup">උපස්ථය මඟ හරින්න</string>
+    <string name="wizard_cloud_unavailable">Telegram වලාකුළු උපස්ථය මෙම ගොඩනැගීමේ නොමැත.</string>
+    <string name="wizard_stay_couchy">මුල් තිර දියත් කිරීම ලෙස Couchy තබා ගන්න</string>
+    <string name="wizard_return_stock">රූපවාහිනියේ මුල් දියත් කිරීම වෙත ආපසු යන්න</string>
+    <string name="wizard_fire_confirm_home">ඔබ දුරස්ථ පාලකයේ මුල් පිටුව බොත්තම එබූ විට විවෘත වන්නේ කුමන දියත් කිරීමද?</string>
+    <string name="wizard_fire_return_stock_help">රූපවාහිනියේ මුල් දියත් කිරීම භාවිත කිරීමට Home on Fire විවෘත කර Replace Home අබල කරන්න.</string>
 </resources>
