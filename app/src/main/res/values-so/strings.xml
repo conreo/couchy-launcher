@@ -380,6 +380,7 @@
     <string name="app_content_preview">Muuqaalka horudhaca ah ee content app</string>
     <string name="app_content_preview_toggle">Hagaajinta aragtida hore ee content app</string>
     <string name="app_content_preview_desc">Muuji muuqaalka filimada iyo TV-ga ee ay wadaagaan barnaamijka la soo bandhigay. Warqadda duubista aad dooratay waxay sii ahaaneysaa mid la arki karo marka aysan jirin aragti hore.</string>
+    <string name="wizard_content_preview_help">Kaliya abka taageera tusmooyinka nuxurka ayaa muujin kara farshaxanka filimada iyo TV-ga marka la iftiimiyo. Muujintani waxay isticmaashaa farshaxan muunad ah.</string>
     <string name="app_content_preview_trailers">Daawooyinka ciyaarta</string>
     <string name="app_content_preview_mute">Qalabka lagu raaco</string>
     <string name="app_content_preview_mute_desc">Waxay aamusiisaa muuqaallada hordhaca ah ee si toos ah u ciyaara. Kuwa aad ku bilowdo OK waxay ku ciyaaraan cod.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Qaar ka mid ah YouTube fiidiyowyada ayaa wali muujin kara subtitles marka goobtan la joojiyo.</string>
     <string name="trailer_subtitles_language">Luqadda cinwaanada</string>
     <string name="trailer_fallback">Raadi baabuurta la waayay</string>
-    <string name="trailer_fallback_desc">Isticmaal TMDB iyo YouTube marka barnaamijka uusan helin trailer.</string>
-    <string name="trailer_fallback_credential">TMDB Furaha API</string>
+    <string name="trailer_fallback_desc">Ka raadi raadraacyo maqan oo leh Cinemeta. Furaha TMDB waa ikhtiyaari wuxuuna ku darayaa baaritaan labaad.</string>
+    <string name="trailer_fallback_credential">TMDB Furaha API (ikhtiyaar)</string>
     <string name="trailer_fallback_credential_desc">Nuqul Furaha API (oo aan ahayn lambarka helitaanka akhriska API) ee goobahaaga TMDB. Badbaadi goob madhan si aad u tirtirto.</string>
     <string name="tmdb_phone_setup">Telefoonkaaga ku dheji TMDB</string>
     <string name="tmdb_phone_setup_steps">Scan si aad u furto TMDB oo nuqul qiimaha calaamadeeyay API Key. The API Read Access Token waa berrin gooni ah. Ka dibna furo barta TMDB API key on TV iyo ku dheji iyadoo la isticmaalayo lamaanaha Google TV telefoonka fog.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Cimilada hadda</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Aaladaha yaryar</string>
+    <string name="show_widgets">Muuji widgets</string>
     <string name="camera_preview_workflow">Muuqaalka hore ee kaamirada</string>
     <string name="camera_preview_trigger_device">Dooro qalabka dhaqaajinta</string>
     <string name="camera_preview_no_trigger_events">Ma jiraan wax dhacdooyin ah oo la taageerayo qalabkan.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">la guuriyay</string>
     <string name="fire_home_guide_manual_copy">Taabo oo hay amarka la doortay, ka dibna taabo Nuqul.</string>
     <string name="fire_home_guide_finish">TV-ga, dooro La sameeyay. Marka Couchy uu xaqiijiyo oggolaanshaha, dooro Furan Home on Fire, awood adeeg gelitaankeeda, oo dooro Couchy Launcher sidii abka bartilmaameedka ah.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Soo celi Couchy kaabkii?</string>
+    <string name="wizard_restore_no">Maya, ku sii wad dejinta</string>
+    <string name="wizard_restore_yes">Haa, soo celi dejinta</string>
+    <string name="wizard_customize_title">Sideed u jeclaan lahayd inaad dejiso Couchy?</string>
+    <string name="wizard_customize">Habbeebiyahayga</string>
+    <string name="wizard_use_defaults">Isticmaal goobaha caadiga ah</string>
+    <string name="wizard_layout_title">Dooro qaabka shaashadda guriga</string>
+    <string name="wizard_show_app_labels">Muuji calaamadaha abka</string>
+    <string name="app_labels_description">Waxay ku tusaysaa magaca app-ka ka hooseeya sumadiisa oo dul saaran tiles bilaa banner</string>
+    <string name="wizard_apps_title">Abaabulka abkaaga</string>
+    <string name="wizard_apps_help">Hayso qaybaha hadda iyo dalabka abka, ama dib u habayso abkaaga rakiban.</string>
+    <string name="wizard_smart_home_title">Ku xidh Home Assistant</string>
+    <string name="wizard_smart_home_help">Ku xidh telefoonkaaga oo dooro kuwa ugu cadcad. Waxaad ku samayn kartaa kontaroolada horumarsan gudaha Smart home hadhow.</string>
+    <string name="wizard_widgets_help">Dooro widgets aad ku darto halkan Waxaad ku bedeli kartaa muuqaalkooda iyo qaabkooda Widgets ka dib. Widgets-yadaadu waxay tusi doonaan macluumaadka tooska ah marka habayntu dhammaato.</string>
+    <string name="wizard_home_preview">Horudhac shaashadda guriga</string>
+    <string name="wizard_review_backup">Dib u eeg oo dib u samee dejimahaaga</string>
+    <string name="wizard_backup_help">Ku keydi dejimahan gudaha ama Telegram, ama sii wad habaynta Guriga.</string>
+    <string name="wizard_skip_backup">Ka bood kaydinta</string>
+    <string name="wizard_cloud_unavailable">Telegram kaydinta daruuraha lagama heli karo dhismahan.</string>
+    <string name="wizard_stay_couchy">U ilaali Couchy sidii soo-saareha shaashadda guriga</string>
+    <string name="wizard_return_stock">Ku noqo soo-saarehii asalka ahaa ee TV-ga</string>
+    <string name="wizard_fire_confirm_home">Furaha furma marka aad riixdo badhanka guriga ee fogaanta?</string>
+    <string name="wizard_fire_return_stock_help">Fur Home on Fire oo dami Replace Home si aad u isticmaasho soo-saarehii asalka ahaa ee TV-ga.</string>
 </resources>
