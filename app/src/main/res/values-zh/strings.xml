@@ -189,7 +189,7 @@
     <string name="aerial_src_all">全部</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">社区 %1$d</string>
+    <string name="aerial_src_community">社区 %1$d</string>
     <string name="color_gradient">颜色渐变</string>
     <string name="preset_label">颜色预设</string>
     <string name="pick_video">选择视频…</string>
@@ -242,6 +242,9 @@
     <string name="date_label">日期</string>
     <string name="statusbar_glass">玻璃背景</string>
     <string name="statusbar_glass_sub">状态图标后面的面板，类似停靠栏 — 跟随圆角设置</string>
+    <string name="show_tv_inputs">显示电视输入</string>
+    <string name="tv_inputs">电视输入</string>
+    <string name="tv_input_open_failed">使用电视遥控器上的输入按钮打开此源。</string>
     <string name="show_vpn_button">显示 VPN 按钮</string>
     <string name="vpn_opens">VPN 按钮打开</string>
     <string name="vpn_system">系统 VPN 设置</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">已复制。</string>
     <string name="fire_home_guide_manual_copy">触摸并按住所选命令，然后点击复制。</string>
     <string name="fire_home_guide_finish">在电视上，选择“完成”。当Couchy验证权限后，选择打开Home on Fire，启用其无障碍服务，并选择Couchy Launcher作为目标应用程序。</string>
-    <string name="show_tv_inputs">显示电视输入</string>
-    <string name="tv_inputs">电视输入</string>
-    <string name="tv_input_open_failed">使用电视遥控器上的输入按钮打开此源。</string>
 </resources>
