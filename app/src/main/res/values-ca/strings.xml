@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Vídeo en streaming</string>
     <string name="cat_games">Jocs</string>
     <string name="cat_music">Música</string>
     <string name="cat_apps">Aplicacions</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Mitjanit</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Posta de sol</string>
     <string name="wp_deep">Profund</string>
     <string name="wp_charcoal">Carbó vegetal</string>
-
     <!-- Common -->
     <string name="done">Fet</string>
     <string name="save">Desa</string>
@@ -22,12 +19,10 @@
     <string name="back">Enrere</string>
     <string name="off">Apagat</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Xarxa</string>
     <string name="cd_settings">Configuració</string>
     <string name="cd_weather">El temps</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Obert</string>
     <string name="menu_reorder">Canvia l\'ordre de l\'aplicació</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Tanqueu l\'aplicació</string>
     <string name="menu_app_info">Informació de l\'aplicació</string>
     <string name="menu_uninstall">Desinstal·la</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">No s\'ha pogut obrir l\'aplicació</string>
     <string name="toast_no_launchable">L\'aplicació no té pantalla que es pugui iniciar</string>
     <string name="toast_no_store">La botiga d\'aplicacions no està disponible: instal·leu l\'aplicació manualment</string>
     <string name="toast_no_picker">No hi ha cap aplicació de selecció de fitxers disponible</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Configuració</string>
     <string name="group_content">Contingut</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">No s\'ha pogut carregar des de Telegram</string>
     <string name="toast_cloud_load_missing">No s\'ha trobat cap còpia de seguretat Couchy als missatges desats Telegram.</string>
     <string name="item_about">Sobre</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Disseny</string>
     <string name="accent_color">Color d\'accent</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Normal</string>
     <string name="size_l">Gran</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK llança · ⓘ informació de l\'aplicació · desinstal·lacions de bin</string>
     <string name="no_section">cap secció</string>
     <string name="hidden_tag">amagat</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Afegeix secció</string>
     <string name="new_section">Nova secció</string>
     <string name="rename_section">Canvia el nom de la secció</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Atenuació</string>
     <string name="dim_top_bottom">A dalt i a baix</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Salvapantalles</string>
     <string name="aerial_install_sub">No instal·lat: obteniu-lo a Play Store</string>
     <string name="aerial_open_sub">Obriu l\'aplicació per gestionar els seus vídeos i la seva configuració</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Mostra la barra d\'estat</string>
     <string name="show_statusbar_sub">Quan estigui amagat, premeu Amunt des de la fila superior per mostrar-lo (MENU també obre la configuració)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Data</string>
     <string name="statusbar_glass">Fons de vidre</string>
     <string name="statusbar_glass_sub">El panell darrere de les icones d\'estat, com ara el moll, segueix la configuració de rodonesa</string>
+    <string name="show_tv_inputs">Mostra les entrades de televisió</string>
+    <string name="tv_inputs">Entrades de televisió</string>
+    <string name="tv_input_open_failed">Utilitzeu el botó d\'entrada del comandament del televisor per obrir aquesta font.</string>
     <string name="show_vpn_button">Mostra el botó VPN.</string>
     <string name="vpn_opens">S\'obre el botó VPN.</string>
     <string name="vpn_system">Configuració del sistema VPN.</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Cap (utilitza la icona de cada aplicació)</string>
     <string name="icon_pack_match_count">Coincideix amb %1$d de les aplicacions %2$d.</string>
     <string name="icon_pack_empty">No s\'han trobat paquets d\'icones. Instal·leu-ne un des de F-Droid o d\'un altre lloc i, a continuació, torneu aquí.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Versió 1.0</string>
     <string name="about_desc">Un llançador lleuger d\'una pantalla per a Android TV i Google TV. Sense anuncis, sense seguiment, sense serveis de fons.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Torna a executar l\'assistent de configuració</string>
     <string name="rerun_wizard_confirm">Torna a executar l\'assistent de configuració?</string>
     <string name="rerun_wizard_sub">Configuració del llançador predeterminat i consells de primera execució</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Benvingut a Couchy Launcher</string>
     <string name="wizard_welcome_body">Un llançador lleuger i d\'una pantalla: les vostres aplicacions agrupades per secció, el vostre propi fons de pantalla i una fila d\'estat neta amb rellotge, xarxa i VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
     <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
-    <string name="show_tv_inputs">Mostra les entrades de televisió</string>
-    <string name="tv_inputs">Entrades de televisió</string>
-    <string name="tv_input_open_failed">Utilitzeu el botó d\'entrada del comandament del televisor per obrir aquesta font.</string>
 </resources>
