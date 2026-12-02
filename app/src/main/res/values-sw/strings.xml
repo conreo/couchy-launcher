@@ -380,6 +380,7 @@
     <string name="app_content_preview">Hakiki maudhui kutoka kwa programu</string>
     <string name="app_content_preview_toggle">Washa onyesho la kukagua maudhui ya programu</string>
     <string name="app_content_preview_desc">Onyesha mchoro wa filamu na TV ulioshirikiwa na programu iliyoangaziwa. Mandhari uliyochagua hubakia kuonekana wakati hakuna onyesho la kuchungulia linalopatikana.</string>
+    <string name="wizard_content_preview_help">Programu zinazoauni onyesho la kuchungulia maudhui pekee ndizo zinazoweza kuonyesha mchoro wa filamu na TV unapoangaziwa. Onyesho hili linatumia sampuli ya mchoro.</string>
     <string name="app_content_preview_trailers">Cheza trela</string>
     <string name="app_content_preview_mute">Nyamazisha trela</string>
     <string name="app_content_preview_mute_desc">Inazima vionjo vinavyocheza kiotomatiki. Trela ​​unazoanza nazo OK hucheza na sauti.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Baadhi ya video za YouTube bado zinaweza kuonyesha manukuu wakati mpangilio huu umezimwa.</string>
     <string name="trailer_subtitles_language">Lugha ya manukuu</string>
     <string name="trailer_fallback">Tafuta trela zinazokosekana</string>
-    <string name="trailer_fallback_desc">Tumia TMDB na YouTube wakati programu haitoi trela.</string>
-    <string name="trailer_fallback_credential">TMDB Kitufe cha API</string>
+    <string name="trailer_fallback_desc">Tafuta trela zinazokosekana na Cinemeta. Kitufe cha TMDB ni cha hiari na kinaongeza utafutaji wa pili.</string>
+    <string name="trailer_fallback_credential">TMDB Kitufe cha API (si lazima)</string>
     <string name="trailer_fallback_credential_desc">Nakili Ufunguo wa API (sio Tokeni ya Kufikia Kusoma ya API) kutoka kwa mipangilio yako ya TMDB. Hifadhi sehemu tupu ili kuiondoa.</string>
     <string name="tmdb_phone_setup">Sanidi TMDB ukitumia simu yako</string>
     <string name="tmdb_phone_setup_steps">Changanua ili kufungua TMDB na unakili thamani iliyoandikwa Ufunguo wa API. Tokeni ya Ufikiaji wa Kusoma ya API ni sehemu tofauti. Kisha fungua sehemu ya kitufe cha TMDB API kwenye TV na ubandike kwa kutumia kidhibiti cha mbali cha simu Google TV kilichooanishwa.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Hali ya hewa ya sasa</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Wijeti</string>
+    <string name="show_widgets">Onyesha wijeti</string>
     <string name="camera_preview_workflow">Mtiririko wa hakikisho la kamera</string>
     <string name="camera_preview_trigger_device">Chagua kifaa cha kuanzisha</string>
     <string name="camera_preview_no_trigger_events">Kifaa hiki hakina matukio yanayoweza kuanzisha kitendo.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Imenakiliwa.</string>
     <string name="fire_home_guide_manual_copy">Gusa na ushikilie amri iliyochaguliwa, kisha uguse Nakili.</string>
     <string name="fire_home_guide_finish">Kwenye TV, chagua Nimemaliza. Couchy inapothibitisha ruhusa, chagua Fungua Home on Fire, washa huduma yake ya ufikivu, na uchague Couchy Launcher kama programu inayolengwa.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Ungependa kurejesha nakala rudufu ya Couchy?</string>
+    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
+    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
+    <string name="wizard_customize_title">Je, ungependa kusanidi vipi Couchy?</string>
+    <string name="wizard_customize">Binafsisha kizindua changu</string>
+    <string name="wizard_use_defaults">Tumia mipangilio chaguo-msingi</string>
+    <string name="wizard_layout_title">Chagua mpangilio wa Skrini ya kwanza</string>
+    <string name="wizard_show_app_labels">Onyesha lebo za programu</string>
+    <string name="app_labels_description">Inaonyesha jina la programu chini ya ikoni yake kwenye vigae bila bango.</string>
+    <string name="wizard_apps_title">Panga programu zako</string>
+    <string name="wizard_apps_help">Weka sehemu za sasa na mpangilio wa programu, au upange upya programu ulizosakinisha.</string>
+    <string name="wizard_smart_home_title">Unganisha Home Assistant</string>
+    <string name="wizard_smart_home_help">Oanisha na simu yako na uchague vipendwa. Unaweza kuweka vidhibiti vya kina kwenye Smart home baadaye.</string>
+    <string name="wizard_widgets_help">Chagua wijeti za kuongeza hapa. Unaweza kubadilisha mwonekano na mpangilio wao katika Wijeti baadaye. Wijeti zako zitaonyesha maudhui ya moja kwa moja usanidi utakapokamilika.</string>
+    <string name="wizard_home_preview">Onyesho la kukagua skrini ya nyumbani</string>
+    <string name="wizard_review_backup">Kagua na uhifadhi nakala za mipangilio yako</string>
+    <string name="wizard_backup_help">Hifadhi mipangilio hii ndani ya nchi au kwenye Telegram, au uendelee na kuweka mipangilio ya Nyumbani.</string>
+    <string name="wizard_skip_backup">Ruka nakala rudufu</string>
+    <string name="wizard_cloud_unavailable">Telegram chelezo ya wingu haipatikani kwenye muundo huu.</string>
+    <string name="wizard_stay_couchy">Weka Couchy kama kizindua skrini ya Nyumbani</string>
+    <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
+    <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
+    <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
 </resources>
