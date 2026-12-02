@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">સ્ટ્રીમિંગ વિડિઓ</string>
     <string name="cat_games">રમતો</string>
     <string name="cat_music">સંગીત</string>
     <string name="cat_apps">એપ્લિકેશન્સ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">મધરાત</string>
     <string name="wp_aurora">અરોરા</string>
     <string name="wp_sunset">સૂર્યાસ્ત</string>
     <string name="wp_deep">ડીપ</string>
     <string name="wp_charcoal">ચારકોલ</string>
-
     <!-- Common -->
     <string name="done">થઈ ગયું</string>
     <string name="save">સાચવો</string>
@@ -22,12 +19,10 @@
     <string name="back">પાછળ</string>
     <string name="off">બંધ</string>
     <string name="minutes_short">%1$d મિનિટ</string>
-
     <!-- Status bar -->
     <string name="cd_network">નેટવર્ક</string>
     <string name="cd_settings">સેટિંગ્સ</string>
     <string name="cd_weather">હવામાન</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ખોલો</string>
     <string name="menu_reorder">એપ્લિકેશન ઓર્ડર બદલો</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">એપ્લિકેશન બંધ કરો</string>
     <string name="menu_app_info">એપ્લિકેશન માહિતી</string>
     <string name="menu_uninstall">અનઇન્સ્ટોલ કરો</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">એપ્લિકેશન ખોલી શકાઈ નથી</string>
     <string name="toast_no_launchable">એપ્લિકેશનમાં કોઈ લોન્ચ કરી શકાય તેવી સ્ક્રીન નથી</string>
     <string name="toast_no_store">એપ સ્ટોર ઉપલબ્ધ નથી — એપને મેન્યુઅલી ઇન્સ્ટોલ કરો</string>
     <string name="toast_no_picker">કોઈ ફાઇલ પીકર એપ્લિકેશન ઉપલબ્ધ નથી</string>
-
     <!-- Settings: main -->
     <string name="settings_title">સેટિંગ્સ</string>
     <string name="group_content">સામગ્રી</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram થી લોડ કરી શકાયું નથી</string>
     <string name="toast_cloud_load_missing">Telegram સાચવેલા સંદેશાઓમાં કોઈ Couchy બેકઅપ મળ્યું નથી</string>
     <string name="item_about">વિશે</string>
-
     <!-- Settings: display -->
     <string name="section_layout">લેઆઉટ</string>
     <string name="accent_color">ઉચ્ચાર રંગ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">સામાન્ય</string>
     <string name="size_l">વિશાળ</string>
     <string name="size_xl">એક્સએલ</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK લોંચ કરે છે · ⓘ એપ્લિકેશન માહિતી · બિન અનઇન્સ્ટોલ</string>
     <string name="no_section">કોઈ વિભાગ નથી</string>
     <string name="hidden_tag">છુપાયેલ</string>
-
     <!-- Settings: sections -->
     <string name="add_section">વિભાગ ઉમેરો</string>
     <string name="new_section">નવો વિભાગ</string>
     <string name="rename_section">વિભાગનું નામ બદલો</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ડિમિંગ</string>
     <string name="dim_top_bottom">ઉપર અને નીચે</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">સ્ક્રીનસેવર</string>
     <string name="aerial_install_sub">ઇન્સ્ટોલ કરેલ નથી — તેને પ્લે સ્ટોર પરથી મેળવો</string>
     <string name="aerial_open_sub">તેના વીડિયો અને સેટિંગ્સને મેનેજ કરવા માટે એપ્લિકેશન ખોલો</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">સ્ટેટસ બાર બતાવો</string>
     <string name="show_statusbar_sub">જ્યારે છુપાયેલ હોય, ત્યારે તેને જાહેર કરવા માટે ટોચની પંક્તિમાંથી ઉપર દબાવો (મેનુ સેટિંગ્સ પણ ખોલે છે)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">તારીખ</string>
     <string name="statusbar_glass">કાચની પૃષ્ઠભૂમિ</string>
     <string name="statusbar_glass_sub">સ્ટેટસ આઇકોન્સની પાછળની પેનલ, જેમ કે ડોક — ગોળાકાર સેટિંગને અનુસરે છે</string>
+    <string name="show_tv_inputs">ટેલિવિઝન ઇનપુટ્સ બતાવો</string>
+    <string name="tv_inputs">ટેલિવિઝન ઇનપુટ્સ</string>
+    <string name="tv_input_open_failed">આ સ્ત્રોત ખોલવા માટે તમારા ટીવી રિમોટ પર ઇનપુટ બટનનો ઉપયોગ કરો.</string>
     <string name="show_vpn_button">VPN બટન બતાવો</string>
     <string name="vpn_opens">VPN બટન ખુલે છે</string>
     <string name="vpn_system">સિસ્ટમ VPN સેટિંગ્સ</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">કોઈ નહીં (દરેક એપ્લિકેશનના પોતાના આયકનનો ઉપયોગ કરો)</string>
     <string name="icon_pack_match_count">%2$d ઍપમાંથી %1$d મેળ ખાય છે</string>
     <string name="icon_pack_empty">કોઈ આયકન પેક મળ્યા નથી. F-Droid અથવા અન્ય જગ્યાએથી એક ઇન્સ્ટોલ કરો, પછી અહીં પાછા આવો.</string>
-
     <!-- Settings: about -->
     <string name="about_version">સંસ્કરણ 1.0</string>
     <string name="about_desc">Android TV અને Google TV માટે હલકો, એક-સ્ક્રીન લૉન્ચર. કોઈ જાહેરાતો નથી, કોઈ ટ્રેકિંગ નથી, કોઈ પૃષ્ઠભૂમિ સેવાઓ નથી.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ફરીથી સેટઅપ વિઝાર્ડ ચલાવો</string>
     <string name="rerun_wizard_confirm">સેટઅપ વિઝાર્ડ ફરીથી ચલાવીએ?</string>
     <string name="rerun_wizard_sub">ડિફૉલ્ટ-લૉન્ચર સેટઅપ અને ફર્સ્ટ-રન ટિપ્સ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher માં આપનું સ્વાગત છે</string>
     <string name="wizard_welcome_body">હળવા વજનનું, એક-સ્ક્રીન લૉન્ચર: વિભાગ, તમારું પોતાનું વૉલપેપર, અને ઘડિયાળ, નેટવર્ક અને VPN સાથે સ્વચ્છ સ્થિતિની પંક્તિ દ્વારા જૂથબદ્ધ તમારી એપ્લિકેશનો.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">નકલ કરી.</string>
     <string name="fire_home_guide_manual_copy">પસંદ કરેલા આદેશને ટચ કરો અને પકડી રાખો, પછી કૉપિ કરો પર ટૅપ કરો.</string>
     <string name="fire_home_guide_finish">ટીવી પર, પૂર્ણ પસંદ કરો. જ્યારે Couchy પરવાનગીની ચકાસણી કરે, ત્યારે ઓપન Home on Fire પસંદ કરો, તેની ઍક્સેસિબિલિટી સેવાને સક્ષમ કરો અને લક્ષ્ય એપ્લિકેશન તરીકે Couchy Launcher પસંદ કરો.</string>
-    <string name="show_tv_inputs">ટેલિવિઝન ઇનપુટ્સ બતાવો</string>
-    <string name="tv_inputs">ટેલિવિઝન ઇનપુટ્સ</string>
-    <string name="tv_input_open_failed">આ સ્ત્રોત ખોલવા માટે તમારા ટીવી રિમોટ પર ઇનપુટ બટનનો ઉપયોગ કરો.</string>
 </resources>
