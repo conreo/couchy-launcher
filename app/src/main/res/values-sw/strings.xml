@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Kutiririsha video</string>
     <string name="cat_games">Michezo</string>
     <string name="cat_music">Muziki</string>
     <string name="cat_apps">Programu</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Usiku wa manane</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">machweo</string>
     <string name="wp_deep">Kina</string>
     <string name="wp_charcoal">Mkaa</string>
-
     <!-- Common -->
     <string name="done">Imekamilika</string>
     <string name="save">Hifadhi</string>
@@ -22,12 +19,10 @@
     <string name="back">Nyuma</string>
     <string name="off">Imezimwa</string>
     <string name="minutes_short">%1$d dakika</string>
-
     <!-- Status bar -->
     <string name="cd_network">Mtandao</string>
     <string name="cd_settings">Mipangilio</string>
     <string name="cd_weather">Hali ya hewa</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Fungua</string>
     <string name="menu_reorder">Badilisha mpangilio wa programu</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Funga programu</string>
     <string name="menu_app_info">Maelezo ya programu</string>
     <string name="menu_uninstall">Sanidua</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Haikuweza kufungua programu</string>
     <string name="toast_no_launchable">Programu haina skrini inayoweza kuzinduliwa</string>
     <string name="toast_no_store">Duka la programu halipatikani - sakinisha programu wewe mwenyewe</string>
     <string name="toast_no_picker">Hakuna programu ya kiteua faili inayopatikana</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Mipangilio</string>
     <string name="group_content">Maudhui</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Haikuweza kupakia kutoka Telegram</string>
     <string name="toast_cloud_load_missing">Hakuna nakala ya Couchy iliyopatikana katika Telegram Ujumbe Uliohifadhiwa</string>
     <string name="item_about">Kuhusu</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Mpangilio</string>
     <string name="accent_color">Rangi ya msisitizo</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Kawaida</string>
     <string name="size_l">Kubwa</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK inazinduliwa · ⓘ maelezo ya programu · uondoaji wa mapipa</string>
     <string name="no_section">hakuna sehemu</string>
     <string name="hidden_tag">siri</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Ongeza sehemu</string>
     <string name="new_section">Sehemu mpya</string>
     <string name="rename_section">Badilisha jina la sehemu</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Kufifia</string>
     <string name="dim_top_bottom">Juu na chini</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Bongo</string>
     <string name="aerial_install_sub">Haijasakinishwa - ipate kutoka Play Store</string>
     <string name="aerial_open_sub">Fungua programu ili kudhibiti video na mipangilio yake</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Onyesha upau wa hali</string>
     <string name="show_statusbar_sub">Ikifichwa, bonyeza Juu kutoka safu mlalo ya juu ili kuidhihirisha (MENU pia hufungua mipangilio)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Tarehe</string>
     <string name="statusbar_glass">Mandharinyuma ya kioo</string>
     <string name="statusbar_glass_sub">Paneli nyuma ya aikoni za hali, kama vile kituo - hufuata mpangilio wa mduara</string>
+    <string name="show_tv_inputs">Onyesha pembejeo za televisheni</string>
+    <string name="tv_inputs">Pembejeo za televisheni</string>
+    <string name="tv_input_open_failed">Tumia kitufe cha Kuingiza kwenye kidhibiti chako cha mbali cha TV ili kufungua chanzo hiki.</string>
     <string name="show_vpn_button">Onyesha kitufe cha VPN</string>
     <string name="vpn_opens">Kitufe cha VPN hufunguka</string>
     <string name="vpn_system">Mipangilio ya Mfumo VPN</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Hakuna (tumia ikoni ya kila programu)</string>
     <string name="icon_pack_match_count">Inalingana %1$d ya programu za %2$d</string>
     <string name="icon_pack_empty">Hakuna vifurushi vya ikoni vilivyopatikana. Sakinisha moja kutoka F-Droid au kwingineko, kisha urudi hapa.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Toleo la 1.0</string>
     <string name="about_desc">Kizindua chepesi cha skrini moja cha Android TV na Google TV. Hakuna matangazo, hakuna ufuatiliaji, hakuna huduma za chinichini.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Endesha mchawi wa usanidi tena</string>
     <string name="rerun_wizard_confirm">Je, ungependa kuendesha kichawi cha usanidi tena?</string>
     <string name="rerun_wizard_sub">Vidokezo vya usanidi wa kizindua-chaguo-msingi</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Karibu kwa Couchy Launcher</string>
     <string name="wizard_welcome_body">Kizindua chepesi cha skrini moja: programu zako zikiwa zimepangwa kulingana na sehemu, mandhari yako mwenyewe, na safu mlalo safi ya hali yenye saa, mtandao na VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Imenakiliwa.</string>
     <string name="fire_home_guide_manual_copy">Gusa na ushikilie amri iliyochaguliwa, kisha uguse Nakili.</string>
     <string name="fire_home_guide_finish">Kwenye TV, chagua Nimemaliza. Couchy inapothibitisha ruhusa, chagua Fungua Home on Fire, washa huduma yake ya ufikivu, na uchague Couchy Launcher kama programu inayolengwa.</string>
-    <string name="show_tv_inputs">Onyesha pembejeo za televisheni</string>
-    <string name="tv_inputs">Pembejeo za televisheni</string>
-    <string name="tv_input_open_failed">Tumia kitufe cha Kuingiza kwenye kidhibiti chako cha mbali cha TV ili kufungua chanzo hiki.</string>
 </resources>
