@@ -380,6 +380,7 @@
     <string name="app_content_preview">תצוגה מקדימה של תוכן מאפליקציות</string>
     <string name="app_content_preview_toggle">הפעלת תצוגה מקדימה</string>
     <string name="app_content_preview_desc">הצגת תמונות של סרטים וסדרות שהאפליקציה המסומנת משתפת. כשאין תצוגה מקדימה, הרקע שנבחר נשאר גלוי.</string>
+    <string name="wizard_content_preview_help">רק אפליקציות התומכות בתצוגות מקדימות של תוכן יכולות להציג גרפיקה של סרטים וטלוויזיה כשהם מודגשים. הדגמה זו משתמשת בגרפיקה לדוגמה.</string>
     <string name="app_content_preview_trailers">ניגון קדימונים</string>
     <string name="app_content_preview_mute">השתקת קדימונים</string>
     <string name="app_content_preview_mute_desc">משתיק קדימונים שמופעלים אוטומטית. קדימונים שמפעילים בלחיצה על אישור מתנגנים עם שמע.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">חלק מסרטוני YouTube עשויים להציג כתוביות גם כשההגדרה כבויה.</string>
     <string name="trailer_subtitles_language">שפת הכתוביות</string>
     <string name="trailer_fallback">חיפוש קדימונים חסרים</string>
-    <string name="trailer_fallback_desc">שימוש ב־TMDB וב־YouTube כשהאפליקציה אינה מספקת קדימון.</string>
-    <string name="trailer_fallback_credential">מפתח API של TMDB</string>
+    <string name="trailer_fallback_desc">חיפוש קדימונים חסרים באמצעות Cinemeta. אפשר להוסיף מפתח TMDB לחיפוש נוסף.</string>
+    <string name="trailer_fallback_credential">מפתח API של TMDB (אופציונלי)</string>
     <string name="trailer_fallback_credential_desc">יש להעתיק את API Key (ולא את API Read Access Token) מהגדרות TMDB. כדי להסיר את המפתח, יש לשמור את השדה ריק.</string>
     <string name="tmdb_phone_setup">הגדרת TMDB בעזרת הטלפון</string>
     <string name="tmdb_phone_setup_steps">יש לסרוק את הקוד כדי לפתוח את TMDB ולהעתיק את API Key במקום API Read Access Token. לאחר מכן יש לפתוח את שדה המפתח בטלוויזיה ולהדביק באמצעות שלט Google TV בטלפון המקושר.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">מזג האוויר כעת</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">וידג׳טים</string>
+    <string name="show_widgets">הצג ווידג\'טים</string>
     <string name="camera_preview_workflow">תהליך תצוגה מקדימה של מצלמה</string>
     <string name="camera_preview_trigger_device">בחירת מכשיר מפעיל</string>
     <string name="camera_preview_no_trigger_events">אין אירועי הפעלה נתמכים עבור המכשיר הזה.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">הועתק.</string>
     <string name="fire_home_guide_manual_copy">גע והחזק את הפקודה שנבחרה ולאחר מכן הקש על העתק.</string>
     <string name="fire_home_guide_finish">בטלוויזיה, בחרו בסיום. לאחר אימות ההרשאה ב-Couchy, בחרו בפתיחת Home on Fire, הפעילו את שירות הנגישות שלו ובחרו ב-Couchy Launcher כאפליקציית היעד.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">לשחזר גיבוי Couchy?</string>
+    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
+    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
+    <string name="wizard_customize_title">כיצד תרצה להגדיר את Couchy?</string>
+    <string name="wizard_customize">התאם אישית את המשגר שלי</string>
+    <string name="wizard_use_defaults">השתמש בהגדרות ברירת המחדל</string>
+    <string name="wizard_layout_title">בחר את הפריסה של מסך הבית</string>
+    <string name="wizard_show_app_labels">הצג תוויות אפליקציה</string>
+    <string name="app_labels_description">מציג את שם האפליקציה מתחת לסמל שלה על גבי אריחים ללא באנר.</string>
+    <string name="wizard_apps_title">ארגן את האפליקציות שלך</string>
+    <string name="wizard_apps_help">שמור על הקטעים הנוכחיים וסדר האפליקציות, או סדר מחדש את האפליקציות המותקנות שלך.</string>
+    <string name="wizard_smart_home_title">חבר Home Assistant</string>
+    <string name="wizard_smart_home_help">התאם לטלפון שלך ובחר מועדפים. תוכל להגדיר פקדים מתקדמים בבית החכם מאוחר יותר.</string>
+    <string name="wizard_widgets_help">בחר ווידג\'טים להוספה כאן. תוכל לשנות את המראה והפריסה שלהם בווידג\'טים מאוחר יותר. הווידג\'טים שלך יציגו תוכן חי כאשר ההגדרה תושלם.</string>
+    <string name="wizard_home_preview">תצוגה מקדימה של מסך הבית</string>
+    <string name="wizard_review_backup">סקור וגבה את ההגדרות שלך</string>
+    <string name="wizard_backup_help">שמור את ההגדרות הללו באופן מקומי או ב-Telegram, או המשך להגדרות הבית.</string>
+    <string name="wizard_skip_backup">דלג על גיבוי</string>
+    <string name="wizard_cloud_unavailable">גיבוי ענן Telegram אינו זמין בגירסה זו.</string>
+    <string name="wizard_stay_couchy">השאר את Couchy כמפעיל מסך הבית</string>
+    <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
+    <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
+    <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
 </resources>
