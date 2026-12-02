@@ -380,6 +380,7 @@
     <string name="app_content_preview">ਐਪਸ ਤੋਂ ਸਮੱਗਰੀ ਦਾ ਪੂਰਵਦਰਸ਼ਨ ਕਰੋ</string>
     <string name="app_content_preview_toggle">ਐਪ ਸਮੱਗਰੀ ਪ੍ਰੀਵਿਊ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="app_content_preview_desc">ਉਜਾਗਰ ਕੀਤੀ ਐਪ ਦੁਆਰਾ ਸਾਂਝੀ ਕੀਤੀ ਫਿਲਮ ਅਤੇ ਟੀਵੀ ਆਰਟਵਰਕ ਦਿਖਾਓ। ਜਦੋਂ ਕੋਈ ਪੂਰਵਦਰਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ ਹੁੰਦਾ ਤਾਂ ਤੁਹਾਡਾ ਚੁਣਿਆ ਹੋਇਆ ਵਾਲਪੇਪਰ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।</string>
+    <string name="wizard_content_preview_help">ਸਿਰਫ਼ ਉਹ ਐਪਸ ਜੋ ਸਮੱਗਰੀ ਪੂਰਵ-ਝਲਕ ਦਾ ਸਮਰਥਨ ਕਰਦੀਆਂ ਹਨ, ਉਜਾਗਰ ਕੀਤੇ ਜਾਣ \'ਤੇ ਮੂਵੀ ਅਤੇ ਟੀਵੀ ਆਰਟਵਰਕ ਦਿਖਾ ਸਕਦੀਆਂ ਹਨ। ਇਹ ਡੈਮੋ ਨਮੂਨਾ ਕਲਾਕਾਰੀ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।</string>
     <string name="app_content_preview_trailers">ਟ੍ਰੇਲਰ ਚਲਾਓ</string>
     <string name="app_content_preview_mute">ਟ੍ਰੇਲਰ ਮਿਊਟ ਕਰੋ</string>
     <string name="app_content_preview_mute_desc">ਟ੍ਰੇਲਰ ਨੂੰ ਮਿਊਟ ਕਰਦਾ ਹੈ ਜੋ ਆਟੋਮੈਟਿਕ ਹੀ ਚਲਦੇ ਹਨ। ਟ੍ਰੇਲਰ ਜੋ ਤੁਸੀਂ OK ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ, ਉਹ ਆਵਾਜ਼ ਨਾਲ ਖੇਡਦੇ ਹਨ।</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ਕੁਝ YouTube ਵੀਡੀਓ ਅਜੇ ਵੀ ਉਪਸਿਰਲੇਖ ਦਿਖਾ ਸਕਦੇ ਹਨ ਜਦੋਂ ਇਹ ਸੈਟਿੰਗ ਬੰਦ ਹੁੰਦੀ ਹੈ।</string>
     <string name="trailer_subtitles_language">ਉਪਸਿਰਲੇਖ ਭਾਸ਼ਾ</string>
     <string name="trailer_fallback">ਗੁੰਮ ਹੋਏ ਟ੍ਰੇਲਰ ਲੱਭੋ</string>
-    <string name="trailer_fallback_desc">ਜਦੋਂ ਕੋਈ ਐਪ ਕੋਈ ਟ੍ਰੇਲਰ ਸਪਲਾਈ ਨਹੀਂ ਕਰਦੀ ਹੈ ਤਾਂ TMDB ਅਤੇ YouTube ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
-    <string name="trailer_fallback_credential">TMDB API ਕੁੰਜੀ</string>
+    <string name="trailer_fallback_desc">ਸਿਨੇਮੇਟਾ ਦੇ ਨਾਲ ਗੁੰਮ ਹੋਏ ਟ੍ਰੇਲਰ ਦੇਖੋ। ਇੱਕ TMDB ਕੁੰਜੀ ਵਿਕਲਪਿਕ ਹੈ ਅਤੇ ਇੱਕ ਦੂਜੀ ਖੋਜ ਜੋੜਦੀ ਹੈ।</string>
+    <string name="trailer_fallback_credential">TMDB API ਕੁੰਜੀ (ਵਿਕਲਪਿਕ)</string>
     <string name="trailer_fallback_credential_desc">ਆਪਣੀਆਂ TMDB ਸੈਟਿੰਗਾਂ ਤੋਂ API ਕੁੰਜੀ (ਏਪੀਆਈ ਰੀਡ ਐਕਸੈਸ ਟੋਕਨ ਨਹੀਂ) ਕਾਪੀ ਕਰੋ। ਇਸਨੂੰ ਹਟਾਉਣ ਲਈ ਇੱਕ ਖਾਲੀ ਖੇਤਰ ਨੂੰ ਸੁਰੱਖਿਅਤ ਕਰੋ।</string>
     <string name="tmdb_phone_setup">ਆਪਣੇ ਫ਼ੋਨ ਨਾਲ TMDB ਸੈੱਟਅੱਪ ਕਰੋ</string>
     <string name="tmdb_phone_setup_steps">TMDB ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਸਕੈਨ ਕਰੋ ਅਤੇ API ਕੁੰਜੀ ਲੇਬਲ ਵਾਲੇ ਮੁੱਲ ਨੂੰ ਕਾਪੀ ਕਰੋ। API ਰੀਡ ਐਕਸੈਸ ਟੋਕਨ ਇੱਕ ਵੱਖਰਾ ਖੇਤਰ ਹੈ। ਫਿਰ ਟੀਵੀ \'ਤੇ TMDB API ਕੁੰਜੀ ਖੇਤਰ ਖੋਲ੍ਹੋ ਅਤੇ ਪੇਅਰ ਕੀਤੇ Google TV ਫ਼ੋਨ ਰਿਮੋਟ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਪੇਸਟ ਕਰੋ।</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">ਮੌਜੂਦਾ ਮੌਸਮ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ਵਿਜੇਟਸ</string>
+    <string name="show_widgets">ਵਿਜੇਟਸ ਦਿਖਾਓ</string>
     <string name="camera_preview_workflow">ਕੈਮਰਾ ਝਲਕ ਦਾ ਵਰਕਫਲੋ</string>
     <string name="camera_preview_trigger_device">ਟ੍ਰਿਗਰ ਡਿਵਾਈਸ ਚੁਣੋ</string>
     <string name="camera_preview_no_trigger_events">ਇਸ ਡਿਵਾਈਸ ਲਈ ਕੋਈ ਸਮਰਥਿਤ ਟ੍ਰਿਗਰ ਇਵੈਂਟ ਨਹੀਂ ਹੈ।</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">ਕਾਪੀ ਕੀਤਾ।</string>
     <string name="fire_home_guide_manual_copy">ਚੁਣੀ ਕਮਾਂਡ ਨੂੰ ਛੋਹਵੋ ਅਤੇ ਹੋਲਡ ਕਰੋ, ਫਿਰ ਕਾਪੀ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="fire_home_guide_finish">ਟੀਵੀ \'ਤੇ, ਹੋ ਗਿਆ ਚੁਣੋ। ਜਦੋਂ Couchy ਅਨੁਮਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ, ਓਪਨ Home on Fire ਨੂੰ ਚੁਣੋ, ਇਸਦੀ ਪਹੁੰਚਯੋਗਤਾ ਸੇਵਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ, ਅਤੇ ਟੀਚਾ ਐਪ ਵਜੋਂ Couchy Launcher ਨੂੰ ਚੁਣੋ।</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">ਕੀ ਇੱਕ Couchy ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਕਰਨਾ ਹੈ?</string>
+    <string name="wizard_restore_no">ਨਹੀਂ, ਸੈੱਟਅੱਪ ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="wizard_restore_yes">ਹਾਂ, ਸੈਟਿੰਗਾਂ ਰੀਸਟੋਰ ਕਰੋ</string>
+    <string name="wizard_customize_title">ਤੁਸੀਂ Couchy ਨੂੰ ਕਿਵੇਂ ਸਥਾਪਤ ਕਰਨਾ ਚਾਹੋਗੇ?</string>
+    <string name="wizard_customize">ਮੇਰੇ ਲਾਂਚਰ ਨੂੰ ਅਨੁਕੂਲਿਤ ਕਰੋ</string>
+    <string name="wizard_use_defaults">ਡਿਫੌਲਟ ਸੈਟਿੰਗਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
+    <string name="wizard_layout_title">ਹੋਮ ਸਕ੍ਰੀਨ ਦਾ ਖਾਕਾ ਚੁਣੋ</string>
+    <string name="wizard_show_app_labels">ਐਪ ਲੇਬਲ ਦਿਖਾਓ</string>
+    <string name="app_labels_description">ਬੈਨਰ ਤੋਂ ਬਿਨਾਂ ਟਾਈਲਾਂ \'ਤੇ ਇਸਦੇ ਆਈਕਨ ਦੇ ਹੇਠਾਂ ਐਪ ਦਾ ਨਾਮ ਦਿਖਾਉਂਦਾ ਹੈ।</string>
+    <string name="wizard_apps_title">ਆਪਣੀਆਂ ਐਪਾਂ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰੋ</string>
+    <string name="wizard_apps_help">ਮੌਜੂਦਾ ਸੈਕਸ਼ਨਾਂ ਅਤੇ ਐਪ ਆਰਡਰ ਨੂੰ ਰੱਖੋ, ਜਾਂ ਆਪਣੀਆਂ ਇੰਸਟੌਲ ਕੀਤੀਆਂ ਐਪਾਂ ਨੂੰ ਮੁੜ ਕ੍ਰਮਬੱਧ ਕਰੋ।</string>
+    <string name="wizard_smart_home_title">ਕਨੈਕਟ ਕਰੋ Home Assistant</string>
+    <string name="wizard_smart_home_help">ਆਪਣੇ ਫ਼ੋਨ ਨਾਲ ਜੋੜਾ ਬਣਾਓ ਅਤੇ ਮਨਪਸੰਦ ਚੁਣੋ। ਤੁਸੀਂ ਬਾਅਦ ਵਿੱਚ ਸਮਾਰਟ ਹੋਮ ਵਿੱਚ ਉੱਨਤ ਕੰਟਰੋਲ ਸੈੱਟਅੱਪ ਕਰ ਸਕਦੇ ਹੋ।</string>
+    <string name="wizard_widgets_help">ਇੱਥੇ ਜੋੜਨ ਲਈ ਵਿਜੇਟਸ ਚੁਣੋ। ਤੁਸੀਂ ਬਾਅਦ ਵਿੱਚ ਵਿਜੇਟਸ ਵਿੱਚ ਉਹਨਾਂ ਦੀ ਦਿੱਖ ਅਤੇ ਖਾਕਾ ਬਦਲ ਸਕਦੇ ਹੋ। ਸੈੱਟਅੱਪ ਪੂਰਾ ਹੋਣ \'ਤੇ ਤੁਹਾਡੇ ਵਿਜੇਟਸ ਲਾਈਵ ਸਮੱਗਰੀ ਦਿਖਾਉਣਗੇ।</string>
+    <string name="wizard_home_preview">ਹੋਮ ਸਕ੍ਰੀਨ ਪ੍ਰੀਵਿਊ</string>
+    <string name="wizard_review_backup">ਆਪਣੀਆਂ ਸੈਟਿੰਗਾਂ ਦੀ ਸਮੀਖਿਆ ਕਰੋ ਅਤੇ ਬੈਕਅੱਪ ਲਓ</string>
+    <string name="wizard_backup_help">ਇਹਨਾਂ ਸੈਟਿੰਗਾਂ ਨੂੰ ਸਥਾਨਕ ਤੌਰ \'ਤੇ ਜਾਂ Telegram ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਕਰੋ, ਜਾਂ ਹੋਮ ਸੈੱਟਅੱਪ \'ਤੇ ਜਾਰੀ ਰੱਖੋ।</string>
+    <string name="wizard_skip_backup">ਬੈਕਅੱਪ ਛੱਡੋ</string>
+    <string name="wizard_cloud_unavailable">Telegram ਕਲਾਊਡ ਬੈਕਅੱਪ ਇਸ ਬਿਲਡ \'ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
+    <string name="wizard_stay_couchy">Couchy ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ ਲਾਂਚਰ ਵਜੋਂ ਰੱਖੋ</string>
+    <string name="wizard_return_stock">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ \'ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="wizard_fire_confirm_home">ਜਦੋਂ ਤੁਸੀਂ ਰਿਮੋਟ \'ਤੇ ਹੋਮ ਬਟਨ ਦਬਾਉਂਦੇ ਹੋ ਤਾਂ ਕਿਹੜਾ ਲਾਂਚਰ ਖੁੱਲ੍ਹਦਾ ਹੈ?</string>
+    <string name="wizard_fire_return_stock_help">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ Home on Fire ਖੋਲ੍ਹੋ ਅਤੇ Replace Home ਨੂੰ ਅਯੋਗ ਕਰੋ।</string>
 </resources>
