@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Fidio ṣiṣanwọle</string>
     <string name="cat_games">Awọn ere</string>
     <string name="cat_music">Orin</string>
     <string name="cat_apps">Awọn ohun elo</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Ọganjọ</string>
     <string name="wp_aurora">Aurora</string>
     <string name="wp_sunset">Iwọoorun</string>
     <string name="wp_deep">Jin</string>
     <string name="wp_charcoal">Eedu</string>
-
     <!-- Common -->
     <string name="done">Ti ṣe</string>
     <string name="save">Fipamọ</string>
@@ -22,12 +19,10 @@
     <string name="back">Pada</string>
     <string name="off">Paa</string>
     <string name="minutes_short">%1$d min</string>
-
     <!-- Status bar -->
     <string name="cd_network">Nẹtiwọọki</string>
     <string name="cd_settings">Eto</string>
     <string name="cd_weather">Oju ojo</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Ṣii</string>
     <string name="menu_reorder">Yi app ibere</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Pa ohun elo naa</string>
     <string name="menu_app_info">Alaye app</string>
     <string name="menu_uninstall">Yọ kuro</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Ko le ṣii app</string>
     <string name="toast_no_launchable">App ko ni iboju ifilọlẹ</string>
     <string name="toast_no_store">Ile itaja ohun elo ko si - fi ohun elo naa sori ẹrọ pẹlu ọwọ</string>
     <string name="toast_no_picker">Ko si ohun elo oluyan faili ti o wa</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Eto</string>
     <string name="group_content">Akoonu</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Ko le ṣe fifuye lati Telegram</string>
     <string name="toast_cloud_load_missing">Ko si Couchy afẹyinti ri ni Telegram Awọn ifiranṣẹ ti a fipamọ</string>
     <string name="item_about">Nipa</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Ìfilélẹ</string>
     <string name="accent_color">Awọ arosọ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Deede</string>
     <string name="size_l">Tobi</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ṣe ifilọlẹ · Alaye app ⓘ · awọn aifi sipo</string>
     <string name="no_section">ko si apakan</string>
     <string name="hidden_tag">farasin</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Fi apakan kun</string>
     <string name="new_section">New apakan</string>
     <string name="rename_section">Fun lorukọ mii apakan</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Dimming</string>
     <string name="dim_top_bottom">Oke &amp; isalẹ</string>
@@ -200,7 +189,7 @@
     <string name="aerial_src_all">Gbogbo</string>
     <string name="aerial_src_apple">Apu</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Agbegbe %1$d</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Agbegbe %1$d</string>
     <string name="color_gradient">Didiwọn awọ</string>
     <string name="preset_label">Tito awọ</string>
     <string name="pick_video">Yan fidio kan…</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Iboju iboju</string>
     <string name="aerial_install_sub">Ko fi sii - gba lati Play itaja</string>
     <string name="aerial_open_sub">Ṣii app lati ṣakoso awọn fidio ati eto rẹ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Ṣe afihan ọpa ipo</string>
     <string name="show_statusbar_sub">Nigbati o ba farapamọ, tẹ Soke lati ori ila oke lati fi han (MENU tun ṣi eto)</string>
@@ -296,7 +284,6 @@
     <string name="icon_pack_none">Ko si (lo aami app kọọkan)</string>
     <string name="icon_pack_match_count">Awọn ibaamu %1$d ti awọn ohun elo %2$d.</string>
     <string name="icon_pack_empty">Ko si awọn akopọ aami ti a rii. Fi ọkan sori ẹrọ lati F-Droid tabi ibomiiran, lẹhinna pada wa nibi.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Ẹya 1.0</string>
     <string name="about_desc">Iwọn iwuwo fẹẹrẹ, ifilọlẹ iboju kan fun Android TV ati Google TV. Ko si ipolowo, ko si ipasẹ, ko si awọn iṣẹ abẹlẹ.</string>
@@ -307,7 +294,6 @@
     <string name="rerun_wizard">Ṣiṣe oluṣeto iṣeto lẹẹkansi</string>
     <string name="rerun_wizard_confirm">Ṣiṣe oluṣeto iṣeto lẹẹkansi?</string>
     <string name="rerun_wizard_sub">Iṣeto ifilọlẹ aiyipada ati awọn imọran ṣiṣe akọkọ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Kaabo si Couchy Launcher</string>
     <string name="wizard_welcome_body">Iwọn iwuwo fẹẹrẹ kan, ifilọlẹ iboju-ọkan: awọn ohun elo rẹ ṣe akojọpọ nipasẹ apakan, iṣẹṣọ ogiri tirẹ, ati ipo ipo mimọ pẹlu aago, nẹtiwọọki ati VPN.</string>
@@ -577,4 +563,49 @@
     <string name="widget_no_scenes">Ko si awọn iwoye ti o wa.</string>
     <string name="widget_scene_connect">Sopọ Home Assistant lati yan iṣẹlẹ kan.</string>
     <string name="widget_scene_activated">Ti mu ṣiṣẹ iwoye.</string>
+    <string name="fire_tv_shortcuts">Fire TV awọn ọna abuja</string>
+    <string name="fire_tv_calibrate_display">Calibrate àpapọ</string>
+    <string name="fire_tv_calibrate_path">Ni awọn eto Fire TV, yan Ifihan &amp; Awọn ohun → Ifihan → Ifihan calibrate.</string>
+    <string name="fire_tv_keyboard_unavailable">Eto ede ọtọtọ fun bọtini itẹwe ti a ṣe sinu ko si lori eyi Fire TV.</string>
+    <string name="fire_tv_screensaver_path">Ninu awọn eto Fire TV, yan Ifihan &amp; Awọn ohun fun awọn aṣayan fifipamọ iboju.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Aago ibaramu</string>
+    <string name="fire_tv_ambient_timeout_path">Yan Eto To ti ni ilọsiwaju → Aago Iriri Ibaramu lati ṣeto nigbati Fire TV wọ Ipo Agbara Kekere.</string>
+    <string name="fire_tv_timeout_unavailable">Eyi Fire TV ko ṣe afihan oju-iwe awọn eto akoko ipari agbara kan.</string>
+    <string name="fire_tv_restart_path">Ninu Mi Fire TV, yan Tun bẹrẹ.</string>
+    <string name="item_fire_tv_settings">Fire TV eto</string>
+    <string name="fire_home_developer_steps">Ti Awọn aṣayan Olùgbéejáde ti wa ni pamọ, ṣii Mi Fire TV → Nipa, yan orukọ ẹrọ, ki o tẹ OK ni igba meje.</string>
+    <string name="fire_home_enable_adb">Mu ADB ṣiṣẹ n ṣatunṣe aṣiṣe</string>
+    <string name="fire_home_adb_steps">Ninu Mi Fire TV → Awọn aṣayan Olùgbéejáde, tan-an ADB Ṣatunkọ, lẹhinna tẹ Pada.</string>
+    <string name="fire_home_install">Ṣe igbasilẹ ati fi sori ẹrọ Home on Fire</string>
+    <string name="fire_home_download">Ṣe igbasilẹ Home on Fire</string>
+    <string name="fire_home_allow_install">Ni awọn eto Fire TV, gba Couchy laaye lati fi awọn ohun elo aimọ sori ẹrọ, lẹhinna pada si ibi.</string>
+    <string name="fire_home_downloading">Gbigbasilẹ Home on Fire…</string>
+    <string name="fire_home_handoff">Mu iṣẹ iraye ṣiṣẹ, yan Couchy Launcher gẹgẹbi ohun elo ibi-afẹde, ki o tan-an Rọpo Ile.</string>
+    <string name="fire_home_unverified">Couchy ko le jẹrisi ẹda Home on Fire. Fi ifilọlẹ osise sori ẹrọ lati tẹsiwaju.</string>
+    <string name="fire_home_grant_failed">Fire TV ko funni ni igbanilaaye Home on Fire awọn aini.</string>
+    <string name="fire_home_adb_external">Eyi Fire TV ko gba asopọ agbegbe ADB. Lo itọsọna foonu tabi ṣiṣe aṣẹ lati kọmputa ti a ti sopọ lori ADB.</string>
+    <string name="fire_home_installer_done">Lẹhin fifi sori ẹrọ, yan Ti ṣee ninu insitola lati pada si oluṣeto naa.</string>
+    <string name="fire_home_phone_title">Fun igbanilaaye pẹlu foonu rẹ</string>
+    <string name="fire_home_phone_instructions">Ṣe ayẹwo koodu pẹlu foonu lori nẹtiwọki kanna. Tẹle itọsọna naa lati ṣiṣẹ aṣẹ naa, lẹhinna yan Ti ṣee Nibi.</string>
+    <string name="fire_home_phone_unavailable">Itọsọna foonu nilo agbegbe Wi-Fi tabi asopọ Ethernet. O le ṣiṣe aṣẹ yii lati kọnputa ti a ti sopọ lori ADB, lẹhinna yan Ti ṣee.</string>
+    <string name="fire_home_phone_qr">QR koodu fun Home on Fire foonu guide</string>
+    <string name="fire_home_grant_pending">Awọn igbanilaaye ti wa ni ṣi sonu. Ṣiṣe aṣẹ lori eyi Fire TV, lẹhinna yan Ti ṣee lẹẹkansi.</string>
+    <string name="fire_home_try_on_tv">Gbiyanju lori TV yii</string>
+    <string name="fire_home_open">Ṣii Home on Fire</string>
+    <string name="fire_home_guide_title">Ṣeto Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Ṣeto Home on Fire</string>
+    <string name="fire_home_guide_intro">Tọju foonu rẹ ati Fire TV lori nẹtiwọki kanna. Fi oluṣeto Couchy ṣii ki o rii daju pe Home on Fire ti fi sii ati pe ADB n ṣatunṣe aṣiṣe wa ni titan.</string>
+    <string name="fire_home_guide_install">Fi sori ẹrọ atvTools lori foonu rẹ.</string>
+    <string name="fire_home_guide_connect">Ṣii atvTools ko si yan Fire TV rẹ. Ti ko ba han, fi sii pẹlu lilo adirẹsi yii:</string>
+    <string name="fire_home_guide_address">Lo adirẹsi IP ti o han ni awọn eto Fire TV ati ibudo 5555.</string>
+    <string name="fire_home_guide_authorize">Lori TV, yan Gba laaye ti Fire TV ba beere lati fun laṣẹ n ṣatunṣe aṣiṣe. Lori iPhone, gba atvTools laaye lati wọle si nẹtiwọọki agbegbe ti o ba ṣetan.</string>
+    <string name="fire_home_guide_run">Ni atvTools, ṣii Shell, lẹẹmọ aṣẹ yii, ki o si ṣiṣẹ.</string>
+    <string name="fire_home_guide_copy">Daakọ pipaṣẹ</string>
+    <string name="fire_home_guide_copied">Ti daakọ.</string>
+    <string name="fire_home_guide_manual_copy">Fọwọkan mọlẹ pipaṣẹ ti o yan, lẹhinna tẹ Daakọ ni kia kia.</string>
+    <string name="fire_home_guide_finish">Lori TV, yan Ti ṣee. Nigbati Couchy ba jẹrisi igbanilaaye, yan Ṣii Home on Fire, mu iṣẹ iraye si, ko si yan Couchy Launcher gẹgẹbi ohun elo ibi-afẹde.</string>
+    <string name="show_tv_inputs">Ṣe afihan awọn igbewọle tẹlifisiọnu</string>
+    <string name="tv_inputs">Awọn igbewọle tẹlifisiọnu</string>
+    <string name="tv_input_open_failed">Lo bọtini Input lori isakoṣo latọna jijin TV rẹ lati ṣii orisun yii.</string>
 </resources>

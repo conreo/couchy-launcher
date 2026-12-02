@@ -48,9 +48,8 @@ internal object BetaDiagnostics {
         val app = context.applicationContext
         scope.launch {
             val file = logFile(app)
-            runCatching {
-                synchronized(lock) { file.writeText("") }
-            }
+            // Keep the bounded log across process restarts so a launcher restart
+            // does not erase the events leading up to a rendering failure.
             for (event in events) {
                 delay(350)
                 val batch = buildString {

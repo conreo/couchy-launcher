@@ -36,9 +36,11 @@ import androidx.compose.runtime.produceState
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.draw.clip
@@ -147,6 +149,7 @@ internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display
 internal fun SettingsSheet(
     config: LauncherConfig,
     smartHomeWidgetCapacity: Int,
+    hasTvInputs: Boolean,
     apps: List<AppEntry>,
     iconPacks: List<IconPackInfo>,
     store: ConfigStore,
@@ -190,9 +193,9 @@ internal fun SettingsSheet(
             runCatching { SmbProfiles.matching(context, config.smbSetup) }.getOrNull()
         }
     }
-    var screen by remember { mutableStateOf(initialScreen) }
+    var screen by rememberSaveable { mutableStateOf(initialScreen) }
     LaunchedEffect(screen) { BetaDiagnostics.event("Settings page=$screen") }
-    var settingsReturnTo by remember { mutableStateOf(if (initialScreen == SettingsScreen.Main) SettingsScreen.Apps else initialScreen) }
+    var settingsReturnTo by rememberSaveable { mutableStateOf(if (initialScreen == SettingsScreen.Main) SettingsScreen.Apps else initialScreen) }
     val mainMenuScroll = rememberScrollState()
     fun openSettings(target: SettingsScreen) {
         settingsReturnTo = target
@@ -352,14 +355,30 @@ internal fun SettingsSheet(
     Dialog(
         onDismissRequest = {
             when {
-                smbSetupFromPicker != null -> returnToWallpaperPicker()
-                screen != SettingsScreen.Main -> screen = SettingsScreen.Main
-                else -> onDismiss()
+                smbSetupFromPicker != null -> {
+                    BetaDiagnostics.event("Settings dismiss page=$screen destination=WallpaperPicker")
+                    returnToWallpaperPicker()
+                }
+                screen != SettingsScreen.Main -> {
+                    BetaDiagnostics.event("Settings dismiss page=$screen destination=Main")
+                    screen = SettingsScreen.Main
+                }
+                else -> {
+                    BetaDiagnostics.event("Settings dismiss page=Main destination=Home")
+                    onDismiss()
+                }
             }
         },
         properties = DialogProperties(usePlatformDefaultWidth = false),
     ) {
         FillDialogWindow()
+        val generation = LocalHomeArtworkGeneration.current
+        if (BetaDiagnostics.enabled) {
+            val focused = androidx.compose.ui.platform.LocalWindowInfo.current.isWindowFocused
+            LaunchedEffect(focused, screen, generation) {
+                BetaDiagnostics.event("Settings window focus=$focused page=$screen generation=$generation")
+            }
+        }
         // A Dialog spawns its own window that re-provides the platform density,
         // so the launcher's ScaledUi doesn't reach here — re-apply it. The
         // dialog's LocalConfiguration is the real (unscaled) device width.
@@ -371,6 +390,10 @@ internal fun SettingsSheet(
                 modifier = Modifier
                     .width(440.dp)
                     .fillMaxHeight()
+                    .then(if (BetaDiagnostics.enabled) Modifier.drawWithContent {
+                        drawContent()
+                        BetaDiagnostics.artworkDrawn("settings/$screen", generation, size.width.toInt(), size.height.toInt())
+                    } else Modifier)
                     // Same held-button guard as MenuDialog: swallow every select
                     // event, including the first key-up, until the long-press
                     // that opened this sheet has been fully released once.
@@ -485,6 +508,7 @@ internal fun SettingsSheet(
                     )
                     SettingsScreen.StatusBar -> StatusBarScreen(
                         config = config,
+                        hasTvInputs = hasTvInputs,
                         apps = apps,
                         store = store,
                         onBack = { screen = SettingsScreen.Main },
@@ -739,12 +763,16 @@ private fun MainScreen(
         SettingsItem(
             onClick = onAndroidShortcuts,
             modifier = focusFor(SettingsScreen.AndroidShortcuts),
-            headlineContent = { Text(stringResource(R.string.android_shortcuts)) },
+            headlineContent = {
+                Text(stringResource(if (Actions.isFireTv(context)) R.string.fire_tv_shortcuts else R.string.android_shortcuts))
+            },
             leadingContent = { Icon(AppIcons.Shortcut, contentDescription = null) },
         )
         SettingsItem(
             onClick = { Actions.openSystemSettings(context) },
-            headlineContent = { Text(stringResource(R.string.item_android_settings)) },
+            headlineContent = {
+                Text(stringResource(if (Actions.isFireTv(context)) R.string.item_fire_tv_settings else R.string.item_android_settings))
+            },
             leadingContent = { Icon(AppIcons.Gear, contentDescription = null) },
         )
         if (updatePrompt != null) {
@@ -1547,6 +1575,7 @@ private fun LanguageScreen(
 @Composable
 private fun StatusBarScreen(
     config: LauncherConfig,
+    hasTvInputs: Boolean,
     apps: List<AppEntry>,
     store: ConfigStore,
     onBack: () -> Unit,
@@ -1587,6 +1616,14 @@ private fun StatusBarScreen(
                 steps = DATE_FORMATS.size,
                 current = idx,
                 onSelect = { v -> scope.launch { store.update { it.copy(dateFormat = v) } } },
+            )
+        }
+        if (hasTvInputs) {
+            SettingsItem(
+                onClick = { scope.launch { store.update { it.copy(showTvInputs = !it.showTvInputs) } } },
+                headlineContent = { Text(stringResource(R.string.show_tv_inputs)) },
+                leadingContent = { Icon(AppIcons.TvInputs, contentDescription = null) },
+                trailingContent = { CheckMark(checked = config.showTvInputs) },
             )
         }
         SettingsItem(

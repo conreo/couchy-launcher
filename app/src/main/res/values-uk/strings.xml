@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Потокове відео</string>
     <string name="cat_games">Ігри</string>
     <string name="cat_music">музика</string>
     <string name="cat_apps">програми</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">опівночі</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Захід сонця</string>
     <string name="wp_deep">Глибокий</string>
     <string name="wp_charcoal">Деревне вугілля</string>
-
     <!-- Common -->
     <string name="done">Готово</string>
     <string name="save">зберегти</string>
@@ -22,12 +19,10 @@
     <string name="back">Назад</string>
     <string name="off">Вимкнено</string>
     <string name="minutes_short">%1$d хв</string>
-
     <!-- Status bar -->
     <string name="cd_network">Мережа</string>
     <string name="cd_settings">Налаштування</string>
     <string name="cd_weather">Погода</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">відкритий</string>
     <string name="menu_reorder">Змінити порядок програм</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Закрийте програму</string>
     <string name="menu_app_info">Інформація про додаток</string>
     <string name="menu_uninstall">Видалити</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Не вдалося відкрити програму</string>
     <string name="toast_no_launchable">Додаток не має екрана для запуску</string>
     <string name="toast_no_store">Магазин додатків недоступний — установіть додаток вручну</string>
     <string name="toast_no_picker">Немає доступної програми вибору файлів</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Налаштування</string>
     <string name="group_content">Зміст</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Не вдалося завантажити з Telegram</string>
     <string name="toast_cloud_load_missing">У збережених повідомленнях Telegram не знайдено резервної копії Couchy.</string>
     <string name="item_about">про</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Макет</string>
     <string name="accent_color">Акцентний колір</string>
@@ -172,17 +164,14 @@
     <string name="size_n">нормальний</string>
     <string name="size_l">Великий</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK запускає · ⓘ інформація про додаток · видалення кошика</string>
     <string name="no_section">немає розділу</string>
     <string name="hidden_tag">прихований</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Додати розділ</string>
     <string name="new_section">Новий розділ</string>
     <string name="rename_section">Перейменувати розділ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">затемнення</string>
     <string name="dim_top_bottom">Верх і низ</string>
@@ -200,7 +189,7 @@
     <string name="aerial_src_all">Усі</string>
     <string name="aerial_src_apple">Яблуко</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Спільнота %1$d</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Спільнота %1$d</string>
     <string name="color_gradient">Градієнт кольору</string>
     <string name="preset_label">Попереднє налаштування кольору</string>
     <string name="pick_video">Виберіть відео…</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Заставка</string>
     <string name="aerial_install_sub">Не встановлено — завантажте його з Play Store</string>
     <string name="aerial_open_sub">Відкрийте програму, щоб керувати її відео та налаштуваннями</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Показати рядок стану</string>
     <string name="show_statusbar_sub">Коли приховано, натисніть «Вгору» з верхнього рядка, щоб відкрити його (МЕНЮ також відкриває налаштування)</string>
@@ -296,7 +284,6 @@
     <string name="icon_pack_none">Немає (використовуйте власну піктограму кожної програми)</string>
     <string name="icon_pack_match_count">Збігається з програмами %1$d із %2$d.</string>
     <string name="icon_pack_empty">Пакетів значків не знайдено. Встановіть його з F-Droid або з іншого місця, а потім поверніться сюди.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Версія 1.0</string>
     <string name="about_desc">Легка програма запуску з одним екраном для Android TV і Google TV. Ні реклами, ні відстеження, ні фонових служб.</string>
@@ -307,7 +294,6 @@
     <string name="rerun_wizard">Знову запустіть майстер налаштування</string>
     <string name="rerun_wizard_confirm">Знову запустити майстер налаштування?</string>
     <string name="rerun_wizard_sub">Налаштування програми запуску за замовчуванням і поради щодо першого запуску</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Ласкаво просимо до Couchy Launcher</string>
     <string name="wizard_welcome_body">Легка програма запуску на одному екрані: ваші програми згруповані за розділами, ваші власні шпалери та чистий рядок стану з годинником, мережею та VPN.</string>
@@ -577,4 +563,49 @@
     <string name="widget_no_scenes">Немає доступних сцен.</string>
     <string name="widget_scene_connect">Підключіть Home Assistant, щоб вибрати сцену.</string>
     <string name="widget_scene_activated">Сцена активована.</string>
+    <string name="fire_tv_shortcuts">Fire TV ярлики</string>
+    <string name="fire_tv_calibrate_display">Відкалібрувати дисплей</string>
+    <string name="fire_tv_calibrate_path">У налаштуваннях Fire TV виберіть Дисплей і звуки → Дисплей → Калібрувати дисплей.</string>
+    <string name="fire_tv_keyboard_unavailable">Окремі налаштування мови для вбудованої клавіатури недоступні на цьому Fire TV.</string>
+    <string name="fire_tv_screensaver_path">У налаштуваннях Fire TV виберіть «Дисплей і звуки» для параметрів заставки.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Тайм-аут середовища</string>
+    <string name="fire_tv_ambient_timeout_path">Виберіть Додаткові параметри → Тайм-аут навколишнього середовища, щоб установити, коли Fire TV переходить у режим низького енергоспоживання.</string>
+    <string name="fire_tv_timeout_unavailable">Цей Fire TV не відкриває сторінку налаштувань часу очікування живлення.</string>
+    <string name="fire_tv_restart_path">У My Fire TV виберіть Restart.</string>
+    <string name="item_fire_tv_settings">налаштування Fire TV.</string>
+    <string name="fire_home_developer_steps">Якщо Параметри розробника приховані, відкрийте My Fire TV → About, виберіть назву пристрою та натисніть OK сім разів.</string>
+    <string name="fire_home_enable_adb">Увімкнути налагодження ADB.</string>
+    <string name="fire_home_adb_steps">У розділі «Мої Fire TV → Параметри розробника» увімкніть «Налагодження ADB», а потім натисніть «Назад».</string>
+    <string name="fire_home_install">Завантажте та встановіть Home on Fire</string>
+    <string name="fire_home_download">Завантажити Home on Fire</string>
+    <string name="fire_home_allow_install">У налаштуваннях Fire TV дозвольте Couchy встановлювати невідомі програми, а потім поверніться сюди.</string>
+    <string name="fire_home_downloading">Завантаження Home on Fire…</string>
+    <string name="fire_home_handoff">Увімкніть службу доступності, виберіть Couchy Launcher як цільову програму та ввімкніть Replace Home.</string>
+    <string name="fire_home_unverified">Couchy не вдалося перевірити цю копію Home on Fire. Установіть офіційний випуск, щоб продовжити.</string>
+    <string name="fire_home_grant_failed">Fire TV не надав дозволу, необхідного Home on Fire.</string>
+    <string name="fire_home_adb_external">Цей Fire TV не прийняв локальне з’єднання ADB. Скористайтеся телефонним довідником або запустіть команду з комп’ютера, підключеного через ADB.</string>
+    <string name="fire_home_installer_done">Після встановлення виберіть «Готово» у програмі встановлення, щоб повернутися до майстра.</string>
+    <string name="fire_home_phone_title">Надайте дозвіл за допомогою телефону</string>
+    <string name="fire_home_phone_instructions">Відскануйте код за допомогою телефону в тій же мережі. Дотримуйтеся вказівок, щоб виконати команду, а потім виберіть «Готово».</string>
+    <string name="fire_home_phone_unavailable">Для телефонного довідника потрібне локальне з’єднання Wi-Fi або Ethernet. Ви можете запустити цю команду з комп’ютера, підключеного через ADB, а потім вибрати «Готово».</string>
+    <string name="fire_home_phone_qr">Код QR для телефонного посібника Home on Fire.</string>
+    <string name="fire_home_grant_pending">Дозвіл досі відсутній. Виконайте команду на цьому Fire TV, а потім знову виберіть «Готово».</string>
+    <string name="fire_home_try_on_tv">Спробуйте цей телевізор</string>
+    <string name="fire_home_open">Відкрити Home on Fire</string>
+    <string name="fire_home_guide_title">Налаштувати Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Налаштувати Home on Fire</string>
+    <string name="fire_home_guide_intro">Тримайте ваш телефон і Fire TV в одній мережі. Залиште майстер Couchy відкритим і переконайтеся, що Home on Fire встановлено, а ADB Debugging увімкнено.</string>
+    <string name="fire_home_guide_install">Встановіть atvTools на свій телефон.</string>
+    <string name="fire_home_guide_connect">Відкрийте atvTools і виберіть свій Fire TV. Якщо він не відображається, додайте його за цією адресою:</string>
+    <string name="fire_home_guide_address">Використовуйте адресу IP, указану в налаштуваннях Fire TV, і порт 5555.</string>
+    <string name="fire_home_guide_authorize">На телевізорі виберіть «Дозволити», якщо Fire TV просить авторизувати налагодження. На iPhone дозвольте atvTools отримати доступ до локальної мережі, якщо буде запропоновано.</string>
+    <string name="fire_home_guide_run">У atvTools відкрийте Shell, вставте цю команду та запустіть її.</string>
+    <string name="fire_home_guide_copy">Копіювати команду</string>
+    <string name="fire_home_guide_copied">Скопійовано.</string>
+    <string name="fire_home_guide_manual_copy">Натисніть і утримуйте вибрану команду, а потім торкніть «Копіювати».</string>
+    <string name="fire_home_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Відкрити Home on Fire, увімкніть його службу доступності та виберіть Couchy Launcher як цільову програму.</string>
+    <string name="show_tv_inputs">Показати телевізійні входи</string>
+    <string name="tv_inputs">Телевізійні входи</string>
+    <string name="tv_input_open_failed">Використовуйте кнопку Input на пульті дистанційного керування телевізора, щоб відкрити це джерело.</string>
 </resources>

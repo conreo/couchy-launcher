@@ -15,15 +15,21 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.TimeoutCancellationException
 
 object Actions {
+    private const val FIRE_TV_FEATURE = "amazon.hardware.fire_tv"
+    internal fun isFireTv(context: Context): Boolean =
+        context.packageManager.hasSystemFeature(FIRE_TV_FEATURE)
+
+    private fun launchIntent(context: Context, pkg: String): Intent? {
+        val pm = context.packageManager
+        return pm.getLeanbackLaunchIntentForPackage(pkg) ?: pm.getLaunchIntentForPackage(pkg)
+    }
 
     fun toast(context: Context, msg: String) {
         Toast.makeText(context, msg, Toast.LENGTH_SHORT).show()
     }
 
     fun launchApp(context: Context, pkg: String) {
-        val pm = context.packageManager
-        val intent = pm.getLeanbackLaunchIntentForPackage(pkg)
-            ?: pm.getLaunchIntentForPackage(pkg)
+        val intent = launchIntent(context, pkg)
         if (intent != null) {
             runCatching { context.startActivity(intent) }
                 .onSuccess { BetaDiagnostics.event("App launch intent dispatched") }
@@ -113,6 +119,10 @@ object Actions {
     private val packageName = Regex("[a-zA-Z0-9_]+(?:\\.[a-zA-Z0-9_]+)+")
 
     fun openScreenPositionSettings(context: Context) {
+        if (isFireTv(context)) {
+            if (!openFireTvSection(context, "com.amazon.device.settings.action.VIDEO_OVERSCAN")) openSystemSettings(context)
+            return
+        }
         val amlogicDisplaySettings = Intent().setClassName(
             "com.droidlogic.tv.settings", "com.droidlogic.tv.settings.more.MorePrefFragmentActivity",
         )
@@ -123,6 +133,13 @@ object Actions {
     }
 
     fun openGboardLanguages(context: Context) {
+        if (isFireTv(context)) {
+            val intent = fireTvKeyboardSettingsIntent(context)
+            if (intent == null || !tryOpenSettings(context, intent)) {
+                toast(context, context.getString(R.string.fire_tv_keyboard_unavailable))
+            }
+            return
+        }
         val gboard = context.getSystemService(InputMethodManager::class.java)
             ?.inputMethodList?.firstOrNull { it.packageName == "com.google.android.inputmethod.latin" }
         if (gboard != null) {
@@ -134,7 +151,27 @@ object Actions {
         if (!tryOpenSettings(context, Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))) openSystemSettings(context)
     }
 
+    internal fun hasFireTvKeyboardSettings(context: Context): Boolean = fireTvKeyboardSettingsIntent(context) != null
+
+    private fun fireTvKeyboardSettingsIntent(context: Context): Intent? {
+        val stock = context.getSystemService(InputMethodManager::class.java)
+            ?.inputMethodList?.firstOrNull { it.packageName == "com.amazon.tv.ime" } ?: return null
+        val settings = stock.settingsActivity ?: return null
+        val intent = Intent().setClassName(stock.packageName, settings)
+        val activity = intent.resolveActivityInfo(context.packageManager, 0) ?: return null
+        if (!activity.exported) return null
+        val permission = activity.permission
+        if (permission != null && context.checkSelfPermission(permission) != android.content.pm.PackageManager.PERMISSION_GRANTED) return null
+        return intent
+    }
+
     fun openScreensaverSettings(context: Context) {
+        if (isFireTv(context)) {
+            if (!tryOpenSettings(context, fireAmbientSettingsIntent()) &&
+                !openFireTvSection(context, Settings.ACTION_DREAM_SETTINGS)
+            ) openSystemSettings(context)
+            return
+        }
         val tvPicker = Intent().setClassName(
             "com.android.tv.settings", "com.android.tv.settings.device.display.daydream.DaydreamActivity"
         )
@@ -146,8 +183,21 @@ object Actions {
     }
 
     /** The TV can expose a native timeout activity on vendor firmware. */
-    fun openPowerTimeoutSettings(context: Context): Boolean =
-        tryOpenSettings(context, Intent("android.settings.ENERGY_SAVER_SETTINGS"))
+    fun openPowerTimeoutSettings(context: Context): Boolean {
+        val action = "android.settings.ENERGY_SAVER_SETTINGS"
+        if (!isFireTv(context)) return tryOpenSettings(context, Intent(action))
+        return tryOpenSettings(context, fireAmbientSettingsIntent()) || openFireTvSection(context, action)
+    }
+
+    internal fun hasFireAmbientSettings(context: Context): Boolean =
+        fireAmbientSettingsIntent().resolveActivity(context.packageManager) != null
+
+    private fun fireAmbientSettingsIntent() =
+        Intent("com.amazon.tv.ftvambient.action.SETTINGS").setPackage("com.amazon.tv.ftvambient")
+
+    internal fun openFireTvDeviceSettings(context: Context) {
+        if (!openFireTvSection(context, "com.amazon.device.settings.action.DEVICE")) openSystemSettings(context)
+    }
 
     private fun tryOpenSettings(context: Context, intent: Intent): Boolean {
         val route = intent.action ?: intent.component?.shortClassName.orEmpty()
@@ -165,16 +215,40 @@ object Actions {
     }
 
     fun openDebuggingSettings(context: Context) {
-        if (!tryOpenSettings(context, Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS))) openSystemSettings(context)
+        if (settingsIntents(context, Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS).none { tryOpenSettings(context, it) }) {
+            openSystemSettings(context)
+        }
     }
 
     fun openSystemSettings(context: Context) {
-        runCatching { context.startActivity(Intent(Settings.ACTION_SETTINGS)) }
-            .onSuccess { BetaDiagnostics.event("Android system settings opened") }
-            .onFailure { BetaDiagnostics.failure("Android system settings", it) }
+        if (settingsIntents(context, Settings.ACTION_SETTINGS).none { tryOpenSettings(context, it) }) {
+            toast(context, context.getString(R.string.toast_cannot_open))
+        }
     }
 
+    internal fun settingsIntents(context: Context, action: String): List<Intent> {
+        if (!isFireTv(context)) return listOf(action, Settings.ACTION_SETTINGS).distinct().map { Intent(it) }
+
+        if (action == Settings.ACTION_SETTINGS) {
+            // The generic action may bounce to Home or resolve to a CTS stub.
+            return listOf(Intent().setClassName("com.amazon.tv.launcher", "com.amazon.tv.launcher.ui.MainSettingsActivity"))
+        }
+
+        val routes = listOf(action, Settings.ACTION_DEVICE_INFO_SETTINGS, Settings.ACTION_WIFI_SETTINGS).distinct()
+        return routes.flatMap(::fireTvSectionIntents)
+    }
+
+    private fun fireTvSectionIntents(action: String): List<Intent> =
+        listOf("com.amazon.tv.settings.v2", "com.amazon.tv.settings").map { Intent(action).setPackage(it) }
+
+    private fun openFireTvSection(context: Context, action: String): Boolean =
+        fireTvSectionIntents(action).any { tryOpenSettings(context, it) }
+
     fun openNetworkSettings(context: Context) {
+        if (isFireTv(context)) {
+            if (!openFireTvSection(context, Settings.ACTION_WIFI_SETTINGS)) openSystemSettings(context)
+            return
+        }
         runCatching { context.startActivity(Intent(Settings.ACTION_WIFI_SETTINGS)) }
             .onFailure { openSystemSettings(context) }
     }

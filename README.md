@@ -4,7 +4,7 @@
 
 # Couchy Launcher
 
-**A fast, private, one-screen home launcher for Android TV & Google TV.**
+**A fast, private, one-screen home launcher for Android TV, Google TV, and compatible Fire TV devices.**
 
 ![License](https://img.shields.io/badge/license-GPLv3-blue)
 ![Platform](https://img.shields.io/badge/Android%20TV%20·%20Google%20TV-3DDC84?logo=android&logoColor=white)
@@ -47,9 +47,9 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
 - **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
-- **69 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
+- **72 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
 - **Adjustable** - icon size, spacing, corner roundness, interface scale, dimming, and an optional glass status-bar panel.
-- **Status row** - clock, network state, optional VPN button, and an opt-in weather chip (Open-Meteo, no key/account/ads).
+- **Status row** - clock, network state, optional VPN and TV input buttons, and an opt-in weather chip (Open-Meteo, no key/account/ads).
 - **Reskin any app** - rename it, or swap in a custom icon/banner; or apply an installed Nova/ADW-compatible icon pack (e.g. ProjectivyIconPack) to every app that ships no banner.
 - **D-pad only** - text entry happens only inside dialogs.
 
@@ -63,10 +63,10 @@ Fresh installations use the built-in aerial video wallpapers by default. They st
 
 ## Requirements
 
-- **Android TV or Google TV** (requires the `leanback` feature — it won't install on phones/tablets).
+- **Android TV, Google TV, or a compatible Fire TV** (requires the `leanback` feature — it won't install on phones/tablets).
 - **Android 9 (Pie/API 28) or newer** - Android TV and Google TV devices on supported Android versions.
 - **ARM (32- or 64-bit), x86 or x86_64** - one universal APK covers these architectures. The launcher, local backups and Telegram integration all require **Android 9/API 28 or newer**.
-- **No dependencies** - no companion app and **no Google Play Services** required; runs on AOSP boxes too.
+- **No Google Play Services required.** Couchy also runs on AOSP devices. Replacing the Home launcher on Fire TV uses Home on Fire.
 - Driven entirely by the **remote / D-pad**; no touchscreen needed.
 
 ---
@@ -118,7 +118,7 @@ Include any title or logo you want displayed in the preview artwork. Publish the
 
 ## Install
 
-Couchy Launcher requires Android TV or Google TV running **Android 9 (API 28) or newer**.
+Couchy Launcher requires **Android 9 (API 28) or newer**. For compatible Fire OS 7 and 8 devices, see [Fire TV setup](#fire-tv-setup).
 
 [Download the latest signed APK](https://github.com/dikodahan/couchy-launcher/releases/latest/download/Couchy-Launcher.apk).
 
@@ -155,6 +155,16 @@ Use **Download** to save an APK to the TV’s Downloads folder, **Install** to o
 Each `adbCommands` entry needs a `name` object with an English `en` label and either a `command` string or consecutive fields named `command1`, `command2`, and so on (up to 32). Use the shell command by itself, for example `getprop ro.build.version.release`. Additional names use language tags such as `he`, `es`, or `pt-BR`. Couchy tries the selected language and its more general tag before falling back to English.
 
 Commands appear under **ADB Commands** with the built-in terminal icon. Select an action to review its exact commands, then choose **Run command**. Couchy runs each step in numeric order in its own shell and stops at the first failure. Changes made by completed steps stay in effect. Commands run on that TV with Android’s ADB shell permissions. Enable network ADB debugging and approve Couchy when Android prompts. Review commands from hosted catalogs before running them.
+
+## Fire TV setup
+
+On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+
+Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
+
+In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+
+Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
 
 ## Set or switch the Home launcher
 
@@ -249,6 +259,10 @@ When weather is enabled, Open-Meteo is the primary forecast provider. If the for
 3. Open **Settings → Wallpaper** and choose **Pick a photo**, **Pick a video**, or the **Pick a folder** option beneath either one. Select **SMB storage**, then your connection name. Browse the thumbnails and check the files you want, or open a folder and choose **Use this folder**. Couchy shuffles the selected media and plays video wallpapers muted.
 
 Local and Telegram backups include the SMB setup, saved password, and wallpaper selection. Treat backup files as sensitive. Couchy checks the connection after restore and offers to reconnect if the saved credentials no longer work or an older backup did not include the password. Couchy connects to SMB 2.0.2 or 2.1 shares.
+
+## TV inputs
+
+On compatible Android TV and Google TV sets, turn on **Settings → Status bar → Show TV Inputs**. Open the new tray icon to pick a source. Couchy uses your TV's custom source names when available and hands the selection to the system TV app. If the setting is missing, your device did not report compatible inputs. [TV Inputs illustrated guide](docs/wiki/Status-Bar-and-Weather.md#switch-tv-inputs)
 
 ## Android shortcuts
 

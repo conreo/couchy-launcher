@@ -91,6 +91,8 @@ fun StatusBar(
     settingsFocus: FocusRequester? = null,
     smartHomeFocus: FocusRequester? = null,
     onSmartHomeClick: (() -> Unit)? = null,
+    onTvInputsClick: (() -> Unit)? = null,
+    tvInputsFocus: FocusRequester? = null,
 ) {
     // Optional glass panel behind the icon cluster — same look as the dock
     // panel, corners follow the roundness setting.
@@ -115,6 +117,15 @@ fun StatusBar(
         if (onUpdateClick != null) UpdateBell(onUpdateClick)
         if (weather != null || weatherPlaceholder != null) {
             WeatherChip(weather, weatherPlaceholder, weatherDisplay, onWeatherClick, onWeatherLongClick)
+        }
+        if (onTvInputsClick != null) {
+            StatusIcon(
+                icon = AppIcons.TvInputs,
+                active = true,
+                contentDescription = stringResource(R.string.tv_inputs),
+                onClick = onTvInputsClick,
+                modifier = tvInputsFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
+            )
         }
         if (showVpn) {
             StatusIcon(

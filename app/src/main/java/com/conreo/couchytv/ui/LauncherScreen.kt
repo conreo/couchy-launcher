@@ -55,6 +55,7 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -88,6 +89,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.repeatOnLifecycle
+import androidx.lifecycle.withResumed
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
@@ -105,6 +107,7 @@ import com.conreo.couchytv.data.AppRepository
 import com.conreo.couchytv.data.AerialVideoCache
 import com.conreo.couchytv.data.AerialLoadErrorPolicy
 import com.conreo.couchytv.data.BetaDiagnostics
+import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.hasLocalVideoWallpaper
 import com.conreo.couchytv.data.hasWallpaperVideoAccess
 import com.conreo.couchytv.data.hasWallpaperMediaAccess
@@ -143,6 +146,7 @@ import com.conreo.couchytv.data.WeatherRepository
 import com.conreo.couchytv.data.networkStatusFlow
 import com.conreo.couchytv.data.glassTintAlpha
 import com.conreo.couchytv.data.resolveGlassStyle
+import com.conreo.couchytv.data.tvInputsFlow
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.flowOn
@@ -383,7 +387,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     useInitialIpLocation = useInitialIpLocation,
                     onChooseLanguage = { language -> store.update { it.copy(language = language) } },
                     onConfigureWeather = store::saveSetupWeather,
-                    onDone = { pressHome, vpnPackage ->
+                    onDone = { pressHome, vpnPackage, openHomeOnFire ->
                         if (!savingSetup) {
                             savingSetup = true
                             scope.launch {
@@ -399,6 +403,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                     // Commit setup before asking the user to press that button.
                                     BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome vpnConfigured=${vpnPackage != null}")
                                     if (pressHome) pressHomeAtTick = homeIntentTick
+                                    if (openHomeOnFire) {
+                                        BetaDiagnostics.event("Setup handed off Fire TV Home configuration")
+                                        Actions.launchApp(context, FireHome.PACKAGE)
+                                    }
                                 } catch (_: IOException) {
                                     Actions.toast(context, context.getString(R.string.toast_config_save_failed))
                                 } finally {
@@ -520,13 +528,38 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         menuSectionId = section
         menuFor = app
     }
-    var showSettings by remember { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    var settingsArtworkGeneration by remember { mutableIntStateOf(artworkGeneration) }
+    LaunchedEffect(artworkGeneration) {
+        val wokeFromScreensaver = settingsArtworkGeneration != artworkGeneration
+        settingsArtworkGeneration = artworkGeneration
+        if (wokeFromScreensaver && showSettings && activity != null) {
+            lifecycleOwner.lifecycle.withResumed {
+                if (showSettings) {
+                    // The settings dialog and Home have separate render surfaces. Reloading
+                    // artwork alone cannot replace the surfaces retained across a dream.
+                    BetaDiagnostics.event("Recreating Settings and Home windows after screensaver generation=$artworkGeneration")
+                    activity.recreate()
+                }
+            }
+        }
+    }
+    LaunchedEffect(showSettings) {
+        BetaDiagnostics.event("Settings visible=$showSettings generation=$artworkGeneration")
+    }
     var settingsStartScreen by remember { mutableStateOf(SettingsScreen.Main) }
     var settingsPhotoWidgetSlot by remember { mutableStateOf<Int?>(null) }
     var settingsWidgetSlot by remember { mutableStateOf<Int?>(null) }
     var smartHomeRevision by remember { mutableIntStateOf(0) }
     val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
     var showSmartHome by remember { mutableStateOf(false) }
+    var showTvInputs by remember { mutableStateOf(false) }
+    val tvInputs by remember(context, resumeTick) { tvInputsFlow(context).flowOn(Dispatchers.IO) }
+        .collectAsStateWithLifecycle(initialValue = emptyList())
+    val tvInputsFocus = remember { FocusRequester() }
+    LaunchedEffect(tvInputs.isEmpty(), config.showTvInputs, config.showStatusBar) {
+        if (tvInputs.isEmpty() || !config.showTvInputs || !config.showStatusBar) showTvInputs = false
+    }
     var smartHomeWidget by remember { mutableStateOf<WidgetSpec?>(null) }
     var homeWidgetRefresh by remember { mutableIntStateOf(0) }
     var openedSmartHomeFromTray by remember { mutableStateOf(false) }
@@ -822,7 +855,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         }
     }
     val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
-        reorderFrom == null && windowFocused
+        !showTvInputs && reorderFrom == null && windowFocused
     var immersivePreviewApp by remember { mutableStateOf<String?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
     var dockHasFocus by remember { mutableStateOf(false) }
@@ -1190,6 +1223,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         onUpdateClick = updatePrompt?.takeIf { it.available != null }?.let { it::open },
                         settingsFocus = trayFocus,
                         smartHomeFocus = smartHomeFocus,
+                        tvInputsFocus = tvInputsFocus,
+                        onTvInputsClick = if (config.showTvInputs && tvInputs.isNotEmpty()) ({ showTvInputs = true }) else null,
                         onSmartHomeClick = if (config.homeAssistant.enabled && smartHome != null) ({ openSmartHome(true) }) else null,
                     )
                 }
@@ -1574,6 +1609,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 SettingsSheet(
                     config = config,
                     smartHomeWidgetCapacity = smartHomeGrid.capacity,
+                    hasTvInputs = tvInputs.isNotEmpty(),
                     apps = displayApps,
                     iconPacks = iconPacks,
                     store = store,
@@ -1618,6 +1654,16 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             }
 
             HomeCameraWorkflowMonitor(smartHome, config.homeAssistant.cameraWorkflow, config.homeAssistant.favorites)
+
+            if (showTvInputs && tvInputs.isNotEmpty()) {
+                TvInputsDialog(tvInputs) {
+                    showTvInputs = false
+                    scope.launch {
+                        withFrameNanos { }
+                        runCatching { tvInputsFocus.requestFocus() }
+                    }
+                }
+            }
 
             if (showSmartHome && smartHome != null) {
                 val dismiss: () -> Unit = {

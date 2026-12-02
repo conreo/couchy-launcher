@@ -90,6 +90,18 @@ object AppIcons {
     val Down by lazy {
         icon("Down", "M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z")
     }
+    val TvInputs by lazy {
+        icon("TvInputs", "M3 5h18v14H3v-5h2v3h14V7H5v3H3zM1 11h10l-3-3 1.4-1.4 5.4 5.4-5.4 5.4L8 16l3-3H1z")
+    }
+    val Hdmi by lazy {
+        icon("Hdmi", "M2 6h20v8l-4 4H6l-4-4zM4 8v5.2L6.8 16h10.4l2.8-2.8V8zM6 10h2v2H6zm5 0h2v2h-2zm5 0h2v2h-2z")
+    }
+    val Antenna by lazy {
+        icon("Antenna", "M11 8h2v10h-2zM5 7h14v2H5zM3 11h18v2H3zM7 15h10v2H7zM6 20h12v2H6zM11 18h2v2h-2z")
+    }
+    val Rca by lazy {
+        icon("Rca", "M4 8a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm8-2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm8-2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2z")
+    }
     val Vpn by lazy {
         icon("Vpn", "M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z")
     }

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Phát trực tuyến</string>
     <string name="cat_games">Trò chơi</string>
     <string name="cat_music">Âm nhạc</string>
     <string name="cat_apps">Ứng dụng</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Nửa đêm</string>
     <string name="wp_aurora">Cực quang</string>
     <string name="wp_sunset">Hoàng hôn</string>
     <string name="wp_deep">Sâu thẳm</string>
     <string name="wp_charcoal">Than chì</string>
-
+    <!-- Common -->
     <string name="done">Xong</string>
     <string name="save">Lưu</string>
     <string name="cancel">Hủy</string>
@@ -19,10 +19,11 @@
     <string name="back">Quay lại</string>
     <string name="off">Tắt</string>
     <string name="minutes_short">%1$d phút</string>
+    <!-- Status bar -->
     <string name="cd_network">Mạng</string>
     <string name="cd_settings">Cài đặt</string>
-
     <string name="cd_weather">Thời tiết</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Mở</string>
     <string name="menu_reorder">Sắp xếp lại</string>
     <string name="menu_hide">Ẩn khỏi launcher</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">Đổi tên</string>
     <string name="menu_change_icon">Đổi biểu tượng…</string>
     <string name="menu_reset_appearance">Đặt lại giao diện</string>
+    <string name="icon_source_photo">Ảnh…</string>
+    <string name="icon_source_app">Biểu tượng của ứng dụng khác…</string>
+    <string name="icon_source_pack">Gói biểu tượng…</string>
+    <string name="icon_pick_apps_title">Chọn biểu tượng ứng dụng</string>
+    <string name="icon_pick_choose_pack">Chọn gói biểu tượng</string>
+    <string name="icon_pick_search_hint">Tìm kiếm</string>
+    <string name="icon_pick_empty">Không tìm thấy biểu tượng</string>
     <string name="menu_close">Đóng</string>
     <string name="menu_app_info">Thông tin ứng dụng</string>
     <string name="menu_uninstall">Gỡ cài đặt</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Không thể mở ứng dụng</string>
     <string name="toast_no_launchable">Ứng dụng không có màn hình khởi chạy</string>
     <string name="toast_no_store">Cửa hàng ứng dụng không khả dụng — cài đặt ứng dụng thủ công</string>
     <string name="toast_no_picker">Không có ứng dụng chọn tệp</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Cài đặt</string>
     <string name="group_content">Nội dung</string>
     <string name="group_appearance">Giao diện</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">Khởi chạy ứng dụng bất kỳ, mở trang thông tin</string>
     <string name="item_launcher_settings">Cài đặt Launcher</string>
     <string name="item_launcher_settings_sub">Ngôn ngữ, lưu và khôi phục cấu hình</string>
-    <string name="item_save_config">Lưu cấu hình</string>
-    <string name="item_save_config_sub">Xuất cài đặt, danh mục và bố cục ra tệp</string>
-    <string name="item_load_config">Tải cấu hình</string>
-    <string name="item_load_config_sub">Khôi phục cài đặt từ tệp đã lưu</string>
-    <string name="toast_config_saved">Đã lưu cấu hình</string>
-    <string name="toast_config_save_failed">Không thể lưu cấu hình</string>
-    <string name="toast_config_loaded">Đã tải cấu hình — khởi động lại được khuyến nghị</string>
-    <string name="toast_config_bad">Tệp sao lưu không hợp lệ</string>
     <string name="item_android_settings">Cài đặt Android</string>
     <string name="item_android_settings_sub">Mở cài đặt hệ thống của thiết bị này</string>
     <string name="item_sections">Mục</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Dự báo Open-Meteo, mặc định tắt</string>
     <string name="item_icon_pack">Gói biểu tượng</string>
     <string name="item_icon_pack_sub">Dùng gói biểu tượng cho ứng dụng không có banner</string>
+    <string name="item_language">Ngôn ngữ</string>
+    <string name="item_language_sub">Ngôn ngữ giao diện</string>
+    <string name="lang_system">Mặc định hệ thống</string>
+    <string name="item_save_config">Lưu cấu hình</string>
+    <string name="item_save_config_sub">Xuất cài đặt, danh mục và bố cục ra tệp</string>
+    <string name="item_load_config">Tải cấu hình</string>
+    <string name="item_load_config_sub">Khôi phục cài đặt từ tệp đã lưu</string>
+    <string name="item_save_local">Lưu trên thiết bị</string>
+    <string name="item_save_local_sub">Lưu CouchyBackup.json vào mục Tải xuống</string>
+    <string name="item_save_cloud">Lưu trên đám mây</string>
+    <string name="item_save_cloud_sub">Gửi bản sao lưu tới Tin nhắn đã lưu của Telegram</string>
+    <string name="item_load_local">Khôi phục từ tệp cục bộ</string>
+    <string name="item_load_local_sub">Chọn bản sao lưu JSON từ thiết bị này hoặc USB</string>
+    <string name="item_load_cloud">Khôi phục từ đám mây</string>
+    <string name="item_load_cloud_sub">Tải bản sao lưu Couchy mới nhất từ Tin nhắn đã lưu của Telegram</string>
+    <string name="cloud_signed_in">Đã kết nối với tên %1$s</string>
+    <string name="cloud_sign_in_hint">Quét mã QR bằng Telegram trên điện thoại</string>
+    <string name="cloud_disconnect">Ngắt kết nối Telegram</string>
+    <string name="cloud_disconnect_sub">Xoá thông tin đăng nhập Telegram trên TV này</string>
+    <string name="cloud_auth_title">Kết nối Telegram</string>
+    <string name="cloud_auth_body">Trên điện thoại, mở Telegram → Cài đặt → Thiết bị → Liên kết thiết bị máy tính, rồi quét mã.</string>
+    <string name="cloud_auth_qr_cd">Mã QR đăng nhập Telegram</string>
+    <string name="cloud_auth_waiting">Đang chờ Telegram…</string>
+    <string name="cloud_auth_password_title">Xác minh hai bước</string>
+    <string name="cloud_auth_password_body">Nhập mật khẩu đám mây để liên kết TV này.</string>
+    <string name="cloud_auth_password_hint">Gợi ý: %1$s</string>
+    <string name="cloud_auth_password_submit">Tiếp tục</string>
+    <string name="cloud_auth_2fa_wrong">Mật khẩu không được chấp nhận. Vui lòng thử lại.</string>
+    <string name="cloud_auth_unsupported">Tài khoản này cần xác minh thêm. Hãy dùng điện thoại đang mở Telegram.</string>
+    <string name="cloud_auth_fail">Không thể bắt đầu đăng nhập Telegram</string>
+    <string name="cloud_not_configured">Bản dựng này chưa cấu hình sao lưu đám mây</string>
+    <string name="toast_config_saved">Đã lưu cấu hình</string>
+    <string name="toast_config_saved_local">Đã lưu vào Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">Đã lưu vào %1$s</string>
+    <string name="toast_config_missing">Không tìm thấy tệp sao lưu: %1$s</string>
+    <string name="toast_backup_need_action">Chỉ định save hoặc restore (xem README).</string>
+    <string name="toast_config_saved_cloud">Đã lưu cấu hình vào Tin nhắn đã lưu của Telegram</string>
+    <string name="toast_config_save_failed">Không thể lưu cấu hình</string>
+    <string name="toast_config_loaded">Đã tải cấu hình — khởi động lại được khuyến nghị</string>
+    <string name="toast_config_bad">Tệp sao lưu không hợp lệ</string>
+    <string name="toast_cloud_save_fail">Không lưu được vào Telegram</string>
+    <string name="toast_cloud_load_fail">Không tải được từ Telegram</string>
+    <string name="toast_cloud_load_missing">Không có bản sao Couchy trong Tin nhắn đã lưu của Telegram</string>
     <string name="item_about">Thông tin</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Bố cục</string>
     <string name="accent_color">Màu nhấn</string>
     <string name="accent_blue">Xanh dương</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">Thành phần</string>
     <string name="section_names_label">Tên mục</string>
     <string name="section_size">Kích thước — mỗi hàng chứa nhiều biểu tượng nhất có thể theo kích thước + khoảng cách</string>
+    <string name="ui_scale">Tỷ lệ giao diện</string>
+    <string name="scale_auto">Tự động</string>
+    <string name="ui_scale_auto_sub">Thu gọn TV DPI cao để giao diện hiển thị giống nhau trên mọi thiết bị</string>
     <string name="roundness">Độ bo tròn</string>
     <string name="icon_size">Kích thước biểu tượng</string>
     <string name="icon_size_extra_small">Cực nhỏ</string>
@@ -118,15 +164,15 @@
     <string name="size_n">Vừa</string>
     <string name="size_l">Lớn</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK khởi chạy · ⓘ thông tin · thùng rác gỡ cài đặt</string>
     <string name="no_section">không mục</string>
     <string name="hidden_tag">đã ẩn</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Thêm mục</string>
     <string name="new_section">Mục mới</string>
     <string name="rename_section">Đổi tên mục</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Làm tối</string>
     <string name="dim_top_bottom">Trên &amp; dưới</string>
     <string name="dim_top">Trên</string>
@@ -143,7 +189,7 @@
     <string name="aerial_src_all">Tất cả</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community">Cộng đồng %1$d</string>
+    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Cộng đồng %1$d</string>
     <string name="color_gradient">Dải màu</string>
     <string name="preset_label">Màu đặt trước</string>
     <string name="pick_video">Chọn video…</string>
@@ -189,7 +235,7 @@
     <string name="screensaver_section">Trình bảo vệ màn hình</string>
     <string name="aerial_install_sub">Chưa cài đặt — tải từ Play Store</string>
     <string name="aerial_open_sub">Mở ứng dụng để quản lý video và cài đặt</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Hiện thanh trạng thái</string>
     <string name="show_statusbar_sub">Khi ẩn, nhấn Lên từ hàng trên cùng để hiện (MENU cũng mở cài đặt)</string>
     <string name="clock_24h">Đồng hồ 24h</string>
@@ -200,8 +246,6 @@
     <string name="vpn_opens">Nút VPN mở</string>
     <string name="vpn_system">Cài đặt VPN hệ thống</string>
     <string name="vpn_dialog_title">Nút VPN mở…</string>
-
-
     <string name="weather_hint">Mặc định tắt. Khi bật sẽ lấy dữ liệu từ Open-Meteo (không cần khóa, tài khoản hay quảng cáo).</string>
     <string name="weather_enable">Hiện thời tiết</string>
     <string name="weather_source">Nguồn vị trí</string>
@@ -228,20 +272,29 @@
     <string name="weather_click_app">Mở ứng dụng thời tiết</string>
     <string name="weather_app_opens">Ứng dụng thời tiết</string>
     <string name="weather_forecast_title">Dự báo thời tiết</string>
+    <string name="weather_kind_clear">Trời quang</string>
+    <string name="weather_kind_partly_cloudy">Có mây rải rác</string>
+    <string name="weather_kind_cloudy">Nhiều mây</string>
+    <string name="weather_kind_fog">Sương mù</string>
+    <string name="weather_kind_rain">Mưa</string>
+    <string name="weather_kind_snow">Tuyết</string>
+    <string name="weather_kind_storm">Giông</string>
     <string name="icon_pack_available">Có thể tải xuống</string>
     <string name="icon_pack_hint">Các gói biểu tượng được cài như ứng dụng thông thường (tương thích Nova/ADW, ví dụ ProjectivyIconPack) sẽ được phát hiện tự động.</string>
     <string name="icon_pack_none">Không có (dùng biểu tượng riêng của từng ứng dụng)</string>
     <string name="icon_pack_match_count">Khớp %1$d trong %2$d ứng dụng</string>
     <string name="icon_pack_empty">Không tìm thấy gói biểu tượng nào. Hãy cài một gói từ F-Droid hoặc nơi khác rồi quay lại đây.</string>
+    <!-- Settings: about -->
     <string name="about_version">Phiên bản 1.0</string>
     <string name="about_desc">Launcher một màn hình nhẹ cho Android TV và Google TV.\n\nKhông quảng cáo · không theo dõi · không dịch vụ nền. Mạng chỉ được dùng để phát hình nền trên không tích hợp. Tất cả cài đặt của bạn nằm trong một tệp cục bộ trên thiết bị này.</string>
     <string name="about_foss">Tự do &amp; nguồn mở</string>
     <string name="about_license">Được cấp phép theo GNU General Public License v3.0 (GPLv3). Bạn được tự do sử dụng, nghiên cứu, chia sẻ và sửa đổi Couchy Launcher.</string>
+    <string name="about_source">Mã nguồn</string>
     <string name="about_thirdparty">Video trên không: bộ sưu tập Apple, Amazon và cộng đồng, phát từ chủ sở hữu.</string>
     <string name="rerun_wizard">Chạy lại trình hướng dẫn cài đặt</string>
     <string name="rerun_wizard_confirm">Chạy lại trình hướng dẫn thiết lập?</string>
     <string name="rerun_wizard_sub">Thiết lập launcher mặc định và mẹo lần đầu</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Chào mừng đến với Couchy Launcher</string>
     <string name="wizard_welcome_body">Launcher một màn hình nhẹ: ứng dụng của bạn được nhóm theo mục, hình nền của riêng bạn, và thanh trạng thái gọn gàng với đồng hồ, mạng và VPN.</string>
     <string name="wizard_privacy_body">Quyền riêng tư — Couchy không yêu cầu quyền vị trí hoặc micrô. Các tính năng trực tuyến là tùy chọn. Chuyển màn hình chính nâng cao cần bạn phê duyệt gỡ lỗi TV.</string>
@@ -254,18 +307,62 @@
     <string name="wizard_tips">Mẹo:\n• Giữ OK trên ứng dụng bất kỳ để xem tùy chọn — di chuyển, ẩn, thông tin ứng dụng, buộc dừng, gỡ cài đặt\n• Nhấn Lên từ hàng trên cùng để truy cập VPN, mạng, đồng hồ và cài đặt\n• Biểu tượng bánh răng mở cài đặt launcher: hình nền, mục, hiển thị và hơn thế nữa</string>
     <string name="wizard_rerun_note">Bạn có thể chạy lại trình hướng dẫn này bất cứ lúc nào từ Cài đặt &gt; Thông tin.</string>
     <string name="wizard_start">Bắt đầu dùng Couchy</string>
-    <string name="ui_scale">Tỷ lệ giao diện</string>
-    <string name="scale_auto">Tự động</string>
-    <string name="ui_scale_auto_sub">Thu gọn TV DPI cao để giao diện hiển thị giống nhau trên mọi thiết bị</string>
-    <string name="item_language">Ngôn ngữ</string>
-    <string name="item_language_sub">Ngôn ngữ giao diện</string>
-    <string name="lang_system">Mặc định hệ thống</string>
     <string name="cat_all_apps">Tất cả ứng dụng</string>
     <string name="all_apps_sub">Mọi ứng dụng đã cài, tự động điền</string>
     <string name="cd_move_up">Chuyển lên</string>
     <string name="cd_move_down">Chuyển xuống</string>
     <string name="cd_delete_section">Xóa mục</string>
-    <string name="about_source">Mã nguồn</string>
+    <string name="weather_invalid_input">Nhập tọa độ, mã bưu chính hoặc mã quốc gia gồm hai chữ cái hợp lệ.</string>
+    <string name="icon_save_failed">Không lưu được ảnh đã chọn</string>
+    <string name="home_launcher_title">Trình khởi chạy màn hình chính</string>
+    <string name="home_current">Màn hình chính hiện tại: %1$s</string>
+    <string name="home_not_selected">Chưa chọn</string>
+    <string name="home_open_debugging">Mở cài đặt gỡ lỗi</string>
+    <string name="home_use_couchy">Dùng Couchy làm màn hình chính</string>
+    <string name="home_restore_stock">Khôi phục các trình khởi chạy hệ thống đã tạm dừng</string>
+    <string name="home_restore_stock_sub">Khôi phục các thành phần Couchy đã ghi lại rồi chọn trình khởi chạy khác nếu muốn.</string>
+    <string name="home_confirm_title">Dùng %1$s làm màn hình chính?</string>
+    <string name="home_confirm_switch">Thay đổi qua kết nối gỡ lỗi. Couchy sẽ khôi phục các trình khởi chạy đã tạm dừng trước khi chuyển.</string>
+    <string name="home_confirm_pause">Couchy sẽ trở thành màn hình chính. Các thành phần mặc định đã biết sẽ tạm dừng sau khi lưu dữ liệu khôi phục.</string>
+    <string name="home_confirm_action">Áp dụng thay đổi</string>
+    <string name="home_connecting">Đang kết nối gỡ lỗi TV… Hãy chấp nhận yêu cầu nếu xuất hiện. Có thể mất tối đa 45 giây.</string>
+    <string name="home_change_done">Đã thay đổi và kiểm tra màn hình chính.</string>
+    <string name="home_change_failed">Không thể đổi màn hình chính. Hãy kiểm tra ADB qua mạng và khôi phục trình khởi chạy đã tạm dừng nếu cần.</string>
+    <string name="home_error_removed">Trình khởi chạy đã chọn không còn được cài đặt.</string>
+    <string name="home_error_user">Không xác định được người dùng TV hiện tại.</string>
+    <string name="home_error_rejected">TV từ chối thay đổi. Hãy dùng bộ chọn Android hoặc kiểm tra firmware.</string>
+    <string name="home_error_not_saved">Không lưu được dữ liệu khôi phục. Trình khởi chạy mặc định sẽ không bị tạm dừng.</string>
+    <string name="home_connection_timeout">Đã hết thời gian kết nối gỡ lỗi. Bật gỡ lỗi ADB qua mạng, cấp quyền cho Couchy rồi thử lại.</string>
+    <string name="home_keep_current">Giữ trình khởi chạy hiện tại</string>
+    <string name="home_stock_still_active">Trình khởi chạy mặc định vẫn hoạt động.</string>
+    <string name="home_wizard_debug_needed">Bật ADB qua mạng rồi chọn lại Dùng Couchy làm màn hình chính. Bạn cũng có thể giữ trình khởi chạy hiện tại và đổi sau.</string>
+    <string name="home_press_home_title">Nhấn nút Home trên điều khiển</string>
+    <string name="home_press_home_body">Kiểm tra xem nút Home có mở Couchy không.</string>
+    <string name="home_debug_export">Xuất nhật ký gỡ lỗi</string>
+    <string name="home_debug_export_sub">Lưu chi tiết về việc đổi màn hình chính để khắc phục sự cố.</string>
+    <string name="home_debug_downloads">Đã lưu nhật ký trong Tải xuống: %1$s</string>
+    <string name="home_debug_exported">Đã lưu nhật ký gỡ lỗi</string>
+    <string name="home_debug_export_failed">Không lưu được nhật ký gỡ lỗi</string>
+    <string name="weather_loading_short">Thời tiết…</string>
+    <string name="weather_unavailable_short">Không có dữ liệu thời tiết</string>
+    <string name="weather_loading">Đang tải dự báo…</string>
+    <string name="weather_location_missing">Chọn vị trí hợp lệ để tải thời tiết.</string>
+    <string name="weather_ip_rate_limited">Đã đạt giới hạn tra cứu vị trí qua IP. Couchy sẽ thử lại khi mở lần sau. Bạn có thể tìm theo thành phố ngay.</string>
+    <string name="weather_location_failed">Không xác định được vị trí. Hãy kiểm tra cài đặt hoặc nhập tọa độ thủ công.</string>
+    <string name="weather_forecast_failed">Không tải được dự báo. Hãy kiểm tra kết nối Internet của TV rồi thử lại.</string>
+    <string name="weather_retry">Tải lại thời tiết</string>
+    <string name="weather_find_city">Tìm theo thành phố</string>
+    <string name="weather_find_city_sub">Tìm trên Open-Meteo và lưu vị trí dự báo.</string>
+    <string name="weather_city_search">Tìm kiếm</string>
+    <string name="weather_city_invalid">Nhập tên thành phố từ 2 đến 80 ký tự.</string>
+    <string name="weather_city_searching">Đang tìm thành phố…</string>
+    <string name="weather_city_no_matches">Không có kết quả. Thử nhập thành phố và quốc gia, ngăn cách bằng dấu phẩy.</string>
+    <string name="weather_city_failed">Không thể tìm thành phố. Hãy kiểm tra kết nối và thử lại.</string>
+    <string name="weather_city_choose">Chọn thành phố</string>
+    <string name="weather_city_search_again">Tìm lại</string>
+    <string name="weather_using_saved_ip_city">Đang dùng vị trí qua IP được lưu gần nhất. Không tra cứu thêm qua IP trong phiên này.</string>
+    <string name="weather_ip_city">Vị trí dự báo: %1$s</string>
+    <string name="weather_ip_enable">Dùng IP của bạn để xác định vị trí</string>
     <string name="weather_forecast_hourly">6 giờ tới</string>
     <string name="weather_forecast_daily">7 ngày tới</string>
     <string name="weather_forecast_no_data">Không có dự báo</string>
@@ -318,103 +415,6 @@
     <string name="parental_pin_wait">Bạn đã thử quá nhiều lần. Hãy đợi 30 giây.</string>
     <string name="parental_pin_unavailable">Không thể xác minh mã PIN.</string>
     <string name="parental_pin_erase">Xoá</string>
-    <string name="home_open_debugging">Mở cài đặt gỡ lỗi</string>
-    <string name="home_connection_timeout">Đã hết thời gian kết nối gỡ lỗi. Bật gỡ lỗi ADB qua mạng, cấp quyền cho Couchy rồi thử lại.</string>
-    <string name="weather_kind_clear">Trời quang</string>
-    <string name="weather_kind_partly_cloudy">Có mây rải rác</string>
-    <string name="weather_kind_cloudy">Nhiều mây</string>
-    <string name="weather_kind_fog">Sương mù</string>
-    <string name="weather_kind_rain">Mưa</string>
-    <string name="weather_kind_snow">Tuyết</string>
-    <string name="weather_kind_storm">Giông</string>
-    <string name="weather_find_city">Tìm theo thành phố</string>
-    <string name="weather_find_city_sub">Tìm trên Open-Meteo và lưu vị trí dự báo.</string>
-    <string name="weather_city_searching">Đang tìm thành phố…</string>
-    <string name="weather_city_invalid">Nhập tên thành phố từ 2 đến 80 ký tự.</string>
-    <string name="weather_city_no_matches">Không có kết quả. Thử nhập thành phố và quốc gia, ngăn cách bằng dấu phẩy.</string>
-    <string name="weather_city_failed">Không thể tìm thành phố. Hãy kiểm tra kết nối và thử lại.</string>
-    <string name="weather_city_choose">Chọn thành phố</string>
-    <string name="weather_city_search">Tìm kiếm</string>
-    <string name="weather_city_search_again">Tìm lại</string>
-    <string name="weather_loading">Đang tải dự báo…</string>
-    <string name="weather_loading_short">Thời tiết…</string>
-    <string name="weather_unavailable_short">Không có dữ liệu thời tiết</string>
-    <string name="weather_retry">Tải lại thời tiết</string>
-    <string name="weather_location_missing">Chọn vị trí hợp lệ để tải thời tiết.</string>
-    <string name="weather_invalid_input">Nhập tọa độ, mã bưu chính hoặc mã quốc gia gồm hai chữ cái hợp lệ.</string>
-    <string name="weather_location_failed">Không xác định được vị trí. Hãy kiểm tra cài đặt hoặc nhập tọa độ thủ công.</string>
-    <string name="weather_forecast_failed">Không tải được dự báo. Hãy kiểm tra kết nối Internet của TV rồi thử lại.</string>
-    <string name="weather_ip_enable">Dùng IP của bạn để xác định vị trí</string>
-    <string name="weather_ip_rate_limited">Đã đạt giới hạn tra cứu vị trí qua IP. Couchy sẽ thử lại khi mở lần sau. Bạn có thể tìm theo thành phố ngay.</string>
-    <string name="weather_ip_city">Vị trí dự báo: %1$s</string>
-    <string name="weather_using_saved_ip_city">Đang dùng vị trí qua IP được lưu gần nhất. Không tra cứu thêm qua IP trong phiên này.</string>
-    <string name="home_launcher_title">Trình khởi chạy màn hình chính</string>
-    <string name="home_current">Màn hình chính hiện tại: %1$s</string>
-    <string name="home_not_selected">Chưa chọn</string>
-    <string name="home_use_couchy">Dùng Couchy làm màn hình chính</string>
-    <string name="home_restore_stock">Khôi phục các trình khởi chạy hệ thống đã tạm dừng</string>
-    <string name="home_restore_stock_sub">Khôi phục các thành phần Couchy đã ghi lại rồi chọn trình khởi chạy khác nếu muốn.</string>
-    <string name="home_confirm_title">Dùng %1$s làm màn hình chính?</string>
-    <string name="home_confirm_switch">Thay đổi qua kết nối gỡ lỗi. Couchy sẽ khôi phục các trình khởi chạy đã tạm dừng trước khi chuyển.</string>
-    <string name="home_confirm_pause">Couchy sẽ trở thành màn hình chính. Các thành phần mặc định đã biết sẽ tạm dừng sau khi lưu dữ liệu khôi phục.</string>
-    <string name="home_confirm_action">Áp dụng thay đổi</string>
-    <string name="home_connecting">Đang kết nối gỡ lỗi TV… Hãy chấp nhận yêu cầu nếu xuất hiện. Có thể mất tối đa 45 giây.</string>
-    <string name="home_change_done">Đã thay đổi và kiểm tra màn hình chính.</string>
-    <string name="home_change_failed">Không thể đổi màn hình chính. Hãy kiểm tra ADB qua mạng và khôi phục trình khởi chạy đã tạm dừng nếu cần.</string>
-    <string name="home_error_removed">Trình khởi chạy đã chọn không còn được cài đặt.</string>
-    <string name="home_error_user">Không xác định được người dùng TV hiện tại.</string>
-    <string name="home_error_rejected">TV từ chối thay đổi. Hãy dùng bộ chọn Android hoặc kiểm tra firmware.</string>
-    <string name="home_error_not_saved">Không lưu được dữ liệu khôi phục. Trình khởi chạy mặc định sẽ không bị tạm dừng.</string>
-    <string name="home_keep_current">Giữ trình khởi chạy hiện tại</string>
-    <string name="home_stock_still_active">Trình khởi chạy mặc định vẫn hoạt động.</string>
-    <string name="home_wizard_debug_needed">Bật ADB qua mạng rồi chọn lại Dùng Couchy làm màn hình chính. Bạn cũng có thể giữ trình khởi chạy hiện tại và đổi sau.</string>
-    <string name="home_press_home_title">Nhấn nút Home trên điều khiển</string>
-    <string name="home_press_home_body">Kiểm tra xem nút Home có mở Couchy không.</string>
-    <string name="home_debug_export">Xuất nhật ký gỡ lỗi</string>
-    <string name="home_debug_export_sub">Lưu chi tiết về việc đổi màn hình chính để khắc phục sự cố.</string>
-    <string name="home_debug_downloads">Đã lưu nhật ký trong Tải xuống: %1$s</string>
-    <string name="home_debug_exported">Đã lưu nhật ký gỡ lỗi</string>
-    <string name="home_debug_export_failed">Không lưu được nhật ký gỡ lỗi</string>
-    <string name="cloud_auth_2fa_wrong">Mật khẩu không được chấp nhận. Vui lòng thử lại.</string>
-    <string name="cloud_auth_body">Trên điện thoại, mở Telegram → Cài đặt → Thiết bị → Liên kết thiết bị máy tính, rồi quét mã.</string>
-    <string name="cloud_auth_fail">Không thể bắt đầu đăng nhập Telegram</string>
-    <string name="cloud_auth_password_body">Nhập mật khẩu đám mây để liên kết TV này.</string>
-    <string name="cloud_auth_password_hint">Gợi ý: %1$s</string>
-    <string name="cloud_auth_password_submit">Tiếp tục</string>
-    <string name="cloud_auth_password_title">Xác minh hai bước</string>
-    <string name="cloud_auth_qr_cd">Mã QR đăng nhập Telegram</string>
-    <string name="cloud_auth_title">Kết nối Telegram</string>
-    <string name="cloud_auth_unsupported">Tài khoản này cần xác minh thêm. Hãy dùng điện thoại đang mở Telegram.</string>
-    <string name="cloud_auth_waiting">Đang chờ Telegram…</string>
-    <string name="cloud_disconnect">Ngắt kết nối Telegram</string>
-    <string name="cloud_disconnect_sub">Xoá thông tin đăng nhập Telegram trên TV này</string>
-    <string name="cloud_not_configured">Bản dựng này chưa cấu hình sao lưu đám mây</string>
-    <string name="cloud_sign_in_hint">Quét mã QR bằng Telegram trên điện thoại</string>
-    <string name="cloud_signed_in">Đã kết nối với tên %1$s</string>
-    <string name="icon_pick_apps_title">Chọn biểu tượng ứng dụng</string>
-    <string name="icon_pick_choose_pack">Chọn gói biểu tượng</string>
-    <string name="icon_pick_empty">Không tìm thấy biểu tượng</string>
-    <string name="icon_pick_search_hint">Tìm kiếm</string>
-    <string name="icon_save_failed">Không lưu được ảnh đã chọn</string>
-    <string name="icon_source_app">Biểu tượng của ứng dụng khác…</string>
-    <string name="icon_source_pack">Gói biểu tượng…</string>
-    <string name="icon_source_photo">Ảnh…</string>
-    <string name="item_load_cloud">Khôi phục từ đám mây</string>
-    <string name="item_load_cloud_sub">Tải bản sao lưu Couchy mới nhất từ Tin nhắn đã lưu của Telegram</string>
-    <string name="item_load_local">Khôi phục từ tệp cục bộ</string>
-    <string name="item_load_local_sub">Chọn bản sao lưu JSON từ thiết bị này hoặc USB</string>
-    <string name="item_save_cloud">Lưu trên đám mây</string>
-    <string name="item_save_cloud_sub">Gửi bản sao lưu tới Tin nhắn đã lưu của Telegram</string>
-    <string name="item_save_local">Lưu trên thiết bị</string>
-    <string name="item_save_local_sub">Lưu CouchyBackup.json vào mục Tải xuống</string>
-    <string name="toast_backup_need_action">Chỉ định save hoặc restore (xem README).</string>
-    <string name="toast_cloud_load_fail">Không tải được từ Telegram</string>
-    <string name="toast_cloud_load_missing">Không có bản sao Couchy trong Tin nhắn đã lưu của Telegram</string>
-    <string name="toast_cloud_save_fail">Không lưu được vào Telegram</string>
-    <string name="toast_config_missing">Không tìm thấy tệp sao lưu: %1$s</string>
-    <string name="toast_config_saved_cloud">Đã lưu cấu hình vào Tin nhắn đã lưu của Telegram</string>
-    <string name="toast_config_saved_local">Đã lưu vào Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">Đã lưu vào %1$s</string>
     <string name="icon_source_library">Chọn từ thư viện</string>
     <string name="icon_library_search_hint">Tìm tên biểu tượng bằng tiếng Anh</string>
     <string name="icon_library_loading">Đang tải thư viện biểu tượng…</string>
@@ -563,4 +563,49 @@
     <string name="widget_no_scenes">Không có cảnh nào.</string>
     <string name="widget_scene_connect">Kết nối Home Assistant để chọn cảnh.</string>
     <string name="widget_scene_activated">Đã kích hoạt cảnh.</string>
+    <string name="fire_tv_shortcuts">phím tắt Fire TV</string>
+    <string name="fire_tv_calibrate_display">Hiệu chỉnh màn hình</string>
+    <string name="fire_tv_calibrate_path">Trong cài đặt Fire TV, chọn Hiển thị &amp; Âm thanh → Hiển thị → Hiệu chỉnh màn hình.</string>
+    <string name="fire_tv_keyboard_unavailable">Cài đặt ngôn ngữ riêng cho bàn phím tích hợp không khả dụng trên Fire TV này.</string>
+    <string name="fire_tv_screensaver_path">Trong cài đặt Fire TV, chọn Hiển thị &amp; Âm thanh cho các tùy chọn bảo vệ màn hình.</string>
+    <string name="fire_tv_ambient">Ambient Experience</string>
+    <string name="fire_tv_ambient_timeout">Thời gian chờ xung quanh</string>
+    <string name="fire_tv_ambient_timeout_path">Chọn Cài đặt nâng cao → Thời gian chờ trải nghiệm xung quanh để đặt khi Fire TV chuyển sang Chế độ nguồn điện thấp.</string>
+    <string name="fire_tv_timeout_unavailable">Fire TV này không hiển thị trang cài đặt thời gian chờ nguồn.</string>
+    <string name="fire_tv_restart_path">Trong Fire TV của tôi, chọn Khởi động lại.</string>
+    <string name="item_fire_tv_settings">cài đặt Fire TV</string>
+    <string name="fire_home_developer_steps">Nếu Tùy chọn nhà phát triển bị ẩn, hãy mở Fire TV của tôi → Giới thiệu, chọn tên thiết bị và nhấn OK bảy lần.</string>
+    <string name="fire_home_enable_adb">Bật gỡ lỗi ADB</string>
+    <string name="fire_home_adb_steps">Trong Fire TV của tôi → Tùy chọn nhà phát triển, bật ADB Debugging, sau đó nhấn Quay lại.</string>
+    <string name="fire_home_install">Tải xuống và cài đặt Home on Fire</string>
+    <string name="fire_home_download">Tải xuống Home on Fire</string>
+    <string name="fire_home_allow_install">Trong cài đặt Fire TV, cho phép Couchy cài đặt các ứng dụng không xác định, sau đó quay lại đây.</string>
+    <string name="fire_home_downloading">Đang tải xuống Home on Fire…</string>
+    <string name="fire_home_handoff">Bật dịch vụ trợ năng, chọn Couchy Launcher làm ứng dụng mục tiêu và bật Thay thế trang chủ.</string>
+    <string name="fire_home_unverified">Couchy không thể xác minh bản sao này của Home on Fire. Cài đặt bản phát hành chính thức để tiếp tục.</string>
+    <string name="fire_home_grant_failed">Fire TV không cấp quyền mà Home on Fire cần.</string>
+    <string name="fire_home_adb_external">Fire TV này không chấp nhận kết nối ADB cục bộ. Sử dụng hướng dẫn trên điện thoại hoặc chạy lệnh từ máy tính được kết nối qua ADB.</string>
+    <string name="fire_home_installer_done">Sau khi cài đặt, chọn Done trong trình cài đặt để quay lại trình hướng dẫn.</string>
+    <string name="fire_home_phone_title">Cấp quyền với điện thoại của bạn</string>
+    <string name="fire_home_phone_instructions">Quét mã bằng điện thoại trên cùng mạng. Làm theo hướng dẫn để chạy lệnh, sau đó chọn Xong tại đây.</string>
+    <string name="fire_home_phone_unavailable">Hướng dẫn điện thoại cần có kết nối Ethernet hoặc Wi-Fi cục bộ. Bạn có thể chạy lệnh này từ máy tính được kết nối qua ADB, sau đó chọn Xong.</string>
+    <string name="fire_home_phone_qr">Mã QR cho hướng dẫn điện thoại Home on Fire</string>
+    <string name="fire_home_grant_pending">Sự cho phép vẫn còn thiếu. Chạy lệnh trên Fire TV này, sau đó chọn lại Xong.</string>
+    <string name="fire_home_try_on_tv">Hãy thử trên TV này</string>
+    <string name="fire_home_open">Mở Home on Fire</string>
+    <string name="fire_home_guide_title">Thiết lập Home on Fire · Couchy Launcher</string>
+    <string name="fire_home_guide_heading">Thiết lập Home on Fire</string>
+    <string name="fire_home_guide_intro">Giữ điện thoại của bạn và Fire TV trên cùng một mạng. Để trình hướng dẫn Couchy mở và đảm bảo Home on Fire đã được cài đặt và ADB Debugging được bật.</string>
+    <string name="fire_home_guide_install">Cài đặt atvTools trên điện thoại của bạn.</string>
+    <string name="fire_home_guide_connect">Mở atvTools và chọn Fire TV của bạn. Nếu nó không xuất hiện, hãy thêm nó bằng địa chỉ này:</string>
+    <string name="fire_home_guide_address">Sử dụng địa chỉ IP được hiển thị trong cài đặt Fire TV và cổng 5555.</string>
+    <string name="fire_home_guide_authorize">Trên TV, chọn Cho phép nếu Fire TV yêu cầu cho phép gỡ lỗi. Trên iPhone, cho phép atvTools truy cập mạng cục bộ nếu được nhắc.</string>
+    <string name="fire_home_guide_run">Trong atvTools, mở Shell, dán lệnh này và chạy nó.</string>
+    <string name="fire_home_guide_copy">Sao chép lệnh</string>
+    <string name="fire_home_guide_copied">Đã sao chép.</string>
+    <string name="fire_home_guide_manual_copy">Chạm và giữ lệnh đã chọn, sau đó chạm vào Sao chép.</string>
+    <string name="fire_home_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Mở Home on Fire, bật dịch vụ trợ năng của nó và chọn Couchy Launcher làm ứng dụng đích.</string>
+    <string name="show_tv_inputs">Hiển thị đầu vào truyền hình</string>
+    <string name="tv_inputs">Đầu vào tivi</string>
+    <string name="tv_input_open_failed">Sử dụng nút Đầu vào trên điều khiển TV của bạn để mở nguồn này.</string>
 </resources>

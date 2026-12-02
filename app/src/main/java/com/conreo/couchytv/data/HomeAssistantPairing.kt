@@ -44,7 +44,8 @@ internal class HomeAssistantPairing private constructor(
             val peer = try { listener.accept() } catch (_: SocketTimeoutException) { continue }
             val code = peer.use { socket ->
                 socket.soTimeout = 1500
-                val target = try { readTarget(socket.getInputStream().buffered()) } catch (_: java.io.IOException) { null }
+                val path = try { readLocalGetPath(socket.getInputStream().buffered()) } catch (_: java.io.IOException) { null }
+                val target = path?.let { (clientId.dropLast(1) + it).toHttpUrlOrNull() }
                 val code = target?.takeIf { it.encodedPath == "/home-assistant" && it.queryParameter("state") == state }
                     ?.queryParameter("code")?.takeIf { it.length in 1..1024 }
                 val result = if (code == null) "400 Bad Request" else "200 OK"
@@ -65,25 +66,6 @@ internal class HomeAssistantPairing private constructor(
         throw SocketTimeoutException("Home Assistant pairing expired")
     }
 
-    private fun readTarget(input: InputStream): HttpUrl? {
-        val headers = StringBuilder()
-        val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(2)
-        repeat(8192) {
-            if (System.nanoTime() >= deadline) return null
-            val next = input.read()
-            if (next == -1) throw EOFException()
-            headers.append(next.toChar())
-            val length = headers.length
-            if (length >= 4 && headers.substring(length - 4) == "\r\n\r\n") {
-                val request = headers.toString().substringBefore("\r\n").split(' ')
-                val path = request.getOrNull(1) ?: return null
-                if (request.firstOrNull() != "GET" || !path.startsWith('/') || path.startsWith("//")) return null
-                return (clientId.dropLast(1) + path).toHttpUrlOrNull()
-            }
-        }
-        return null
-    }
-
     override fun close() = listener.close()
 
     companion object {
@@ -91,25 +73,51 @@ internal class HomeAssistantPairing private constructor(
             Base64.encodeToString(bytes, Base64.NO_PADDING or Base64.NO_WRAP or Base64.URL_SAFE)
         private fun randomValue(): String = urlEncode(ByteArray(32).also(SecureRandom()::nextBytes))
 
-        @Suppress("DEPRECATION")
         fun open(context: Context, server: HttpUrl): HomeAssistantPairing? {
-            val manager = context.getSystemService(ConnectivityManager::class.java) ?: return null
-            val address = manager.allNetworks.asSequence().filter { network ->
-                val capability = manager.getNetworkCapabilities(network)
-                capability?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true ||
-                    capability?.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET) == true
-            }.flatMap { manager.getLinkProperties(it)?.linkAddresses.orEmpty().asSequence() }
-                .mapNotNull { it.address as? Inet4Address }
-                .firstOrNull { it.isSiteLocalAddress } ?: return null
-            val listener = ServerSocket()
-            return try {
-                listener.bind(InetSocketAddress(address, 0))
-                listener.soTimeout = 1000
-                HomeAssistantPairing(listener, server, address)
-            } catch (failure: Exception) {
-                listener.close()
-                throw failure
-            }
+            val address = localIpv4Address(context) ?: return null
+            return HomeAssistantPairing(openLocalListener(address), server, address)
         }
     }
+}
+
+@Suppress("DEPRECATION")
+internal fun localIpv4Address(context: Context): Inet4Address? {
+    val manager = context.getSystemService(ConnectivityManager::class.java) ?: return null
+    return manager.allNetworks.asSequence().filter { network ->
+        val capability = manager.getNetworkCapabilities(network)
+        capability?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true ||
+            capability?.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET) == true
+    }.flatMap { manager.getLinkProperties(it)?.linkAddresses.orEmpty().asSequence() }
+        .mapNotNull { it.address as? Inet4Address }
+        .firstOrNull { it.isSiteLocalAddress }
+}
+
+internal fun openLocalListener(address: Inet4Address): ServerSocket {
+    val listener = ServerSocket()
+    return try {
+        listener.bind(InetSocketAddress(address, 0))
+        listener.soTimeout = 1_000
+        listener
+    } catch (failure: Exception) {
+        listener.close()
+        throw failure
+    }
+}
+
+internal fun readLocalGetPath(input: InputStream): String? {
+    val headers = StringBuilder()
+    val deadline = System.nanoTime() + TimeUnit.SECONDS.toNanos(2)
+    repeat(8192) {
+        if (System.nanoTime() >= deadline) return null
+        val next = input.read()
+        if (next == -1) throw EOFException()
+        headers.append(next.toChar())
+        val length = headers.length
+        if (length >= 4 && headers.substring(length - 4) == "\r\n\r\n") {
+            val request = headers.toString().substringBefore("\r\n").split(' ')
+            val path = request.getOrNull(1) ?: return null
+            return path.takeIf { request.firstOrNull() == "GET" && it.startsWith('/') && !it.startsWith("//") }
+        }
+    }
+    return null
 }
