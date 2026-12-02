@@ -84,6 +84,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
@@ -94,6 +95,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
+import com.conreo.couchytv.MainActivity
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.DIMMING_OFF
 import com.conreo.couchytv.data.reconcileInstalledApps
@@ -151,7 +153,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
+import kotlin.coroutines.resume
 import java.io.File
 import java.io.IOException
 import java.text.SimpleDateFormat
@@ -292,18 +296,21 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     // DataStore config read, not serialized after it (scan takes no config).
     // Warm relaunches start from the in-memory cache (instant); a fresh scan
     // still runs to pick up changes. Not rendered until past the gates below.
-    var loadedArtworkGeneration by remember { mutableIntStateOf(artworkGeneration) }
-    val appsOrNull by produceState(initialValue = AppRepository.memoryCache, rescanTick, artworkGeneration) {
-        val reloadArtwork = loadedArtworkGeneration != artworkGeneration
+    val windowArtworkGeneration = remember { artworkGeneration }
+    var artworkLoaded by remember { mutableStateOf(false) }
+    val appsOrNull by produceState(initialValue = AppRepository.memoryCache, rescanTick) {
+        // A dream exit leaves the retiring window's cache alone. Only the
+        // replacement window reloads artwork for its new render layers.
+        val reloadArtwork = windowArtworkGeneration != 0 && !artworkLoaded
         val start = android.os.SystemClock.elapsedRealtime()
-        BetaDiagnostics.event("Artwork scan started generation=$artworkGeneration fresh=$reloadArtwork")
+        BetaDiagnostics.event("Artwork scan started generation=$windowArtworkGeneration fresh=$reloadArtwork")
         val entries = withContext(Dispatchers.Default) {
             AppRepository.scan(context.applicationContext, reloadArtwork = reloadArtwork)
         }
         value = entries
-        loadedArtworkGeneration = artworkGeneration
+        artworkLoaded = true
         if (BetaDiagnostics.enabled) {
-            BetaDiagnostics.event("Artwork scan completed generation=$artworkGeneration apps=${entries.size} " +
+            BetaDiagnostics.event("Artwork scan completed generation=$windowArtworkGeneration apps=${entries.size} " +
                 "banners=${entries.count { it.banner != null }} icons=${entries.count { it.icon != null }} " +
                 "elapsedMs=${android.os.SystemClock.elapsedRealtime() - start}")
         }
@@ -344,21 +351,36 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             activity?.recreate()
         }
     }
+    val view = LocalView.current
     val windowFocused = LocalWindowInfo.current.isWindowFocused
     val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    var rerunWizard by rememberSaveable { mutableStateOf(false) }
+    val homeActivity = activity as? MainActivity
+    val rebuildWindow = homeActivity != null && config.setupDone && !rerunWizard &&
+        !screensaverActive && artworkGeneration != windowArtworkGeneration
+    LaunchedEffect(rebuildWindow, artworkGeneration, lifecycleOwner) {
+        if (rebuildWindow) {
+            lifecycleOwner.lifecycle.withResumed {
+                homeActivity?.recreateAfterScreensaver(artworkGeneration)
+            }
+        }
+    }
     var readyForVideo by remember(artworkGeneration, screensaverActive) {
         mutableStateOf(artworkGeneration == 0 && !screensaverActive)
     }
-    LaunchedEffect(artworkGeneration, screensaverActive, loadedArtworkGeneration, windowFocused, lifecycleOwner) {
-        if (readyForVideo || screensaverActive || !windowFocused || loadedArtworkGeneration != artworkGeneration) {
+    LaunchedEffect(artworkGeneration, screensaverActive, artworkLoaded, windowFocused, lifecycleOwner, rebuildWindow) {
+        if (readyForVideo || rebuildWindow || screensaverActive || !windowFocused || !artworkLoaded) {
             return@LaunchedEffect
         }
         lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
             if (readyForVideo) return@repeatOnLifecycle
-            // Let the refreshed Home layers draw before attaching another video surface.
-            repeat(2) { withFrameNanos { } }
+            val frameCommitted = awaitHomeFrame(view)
+            // Android can report a newer dream while the render callback is queued.
+            if (!view.hasWindowFocus() || homeActivity?.isCurrentWake(artworkGeneration) == false) {
+                return@repeatOnLifecycle
+            }
             readyForVideo = true
-            BetaDiagnostics.event("Screensaver recovery enabled wallpaper media generation=$artworkGeneration")
+            BetaDiagnostics.event("Screensaver recovery enabled wallpaper media generation=$artworkGeneration frameCommitted=$frameCommitted")
         }
     }
     val transparentWindow = readyForVideo && (config.useBuiltinAerials ||
@@ -371,7 +393,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         )
     }
 
-    var rerunWizard by rememberSaveable { mutableStateOf(false) }
     var savingSetup by remember { mutableStateOf(false) }
     var pressHomeAtTick by remember { mutableStateOf<Int?>(null) }
     val showSetupHomePrompt = pressHomeAtTick == homeIntentTick
@@ -527,21 +548,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         menuFor = app
     }
     var showSettings by rememberSaveable { mutableStateOf(false) }
-    var settingsArtworkGeneration by remember { mutableIntStateOf(artworkGeneration) }
-    LaunchedEffect(artworkGeneration) {
-        val wokeFromScreensaver = settingsArtworkGeneration != artworkGeneration
-        settingsArtworkGeneration = artworkGeneration
-        if (wokeFromScreensaver && showSettings && activity != null) {
-            lifecycleOwner.lifecycle.withResumed {
-                if (showSettings) {
-                    // The settings dialog and Home have separate render surfaces. Reloading
-                    // artwork alone cannot replace the surfaces retained across a dream.
-                    BetaDiagnostics.event("Recreating Settings and Home windows after screensaver generation=$artworkGeneration")
-                    activity.recreate()
-                }
-            }
-        }
-    }
     LaunchedEffect(showSettings) {
         BetaDiagnostics.event("Settings visible=$showSettings generation=$artworkGeneration")
     }
@@ -1027,6 +1033,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     glassActive = videoGlassActive,
                     useGpuGlass = config.useBuiltinAerials && (hasStatusLens || hasDockLens || hasWidgetLens),
                     remoteCache = config.useBuiltinAerials,
+                    canStartPlayback = { homeActivity?.isCurrentWake(windowArtworkGeneration) != false },
                     onAdvanced = ::advanceWallpaperVideo,
                     onEnded = {
                         if (videoPlaylist.size > 1) advanceWallpaperVideo()
@@ -1075,8 +1082,13 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             // Launch entrance: after the boot logo, wait a beat, then the glass
             // panels slide in (status bar from the top, dock from the bottom) and
             // the icons fade in after.
-            var introShown by remember { mutableStateOf(false) }
-            LaunchedEffect(Unit) { delay(450); introShown = true }
+            var introShown by remember { mutableStateOf(windowArtworkGeneration != 0) }
+            LaunchedEffect(Unit) {
+                if (!introShown) {
+                    delay(450)
+                    introShown = true
+                }
+            }
             val introTop by animateFloatAsState(
                 targetValue = if (introShown) 1f else 0f,
                 animationSpec = tween(340, easing = FastOutSlowInEasing),
@@ -1749,8 +1761,13 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     // Wait for a real drawn frame (not just first composition) so the fade
     // begins once the heavy first frame is actually on screen — the breathing
     // logo covers that hitch instead of fading out through it.
-    var booted by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) { withFrameNanos {}; withFrameNanos {}; booted = true }
+    var booted by remember { mutableStateOf(windowArtworkGeneration != 0) }
+    LaunchedEffect(Unit) {
+        if (!booted) {
+            repeat(2) { withFrameNanos {} }
+            booted = true
+        }
+    }
     androidx.compose.animation.AnimatedVisibility(
         visible = !booted,
         enter = androidx.compose.animation.EnterTransition.None,
@@ -1758,6 +1775,27 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         modifier = Modifier.fillMaxSize(),
     ) { LoadingScreen() }
     }
+}
+
+/** Wait until hardware rendering has submitted an actual Home frame before attaching video. */
+private suspend fun awaitHomeFrame(view: android.view.View): Boolean {
+    val observer = view.viewTreeObserver
+    if (android.os.Build.VERSION.SDK_INT >= 29 && view.isAttachedToWindow &&
+        view.isHardwareAccelerated && observer.isAlive
+    ) {
+        suspendCancellableCoroutine<Unit> { continuation ->
+            val committed = Runnable { continuation.resume(Unit) }
+            observer.registerFrameCommitCallback(committed)
+            continuation.invokeOnCancellation {
+                view.post { if (observer.isAlive) observer.unregisterFrameCommitCallback(committed) }
+            }
+            view.postInvalidateOnAnimation()
+        }
+        return true
+    }
+    // Android 9 and software rendering cannot report a hardware frame commit.
+    repeat(2) { withFrameNanos {} }
+    return false
 }
 
 /* --------------------- carousel: fixed selection --------------------- */
@@ -2216,6 +2254,7 @@ internal fun VideoWallpaper(
     useGpuGlass: Boolean = false,
     remoteCache: Boolean = false,
     useTextureSurface: Boolean = false,
+    canStartPlayback: () -> Boolean = { true },
     onEnded: () -> Unit = {},
     onAdvanced: () -> Unit = {},
     onReady: (Long) -> Unit = {},
@@ -2240,6 +2279,7 @@ internal fun VideoWallpaper(
     var useHlsTrailer by remember(uri, playOnce) {
         mutableStateOf(playOnce && android.net.Uri.parse(uri).lastPathSegment?.endsWith(".m3u8", ignoreCase = true) == true)
     }
+    val latestCanStartPlayback by androidx.compose.runtime.rememberUpdatedState(canStartPlayback)
     val latestOnReady by androidx.compose.runtime.rememberUpdatedState(onReady)
     val latestOnError by androidx.compose.runtime.rememberUpdatedState(onError)
     val latestOnEnded by androidx.compose.runtime.rememberUpdatedState(onEnded)
@@ -2293,7 +2333,8 @@ internal fun VideoWallpaper(
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
             when (event) {
                 androidx.lifecycle.Lifecycle.Event.ON_START ->
-                    if (player == null) player = build()
+                    // ON_START can arrive before Compose processes the dream exit.
+                    if (player == null && latestCanStartPlayback()) player = build()
                 androidx.lifecycle.Lifecycle.Event.ON_STOP -> {
                     player?.let { runCatching { it.release() } }
                     player = null
@@ -2303,7 +2344,7 @@ internal fun VideoWallpaper(
         }
         // Already visible when we enter composition (first launch, config
         // change) → build now instead of waiting for the next ON_START.
-        if (player == null &&
+        if (player == null && latestCanStartPlayback() &&
             lifecycleOwner.lifecycle.currentState
                 .isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)
         ) {

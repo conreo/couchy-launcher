@@ -13,6 +13,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.Snapshot
 import androidx.lifecycle.lifecycleScope
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.ConfigStore
@@ -31,14 +32,17 @@ class MainActivity : ComponentActivity() {
 
     private var artworkGeneration by mutableIntStateOf(0)
     private var screensaverActive by mutableStateOf(false)
+    private var wakeRecreationRequested = false
     private val screensaverReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             if (intent.action == Intent.ACTION_DREAMING_STARTED) {
                 screensaverActive = true
                 BetaDiagnostics.event("Screensaver started")
             } else if (intent.action == Intent.ACTION_DREAMING_STOPPED) {
-                artworkGeneration++
-                screensaverActive = false
+                Snapshot.withMutableSnapshot {
+                    artworkGeneration++
+                    screensaverActive = false
+                }
                 BetaDiagnostics.event("Screensaver exited; requesting artwork refresh generation=$artworkGeneration")
                 android.util.Log.d("Couchy", "Refreshing Home artwork after screensaver exit")
             }
@@ -79,6 +83,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        artworkGeneration = savedInstanceState?.getInt(ARTWORK_GENERATION_KEY) ?: 0
         lifecycleScope.launch {
             ConfigStore(applicationContext).flow.map { it.updateChannel }.distinctUntilChanged().collect { channel ->
                 BetaDiagnostics.setChannel(this@MainActivity, channel)
@@ -123,6 +128,21 @@ class MainActivity : ComponentActivity() {
         }
     }
 
+    internal fun isCurrentWake(generation: Int): Boolean =
+        !screensaverActive && artworkGeneration == generation && !wakeRecreationRequested
+
+    internal fun recreateAfterScreensaver(generation: Int) {
+        if (!isCurrentWake(generation) || isFinishing || isDestroyed) return
+        wakeRecreationRequested = true
+        BetaDiagnostics.event("Recreating launcher window after screensaver generation=$generation")
+        recreate()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putInt(ARTWORK_GENERATION_KEY, artworkGeneration)
+        super.onSaveInstanceState(outState)
+    }
+
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
@@ -164,6 +184,7 @@ class MainActivity : ComponentActivity() {
     }
 
     companion object {
+        private const val ARTWORK_GENERATION_KEY = "homeArtworkGeneration"
         private const val LOCALE_PREFS = "locale"
         private const val LOCALE_KEY = "lang"
 
