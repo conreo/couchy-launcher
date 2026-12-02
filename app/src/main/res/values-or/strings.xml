@@ -380,6 +380,7 @@
     <string name="app_content_preview">ଆପ୍ସରୁ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ କରନ୍ତୁ |</string>
     <string name="app_content_preview_toggle">ଆପ୍ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="app_content_preview_desc">ହାଇଲାଇଟ୍ ହୋଇଥିବା ଆପ୍ ଦ୍ୱାରା ଅଂଶୀଦାର ହୋଇଥିବା ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକୃତି ଦେଖାନ୍ତୁ | କ selected ଣସି ପୂର୍ବାବଲୋକନ ଉପଲବ୍ଧ ନହେବାବେଳେ ଆପଣଙ୍କର ମନୋନୀତ ୱାଲପେପର ଦୃଶ୍ୟମାନ ରହିଥାଏ |</string>
+    <string name="wizard_content_preview_help">କେବଳ ଆପ୍ ଯାହା ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନକୁ ସମର୍ଥନ କରେ, ହାଇଲାଇଟ୍ ହେବାବେଳେ ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକ work ଶଳ ପ୍ରଦର୍ଶନ କରିପାରିବ | ଏହି ଡେମୋ ନମୁନା ଚିତ୍ରକଳା ବ୍ୟବହାର କରେ |</string>
     <string name="app_content_preview_trailers">ଟ୍ରେଲର୍ ଚଲାନ୍ତୁ |</string>
     <string name="app_content_preview_mute">ନିରବ ଟ୍ରେଲରଗୁଡିକ |</string>
     <string name="app_content_preview_mute_desc">ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଖେଳୁଥିବା ଟ୍ରେଲରଗୁଡ଼ିକୁ ମ୍ୟୁଟ୍ କରନ୍ତୁ | ଆପଣ OK ସହିତ ଆରମ୍ଭ କରୁଥିବା ଟ୍ରେଲରଗୁଡିକ ଧ୍ୱନି ସହିତ ଖେଳ |</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ଏହି ସେଟିଂ ବନ୍ଦ ଥିବାବେଳେ କିଛି YouTube ଭିଡିଓଗୁଡ଼ିକ ସବ୍ଟାଇଟ୍ ଦେଖାଇପାରେ |</string>
     <string name="trailer_subtitles_language">ସବ୍ଟାଇଟ୍ ଭାଷା |</string>
     <string name="trailer_fallback">ନିଖୋଜ ଟ୍ରେଲରଗୁଡିକ ଖୋଜ |</string>
-    <string name="trailer_fallback_desc">ଯେତେବେଳେ ଏକ ଆପ୍ କ trail ଣସି ଟ୍ରେଲର ଯୋଗାଏ ନାହିଁ TMDB ଏବଂ YouTube ବ୍ୟବହାର କରନ୍ତୁ |</string>
-    <string name="trailer_fallback_credential">TMDB API କି |</string>
+    <string name="trailer_fallback_desc">ସିନେମାଟା ସହିତ ନିଖୋଜ ଟ୍ରେଲରଗୁଡିକ ଖୋଜ | ଏକ TMDB ଚାବି ଇଚ୍ଛାଧୀନ ଏବଂ ଦ୍ୱିତୀୟ ସନ୍ଧାନ ଯୋଗ କରେ |</string>
+    <string name="trailer_fallback_credential">TMDB API କି | (ବ al କଳ୍ପିକ)</string>
     <string name="trailer_fallback_credential_desc">ଆପଣଙ୍କର TMDB ସେଟିଂସମୂହରୁ API କୀ (API ପଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ ନୁହେଁ) କପି କରନ୍ତୁ | ଏହାକୁ ହଟାଇବା ପାଇଁ ଏକ ଖାଲି କ୍ଷେତ୍ର ସଞ୍ଚୟ କରନ୍ତୁ |</string>
     <string name="tmdb_phone_setup">ଆପଣଙ୍କ ଫୋନ୍ ସହିତ TMDB ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
     <string name="tmdb_phone_setup_steps">TMDB ଖୋଲିବାକୁ ସ୍କାନ୍ କରନ୍ତୁ ଏବଂ API କି ନାମକ ମୂଲ୍ୟକୁ କପି କରନ୍ତୁ | API ପଠନ ଆକ୍ସେସ୍ ଟୋକେନ୍ ହେଉଛି ଏକ ପୃଥକ କ୍ଷେତ୍ର | ତା’ପରେ ଟିଭିରେ TMDB API କି ଫିଲ୍ଡ ଖୋଲ ଏବଂ ଯୋଡି ହୋଇଥିବା Google TV ଫୋନ୍ ରିମୋଟ୍ ବ୍ୟବହାର କରି ପେଷ୍ଟ କର |</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">ସାମ୍ପ୍ରତିକ ପାଣିପାଗ |</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">ୱିଜେଟ୍</string>
+    <string name="show_widgets">ୱିଜେଟ୍ ଦେଖାନ୍ତୁ |</string>
     <string name="camera_preview_workflow">କ୍ୟାମେରା ପୂର୍ବାବଲୋକନ କାର୍ଯ୍ୟପ୍ରବାହ</string>
     <string name="camera_preview_trigger_device">ଟ୍ରିଗର ଉପକରଣ ବାଛନ୍ତୁ</string>
     <string name="camera_preview_no_trigger_events">ଏହି ଉପକରଣ ପାଇଁ କୌଣସି ସମର୍ଥିତ ଟ୍ରିଗର ଘଟଣା ନାହିଁ।</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">କପି କରାଯାଇଛି |</string>
     <string name="fire_home_guide_manual_copy">ମନୋନୀତ ନିର୍ଦ୍ଦେଶକୁ ସ୍ପର୍ଶ କରନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ, ତାପରେ କପି ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
     <string name="fire_home_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ଖୋଲନ୍ତୁ Home on Fire ବାଛନ୍ତୁ, ଏହାର ଉପଲବ୍ଧତା ସେବାକୁ ସକ୍ଷମ କରନ୍ତୁ ଏବଂ ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ଚୟନ କରନ୍ତୁ |</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">ଏକ Couchy ନକଲ ସଂରକ୍ଷଣ କରନ୍ତୁ?</string>
+    <string name="wizard_restore_no">ନା, ସେଟଅପ୍ ସହିତ ଜାରି ରଖ |</string>
+    <string name="wizard_restore_yes">ହଁ, ସେଟିଂସମୂହ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
+    <string name="wizard_customize_title">ଆପଣ Couchy କିପରି ସେଟ୍ ଅପ୍ କରିବାକୁ ଚାହାଁନ୍ତି?</string>
+    <string name="wizard_customize">ମୋ ଲଞ୍ଚର୍ କଷ୍ଟୋମାଇଜ୍ କରନ୍ତୁ |</string>
+    <string name="wizard_use_defaults">ଡିଫଲ୍ଟ ସେଟିଂସମୂହ ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="wizard_layout_title">ହୋମ ସ୍କ୍ରିନର ଲେଆଉଟ୍ ବାଛନ୍ତୁ |</string>
+    <string name="wizard_show_app_labels">ଆପ୍ ଲେବଲ୍ ଦେଖାନ୍ତୁ |</string>
+    <string name="app_labels_description">ବିନା ବ୍ୟାନରରେ ଟାଇଲରେ ଏହାର ଆଇକନ୍ ତଳେ ଆପ୍ ନାମ ଦେଖାଏ |</string>
+    <string name="wizard_apps_title">ଆପଣଙ୍କର ଆପ୍ସକୁ ସଂଗଠିତ କରନ୍ତୁ |</string>
+    <string name="wizard_apps_help">ସାମ୍ପ୍ରତିକ ବିଭାଗ ଏବଂ ଆପ୍ କ୍ରମ ରଖନ୍ତୁ, କିମ୍ବା ଆପଣଙ୍କର ସଂସ୍ଥାପିତ ଆପ୍ଗୁଡ଼ିକୁ ପୁନ order ରେକର୍ଡ କରନ୍ତୁ |</string>
+    <string name="wizard_smart_home_title">ସଂଯୋଗ କରନ୍ତୁ Home Assistant</string>
+    <string name="wizard_smart_home_help">ଆପଣଙ୍କର ଫୋନ୍ ସହିତ ଯୋଡି ହୁଅନ୍ତୁ ଏବଂ ପସନ୍ଦଗୁଡିକ ବାଛନ୍ତୁ | ପରେ ଆପଣ ସ୍ମାର୍ଟ ଘରେ ଉନ୍ନତ ନିୟନ୍ତ୍ରଣ ସେଟ୍ ଅପ୍ କରିପାରିବେ |</string>
+    <string name="wizard_widgets_help">ଏଠାରେ ଯୋଡିବାକୁ ୱିଜେଟ୍ ବାଛନ୍ତୁ | ପରେ ୱିଜେଟରେ ଆପଣ ସେମାନଙ୍କର ରୂପ ଏବଂ ଲେଆଉଟ୍ ପରିବର୍ତ୍ତନ କରିପାରିବେ | ସେଟଅପ୍ ସମାପ୍ତ ହେଲେ ଆପଣଙ୍କର ୱିଜେଟ୍ ଲାଇଭ୍ ବିଷୟବସ୍ତୁ ଦେଖାଇବ |</string>
+    <string name="wizard_home_preview">ମୂଳ ପରଦା ପୂର୍ବାବଲୋକନ |</string>
+    <string name="wizard_review_backup">ଆପଣଙ୍କର ସେଟିଂସମୂହ ସମୀକ୍ଷା ଏବଂ ବ୍ୟାକଅପ୍ କରନ୍ତୁ |</string>
+    <string name="wizard_backup_help">ଏହି ସେଟିଂସମୂହକୁ ସ୍ଥାନୀୟ ଭାବରେ କିମ୍ବା Telegram ରେ ସେଭ୍ କରନ୍ତୁ, କିମ୍ବା ହୋମ୍ ସେଟଅପ୍ ଜାରି ରଖନ୍ତୁ |</string>
+    <string name="wizard_skip_backup">ବ୍ୟାକଅପ୍ ଛାଡିଦିଅ |</string>
+    <string name="wizard_cloud_unavailable">Telegram ଏହି ବିଲ୍ଡରେ କ୍ଲାଉଡ୍ ବ୍ୟାକଅପ୍ ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="wizard_stay_couchy">ହୋମ୍ ସ୍କ୍ରିନ୍ ଲଞ୍ଚର୍ ଭାବରେ Couchy ରଖନ୍ତୁ |</string>
+    <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
+    <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
+    <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
 </resources>
