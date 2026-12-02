@@ -380,6 +380,7 @@
     <string name="app_content_preview">Նախադիտեք հավելվածների բովանդակությունը</string>
     <string name="app_content_preview_toggle">Միացնել հավելվածի բովանդակության նախադիտումը</string>
     <string name="app_content_preview_desc">Ցույց տալ ֆիլմերի և հեռուստատեսային արվեստի գործերը, որոնք կիսվել են ընդգծված հավելվածի կողմից: Ձեր ընտրած պաստառը տեսանելի է մնում, երբ նախադիտումը հասանելի չէ:</string>
+    <string name="wizard_content_preview_help">Միայն այն հավելվածները, որոնք աջակցում են բովանդակության նախադիտումներին, կարող են ցուցադրել ֆիլմերի և հեռուստատեսային արվեստի գործեր, երբ ընդգծված են: Այս ցուցադրությունը օգտագործում է նմուշային ստեղծագործություն:</string>
     <string name="app_content_preview_trailers">Խաղացեք թրեյլերներ</string>
     <string name="app_content_preview_mute">Անջատել թրեյլերները</string>
     <string name="app_content_preview_mute_desc">Անջատում է ավտոմատ նվագարկվող թրեյլերները: Թրեյլերները, որոնք դուք սկսում եք OK-ով, նվագում են ձայնով:</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Որոշ YouTube տեսանյութեր դեռ կարող են ցուցադրել ենթագրեր, երբ այս կարգավորումն անջատված է:</string>
     <string name="trailer_subtitles_language">Ենթագրերի լեզու</string>
     <string name="trailer_fallback">Գտեք անհայտ կորած կցասայլեր</string>
-    <string name="trailer_fallback_desc">Օգտագործեք TMDB և YouTube, երբ հավելվածը թրեյլեր չի տրամադրում:</string>
-    <string name="trailer_fallback_credential">TMDB API բանալի</string>
+    <string name="trailer_fallback_desc">Փնտրեք կորած թրեյլերներ Cinemeta-ի հետ: TMDB բանալին ընտրովի է և ավելացնում է երկրորդ որոնումը:</string>
+    <string name="trailer_fallback_credential">TMDB API բանալի (ըստ ցանկության)</string>
     <string name="trailer_fallback_credential_desc">Պատճենեք API բանալին (ոչ թե API Read Access Token) ձեր TMDB կարգավորումներից: Պահպանեք դատարկ դաշտ՝ այն հեռացնելու համար:</string>
     <string name="tmdb_phone_setup">Կարգավորեք TMDB-ը ձեր հեռախոսով</string>
     <string name="tmdb_phone_setup_steps">Սկանավորեք՝ բացելու TMDB և պատճենեք API բանալի պիտակավորված արժեքը: API Read Access Token-ը առանձին դաշտ է: Այնուհետև բացեք TMDB API բանալի դաշտը հեռուստացույցի վրա և տեղադրեք զուգակցված Google TV հեռախոսի հեռակառավարման վահանակի միջոցով:</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Ընթացիկ եղանակ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Վիդջեթներ</string>
+    <string name="show_widgets">Ցուցադրել վիդջեթները</string>
     <string name="camera_preview_workflow">Տեսախցիկի նախադիտման ընթացք</string>
     <string name="camera_preview_trigger_device">Ընտրել գործարկող սարքը</string>
     <string name="camera_preview_no_trigger_events">Այս սարքի համար չկան աջակցվող գործարկման իրադարձություններ։</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Պատճենվել է։</string>
     <string name="fire_home_guide_manual_copy">Հպեք և պահեք ընտրված հրամանը, այնուհետև կտտացրեք Պատճենել:</string>
     <string name="fire_home_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված: Երբ Couchy-ը հաստատի թույլտվությունը, ընտրեք Բաց Home on Fire-ը, միացրեք դրա հասանելիության ծառայությունը և ընտրեք Couchy Launcher որպես թիրախային հավելված:</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Վերականգնե՞լ Couchy կրկնօրինակը:</string>
+    <string name="wizard_restore_no">Ոչ, շարունակեք կարգավորումը</string>
+    <string name="wizard_restore_yes">Այո, վերականգնել կարգավորումները</string>
+    <string name="wizard_customize_title">Ինչպե՞ս կցանկանայիք կարգավորել Couchy-ը:</string>
+    <string name="wizard_customize">Անհատականացրեք իմ գործարկիչը</string>
+    <string name="wizard_use_defaults">Օգտագործեք լռելյայն կարգավորումները</string>
+    <string name="wizard_layout_title">Ընտրեք հիմնական էկրանի դասավորությունը</string>
+    <string name="wizard_show_app_labels">Ցույց տալ հավելվածների պիտակները</string>
+    <string name="app_labels_description">Ցույց է տալիս հավելվածի անունը իր պատկերակի տակ առանց ցուցանակի սալիկների վրա:</string>
+    <string name="wizard_apps_title">Կազմակերպեք ձեր հավելվածները</string>
+    <string name="wizard_apps_help">Պահպանեք ընթացիկ բաժինները և հավելվածների հերթականությունը կամ վերադասավորեք ձեր տեղադրված հավելվածները:</string>
+    <string name="wizard_smart_home_title">Միացնել Home Assistant</string>
+    <string name="wizard_smart_home_help">Զուգավորեք ձեր հեռախոսի հետ և ընտրեք ընտրյալները: Ավելի ուշ Smart Home-ում կարող եք կարգավորել առաջադեմ կառավարումները:</string>
+    <string name="wizard_widgets_help">Ընտրեք վիջեթներ՝ այստեղ ավելացնելու համար: Ավելի ուշ կարող եք փոխել դրանց տեսքը և դասավորությունը Widgets-ում: Ձեր վիջեթները կցուցադրեն կենդանի բովանդակություն, երբ կարգավորումն ավարտվի:</string>
+    <string name="wizard_home_preview">Հիմնական էկրանի նախադիտում</string>
+    <string name="wizard_review_backup">Վերանայեք և կրկնօրինակեք ձեր կարգավորումները</string>
+    <string name="wizard_backup_help">Պահպանեք այս կարգավորումները տեղական կամ Telegram-ում կամ անցեք Home setup-ին:</string>
+    <string name="wizard_skip_backup">Բաց թողնել պահուստավորումը</string>
+    <string name="wizard_cloud_unavailable">Telegram ամպային պահուստավորումն անհասանելի է այս նախագծում:</string>
+    <string name="wizard_stay_couchy">Պահպանեք Couchy որպես հիմնական էկրանի գործարկիչ</string>
+    <string name="wizard_return_stock">Վերադարձեք հեռուստացույցի սկզբնական գործարկիչին</string>
+    <string name="wizard_fire_confirm_home">Ո՞ր գործարկիչն է բացվում, երբ սեղմում եք հեռակառավարման վահանակի Home կոճակը:</string>
+    <string name="wizard_fire_return_stock_help">Բացեք Home on Fire և անջատեք Replace Home՝ հեռուստացույցի սկզբնական գործարկիչն օգտագործելու համար:</string>
 </resources>
