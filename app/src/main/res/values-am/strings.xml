@@ -380,6 +380,7 @@
     <string name="app_content_preview">ይዘትን ከመተግበሪያዎች አስቀድመው ይመልከቱ</string>
     <string name="app_content_preview_toggle">የመተግበሪያ ይዘት ቅድመ እይታን አንቃ</string>
     <string name="app_content_preview_desc">በደመቀው መተግበሪያ የተጋሩ የፊልም እና የቲቪ ጥበብ ስራዎችን አሳይ። የመረጡት ልጣፍ ምንም ቅድመ እይታ በማይገኝበት ጊዜ የሚታይ ሆኖ ይቆያል።</string>
+    <string name="wizard_content_preview_help">የይዘት ቅድመ እይታዎችን የሚደግፉ መተግበሪያዎች ብቻ ሲታዩ የፊልም እና የቲቪ ጥበብ ስራዎችን ማሳየት ይችላሉ። ይህ ማሳያ የናሙና የጥበብ ስራን ይጠቀማል።</string>
     <string name="app_content_preview_trailers">የፊልም ማስታወቂያዎችን አጫውት።</string>
     <string name="app_content_preview_mute">የፊልም ማስታወቂያዎችን ድምጸ-ከል አድርግ</string>
     <string name="app_content_preview_mute_desc">በራስ-ሰር የሚጫወቱ የፊልም ማስታወቂያዎችን ድምጸ-ከል ያደርጋል። በ OK የሚጀምሩት የፊልም ማስታወቂያዎች በድምፅ ይጫወታሉ።</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">ይህ ቅንብር ሲጠፋ አንዳንድ YouTube ቪዲዮዎች አሁንም የትርጉም ጽሑፎችን ሊያሳዩ ይችላሉ።</string>
     <string name="trailer_subtitles_language">የግርጌ ጽሑፍ ቋንቋ</string>
     <string name="trailer_fallback">የጎደሉ የፊልም ማስታወቂያዎችን ያግኙ</string>
-    <string name="trailer_fallback_desc">አንድ መተግበሪያ ምንም የፊልም ማስታወቂያ ሲያቀርብ TMDB እና YouTube ይጠቀሙ።</string>
-    <string name="trailer_fallback_credential">TMDB ኤፒአይ ቁልፍ</string>
+    <string name="trailer_fallback_desc">የጎደሉ የፊልም ማስታወቂያዎችን በCinemeta ይፈልጉ። የ TMDB ቁልፍ አማራጭ ነው እና ሁለተኛ ፍለጋን ይጨምራል።</string>
+    <string name="trailer_fallback_credential">TMDB ኤፒአይ ቁልፍ (አማራጭ)</string>
     <string name="trailer_fallback_credential_desc">ከTMDB ቅንጅቶችዎ የኤፒአይ ቁልፍን (የ API Read Access Token ሳይሆን) ይቅዱ። እሱን ለማስወገድ ባዶ መስክ ያስቀምጡ።</string>
     <string name="tmdb_phone_setup">TMDBን በስልክዎ ያዋቅሩ</string>
     <string name="tmdb_phone_setup_steps">TMDB ለመክፈት ይቃኙ እና የተሰየመውን የኤፒአይ ቁልፍ ይቅዱ። የ API Read Access Token የተለየ መስክ ነው። ከዚያ የTMDB API ቁልፍ መስኩን በቴሌቪዥኑ ላይ ይክፈቱ እና የተጣመረውን Google TV የስልክ ሪሞትን በመጠቀም ይለጥፉ።</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">የአሁኑ የአየር ሁኔታ</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">መግብሮች</string>
+    <string name="show_widgets">መግብሮችን አሳይ</string>
     <string name="camera_preview_workflow">የካሜራ ቅድመ እይታ ሂደት</string>
     <string name="camera_preview_trigger_device">ቀስቃሽ መሣሪያ ይምረጡ</string>
     <string name="camera_preview_no_trigger_events">ይህ መሣሪያ የሚደገፉ ቀስቃሽ ክስተቶች የሉትም።</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">ተገልብጧል።</string>
     <string name="fire_home_guide_manual_copy">የተመረጠውን ትዕዛዝ ይንኩ እና ይያዙ እና ከዚያ ቅዳ የሚለውን ይንኩ።</string>
     <string name="fire_home_guide_finish">በቴሌቪዥኑ ላይ፣ ተከናውኗል የሚለውን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ ክፈት Home on Fire የሚለውን ምረጥ፣ የተደራሽነት አገልግሎቱን አንቃ እና Couchy Launcher እንደ ኢላማ መተግበሪያ ምረጥ።</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">የCouchy ምትኬ ወደነበረበት ይመለስ?</string>
+    <string name="wizard_restore_no">አይ፣ በማዋቀር ይቀጥሉ</string>
+    <string name="wizard_restore_yes">አዎ ቅንብሮችን ወደነበረበት መልስ</string>
+    <string name="wizard_customize_title">Couchyን እንዴት ማዋቀር ይፈልጋሉ?</string>
+    <string name="wizard_customize">አስጀማሪዬን አብጅ</string>
+    <string name="wizard_use_defaults">ነባሪ ቅንብሮችን ተጠቀም</string>
+    <string name="wizard_layout_title">የመነሻ ማያ ገጹን አቀማመጥ ይምረጡ</string>
+    <string name="wizard_show_app_labels">የመተግበሪያ መለያዎችን አሳይ</string>
+    <string name="app_labels_description">የመተግበሪያውን ስም ከአዶ በታች ያለ ባነር በሰድር ላይ ያሳያል።</string>
+    <string name="wizard_apps_title">መተግበሪያዎችዎን ያደራጁ</string>
+    <string name="wizard_apps_help">አሁን ያሉትን ክፍሎች እና የመተግበሪያ ቅደም ተከተሎችን ያቆዩ ወይም የተጫኑ መተግበሪያዎችን እንደገና ይዘዙ።</string>
+    <string name="wizard_smart_home_title">አገናኝ Home Assistant</string>
+    <string name="wizard_smart_home_help">ከስልክዎ ጋር ያጣምሩ እና ተወዳጆችን ይምረጡ። በኋላ ላይ በ Smart home ውስጥ የላቁ መቆጣጠሪያዎችን ማቀናበር ይችላሉ።</string>
+    <string name="wizard_widgets_help">እዚህ የሚታከሉ መግብሮችን ይምረጡ። መልካቸውን እና አቀማመጦቻቸውን በኋላ መግብሮች ውስጥ መቀየር ትችላለህ። ማዋቀሩ ሲጠናቀቅ የእርስዎ መግብሮች የቀጥታ ይዘትን ያሳያሉ።</string>
+    <string name="wizard_home_preview">የመነሻ ማያ ገጽ ቅድመ እይታ</string>
+    <string name="wizard_review_backup">ቅንብሮችዎን ይገምግሙ እና ምትኬ ያስቀምጡላቸው</string>
+    <string name="wizard_backup_help">እነዚህን ቅንብሮች በአገር ውስጥ ወይም ወደ Telegram ያስቀምጡ፣ ወይም ወደ ቤት ማዋቀር ይቀጥሉ።</string>
+    <string name="wizard_skip_backup">ምትኬን ዝለል</string>
+    <string name="wizard_cloud_unavailable">Telegram የደመና ምትኬ በዚህ ግንባታ ላይ አይገኝም።</string>
+    <string name="wizard_stay_couchy">Couchyን እንደ መነሻ ስክሪን አስጀማሪ ያቆዩት።</string>
+    <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
+    <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
+    <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
 </resources>
