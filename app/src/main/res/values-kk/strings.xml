@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Бейне ағыны</string>
     <string name="cat_games">Ойындар</string>
     <string name="cat_music">Музыка</string>
     <string name="cat_apps">Қолданбалар</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Түн ортасы</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Күннің батуы</string>
     <string name="wp_deep">Терең</string>
     <string name="wp_charcoal">Көмір</string>
-
     <!-- Common -->
     <string name="done">Дайын</string>
     <string name="save">Сақтау</string>
@@ -22,12 +19,10 @@
     <string name="back">Артқа</string>
     <string name="off">Өшірулі</string>
     <string name="minutes_short">%1$d мин</string>
-
     <!-- Status bar -->
     <string name="cd_network">Желі</string>
     <string name="cd_settings">Параметрлер</string>
     <string name="cd_weather">Ауа райы</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Ашық</string>
     <string name="menu_reorder">Қолданба ретін өзгерту</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Қолданбаны жабыңыз</string>
     <string name="menu_app_info">Қолданба ақпараты</string>
     <string name="menu_uninstall">Жою</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Қолданбаны ашу мүмкін емес</string>
     <string name="toast_no_launchable">Қолданбаның іске қосылатын экраны жоқ</string>
     <string name="toast_no_store">Қолданбалар дүкені қолжетімді емес — қолданбаны қолмен орнатыңыз</string>
     <string name="toast_no_picker">Файл таңдау қолданбасы қолжетімді емес</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Параметрлер</string>
     <string name="group_content">Мазмұны</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram ішінен жүктеу мүмкін болмады</string>
     <string name="toast_cloud_load_missing">Telegram сақталған хабарларда Couchy сақтық көшірмесі табылмады</string>
     <string name="item_about">туралы</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Орналасу</string>
     <string name="accent_color">Акцент түсі</string>
@@ -172,17 +164,14 @@
     <string name="size_n">Қалыпты</string>
     <string name="size_l">Үлкен</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK іске қосады · ⓘ қолданба туралы ақпарат · қалтаны жою</string>
     <string name="no_section">бөлім жоқ</string>
     <string name="hidden_tag">жасырын</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Бөлім қосу</string>
     <string name="new_section">Жаңа бөлім</string>
     <string name="rename_section">Бөлімнің атын өзгерту</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Күңгірттеу</string>
     <string name="dim_top_bottom">Жоғарғы және төменгі</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Экран сақтағыш</string>
     <string name="aerial_install_sub">Орнатылмаған — оны Play Store дүкенінен алыңыз</string>
     <string name="aerial_open_sub">Оның бейнелері мен параметрлерін басқару үшін қолданбаны ашыңыз</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Күй жолағын көрсету</string>
     <string name="show_statusbar_sub">Жасырын кезде оны ашу үшін жоғарғы жолдан Жоғары түймесін басыңыз (МӘЗІР де параметрлерді ашады)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Күн</string>
     <string name="statusbar_glass">Шыны фон</string>
     <string name="statusbar_glass_sub">Док сияқты күй белгішелерінің артындағы панель — дөңгелектік параметріне сәйкес келеді</string>
+    <string name="show_tv_inputs">Теледидар кірістерін көрсету</string>
+    <string name="tv_inputs">Теледидар кірістері</string>
+    <string name="tv_input_open_failed">Бұл көзді ашу үшін теледидардың қашықтан басқару құралындағы «Кіріс» түймесін пайдаланыңыз.</string>
     <string name="show_vpn_button">VPN түймешігін көрсету</string>
     <string name="vpn_opens">VPN түймесі ашылады</string>
     <string name="vpn_system">Жүйе VPN параметрлері</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Ешбір (әр қолданбаның жеке белгішесін пайдаланыңыз)</string>
     <string name="icon_pack_match_count">%2$d қолданбаларының %1$d санына сәйкес келеді</string>
     <string name="icon_pack_empty">Ешбір белгіше бумалары табылмады. Біреуін F-Droid немесе басқа жерден орнатыңыз, содан кейін осы жерге оралыңыз.</string>
-
     <!-- Settings: about -->
     <string name="about_version">1.0 нұсқасы</string>
     <string name="about_desc">Android TV және Google TV үшін жеңіл, бір экранды қосқыш. Жарнамалар жоқ, бақылау жоқ, фондық қызметтер жоқ.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Орнату шеберін қайта іске қосыңыз</string>
     <string name="rerun_wizard_confirm">Орнату шеберін қайта іске қосу керек пе?</string>
     <string name="rerun_wizard_sub">Әдепкі іске қосу құралын орнату және бірінші іске қосу кеңестері</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher сайтына қош келдіңіз</string>
     <string name="wizard_welcome_body">Жеңіл, бір экранды қосқыш: бөлімдер бойынша топтастырылған қолданбалар, жеке тұсқағаз және сағат, желі және VPN бар таза күй қатары.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Көшірілген.</string>
     <string name="fire_home_guide_manual_copy">Таңдалған пәрменді түртіп, ұстап тұрыңыз, содан кейін Көшіру түймесін түртіңіз.</string>
     <string name="fire_home_guide_finish">Теледидарда Дайын опциясын таңдаңыз. Couchy рұқсатты тексергенде, Home on Fire ашу опциясын таңдаңыз, оның арнайы мүмкіндіктер қызметін қосыңыз және мақсатты қолданба ретінде Couchy Launcher таңдаңыз.</string>
-    <string name="show_tv_inputs">Теледидар кірістерін көрсету</string>
-    <string name="tv_inputs">Теледидар кірістері</string>
-    <string name="tv_input_open_failed">Бұл көзді ашу үшін теледидардың қашықтан басқару құралындағы «Кіріс» түймесін пайдаланыңыз.</string>
 </resources>
