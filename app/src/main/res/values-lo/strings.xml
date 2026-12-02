@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ວິດີໂອການຖ່າຍທອດ</string>
     <string name="cat_games">ເກມ</string>
     <string name="cat_music">ດົນຕີ</string>
     <string name="cat_apps">ແອັບ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">ເວລາທ່ຽງຄືນ</string>
     <string name="wp_aurora">ແສງເງິນແສງທອງ</string>
     <string name="wp_sunset">ຕາເວັນຕົກ</string>
     <string name="wp_deep">ເລິກ</string>
     <string name="wp_charcoal">ຖ່ານ</string>
-
     <!-- Common -->
     <string name="done">ສຳເລັດແລ້ວ</string>
     <string name="save">ບັນທຶກ</string>
@@ -22,12 +19,10 @@
     <string name="back">ກັບຄືນໄປບ່ອນ</string>
     <string name="off">ປິດ</string>
     <string name="minutes_short">%1$d ນທ</string>
-
     <!-- Status bar -->
     <string name="cd_network">ເຄືອຂ່າຍ</string>
     <string name="cd_settings">ການຕັ້ງຄ່າ</string>
     <string name="cd_weather">ສະພາບອາກາດ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ເປີດ</string>
     <string name="menu_reorder">ປ່ຽນຄໍາສັ່ງ app</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">ປິດແອັບ</string>
     <string name="menu_app_info">ຂໍ້ມູນແອັບ</string>
     <string name="menu_uninstall">ຖອນການຕິດຕັ້ງ</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">ບໍ່ສາມາດເປີດແອັບໄດ້</string>
     <string name="toast_no_launchable">ແອັບບໍ່ມີໜ້າຈໍທີ່ສາມາດເປີດໄດ້</string>
     <string name="toast_no_store">App store ບໍ່ສາມາດໃຊ້ໄດ້ — ຕິດຕັ້ງແອັບດ້ວຍຕົນເອງ</string>
     <string name="toast_no_picker">ບໍ່ມີແອັບຕົວເລືອກໄຟລ໌ທີ່ມີຢູ່</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ການຕັ້ງຄ່າ</string>
     <string name="group_content">ເນື້ອໃນ</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">ບໍ່ສາມາດໂຫຼດໄດ້ຈາກ Telegram</string>
     <string name="toast_cloud_load_missing">ບໍ່ພົບການສຳຮອງຂໍ້ມູນ Couchy ໃນ Telegram ຂໍ້ຄວາມທີ່ບັນທຶກໄວ້</string>
     <string name="item_about">ກ່ຽວກັບ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ແຜນຜັງ</string>
     <string name="accent_color">ສີສຳນຽງ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ປົກກະຕິ</string>
     <string name="size_l">ຂະຫນາດໃຫຍ່</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ເປີດຕົວ · ⓘ app info · bin uninstalls</string>
     <string name="no_section">ບໍ່ມີພາກ</string>
     <string name="hidden_tag">ເຊື່ອງໄວ້</string>
-
     <!-- Settings: sections -->
     <string name="add_section">ເພີ່ມພາກສ່ວນ</string>
     <string name="new_section">ພາກໃໝ່</string>
     <string name="rename_section">ປ່ຽນຊື່ພາກສ່ວນ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ຫຼຸດແສງ</string>
     <string name="dim_top_bottom">ເທິງ &amp; ລຸ່ມ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ຕົວບັນທຶກໜ້າຈໍ</string>
     <string name="aerial_install_sub">ບໍ່ໄດ້ຕິດຕັ້ງ — ເອົາມັນຈາກ Play Store</string>
     <string name="aerial_open_sub">ເປີດແອັບເພື່ອຈັດການວິດີໂອ ແລະການຕັ້ງຄ່າຂອງມັນ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">ສະແດງແຖບສະຖານະ</string>
     <string name="show_statusbar_sub">ເມື່ອເຊື່ອງໄວ້, ກົດຂຶ້ນຈາກແຖວເທິງເພື່ອເປີດເຜີຍມັນ (MENU ຍັງເປີດການຕັ້ງຄ່າ)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">ວັນທີ</string>
     <string name="statusbar_glass">ພື້ນຫລັງແກ້ວ</string>
     <string name="statusbar_glass_sub">ແຜງຢູ່ເບື້ອງຫຼັງໄອຄອນສະຖານະ, ເຊັ່ນ: ບ່ອນຈອດລົດ — ປະຕິບັດຕາມການຕັ້ງຄ່າຄວາມຮອບ</string>
+    <string name="show_tv_inputs">ສະແດງລາຍການໂທລະທັດ</string>
+    <string name="tv_inputs">ວັດສະດຸປ້ອນໂທລະພາບ</string>
+    <string name="tv_input_open_failed">ໃຊ້ປຸ່ມປ້ອນຂໍ້ມູນຢູ່ໃນຣີໂໝດໂທລະທັດຂອງທ່ານເພື່ອເປີດແຫຼ່ງທີ່ມານີ້.</string>
     <string name="show_vpn_button">ສະແດງປຸ່ມ VPN</string>
     <string name="vpn_opens">ປຸ່ມ VPN ເປີດ</string>
     <string name="vpn_system">ການຕັ້ງຄ່າລະບົບ VPN</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ບໍ່ມີ (ໃຊ້ໄອຄອນຂອງແຕ່ລະແອັບຯເອງ)</string>
     <string name="icon_pack_match_count">ຈັບຄູ່ %1$d ຂອງ %2$d ແອັບ</string>
     <string name="icon_pack_empty">ບໍ່ພົບຊຸດໄອຄອນ. ຕິດຕັ້ງອັນໜຶ່ງຈາກ F-Droid ຫຼືບ່ອນອື່ນ, ຈາກນັ້ນກັບມາທີ່ນີ້.</string>
-
     <!-- Settings: about -->
     <string name="about_version">ເວີຊັ່ນ 1.0</string>
     <string name="about_desc">ຕົວເປີດໜ້າຈໍໜຶ່ງທີ່ມີນ້ຳໜັກເບົາສຳລັບ Android TV ແລະ Google TV. ບໍ່ມີໂຄສະນາ, ບໍ່ມີການຕິດຕາມ, ບໍ່ມີບໍລິການພື້ນຖານ.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ເປີດໃຊ້ຕົວຊ່ວຍສ້າງການຕັ້ງຄ່າອີກຄັ້ງ</string>
     <string name="rerun_wizard_confirm">ເປີດໃຊ້ຕົວຊ່ວຍສ້າງການຕັ້ງຄ່າອີກຄັ້ງບໍ?</string>
     <string name="rerun_wizard_sub">ການຕັ້ງຄ່າຕົວເປີດໃຊ້ຄ່າເລີ່ມຕົ້ນ ແລະຄຳແນະນຳການດຳເນີນການທຳອິດ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">ຍິນດີຕ້ອນຮັບສູ່ Couchy Launcher</string>
     <string name="wizard_welcome_body">ຕົວເປີດໜ້າຈໍດຽວທີ່ມີນ້ຳໜັກເບົາ: ແອັບຂອງທ່ານຈັດກຸ່ມຕາມພາກສ່ວນ, ພາບພື້ນຫຼັງຂອງທ່ານເອງ ແລະແຖວສະຖານະທີ່ສະອາດພ້ອມໂມງ, ເຄືອຂ່າຍ ແລະ VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ສຳເນົາແລ້ວ.</string>
     <string name="fire_home_guide_manual_copy">ແຕະຄຳສັ່ງທີ່ເລືອກຄ້າງໄວ້, ຈາກນັ້ນແຕະ ສຳເນົາ.</string>
     <string name="fire_home_guide_finish">ໃນໂທລະພາບ, ເລືອກ Done. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກເປີດ Home on Fire, ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງມັນ, ແລະເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ.</string>
-    <string name="show_tv_inputs">ສະແດງລາຍການໂທລະທັດ</string>
-    <string name="tv_inputs">ວັດສະດຸປ້ອນໂທລະພາບ</string>
-    <string name="tv_input_open_failed">ໃຊ້ປຸ່ມປ້ອນຂໍ້ມູນຢູ່ໃນຣີໂໝດໂທລະທັດຂອງທ່ານເພື່ອເປີດແຫຼ່ງທີ່ມານີ້.</string>
 </resources>
