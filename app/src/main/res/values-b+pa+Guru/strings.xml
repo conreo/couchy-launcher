@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">ਸਟ੍ਰੀਮਿੰਗ ਵੀਡੀਓ</string>
     <string name="cat_games">ਖੇਡਾਂ</string>
     <string name="cat_music">ਸੰਗੀਤ</string>
     <string name="cat_apps">ਐਪਸ</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">ਅੱਧੀ ਰਾਤ</string>
     <string name="wp_aurora">ਅਰੋੜਾ</string>
     <string name="wp_sunset">ਸੂਰਜ ਡੁੱਬਣ</string>
     <string name="wp_deep">ਡੂੰਘੀ</string>
     <string name="wp_charcoal">ਚਾਰਕੋਲ</string>
-
     <!-- Common -->
     <string name="done">ਹੋ ਗਿਆ</string>
     <string name="save">ਸੇਵ ਕਰੋ</string>
@@ -22,12 +19,10 @@
     <string name="back">ਪਿੱਛੇ</string>
     <string name="off">ਬੰਦ</string>
     <string name="minutes_short">%1$d ਮਿੰਟ</string>
-
     <!-- Status bar -->
     <string name="cd_network">ਨੈੱਟਵਰਕ</string>
     <string name="cd_settings">ਸੈਟਿੰਗਾਂ</string>
     <string name="cd_weather">ਮੌਸਮ</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">ਖੋਲ੍ਹੋ</string>
     <string name="menu_reorder">ਐਪ ਆਰਡਰ ਬਦਲੋ</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">ਐਪ ਨੂੰ ਬੰਦ ਕਰੋ</string>
     <string name="menu_app_info">ਐਪ ਜਾਣਕਾਰੀ</string>
     <string name="menu_uninstall">ਅਣਇੰਸਟੌਲ ਕਰੋ</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">ਐਪ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
     <string name="toast_no_launchable">ਐਪ ਵਿੱਚ ਕੋਈ ਲਾਂਚ ਕਰਨ ਯੋਗ ਸਕ੍ਰੀਨ ਨਹੀਂ ਹੈ</string>
     <string name="toast_no_store">ਐਪ ਸਟੋਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ — ਐਪ ਨੂੰ ਹੱਥੀਂ ਸਥਾਪਿਤ ਕਰੋ</string>
     <string name="toast_no_picker">ਕੋਈ ਫ਼ਾਈਲ ਚੋਣਕਾਰ ਐਪ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
-
     <!-- Settings: main -->
     <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
     <string name="group_content">ਸਮੱਗਰੀ</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Telegram ਤੋਂ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ</string>
     <string name="toast_cloud_load_missing">Telegram ਸੁਰੱਖਿਅਤ ਕੀਤੇ ਸੁਨੇਹਿਆਂ ਵਿੱਚ ਕੋਈ Couchy ਬੈਕਅੱਪ ਨਹੀਂ ਮਿਲਿਆ</string>
     <string name="item_about">ਬਾਰੇ</string>
-
     <!-- Settings: display -->
     <string name="section_layout">ਖਾਕਾ</string>
     <string name="accent_color">ਲਹਿਜ਼ੇ ਦਾ ਰੰਗ</string>
@@ -172,17 +164,14 @@
     <string name="size_n">ਸਧਾਰਣ</string>
     <string name="size_l">ਵੱਡਾ</string>
     <string name="size_xl">ਐਕਸਐਲ</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK ਲਾਂਚ ਕੀਤਾ ਗਿਆ · ⓘ ਐਪ ਜਾਣਕਾਰੀ · ਅਣਇੰਸਟੌਲ ਨੂੰ ਬਿਨ ਕਰੋ</string>
     <string name="no_section">ਕੋਈ ਭਾਗ ਨਹੀਂ</string>
     <string name="hidden_tag">ਲੁਕਿਆ ਹੋਇਆ</string>
-
     <!-- Settings: sections -->
     <string name="add_section">ਸੈਕਸ਼ਨ ਸ਼ਾਮਲ ਕਰੋ</string>
     <string name="new_section">ਨਵਾਂ ਭਾਗ</string>
     <string name="rename_section">ਸੈਕਸ਼ਨ ਦਾ ਨਾਮ ਬਦਲੋ</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">ਮੱਧਮ ਹੋ ਰਿਹਾ ਹੈ</string>
     <string name="dim_top_bottom">ਉੱਪਰ ਅਤੇ ਹੇਠਾਂ</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">ਸਕਰੀਨਸੇਵਰ</string>
     <string name="aerial_install_sub">ਇੰਸਟੌਲ ਨਹੀਂ ਕੀਤਾ — ਇਸਨੂੰ ਪਲੇ ਸਟੋਰ ਤੋਂ ਪ੍ਰਾਪਤ ਕਰੋ</string>
     <string name="aerial_open_sub">ਇਸਦੇ ਵੀਡੀਓ ਅਤੇ ਸੈਟਿੰਗਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰਨ ਲਈ ਐਪ ਨੂੰ ਖੋਲ੍ਹੋ</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">ਸਥਿਤੀ ਪੱਟੀ ਦਿਖਾਓ</string>
     <string name="show_statusbar_sub">ਜਦੋਂ ਲੁਕਾਇਆ ਜਾਂਦਾ ਹੈ, ਤਾਂ ਇਸਨੂੰ ਪ੍ਰਗਟ ਕਰਨ ਲਈ ਉੱਪਰਲੀ ਕਤਾਰ ਤੋਂ ਉੱਪਰ ਦਬਾਓ (ਮੇਨੂ ਸੈਟਿੰਗਾਂ ਵੀ ਖੋਲ੍ਹਦਾ ਹੈ)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">ਮਿਤੀ</string>
     <string name="statusbar_glass">ਕੱਚ ਦੀ ਪਿੱਠਭੂਮੀ</string>
     <string name="statusbar_glass_sub">ਸਥਿਤੀ ਆਈਕਨਾਂ ਦੇ ਪਿੱਛੇ ਪੈਨਲ, ਜਿਵੇਂ ਕਿ ਡੌਕ - ਗੋਲਤਾ ਸੈਟਿੰਗ ਦੀ ਪਾਲਣਾ ਕਰਦਾ ਹੈ</string>
+    <string name="show_tv_inputs">ਟੈਲੀਵਿਜ਼ਨ ਇਨਪੁੱਟ ਦਿਖਾਓ</string>
+    <string name="tv_inputs">ਟੈਲੀਵਿਜ਼ਨ ਇਨਪੁਟਸ</string>
+    <string name="tv_input_open_failed">ਇਸ ਸਰੋਤ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਆਪਣੇ ਟੀਵੀ ਰਿਮੋਟ \'ਤੇ ਇਨਪੁਟ ਬਟਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
     <string name="show_vpn_button">VPN ਬਟਨ ਦਿਖਾਓ</string>
     <string name="vpn_opens">VPN ਬਟਨ ਖੁੱਲ੍ਹਦਾ ਹੈ</string>
     <string name="vpn_system">ਸਿਸਟਮ VPN ਸੈਟਿੰਗਾਂ</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">ਕੋਈ ਨਹੀਂ (ਹਰੇਕ ਐਪ ਦੇ ਆਪਣੇ ਆਈਕਨ ਦੀ ਵਰਤੋਂ ਕਰੋ)</string>
     <string name="icon_pack_match_count">%2$d ਐਪਾਂ ਦੇ %1$d ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ</string>
     <string name="icon_pack_empty">ਕੋਈ ਆਈਕਨ ਪੈਕ ਨਹੀਂ ਮਿਲੇ। ਇੱਕ ਨੂੰ F-Droid ਜਾਂ ਕਿਸੇ ਹੋਰ ਥਾਂ ਤੋਂ ਸਥਾਪਿਤ ਕਰੋ, ਫਿਰ ਇੱਥੇ ਵਾਪਸ ਆਓ।</string>
-
     <!-- Settings: about -->
     <string name="about_version">ਸੰਸਕਰਣ 1.0</string>
     <string name="about_desc">Android TV ਅਤੇ Google TV ਲਈ ਇੱਕ ਹਲਕਾ, ਇੱਕ-ਸਕ੍ਰੀਨ ਲਾਂਚਰ। ਕੋਈ ਵਿਗਿਆਪਨ ਨਹੀਂ, ਕੋਈ ਟਰੈਕਿੰਗ ਨਹੀਂ, ਕੋਈ ਪਿਛੋਕੜ ਸੇਵਾਵਾਂ ਨਹੀਂ।</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">ਸੈੱਟਅੱਪ ਵਿਜ਼ਾਰਡ ਨੂੰ ਦੁਬਾਰਾ ਚਲਾਓ</string>
     <string name="rerun_wizard_confirm">ਸੈੱਟਅੱਪ ਵਿਜ਼ਾਰਡ ਨੂੰ ਦੁਬਾਰਾ ਚਲਾਉਣਾ ਹੈ?</string>
     <string name="rerun_wizard_sub">ਪੂਰਵ-ਨਿਰਧਾਰਤ-ਲਾਂਚਰ ਸੈਟਅਪ ਅਤੇ ਪਹਿਲੀ-ਰਨ ਸੁਝਾਅ</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Couchy Launcher ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
     <string name="wizard_welcome_body">ਇੱਕ ਹਲਕਾ, ਇੱਕ-ਸਕ੍ਰੀਨ ਲਾਂਚਰ: ਸੈਕਸ਼ਨ, ਤੁਹਾਡੇ ਆਪਣੇ ਵਾਲਪੇਪਰ, ਅਤੇ ਘੜੀ, ਨੈੱਟਵਰਕ ਅਤੇ VPN ਨਾਲ ਇੱਕ ਸਾਫ਼ ਸਥਿਤੀ ਕਤਾਰ ਦੁਆਰਾ ਸਮੂਹਬੱਧ ਤੁਹਾਡੀਆਂ ਐਪਾਂ।</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">ਕਾਪੀ ਕੀਤਾ।</string>
     <string name="fire_home_guide_manual_copy">ਚੁਣੀ ਕਮਾਂਡ ਨੂੰ ਛੋਹਵੋ ਅਤੇ ਹੋਲਡ ਕਰੋ, ਫਿਰ ਕਾਪੀ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="fire_home_guide_finish">ਟੀਵੀ \'ਤੇ, ਹੋ ਗਿਆ ਚੁਣੋ। ਜਦੋਂ Couchy ਅਨੁਮਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ, ਓਪਨ Home on Fire ਨੂੰ ਚੁਣੋ, ਇਸਦੀ ਪਹੁੰਚਯੋਗਤਾ ਸੇਵਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ, ਅਤੇ ਟੀਚਾ ਐਪ ਵਜੋਂ Couchy Launcher ਨੂੰ ਚੁਣੋ।</string>
-    <string name="show_tv_inputs">ਟੈਲੀਵਿਜ਼ਨ ਇਨਪੁੱਟ ਦਿਖਾਓ</string>
-    <string name="tv_inputs">ਟੈਲੀਵਿਜ਼ਨ ਇਨਪੁਟਸ</string>
-    <string name="tv_input_open_failed">ਇਸ ਸਰੋਤ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਆਪਣੇ ਟੀਵੀ ਰਿਮੋਟ \'ਤੇ ਇਨਪੁਟ ਬਟਨ ਦੀ ਵਰਤੋਂ ਕਰੋ।</string>
 </resources>
