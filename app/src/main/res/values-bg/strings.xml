@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <!-- Default category names (first install) -->
     <string name="cat_streaming">Поточно видео</string>
     <string name="cat_games">игри</string>
     <string name="cat_music">Музика</string>
     <string name="cat_apps">Приложения</string>
-
     <!-- Wallpaper preset names -->
     <string name="wp_midnight">Полунощ</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Залез</string>
     <string name="wp_deep">Дълбоко</string>
     <string name="wp_charcoal">дървени въглища</string>
-
     <!-- Common -->
     <string name="done">Готово</string>
     <string name="save">Запазване</string>
@@ -22,12 +19,10 @@
     <string name="back">Назад</string>
     <string name="off">Изкл</string>
     <string name="minutes_short">%1$d мин</string>
-
     <!-- Status bar -->
     <string name="cd_network">мрежа</string>
     <string name="cd_settings">Настройки</string>
     <string name="cd_weather">Времето</string>
-
     <!-- Long-press menu -->
     <string name="menu_open">Отворете</string>
     <string name="menu_reorder">Променете реда на приложението</string>
@@ -47,13 +42,11 @@
     <string name="menu_close">Затворете приложението</string>
     <string name="menu_app_info">Информация за приложението</string>
     <string name="menu_uninstall">Деинсталиране</string>
-
     <!-- Toasts -->
     <string name="toast_cannot_open">Приложението не можа да се отвори</string>
     <string name="toast_no_launchable">Приложението няма екран за стартиране</string>
     <string name="toast_no_store">Магазинът за приложения не е наличен — инсталирайте приложението ръчно</string>
     <string name="toast_no_picker">Няма налично приложение за избор на файл</string>
-
     <!-- Settings: main -->
     <string name="settings_title">Настройки</string>
     <string name="group_content">Съдържание</string>
@@ -120,7 +113,6 @@
     <string name="toast_cloud_load_fail">Не може да се зареди от Telegram</string>
     <string name="toast_cloud_load_missing">Няма намерено резервно копие на Couchy в Telegram Запазени съобщения</string>
     <string name="item_about">За</string>
-
     <!-- Settings: display -->
     <string name="section_layout">Оформление</string>
     <string name="accent_color">Цвят на акцента</string>
@@ -172,17 +164,14 @@
     <string name="size_n">нормално</string>
     <string name="size_l">Голям</string>
     <string name="size_xl">XL</string>
-
     <!-- Settings: app list -->
     <string name="app_hint">OK стартира · ⓘ информация за приложението · деинсталиране на контейнер</string>
     <string name="no_section">няма раздел</string>
     <string name="hidden_tag">скрит</string>
-
     <!-- Settings: sections -->
     <string name="add_section">Добавете раздел</string>
     <string name="new_section">Нов раздел</string>
     <string name="rename_section">Преименуване на раздел</string>
-
     <!-- Settings: wallpaper -->
     <string name="dim_label">Затъмняване</string>
     <string name="dim_top_bottom">Отгоре и отдолу</string>
@@ -246,7 +235,6 @@
     <string name="screensaver_section">Скрийнсейвър</string>
     <string name="aerial_install_sub">Не е инсталиран — вземете го от Play Store</string>
     <string name="aerial_open_sub">Отворете приложението, за да управлявате неговите видеоклипове и настройки</string>
-
     <!-- Settings: status bar -->
     <string name="show_statusbar">Показване на лентата на състоянието</string>
     <string name="show_statusbar_sub">Когато е скрито, натиснете Нагоре от горния ред, за да го разкриете (МЕНЮ също отваря настройки)</string>
@@ -254,6 +242,9 @@
     <string name="date_label">Дата</string>
     <string name="statusbar_glass">Стъклен фон</string>
     <string name="statusbar_glass_sub">Панел зад иконите за състояние, като докинг станцията — следва настройката за кръглост</string>
+    <string name="show_tv_inputs">Показване на телевизионни входове</string>
+    <string name="tv_inputs">Телевизионни входове</string>
+    <string name="tv_input_open_failed">Използвайте бутона Input на дистанционното управление на телевизора, за да отворите този източник.</string>
     <string name="show_vpn_button">Показване на бутона VPN.</string>
     <string name="vpn_opens">Отваря се бутон VPN.</string>
     <string name="vpn_system">Настройки на системата VPN.</string>
@@ -296,7 +287,6 @@
     <string name="icon_pack_none">Няма (използвайте собствена икона на всяко приложение)</string>
     <string name="icon_pack_match_count">Съвпада с %1$d от %2$d приложения</string>
     <string name="icon_pack_empty">Няма намерени пакети с икони. Инсталирайте такъв от F-Droid или другаде, след което се върнете тук.</string>
-
     <!-- Settings: about -->
     <string name="about_version">Версия 1.0</string>
     <string name="about_desc">Лек стартер с един екран за Android TV и Google TV. Без реклами, без проследяване, без фонови услуги.</string>
@@ -307,7 +297,6 @@
     <string name="rerun_wizard">Стартирайте съветника за настройка отново</string>
     <string name="rerun_wizard_confirm">Стартиране на съветника за настройка отново?</string>
     <string name="rerun_wizard_sub">Настройка на стартовия панел по подразбиране и съвети за първо стартиране</string>
-
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Добре дошли в Couchy Launcher</string>
     <string name="wizard_welcome_body">Лек стартер с един екран: вашите приложения, групирани по секции, ваш собствен тапет и чист ред за състояние с часовник, мрежа и VPN.</string>
@@ -619,7 +608,4 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Докоснете и задръжте избраната команда, след което докоснете Копиране.</string>
     <string name="fire_home_guide_finish">На телевизора изберете Готово. Когато Couchy провери разрешението, изберете Отвори Home on Fire, активирайте неговата услуга за достъпност и изберете Couchy Launcher като целево приложение.</string>
-    <string name="show_tv_inputs">Показване на телевизионни входове</string>
-    <string name="tv_inputs">Телевизионни входове</string>
-    <string name="tv_input_open_failed">Използвайте бутона Input на дистанционното управление на телевизора, за да отворите този източник.</string>
 </resources>
