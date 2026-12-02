@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
+    <!-- Default category names (first install) -->
     <string name="cat_streaming">Стриминг</string>
     <string name="cat_games">Игры</string>
     <string name="cat_music">Музыка</string>
     <string name="cat_apps">Приложения</string>
-
+    <!-- Wallpaper preset names -->
     <string name="wp_midnight">Полночь</string>
     <string name="wp_aurora">Аврора</string>
     <string name="wp_sunset">Закат</string>
     <string name="wp_deep">Глубина</string>
     <string name="wp_charcoal">Уголь</string>
-
+    <!-- Common -->
     <string name="done">Готово</string>
     <string name="save">Сохранить</string>
     <string name="cancel">Отмена</string>
@@ -19,10 +19,11 @@
     <string name="back">Назад</string>
     <string name="off">Выкл</string>
     <string name="minutes_short">%1$d мин</string>
+    <!-- Status bar -->
     <string name="cd_network">Сеть</string>
     <string name="cd_settings">Настройки</string>
-
     <string name="cd_weather">Погода</string>
+    <!-- Long-press menu -->
     <string name="menu_open">Открыть</string>
     <string name="menu_reorder">Изменить порядок</string>
     <string name="menu_hide">Скрыть из лаунчера</string>
@@ -31,15 +32,22 @@
     <string name="menu_rename">Переименовать</string>
     <string name="menu_change_icon">Изменить значок…</string>
     <string name="menu_reset_appearance">Сбросить внешний вид</string>
+    <string name="icon_source_photo">Фото…</string>
+    <string name="icon_source_app">Значок другого приложения…</string>
+    <string name="icon_source_pack">Набор значков…</string>
+    <string name="icon_pick_apps_title">Выбрать значок приложения</string>
+    <string name="icon_pick_choose_pack">Выбрать набор значков</string>
+    <string name="icon_pick_search_hint">Поиск</string>
+    <string name="icon_pick_empty">Значки не найдены</string>
     <string name="menu_close">Закрыть</string>
     <string name="menu_app_info">О приложении</string>
     <string name="menu_uninstall">Удалить</string>
-
+    <!-- Toasts -->
     <string name="toast_cannot_open">Не удалось открыть приложение</string>
     <string name="toast_no_launchable">У приложения нет запускаемого экрана</string>
     <string name="toast_no_store">Магазин приложений недоступен — установите приложение вручную</string>
     <string name="toast_no_picker">Нет доступного выбора файлов</string>
-
+    <!-- Settings: main -->
     <string name="settings_title">Настройки</string>
     <string name="group_content">Содержимое</string>
     <string name="group_appearance">Оформление</string>
@@ -48,14 +56,6 @@
     <string name="item_app_sub">Запустить любое приложение, открыть его страницу информации</string>
     <string name="item_launcher_settings">Настройки лаунчера</string>
     <string name="item_launcher_settings_sub">Язык, сохранение и восстановление</string>
-    <string name="item_save_config">Сохранить конфигурацию</string>
-    <string name="item_save_config_sub">Экспорт настроек, категорий и раскладки в файл</string>
-    <string name="item_load_config">Загрузить конфигурацию</string>
-    <string name="item_load_config_sub">Восстановить настройки из файла</string>
-    <string name="toast_config_saved">Конфигурация сохранена</string>
-    <string name="toast_config_save_failed">Не удалось сохранить конфигурацию</string>
-    <string name="toast_config_loaded">Конфигурация загружена — перезапуск рекомендуется</string>
-    <string name="toast_config_bad">Неверный файл резервной копии</string>
     <string name="item_android_settings">Настройки Android</string>
     <string name="item_android_settings_sub">Открыть системные настройки устройства</string>
     <string name="item_sections">Разделы</string>
@@ -69,8 +69,51 @@
     <string name="item_weather_sub">Прогноз Open-Meteo, по умолчанию выключено</string>
     <string name="item_icon_pack">Пакет значков</string>
     <string name="item_icon_pack_sub">Использовать пакет значков для приложений без баннера</string>
+    <string name="item_language">Язык</string>
+    <string name="item_language_sub">Язык интерфейса</string>
+    <string name="lang_system">Системный по умолчанию</string>
+    <string name="item_save_config">Сохранить конфигурацию</string>
+    <string name="item_save_config_sub">Экспорт настроек, категорий и раскладки в файл</string>
+    <string name="item_load_config">Загрузить конфигурацию</string>
+    <string name="item_load_config_sub">Восстановить настройки из файла</string>
+    <string name="item_save_local">Сохранить на устройстве</string>
+    <string name="item_save_local_sub">Сохранить CouchyBackup.json в папку Загрузки</string>
+    <string name="item_save_cloud">Сохранить в облако</string>
+    <string name="item_save_cloud_sub">Отправить копию в Избранное в Telegram</string>
+    <string name="item_load_local">Восстановить из локального файла</string>
+    <string name="item_load_local_sub">Выбрать копию JSON на устройстве или USB</string>
+    <string name="item_load_cloud">Восстановить из облака</string>
+    <string name="item_load_cloud_sub">Загрузить последнюю копию Couchy из Избранного в Telegram</string>
+    <string name="cloud_signed_in">Подключено как %1$s</string>
+    <string name="cloud_sign_in_hint">Отсканируйте QR-код с помощью Telegram на телефоне</string>
+    <string name="cloud_disconnect">Отключить Telegram</string>
+    <string name="cloud_disconnect_sub">Удалить данные входа в Telegram с телевизора</string>
+    <string name="cloud_auth_title">Подключить Telegram</string>
+    <string name="cloud_auth_body">На телефоне откройте Telegram → Настройки → Устройства → Подключить устройство и отсканируйте код.</string>
+    <string name="cloud_auth_qr_cd">QR-код для входа в Telegram</string>
+    <string name="cloud_auth_waiting">Ожидание Telegram…</string>
+    <string name="cloud_auth_password_title">Двухэтапная проверка</string>
+    <string name="cloud_auth_password_body">Введите облачный пароль, чтобы привязать телевизор.</string>
+    <string name="cloud_auth_password_hint">Подсказка: %1$s</string>
+    <string name="cloud_auth_password_submit">Продолжить</string>
+    <string name="cloud_auth_2fa_wrong">Пароль не принят. Повторите попытку.</string>
+    <string name="cloud_auth_unsupported">Нужна дополнительная проверка. Используйте телефон с открытым Telegram.</string>
+    <string name="cloud_auth_fail">Не удалось начать вход в Telegram</string>
+    <string name="cloud_not_configured">Облачное резервирование в этой сборке не настроено</string>
+    <string name="toast_config_saved">Конфигурация сохранена</string>
+    <string name="toast_config_saved_local">Сохранено в Downloads/CouchyBackup.json</string>
+    <string name="toast_config_saved_path">Сохранено в %1$s</string>
+    <string name="toast_config_missing">Файл резервной копии не найден: %1$s</string>
+    <string name="toast_backup_need_action">Укажите save или restore (см. README).</string>
+    <string name="toast_config_saved_cloud">Настройки сохранены в Избранном Telegram</string>
+    <string name="toast_config_save_failed">Не удалось сохранить конфигурацию</string>
+    <string name="toast_config_loaded">Конфигурация загружена — перезапуск рекомендуется</string>
+    <string name="toast_config_bad">Неверный файл резервной копии</string>
+    <string name="toast_cloud_save_fail">Не удалось сохранить в Telegram</string>
+    <string name="toast_cloud_load_fail">Не удалось загрузить из Telegram</string>
+    <string name="toast_cloud_load_missing">В Избранном Telegram нет копии Couchy</string>
     <string name="item_about">О программе</string>
-
+    <!-- Settings: display -->
     <string name="section_layout">Раскладка</string>
     <string name="accent_color">Цвет акцента</string>
     <string name="accent_blue">Синий</string>
@@ -108,6 +151,9 @@
     <string name="section_elements">Элементы</string>
     <string name="section_names_label">Названия разделов</string>
     <string name="section_size">Размер — в строку помещается столько значков, сколько позволяют размер + интервал</string>
+    <string name="ui_scale">Масштаб интерфейса</string>
+    <string name="scale_auto">Авто</string>
+    <string name="ui_scale_auto_sub">Уменьшает интерфейс на ТВ с высоким DPI, чтобы он выглядел одинаково на всех устройствах</string>
     <string name="roundness">Скругление</string>
     <string name="icon_size">Размер значков</string>
     <string name="icon_size_extra_small">Очень маленький</string>
@@ -118,15 +164,15 @@
     <string name="size_n">Средний</string>
     <string name="size_l">Большой</string>
     <string name="size_xl">XL</string>
-
+    <!-- Settings: app list -->
     <string name="app_hint">OK запускает · ⓘ инфо · корзина удаляет</string>
     <string name="no_section">без раздела</string>
     <string name="hidden_tag">скрыто</string>
-
+    <!-- Settings: sections -->
     <string name="add_section">Добавить раздел</string>
     <string name="new_section">Новый раздел</string>
     <string name="rename_section">Переименовать раздел</string>
-
+    <!-- Settings: wallpaper -->
     <string name="dim_label">Затемнение</string>
     <string name="dim_top_bottom">Сверху &amp; снизу</string>
     <string name="dim_top">Сверху</string>
@@ -189,19 +235,20 @@
     <string name="screensaver_section">Заставка</string>
     <string name="aerial_install_sub">Не установлено — скачайте из Play Store</string>
     <string name="aerial_open_sub">Откройте приложение для управления видео и настройками</string>
-
+    <!-- Settings: status bar -->
     <string name="show_statusbar">Показывать строку состояния</string>
     <string name="show_statusbar_sub">Когда скрыта, нажмите Вверх из верхнего ряда, чтобы показать (MENU также открывает настройки)</string>
     <string name="clock_24h">24-часовой формат</string>
     <string name="date_label">Дата</string>
     <string name="statusbar_glass">Стеклянный фон</string>
     <string name="statusbar_glass_sub">Панель за значками состояния, как док — следует настройке скругления</string>
+    <string name="show_tv_inputs">Показать телевизионные входы</string>
+    <string name="tv_inputs">Телевизионные входы</string>
+    <string name="tv_input_open_failed">Используйте кнопку «Вход» на пульте телевизора, чтобы открыть этот источник.</string>
     <string name="show_vpn_button">Показать кнопку VPN</string>
     <string name="vpn_opens">Кнопка VPN открывает</string>
     <string name="vpn_system">Системные настройки VPN</string>
     <string name="vpn_dialog_title">Кнопка VPN открывает…</string>
-
-
     <string name="weather_hint">По умолчанию выключено. При включении запрашивает данные Open-Meteo (без ключа, аккаунта и рекламы).</string>
     <string name="weather_enable">Показывать погоду</string>
     <string name="weather_source">Источник местоположения</string>
@@ -228,20 +275,29 @@
     <string name="weather_click_app">Открыть приложение погоды</string>
     <string name="weather_app_opens">Приложение погоды</string>
     <string name="weather_forecast_title">Прогноз погоды</string>
+    <string name="weather_kind_clear">Ясно</string>
+    <string name="weather_kind_partly_cloudy">Переменная облачность</string>
+    <string name="weather_kind_cloudy">Облачно</string>
+    <string name="weather_kind_fog">Туман</string>
+    <string name="weather_kind_rain">Дождь</string>
+    <string name="weather_kind_snow">Снег</string>
+    <string name="weather_kind_storm">Гроза</string>
     <string name="icon_pack_available">Доступны для скачивания</string>
     <string name="icon_pack_hint">Пакеты значков, установленные как обычное приложение (совместимые с Nova/ADW, например ProjectivyIconPack), определяются автоматически.</string>
     <string name="icon_pack_none">Нет (собственный значок каждого приложения)</string>
     <string name="icon_pack_match_count">Совпадает с %1$d из %2$d приложений</string>
     <string name="icon_pack_empty">Пакеты значков не найдены. Установите один из F-Droid или другого источника и вернитесь сюда.</string>
+    <!-- Settings: about -->
     <string name="about_version">Версия 1.0</string>
     <string name="about_desc">Лёгкий одноэкранный лаунчер для Android TV и Google TV.\n\nБез рекламы · без отслеживания · без фоновых служб. Сеть используется только для трансляции встроенных аэрообоев. Все ваши настройки хранятся в одном локальном файле на этом устройстве.</string>
     <string name="about_foss">Свободное и открытое ПО</string>
     <string name="about_license">Лицензия GNU General Public License v3.0 (GPLv3). Вы можете свободно использовать, изучать, делиться и изменять Couchy Launcher.</string>
+    <string name="about_source">Исходный код</string>
     <string name="about_thirdparty">Аэровидео: коллекции Apple, Amazon и сообщества, транслируются от их владельцев.</string>
     <string name="rerun_wizard">Запустить мастер настройки снова</string>
     <string name="rerun_wizard_confirm">Запустить мастер настройки заново?</string>
     <string name="rerun_wizard_sub">Настройка лаунчера по умолчанию и советы для начала</string>
-
+    <!-- Setup wizard -->
     <string name="wizard_welcome_title">Добро пожаловать в Couchy Launcher</string>
     <string name="wizard_welcome_body">Лёгкий одноэкранный лаунчер: ваши приложения сгруппированы по разделам, собственные обои и чистая строка состояния с часами, сетью и VPN.</string>
     <string name="wizard_privacy_body">Конфиденциальность — Couchy не запрашивает доступ к геолокации или микрофону. Онлайн-функции необязательны. Расширенная смена главного экрана требует вашего разрешения на отладку телевизора.</string>
@@ -254,18 +310,62 @@
     <string name="wizard_tips">Советы:\n• Удерживайте OK на любом приложении для опций — переместить, скрыть, о приложении, остановить, удалить\n• Нажмите Вверх из верхнего ряда для доступа к VPN, сети, часам и настройкам\n• Шестерёнка открывает настройки лаунчера: обои, разделы, экран и другое</string>
     <string name="wizard_rerun_note">Вы можете перезапустить этот мастер в любое время через Настройки &gt; О программе.</string>
     <string name="wizard_start">Начать использовать Couchy</string>
-    <string name="ui_scale">Масштаб интерфейса</string>
-    <string name="scale_auto">Авто</string>
-    <string name="ui_scale_auto_sub">Уменьшает интерфейс на ТВ с высоким DPI, чтобы он выглядел одинаково на всех устройствах</string>
-    <string name="item_language">Язык</string>
-    <string name="item_language_sub">Язык интерфейса</string>
-    <string name="lang_system">Системный по умолчанию</string>
     <string name="cat_all_apps">Все приложения</string>
     <string name="all_apps_sub">Все установленные приложения, заполняется автоматически</string>
     <string name="cd_move_up">Вверх</string>
     <string name="cd_move_down">Вниз</string>
     <string name="cd_delete_section">Удалить раздел</string>
-    <string name="about_source">Исходный код</string>
+    <string name="weather_invalid_input">Введите корректные координаты, почтовый индекс или двухбуквенный код страны.</string>
+    <string name="icon_save_failed">Не удалось сохранить выбранное изображение</string>
+    <string name="home_launcher_title">Главный экран</string>
+    <string name="home_current">Текущий главный экран: %1$s</string>
+    <string name="home_not_selected">Не выбран</string>
+    <string name="home_open_debugging">Открыть настройки отладки</string>
+    <string name="home_use_couchy">Использовать Couchy как главный экран</string>
+    <string name="home_restore_stock">Восстановить приостановленные системные лаунчеры</string>
+    <string name="home_restore_stock_sub">Восстановите компоненты, записанные Couchy, а затем при желании выберите другой лаунчер.</string>
+    <string name="home_confirm_title">Использовать %1$s как главный экран?</string>
+    <string name="home_confirm_switch">Изменение выполняется через отладку. Couchy восстановит приостановленные лаунчеры перед сменой.</string>
+    <string name="home_confirm_pause">Couchy станет главным экраном. Известные системные компоненты будут приостановлены после сохранения данных восстановления.</string>
+    <string name="home_confirm_action">Применить</string>
+    <string name="home_connecting">Подключение к отладке телевизора… Подтвердите запрос на экране. Это может занять до 45 секунд.</string>
+    <string name="home_change_done">Главный экран изменён и проверен.</string>
+    <string name="home_change_failed">Не удалось изменить главный экран. Проверьте сетевую отладку ADB и при необходимости восстановите приостановленные лаунчеры.</string>
+    <string name="home_error_removed">Выбранный лаунчер больше не установлен.</string>
+    <string name="home_error_user">Не удалось определить активного пользователя телевизора.</string>
+    <string name="home_error_rejected">Телевизор отклонил изменение. Используйте выбор Android или проверьте прошивку.</string>
+    <string name="home_error_not_saved">Не удалось сохранить данные восстановления. Системный лаунчер останется активным.</string>
+    <string name="home_connection_timeout">Время ожидания отладки истекло. Включите сетевую отладку ADB, разрешите доступ Couchy и повторите попытку.</string>
+    <string name="home_keep_current">Оставить текущий лаунчер</string>
+    <string name="home_stock_still_active">Штатный лаунчер всё ещё активен.</string>
+    <string name="home_wizard_debug_needed">Включите сетевую отладку ADB и снова выберите Использовать Couchy как главный экран. Можно оставить текущий лаунчер и сменить его позже.</string>
+    <string name="home_press_home_title">Нажмите кнопку Home на пульте</string>
+    <string name="home_press_home_body">Убедитесь, что кнопка Home открывает Couchy.</string>
+    <string name="home_debug_export">Экспортировать журнал отладки</string>
+    <string name="home_debug_export_sub">Сохраните данные о смене лаунчера для диагностики.</string>
+    <string name="home_debug_downloads">Журнал сохранён в папке Загрузки: %1$s</string>
+    <string name="home_debug_exported">Журнал сохранён</string>
+    <string name="home_debug_export_failed">Не удалось сохранить журнал отладки</string>
+    <string name="weather_loading_short">Погода…</string>
+    <string name="weather_unavailable_short">Погода недоступна</string>
+    <string name="weather_loading">Загрузка прогноза…</string>
+    <string name="weather_location_missing">Укажите корректное местоположение для загрузки погоды.</string>
+    <string name="weather_ip_rate_limited">Достигнут лимит запросов местоположения по IP. Couchy повторит попытку при следующем запуске. Сейчас можно найти город.</string>
+    <string name="weather_location_failed">Не удалось определить местоположение. Проверьте настройки или введите координаты вручную.</string>
+    <string name="weather_forecast_failed">Не удалось загрузить прогноз. Проверьте подключение телевизора к интернету и попробуйте снова.</string>
+    <string name="weather_retry">Загрузить погоду снова</string>
+    <string name="weather_find_city">Найти город</string>
+    <string name="weather_find_city_sub">Найдите город в Open-Meteo и сохраните его для прогноза.</string>
+    <string name="weather_city_search">Поиск</string>
+    <string name="weather_city_invalid">Введите название города длиной от 2 до 80 символов.</string>
+    <string name="weather_city_searching">Поиск городов…</string>
+    <string name="weather_city_no_matches">Ничего не найдено. Укажите город и страну через запятую.</string>
+    <string name="weather_city_failed">Поиск города не удался. Проверьте подключение и попробуйте снова.</string>
+    <string name="weather_city_choose">Выберите город</string>
+    <string name="weather_city_search_again">Искать снова</string>
+    <string name="weather_using_saved_ip_city">Используется последнее сохранённое местоположение по IP. Повторных запросов по IP в этой сессии не будет.</string>
+    <string name="weather_ip_city">Местоположение для прогноза: %1$s</string>
+    <string name="weather_ip_enable">Определять местоположение по IP</string>
     <string name="weather_forecast_hourly">Ближайшие 6 часов</string>
     <string name="weather_forecast_daily">Ближайшие 7 дней</string>
     <string name="weather_forecast_no_data">Прогноз недоступен</string>
@@ -318,103 +418,6 @@
     <string name="parental_pin_wait">Слишком много попыток. Подождите 30 секунд.</string>
     <string name="parental_pin_unavailable">Не удалось проверить PIN-код.</string>
     <string name="parental_pin_erase">Стереть</string>
-    <string name="home_open_debugging">Открыть настройки отладки</string>
-    <string name="home_connection_timeout">Время ожидания отладки истекло. Включите сетевую отладку ADB, разрешите доступ Couchy и повторите попытку.</string>
-    <string name="weather_kind_clear">Ясно</string>
-    <string name="weather_kind_partly_cloudy">Переменная облачность</string>
-    <string name="weather_kind_cloudy">Облачно</string>
-    <string name="weather_kind_fog">Туман</string>
-    <string name="weather_kind_rain">Дождь</string>
-    <string name="weather_kind_snow">Снег</string>
-    <string name="weather_kind_storm">Гроза</string>
-    <string name="weather_find_city">Найти город</string>
-    <string name="weather_find_city_sub">Найдите город в Open-Meteo и сохраните его для прогноза.</string>
-    <string name="weather_city_searching">Поиск городов…</string>
-    <string name="weather_city_invalid">Введите название города длиной от 2 до 80 символов.</string>
-    <string name="weather_city_no_matches">Ничего не найдено. Укажите город и страну через запятую.</string>
-    <string name="weather_city_failed">Поиск города не удался. Проверьте подключение и попробуйте снова.</string>
-    <string name="weather_city_choose">Выберите город</string>
-    <string name="weather_city_search">Поиск</string>
-    <string name="weather_city_search_again">Искать снова</string>
-    <string name="weather_loading">Загрузка прогноза…</string>
-    <string name="weather_loading_short">Погода…</string>
-    <string name="weather_unavailable_short">Погода недоступна</string>
-    <string name="weather_retry">Загрузить погоду снова</string>
-    <string name="weather_location_missing">Укажите корректное местоположение для загрузки погоды.</string>
-    <string name="weather_invalid_input">Введите корректные координаты, почтовый индекс или двухбуквенный код страны.</string>
-    <string name="weather_location_failed">Не удалось определить местоположение. Проверьте настройки или введите координаты вручную.</string>
-    <string name="weather_forecast_failed">Не удалось загрузить прогноз. Проверьте подключение телевизора к интернету и попробуйте снова.</string>
-    <string name="weather_ip_enable">Определять местоположение по IP</string>
-    <string name="weather_ip_rate_limited">Достигнут лимит запросов местоположения по IP. Couchy повторит попытку при следующем запуске. Сейчас можно найти город.</string>
-    <string name="weather_ip_city">Местоположение для прогноза: %1$s</string>
-    <string name="weather_using_saved_ip_city">Используется последнее сохранённое местоположение по IP. Повторных запросов по IP в этой сессии не будет.</string>
-    <string name="home_launcher_title">Главный экран</string>
-    <string name="home_current">Текущий главный экран: %1$s</string>
-    <string name="home_not_selected">Не выбран</string>
-    <string name="home_use_couchy">Использовать Couchy как главный экран</string>
-    <string name="home_restore_stock">Восстановить приостановленные системные лаунчеры</string>
-    <string name="home_restore_stock_sub">Восстановите компоненты, записанные Couchy, а затем при желании выберите другой лаунчер.</string>
-    <string name="home_confirm_title">Использовать %1$s как главный экран?</string>
-    <string name="home_confirm_switch">Изменение выполняется через отладку. Couchy восстановит приостановленные лаунчеры перед сменой.</string>
-    <string name="home_confirm_pause">Couchy станет главным экраном. Известные системные компоненты будут приостановлены после сохранения данных восстановления.</string>
-    <string name="home_confirm_action">Применить</string>
-    <string name="home_connecting">Подключение к отладке телевизора… Подтвердите запрос на экране. Это может занять до 45 секунд.</string>
-    <string name="home_change_done">Главный экран изменён и проверен.</string>
-    <string name="home_change_failed">Не удалось изменить главный экран. Проверьте сетевую отладку ADB и при необходимости восстановите приостановленные лаунчеры.</string>
-    <string name="home_error_removed">Выбранный лаунчер больше не установлен.</string>
-    <string name="home_error_user">Не удалось определить активного пользователя телевизора.</string>
-    <string name="home_error_rejected">Телевизор отклонил изменение. Используйте выбор Android или проверьте прошивку.</string>
-    <string name="home_error_not_saved">Не удалось сохранить данные восстановления. Системный лаунчер останется активным.</string>
-    <string name="home_keep_current">Оставить текущий лаунчер</string>
-    <string name="home_stock_still_active">Штатный лаунчер всё ещё активен.</string>
-    <string name="home_wizard_debug_needed">Включите сетевую отладку ADB и снова выберите Использовать Couchy как главный экран. Можно оставить текущий лаунчер и сменить его позже.</string>
-    <string name="home_press_home_title">Нажмите кнопку Home на пульте</string>
-    <string name="home_press_home_body">Убедитесь, что кнопка Home открывает Couchy.</string>
-    <string name="home_debug_export">Экспортировать журнал отладки</string>
-    <string name="home_debug_export_sub">Сохраните данные о смене лаунчера для диагностики.</string>
-    <string name="home_debug_downloads">Журнал сохранён в папке Загрузки: %1$s</string>
-    <string name="home_debug_exported">Журнал сохранён</string>
-    <string name="home_debug_export_failed">Не удалось сохранить журнал отладки</string>
-    <string name="cloud_auth_2fa_wrong">Пароль не принят. Повторите попытку.</string>
-    <string name="cloud_auth_body">На телефоне откройте Telegram → Настройки → Устройства → Подключить устройство и отсканируйте код.</string>
-    <string name="cloud_auth_fail">Не удалось начать вход в Telegram</string>
-    <string name="cloud_auth_password_body">Введите облачный пароль, чтобы привязать телевизор.</string>
-    <string name="cloud_auth_password_hint">Подсказка: %1$s</string>
-    <string name="cloud_auth_password_submit">Продолжить</string>
-    <string name="cloud_auth_password_title">Двухэтапная проверка</string>
-    <string name="cloud_auth_qr_cd">QR-код для входа в Telegram</string>
-    <string name="cloud_auth_title">Подключить Telegram</string>
-    <string name="cloud_auth_unsupported">Нужна дополнительная проверка. Используйте телефон с открытым Telegram.</string>
-    <string name="cloud_auth_waiting">Ожидание Telegram…</string>
-    <string name="cloud_disconnect">Отключить Telegram</string>
-    <string name="cloud_disconnect_sub">Удалить данные входа в Telegram с телевизора</string>
-    <string name="cloud_not_configured">Облачное резервирование в этой сборке не настроено</string>
-    <string name="cloud_sign_in_hint">Отсканируйте QR-код с помощью Telegram на телефоне</string>
-    <string name="cloud_signed_in">Подключено как %1$s</string>
-    <string name="icon_pick_apps_title">Выбрать значок приложения</string>
-    <string name="icon_pick_choose_pack">Выбрать набор значков</string>
-    <string name="icon_pick_empty">Значки не найдены</string>
-    <string name="icon_pick_search_hint">Поиск</string>
-    <string name="icon_save_failed">Не удалось сохранить выбранное изображение</string>
-    <string name="icon_source_app">Значок другого приложения…</string>
-    <string name="icon_source_pack">Набор значков…</string>
-    <string name="icon_source_photo">Фото…</string>
-    <string name="item_load_cloud">Восстановить из облака</string>
-    <string name="item_load_cloud_sub">Загрузить последнюю копию Couchy из Избранного в Telegram</string>
-    <string name="item_load_local">Восстановить из локального файла</string>
-    <string name="item_load_local_sub">Выбрать копию JSON на устройстве или USB</string>
-    <string name="item_save_cloud">Сохранить в облако</string>
-    <string name="item_save_cloud_sub">Отправить копию в Избранное в Telegram</string>
-    <string name="item_save_local">Сохранить на устройстве</string>
-    <string name="item_save_local_sub">Сохранить CouchyBackup.json в папку Загрузки</string>
-    <string name="toast_backup_need_action">Укажите save или restore (см. README).</string>
-    <string name="toast_cloud_load_fail">Не удалось загрузить из Telegram</string>
-    <string name="toast_cloud_load_missing">В Избранном Telegram нет копии Couchy</string>
-    <string name="toast_cloud_save_fail">Не удалось сохранить в Telegram</string>
-    <string name="toast_config_missing">Файл резервной копии не найден: %1$s</string>
-    <string name="toast_config_saved_cloud">Настройки сохранены в Избранном Telegram</string>
-    <string name="toast_config_saved_local">Сохранено в Downloads/CouchyBackup.json</string>
-    <string name="toast_config_saved_path">Сохранено в %1$s</string>
     <string name="icon_source_library">Выбрать из библиотеки</string>
     <string name="icon_library_search_hint">Поиск по английским названиям значков</string>
     <string name="icon_library_loading">Загрузка библиотеки значков…</string>
@@ -605,7 +608,4 @@
     <string name="fire_home_guide_copied">Скопировано.</string>
     <string name="fire_home_guide_manual_copy">Коснитесь и удерживайте выбранную команду, затем коснитесь «Копировать».</string>
     <string name="fire_home_guide_finish">На телевизоре выберите «Готово». Когда Couchy проверит разрешение, выберите «Открыть Home on Fire, включите его службу специальных возможностей и выберите Couchy Launcher в качестве целевого приложения.</string>
-    <string name="show_tv_inputs">Показать телевизионные входы</string>
-    <string name="tv_inputs">Телевизионные входы</string>
-    <string name="tv_input_open_failed">Используйте кнопку «Вход» на пульте телевизора, чтобы открыть этот источник.</string>
 </resources>
