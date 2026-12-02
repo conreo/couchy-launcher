@@ -380,6 +380,7 @@
     <string name="app_content_preview">Náhled obsahu z aplikací</string>
     <string name="app_content_preview_toggle">Povolit náhled obsahu aplikace</string>
     <string name="app_content_preview_desc">Zobrazit filmovou a televizní grafiku sdílenou zvýrazněnou aplikací. Vybraná tapeta zůstane viditelná, když není k dispozici žádný náhled.</string>
+    <string name="wizard_content_preview_help">Pouze aplikace, které podporují náhledy obsahu, mohou při zvýraznění zobrazovat kresbu filmů a TV. Tato ukázka používá ukázkovou kresbu.</string>
     <string name="app_content_preview_trailers">Přehrát upoutávky</string>
     <string name="app_content_preview_mute">Ztlumit upoutávky</string>
     <string name="app_content_preview_mute_desc">Ztlumí upoutávky, které se přehrávají automaticky. Upoutávky, které začnete s OK, hrají se zvukem.</string>
@@ -390,8 +391,8 @@
     <string name="trailer_include_subtitles_desc">Některá videa YouTube mohou stále zobrazovat titulky, i když je toto nastavení vypnuto.</string>
     <string name="trailer_subtitles_language">Jazyk titulků</string>
     <string name="trailer_fallback">Najděte chybějící přívěsy</string>
-    <string name="trailer_fallback_desc">Pokud aplikace neposkytuje žádnou upoutávku, použijte TMDB a YouTube.</string>
-    <string name="trailer_fallback_credential">TMDB API klíč</string>
+    <string name="trailer_fallback_desc">Hledejte chybějící trailery s Cinemetou. Klávesa TMDB je volitelná a přidává druhé vyhledávání.</string>
+    <string name="trailer_fallback_credential">TMDB API klíč (volitelné)</string>
     <string name="trailer_fallback_credential_desc">Zkopírujte API Key (nikoli API Read Access Token) z nastavení TMDB. Chcete-li prázdné pole odstranit, uložte jej.</string>
     <string name="tmdb_phone_setup">Nastavte TMDB pomocí svého telefonu</string>
     <string name="tmdb_phone_setup_steps">Naskenováním otevřete TMDB a zkopírujte hodnotu označenou API Key. API Read Access Token je samostatné pole. Poté otevřete pole klíče API TMDB na televizoru a vložte jej pomocí spárovaného dálkového ovladače telefonu Google TV.</string>
@@ -550,6 +551,7 @@
     <string name="widget_weather_now">Aktuální počasí</string>
     <string name="widget_wifi">Wi-Fi</string>
     <string name="widgets">Widgety</string>
+    <string name="show_widgets">Zobrazit widgety</string>
     <string name="camera_preview_workflow">Automatizace náhledu kamery</string>
     <string name="camera_preview_trigger_device">Vyberte spouštěcí zařízení</string>
     <string name="camera_preview_no_trigger_events">Toto zařízení nemá žádné podporované spouštěcí události.</string>
@@ -608,4 +610,28 @@
     <string name="fire_home_guide_copied">Zkopírováno.</string>
     <string name="fire_home_guide_manual_copy">Dotkněte se a podržte vybraný příkaz a potom klepněte na Kopírovat.</string>
     <string name="fire_home_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, zvolte Otevřít Home on Fire, povolte jeho službu usnadnění a jako cílovou aplikaci vyberte Couchy Launcher.</string>
+    <!-- Setup wizard -->
+    <string name="wizard_restore_title">Obnovit zálohu Couchy?</string>
+    <string name="wizard_restore_no">Ne, pokračujte v nastavení</string>
+    <string name="wizard_restore_yes">Ano, obnovit nastavení</string>
+    <string name="wizard_customize_title">Jak chcete nastavit Couchy?</string>
+    <string name="wizard_customize">Přizpůsobit můj spouštěč</string>
+    <string name="wizard_use_defaults">Použít výchozí nastavení</string>
+    <string name="wizard_layout_title">Zvolte rozvržení domovské obrazovky</string>
+    <string name="wizard_show_app_labels">Zobrazit štítky aplikací</string>
+    <string name="app_labels_description">Zobrazuje název aplikace pod ikonou na dlaždicích bez banneru.</string>
+    <string name="wizard_apps_title">Uspořádejte si aplikace</string>
+    <string name="wizard_apps_help">Zachovejte aktuální sekce a pořadí aplikací nebo změňte pořadí nainstalovaných aplikací.</string>
+    <string name="wizard_smart_home_title">Připojit Home Assistant</string>
+    <string name="wizard_smart_home_help">Spárujte s telefonem a vyberte oblíbené. Pokročilé ovládání v chytré domácnosti můžete nastavit později.</string>
+    <string name="wizard_widgets_help">Zde vyberte widgety, které chcete přidat. Jejich vzhled a rozvržení můžete později změnit ve widgetech. Po dokončení nastavení budou vaše widgety zobrazovat živý obsah.</string>
+    <string name="wizard_home_preview">Náhled domovské obrazovky</string>
+    <string name="wizard_review_backup">Zkontrolujte a zálohujte svá nastavení</string>
+    <string name="wizard_backup_help">Uložte tato nastavení lokálně nebo do Telegram nebo pokračujte k domácímu nastavení.</string>
+    <string name="wizard_skip_backup">Přeskočit zálohování</string>
+    <string name="wizard_cloud_unavailable">Cloudová záloha Telegram není v tomto sestavení k dispozici.</string>
+    <string name="wizard_stay_couchy">Ponechte Couchy jako spouštěč domovské obrazovky</string>
+    <string name="wizard_return_stock">Vraťte se k původnímu spouštěči televizoru</string>
+    <string name="wizard_fire_confirm_home">Který spouštěč se otevře, když stisknete tlačítko Domů na dálkovém ovládání?</string>
+    <string name="wizard_fire_return_stock_help">Chcete-li použít původní spouštěč televizoru, otevřete Home on Fire a deaktivujte Replace Home.</string>
 </resources>
