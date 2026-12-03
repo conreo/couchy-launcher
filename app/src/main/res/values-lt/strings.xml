@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Nukopijuota.</string>
     <string name="fire_home_guide_manual_copy">Palieskite ir palaikykite pasirinktą komandą, tada bakstelėkite „Kopijuoti“.</string>
     <string name="fire_home_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Atidaryti Home on Fire, įgalinkite pritaikymo neįgaliesiems paslaugą ir pasirinkite Couchy Launcher kaip tikslinę programą.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Atkurti Couchy atsarginę kopiją?</string>
+    <string name="wizard_restore_no">Ne, tęskite sąranką</string>
+    <string name="wizard_restore_yes">Taip, atkurti nustatymus</string>
     <string name="wizard_customize_title">Kaip norėtumėte nustatyti Couchy?</string>
     <string name="wizard_customize">Tinkinti mano paleidimo priemonę</string>
     <string name="wizard_use_defaults">Naudokite numatytuosius nustatymus</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
-    <string name="wizard_restore_no">Ne, tęskite sąranką</string>
-    <string name="wizard_restore_yes">Taip, atkurti nustatymus</string>
 </resources>
