@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">복사되었습니다.</string>
     <string name="fire_home_guide_manual_copy">선택한 명령을 길게 터치한 다음 복사를 탭합니다.</string>
     <string name="fire_home_guide_finish">TV에서 완료를 선택하세요. Couchy이 권한을 확인하면 Home on Fire 열기를 선택하고 접근성 서비스를 활성화한 다음 Couchy Launcher를 대상 앱으로 선택합니다.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy 백업을 복원하시겠습니까?</string>
+    <string name="wizard_restore_no">아니요, 설정을 계속하세요.</string>
+    <string name="wizard_restore_yes">예, 설정을 복원합니다</string>
     <string name="wizard_customize_title">Couchy을 어떻게 설정하시겠습니까?</string>
     <string name="wizard_customize">내 런처 맞춤설정</string>
     <string name="wizard_use_defaults">기본 설정 사용</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">TV의 원래 런처로 돌아가기</string>
     <string name="wizard_fire_confirm_home">리모컨의 홈 버튼을 누르면 어떤 실행기가 열리나요?</string>
     <string name="wizard_fire_return_stock_help">TV의 원래 런처를 사용하려면 Home on Fire을 열고 Replace Home을 비활성화하세요.</string>
-    <string name="wizard_restore_no">아니요, 설정을 계속하세요.</string>
-    <string name="wizard_restore_yes">예, 설정을 복원합니다</string>
 </resources>
