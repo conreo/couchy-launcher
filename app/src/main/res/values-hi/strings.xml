@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">नकल की गई.</string>
     <string name="fire_home_guide_manual_copy">चयनित कमांड को स्पर्श करके रखें, फिर कॉपी पर टैप करें।</string>
     <string name="fire_home_guide_finish">टीवी पर, हो गया चुनें. जब Couchy अनुमति को सत्यापित करता है, तो ओपन Home on Fire चुनें, इसकी पहुंच सेवा सक्षम करें, और लक्ष्य ऐप के रूप में Couchy Launcher चुनें।</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy बैकअप पुनर्स्थापित करें?</string>
+    <string name="wizard_restore_no">नहीं, सेटअप जारी रखें</string>
+    <string name="wizard_restore_yes">हाँ, सेटिंग्स पुनर्स्थापित करें</string>
     <string name="wizard_customize_title">आप Couchy कैसे स्थापित करना चाहेंगे?</string>
     <string name="wizard_customize">मेरे लॉन्चर को अनुकूलित करें</string>
     <string name="wizard_use_defaults">डिफ़ॉल्ट सेटिंग्स का उपयोग करें</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">टीवी के मूल लॉन्चर पर लौटें</string>
     <string name="wizard_fire_confirm_home">जब आप रिमोट पर होम बटन दबाते हैं तो कौन सा लॉन्चर खुलता है?</string>
     <string name="wizard_fire_return_stock_help">टीवी के मूल लॉन्चर का उपयोग करने के लिए Home on Fire खोलें और Replace Home को अक्षम करें।</string>
-    <string name="wizard_restore_no">नहीं, सेटअप जारी रखें</string>
-    <string name="wizard_restore_yes">हाँ, सेटिंग्स पुनर्स्थापित करें</string>
 </resources>
