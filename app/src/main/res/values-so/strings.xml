@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">la guuriyay</string>
     <string name="fire_home_guide_manual_copy">Taabo oo hay amarka la doortay, ka dibna taabo Nuqul.</string>
     <string name="fire_home_guide_finish">TV-ga, dooro La sameeyay. Marka Couchy uu xaqiijiyo oggolaanshaha, dooro Furan Home on Fire, awood adeeg gelitaankeeda, oo dooro Couchy Launcher sidii abka bartilmaameedka ah.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Soo celi Couchy kaabkii?</string>
+    <string name="wizard_restore_no">Maya, ku sii wad dejinta</string>
+    <string name="wizard_restore_yes">Haa, soo celi dejinta</string>
     <string name="wizard_customize_title">Sideed u jeclaan lahayd inaad dejiso Couchy?</string>
     <string name="wizard_customize">Habbeebiyahayga</string>
     <string name="wizard_use_defaults">Isticmaal goobaha caadiga ah</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Ku noqo soo-saarehii asalka ahaa ee TV-ga</string>
     <string name="wizard_fire_confirm_home">Furaha furma marka aad riixdo badhanka guriga ee fogaanta?</string>
     <string name="wizard_fire_return_stock_help">Fur Home on Fire oo dami Replace Home si aad u isticmaasho soo-saarehii asalka ahaa ee TV-ga.</string>
-    <string name="wizard_restore_no">Maya, ku sii wad dejinta</string>
-    <string name="wizard_restore_yes">Haa, soo celi dejinta</string>
 </resources>
