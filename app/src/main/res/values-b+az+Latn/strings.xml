@@ -147,10 +147,10 @@
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Sabit dok</string>
     <string name="fixed_dock_overflow">Sabit dokda qonşu sıraların görünüşü</string>
+    <string name="mode_fixed_dock_desc">Ekranın altındakı tətbiq sətirləri arasında yuxarı və ya aşağı hərəkət edin.</string>
     <string name="mode_carousel_desc">Seçim sabit qalır — nişanlar onun altında fırlanır</string>
     <string name="mode_grid_desc">Ekranda olan bütün nişanlar — seçim hərəkət edir</string>
     <string name="mode_dock_desc">Aşağıdakı üzən dok — Aşağı bulanıq divar kağızı üzərində genişlənir</string>
-    <string name="mode_fixed_dock_desc">Ekranın altındakı tətbiq sətirləri arasında yuxarı və ya aşağı hərəkət edin.</string>
     <string name="section_elements">Elementlər</string>
     <string name="section_names_label">Bölmə adları</string>
     <string name="section_size">Ölçü - cərgələr ölçü + boşluq icazə verdiyi qədər nişanlara uyğun gəlir</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Tətbiq məzmununun önizləməsini aktivləşdirin</string>
     <string name="app_content_preview_desc">Vurğulanmış tətbiq tərəfindən paylaşılan film və TV sənət əsərlərini göstərin. Seçdiyiniz divar kağızı heç bir önizləmə mövcud olmadıqda görünən qalır.</string>
     <string name="wizard_content_preview_help">Yalnız məzmunun önizləməsini dəstəkləyən proqramlar vurğulandıqda film və TV sənət əsərlərini göstərə bilər. Bu demo nümunə sənət əsərindən istifadə edir.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Tam ekrana avtomatik keçid</string>
     <string name="app_preview_auto_switch_disabled">Söndür</string>
     <string name="app_content_preview_trailers">Treylerləri oynayın</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilmiş əmrə toxunub saxlayın, sonra Kopyalayın.</string>
     <string name="fire_home_guide_finish">TV-də Bitti seçin. Couchy icazəni təsdiqlədikdə, Açın Home on Fire seçin, onun əlçatanlıq xidmətini aktivləşdirin və hədəf tətbiq kimi Couchy Launcher seçin.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy yedəkləməsi bərpa edilsin?</string>
+    <string name="wizard_restore_no">Xeyr, quraşdırma ilə davam edin</string>
+    <string name="wizard_restore_yes">Bəli, parametrləri bərpa edin</string>
     <string name="wizard_customize_title">Couchy-ı necə qurmaq istərdiniz?</string>
     <string name="wizard_customize">Başlatıcımı fərdiləşdirin</string>
     <string name="wizard_use_defaults">Standart parametrlərdən istifadə edin</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
     <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
-    <string name="wizard_restore_no">Xeyr, quraşdırma ilə davam edin</string>
-    <string name="wizard_restore_yes">Bəli, parametrləri bərpa edin</string>
 </resources>
