@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Tsayayyen layin manhajoji</string>
     <string name="fixed_dock_overflow">Ganin layukan da ke kusa da tsayayyen layin manhajoji</string>
+    <string name="mode_fixed_dock_desc">Matsar da sama ko ƙasa ta cikin layuka na app a kasan allon.</string>
     <string name="mode_carousel_desc">Zaɓi yana tsayawa - gumakan gungura ƙarƙashinsa</string>
     <string name="mode_grid_desc">Duk gumakan da ke ƙunshe akan allo - zaɓin yana motsawa</string>
     <string name="mode_dock_desc">Dock mai iyo a ƙasa - Down yana faɗaɗa kan fuskar bangon waya mara kyau</string>
-    <string name="mode_fixed_dock_desc">Matsar da sama ko ƙasa ta cikin layuka na app a kasan allon.</string>
     <string name="section_elements">Abubuwa</string>
     <string name="section_names_label">Sunayen sashe</string>
     <string name="section_size">Girman - layuka sun dace da gumaka da yawa kamar girman + tazara da izini</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Kunna samfotin abun ciki na app</string>
     <string name="app_content_preview_desc">Nuna fina-finai da zane-zane na TV wanda ƙa\'idar da aka haskaka ta raba. Fuskar bangon waya da aka zaɓa tana kasancewa a bayyane lokacin da babu samfoti.</string>
     <string name="wizard_content_preview_help">Ka\'idodin da ke goyan bayan samfotin abun ciki ne kawai za su iya nuna fina-finai da zane-zane na TV lokacin da aka haskaka. Wannan demo yana amfani da samfurin zane-zane.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Canjawa zuwa cikakken allo ta atomatik</string>
     <string name="app_preview_auto_switch_disabled">Kashe</string>
     <string name="app_content_preview_trailers">Kunna tireloli</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kwafi</string>
     <string name="fire_home_guide_manual_copy">Taɓa ka riƙe zaɓin umarni, sannan ka taɓa Kwafi.</string>
     <string name="fire_home_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Buɗe Home on Fire, ba da damar sabis ɗin samun damar sa, sannan zaɓi Couchy Launcher azaman ƙa\'idar manufa.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Maida madadin Couchy?</string>
+    <string name="wizard_restore_no">A\'a, ci gaba da saitin</string>
+    <string name="wizard_restore_yes">Ee, maido da saituna</string>
     <string name="wizard_customize_title">Ta yaya kuke son saita Couchy?</string>
     <string name="wizard_customize">Keɓance mai ƙaddamarwa na</string>
     <string name="wizard_use_defaults">Yi amfani da saitunan tsoho</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
-    <string name="wizard_restore_no">A\'a, ci gaba da saitin</string>
-    <string name="wizard_restore_yes">Ee, maido da saituna</string>
 </resources>
