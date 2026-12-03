@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">ተገልብጧል።</string>
     <string name="fire_home_guide_manual_copy">የተመረጠውን ትዕዛዝ ይንኩ እና ይያዙ እና ከዚያ ቅዳ የሚለውን ይንኩ።</string>
     <string name="fire_home_guide_finish">በቴሌቪዥኑ ላይ፣ ተከናውኗል የሚለውን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ ክፈት Home on Fire የሚለውን ምረጥ፣ የተደራሽነት አገልግሎቱን አንቃ እና Couchy Launcher እንደ ኢላማ መተግበሪያ ምረጥ።</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">የCouchy ምትኬ ወደነበረበት ይመለስ?</string>
+    <string name="wizard_restore_no">አይ፣ በማዋቀር ይቀጥሉ</string>
+    <string name="wizard_restore_yes">አዎ ቅንብሮችን ወደነበረበት መልስ</string>
     <string name="wizard_customize_title">Couchyን እንዴት ማዋቀር ይፈልጋሉ?</string>
     <string name="wizard_customize">አስጀማሪዬን አብጅ</string>
     <string name="wizard_use_defaults">ነባሪ ቅንብሮችን ተጠቀም</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
-    <string name="wizard_restore_no">አይ፣ በማዋቀር ይቀጥሉ</string>
-    <string name="wizard_restore_yes">አዎ ቅንብሮችን ወደነበረበት መልስ</string>
 </resources>
