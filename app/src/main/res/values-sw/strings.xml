@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Imenakiliwa.</string>
     <string name="fire_home_guide_manual_copy">Gusa na ushikilie amri iliyochaguliwa, kisha uguse Nakili.</string>
     <string name="fire_home_guide_finish">Kwenye TV, chagua Nimemaliza. Couchy inapothibitisha ruhusa, chagua Fungua Home on Fire, washa huduma yake ya ufikivu, na uchague Couchy Launcher kama programu inayolengwa.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Ungependa kurejesha nakala rudufu ya Couchy?</string>
+    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
+    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
     <string name="wizard_customize_title">Je, ungependa kusanidi vipi Couchy?</string>
     <string name="wizard_customize">Binafsisha kizindua changu</string>
     <string name="wizard_use_defaults">Tumia mipangilio chaguo-msingi</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
     <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
     <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
-    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
-    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
 </resources>
