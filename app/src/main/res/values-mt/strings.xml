@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Ikkupjati.</string>
     <string name="fire_home_guide_manual_copy">Mess u żomm il-kmand magħżul, imbagħad tektek Kopja.</string>
     <string name="fire_home_guide_finish">Fuq it-TV, agħżel Magħmul. Meta Couchy jivverifika l-permess, agħżel Iftaħ Home on Fire, ppermettiet is-servizz ta’ aċċessibbiltà tagħha, u agħżel Couchy Launcher bħala l-app fil-mira.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Irrestawra backup Couchy?</string>
+    <string name="wizard_restore_no">Le, kompli bis-setup</string>
+    <string name="wizard_restore_yes">Iva, irrestawra s-settings</string>
     <string name="wizard_customize_title">Kif tixtieq twaqqaf Couchy?</string>
     <string name="wizard_customize">Ippersonalizza l-lanċjar tiegħi</string>
     <string name="wizard_use_defaults">Uża s-settings default</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Irritorna għall-lanċjar oriġinali tat-TV</string>
     <string name="wizard_fire_confirm_home">Liema launcher jiftaħ meta tagħfas il-buttuna Home fuq ir-remote?</string>
     <string name="wizard_fire_return_stock_help">Iftaħ Home on Fire u iddiżattiva Replace Home biex tuża l-lanċjar oriġinali tat-TV.</string>
-    <string name="wizard_restore_no">Le, kompli bis-setup</string>
-    <string name="wizard_restore_yes">Iva, irrestawra s-settings</string>
 </resources>
