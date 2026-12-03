@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">کاپی</string>
     <string name="fire_home_guide_manual_copy">منتخب کردہ کمانڈ کو ٹچ کریں اور دبائے رکھیں، پھر کاپی پر ٹیپ کریں۔</string>
     <string name="fire_home_guide_finish">TV پر منتخب کریں مکمل۔ جب Couchy اجازت کی تصدیق کرتا ہے، کھولیں Home on Fire کو منتخب کریں، اس کی ایکسیسبیلٹی سروس کو فعال کریں، اور Couchy Launcher کو ہدف ایپ کے بطور منتخب کریں۔</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ایک Couchy بیک اپ بحال کریں؟</string>
+    <string name="wizard_restore_no">نہیں، سیٹ اپ جاری رکھیں</string>
+    <string name="wizard_restore_yes">ہاں، ترتیبات کو بحال کریں۔</string>
     <string name="wizard_customize_title">آپ Couchy کو کیسے ترتیب دینا چاہیں گے؟</string>
     <string name="wizard_customize">میرے لانچر کو حسب ضرورت بنائیں</string>
     <string name="wizard_use_defaults">پہلے سے طے شدہ ترتیبات استعمال کریں۔</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">TV کے اصل لانچر پر واپس جائیں۔</string>
     <string name="wizard_fire_confirm_home">جب آپ ریموٹ پر ہوم بٹن دباتے ہیں تو کون سا لانچر کھلتا ہے؟</string>
     <string name="wizard_fire_return_stock_help">TV کا اصل لانچر استعمال کرنے کے لیے Home on Fire کھولیں اور Replace Home کو غیر فعال کریں۔</string>
-    <string name="wizard_restore_no">نہیں، سیٹ اپ جاری رکھیں</string>
-    <string name="wizard_restore_yes">ہاں، ترتیبات کو بحال کریں۔</string>
 </resources>
