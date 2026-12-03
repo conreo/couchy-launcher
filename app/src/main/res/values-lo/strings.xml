@@ -147,10 +147,10 @@
     <string name="mode_dock">ທ່າເຮືອ</string>
     <string name="mode_fixed_dock">ແຖບແອັບຄົງທີ່</string>
     <string name="fixed_dock_overflow">ຕົວຢ່າງແຖວທີ່ຢູ່ຕິດກັບແຖບແອັບຄົງທີ່</string>
+    <string name="mode_fixed_dock_desc">ເລື່ອນຂຶ້ນ ຫຼື ລົງຜ່ານແຖວແອັບຢູ່ລຸ່ມສຸດຂອງໜ້າຈໍ.</string>
     <string name="mode_carousel_desc">ການ​ເລືອກ​ຄົງ​ຄົງ​ທີ່ — ຮູບ​ສັນ​ຍາ​ລັກ​ເລື່ອນ​ລົງ​ພາຍ​ໃຕ້​ມັນ​</string>
     <string name="mode_grid_desc">ໄອຄອນທັງໝົດທີ່ຢູ່ໃນໜ້າຈໍ — ການເລືອກຍ້າຍ</string>
     <string name="mode_dock_desc">ທ່າເຮືອລອຍຢູ່ລຸ່ມສຸດ - ຂະຫຍາຍລົງລົງໃສ່ຮູບພື້ນຫຼັງມົວ</string>
-    <string name="mode_fixed_dock_desc">ເລື່ອນຂຶ້ນ ຫຼື ລົງຜ່ານແຖວແອັບຢູ່ລຸ່ມສຸດຂອງໜ້າຈໍ.</string>
     <string name="section_elements">ອົງປະກອບ</string>
     <string name="section_names_label">ຊື່ພາກສ່ວນ</string>
     <string name="section_size">ຂະໜາດ — ແຖວພໍດີກັບໄອຄອນຫຼາຍເທົ່າທີ່ຂະໜາດ + ໄລຍະຫ່າງອະນຸຍາດ</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">ເປີດໃຊ້ການສະແດງຕົວຢ່າງເນື້ອຫາຂອງແອັບຯ</string>
     <string name="app_content_preview_desc">ສະ​ແດງ​ຮູບ​ເງົາ​ແລະ TV artwork ທີ່​ແບ່ງ​ປັນ​ໂດຍ app ທີ່​ເນັ້ນ​ໃສ່​. ຮູບວໍເປເປີທີ່ເລືອກຂອງເຈົ້າຈະປາກົດຢູ່ເມື່ອບໍ່ມີການເບິ່ງຕົວຢ່າງ.</string>
     <string name="wizard_content_preview_help">ສະເພາະແອັບທີ່ຮອງຮັບການເບິ່ງຕົວຢ່າງເນື້ອຫາສາມາດສະແດງຮູບເງົາ ແລະງານສິລະປະໂທລະພາບໄດ້ເມື່ອຖືກໄຮໄລ້. ການສາທິດນີ້ໃຊ້ຕົວຢ່າງສິນລະປະ.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">ສະຫຼັບເປັນເຕັມຈໍອັດຕະໂນມັດ</string>
     <string name="app_preview_auto_switch_disabled">ປິດ</string>
     <string name="app_content_preview_trailers">ຫຼິ້ນຕົວຢ່າງ</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">ສຳເນົາແລ້ວ.</string>
     <string name="fire_home_guide_manual_copy">ແຕະຄຳສັ່ງທີ່ເລືອກຄ້າງໄວ້, ຈາກນັ້ນແຕະ ສຳເນົາ.</string>
     <string name="fire_home_guide_finish">ໃນໂທລະພາບ, ເລືອກ Done. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກເປີດ Home on Fire, ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງມັນ, ແລະເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ກູ້ຄືນການສຳຮອງຂໍ້ມູນ Couchy ບໍ?</string>
+    <string name="wizard_restore_no">ບໍ່, ສືບຕໍ່ການຕັ້ງຄ່າ</string>
+    <string name="wizard_restore_yes">ແມ່ນແລ້ວ, ຟື້ນຟູການຕັ້ງຄ່າ</string>
     <string name="wizard_customize_title">ທ່ານຕ້ອງການຕັ້ງ Couchy ແນວໃດ?</string>
     <string name="wizard_customize">ປັບແຕ່ງ launcher ຂອງຂ້ອຍ</string>
     <string name="wizard_use_defaults">ໃຊ້ການຕັ້ງຄ່າເລີ່ມຕົ້ນ</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
     <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
     <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
-    <string name="wizard_restore_no">ບໍ່, ສືບຕໍ່ການຕັ້ງຄ່າ</string>
-    <string name="wizard_restore_yes">ແມ່ນແລ້ວ, ຟື້ນຟູການຕັ້ງຄ່າ</string>
 </resources>
