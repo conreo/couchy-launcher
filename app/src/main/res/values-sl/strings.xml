@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dotaknite se izbranega ukaza in ga pridržite, nato tapnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na televizorju izberite Končano. Ko Couchy preveri dovoljenje, izberite Odpri Home on Fire, omogočite njegovo storitev dostopnosti in izberite Couchy Launcher kot ciljno aplikacijo.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Obnoviti varnostno kopijo Couchy?</string>
+    <string name="wizard_restore_no">Ne, nadaljuj z nastavitvijo</string>
+    <string name="wizard_restore_yes">Da, obnovi nastavitve</string>
     <string name="wizard_customize_title">Kako želite nastaviti Couchy?</string>
     <string name="wizard_customize">Prilagodite moj zaganjalnik</string>
     <string name="wizard_use_defaults">Uporabite privzete nastavitve</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Vrnite se na prvotni zaganjalnik televizorja</string>
     <string name="wizard_fire_confirm_home">Kateri zaganjalnik se odpre, ko na daljinskem upravljalniku pritisnete gumb Domov?</string>
     <string name="wizard_fire_return_stock_help">Odprite Home on Fire in onemogočite Replace Home, če želite uporabiti originalni zaganjalnik televizorja.</string>
-    <string name="wizard_restore_no">Ne, nadaljuj z nastavitvijo</string>
-    <string name="wizard_restore_yes">Da, obnovi nastavitve</string>
 </resources>
