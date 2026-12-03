@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Másolva.</string>
     <string name="fire_home_guide_manual_copy">Érintse meg és tartsa lenyomva a kiválasztott parancsot, majd koppintson a Másolás elemre.</string>
     <string name="fire_home_guide_finish">A TV-n válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Home on Fire megnyitása lehetőséget, engedélyezze a kisegítő lehetőségeket, és válassza ki a Couchy Launcher alkalmazást célalkalmazásként.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Visszaállít egy Couchy biztonsági másolatot?</string>
+    <string name="wizard_restore_no">Nem, folytassa a beállítással</string>
+    <string name="wizard_restore_yes">Igen, állítsa vissza a beállításokat</string>
     <string name="wizard_customize_title">Hogyan szeretné beállítani a Couchy-t?</string>
     <string name="wizard_customize">Az indító testreszabása</string>
     <string name="wizard_use_defaults">Használja az alapértelmezett beállításokat</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
-    <string name="wizard_restore_no">Nem, folytassa a beállítással</string>
-    <string name="wizard_restore_yes">Igen, állítsa vissza a beállításokat</string>
 </resources>
