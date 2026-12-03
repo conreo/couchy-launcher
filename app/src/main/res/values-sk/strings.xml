@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Skopírované.</string>
     <string name="fire_home_guide_manual_copy">Dotknite sa a podržte vybraný príkaz a potom klepnite na Kopírovať.</string>
     <string name="fire_home_guide_finish">Na televízore vyberte položku Hotovo. Keď Couchy overí oprávnenie, vyberte Otvoriť Home on Fire, povoľte jeho službu dostupnosti a ako cieľovú aplikáciu vyberte Couchy Launcher.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Obnoviť zálohu Couchy?</string>
+    <string name="wizard_restore_no">Nie, pokračujte v nastavovaní</string>
+    <string name="wizard_restore_yes">Áno, obnoviť nastavenia</string>
     <string name="wizard_customize_title">Ako by ste chceli nastaviť Couchy?</string>
     <string name="wizard_customize">Prispôsobiť spúšťač</string>
     <string name="wizard_use_defaults">Použiť predvolené nastavenia</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Vráťte sa na pôvodný spúšťač televízora</string>
     <string name="wizard_fire_confirm_home">Ktorý spúšťač sa otvorí po stlačení tlačidla Domov na diaľkovom ovládači?</string>
     <string name="wizard_fire_return_stock_help">Ak chcete použiť pôvodný spúšťač televízora, otvorte Home on Fire a vypnite Replace Home.</string>
-    <string name="wizard_restore_no">Nie, pokračujte v nastavovaní</string>
-    <string name="wizard_restore_yes">Áno, obnoviť nastavenia</string>
 </resources>
