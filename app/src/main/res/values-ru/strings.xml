@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Скопировано.</string>
     <string name="fire_home_guide_manual_copy">Коснитесь и удерживайте выбранную команду, затем коснитесь «Копировать».</string>
     <string name="fire_home_guide_finish">На телевизоре выберите «Готово». Когда Couchy проверит разрешение, выберите «Открыть Home on Fire, включите его службу специальных возможностей и выберите Couchy Launcher в качестве целевого приложения.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Восстановить резервную копию Couchy?</string>
+    <string name="wizard_restore_no">Нет, продолжить настройку</string>
+    <string name="wizard_restore_yes">Да, восстановить настройки</string>
     <string name="wizard_customize_title">Как бы вы хотели настроить Couchy?</string>
     <string name="wizard_customize">Настроить мой лаунчер</string>
     <string name="wizard_use_defaults">Использовать настройки по умолчанию</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Вернитесь к исходному лаунчеру телевизора</string>
     <string name="wizard_fire_confirm_home">Какой лаунчер открывается при нажатии кнопки «Домой» на пульте?</string>
     <string name="wizard_fire_return_stock_help">Откройте Home on Fire и отключите Replace Home, чтобы использовать исходную программу запуска телевизора.</string>
-    <string name="wizard_restore_no">Нет, продолжить настройку</string>
-    <string name="wizard_restore_yes">Да, восстановить настройки</string>
 </resources>
