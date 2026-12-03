@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">ਕਾਪੀ ਕੀਤਾ।</string>
     <string name="fire_home_guide_manual_copy">ਚੁਣੀ ਕਮਾਂਡ ਨੂੰ ਛੋਹਵੋ ਅਤੇ ਹੋਲਡ ਕਰੋ, ਫਿਰ ਕਾਪੀ \'ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="fire_home_guide_finish">ਟੀਵੀ \'ਤੇ, ਹੋ ਗਿਆ ਚੁਣੋ। ਜਦੋਂ Couchy ਅਨੁਮਤੀ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ, ਓਪਨ Home on Fire ਨੂੰ ਚੁਣੋ, ਇਸਦੀ ਪਹੁੰਚਯੋਗਤਾ ਸੇਵਾ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ, ਅਤੇ ਟੀਚਾ ਐਪ ਵਜੋਂ Couchy Launcher ਨੂੰ ਚੁਣੋ।</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ਕੀ ਇੱਕ Couchy ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਕਰਨਾ ਹੈ?</string>
+    <string name="wizard_restore_no">ਨਹੀਂ, ਸੈੱਟਅੱਪ ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="wizard_restore_yes">ਹਾਂ, ਸੈਟਿੰਗਾਂ ਰੀਸਟੋਰ ਕਰੋ</string>
     <string name="wizard_customize_title">ਤੁਸੀਂ Couchy ਨੂੰ ਕਿਵੇਂ ਸਥਾਪਤ ਕਰਨਾ ਚਾਹੋਗੇ?</string>
     <string name="wizard_customize">ਮੇਰੇ ਲਾਂਚਰ ਨੂੰ ਅਨੁਕੂਲਿਤ ਕਰੋ</string>
     <string name="wizard_use_defaults">ਡਿਫੌਲਟ ਸੈਟਿੰਗਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ \'ਤੇ ਵਾਪਸ ਜਾਓ</string>
     <string name="wizard_fire_confirm_home">ਜਦੋਂ ਤੁਸੀਂ ਰਿਮੋਟ \'ਤੇ ਹੋਮ ਬਟਨ ਦਬਾਉਂਦੇ ਹੋ ਤਾਂ ਕਿਹੜਾ ਲਾਂਚਰ ਖੁੱਲ੍ਹਦਾ ਹੈ?</string>
     <string name="wizard_fire_return_stock_help">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ Home on Fire ਖੋਲ੍ਹੋ ਅਤੇ Replace Home ਨੂੰ ਅਯੋਗ ਕਰੋ।</string>
-    <string name="wizard_restore_no">ਨਹੀਂ, ਸੈੱਟਅੱਪ ਜਾਰੀ ਰੱਖੋ</string>
-    <string name="wizard_restore_yes">ਹਾਂ, ਸੈਟਿੰਗਾਂ ਰੀਸਟੋਰ ਕਰੋ</string>
 </resources>
