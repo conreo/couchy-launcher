@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopierade.</string>
     <string name="fire_home_guide_manual_copy">Peka och håll ned det valda kommandot och tryck sedan på Kopiera.</string>
     <string name="fire_home_guide_finish">Välj Klar på TV:n. När Couchy verifierar behörigheten, välj Öppna Home on Fire, aktivera dess tillgänglighetstjänst och välj Couchy Launcher som målapp.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Återställa en Couchy säkerhetskopia?</string>
+    <string name="wizard_restore_no">Nej, fortsätt med installationen</string>
+    <string name="wizard_restore_yes">Ja, återställ inställningarna</string>
     <string name="wizard_customize_title">Hur skulle du vilja ställa in Couchy?</string>
     <string name="wizard_customize">Anpassa min launcher</string>
     <string name="wizard_use_defaults">Använd standardinställningar</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Återgå till TV:ns ursprungliga startprogram</string>
     <string name="wizard_fire_confirm_home">Vilken startare öppnas när du trycker på hemknappen på fjärrkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Öppna Home on Fire och inaktivera Replace Home för att använda TV:ns ursprungliga startprogram.</string>
-    <string name="wizard_restore_no">Nej, fortsätt med installationen</string>
-    <string name="wizard_restore_yes">Ja, återställ inställningarna</string>
 </resources>
