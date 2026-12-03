@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fix</string>
     <string name="fixed_dock_overflow">Previzualizarea rândurilor de lângă dockul fix</string>
+    <string name="mode_fixed_dock_desc">Deplasați-vă în sus sau în jos prin rândurile de aplicații din partea de jos a ecranului.</string>
     <string name="mode_carousel_desc">Selecția rămâne fixă - pictogramele derulează sub ea</string>
     <string name="mode_grid_desc">Toate pictogramele conținute pe ecran — selecția se mută</string>
     <string name="mode_dock_desc">Andocare plutitoare în partea de jos — în jos se extinde peste un tapet neclar</string>
-    <string name="mode_fixed_dock_desc">Deplasați-vă în sus sau în jos prin rândurile de aplicații din partea de jos a ecranului.</string>
     <string name="section_elements">Elemente</string>
     <string name="section_names_label">Numele secțiunilor</string>
     <string name="section_size">Dimensiune — rândurile se potrivesc cu câte pictograme permit dimensiunea + spațiere</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Activați previzualizarea conținutului aplicației</string>
     <string name="app_content_preview_desc">Afișați imagini de film și TV partajate de aplicația evidențiată. Tapetul selectat rămâne vizibil atunci când nu este disponibilă nicio previzualizare.</string>
     <string name="wizard_content_preview_help">Numai aplicațiile care acceptă previzualizările conținutului pot afișa imagini de film și TV atunci când sunt evidențiate. Această demonstrație folosește exemple de ilustrare.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Trecere automată la ecran complet</string>
     <string name="app_preview_auto_switch_disabled">Oprit</string>
     <string name="app_content_preview_trailers">Joacă remorci</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Atingeți lung comanda selectată, apoi atingeți Copiere.</string>
     <string name="fire_home_guide_finish">Pe televizor, selectați Terminat. Când Couchy verifică permisiunea, alegeți Deschideți Home on Fire, activați serviciul său de accesibilitate și selectați Couchy Launcher ca aplicație țintă.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Restabiliți o copie de rezervă Couchy?</string>
+    <string name="wizard_restore_no">Nu, continuați cu configurarea</string>
+    <string name="wizard_restore_yes">Da, restabiliți setările</string>
     <string name="wizard_customize_title">Cum ați dori să configurați Couchy?</string>
     <string name="wizard_customize">Personalizează-mi lansatorul</string>
     <string name="wizard_use_defaults">Utilizați setările implicite</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
-    <string name="wizard_restore_no">Nu, continuați cu configurarea</string>
-    <string name="wizard_restore_yes">Da, restabiliți setările</string>
 </resources>
