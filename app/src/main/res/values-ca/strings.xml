@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
     <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Voleu restaurar una còpia de seguretat Couchy?</string>
+    <string name="wizard_restore_no">No, continua amb la configuració</string>
+    <string name="wizard_restore_yes">Sí, restaura la configuració</string>
     <string name="wizard_customize_title">Com us agradaria configurar Couchy?</string>
     <string name="wizard_customize">Personalitza el meu llançador</string>
     <string name="wizard_use_defaults">Utilitzeu la configuració predeterminada</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Torna al llançador original del televisor</string>
     <string name="wizard_fire_confirm_home">Quin llançador s\'obre quan premeu el botó d\'inici del comandament a distància?</string>
     <string name="wizard_fire_return_stock_help">Obriu Home on Fire i desactiveu Replace Home per utilitzar el llançador original del televisor.</string>
-    <string name="wizard_restore_no">No, continua amb la configuració</string>
-    <string name="wizard_restore_yes">Sí, restaura la configuració</string>
 </resources>
