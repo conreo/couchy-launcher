@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Αντιγράφηκε.</string>
     <string name="fire_home_guide_manual_copy">Αγγίξτε παρατεταμένα την επιλεγμένη εντολή και μετά πατήστε Αντιγραφή.</string>
     <string name="fire_home_guide_finish">Στην τηλεόραση, επιλέξτε Τέλος. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Άνοιγμα Home on Fire, ενεργοποιήστε την υπηρεσία προσβασιμότητας και επιλέξτε Couchy Launcher ως την εφαρμογή-στόχο.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Επαναφορά αντιγράφου ασφαλείας Couchy;</string>
+    <string name="wizard_restore_no">Όχι, συνεχίστε με τη ρύθμιση</string>
+    <string name="wizard_restore_yes">Ναι, επαναφέρετε τις ρυθμίσεις</string>
     <string name="wizard_customize_title">Πώς θα θέλατε να ρυθμίσετε το Couchy;</string>
     <string name="wizard_customize">Προσαρμογή του εκκινητή μου</string>
     <string name="wizard_use_defaults">Χρησιμοποιήστε τις προεπιλεγμένες ρυθμίσεις</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Επιστρέψτε στον αρχικό εκκινητή της τηλεόρασης</string>
     <string name="wizard_fire_confirm_home">Ποιος εκκινητής ανοίγει όταν πατάτε το κουμπί Home στο τηλεχειριστήριο;</string>
     <string name="wizard_fire_return_stock_help">Ανοίξτε το Home on Fire και απενεργοποιήστε το Replace Home για να χρησιμοποιήσετε την αρχική εκκίνηση της τηλεόρασης.</string>
-    <string name="wizard_restore_no">Όχι, συνεχίστε με τη ρύθμιση</string>
-    <string name="wizard_restore_yes">Ναι, επαναφέρετε τις ρυθμίσεις</string>
 </resources>
