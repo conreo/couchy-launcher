@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">କପି କରାଯାଇଛି |</string>
     <string name="fire_home_guide_manual_copy">ମନୋନୀତ ନିର୍ଦ୍ଦେଶକୁ ସ୍ପର୍ଶ କରନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ, ତାପରେ କପି ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
     <string name="fire_home_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ଖୋଲନ୍ତୁ Home on Fire ବାଛନ୍ତୁ, ଏହାର ଉପଲବ୍ଧତା ସେବାକୁ ସକ୍ଷମ କରନ୍ତୁ ଏବଂ ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ଚୟନ କରନ୍ତୁ |</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ଏକ Couchy ନକଲ ସଂରକ୍ଷଣ କରନ୍ତୁ?</string>
+    <string name="wizard_restore_no">ନା, ସେଟଅପ୍ ସହିତ ଜାରି ରଖ |</string>
+    <string name="wizard_restore_yes">ହଁ, ସେଟିଂସମୂହ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
     <string name="wizard_customize_title">ଆପଣ Couchy କିପରି ସେଟ୍ ଅପ୍ କରିବାକୁ ଚାହାଁନ୍ତି?</string>
     <string name="wizard_customize">ମୋ ଲଞ୍ଚର୍ କଷ୍ଟୋମାଇଜ୍ କରନ୍ତୁ |</string>
     <string name="wizard_use_defaults">ଡିଫଲ୍ଟ ସେଟିଂସମୂହ ବ୍ୟବହାର କରନ୍ତୁ |</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
     <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
     <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
-    <string name="wizard_restore_no">ନା, ସେଟଅପ୍ ସହିତ ଜାରି ରଖ |</string>
-    <string name="wizard_restore_yes">ହଁ, ସେଟିଂସମୂହ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
 </resources>
