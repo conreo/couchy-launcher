@@ -147,10 +147,10 @@
     <string name="mode_dock">ડોક</string>
     <string name="mode_fixed_dock">સ્થિર ડોક</string>
     <string name="fixed_dock_overflow">સ્થિર ડોકની બાજુની પંક્તિઓનું પૂર્વાવલોકન</string>
+    <string name="mode_fixed_dock_desc">સ્ક્રીનના તળિયે એપ્લિકેશન પંક્તિઓ દ્વારા ઉપર અથવા નીચે ખસેડો.</string>
     <string name="mode_carousel_desc">પસંદગી નિશ્ચિત રહે છે — ચિહ્નો તેની નીચે સ્ક્રોલ કરે છે</string>
     <string name="mode_grid_desc">સ્ક્રીન પર સમાયેલ બધા ચિહ્નો - પસંદગી આગળ વધે છે</string>
     <string name="mode_dock_desc">તળિયે ફ્લોટિંગ ડોક — અસ્પષ્ટ વૉલપેપર પર નીચે વિસ્તરે છે</string>
-    <string name="mode_fixed_dock_desc">સ્ક્રીનના તળિયે એપ્લિકેશન પંક્તિઓ દ્વારા ઉપર અથવા નીચે ખસેડો.</string>
     <string name="section_elements">તત્વો</string>
     <string name="section_names_label">વિભાગના નામો</string>
     <string name="section_size">કદ — પંક્તિઓ કદ + અંતર પરવાનગી આપે છે તેટલા ચિહ્નો ફિટ કરે છે</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">એપ્લિકેશન સામગ્રી પૂર્વાવલોકન સક્ષમ કરો</string>
     <string name="app_content_preview_desc">હાઇલાઇટ કરેલ એપ્લિકેશન દ્વારા શેર કરેલ મૂવી અને ટીવી આર્ટવર્ક બતાવો. જ્યારે કોઈ પૂર્વાવલોકન ઉપલબ્ધ ન હોય ત્યારે તમારું પસંદ કરેલ વૉલપેપર દૃશ્યમાન રહે છે.</string>
     <string name="wizard_content_preview_help">ફક્ત એપ્સ કે જે સામગ્રી પૂર્વાવલોકનોને સમર્થન આપે છે તે જ જ્યારે હાઇલાઇટ કરવામાં આવે ત્યારે મૂવી અને ટીવી આર્ટવર્ક બતાવી શકે છે. આ ડેમો નમૂના આર્ટવર્ક વાપરે છે.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">આપમેળે પૂર્ણ સ્ક્રીન પર જાઓ</string>
     <string name="app_preview_auto_switch_disabled">બંધ</string>
     <string name="app_content_preview_trailers">ટ્રેલર વગાડો</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">નકલ કરી.</string>
     <string name="fire_home_guide_manual_copy">પસંદ કરેલા આદેશને ટચ કરો અને પકડી રાખો, પછી કૉપિ કરો પર ટૅપ કરો.</string>
     <string name="fire_home_guide_finish">ટીવી પર, પૂર્ણ પસંદ કરો. જ્યારે Couchy પરવાનગીની ચકાસણી કરે, ત્યારે ઓપન Home on Fire પસંદ કરો, તેની ઍક્સેસિબિલિટી સેવાને સક્ષમ કરો અને લક્ષ્ય એપ્લિકેશન તરીકે Couchy Launcher પસંદ કરો.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy બેકઅપ પુનઃસ્થાપિત કરીએ?</string>
+    <string name="wizard_restore_no">ના, સેટઅપ ચાલુ રાખો</string>
+    <string name="wizard_restore_yes">હા, સેટિંગ્સ પુનઃસ્થાપિત કરો</string>
     <string name="wizard_customize_title">તમે Couchy કેવી રીતે સેટ કરવા માંગો છો?</string>
     <string name="wizard_customize">મારા લોન્ચરને કસ્ટમાઇઝ કરો</string>
     <string name="wizard_use_defaults">ડિફૉલ્ટ સેટિંગ્સનો ઉપયોગ કરો</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ટીવીના મૂળ લોન્ચર પર પાછા ફરો</string>
     <string name="wizard_fire_confirm_home">જ્યારે તમે રિમોટ પર હોમ બટન દબાવો છો ત્યારે કયું લોન્ચર ખુલે છે?</string>
     <string name="wizard_fire_return_stock_help">ટીવીના મૂળ લોન્ચરનો ઉપયોગ કરવા માટે Home on Fire ખોલો અને Replace Home ને અક્ષમ કરો.</string>
-    <string name="wizard_restore_no">ના, સેટઅપ ચાલુ રાખો</string>
-    <string name="wizard_restore_yes">હા, સેટિંગ્સ પુનઃસ્થાપિત કરો</string>
 </resources>
