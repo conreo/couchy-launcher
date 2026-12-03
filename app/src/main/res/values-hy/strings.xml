@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Պատճենվել է։</string>
     <string name="fire_home_guide_manual_copy">Հպեք և պահեք ընտրված հրամանը, այնուհետև կտտացրեք Պատճենել:</string>
     <string name="fire_home_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված: Երբ Couchy-ը հաստատի թույլտվությունը, ընտրեք Բաց Home on Fire-ը, միացրեք դրա հասանելիության ծառայությունը և ընտրեք Couchy Launcher որպես թիրախային հավելված:</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Վերականգնե՞լ Couchy կրկնօրինակը:</string>
+    <string name="wizard_restore_no">Ոչ, շարունակեք կարգավորումը</string>
+    <string name="wizard_restore_yes">Այո, վերականգնել կարգավորումները</string>
     <string name="wizard_customize_title">Ինչպե՞ս կցանկանայիք կարգավորել Couchy-ը:</string>
     <string name="wizard_customize">Անհատականացրեք իմ գործարկիչը</string>
     <string name="wizard_use_defaults">Օգտագործեք լռելյայն կարգավորումները</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Վերադարձեք հեռուստացույցի սկզբնական գործարկիչին</string>
     <string name="wizard_fire_confirm_home">Ո՞ր գործարկիչն է բացվում, երբ սեղմում եք հեռակառավարման վահանակի Home կոճակը:</string>
     <string name="wizard_fire_return_stock_help">Բացեք Home on Fire և անջատեք Replace Home՝ հեռուստացույցի սկզբնական գործարկիչն օգտագործելու համար:</string>
-    <string name="wizard_restore_no">Ոչ, շարունակեք կարգավորումը</string>
-    <string name="wizard_restore_yes">Այո, վերականգնել կարգավորումները</string>
 </resources>
