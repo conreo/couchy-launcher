@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopioitu.</string>
     <string name="fire_home_guide_manual_copy">Kosketa ja pidä valittua komentoa ja napauta sitten Kopioi.</string>
     <string name="fire_home_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Avaa Home on Fire, ota sen esteettömyyspalvelu käyttöön ja valitse Couchy Launcher kohdesovellukseksi.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Palautetaanko Couchy-varmuuskopio?</string>
+    <string name="wizard_restore_no">Ei, jatka asennusta</string>
+    <string name="wizard_restore_yes">Kyllä, palauta asetukset</string>
     <string name="wizard_customize_title">Kuinka haluat määrittää Couchy?</string>
     <string name="wizard_customize">Mukauta kantorakettiani</string>
     <string name="wizard_use_defaults">Käytä oletusasetuksia</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
     <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
     <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
-    <string name="wizard_restore_no">Ei, jatka asennusta</string>
-    <string name="wizard_restore_yes">Kyllä, palauta asetukset</string>
 </resources>
