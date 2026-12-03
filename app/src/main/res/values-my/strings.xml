@@ -147,10 +147,10 @@
     <string name="mode_dock">အထိုင်</string>
     <string name="mode_fixed_dock">ပုံသေအထိုင်</string>
     <string name="fixed_dock_overflow">ပုံသေအထိုင်နှင့် ကပ်လျက်အတန်းများ အကြိုမြင်ကွင်း</string>
+    <string name="mode_fixed_dock_desc">မျက်နှာပြင်အောက်ခြေရှိ အက်ပ်အတန်းများမှတစ်ဆင့် အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ပါ။</string>
     <string name="mode_carousel_desc">ရွေးချယ်မှုမှာ တည်ငြိမ်နေပါသည် — အိုင်ကွန်များသည် ၎င်းအောက်ကို လှိမ့်သွားနိုင်သည်။</string>
     <string name="mode_grid_desc">မျက်နှာပြင်ပေါ်ရှိ အိုင်ကွန်များအားလုံး — ရွေးချယ်မှု ရွှေ့သည်။</string>
     <string name="mode_dock_desc">အောက်ခြေရှိ ရေပေါ်အထိုင် - အောက်ဘက်တွင် မှုန်ဝါးနေသော နောက်ခံပုံပေါ်တွင် ချဲ့ထွင်သည်။</string>
-    <string name="mode_fixed_dock_desc">မျက်နှာပြင်အောက်ခြေရှိ အက်ပ်အတန်းများမှတစ်ဆင့် အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ပါ။</string>
     <string name="section_elements">ဒြပ်စင်</string>
     <string name="section_names_label">ကဏ္ဍအမည်များ</string>
     <string name="section_size">အရွယ်အစား — အတန်းများသည် အရွယ်အစား + အကွာအဝေး ခွင့်ပြုသလောက် အိုင်ကွန်များနှင့် ကိုက်ညီသည်။</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">အက်ပ်အကြောင်းအရာ အစမ်းကြည့်ရှုခြင်းကို ဖွင့်ပါ။</string>
     <string name="app_content_preview_desc">အသားပေးထားသော အက်ပ်မှ မျှဝေထားသော ရုပ်ရှင်နှင့် တီဗီ အနုပညာလက်ရာကို ပြသပါ။ အစမ်းကြည့်ရှုမှုမရရှိနိုင်သောအခါတွင် သင်ရွေးချယ်ထားသော နောက်ခံပုံသည် မြင်နိုင်မည်ဖြစ်သည်။</string>
     <string name="wizard_content_preview_help">အကြောင်းအရာ အစမ်းကြည့်ရှုမှုများကို ပံ့ပိုးပေးသည့် အက်ပ်များကသာ မီးမောင်းထိုးပြထားချိန်တွင် ရုပ်ရှင်နှင့် TV အနုပညာလက်ရာများကို ပြသနိုင်သည်။ ဤသရုပ်ပြပုံသည် နမူနာလက်ရာကို အသုံးပြုထားသည်။</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">မျက်နှာပြင်အပြည့်သို့ အလိုအလျောက် ပြောင်းရန်</string>
     <string name="app_preview_auto_switch_disabled">ပိတ်သည်။</string>
     <string name="app_content_preview_trailers">အမြည်းများဖွင့်ပါ။</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">ကူးယူသည်။</string>
     <string name="fire_home_guide_manual_copy">ရွေးချယ်ထားသော အမိန့်ကို နှိပ်ပြီး ဖိထားပါ၊ ထို့နောက် Copy ကိုနှိပ်ပါ။</string>
     <string name="fire_home_guide_finish">TV တွင် Done ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသည့်အခါ၊ Open Home on Fire ကိုရွေးချယ်ပါ၊ ၎င်း၏ဝင်ရောက်နိုင်မှုဝန်ဆောင်မှုကိုဖွင့်ကာ Couchy Launcher ကို ပစ်မှတ်အက်ပ်အဖြစ် ရွေးချယ်ပါ။</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy မိတ္တူကို ပြန်ယူလိုပါသလား။</string>
+    <string name="wizard_restore_no">မဟုတ်ပါ၊ စနစ်ထည့်သွင်းမှုကို ဆက်လုပ်ပါ။</string>
+    <string name="wizard_restore_yes">ဟုတ်ကဲ့၊ ဆက်တင်များကို ပြန်လည်ရယူပါ။</string>
     <string name="wizard_customize_title">Couchy ကို သင်မည်ကဲ့သို့ သတ်မှတ်လိုသနည်း။</string>
     <string name="wizard_customize">ကျွန်ုပ်၏ launcher ကို စိတ်ကြိုက်ပြင်ဆင်ပါ။</string>
     <string name="wizard_use_defaults">မူရင်းဆက်တင်များကို အသုံးပြုပါ။</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
     <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
     <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
-    <string name="wizard_restore_no">မဟုတ်ပါ၊ စနစ်ထည့်သွင်းမှုကို ဆက်လုပ်ပါ။</string>
-    <string name="wizard_restore_yes">ဟုတ်ကဲ့၊ ဆက်တင်များကို ပြန်လည်ရယူပါ။</string>
 </resources>
