@@ -147,10 +147,10 @@
     <string name="mode_dock">סרגל אפליקציות</string>
     <string name="mode_fixed_dock">סרגל אפליקציות קבוע</string>
     <string name="fixed_dock_overflow">תצוגת השורות הסמוכות לסרגל האפליקציות הקבוע</string>
+    <string name="mode_fixed_dock_desc">עברו למעלה או למטה בין שורות האפליקציה בתחתית המסך.</string>
     <string name="mode_carousel_desc">הבחירה נשארת במקום והסמלים נגללים מתחתיה</string>
     <string name="mode_grid_desc">כל הסמלים מוצגים במסך והבחירה זזה ביניהם</string>
     <string name="mode_dock_desc">סרגל צף בתחתית המסך. לחיצה למטה מרחיבה אותו מעל רקע מטושטש.</string>
-    <string name="mode_fixed_dock_desc">עברו למעלה או למטה בין שורות האפליקציה בתחתית המסך.</string>
     <string name="section_elements">רכיבים</string>
     <string name="section_names_label">שמות מדורים</string>
     <string name="section_size">גודל הסמלים והמרווח קובעים כמה סמלים ייכנסו בכל שורה</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">הפעלת תצוגה מקדימה</string>
     <string name="app_content_preview_desc">הצגת תמונות של סרטים וסדרות שהאפליקציה המסומנת משתפת. כשאין תצוגה מקדימה, הרקע שנבחר נשאר גלוי.</string>
     <string name="wizard_content_preview_help">רק אפליקציות התומכות בתצוגות מקדימות של תוכן יכולות להציג גרפיקה של סרטים וטלוויזיה כשהם מודגשים. הדגמה זו משתמשת בגרפיקה לדוגמה.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">מעבר אוטומטי למסך מלא</string>
     <string name="app_preview_auto_switch_disabled">כבוי</string>
     <string name="app_content_preview_trailers">ניגון קדימונים</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">הועתק.</string>
     <string name="fire_home_guide_manual_copy">גע והחזק את הפקודה שנבחרה ולאחר מכן הקש על העתק.</string>
     <string name="fire_home_guide_finish">בטלוויזיה, בחרו בסיום. לאחר אימות ההרשאה ב-Couchy, בחרו בפתיחת Home on Fire, הפעילו את שירות הנגישות שלו ובחרו ב-Couchy Launcher כאפליקציית היעד.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">לשחזר גיבוי Couchy?</string>
+    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
+    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
     <string name="wizard_customize_title">כיצד תרצה להגדיר את Couchy?</string>
     <string name="wizard_customize">התאם אישית את המשגר שלי</string>
     <string name="wizard_use_defaults">השתמש בהגדרות ברירת המחדל</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
     <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
     <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
-    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
-    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
 </resources>
