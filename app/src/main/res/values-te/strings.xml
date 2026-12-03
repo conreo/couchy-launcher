@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">కాపీ చేయబడింది.</string>
     <string name="fire_home_guide_manual_copy">ఎంచుకున్న ఆదేశాన్ని తాకి, పట్టుకోండి, ఆపై కాపీని నొక్కండి.</string>
     <string name="fire_home_guide_finish">టీవీలో, పూర్తయింది ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, తెరువు Home on Fireని ఎంచుకుని, దాని ప్రాప్యత సేవను ప్రారంభించి, Couchy Launcherని లక్ష్య యాప్‌గా ఎంచుకోండి.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy బ్యాకప్‌ని పునరుద్ధరించాలా?</string>
+    <string name="wizard_restore_no">లేదు, సెటప్‌తో కొనసాగండి</string>
+    <string name="wizard_restore_yes">అవును, సెట్టింగ్‌లను పునరుద్ధరించండి</string>
     <string name="wizard_customize_title">మీరు Couchyని ఎలా సెటప్ చేయాలనుకుంటున్నారు?</string>
     <string name="wizard_customize">నా లాంచర్‌ని అనుకూలీకరించండి</string>
     <string name="wizard_use_defaults">డిఫాల్ట్ సెట్టింగ్‌లను ఉపయోగించండి</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
-    <string name="wizard_restore_no">లేదు, సెటప్‌తో కొనసాగండి</string>
-    <string name="wizard_restore_yes">అవును, సెట్టింగ్‌లను పునరుద్ధరించండి</string>
 </resources>
