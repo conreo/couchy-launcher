@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu naredbu, zatim dodirnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dopuštenje, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Vratiti sigurnosnu kopiju Couchy?</string>
+    <string name="wizard_restore_no">Ne, nastavi s postavljanjem</string>
+    <string name="wizard_restore_yes">Da, vrati postavke</string>
     <string name="wizard_customize_title">Kako biste željeli postaviti Couchy?</string>
     <string name="wizard_customize">Prilagodite moj pokretač</string>
     <string name="wizard_use_defaults">Koristite zadane postavke</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Vratite se na izvorni pokretač televizora</string>
     <string name="wizard_fire_confirm_home">Koji pokretač se otvara kada pritisnete tipku Home na daljinskom upravljaču?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač televizora.</string>
-    <string name="wizard_restore_no">Ne, nastavi s postavljanjem</string>
-    <string name="wizard_restore_yes">Da, vrati postavke</string>
 </resources>
