@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Монохромды</string>
     <string name="weather_icons_color">Түсті</string>
     <string name="weather_icons_animated">Анимациялық</string>
+    <string name="app_preview_clear_cache">Алдын ала қарау кэшін тазалау</string>
+    <string name="app_preview_cache_cleared">Алдын ала қарау кэші тазаланды.</string>
+    <string name="app_preview_cache_clear_failed">Алдын ала қарау кэшін тазалау мүмкін болмады.</string>
     <string name="app_content_preview">Қолданбалардан мазмұнды алдын ала қарау</string>
     <string name="app_content_preview_toggle">Қолданба мазмұнын алдын ала қарауды қосыңыз</string>
     <string name="app_content_preview_desc">Бөлектелген қолданба бөліскен фильм мен теледидар өнерін көрсету. Таңдалған тұсқағаз алдын ала қарау қол жетімді болмаған кезде көрініп тұрады.</string>

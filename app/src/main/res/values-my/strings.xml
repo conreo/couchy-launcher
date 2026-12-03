@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">မိုနိုခရု</string>
     <string name="weather_icons_color">ရောင်စုံ</string>
     <string name="weather_icons_animated">ကာတွန်း</string>
+    <string name="app_preview_clear_cache">အစမ်းကြည့်ရှုမှု ကက်ရှ်ကို ရှင်းလင်းပါ</string>
+    <string name="app_preview_cache_cleared">အစမ်းကြည့်ရှုမှု ကက်ရှ်ကို ရှင်းလင်းပြီးပါပြီ။</string>
+    <string name="app_preview_cache_clear_failed">အစမ်းကြည့်ရှုမှု ကက်ရှ်ကို မရှင်းလင်းနိုင်ပါ။</string>
     <string name="app_content_preview">အက်ပ်များမှ အကြောင်းအရာများကို အစမ်းကြည့်ရှုပါ။</string>
     <string name="app_content_preview_toggle">အက်ပ်အကြောင်းအရာ အစမ်းကြည့်ရှုခြင်းကို ဖွင့်ပါ။</string>
     <string name="app_content_preview_desc">အသားပေးထားသော အက်ပ်မှ မျှဝေထားသော ရုပ်ရှင်နှင့် တီဗီ အနုပညာလက်ရာကို ပြသပါ။ အစမ်းကြည့်ရှုမှုမရရှိနိုင်သောအခါတွင် သင်ရွေးချယ်ထားသော နောက်ခံပုံသည် မြင်နိုင်မည်ဖြစ်သည်။</string>

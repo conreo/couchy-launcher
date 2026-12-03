@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">एकरंगी</string>
     <string name="weather_icons_color">रंगीन</string>
     <string name="weather_icons_animated">ऐनिमेटेड</string>
+    <string name="app_preview_clear_cache">पूर्वावलोकन कैश मिटाएँ</string>
+    <string name="app_preview_cache_cleared">पूर्वावलोकन कैश मिटा दिया गया।</string>
+    <string name="app_preview_cache_clear_failed">पूर्वावलोकन कैश नहीं मिटाया जा सका।</string>
     <string name="app_content_preview">ऐप की सामग्री का पूर्वावलोकन</string>
     <string name="app_content_preview_toggle">ऐप का पूर्वावलोकन चालू करें</string>
     <string name="app_content_preview_desc">हाइलाइट किए गए ऐप की साझा की गई फ़िल्मों और टीवी शो की तस्वीरें दिखाएँ। पूर्वावलोकन उपलब्ध न होने पर चुना गया वॉलपेपर दिखता रहेगा।</string>

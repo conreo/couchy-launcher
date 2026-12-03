@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Մոնոխրոմ</string>
     <string name="weather_icons_color">Գունավոր</string>
     <string name="weather_icons_animated">Անիմացիոն</string>
+    <string name="app_preview_clear_cache">Մաքրել նախադիտումների քեշը</string>
+    <string name="app_preview_cache_cleared">Նախադիտումների քեշը մաքրվեց։</string>
+    <string name="app_preview_cache_clear_failed">Չհաջողվեց մաքրել նախադիտումների քեշը։</string>
     <string name="app_content_preview">Նախադիտեք հավելվածների բովանդակությունը</string>
     <string name="app_content_preview_toggle">Միացնել հավելվածի բովանդակության նախադիտումը</string>
     <string name="app_content_preview_desc">Ցույց տալ ֆիլմերի և հեռուստատեսային արվեստի գործերը, որոնք կիսվել են ընդգծված հավելվածի կողմից: Ձեր ընտրած պաստառը տեսանելի է մնում, երբ նախադիտումը հասանելի չէ:</string>

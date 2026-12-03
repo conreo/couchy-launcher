@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokrom</string>
     <string name="weather_icons_color">Farvet</string>
     <string name="weather_icons_animated">Animeret</string>
+    <string name="app_preview_clear_cache">Ryd cache for forhåndsvisninger</string>
+    <string name="app_preview_cache_cleared">Cache for forhåndsvisninger er ryddet.</string>
+    <string name="app_preview_cache_clear_failed">Cache for forhåndsvisninger kunne ikke ryddes.</string>
     <string name="app_content_preview">Se forhåndsvisning af indhold fra apps</string>
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning af appindhold</string>
     <string name="app_content_preview_desc">Vis film og tv-illustrationer delt af den fremhævede app. Dit valgte tapet forbliver synligt, når ingen forhåndsvisning er tilgængelig.</string>

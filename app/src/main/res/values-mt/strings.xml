@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokromju</string>
     <string name="weather_icons_color">Il-kulur</string>
     <string name="weather_icons_animated">Animazzjoni</string>
+    <string name="app_preview_clear_cache">Neħħi l-cache tal-previżjonijiet</string>
+    <string name="app_preview_cache_cleared">Il-cache tal-previżjonijiet tneħħiet.</string>
+    <string name="app_preview_cache_clear_failed">Ma setgħetx titneħħa l-cache tal-previżjonijiet.</string>
     <string name="app_content_preview">Previżjoni tal-kontenut tal-app</string>
     <string name="app_content_preview_toggle">Agħżel il- preview tal- kontenut tal- app</string>
     <string name="app_content_preview_desc">Jaraw l- art tal- film u tat- TV maqsuma mill- app enfasizzata. Il- wallpaper magħżul tiegħek jibqa \' viżibbli meta ma jkunx disponibbli preview.</string>

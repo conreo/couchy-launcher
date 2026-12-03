@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ඒකවර්ණ</string>
     <string name="weather_icons_color">වර්ණවත්</string>
     <string name="weather_icons_animated">සජීවිකරණ</string>
+    <string name="app_preview_clear_cache">පෙරදසුන් හැඹිලිය ඉවත් කරන්න</string>
+    <string name="app_preview_cache_cleared">පෙරදසුන් හැඹිලිය ඉවත් කරන ලදී.</string>
+    <string name="app_preview_cache_clear_failed">පෙරදසුන් හැඹිලිය ඉවත් කිරීමට නොහැකි විය.</string>
     <string name="app_content_preview">යෙදුම් වෙතින් අන්තර්ගතය පෙරදසුන් කරන්න</string>
     <string name="app_content_preview_toggle">යෙදුම් අන්තර්ගත පෙරදසුන සබල කරන්න</string>
     <string name="app_content_preview_desc">උද්දීපනය කළ යෙදුම මගින් බෙදා ගත් චිත්‍රපට සහ රූපවාහිනී කලා නිර්මාණ පෙන්වන්න. පෙරදසුනක් නොමැති විට ඔබේ තෝරාගත් බිතුපත දෘශ්‍යමානව පවතී.</string>

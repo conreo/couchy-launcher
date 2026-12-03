@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Jednobojni</string>
     <string name="weather_icons_color">U boji</string>
     <string name="weather_icons_animated">Animirani</string>
+    <string name="app_preview_clear_cache">Očisti predmemoriju pregleda</string>
+    <string name="app_preview_cache_cleared">Predmemorija pregleda je očišćena.</string>
+    <string name="app_preview_cache_clear_failed">Predmemoriju pregleda nije bilo moguće očistiti.</string>
     <string name="app_content_preview">Pregled sadržaja iz aplikacija</string>
     <string name="app_content_preview_toggle">Omogući pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>

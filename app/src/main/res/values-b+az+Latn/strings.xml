@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monoxrom</string>
     <string name="weather_icons_color">Rəngli</string>
     <string name="weather_icons_animated">Animasiya</string>
+    <string name="app_preview_clear_cache">Önizləmə keşini təmizləyin</string>
+    <string name="app_preview_cache_cleared">Önizləmə keşi təmizləndi.</string>
+    <string name="app_preview_cache_clear_failed">Önizləmə keşini təmizləmək mümkün olmadı.</string>
     <string name="app_content_preview">Tətbiqlərdən məzmunu önizləyin</string>
     <string name="app_content_preview_toggle">Tətbiq məzmununun önizləməsini aktivləşdirin</string>
     <string name="app_content_preview_desc">Vurğulanmış tətbiq tərəfindən paylaşılan film və TV sənət əsərlərini göstərin. Seçdiyiniz divar kağızı heç bir önizləmə mövcud olmadıqda görünən qalır.</string>

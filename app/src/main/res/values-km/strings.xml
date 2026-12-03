@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ម៉ូណូក្រូម</string>
     <string name="weather_icons_color">ពណ៌</string>
     <string name="weather_icons_animated">មានចលនា</string>
+    <string name="app_preview_clear_cache">សម្អាតឃ្លាំងសម្ងាត់នៃការមើលជាមុន</string>
+    <string name="app_preview_cache_cleared">បានសម្អាតឃ្លាំងសម្ងាត់នៃការមើលជាមុន។</string>
+    <string name="app_preview_cache_clear_failed">មិនអាចសម្អាតឃ្លាំងសម្ងាត់នៃការមើលជាមុនបានទេ។</string>
     <string name="app_content_preview">មើលមាតិកាជាមុនពីកម្មវិធី</string>
     <string name="app_content_preview_toggle">បើកការមើលមាតិកាកម្មវិធីជាមុន</string>
     <string name="app_content_preview_desc">បង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ដែលចែករំលែកដោយកម្មវិធីដែលបានរំលេច។ ផ្ទាំងរូបភាពដែលបានជ្រើសរើសរបស់អ្នកនឹងអាចមើលឃើញនៅពេលដែលមិនមានការមើលជាមុន។</string>

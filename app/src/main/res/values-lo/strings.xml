@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ໂມໂນໂຄມ</string>
     <string name="weather_icons_color">ສີ</string>
     <string name="weather_icons_animated">ມີການເຄື່ອນໄຫວ</string>
+    <string name="app_preview_clear_cache">ລ້າງແຄດຂອງຕົວຢ່າງ</string>
+    <string name="app_preview_cache_cleared">ລ້າງແຄດຂອງຕົວຢ່າງແລ້ວ.</string>
+    <string name="app_preview_cache_clear_failed">ບໍ່ສາມາດລ້າງແຄດຂອງຕົວຢ່າງໄດ້.</string>
     <string name="app_content_preview">Preview content from apps</string>
     <string name="app_content_preview_toggle">ເປີດໃຊ້ການສະແດງຕົວຢ່າງເນື້ອຫາຂອງແອັບຯ</string>
     <string name="app_content_preview_desc">ສະ​ແດງ​ຮູບ​ເງົາ​ແລະ TV artwork ທີ່​ແບ່ງ​ປັນ​ໂດຍ app ທີ່​ເນັ້ນ​ໃສ່​. ຮູບວໍເປເປີທີ່ເລືອກຂອງເຈົ້າຈະປາກົດຢູ່ເມື່ອບໍ່ມີການເບິ່ງຕົວຢ່າງ.</string>

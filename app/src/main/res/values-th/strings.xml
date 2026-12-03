@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">สีเดียว</string>
     <string name="weather_icons_color">สีสัน</string>
     <string name="weather_icons_animated">เคลื่อนไหว</string>
+    <string name="app_preview_clear_cache">ล้างแคชของตัวอย่าง</string>
+    <string name="app_preview_cache_cleared">ล้างแคชของตัวอย่างแล้ว</string>
+    <string name="app_preview_cache_clear_failed">ไม่สามารถล้างแคชของตัวอย่างได้</string>
     <string name="app_content_preview">ตัวอย่างเนื้อหาแอป</string>
     <string name="app_content_preview_toggle">เปิดใช้ตัวอย่างเนื้อหา</string>
     <string name="app_content_preview_desc">แสดงภาพภาพยนตร์และรายการทีวีที่แอปที่ไฮไลต์แชร์ไว้ หากไม่มีตัวอย่าง ระบบจะแสดงวอลเปเปอร์ที่เลือกไว้</string>

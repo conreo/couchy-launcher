@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokróm</string>
     <string name="weather_icons_color">Színes</string>
     <string name="weather_icons_animated">Animált</string>
+    <string name="app_preview_clear_cache">Előnézetek gyorsítótárának törlése</string>
+    <string name="app_preview_cache_cleared">Az előnézetek gyorsítótára törölve.</string>
+    <string name="app_preview_cache_clear_failed">Az előnézetek gyorsítótárát nem sikerült törölni.</string>
     <string name="app_content_preview">Az alkalmazásokból származó tartalom előnézete</string>
     <string name="app_content_preview_toggle">Alkalmazástartalom előnézetének engedélyezése</string>
     <string name="app_content_preview_desc">A kiemelt alkalmazás által megosztott filmek és tévéműsorok megjelenítése. A kiválasztott háttérkép látható marad, ha nem érhető el előnézet.</string>

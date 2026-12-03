@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Đơn sắc</string>
     <string name="weather_icons_color">Có màu</string>
     <string name="weather_icons_animated">Chuyển động</string>
+    <string name="app_preview_clear_cache">Xoá bộ nhớ đệm của bản xem trước</string>
+    <string name="app_preview_cache_cleared">Đã xoá bộ nhớ đệm của bản xem trước.</string>
+    <string name="app_preview_cache_clear_failed">Không thể xoá bộ nhớ đệm của bản xem trước.</string>
     <string name="app_content_preview">Xem trước nội dung ứng dụng</string>
     <string name="app_content_preview_toggle">Bật xem trước nội dung</string>
     <string name="app_content_preview_desc">Hiển thị ảnh phim và chương trình TV do ứng dụng đang được tô sáng chia sẻ. Hình nền đã chọn vẫn hiển thị khi không có nội dung xem trước.</string>

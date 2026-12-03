@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochromatický</string>
     <string name="weather_icons_color">Farebné</string>
     <string name="weather_icons_animated">Animované</string>
+    <string name="app_preview_clear_cache">Vymazať vyrovnávaciu pamäť ukážok</string>
+    <string name="app_preview_cache_cleared">Vyrovnávacia pamäť ukážok bola vymazaná.</string>
+    <string name="app_preview_cache_clear_failed">Vyrovnávaciu pamäť ukážok sa nepodarilo vymazať.</string>
     <string name="app_content_preview">Ukážka obsahu z aplikácií</string>
     <string name="app_content_preview_toggle">Povoliť ukážku obsahu aplikácie</string>
     <string name="app_content_preview_desc">Zobraziť filmové a televízne umelecké diela zdieľané zvýraznenou aplikáciou. Ak nie je k dispozícii žiadny náhľad, vaša vybratá tapeta zostane viditeľná.</string>

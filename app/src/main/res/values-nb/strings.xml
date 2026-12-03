@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokrom</string>
     <string name="weather_icons_color">Farget</string>
     <string name="weather_icons_animated">Animert</string>
+    <string name="app_preview_clear_cache">Tøm hurtigbufferen for forhåndsvisninger</string>
+    <string name="app_preview_cache_cleared">Hurtigbufferen for forhåndsvisninger er tømt.</string>
+    <string name="app_preview_cache_clear_failed">Kunne ikke tømme hurtigbufferen for forhåndsvisninger.</string>
     <string name="app_content_preview">Forhåndsvis innhold fra apper</string>
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning av appinnhold</string>
     <string name="app_content_preview_desc">Vis film- og TV-kunstverk delt av den uthevede appen. Bakgrunnen du har valgt forblir synlig når ingen forhåndsvisning er tilgjengelig.</string>

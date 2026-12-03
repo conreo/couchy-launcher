@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Njëngjyrëshe</string>
     <string name="weather_icons_color">E ngjyrosur</string>
     <string name="weather_icons_animated">I animuar</string>
+    <string name="app_preview_clear_cache">Pastro memorien e përkohshme të pamjeve paraprake</string>
+    <string name="app_preview_cache_cleared">Memoria e përkohshme e pamjeve paraprake u pastrua.</string>
+    <string name="app_preview_cache_clear_failed">Nuk u pastrua dot memoria e përkohshme e pamjeve paraprake.</string>
     <string name="app_content_preview">Shikoni paraprakisht përmbajtjen nga aplikacionet</string>
     <string name="app_content_preview_toggle">Aktivizo pamjen paraprake të përmbajtjes së aplikacionit</string>
     <string name="app_content_preview_desc">Shfaq vepra artistike filmash dhe televizive të ndara nga aplikacioni i theksuar. Imazhi i zgjedhur i sfondit mbetet i dukshëm kur nuk ka pamje paraprake.</string>

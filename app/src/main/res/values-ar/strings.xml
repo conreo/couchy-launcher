@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">أحادية اللون</string>
     <string name="weather_icons_color">ملونة</string>
     <string name="weather_icons_animated">متحركة</string>
+    <string name="app_preview_clear_cache">مسح ذاكرة التخزين المؤقت للمعاينات</string>
+    <string name="app_preview_cache_cleared">تم مسح ذاكرة التخزين المؤقت للمعاينات.</string>
+    <string name="app_preview_cache_clear_failed">تعذّر مسح ذاكرة التخزين المؤقت للمعاينات.</string>
     <string name="app_content_preview">معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_toggle">تفعيل معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_desc">عرض صور الأفلام والمسلسلات التي يشاركها التطبيق المحدد. تظل الخلفية المختارة ظاهرة عند عدم توفر معاينة.</string>

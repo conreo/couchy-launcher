@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochroom</string>
     <string name="weather_icons_color">Gekleurd</string>
     <string name="weather_icons_animated">Geanimeerde</string>
+    <string name="app_preview_clear_cache">Maak voorskoukas skoon</string>
+    <string name="app_preview_cache_cleared">Voorskoukas skoongemaak.</string>
+    <string name="app_preview_cache_clear_failed">Kon nie die voorskoukas skoonmaak nie.</string>
     <string name="app_content_preview">Voorbeskou inhoud van toepassings</string>
     <string name="app_content_preview_toggle">Aktiveer programinhoudvoorskou</string>
     <string name="app_content_preview_desc">Wys fliek- en TV-kunswerk wat deur die gemerkte toepassing gedeel word. Jou geselekteerde muurpapier bly sigbaar wanneer geen voorskou beskikbaar is nie.</string>

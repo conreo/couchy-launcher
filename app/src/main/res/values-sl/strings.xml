@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Enobarvno</string>
     <string name="weather_icons_color">Barvna</string>
     <string name="weather_icons_animated">Animirano</string>
+    <string name="app_preview_clear_cache">Počisti predpomnilnik predogledov</string>
+    <string name="app_preview_cache_cleared">Predpomnilnik predogledov je počiščen.</string>
+    <string name="app_preview_cache_clear_failed">Predpomnilnika predogledov ni bilo mogoče počistiti.</string>
     <string name="app_content_preview">Predogled vsebine iz aplikacij</string>
     <string name="app_content_preview_toggle">Omogoči predogled vsebine aplikacije</string>
     <string name="app_content_preview_desc">Pokaži filmsko in televizijsko umetniško delo, ki ga deli označena aplikacija. Vaše izbrano ozadje ostane vidno, ko predogled ni na voljo.</string>

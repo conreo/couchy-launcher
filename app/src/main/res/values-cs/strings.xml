@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochromatický</string>
     <string name="weather_icons_color">Barevné</string>
     <string name="weather_icons_animated">Animovaný</string>
+    <string name="app_preview_clear_cache">Vymazat mezipaměť náhledů</string>
+    <string name="app_preview_cache_cleared">Mezipaměť náhledů byla vymazána.</string>
+    <string name="app_preview_cache_clear_failed">Mezipaměť náhledů se nepodařilo vymazat.</string>
     <string name="app_content_preview">Náhled obsahu z aplikací</string>
     <string name="app_content_preview_toggle">Povolit náhled obsahu aplikace</string>
     <string name="app_content_preview_desc">Zobrazit filmovou a televizní grafiku sdílenou zvýrazněnou aplikací. Vybraná tapeta zůstane viditelná, když není k dispozici žádný náhled.</string>

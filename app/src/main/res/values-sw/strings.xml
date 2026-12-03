@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochrome</string>
     <string name="weather_icons_color">Rangi</string>
     <string name="weather_icons_animated">Imehuishwa</string>
+    <string name="app_preview_clear_cache">Futa akiba ya hakikisho</string>
+    <string name="app_preview_cache_cleared">Akiba ya hakikisho imefutwa.</string>
+    <string name="app_preview_cache_clear_failed">Haikuwezekana kufuta akiba ya hakikisho.</string>
     <string name="app_content_preview">Hakiki maudhui kutoka kwa programu</string>
     <string name="app_content_preview_toggle">Washa onyesho la kukagua maudhui ya programu</string>
     <string name="app_content_preview_desc">Onyesha mchoro wa filamu na TV ulioshirikiwa na programu iliyoangaziwa. Mandhari uliyochagua hubakia kuonekana wakati hakuna onyesho la kuchungulia linalopatikana.</string>

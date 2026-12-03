@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monoxrom</string>
     <string name="weather_icons_color">Rangli</string>
     <string name="weather_icons_animated">Animatsiyalangan</string>
+    <string name="app_preview_clear_cache">Oldindan ko‘rish keshini tozalash</string>
+    <string name="app_preview_cache_cleared">Oldindan ko‘rish keshi tozalandi.</string>
+    <string name="app_preview_cache_clear_failed">Oldindan ko‘rish keshini tozalab bo‘lmadi.</string>
     <string name="app_content_preview">Ilovalardagi kontentni oldindan ko\'rish</string>
     <string name="app_content_preview_toggle">Ilova kontentini oldindan ko‘rishni yoqish</string>
     <string name="app_content_preview_desc">Ajratilgan ilova tomonidan baham koʻrilgan film va teledasturlarni koʻrsatish. Tanlangan fon rasmi oldindan ko‘rish imkoni bo‘lmaganda ko‘rinadigan bo‘lib qoladi.</string>

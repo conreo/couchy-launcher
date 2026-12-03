@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monocrom</string>
     <string name="weather_icons_color">De colors</string>
     <string name="weather_icons_animated">Animat</string>
+    <string name="app_preview_clear_cache">Esborra la memòria cau de les previsualitzacions</string>
+    <string name="app_preview_cache_cleared">S’ha esborrat la memòria cau de les previsualitzacions.</string>
+    <string name="app_preview_cache_clear_failed">No s’ha pogut esborrar la memòria cau de les previsualitzacions.</string>
     <string name="app_content_preview">Previsualitza el contingut de les aplicacions</string>
     <string name="app_content_preview_toggle">Activa la previsualització del contingut de l\'aplicació</string>
     <string name="app_content_preview_desc">Mostra obres d\'art de pel·lícules i televisió compartides per l\'aplicació destacada. El fons de pantalla seleccionat es manté visible quan no hi ha cap previsualització disponible.</string>

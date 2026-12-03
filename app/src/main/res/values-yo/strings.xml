@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochrome</string>
     <string name="weather_icons_color">Awọ</string>
     <string name="weather_icons_animated">Ti ere idaraya</string>
+    <string name="app_preview_clear_cache">Nu kaṣe àwòkọ́kọ́</string>
+    <string name="app_preview_cache_cleared">A ti nu kaṣe àwòkọ́kọ́.</string>
+    <string name="app_preview_cache_clear_failed">A kò lè nu kaṣe àwòkọ́kọ́.</string>
     <string name="app_content_preview">Ṣe awotẹlẹ akoonu lati awọn ohun elo</string>
     <string name="app_content_preview_toggle">Mu awotẹlẹ akoonu app ṣiṣẹ</string>
     <string name="app_content_preview_desc">Ṣafihan fiimu ati iṣẹ ọna TV ti o pin nipasẹ ohun elo ti o ṣe afihan. Iṣẹṣọ ogiri ti o yan yoo wa han nigbati ko si awotẹlẹ.</string>

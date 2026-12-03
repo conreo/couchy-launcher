@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monocromatiche</string>
     <string name="weather_icons_color">A colori</string>
     <string name="weather_icons_animated">Animate</string>
+    <string name="app_preview_clear_cache">Svuota la cache delle anteprime</string>
+    <string name="app_preview_cache_cleared">Cache delle anteprime svuotata.</string>
+    <string name="app_preview_cache_clear_failed">Impossibile svuotare la cache delle anteprime.</string>
     <string name="app_content_preview">Anteprima dei contenuti delle app</string>
     <string name="app_content_preview_toggle">Attiva le anteprime</string>
     <string name="app_content_preview_desc">Mostra immagini di film e serie condivise dall’app evidenziata. Se manca un’anteprima, resta visibile lo sfondo scelto.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">मोनोक्रोम</string>
     <string name="weather_icons_color">रंगीत</string>
     <string name="weather_icons_animated">ॲनिमेटेड</string>
+    <string name="app_preview_clear_cache">पूर्वावलोकनाची कॅशे साफ करा</string>
+    <string name="app_preview_cache_cleared">पूर्वावलोकनाची कॅशे साफ झाली.</string>
+    <string name="app_preview_cache_clear_failed">पूर्वावलोकनाची कॅशे साफ करता आली नाही.</string>
     <string name="app_content_preview">ॲप्समधील सामग्रीचे पूर्वावलोकन करा</string>
     <string name="app_content_preview_toggle">ॲप सामग्री पूर्वावलोकन सक्षम करा</string>
     <string name="app_content_preview_desc">हायलाइट केलेल्या ॲपद्वारे शेअर केलेले चित्रपट आणि टीव्ही आर्टवर्क दाखवा. कोणतेही पूर्वावलोकन उपलब्ध नसताना तुमचा निवडलेला वॉलपेपर दृश्यमान राहतो.</string>

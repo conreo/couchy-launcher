@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Монохром</string>
     <string name="weather_icons_color">Өнгөт</string>
     <string name="weather_icons_animated">Хөдөлгөөнт</string>
+    <string name="app_preview_clear_cache">Урьдчилан үзэх кэшийг цэвэрлэх</string>
+    <string name="app_preview_cache_cleared">Урьдчилан үзэх кэшийг цэвэрлэлээ.</string>
+    <string name="app_preview_cache_clear_failed">Урьдчилан үзэх кэшийг цэвэрлэж чадсангүй.</string>
     <string name="app_content_preview">Аппликешнүүдийн агуулгыг урьдчилан үзэх</string>
     <string name="app_content_preview_toggle">Апп контентыг урьдчилан харахыг идэвхжүүлнэ үү</string>
     <string name="app_content_preview_desc">Онцолсон програмын хуваалцсан кино, телевизийн бүтээлийг харуул. Урьдчилан үзэх боломжгүй үед таны сонгосон дэлгэцийн зураг харагдах болно.</string>

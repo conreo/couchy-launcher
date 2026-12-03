@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">단색</string>
     <string name="weather_icons_color">컬러</string>
     <string name="weather_icons_animated">애니메이션</string>
+    <string name="app_preview_clear_cache">미리보기 캐시 삭제</string>
+    <string name="app_preview_cache_cleared">미리보기 캐시를 삭제했습니다.</string>
+    <string name="app_preview_cache_clear_failed">미리보기 캐시를 삭제할 수 없습니다.</string>
     <string name="app_content_preview">앱 콘텐츠 미리보기</string>
     <string name="app_content_preview_toggle">앱 콘텐츠 미리보기 켜기</string>
     <string name="app_content_preview_desc">강조 표시된 앱이 제공하는 영화와 TV 프로그램 이미지를 표시합니다. 미리보기가 없으면 선택한 배경화면이 유지됩니다.</string>

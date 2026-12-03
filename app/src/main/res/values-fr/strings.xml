@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochromes</string>
     <string name="weather_icons_color">En couleur</string>
     <string name="weather_icons_animated">Animées</string>
+    <string name="app_preview_clear_cache">Vider le cache des aperçus</string>
+    <string name="app_preview_cache_cleared">Le cache des aperçus a été vidé.</string>
+    <string name="app_preview_cache_clear_failed">Impossible de vider le cache des aperçus.</string>
     <string name="app_content_preview">Aperçu du contenu des applications</string>
     <string name="app_content_preview_toggle">Activer les aperçus</string>
     <string name="app_content_preview_desc">Affiche les images de films et de séries partagées par l’application sélectionnée. Le fond d’écran choisi reste visible en l’absence d’aperçu.</string>

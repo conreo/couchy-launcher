@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monocromáticos</string>
     <string name="weather_icons_color">Coloridos</string>
     <string name="weather_icons_animated">Animados</string>
+    <string name="app_preview_clear_cache">Limpar cache das prévias</string>
+    <string name="app_preview_cache_cleared">Cache das prévias limpo.</string>
+    <string name="app_preview_cache_clear_failed">Não foi possível limpar o cache das prévias.</string>
     <string name="app_content_preview">Prévia do conteúdo dos apps</string>
     <string name="app_content_preview_toggle">Ativar prévias</string>
     <string name="app_content_preview_desc">Mostra imagens de filmes e séries compartilhadas pelo app em destaque. O papel de parede escolhido continua visível quando não há prévia.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">მონოქრომული</string>
     <string name="weather_icons_color">ფერადი</string>
     <string name="weather_icons_animated">ანიმაციური</string>
+    <string name="app_preview_clear_cache">წინასწარი ხედების ქეშის გასუფთავება</string>
+    <string name="app_preview_cache_cleared">წინასწარი ხედების ქეში გასუფთავდა.</string>
+    <string name="app_preview_cache_clear_failed">წინასწარი ხედების ქეშის გასუფთავება ვერ მოხერხდა.</string>
     <string name="app_content_preview">გადახედეთ კონტენტს აპებიდან</string>
     <string name="app_content_preview_toggle">აპლიკაციის კონტენტის გადახედვის ჩართვა</string>
     <string name="app_content_preview_desc">მონიშნული აპის მიერ გაზიარებული ფილმებისა და სატელევიზიო ნამუშევრების ჩვენება. თქვენი არჩეული ფონი ხილული რჩება მაშინ, როცა წინასწარი გადახედვა არ არის ხელმისაწვდომი.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">单色</string>
     <string name="weather_icons_color">彩色</string>
     <string name="weather_icons_animated">动态</string>
+    <string name="app_preview_clear_cache">清除预览缓存</string>
+    <string name="app_preview_cache_cleared">预览缓存已清除。</string>
+    <string name="app_preview_cache_clear_failed">无法清除预览缓存。</string>
     <string name="app_content_preview">应用内容预览</string>
     <string name="app_content_preview_toggle">启用应用内容预览</string>
     <string name="app_content_preview_desc">显示当前高亮应用分享的影视图片。没有预览时，仍显示所选壁纸。</string>

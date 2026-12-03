@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochrome</string>
     <string name="weather_icons_color">Mai launi</string>
     <string name="weather_icons_animated">Mai rairayi</string>
+    <string name="app_preview_clear_cache">Share cache ɗin samfoti</string>
+    <string name="app_preview_cache_cleared">An share cache ɗin samfoti.</string>
+    <string name="app_preview_cache_clear_failed">An kasa share cache ɗin samfoti.</string>
     <string name="app_content_preview">Duba abun ciki daga apps</string>
     <string name="app_content_preview_toggle">Kunna samfotin abun ciki na app</string>
     <string name="app_content_preview_desc">Nuna fina-finai da zane-zane na TV wanda ƙa\'idar da aka haskaka ta raba. Fuskar bangon waya da aka zaɓa tana kasancewa a bayyane lokacin da babu samfoti.</string>

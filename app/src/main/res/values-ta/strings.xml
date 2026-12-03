@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ஒரே வண்ணமுடையது</string>
     <string name="weather_icons_color">நிறமுடையது</string>
     <string name="weather_icons_animated">அனிமேஷன்</string>
+    <string name="app_preview_clear_cache">முன்னோட்டத் தற்காலிகச் சேமிப்பை அழிக்கவும்</string>
+    <string name="app_preview_cache_cleared">முன்னோட்டத் தற்காலிகச் சேமிப்பு அழிக்கப்பட்டது.</string>
+    <string name="app_preview_cache_clear_failed">முன்னோட்டத் தற்காலிகச் சேமிப்பை அழிக்க முடியவில்லை.</string>
     <string name="app_content_preview">பயன்பாடுகளிலிருந்து உள்ளடக்கத்தை முன்னோட்டமிடவும்</string>
     <string name="app_content_preview_toggle">பயன்பாட்டு உள்ளடக்க மாதிரிக்காட்சியை இயக்கவும்</string>
     <string name="app_content_preview_desc">ஹைலைட் செய்யப்பட்ட ஆப்ஸால் பகிரப்பட்ட திரைப்படம் மற்றும் டிவி கலைப்படைப்புகளைக் காட்டு. முன்னோட்டம் கிடைக்காதபோது நீங்கள் தேர்ந்தெடுத்த வால்பேப்பர் தெரியும்.</string>

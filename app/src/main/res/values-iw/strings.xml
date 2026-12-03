@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">בצבע אחד</string>
     <string name="weather_icons_color">צבעוניים</string>
     <string name="weather_icons_animated">מונפשים</string>
+    <string name="app_preview_clear_cache">ניקוי מטמון התצוגות המקדימות</string>
+    <string name="app_preview_cache_cleared">מטמון התצוגות המקדימות נוקה.</string>
+    <string name="app_preview_cache_clear_failed">לא ניתן היה לנקות את מטמון התצוגות המקדימות.</string>
     <string name="app_content_preview">תצוגה מקדימה של תוכן מאפליקציות</string>
     <string name="app_content_preview_toggle">הפעלת תצוגה מקדימה</string>
     <string name="app_content_preview_desc">הצגת תמונות של סרטים וסדרות שהאפליקציה המסומנת משתפת. כשאין תצוגה מקדימה, הרקע שנבחר נשאר גלוי.</string>

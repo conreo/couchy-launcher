@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monocromáticos</string>
     <string name="weather_icons_color">En color</string>
     <string name="weather_icons_animated">Animados</string>
+    <string name="app_preview_clear_cache">Borrar caché de vistas previas</string>
+    <string name="app_preview_cache_cleared">Se borró la caché de vistas previas.</string>
+    <string name="app_preview_cache_clear_failed">No se pudo borrar la caché de vistas previas.</string>
     <string name="app_content_preview">Vista previa de contenido de apps</string>
     <string name="app_content_preview_toggle">Activar la vista previa</string>
     <string name="app_content_preview_desc">Muestra imágenes de películas y series que comparte la app resaltada. Si no hay vista previa, se mantiene el fondo elegido.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">単色</string>
     <string name="weather_icons_color">カラー</string>
     <string name="weather_icons_animated">アニメーション</string>
+    <string name="app_preview_clear_cache">プレビューのキャッシュを削除</string>
+    <string name="app_preview_cache_cleared">プレビューのキャッシュを削除しました。</string>
+    <string name="app_preview_cache_clear_failed">プレビューのキャッシュを削除できませんでした。</string>
     <string name="app_content_preview">アプリのコンテンツプレビュー</string>
     <string name="app_content_preview_toggle">コンテンツプレビューを有効にする</string>
     <string name="app_content_preview_desc">選択中のアプリが提供する映画やテレビ番組の画像を表示します。プレビューがない場合は、選択した壁紙を表示します。</string>

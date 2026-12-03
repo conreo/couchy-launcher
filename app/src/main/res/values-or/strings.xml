@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ମୋନୋକ୍ରୋମ୍ |</string>
     <string name="weather_icons_color">ରଙ୍ଗୀନ |</string>
     <string name="weather_icons_animated">ଆନିମେଟେଡ୍ |</string>
+    <string name="app_preview_clear_cache">ପୂର୍ବାବଲୋକନ କ୍ୟାଚ୍ ସଫା କରନ୍ତୁ</string>
+    <string name="app_preview_cache_cleared">ପୂର୍ବାବଲୋକନ କ୍ୟାଚ୍ ସଫା ହୋଇଛି।</string>
+    <string name="app_preview_cache_clear_failed">ପୂର୍ବାବଲୋକନ କ୍ୟାଚ୍ ସଫା କରିହେଲା ନାହିଁ।</string>
     <string name="app_content_preview">ଆପ୍ସରୁ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ କରନ୍ତୁ |</string>
     <string name="app_content_preview_toggle">ଆପ୍ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="app_content_preview_desc">ହାଇଲାଇଟ୍ ହୋଇଥିବା ଆପ୍ ଦ୍ୱାରା ଅଂଶୀଦାର ହୋଇଥିବା ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକୃତି ଦେଖାନ୍ତୁ | କ selected ଣସି ପୂର୍ବାବଲୋକନ ଉପଲବ୍ଧ ନହେବାବେଳେ ଆପଣଙ୍କର ମନୋନୀତ ୱାଲପେପର ଦୃଶ୍ୟମାନ ରହିଥାଏ |</string>

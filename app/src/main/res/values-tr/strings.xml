@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Tek renkli</string>
     <string name="weather_icons_color">Renkli</string>
     <string name="weather_icons_animated">Hareketli</string>
+    <string name="app_preview_clear_cache">Önizleme önbelleğini temizle</string>
+    <string name="app_preview_cache_cleared">Önizleme önbelleği temizlendi.</string>
+    <string name="app_preview_cache_clear_failed">Önizleme önbelleği temizlenemedi.</string>
     <string name="app_content_preview">Uygulama içeriği önizlemesi</string>
     <string name="app_content_preview_toggle">Önizlemeyi etkinleştir</string>
     <string name="app_content_preview_desc">Vurgulanan uygulamanın paylaştığı film ve dizi görsellerini gösterir. Önizleme yoksa seçtiğiniz duvar kâğıdı görünür.</string>

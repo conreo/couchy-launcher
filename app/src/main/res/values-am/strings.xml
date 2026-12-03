@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ሞኖክሮም</string>
     <string name="weather_icons_color">ባለቀለም</string>
     <string name="weather_icons_animated">የታነመ</string>
+    <string name="app_preview_clear_cache">የቅድመ እይታ መሸጎጫን አጽዳ</string>
+    <string name="app_preview_cache_cleared">የቅድመ እይታ መሸጎጫው ጸድቷል።</string>
+    <string name="app_preview_cache_clear_failed">የቅድመ እይታ መሸጎጫውን ማጽዳት አልተቻለም።</string>
     <string name="app_content_preview">ይዘትን ከመተግበሪያዎች አስቀድመው ይመልከቱ</string>
     <string name="app_content_preview_toggle">የመተግበሪያ ይዘት ቅድመ እይታን አንቃ</string>
     <string name="app_content_preview_desc">በደመቀው መተግበሪያ የተጋሩ የፊልም እና የቲቪ ጥበብ ስራዎችን አሳይ። የመረጡት ልጣፍ ምንም ቅድመ እይታ በማይገኝበት ጊዜ የሚታይ ሆኖ ይቆያል።</string>

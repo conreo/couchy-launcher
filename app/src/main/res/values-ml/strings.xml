@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">മോണോക്രോം</string>
     <string name="weather_icons_color">നിറമുള്ളത്</string>
     <string name="weather_icons_animated">ആനിമേറ്റഡ്</string>
+    <string name="app_preview_clear_cache">പ്രിവ്യൂ കാഷെ മായ്‌ക്കുക</string>
+    <string name="app_preview_cache_cleared">പ്രിവ്യൂ കാഷെ മായ്‌ച്ചു.</string>
+    <string name="app_preview_cache_clear_failed">പ്രിവ്യൂ കാഷെ മായ്‌ക്കാനായില്ല.</string>
     <string name="app_content_preview">ആപ്പുകളിൽ നിന്നുള്ള ഉള്ളടക്കം പ്രിവ്യൂ ചെയ്യുക</string>
     <string name="app_content_preview_toggle">ആപ്പ് ഉള്ളടക്ക പ്രിവ്യൂ പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="app_content_preview_desc">ഹൈലൈറ്റ് ചെയ്‌ത ആപ്പ് പങ്കിട്ട സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കുക. പ്രിവ്യൂ ലഭ്യമല്ലാത്തപ്പോൾ നിങ്ങൾ തിരഞ്ഞെടുത്ത വാൾപേപ്പർ ദൃശ്യമാകും.</string>

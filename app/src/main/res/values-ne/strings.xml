@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">मोनोक्रोम</string>
     <string name="weather_icons_color">रंगीन</string>
     <string name="weather_icons_animated">एनिमेटेड</string>
+    <string name="app_preview_clear_cache">पूर्वावलोकनको क्यास खाली गर्नुहोस्</string>
+    <string name="app_preview_cache_cleared">पूर्वावलोकनको क्यास खाली गरियो।</string>
+    <string name="app_preview_cache_clear_failed">पूर्वावलोकनको क्यास खाली गर्न सकिएन।</string>
     <string name="app_content_preview">अनुप्रयोगहरूबाट सामग्री पूर्वावलोकन गर्नुहोस्</string>
     <string name="app_content_preview_toggle">एप सामग्री पूर्वावलोकन सक्षम गर्नुहोस्</string>
     <string name="app_content_preview_desc">हाइलाइट गरिएको एपद्वारा साझा गरिएको चलचित्र र टिभी कलाकृति देखाउनुहोस्। तपाइँको चयन गरिएको वालपेपर कुनै पूर्वावलोकन उपलब्ध नभएको बेला देखिने रहन्छ।</string>

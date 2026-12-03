@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokrom</string>
     <string name="weather_icons_color">Färgad</string>
     <string name="weather_icons_animated">Animerad</string>
+    <string name="app_preview_clear_cache">Rensa cachen för förhandsvisningar</string>
+    <string name="app_preview_cache_cleared">Cachen för förhandsvisningar har rensats.</string>
+    <string name="app_preview_cache_clear_failed">Det gick inte att rensa cachen för förhandsvisningar.</string>
     <string name="app_content_preview">Förhandsgranska innehåll från appar</string>
     <string name="app_content_preview_toggle">Aktivera förhandsgranskning av appinnehåll</string>
     <string name="app_content_preview_desc">Visa film- och tv-bilder som delas av den markerade appen. Din valda bakgrund förblir synlig när ingen förhandsvisning är tillgänglig.</string>

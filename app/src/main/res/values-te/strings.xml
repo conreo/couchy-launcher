@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">మోనోక్రోమ్</string>
     <string name="weather_icons_color">రంగులద్దారు</string>
     <string name="weather_icons_animated">యానిమేటెడ్</string>
+    <string name="app_preview_clear_cache">ప్రివ్యూ కాష్‌ను క్లియర్ చేయండి</string>
+    <string name="app_preview_cache_cleared">ప్రివ్యూ కాష్ క్లియర్ అయింది.</string>
+    <string name="app_preview_cache_clear_failed">ప్రివ్యూ కాష్‌ను క్లియర్ చేయలేకపోయాము.</string>
     <string name="app_content_preview">యాప్‌ల నుండి కంటెంట్‌ను ప్రివ్యూ చేయండి</string>
     <string name="app_content_preview_toggle">యాప్ కంటెంట్ ప్రివ్యూని ప్రారంభించండి</string>
     <string name="app_content_preview_desc">హైలైట్ చేసిన యాప్ ద్వారా షేర్ చేయబడిన సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌ని చూపండి. ప్రివ్యూ అందుబాటులో లేనప్పుడు మీరు ఎంచుకున్న వాల్‌పేపర్ కనిపిస్తుంది.</string>

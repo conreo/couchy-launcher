@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Jednobarwne</string>
     <string name="weather_icons_color">Kolorowe</string>
     <string name="weather_icons_animated">Animowane</string>
+    <string name="app_preview_clear_cache">Wyczyść pamięć podręczną podglądów</string>
+    <string name="app_preview_cache_cleared">Wyczyszczono pamięć podręczną podglądów.</string>
+    <string name="app_preview_cache_clear_failed">Nie udało się wyczyścić pamięci podręcznej podglądów.</string>
     <string name="app_content_preview">Podgląd treści aplikacji</string>
     <string name="app_content_preview_toggle">Włącz podgląd treści</string>
     <string name="app_content_preview_desc">Pokazuje grafiki filmów i seriali udostępnione przez podświetloną aplikację. Jeśli podgląd jest niedostępny, wyświetlana jest wybrana tapeta.</string>

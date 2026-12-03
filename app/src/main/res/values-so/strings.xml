@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Qalabka isku midka ah</string>
     <string name="weather_icons_color">Midabada</string>
     <string name="weather_icons_animated">Waxyaabaha la soo saaray</string>
+    <string name="app_preview_clear_cache">Nadiifi kaydka horudhaca</string>
+    <string name="app_preview_cache_cleared">Kaydka horudhaca waa la nadiifiyey.</string>
+    <string name="app_preview_cache_clear_failed">Kaydka horudhaca lama nadiifin karin.</string>
     <string name="app_content_preview">Muuqaalka horudhaca ah ee content app</string>
     <string name="app_content_preview_toggle">Hagaajinta aragtida hore ee content app</string>
     <string name="app_content_preview_desc">Muuji muuqaalka filimada iyo TV-ga ee ay wadaagaan barnaamijka la soo bandhigay. Warqadda duubista aad dooratay waxay sii ahaaneysaa mid la arki karo marka aysan jirin aragti hore.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">تک رنگ</string>
     <string name="weather_icons_color">رنگی</string>
     <string name="weather_icons_animated">متحرک</string>
+    <string name="app_preview_clear_cache">پاک کردن کش پیش‌نمایش‌ها</string>
+    <string name="app_preview_cache_cleared">کش پیش‌نمایش‌ها پاک شد.</string>
+    <string name="app_preview_cache_clear_failed">کش پیش‌نمایش‌ها پاک نشد.</string>
     <string name="app_content_preview">پیش نمایش محتوای برنامه ها</string>
     <string name="app_content_preview_toggle">پیش نمایش محتوای برنامه را فعال کنید</string>
     <string name="app_content_preview_desc">نمایش آثار هنری فیلم و تلویزیون به اشتراک گذاشته شده توسط برنامه برجسته. وقتی هیچ پیش نمایشی در دسترس نباشد، کاغذدیواری انتخابی شما قابل مشاهده می ماند.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Μονόχρωμη</string>
     <string name="weather_icons_color">Έγχρωμο</string>
     <string name="weather_icons_animated">Κινούμενα σχέδια</string>
+    <string name="app_preview_clear_cache">Εκκαθάριση προσωρινής μνήμης προεπισκοπήσεων</string>
+    <string name="app_preview_cache_cleared">Η προσωρινή μνήμη προεπισκοπήσεων εκκαθαρίστηκε.</string>
+    <string name="app_preview_cache_clear_failed">Δεν ήταν δυνατή η εκκαθάριση της προσωρινής μνήμης προεπισκοπήσεων.</string>
     <string name="app_content_preview">Προεπισκόπηση περιεχομένου από εφαρμογές</string>
     <string name="app_content_preview_toggle">Ενεργοποίηση προεπισκόπησης περιεχομένου εφαρμογής</string>
     <string name="app_content_preview_desc">Εμφάνιση καλλιτεχνικών ταινιών και τηλεοπτικών έργων που μοιράζονται η επισημασμένη εφαρμογή. Η επιλεγμένη ταπετσαρία σας παραμένει ορατή όταν δεν είναι διαθέσιμη προεπισκόπηση.</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">મોનોક્રોમ</string>
     <string name="weather_icons_color">રંગીન</string>
     <string name="weather_icons_animated">એનિમેટેડ</string>
+    <string name="app_preview_clear_cache">પૂર્વાવલોકનની કેશ સાફ કરો</string>
+    <string name="app_preview_cache_cleared">પૂર્વાવલોકનની કેશ સાફ થઈ ગઈ.</string>
+    <string name="app_preview_cache_clear_failed">પૂર્વાવલોકનની કેશ સાફ કરી શકાઈ નહીં.</string>
     <string name="app_content_preview">એપ્લિકેશનોમાંથી સામગ્રીનું પૂર્વાવલોકન કરો</string>
     <string name="app_content_preview_toggle">એપ્લિકેશન સામગ્રી પૂર્વાવલોકન સક્ષમ કરો</string>
     <string name="app_content_preview_desc">હાઇલાઇટ કરેલ એપ્લિકેશન દ્વારા શેર કરેલ મૂવી અને ટીવી આર્ટવર્ક બતાવો. જ્યારે કોઈ પૂર્વાવલોકન ઉપલબ્ધ ન હોય ત્યારે તમારું પસંદ કરેલ વૉલપેપર દૃશ્યમાન રહે છે.</string>

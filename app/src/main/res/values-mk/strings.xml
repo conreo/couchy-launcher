@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Монохромна</string>
     <string name="weather_icons_color">Со боја</string>
     <string name="weather_icons_animated">Анимирани</string>
+    <string name="app_preview_clear_cache">Исчисти го кешот за прегледи</string>
+    <string name="app_preview_cache_cleared">Кешот за прегледи е исчистен.</string>
+    <string name="app_preview_cache_clear_failed">Кешот за прегледи не можеше да се исчисти.</string>
     <string name="app_content_preview">Преглед на содржината на апликацијата</string>
     <string name="app_content_preview_toggle">Обезбеди прегледување на содржината на апликацијата</string>
     <string name="app_content_preview_desc">Покажете филмски и ТВ уметнички дела споделени од истакнатата апликација.</string>

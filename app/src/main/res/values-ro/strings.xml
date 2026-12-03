@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monocrom</string>
     <string name="weather_icons_color">Colorate</string>
     <string name="weather_icons_animated">Animat</string>
+    <string name="app_preview_clear_cache">Șterge memoria cache pentru previzualizări</string>
+    <string name="app_preview_cache_cleared">Memoria cache pentru previzualizări a fost ștearsă.</string>
+    <string name="app_preview_cache_clear_failed">Memoria cache pentru previzualizări nu a putut fi ștearsă.</string>
     <string name="app_content_preview">Previzualizează conținutul din aplicații</string>
     <string name="app_content_preview_toggle">Activați previzualizarea conținutului aplicației</string>
     <string name="app_content_preview_desc">Afișați imagini de film și TV partajate de aplicația evidențiată. Tapetul selectat rămâne vizibil atunci când nu este disponibilă nicio previzualizare.</string>

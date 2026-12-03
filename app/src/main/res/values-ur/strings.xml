@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">مونوکروم</string>
     <string name="weather_icons_color">رنگین</string>
     <string name="weather_icons_animated">متحرک</string>
+    <string name="app_preview_clear_cache">پیش نظاروں کا کیش صاف کریں</string>
+    <string name="app_preview_cache_cleared">پیش نظاروں کا کیش صاف ہو گیا۔</string>
+    <string name="app_preview_cache_clear_failed">پیش نظاروں کا کیش صاف نہیں ہو سکا۔</string>
     <string name="app_content_preview">ایپس سے مواد کا پیش نظارہ کریں۔</string>
     <string name="app_content_preview_toggle">ایپ کے مواد کا پیش نظارہ فعال کریں۔</string>
     <string name="app_content_preview_desc">نمایاں کردہ ایپ کے ذریعہ اشتراک کردہ مووی اور ٹی وی آرٹ ورک دکھائیں۔ جب کوئی پیش نظارہ دستیاب نہیں ہوتا ہے تو آپ کا منتخب کردہ وال پیپر نظر آتا ہے۔</string>

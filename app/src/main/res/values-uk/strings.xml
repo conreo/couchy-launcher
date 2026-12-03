@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Монохромний</string>
     <string name="weather_icons_color">Кольоровий</string>
     <string name="weather_icons_animated">Анімований</string>
+    <string name="app_preview_clear_cache">Очистити кеш попередніх переглядів</string>
+    <string name="app_preview_cache_cleared">Кеш попередніх переглядів очищено.</string>
+    <string name="app_preview_cache_clear_failed">Не вдалося очистити кеш попередніх переглядів.</string>
     <string name="app_content_preview">Попередній перегляд вмісту програм</string>
     <string name="app_content_preview_toggle">Увімкнути попередній перегляд вмісту програми</string>
     <string name="app_content_preview_desc">Показувати обкладинки до фільмів і телепередач, спільні для виділеної програми. Вибрані шпалери залишаються видимими, якщо попередній перегляд недоступний.</string>

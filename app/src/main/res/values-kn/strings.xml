@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ಏಕವರ್ಣದ</string>
     <string name="weather_icons_color">ಬಣ್ಣಬಣ್ಣದ</string>
     <string name="weather_icons_animated">ಅನಿಮೇಟೆಡ್</string>
+    <string name="app_preview_clear_cache">ಪೂರ್ವವೀಕ್ಷಣೆಯ ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="app_preview_cache_cleared">ಪೂರ್ವವೀಕ್ಷಣೆಯ ಕ್ಯಾಶ್ ತೆರವುಗೊಂಡಿದೆ.</string>
+    <string name="app_preview_cache_clear_failed">ಪೂರ್ವವೀಕ್ಷಣೆಯ ಕ್ಯಾಶ್ ತೆರವುಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
     <string name="app_content_preview">ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಂದ ವಿಷಯವನ್ನು ಪೂರ್ವವೀಕ್ಷಿಸಿ</string>
     <string name="app_content_preview_toggle">ಅಪ್ಲಿಕೇಶನ್ ವಿಷಯ ಪೂರ್ವವೀಕ್ಷಣೆಯನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="app_content_preview_desc">ಹೈಲೈಟ್ ಮಾಡಲಾದ ಅಪ್ಲಿಕೇಶನ್‌ನಿಂದ ಹಂಚಿಕೊಂಡ ಚಲನಚಿತ್ರ ಮತ್ತು ಟಿವಿ ಕಲಾಕೃತಿಯನ್ನು ತೋರಿಸಿ. ಯಾವುದೇ ಪೂರ್ವವೀಕ್ಷಣೆ ಲಭ್ಯವಿಲ್ಲದಿದ್ದಾಗ ನೀವು ಆಯ್ಕೆಮಾಡಿದ ವಾಲ್‌ಪೇಪರ್ ಗೋಚರಿಸುತ್ತದೆ.</string>

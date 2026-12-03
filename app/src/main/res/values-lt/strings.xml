@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Vienspalvis</string>
     <string name="weather_icons_color">Spalvotas</string>
     <string name="weather_icons_animated">Animuoti</string>
+    <string name="app_preview_clear_cache">Išvalyti peržiūrų talpyklą</string>
+    <string name="app_preview_cache_cleared">Peržiūrų talpykla išvalyta.</string>
+    <string name="app_preview_cache_clear_failed">Nepavyko išvalyti peržiūrų talpyklos.</string>
     <string name="app_content_preview">Peržiūrėkite turinį iš programų</string>
     <string name="app_content_preview_toggle">Įgalinti programos turinio peržiūrą</string>
     <string name="app_content_preview_desc">Rodyti filmų ir TV meno kūrinius, kuriuos bendrina paryškinta programa. Pasirinktas ekrano užsklanda lieka matomas, kai nėra peržiūros.</string>

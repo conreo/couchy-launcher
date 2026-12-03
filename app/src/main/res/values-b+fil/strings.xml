@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochrome</string>
     <string name="weather_icons_color">May kulay</string>
     <string name="weather_icons_animated">Animated</string>
+    <string name="app_preview_clear_cache">I-clear ang cache ng mga preview</string>
+    <string name="app_preview_cache_cleared">Na-clear ang cache ng mga preview.</string>
+    <string name="app_preview_cache_clear_failed">Hindi ma-clear ang cache ng mga preview.</string>
     <string name="app_content_preview">I-preview ang nilalaman mula sa mga app</string>
     <string name="app_content_preview_toggle">I-enable ang preview ng content ng app</string>
     <string name="app_content_preview_desc">Ipakita ang pelikula at TV artwork na ibinahagi ng naka-highlight na app. Mananatiling nakikita ang iyong napiling wallpaper kapag walang available na preview.</string>

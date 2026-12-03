@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Einfarbig</string>
     <string name="weather_icons_color">Farbig</string>
     <string name="weather_icons_animated">Animiert</string>
+    <string name="app_preview_clear_cache">Vorschau-Cache leeren</string>
+    <string name="app_preview_cache_cleared">Vorschau-Cache geleert.</string>
+    <string name="app_preview_cache_clear_failed">Der Vorschau-Cache konnte nicht geleert werden.</string>
     <string name="app_content_preview">App-Inhaltsvorschau</string>
     <string name="app_content_preview_toggle">App-Inhaltsvorschau aktivieren</string>
     <string name="app_content_preview_desc">Zeigt Film- und Serienbilder der markierten App. Ohne Vorschau bleibt das gewählte Hintergrundbild sichtbar.</string>

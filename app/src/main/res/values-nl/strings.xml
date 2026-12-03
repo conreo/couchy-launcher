@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monochroom</string>
     <string name="weather_icons_color">In kleur</string>
     <string name="weather_icons_animated">Geanimeerd</string>
+    <string name="app_preview_clear_cache">Voorbeeldcache wissen</string>
+    <string name="app_preview_cache_cleared">Voorbeeldcache gewist.</string>
+    <string name="app_preview_cache_clear_failed">De voorbeeldcache kon niet worden gewist.</string>
     <string name="app_content_preview">Voorbeeld van app-inhoud</string>
     <string name="app_content_preview_toggle">Voorbeelden inschakelen</string>
     <string name="app_content_preview_desc">Toont beelden van films en series die de gemarkeerde app deelt. Zonder voorbeeld blijft de gekozen achtergrond zichtbaar.</string>

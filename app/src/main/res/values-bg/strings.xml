@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Едноцветен</string>
     <string name="weather_icons_color">Цветни</string>
     <string name="weather_icons_animated">Анимиран</string>
+    <string name="app_preview_clear_cache">Изчистете кеша за визуализации</string>
+    <string name="app_preview_cache_cleared">Кешът за визуализации е изчистен.</string>
+    <string name="app_preview_cache_clear_failed">Кешът за визуализации не можа да бъде изчистен.</string>
     <string name="app_content_preview">Преглед на съдържание от приложения</string>
     <string name="app_content_preview_toggle">Активиране на визуализация на съдържанието на приложението</string>
     <string name="app_content_preview_desc">Показвайте филмови и телевизионни произведения на изкуството, споделени от маркираното приложение. Избраният от вас тапет остава видим, когато няма наличен преглед.</string>

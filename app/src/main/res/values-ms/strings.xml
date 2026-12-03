@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Monokrom</string>
     <string name="weather_icons_color">Berwarna</string>
     <string name="weather_icons_animated">Beranimasi</string>
+    <string name="app_preview_clear_cache">Kosongkan cache pratonton</string>
+    <string name="app_preview_cache_cleared">Cache pratonton telah dikosongkan.</string>
+    <string name="app_preview_cache_clear_failed">Cache pratonton tidak dapat dikosongkan.</string>
     <string name="app_content_preview">Pratonton kandungan daripada apl</string>
     <string name="app_content_preview_toggle">Dayakan pratonton kandungan apl</string>
     <string name="app_content_preview_desc">Tunjukkan karya seni filem dan TV yang dikongsi oleh apl yang diserlahkan. Kertas dinding pilihan anda kekal kelihatan apabila tiada pratonton tersedia.</string>

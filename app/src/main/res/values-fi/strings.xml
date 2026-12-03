@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Yksivärinen</string>
     <string name="weather_icons_color">Värillinen</string>
     <string name="weather_icons_animated">Animoitu</string>
+    <string name="app_preview_clear_cache">Tyhjennä esikatselujen välimuisti</string>
+    <string name="app_preview_cache_cleared">Esikatselujen välimuisti tyhjennettiin.</string>
+    <string name="app_preview_cache_clear_failed">Esikatselujen välimuistia ei voitu tyhjentää.</string>
     <string name="app_content_preview">Esikatsele sovellusten sisältöä</string>
     <string name="app_content_preview_toggle">Ota sovelluksen sisällön esikatselu käyttöön</string>
     <string name="app_content_preview_desc">Näytä korostetun sovelluksen jakamat elokuva- ja TV-kuvat. Valitsemasi taustakuva pysyy näkyvissä, kun esikatselua ei ole saatavilla.</string>

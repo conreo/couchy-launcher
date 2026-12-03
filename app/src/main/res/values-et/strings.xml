@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Ühevärviline</string>
     <string name="weather_icons_color">Värvilised</string>
     <string name="weather_icons_animated">Animeeritud</string>
+    <string name="app_preview_clear_cache">Tühjenda eelvaadete vahemälu</string>
+    <string name="app_preview_cache_cleared">Eelvaadete vahemälu tühjendati.</string>
+    <string name="app_preview_cache_clear_failed">Eelvaadete vahemälu ei õnnestunud tühjendada.</string>
     <string name="app_content_preview">Rakenduste sisu eelvaade</string>
     <string name="app_content_preview_toggle">Luba rakenduse sisu eelvaade</string>
     <string name="app_content_preview_desc">Näidake esiletõstetud rakenduse jagatud filmide ja telesaadete kunstiteoseid. Teie valitud taustapilt jääb nähtavaks, kui eelvaade pole saadaval.</string>

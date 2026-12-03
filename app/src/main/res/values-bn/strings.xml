@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">একরঙা</string>
     <string name="weather_icons_color">রঙিন</string>
     <string name="weather_icons_animated">অ্যানিমেটেড</string>
+    <string name="app_preview_clear_cache">পূর্বরূপের ক্যাশে সাফ করুন</string>
+    <string name="app_preview_cache_cleared">পূর্বরূপের ক্যাশে সাফ করা হয়েছে।</string>
+    <string name="app_preview_cache_clear_failed">পূর্বরূপের ক্যাশে সাফ করা যায়নি।</string>
     <string name="app_content_preview">অ্যাপস থেকে বিষয়বস্তুর পূর্বরূপ</string>
     <string name="app_content_preview_toggle">অ্যাপ সামগ্রীর পূর্বরূপ সক্ষম করুন৷</string>
     <string name="app_content_preview_desc">হাইলাইট করা অ্যাপ দ্বারা শেয়ার করা মুভি এবং টিভি আর্টওয়ার্ক দেখান। আপনার নির্বাচিত ওয়ালপেপার দৃশ্যমান থাকে যখন কোনো পূর্বরূপ উপলব্ধ না হয়।</string>

@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">مونوکروم</string>
     <string name="weather_icons_color">رنګ شوی</string>
     <string name="weather_icons_animated">متحرک</string>
+    <string name="app_preview_clear_cache">د مخکتنو کیچ پاک کړئ</string>
+    <string name="app_preview_cache_cleared">د مخکتنو کیچ پاک شو.</string>
+    <string name="app_preview_cache_clear_failed">د مخکتنو کیچ پاک نه شو.</string>
     <string name="app_content_preview">د ایپس څخه مینځپانګې مخکتنه</string>
     <string name="app_content_preview_toggle">د اپلیکیشن مینځپانګې مخکتنه فعاله کړئ</string>
     <string name="app_content_preview_desc">د روښانه شوي ایپ لخوا شریک شوي فلم او تلویزیون هنر وښایاست. ستاسو ټاکل شوی وال پیپر لیدل کیږي کله چې هیڅ مخکتنه شتون نلري.</string>

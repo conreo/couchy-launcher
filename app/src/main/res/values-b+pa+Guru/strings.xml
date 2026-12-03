@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">ਮੋਨੋਕ੍ਰੋਮ</string>
     <string name="weather_icons_color">ਰੰਗੀਨ</string>
     <string name="weather_icons_animated">ਐਨੀਮੇਟਡ</string>
+    <string name="app_preview_clear_cache">ਪੂਰਵਦਰਸ਼ਨ ਕੈਸ਼ ਸਾਫ਼ ਕਰੋ</string>
+    <string name="app_preview_cache_cleared">ਪੂਰਵਦਰਸ਼ਨ ਕੈਸ਼ ਸਾਫ਼ ਹੋ ਗਿਆ।</string>
+    <string name="app_preview_cache_clear_failed">ਪੂਰਵਦਰਸ਼ਨ ਕੈਸ਼ ਸਾਫ਼ ਨਹੀਂ ਹੋ ਸਕਿਆ।</string>
     <string name="app_content_preview">ਐਪਸ ਤੋਂ ਸਮੱਗਰੀ ਦਾ ਪੂਰਵਦਰਸ਼ਨ ਕਰੋ</string>
     <string name="app_content_preview_toggle">ਐਪ ਸਮੱਗਰੀ ਪ੍ਰੀਵਿਊ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="app_content_preview_desc">ਉਜਾਗਰ ਕੀਤੀ ਐਪ ਦੁਆਰਾ ਸਾਂਝੀ ਕੀਤੀ ਫਿਲਮ ਅਤੇ ਟੀਵੀ ਆਰਟਵਰਕ ਦਿਖਾਓ। ਜਦੋਂ ਕੋਈ ਪੂਰਵਦਰਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ ਹੁੰਦਾ ਤਾਂ ਤੁਹਾਡਾ ਚੁਣਿਆ ਹੋਇਆ ਵਾਲਪੇਪਰ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।</string>

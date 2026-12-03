@@ -380,6 +380,9 @@
     <string name="weather_icons_mono">Vienkrāsains</string>
     <string name="weather_icons_color">Krāsaini</string>
     <string name="weather_icons_animated">Animēts</string>
+    <string name="app_preview_clear_cache">Notīrīt priekšskatījumu kešatmiņu</string>
+    <string name="app_preview_cache_cleared">Priekšskatījumu kešatmiņa ir notīrīta.</string>
+    <string name="app_preview_cache_clear_failed">Neizdevās notīrīt priekšskatījumu kešatmiņu.</string>
     <string name="app_content_preview">Priekšskatiet saturu no lietotnēm</string>
     <string name="app_content_preview_toggle">Iespējot lietotnes satura priekšskatījumu</string>
     <string name="app_content_preview_desc">Rādīt filmu un TV mākslas darbus, ko koplieto izceltā lietotne. Jūsu atlasītā fona tapete paliek redzama, ja priekšskatījums nav pieejams.</string>
