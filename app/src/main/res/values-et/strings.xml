@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopeeritud.</string>
     <string name="fire_home_guide_manual_copy">Puudutage ja hoidke valitud käsku, seejärel puudutage Kopeeri.</string>
     <string name="fire_home_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Ava Home on Fire, lubage selle juurdepääsetavuse teenus ja valige sihtrakenduseks Couchy Launcher.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Kas taastada Couchy varukoopia?</string>
+    <string name="wizard_restore_no">Ei, jätka seadistamisega</string>
+    <string name="wizard_restore_yes">Jah, taasta seaded</string>
     <string name="wizard_customize_title">Kuidas soovite Couchy seadistada?</string>
     <string name="wizard_customize">Kohandage minu käivitajat</string>
     <string name="wizard_use_defaults">Kasutage vaikeseadeid</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
     <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
     <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
-    <string name="wizard_restore_no">Ei, jätka seadistamisega</string>
-    <string name="wizard_restore_yes">Jah, taasta seaded</string>
 </resources>
