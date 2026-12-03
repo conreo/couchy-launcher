@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">පිටපත් කර ඇත.</string>
     <string name="fire_home_guide_manual_copy">තෝරාගත් විධානය ස්පර්ශ කර අල්ලාගෙන සිටින්න, ඉන්පසු පිටපත් කරන්න තට්ටු කරන්න.</string>
     <string name="fire_home_guide_finish">රූපවාහිනියේ, අවසන් තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, විවෘත Home on Fire තෝරන්න, එහි ප්‍රවේශ්‍යතා සේවාව සබල කර, ඉලක්ක යෙදුම ලෙස Couchy Launcher තෝරන්න.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy උපස්ථයක් ප්‍රතිසාධනය කරන්නද?</string>
+    <string name="wizard_restore_no">නැත, පිහිටුවීම දිගටම කරගෙන යන්න</string>
+    <string name="wizard_restore_yes">ඔව්, සැකසුම් ප්‍රතිසාධනය කරන්න</string>
     <string name="wizard_customize_title">ඔබ Couchy පිහිටුවීමට කැමති කෙසේද?</string>
     <string name="wizard_customize">මගේ දියත් කිරීම අභිරුචිකරණය කරන්න</string>
     <string name="wizard_use_defaults">පෙරනිමි සැකසුම් භාවිතා කරන්න</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">රූපවාහිනියේ මුල් දියත් කිරීම වෙත ආපසු යන්න</string>
     <string name="wizard_fire_confirm_home">ඔබ දුරස්ථ පාලකයේ මුල් පිටුව බොත්තම එබූ විට විවෘත වන්නේ කුමන දියත් කිරීමද?</string>
     <string name="wizard_fire_return_stock_help">රූපවාහිනියේ මුල් දියත් කිරීම භාවිත කිරීමට Home on Fire විවෘත කර Replace Home අබල කරන්න.</string>
-    <string name="wizard_restore_no">නැත, පිහිටුවීම දිගටම කරගෙන යන්න</string>
-    <string name="wizard_restore_yes">ඔව්, සැකසුම් ප්‍රතිසාධනය කරන්න</string>
 </resources>
