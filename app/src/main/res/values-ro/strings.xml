@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Atingeți lung comanda selectată, apoi atingeți Copiere.</string>
     <string name="fire_home_guide_finish">Pe televizor, selectați Terminat. Când Couchy verifică permisiunea, alegeți Deschideți Home on Fire, activați serviciul său de accesibilitate și selectați Couchy Launcher ca aplicație țintă.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Restabiliți o copie de rezervă Couchy?</string>
+    <string name="wizard_restore_no">Nu, continuați cu configurarea</string>
+    <string name="wizard_restore_yes">Da, restabiliți setările</string>
     <string name="wizard_customize_title">Cum ați dori să configurați Couchy?</string>
     <string name="wizard_customize">Personalizează-mi lansatorul</string>
     <string name="wizard_use_defaults">Utilizați setările implicite</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
-    <string name="wizard_restore_no">Nu, continuați cu configurarea</string>
-    <string name="wizard_restore_yes">Da, restabiliți setările</string>
 </resources>
