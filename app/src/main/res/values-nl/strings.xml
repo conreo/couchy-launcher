@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Vast dok</string>
     <string name="fixed_dock_overflow">Voorbeeld van rijen naast het vaste dok</string>
+    <string name="mode_fixed_dock_desc">Beweeg omhoog of omlaag door app-rijen onder aan het scherm.</string>
     <string name="mode_carousel_desc">Selectie blijft vast — de pictogrammen scrollen eronder</string>
     <string name="mode_grid_desc">Alle pictogrammen op het scherm — de selectie beweegt</string>
     <string name="mode_dock_desc">Zwevend dock onderaan — Omlaag vouwt uit over een wazige achtergrond</string>
-    <string name="mode_fixed_dock_desc">Beweeg omhoog of omlaag door app-rijen onder aan het scherm.</string>
     <string name="section_elements">Elementen</string>
     <string name="section_names_label">Sectienamen</string>
     <string name="section_size">Grootte — elke rij past zoveel pictogrammen als grootte + afstand toelaten</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Voorbeelden inschakelen</string>
     <string name="app_content_preview_desc">Toont beelden van films en series die de gemarkeerde app deelt. Zonder voorbeeld blijft de gekozen achtergrond zichtbaar.</string>
     <string name="wizard_content_preview_help">Alleen apps die inhoudsvoorbeelden ondersteunen, kunnen film- en tv-illustraties weergeven wanneer deze zijn gemarkeerd. Deze demo maakt gebruik van voorbeeldillustraties.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automatisch naar volledig scherm</string>
     <string name="app_preview_auto_switch_disabled">Uit</string>
     <string name="app_content_preview_trailers">Trailers afspelen</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Gekopieerd.</string>
     <string name="fire_home_guide_manual_copy">Houd uw vinger op de geselecteerde opdracht en tik vervolgens op Kopiëren.</string>
     <string name="fire_home_guide_finish">Selecteer Gereed op de tv. Wanneer Couchy de toestemming verifieert, kiest u Open Home on Fire, schakelt u de toegankelijkheidsservice in en selecteert u Couchy Launcher als de doelapp.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Een Couchy-back-up herstellen?</string>
+    <string name="wizard_restore_no">Nee, ga door met instellen</string>
+    <string name="wizard_restore_yes">Ja, instellingen herstellen</string>
     <string name="wizard_customize_title">Hoe wilt u Couchy instellen?</string>
     <string name="wizard_customize">Pas mijn opstartprogramma aan</string>
     <string name="wizard_use_defaults">Gebruik standaardinstellingen</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Keer terug naar het oorspronkelijke opstartprogramma van de tv</string>
     <string name="wizard_fire_confirm_home">Welk opstartprogramma wordt geopend als u op de Home-knop op de afstandsbediening drukt?</string>
     <string name="wizard_fire_return_stock_help">Open Home on Fire en schakel Replace Home uit om het originele opstartprogramma van de tv te gebruiken.</string>
-    <string name="wizard_restore_no">Nee, ga door met instellen</string>
-    <string name="wizard_restore_yes">Ja, instellingen herstellen</string>
 </resources>
