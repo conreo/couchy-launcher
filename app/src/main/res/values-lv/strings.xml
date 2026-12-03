@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopēts.</string>
     <string name="fire_home_guide_manual_copy">Pieskarieties atlasītajai komandai un turiet to, pēc tam pieskarieties pie Kopēt.</string>
     <string name="fire_home_guide_finish">Televizorā atlasiet Gatavs. Kad Couchy pārbauda atļauju, izvēlieties Atvērt Home on Fire, iespējojiet tā pieejamības pakalpojumu un atlasiet Couchy Launcher kā mērķa lietotni.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Vai atjaunot Couchy dublējumu?</string>
+    <string name="wizard_restore_no">Nē, turpiniet iestatīšanu</string>
+    <string name="wizard_restore_yes">Jā, atjaunot iestatījumus</string>
     <string name="wizard_customize_title">Kā jūs vēlētos iestatīt Couchy?</string>
     <string name="wizard_customize">Pielāgot manu palaidēju</string>
     <string name="wizard_use_defaults">Izmantojiet noklusējuma iestatījumus</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
-    <string name="wizard_restore_no">Nē, turpiniet iestatīšanu</string>
-    <string name="wizard_restore_yes">Jā, atjaunot iestatījumus</string>
 </resources>
