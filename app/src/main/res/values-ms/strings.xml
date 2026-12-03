@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
     <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Pulihkan sandaran Couchy?</string>
+    <string name="wizard_restore_no">Tidak, teruskan dengan persediaan</string>
+    <string name="wizard_restore_yes">Ya, pulihkan tetapan</string>
     <string name="wizard_customize_title">Bagaimanakah anda ingin menyediakan Couchy?</string>
     <string name="wizard_customize">Sesuaikan pelancar saya</string>
     <string name="wizard_use_defaults">Gunakan tetapan lalai</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
-    <string name="wizard_restore_no">Tidak, teruskan dengan persediaan</string>
-    <string name="wizard_restore_yes">Ya, pulihkan tetapan</string>
 </resources>
