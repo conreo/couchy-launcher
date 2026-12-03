@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">কপি করা হয়েছে।</string>
     <string name="fire_home_guide_manual_copy">নির্বাচিত কমান্ডটি স্পর্শ করুন এবং ধরে রাখুন, তারপরে অনুলিপি আলতো চাপুন।</string>
     <string name="fire_home_guide_finish">টিভিতে, সম্পন্ন নির্বাচন করুন। যখন Couchy অনুমতি যাচাই করে, তখন ওপেন Home on Fire বেছে নিন, এর অ্যাক্সেসিবিলিটি পরিষেবা চালু করুন এবং টার্গেট অ্যাপ হিসেবে Couchy Launcher নির্বাচন করুন।</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">একটি Couchy ব্যাকআপ পুনরুদ্ধার করবেন?</string>
+    <string name="wizard_restore_no">না, সেটআপ চালিয়ে যান</string>
+    <string name="wizard_restore_yes">হ্যাঁ, সেটিংস পুনরুদ্ধার করুন</string>
     <string name="wizard_customize_title">আপনি কিভাবে Couchy সেট আপ করতে চান?</string>
     <string name="wizard_customize">আমার লঞ্চার কাস্টমাইজ করুন</string>
     <string name="wizard_use_defaults">ডিফল্ট সেটিংস ব্যবহার করুন</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">টিভির আসল লঞ্চারে ফিরে যান</string>
     <string name="wizard_fire_confirm_home">আপনি রিমোটে হোম বোতাম টিপলে কোন লঞ্চারটি খোলে?</string>
     <string name="wizard_fire_return_stock_help">টিভির আসল লঞ্চার ব্যবহার করতে Home on Fire খুলুন এবং Replace Home অক্ষম করুন।</string>
-    <string name="wizard_restore_no">না, সেটআপ চালিয়ে যান</string>
-    <string name="wizard_restore_yes">হ্যাঁ, সেটিংস পুনরুদ্ধার করুন</string>
 </resources>
