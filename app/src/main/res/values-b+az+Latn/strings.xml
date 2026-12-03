@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilmiş əmrə toxunub saxlayın, sonra Kopyalayın.</string>
     <string name="fire_home_guide_finish">TV-də Bitti seçin. Couchy icazəni təsdiqlədikdə, Açın Home on Fire seçin, onun əlçatanlıq xidmətini aktivləşdirin və hədəf tətbiq kimi Couchy Launcher seçin.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy yedəkləməsi bərpa edilsin?</string>
+    <string name="wizard_restore_no">Xeyr, quraşdırma ilə davam edin</string>
+    <string name="wizard_restore_yes">Bəli, parametrləri bərpa edin</string>
     <string name="wizard_customize_title">Couchy-ı necə qurmaq istərdiniz?</string>
     <string name="wizard_customize">Başlatıcımı fərdiləşdirin</string>
     <string name="wizard_use_defaults">Standart parametrlərdən istifadə edin</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
     <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
-    <string name="wizard_restore_no">Xeyr, quraşdırma ilə davam edin</string>
-    <string name="wizard_restore_yes">Bəli, parametrləri bərpa edin</string>
 </resources>
