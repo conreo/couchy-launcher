@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Sabit Dock</string>
     <string name="fixed_dock_overflow">Sabit Dock yanındaki satırların önizlemesi</string>
+    <string name="mode_fixed_dock_desc">Ekranın altındaki uygulama satırlarında yukarı veya aşağı hareket edin.</string>
     <string name="mode_carousel_desc">Seçim sabit kalır — simgeler altında kayar</string>
     <string name="mode_grid_desc">Tüm simgeler ekranda — seçim hareket eder</string>
     <string name="mode_dock_desc">Altta yüzen dock — Aşağı, bulanık duvar kağıdı üzerinde genişletir</string>
-    <string name="mode_fixed_dock_desc">Ekranın altındaki uygulama satırlarında yukarı veya aşağı hareket edin.</string>
     <string name="section_elements">Öğeler</string>
     <string name="section_names_label">Bölüm adları</string>
     <string name="section_size">Boyut — her satır, boyut + aralığın izin verdiği kadar simge sığdırır</string>
@@ -192,7 +192,7 @@
     <string name="aerial_src_all">Tümü</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Topluluk %1$d</string>
+    <string name="aerial_src_community">Topluluk %1$d</string>
     <string name="color_gradient">Renk geçişi</string>
     <string name="preset_label">Renk ön ayarı</string>
     <string name="pick_video">Video seç…</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Önizlemeyi etkinleştir</string>
     <string name="app_content_preview_desc">Vurgulanan uygulamanın paylaştığı film ve dizi görsellerini gösterir. Önizleme yoksa seçtiğiniz duvar kâğıdı görünür.</string>
     <string name="wizard_content_preview_help">Yalnızca içerik önizlemelerini destekleyen uygulamalar, vurgulandığında film ve TV çizimlerini gösterebilir. Bu demoda örnek sanat eserleri kullanılmaktadır.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Otomatik tam ekrana geçiş</string>
     <string name="app_preview_auto_switch_disabled">Kapalı</string>
     <string name="app_content_preview_trailers">Fragmanları oynat</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopyalandı.</string>
     <string name="fire_home_guide_manual_copy">Seçilen komuta dokunup basılı tutun, ardından Kopyala\'ya dokunun.</string>
     <string name="fire_home_guide_finish">TV\'de Bitti\'yi seçin. Couchy izni doğruladığında, Home on Fire\'i Aç\'ı seçin, erişilebilirlik hizmetini etkinleştirin ve hedef uygulama olarak Couchy Launcher\'yi seçin.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy yedeği geri yüklensin mi?</string>
+    <string name="wizard_restore_no">Hayır, kuruluma devam et</string>
+    <string name="wizard_restore_yes">Evet, ayarları geri yükle</string>
     <string name="wizard_customize_title">Couchy\'ı nasıl kurmak istersiniz?</string>
     <string name="wizard_customize">Başlatıcımı özelleştir</string>
     <string name="wizard_use_defaults">Varsayılan ayarları kullan</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">TV\'nin orijinal başlatıcısına geri dönün</string>
     <string name="wizard_fire_confirm_home">Uzaktan kumandadaki Ana Sayfa düğmesine bastığınızda hangi başlatıcı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV\'nin orijinal başlatıcısını kullanmak için Home on Fire\'ı açın ve Replace Home\'i devre dışı bırakın.</string>
-    <string name="wizard_restore_no">Hayır, kuruluma devam et</string>
-    <string name="wizard_restore_yes">Evet, ayarları geri yükle</string>
 </resources>
