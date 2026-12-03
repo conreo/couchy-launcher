@@ -147,10 +147,10 @@
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Mahkamlangan dok</string>
     <string name="fixed_dock_overflow">Mahkamlangan dok yonidagi qatorlar ko‘rinishi</string>
+    <string name="mode_fixed_dock_desc">Ekranning pastki qismidagi ilovalar qatorlari boʻylab yuqoriga yoki pastga siljiting.</string>
     <string name="mode_carousel_desc">Tanlov sobit bo\'lib qoladi - piktogrammalar uning ostida aylanadi</string>
     <string name="mode_grid_desc">Ekrandagi barcha piktogrammalar - tanlov harakatlanadi</string>
     <string name="mode_dock_desc">Pastki qismida suzuvchi dok — Pastga loyqa fon rasmi ustida kengayadi</string>
-    <string name="mode_fixed_dock_desc">Ekranning pastki qismidagi ilovalar qatorlari boʻylab yuqoriga yoki pastga siljiting.</string>
     <string name="section_elements">Elementlar</string>
     <string name="section_names_label">Bo\'lim nomlari</string>
     <string name="section_size">Hajmi - qatorlar o\'lcham + oraliqlar ruxsat etilgan darajada ko\'p piktogrammalarga mos keladi</string>
@@ -192,7 +192,7 @@
     <string name="aerial_src_all">Hammasi</string>
     <string name="aerial_src_apple">olma</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Hamjamiyat %1$d</string>
+    <string name="aerial_src_community">Hamjamiyat %1$d</string>
     <string name="color_gradient">Rang gradienti</string>
     <string name="preset_label">Rang oldindan o\'rnatilgan</string>
     <string name="pick_video">Video tanlang…</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Ilova kontentini oldindan ko‘rishni yoqish</string>
     <string name="app_content_preview_desc">Ajratilgan ilova tomonidan baham koʻrilgan film va teledasturlarni koʻrsatish. Tanlangan fon rasmi oldindan ko‘rish imkoni bo‘lmaganda ko‘rinadigan bo‘lib qoladi.</string>
     <string name="wizard_content_preview_help">Faqat kontentni oldindan ko\'rishni qo\'llab-quvvatlaydigan ilovalar ajratib ko\'rsatilganda film va TV san\'at asarlarini ko\'rsatishi mumkin. Bu demo namuna sanʼat asaridan foydalanadi.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">To‘liq ekranga avtomatik o‘tish</string>
     <string name="app_preview_auto_switch_disabled">Oʻchirilgan</string>
     <string name="app_content_preview_trailers">Treylerlarni o\'ynang</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Ko‘chirildi.</string>
     <string name="fire_home_guide_manual_copy">Tanlangan buyruqni bosing va ushlab turing, so‘ng Nusxa olish ga teging.</string>
     <string name="fire_home_guide_finish">Televizorda Bajarildi-ni tanlang. Couchy ruxsatni tekshirganda, Ochish Home on Fire ni tanlang, uning qulaylik xizmatini yoqing va maqsadli ilova sifatida Couchy Launcher ni tanlang.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy zaxira nusxasi tiklansinmi?</string>
+    <string name="wizard_restore_no">Yo\'q, sozlashni davom eting</string>
+    <string name="wizard_restore_yes">Ha, sozlamalarni tiklang</string>
     <string name="wizard_customize_title">Couchy qanday sozlanmoqchi?</string>
     <string name="wizard_customize">Mening ishga tushirgichimni sozlang</string>
     <string name="wizard_use_defaults">Standart sozlamalardan foydalaning</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Televizorning asl ishga tushirgichiga qayting</string>
     <string name="wizard_fire_confirm_home">Pultdagi “Uy” tugmasini bosganingizda qaysi ishga tushirish moslamasi ochiladi?</string>
     <string name="wizard_fire_return_stock_help">Televizorning asl ishga tushirgichidan foydalanish uchun Home on Fire ni oching va Replace Home ni oʻchiring.</string>
-    <string name="wizard_restore_no">Yo\'q, sozlashni davom eting</string>
-    <string name="wizard_restore_yes">Ha, sozlamalarni tiklang</string>
 </resources>
