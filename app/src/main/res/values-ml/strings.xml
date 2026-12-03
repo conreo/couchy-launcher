@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">പകർത്തി.</string>
     <string name="fire_home_guide_manual_copy">തിരഞ്ഞെടുത്ത കമാൻഡ് സ്‌പർശിച്ച് പിടിക്കുക, തുടർന്ന് പകർത്തുക ടാപ്പുചെയ്യുക.</string>
     <string name="fire_home_guide_finish">ടിവിയിൽ, പൂർത്തിയായത് തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, തുറക്കുക Home on Fire തിരഞ്ഞെടുക്കുക, അതിൻ്റെ പ്രവേശനക്ഷമത സേവനം പ്രവർത്തനക്ഷമമാക്കുക, ടാർഗെറ്റ് ആപ്പായി Couchy Launcher തിരഞ്ഞെടുക്കുക.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ഒരു Couchy ബാക്കപ്പ് പുനഃസ്ഥാപിക്കണോ?</string>
+    <string name="wizard_restore_no">ഇല്ല, സജ്ജീകരണം തുടരുക</string>
+    <string name="wizard_restore_yes">അതെ, ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
     <string name="wizard_customize_title">നിങ്ങൾ എങ്ങനെയാണ് Couchy സജ്ജീകരിക്കാൻ ആഗ്രഹിക്കുന്നത്?</string>
     <string name="wizard_customize">എൻ്റെ ലോഞ്ചർ ഇഷ്ടാനുസൃതമാക്കുക</string>
     <string name="wizard_use_defaults">സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
     <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
     <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
-    <string name="wizard_restore_no">ഇല്ല, സജ്ജീകരണം തുടരുക</string>
-    <string name="wizard_restore_yes">അതെ, ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
 </resources>
