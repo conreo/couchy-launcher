@@ -147,10 +147,10 @@
     <string name="mode_dock">ចត</string>
     <string name="mode_fixed_dock">របារកម្មវិធីថេរ</string>
     <string name="fixed_dock_overflow">មើលជាមុនជួរដែលនៅជាប់របារកម្មវិធីថេរ</string>
+    <string name="mode_fixed_dock_desc">ផ្លាស់ទីឡើងលើ ឬចុះក្រោមតាមជួរកម្មវិធីនៅខាងក្រោមអេក្រង់។</string>
     <string name="mode_carousel_desc">ការជ្រើសរើសនៅតែថេរ — រូបតំណាងរមូរនៅក្រោមវា។</string>
     <string name="mode_grid_desc">រូបតំណាងទាំងអស់ដែលមាននៅលើអេក្រង់ — ជម្រើសផ្លាស់ទី</string>
     <string name="mode_dock_desc">ចតអណ្តែតនៅខាងក្រោម - ចុះក្រោមពង្រីកលើផ្ទាំងរូបភាពព្រិលៗ</string>
-    <string name="mode_fixed_dock_desc">ផ្លាស់ទីឡើងលើ ឬចុះក្រោមតាមជួរកម្មវិធីនៅខាងក្រោមអេក្រង់។</string>
     <string name="section_elements">ធាតុ</string>
     <string name="section_names_label">ឈ្មោះផ្នែក</string>
     <string name="section_size">ទំហំ — ជួរដេកសមនឹងរូបតំណាងជាច្រើនតាមទំហំ + គម្លាតអនុញ្ញាត</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">បើកការមើលមាតិកាកម្មវិធីជាមុន</string>
     <string name="app_content_preview_desc">បង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ដែលចែករំលែកដោយកម្មវិធីដែលបានរំលេច។ ផ្ទាំងរូបភាពដែលបានជ្រើសរើសរបស់អ្នកនឹងអាចមើលឃើញនៅពេលដែលមិនមានការមើលជាមុន។</string>
     <string name="wizard_content_preview_help">មានតែកម្មវិធីដែលគាំទ្រការមើលមាតិកាជាមុនប៉ុណ្ណោះដែលអាចបង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ នៅពេលរំលេច ការបង្ហាញនេះប្រើស្នាដៃសិល្បៈគំរូ។</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">ប្ដូរទៅពេញអេក្រង់ដោយស្វ័យប្រវត្តិ</string>
     <string name="app_preview_auto_switch_disabled">បិទ</string>
     <string name="app_content_preview_trailers">លេងឈុតខ្លីៗ</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">ចម្លង។</string>
     <string name="fire_home_guide_manual_copy">ប៉ះ​ពាក្យ​បញ្ជា​ដែល​បាន​ជ្រើស​ឱ្យ​ជាប់ រួច​ចុច​ចម្លង។</string>
     <string name="fire_home_guide_finish">នៅលើទូរទស្សន៍ សូមជ្រើសរើស រួចរាល់។ នៅពេល Couchy ផ្ទៀងផ្ទាត់ការអនុញ្ញាត ជ្រើសរើស បើក Home on Fire បើកសេវាកម្មភាពងាយស្រួលរបស់វា ហើយជ្រើសរើស Couchy Launcher ជាកម្មវិធីគោលដៅ។</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ស្តារការបម្រុងទុក Couchy ឡើងវិញ?</string>
+    <string name="wizard_restore_no">ទេ សូមបន្តការដំឡើង</string>
+    <string name="wizard_restore_yes">បាទ/ចាស ស្តារការកំណត់ឡើងវិញ</string>
     <string name="wizard_customize_title">តើអ្នកចង់រៀបចំ Couchy យ៉ាងដូចម្តេច?</string>
     <string name="wizard_customize">ប្ដូរកម្មវិធីបើកដំណើរការរបស់ខ្ញុំតាមបំណង</string>
     <string name="wizard_use_defaults">ប្រើការកំណត់លំនាំដើម</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ត្រឡប់ទៅកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍វិញ។</string>
     <string name="wizard_fire_confirm_home">តើកម្មវិធីបើកដំណើរការមួយណាដែលបើកនៅពេលអ្នកចុចប៊ូតុងដើមនៅលើឧបករណ៍បញ្ជាពីចម្ងាយ?</string>
     <string name="wizard_fire_return_stock_help">បើក Home on Fire ហើយបិទ Replace Home ដើម្បីប្រើកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍។</string>
-    <string name="wizard_restore_no">ទេ សូមបន្តការដំឡើង</string>
-    <string name="wizard_restore_yes">បាទ/ចាស ស្តារការកំណត់ឡើងវិញ</string>
 </resources>
