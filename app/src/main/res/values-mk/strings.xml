@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Допрете и задржете ја избраната команда, па допрете Копирај.</string>
     <string name="fire_home_guide_finish">На ТВ, изберете Готово. Кога Couchy ќе ја потврди дозволата, изберете Отвори Home on Fire, овозможете ја нејзината услуга за пристапност и изберете Couchy Launcher како целна апликација.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Да се ​​врати резервната копија од Couchy?</string>
+    <string name="wizard_restore_no">Не, продолжете со поставувањето</string>
+    <string name="wizard_restore_yes">Да, вратете ги поставките</string>
     <string name="wizard_customize_title">Како би сакале да го поставите Couchy?</string>
     <string name="wizard_customize">Приспособете го мојот фрлач</string>
     <string name="wizard_use_defaults">Користете стандардни поставки</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Вратете се на оригиналниот стартер на телевизорот</string>
     <string name="wizard_fire_confirm_home">Кој фрлач се отвора кога ќе го притиснете копчето Home на далечинскиот управувач?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и оневозможете го Replace Home за да го користите оригиналниот стартер на телевизорот.</string>
-    <string name="wizard_restore_no">Не, продолжете со поставувањето</string>
-    <string name="wizard_restore_yes">Да, вратете ги поставките</string>
 </resources>
