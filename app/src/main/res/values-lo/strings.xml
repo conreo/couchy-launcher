@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">ສຳເນົາແລ້ວ.</string>
     <string name="fire_home_guide_manual_copy">ແຕະຄຳສັ່ງທີ່ເລືອກຄ້າງໄວ້, ຈາກນັ້ນແຕະ ສຳເນົາ.</string>
     <string name="fire_home_guide_finish">ໃນໂທລະພາບ, ເລືອກ Done. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກເປີດ Home on Fire, ເປີດໃຊ້ການບໍລິການຊ່ວຍເຂົ້າເຖິງຂອງມັນ, ແລະເລືອກ Couchy Launcher ເປັນແອັບຯເປົ້າໝາຍ.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ກູ້ຄືນການສຳຮອງຂໍ້ມູນ Couchy ບໍ?</string>
+    <string name="wizard_restore_no">ບໍ່, ສືບຕໍ່ການຕັ້ງຄ່າ</string>
+    <string name="wizard_restore_yes">ແມ່ນແລ້ວ, ຟື້ນຟູການຕັ້ງຄ່າ</string>
     <string name="wizard_customize_title">ທ່ານຕ້ອງການຕັ້ງ Couchy ແນວໃດ?</string>
     <string name="wizard_customize">ປັບແຕ່ງ launcher ຂອງຂ້ອຍ</string>
     <string name="wizard_use_defaults">ໃຊ້ການຕັ້ງຄ່າເລີ່ມຕົ້ນ</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
     <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
     <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
-    <string name="wizard_restore_no">ບໍ່, ສືບຕໍ່ການຕັ້ງຄ່າ</string>
-    <string name="wizard_restore_yes">ແມ່ນແລ້ວ, ຟື້ນຟູການຕັ້ງຄ່າ</string>
 </resources>
