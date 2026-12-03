@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixo</string>
     <string name="fixed_dock_overflow">Pré-visualização das filas adjacentes à dock fixa</string>
+    <string name="mode_fixed_dock_desc">Mova para cima ou para baixo nas linhas da aplicação na parte inferior do ecrã.</string>
     <string name="mode_carousel_desc">A seleção permanece fixa — os ícones deslizam por baixo</string>
     <string name="mode_grid_desc">Todos os ícones na tela — a seleção se move</string>
     <string name="mode_dock_desc">Dock flutuante na parte inferior — Baixo expande sobre papel de parede desfocado</string>
-    <string name="mode_fixed_dock_desc">Mova para cima ou para baixo nas linhas da aplicação na parte inferior do ecrã.</string>
     <string name="section_elements">Elementos</string>
     <string name="section_names_label">Nomes das seções</string>
     <string name="section_size">Tamanho — cada linha cabe quantos ícones o tamanho + espaçamento permitirem</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Ativar prévias</string>
     <string name="app_content_preview_desc">Mostra imagens de filmes e séries compartilhadas pelo app em destaque. O papel de parede escolhido continua visível quando não há prévia.</string>
     <string name="wizard_content_preview_help">Apenas as aplicações que suportam visualizações de conteúdo podem mostrar arte de filmes e TV quando realçadas. Esta demonstração utiliza arte de amostra.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Mudança automática para ecrã inteiro</string>
     <string name="app_preview_auto_switch_disabled">Desligado</string>
     <string name="app_content_preview_trailers">Reproduzir trailers</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Copiado.</string>
     <string name="fire_home_guide_manual_copy">Toque e mantenha o comando selecionado e toque em Copiar.</string>
     <string name="fire_home_guide_finish">No televisor, selecione Concluído. Quando Couchy verificar a permissão, escolha Abrir Home on Fire, ative o seu serviço de acessibilidade e selecione Couchy Launcher como aplicação de destino.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Restaurar um backup Couchy?</string>
+    <string name="wizard_restore_no">Não, continue com a configuração</string>
+    <string name="wizard_restore_yes">Sim, restaurar as definições</string>
     <string name="wizard_customize_title">Como gostaria de configurar o Couchy?</string>
     <string name="wizard_customize">Personalizar o meu iniciador</string>
     <string name="wizard_use_defaults">Usar as configurações padrão</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Voltar ao inicializador original da TV</string>
     <string name="wizard_fire_confirm_home">Qual o iniciador que abre quando pressiona o botão Home no comando?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire e desative Replace Home para utilizar o inicializador original do televisor.</string>
-    <string name="wizard_restore_no">Não, continue com a configuração</string>
-    <string name="wizard_restore_yes">Sim, restaurar as definições</string>
 </resources>
