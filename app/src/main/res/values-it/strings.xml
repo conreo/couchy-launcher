@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Copiato.</string>
     <string name="fire_home_guide_manual_copy">Tocca e tieni premuto il comando selezionato, quindi tocca Copia.</string>
     <string name="fire_home_guide_finish">Sulla TV, seleziona Fine. Quando Couchy verifica l\'autorizzazione, scegli Apri Home on Fire, abilita il suo servizio di accessibilità e seleziona Couchy Launcher come app di destinazione.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Ripristinare un backup Couchy?</string>
+    <string name="wizard_restore_no">No, continua con la configurazione</string>
+    <string name="wizard_restore_yes">Sì, ripristina le impostazioni</string>
     <string name="wizard_customize_title">Come desideri configurare Couchy?</string>
     <string name="wizard_customize">Personalizza il mio launcher</string>
     <string name="wizard_use_defaults">Utilizza le impostazioni predefinite</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Torna al launcher originale della TV</string>
     <string name="wizard_fire_confirm_home">Quale launcher si apre quando premi il pulsante Home sul telecomando?</string>
     <string name="wizard_fire_return_stock_help">Apri Home on Fire e disattiva Replace Home per utilizzare il launcher originale del televisore.</string>
-    <string name="wizard_restore_no">No, continua con la configurazione</string>
-    <string name="wizard_restore_yes">Sì, ripristina le impostazioni</string>
 </resources>
