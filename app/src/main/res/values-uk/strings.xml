@@ -147,10 +147,10 @@
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фіксований док</string>
     <string name="fixed_dock_overflow">Попередній перегляд сусідніх рядків фіксованого дока</string>
+    <string name="mode_fixed_dock_desc">Переміщення вгору або вниз по рядках програм у нижній частині екрана.</string>
     <string name="mode_carousel_desc">Виділення залишається фіксованим — іконки прокручуються під ним</string>
     <string name="mode_grid_desc">Усі піктограми, що містяться на екрані — вибір пересувається</string>
     <string name="mode_dock_desc">Плаваюча док-станція внизу — вниз розгортається над розмитими шпалерами</string>
-    <string name="mode_fixed_dock_desc">Переміщення вгору або вниз по рядках програм у нижній частині екрана.</string>
     <string name="section_elements">Елементи</string>
     <string name="section_names_label">Назви розділів</string>
     <string name="section_size">Розмір — рядки вміщують стільки піктограм, скільки дозволяє розмір + інтервал</string>
@@ -192,7 +192,7 @@
     <string name="aerial_src_all">Усі</string>
     <string name="aerial_src_apple">Яблуко</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Спільнота %1$d</string>
+    <string name="aerial_src_community">Спільнота %1$d</string>
     <string name="color_gradient">Градієнт кольору</string>
     <string name="preset_label">Попереднє налаштування кольору</string>
     <string name="pick_video">Виберіть відео…</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Увімкнути попередній перегляд вмісту програми</string>
     <string name="app_content_preview_desc">Показувати обкладинки до фільмів і телепередач, спільні для виділеної програми. Вибрані шпалери залишаються видимими, якщо попередній перегляд недоступний.</string>
     <string name="wizard_content_preview_help">Лише програми, які підтримують попередній перегляд вмісту, можуть показувати обкладинки фільмів і серіалів, коли їх виділено. У цій демонстрації використовуються приклади ілюстрації.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Автоматичний перехід у повноекранний режим</string>
     <string name="app_preview_auto_switch_disabled">Вимкнено</string>
     <string name="app_content_preview_trailers">Слухати трейлери</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Скопійовано.</string>
     <string name="fire_home_guide_manual_copy">Натисніть і утримуйте вибрану команду, а потім торкніть «Копіювати».</string>
     <string name="fire_home_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Відкрити Home on Fire, увімкніть його службу доступності та виберіть Couchy Launcher як цільову програму.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Відновити резервну копію Couchy?</string>
+    <string name="wizard_restore_no">Ні, продовжити налаштування</string>
+    <string name="wizard_restore_yes">Так, відновити налаштування</string>
     <string name="wizard_customize_title">Як би ви хотіли налаштувати Couchy?</string>
     <string name="wizard_customize">Налаштувати мою панель запуску</string>
     <string name="wizard_use_defaults">Використовуйте налаштування за замовчуванням</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Поверніться до оригінальної панелі запуску телевізора</string>
     <string name="wizard_fire_confirm_home">Яка панель запуску відкривається, коли ви натискаєте кнопку «Додому» на пульті?</string>
     <string name="wizard_fire_return_stock_help">Відкрийте Home on Fire і вимкніть Replace Home, щоб використовувати оригінальну програму запуску телевізора.</string>
-    <string name="wizard_restore_no">Ні, продовжити налаштування</string>
-    <string name="wizard_restore_yes">Так, відновити налаштування</string>
 </resources>
