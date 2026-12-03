@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">הועתק.</string>
     <string name="fire_home_guide_manual_copy">גע והחזק את הפקודה שנבחרה ולאחר מכן הקש על העתק.</string>
     <string name="fire_home_guide_finish">בטלוויזיה, בחרו בסיום. לאחר אימות ההרשאה ב-Couchy, בחרו בפתיחת Home on Fire, הפעילו את שירות הנגישות שלו ובחרו ב-Couchy Launcher כאפליקציית היעד.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">לשחזר גיבוי Couchy?</string>
+    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
+    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
     <string name="wizard_customize_title">כיצד תרצה להגדיר את Couchy?</string>
     <string name="wizard_customize">התאם אישית את המשגר שלי</string>
     <string name="wizard_use_defaults">השתמש בהגדרות ברירת המחדל</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
     <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
     <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
-    <string name="wizard_restore_no">לא, המשך בהגדרה</string>
-    <string name="wizard_restore_yes">כן, שחזר הגדרות</string>
 </resources>
