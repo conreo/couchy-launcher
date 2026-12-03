@@ -145,9 +145,12 @@
     <string name="mode_carousel">කැරොසල්</string>
     <string name="mode_grid">ජාලකය</string>
     <string name="mode_dock">ඩොක් කරන්න</string>
+    <string name="mode_fixed_dock">ස්ථාවර යෙදුම් තීරුව</string>
+    <string name="fixed_dock_overflow">ස්ථාවර යෙදුම් තීරුවට යාබද පේළිවල පෙරදසුන</string>
     <string name="mode_carousel_desc">තේරීම ස්ථිරව පවතී - අයිකන එය යටතේ අනුචලනය වේ</string>
     <string name="mode_grid_desc">තිරයේ අඩංගු සියලුම අයිකන - තේරීම චලනය වේ</string>
     <string name="mode_dock_desc">පතුලේ පාවෙන තටාකය - බොඳ වූ බිතුපතක් මත පහළට විහිදේ</string>
+    <string name="mode_fixed_dock_desc">තිරයේ පතුලේ ඇති යෙදුම් පේළි හරහා ඉහළට හෝ පහළට ගෙන යන්න.</string>
     <string name="section_elements">මූලද්රව්ය</string>
     <string name="section_names_label">අංශ නම්</string>
     <string name="section_size">ප්‍රමාණය - ප්‍රමාණය + පරතරය ඉඩ දෙන පරිදි පේළි බොහෝ අයිකනවලට ගැලපේ</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">යෙදුම් අන්තර්ගත පෙරදසුන සබල කරන්න</string>
     <string name="app_content_preview_desc">උද්දීපනය කළ යෙදුම මගින් බෙදා ගත් චිත්‍රපට සහ රූපවාහිනී කලා නිර්මාණ පෙන්වන්න. පෙරදසුනක් නොමැති විට ඔබේ තෝරාගත් බිතුපත දෘශ්‍යමානව පවතී.</string>
     <string name="wizard_content_preview_help">උද්දීපනය කළ විට චිත්‍රපට සහ රූපවාහිනී කලා නිර්මාණ පෙන්විය හැක්කේ අන්තර්ගත පෙරදසුන් සඳහා සහය දක්වන යෙදුම්වලට පමණි. මෙම ආදර්ශනය නියැදි කලා කෘති භාවිතා කරයි.</string>
+    <string name="app_preview_full_screen_auto_switch">ස්වයංක්‍රීයව පූර්ණ තිරයට මාරු වීම</string>
+    <string name="app_preview_auto_switch_disabled">අක්රියයි</string>
     <string name="app_content_preview_trailers">ට්‍රේලර් වාදනය කරන්න</string>
     <string name="app_content_preview_mute">ට්‍රේලර් නිශ්ශබ්ද කරන්න</string>
     <string name="app_content_preview_mute_desc">ස්වයංක්‍රීයව වාදනය වන ට්‍රේලර් නිශ්ශබ්ද කරයි. ඔබ OK සමඟින් ආරම්භ කරන ට්‍රේලර් ශබ්දය සමඟ වාදනය කරයි.</string>

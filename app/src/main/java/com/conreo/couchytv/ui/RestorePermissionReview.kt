@@ -201,7 +201,7 @@ private fun RestoredSmbReview(
                 SmbSettings(
                     setup = draftProfile?.setup ?: setup,
                     profile = draftProfile,
-                    focusPassword = true,
+                    focusPassword = savedProfile == null,
                     onChanged = { profile ->
                         onSmbChanged(profile)
                         draftProfile = profile
@@ -216,7 +216,8 @@ private fun RestoredSmbReview(
                     verticalArrangement = Arrangement.spacedBy(12.dp),
                 ) {
                     Text(stringResource(R.string.smb_setup), style = MaterialTheme.typography.titleMedium)
-                    Text(stringResource(R.string.smb_restore_password), style = MaterialTheme.typography.bodyMedium)
+                    val message = if (savedProfile == null) R.string.smb_restore_password else R.string.smb_unverified
+                    Text(stringResource(message), style = MaterialTheme.typography.bodyMedium)
                     val focus = initialFocus()
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         SettingsButton(onClick = { reconnect = true }, modifier = Modifier.focusRequester(focus)) {

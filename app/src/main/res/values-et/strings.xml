@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karussell</string>
     <string name="mode_grid">Võre</string>
     <string name="mode_dock">Dokk</string>
+    <string name="mode_fixed_dock">Fikseeritud dokk</string>
+    <string name="fixed_dock_overflow">Fikseeritud doki naaberridade eelvaade</string>
     <string name="mode_carousel_desc">Valik jääb fikseerituks – ikoonid kerivad selle all</string>
     <string name="mode_grid_desc">Kõik ekraanil olevad ikoonid — valik liigub</string>
     <string name="mode_dock_desc">Ujuvdokk allosas – allapoole laieneb üle ähmane tapeedi</string>
+    <string name="mode_fixed_dock_desc">Liikuge ekraani allosas olevate rakenduste ridade kaudu üles või alla.</string>
     <string name="section_elements">Elemendid</string>
     <string name="section_names_label">Sektsioonide nimed</string>
     <string name="section_size">Suurus — ridadesse mahub nii palju ikoone, kui suurus + vahekaugus lubab</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Luba rakenduse sisu eelvaade</string>
     <string name="app_content_preview_desc">Näidake esiletõstetud rakenduse jagatud filmide ja telesaadete kunstiteoseid. Teie valitud taustapilt jääb nähtavaks, kui eelvaade pole saadaval.</string>
     <string name="wizard_content_preview_help">Ainult sisu eelvaateid toetavad rakendused saavad esiletõstmisel näidata filmide ja telesaadete kunstiteoseid. See demo kasutab näidiskunstiteoseid.</string>
+    <string name="app_preview_full_screen_auto_switch">Automaatne täisekraanile lülitumine</string>
+    <string name="app_preview_auto_switch_disabled">Väljas</string>
     <string name="app_content_preview_trailers">Mängi treilereid</string>
     <string name="app_content_preview_mute">Vaigista treilerid</string>
     <string name="app_content_preview_mute_desc">Vaigistab automaatselt esitatavad treilerid. OK-ga alustatud treilerid mängivad heliga.</string>

@@ -22,6 +22,8 @@ import kotlin.math.roundToInt
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -71,6 +73,9 @@ internal object TopShelfArtwork {
         .build()
     private val lock = Any()
     private val feedReads = AtomicLong()
+    private var clearedThroughFeedRead = 0L
+    private val cacheRevision = MutableStateFlow(0L)
+    val revision = cacheRevision.asStateFlow()
     private val active = mutableMapOf<String, Feed>()
     private val memory = object : LruCache<Key, Cached>(16 * 1024 * 1024) {
         override fun sizeOf(key: Key, value: Cached): Int = value.image.allocationByteCount
@@ -78,7 +83,7 @@ internal object TopShelfArtwork {
 
     private fun key(packageName: String, program: AppPreviewProgram) = Key(
         digest(packageName),
-        digest((listOf("full-hd-v2") + program.images.map(Uri::toString) + program.logo?.toString().orEmpty()).joinToString("\u0000")),
+        digest((listOf("full-hd-v4") + program.images.map(Uri::toString) + program.logo?.toString().orEmpty()).joinToString("\u0000")),
     )
 
     private fun root(context: Context) = File(context.cacheDir, "top-shelf-artwork")
@@ -87,11 +92,22 @@ internal object TopShelfArtwork {
 
     fun beginFeedRead(): Long = feedReads.incrementAndGet()
 
+    fun clearCache(context: Context): Boolean = synchronized(lock) {
+        clearedThroughFeedRead = feedReads.get()
+        active.clear()
+        memory.evictAll()
+        Cinemeta.clearCache()
+        TrailerFallback.clearCache()
+        val cleared = runCatching { root(context).deleteRecursively() }.getOrDefault(false)
+        cacheRevision.value += 1
+        cleared
+    }
+
     fun updateFeed(context: Context, packageName: String, read: Long, programs: List<AppPreviewProgram>) {
         val publisher = digest(packageName)
         val keep = programs.take(10).mapTo(mutableSetOf()) { key(packageName, it).artwork }
         synchronized(lock) {
-            if (read < (active[publisher]?.read ?: 0)) return
+            if (read <= clearedThroughFeedRead || read < (active[publisher]?.read ?: 0)) return
             active[publisher] = Feed(read, keep)
             memory.snapshot().keys.filter { it.publisher == publisher && it.artwork !in keep }.forEach(memory::remove)
             retainTopShelfFiles(directory(context, publisher), keep)
@@ -104,10 +120,10 @@ internal object TopShelfArtwork {
     ): Bitmap? {
         val key = key(packageName, program)
         val now = System.currentTimeMillis()
-        val (existing, oldFile) = synchronized(lock) {
+        val (existing, oldFile, revisionAtLoad) = synchronized(lock) {
             val existing = memory.get(key)
             val file = file(context, key)
-            existing to file.takeIf(File::isFile)
+            Triple(existing, file.takeIf(File::isFile), cacheRevision.value)
         }
         val useTmdb = tmdbCredential != null
         if (existing != null && (existing.sharp || existing.usedTmdb == useTmdb) &&
@@ -137,29 +153,41 @@ internal object TopShelfArtwork {
         // Read both publisher candidates before choosing a backdrop. A small thumbnail
         // must never hide a higher-resolution poster_art_uri from the same listing.
         val published = program.images.mapNotNull { decode(context, it) }.maxWithOrNull(artworkOrder)
-        val (candidate, logo, source) = if (published?.sharp == true) {
-            Triple(published, null, "publisher")
+        val (candidate, logos, source) = if (published?.sharp == true) {
+            Triple(published, emptyList<Uri>(), "publisher")
         } else {
             val lookup = program.fallback
-            val cinemeta = lookup?.let { Cinemeta.lookup(it)?.artwork }
-            val cinemaArt = cinemeta?.let { decodeFullHd(context, it.backdrop) }
-            if (cinemaArt != null) {
-                Triple(cinemaArt, cinemeta.logo?.let(Uri::parse) ?: program.logo, "cinemeta")
+            val language = context.resources.configuration.locales[0].language
+            val match = lookup?.let { Cinemeta.lookup(it, language) }
+            val cinemeta = match?.preview?.artwork
+            val cinemaArt = cinemeta?.let { decodeBackdrop(context, it.backdrop) }
+            val cinemaLogos = listOfNotNull(cinemeta?.logo?.let(Uri::parse), program.logo).distinct()
+            if (cinemaArt?.sharp == true) {
+                Triple(cinemaArt, cinemaLogos, "cinemeta")
             } else {
                 val tmdb = if (lookup != null && tmdbCredential != null) {
-                    TrailerFallback.artwork(lookup, tmdbCredential, context.resources.configuration.locales[0].language)
+                    TrailerFallback.artwork(lookup.withCinemetaMatch(match), tmdbCredential, language)
                 } else null
-                val tmdbArt = tmdb?.let { decodeFullHd(context, it.backdrop) }
-                if (tmdbArt != null) {
-                    Triple(tmdbArt, tmdb.logo?.let(Uri::parse) ?: program.logo, "tmdb")
+                val tmdbArt = tmdb?.let { decodeBackdrop(context, it.backdrop) }
+                if (tmdbArt?.sharp == true) {
+                    Triple(tmdbArt, listOfNotNull(tmdb.logo?.let(Uri::parse), program.logo).distinct(), "tmdb")
                 } else {
                     // A larger CDN variant is still the same publisher image.
                     val upgraded = program.images.flatMap { uri ->
                         listOfNotNull(tmdbArtworkVariant(uri.toString(), "original"),
                             tmdbArtworkVariant(uri.toString(), "w1280"))
                     }.distinct().mapNotNull { decode(context, Uri.parse(it)) }.maxWithOrNull(artworkOrder)
-                    val best = listOfNotNull(published, upgraded).maxWithOrNull(artworkOrder)
-                    Triple(best, program.logo.takeIf { best !== published && best?.landscape == true }, "publisher-fallback")
+                    val publisherBackdrop = listOfNotNull(published, upgraded).maxWithOrNull(artworkOrder)
+                    val best = publisherBackdrop?.takeIf { it.landscape }
+                        ?: listOfNotNull(cinemaArt, tmdbArt).maxWithOrNull(artworkOrder)
+                        ?: publisherBackdrop
+                    val logos = cinemaLogos.takeIf { best?.landscape == true }.orEmpty()
+                    val source = when {
+                        best != null && best === cinemaArt -> "cinemeta-fallback"
+                        best != null && best === tmdbArt -> "tmdb-fallback"
+                        else -> "publisher-fallback"
+                    }
+                    Triple(best, logos, source)
                 }
             }
         }
@@ -167,11 +195,12 @@ internal object TopShelfArtwork {
         if (candidate == null || (previous != null && artworkOrder.compare(previous, candidate.bitmap.asArtwork()) > 0)) {
             return previous?.bitmap
         }
-        val title = logo?.let { decode(context, it, logo = true) }
+        val title = logos.firstNotNullOfOrNull { decode(context, it, logo = true) }
         val bitmap = if (title != null) drawTitleLogo(candidate.bitmap, title.bitmap) else candidate.bitmap
         currentCoroutineContext().ensureActive()
         BetaDiagnostics.event("Preview artwork source=$source size=${candidate.width}x${candidate.height} logo=${title != null}")
         synchronized(lock) {
+            if (revisionAtLoad != cacheRevision.value) return null
             val newer = memory.get(key)
             if (newer != null && artworkOrder.compare(newer.image.asArtwork(), bitmap.asArtwork()) > 0) {
                 return newer.image
@@ -184,11 +213,12 @@ internal object TopShelfArtwork {
         return bitmap
     }
 
-    private suspend fun decodeFullHd(context: Context, link: String): Artwork? {
+    private suspend fun decodeBackdrop(context: Context, link: String): Artwork? {
+        val original = decode(context, Uri.parse(link))
+        if (original?.sharp == true) return original
         val larger = cinemetaLargeBackdrop(link) ?: tmdbArtworkVariant(link, "original")
-        return listOfNotNull(link, larger).firstNotNullOfOrNull { url ->
-            decode(context, Uri.parse(url))?.takeIf { it.sharp }
-        }
+        val alternate = larger?.let { decode(context, Uri.parse(it)) }
+        return listOfNotNull(original, alternate).filter { it.landscape }.maxWithOrNull(artworkOrder)
     }
 
     private fun store(context: Context, key: Key, bitmap: Bitmap) {

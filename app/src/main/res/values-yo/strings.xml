@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">Akoj</string>
     <string name="mode_dock">Ibi iduro</string>
+    <string name="mode_fixed_dock">Ọ̀pá àwọn ohun èlò tó dúró</string>
+    <string name="fixed_dock_overflow">Àwòte àwọn ìlà tó tẹ̀ lé ọ̀pá àwọn ohun èlò tó dúró</string>
     <string name="mode_carousel_desc">Aṣayan duro titi - awọn aami yi lọ labẹ rẹ</string>
     <string name="mode_grid_desc">Gbogbo awọn aami ti o wa loju iboju - yiyan n gbe</string>
     <string name="mode_dock_desc">Ibi iduro lilefoofo ni isale - Isalẹ gbooro lori iṣẹṣọ ogiri ti ko dara</string>
+    <string name="mode_fixed_dock_desc">Gbe soke tabi isalẹ nipasẹ awọn ori ila app ni isalẹ iboju naa.</string>
     <string name="section_elements">Awọn eroja</string>
     <string name="section_names_label">Awọn orukọ apakan</string>
     <string name="section_size">Iwọn - awọn ori ila baamu bi ọpọlọpọ awọn aami bi iwọn + aye gba laaye</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Mu awotẹlẹ akoonu app ṣiṣẹ</string>
     <string name="app_content_preview_desc">Ṣafihan fiimu ati iṣẹ ọna TV ti o pin nipasẹ ohun elo ti o ṣe afihan. Iṣẹṣọ ogiri ti o yan yoo wa han nigbati ko si awotẹlẹ.</string>
     <string name="wizard_content_preview_help">Awọn ohun elo nikan ti o ṣe atilẹyin awọn awotẹlẹ akoonu le ṣafihan fiimu ati iṣẹ ọna TV nigbati o ṣe afihan. demo yii nlo iṣẹ ọna apẹẹrẹ.</string>
+    <string name="app_preview_full_screen_auto_switch">Yí padà sí ojú iboju kíkún láìfọwọ́kan</string>
+    <string name="app_preview_auto_switch_disabled">Paa</string>
     <string name="app_content_preview_trailers">Play tirela</string>
     <string name="app_content_preview_mute">Pa awọn tirela</string>
     <string name="app_content_preview_mute_desc">Mutes tirela ti o mu laifọwọyi. Awọn olutọpa ti o bẹrẹ pẹlu OK ṣere pẹlu ohun.</string>

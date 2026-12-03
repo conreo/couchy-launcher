@@ -145,9 +145,12 @@
     <string name="mode_carousel">Карузел</string>
     <string name="mode_grid">Решетка</string>
     <string name="mode_dock">Док</string>
+    <string name="mode_fixed_dock">Фиксна док</string>
+    <string name="fixed_dock_overflow">Приказ на соседните редови во фиксната док</string>
     <string name="mode_carousel_desc">Избор останува фиксиран — иконите се прокрутуваат под него</string>
     <string name="mode_grid_desc">Сите икони содржани на екранот — избор се движи</string>
     <string name="mode_dock_desc">Плавачки док на долниот дел — надолу се проширува над нејасна обојна хартија</string>
+    <string name="mode_fixed_dock_desc">Движете се нагоре или надолу низ редовите на апликациите на дното на екранот.</string>
     <string name="section_elements">Елементи</string>
     <string name="section_names_label">Имени на секциите</string>
     <string name="section_size">Размер — редови одговараат на толку икони колку што дозволува размера + простор</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Обезбеди прегледување на содржината на апликацијата</string>
     <string name="app_content_preview_desc">Покажете филмски и ТВ уметнички дела споделени од истакнатата апликација.</string>
     <string name="wizard_content_preview_help">Само апликациите што поддржуваат преглед на содржина може да прикажуваат филмски и ТВ уметнички дела кога се означени. Ова демо користи примерок на уметничко дело.</string>
+    <string name="app_preview_full_screen_auto_switch">Автоматско префрлување на цел екран</string>
+    <string name="app_preview_auto_switch_disabled">Излегувам.</string>
     <string name="app_content_preview_trailers">Играње на рејлери</string>
     <string name="app_content_preview_mute">Припресници за спиење</string>
     <string name="app_content_preview_mute_desc">Трейлерите кои започнуваат со OK играат со звук.</string>

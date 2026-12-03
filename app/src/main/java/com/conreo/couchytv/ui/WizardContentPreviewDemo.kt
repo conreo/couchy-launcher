@@ -42,7 +42,7 @@ import androidx.tv.material3.Text
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
 import com.conreo.couchytv.data.LAYOUT_CAROUSEL
-import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.resolveGlassStyle
 import kotlinx.coroutines.delay
@@ -67,7 +67,7 @@ internal fun WizardContentPreviewDemo(config: LauncherConfig) {
     }
     val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
     val shape = RoundedCornerShape(14.dp)
-    val dock = config.layout == LAYOUT_DOCK
+    val dock = config.layout.isDockLayout()
     val liquidGlass = resolveGlassStyle(config.glassStyle) == GLASS_STYLE_LIQUID
     val scrim = remember(config.scrimMode, config.glassTintPercent) {
         dimmingBrush(config.scrimMode, config.glassTintPercent)
@@ -97,9 +97,9 @@ internal fun WizardContentPreviewDemo(config: LauncherConfig) {
                     Text(if (config.h24) "20:30" else "8:30 PM", fontSize = 10.sp, color = Color.White)
                 }
             }
-            val appsAlignment = when (config.layout) {
-                LAYOUT_DOCK -> Alignment.BottomCenter
-                LAYOUT_CAROUSEL -> Alignment.Center
+            val appsAlignment = when {
+                dock -> Alignment.BottomCenter
+                config.layout == LAYOUT_CAROUSEL -> Alignment.Center
                 else -> Alignment.TopCenter
             }
             val appShape = RoundedCornerShape(5.dp)

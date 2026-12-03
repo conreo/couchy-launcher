@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carrousel</string>
     <string name="mode_grid">Grille</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Dock fixe</string>
+    <string name="fixed_dock_overflow">Aperçu des rangées autour du dock fixe</string>
     <string name="mode_carousel_desc">La sélection reste fixe — les icônes défilent dessous</string>
     <string name="mode_grid_desc">Toutes les icônes tiennent à l\'écran — la sélection se déplace</string>
     <string name="mode_dock_desc">Dock flottant en bas — Bas déplie sur fond flouté</string>
+    <string name="mode_fixed_dock_desc">Déplacez-vous vers le haut ou vers le bas dans les lignes d’applications en bas de l’écran.</string>
     <string name="section_elements">Éléments</string>
     <string name="section_names_label">Noms des sections</string>
     <string name="section_size">Taille — chaque rangée contient autant d\'icônes que taille + espacement le permettent</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Activer les aperçus</string>
     <string name="app_content_preview_desc">Affiche les images de films et de séries partagées par l’application sélectionnée. Le fond d’écran choisi reste visible en l’absence d’aperçu.</string>
     <string name="wizard_content_preview_help">Seules les applications prenant en charge les aperçus de contenu peuvent afficher des illustrations de films et de séries télévisées lorsqu\'elles sont mises en surbrillance. Cette démo utilise des exemples d’illustrations.</string>
+    <string name="app_preview_full_screen_auto_switch">Passage automatique en plein écran</string>
+    <string name="app_preview_auto_switch_disabled">Désactivé</string>
     <string name="app_content_preview_trailers">Lire les bandes-annonces</string>
     <string name="app_content_preview_mute">Couper le son des bandes-annonces</string>
     <string name="app_content_preview_mute_desc">Coupe le son des bandes-annonces lancées automatiquement. Celles que vous lancez avec OK sont lues avec le son.</string>

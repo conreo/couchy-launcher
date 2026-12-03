@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karrousel</string>
     <string name="mode_grid">Rooster</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Vaste dok</string>
+    <string name="fixed_dock_overflow">Voorskou van rye by die vaste dok</string>
     <string name="mode_carousel_desc">Seleksie bly vas - die ikone blaai daaronder</string>
     <string name="mode_grid_desc">Alle ikone op die skerm - die keuse beweeg</string>
     <string name="mode_dock_desc">Drywende dok aan die onderkant — Af brei uit oor \'n vae muurpapier</string>
+    <string name="mode_fixed_dock_desc">Beweeg op of af deur toepassingsrye aan die onderkant van die skerm.</string>
     <string name="section_elements">Elemente</string>
     <string name="section_names_label">Afdeling name</string>
     <string name="section_size">Grootte - rye pas by soveel ikone as wat grootte + spasiëring toelaat</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Aktiveer programinhoudvoorskou</string>
     <string name="app_content_preview_desc">Wys fliek- en TV-kunswerk wat deur die gemerkte toepassing gedeel word. Jou geselekteerde muurpapier bly sigbaar wanneer geen voorskou beskikbaar is nie.</string>
     <string name="wizard_content_preview_help">Slegs programme wat inhoudvoorskoue ondersteun, kan fliek- en TV-kunswerk wys wanneer dit uitgelig is. Hierdie demonstrasie gebruik voorbeeldkunswerk.</string>
+    <string name="app_preview_full_screen_auto_switch">Skakel outomaties na volskerm</string>
+    <string name="app_preview_auto_switch_disabled">Af</string>
     <string name="app_content_preview_trailers">Speel sleepwaens</string>
     <string name="app_content_preview_mute">Demp sleepwaens</string>
     <string name="app_content_preview_mute_desc">Demp sleepwaens wat outomaties speel. Sleepwaens waarmee jy begin OK speel met klank.</string>

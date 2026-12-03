@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carosello</string>
     <string name="mode_grid">Griglia</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Dock fisso</string>
+    <string name="fixed_dock_overflow">Anteprima delle righe accanto al dock fisso</string>
     <string name="mode_carousel_desc">La selezione rimane fissa — le icone scorrono sotto</string>
     <string name="mode_grid_desc">Tutte le icone sullo schermo — la selezione si sposta</string>
     <string name="mode_dock_desc">Dock fluttuante in basso — Giù espande su sfondo sfocato</string>
+    <string name="mode_fixed_dock_desc">Spostati verso l\'alto o verso il basso tra le righe delle app nella parte inferiore dello schermo.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Nomi delle sezioni</string>
     <string name="section_size">Dimensione — ogni riga contiene tante icone quante dimensione + spaziatura consentono</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Attiva le anteprime</string>
     <string name="app_content_preview_desc">Mostra immagini di film e serie condivise dall’app evidenziata. Se manca un’anteprima, resta visibile lo sfondo scelto.</string>
     <string name="wizard_content_preview_help">Solo le app che supportano le anteprime dei contenuti possono mostrare le illustrazioni di film e TV quando evidenziate. Questa demo utilizza immagini di esempio.</string>
+    <string name="app_preview_full_screen_auto_switch">Passaggio automatico a schermo intero</string>
+    <string name="app_preview_auto_switch_disabled">Spento</string>
     <string name="app_content_preview_trailers">Riproduci i trailer</string>
     <string name="app_content_preview_mute">Disattiva l’audio dei trailer</string>
     <string name="app_content_preview_mute_desc">Disattiva l’audio dei trailer riprodotti automaticamente. I trailer avviati con OK vengono riprodotti con l’audio.</string>

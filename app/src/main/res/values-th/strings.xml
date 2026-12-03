@@ -145,9 +145,12 @@
     <string name="mode_carousel">แบบหมุน</string>
     <string name="mode_grid">แบบตาราง</string>
     <string name="mode_dock">แบบ dock</string>
+    <string name="mode_fixed_dock">Dock แบบตรึง</string>
+    <string name="fixed_dock_overflow">ตัวอย่างแถวที่อยู่ติดกับ Dock แบบตรึง</string>
     <string name="mode_carousel_desc">ตำแหน่งที่เลือกคงที่ — ไอคอนเลื่อนอยู่ข้างใต้</string>
     <string name="mode_grid_desc">ไอคอนทั้งหมดอยู่บนหน้าจอ — ตำแหน่งที่เลือกเคลื่อนที่</string>
     <string name="mode_dock_desc">dock ลอยด้านล่าง — กดลงเพื่อขยายบนวอลเปเปอร์เบลอ</string>
+    <string name="mode_fixed_dock_desc">เลื่อนขึ้นหรือลงตามแถวแอพที่ด้านล่างของหน้าจอ</string>
     <string name="section_elements">องค์ประกอบ</string>
     <string name="section_names_label">ชื่อหมวดหมู่</string>
     <string name="section_size">ขนาด — แต่ละแถวมีไอคอนมากเท่าที่ขนาด + ระยะห่างจะอนุญาต</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">เปิดใช้ตัวอย่างเนื้อหา</string>
     <string name="app_content_preview_desc">แสดงภาพภาพยนตร์และรายการทีวีที่แอปที่ไฮไลต์แชร์ไว้ หากไม่มีตัวอย่าง ระบบจะแสดงวอลเปเปอร์ที่เลือกไว้</string>
     <string name="wizard_content_preview_help">เฉพาะแอพที่รองรับการแสดงตัวอย่างเนื้อหาเท่านั้นที่สามารถแสดงอาร์ตเวิร์คภาพยนตร์และทีวีได้เมื่อถูกไฮไลท์ การสาธิตนี้ใช้งานศิลปะตัวอย่าง</string>
+    <string name="app_preview_full_screen_auto_switch">สลับเป็นเต็มหน้าจอโดยอัตโนมัติ</string>
+    <string name="app_preview_auto_switch_disabled">ปิด</string>
     <string name="app_content_preview_trailers">เล่นตัวอย่างภาพยนตร์</string>
     <string name="app_content_preview_mute">ปิดเสียงตัวอย่าง</string>
     <string name="app_content_preview_mute_desc">ปิดเสียงตัวอย่างที่เล่นอัตโนมัติ ตัวอย่างที่เริ่มเล่นด้วยปุ่มตกลงจะเล่นพร้อมเสียง</string>

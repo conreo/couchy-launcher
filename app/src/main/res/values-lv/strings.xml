@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karuselis</string>
     <string name="mode_grid">Režģis</string>
     <string name="mode_dock">Doks</string>
+    <string name="mode_fixed_dock">Fiksēts doks</string>
+    <string name="fixed_dock_overflow">Fiksētā doka blakus rindu priekšskatījums</string>
     <string name="mode_carousel_desc">Atlase paliek nemainīga — ikonas ritina zem tās</string>
     <string name="mode_grid_desc">Visas ekrānā esošās ikonas — atlase tiek pārvietota</string>
     <string name="mode_dock_desc">Peldošais doks apakšā — uz leju izplešas virs izplūdušas tapetes</string>
+    <string name="mode_fixed_dock_desc">Pārvietojieties uz augšu vai uz leju pa lietotņu rindām ekrāna apakšdaļā.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Sadaļu nosaukumi</string>
     <string name="section_size">Izmērs — rindas atbilst tik daudzām ikonām, cik pieļauj izmērs un atstarpes</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Iespējot lietotnes satura priekšskatījumu</string>
     <string name="app_content_preview_desc">Rādīt filmu un TV mākslas darbus, ko koplieto izceltā lietotne. Jūsu atlasītā fona tapete paliek redzama, ja priekšskatījums nav pieejams.</string>
     <string name="wizard_content_preview_help">Tikai programmas, kas atbalsta satura priekšskatījumus, var parādīt filmu un TV mākslas darbus, kad tie ir izcelti. Šajā demonstrācijā tiek izmantoti mākslas darbu paraugi.</string>
+    <string name="app_preview_full_screen_auto_switch">Automātiski pārslēgties uz pilnekrāna režīmu</string>
+    <string name="app_preview_auto_switch_disabled">Izslēgts</string>
     <string name="app_content_preview_trailers">Spēlēt treilerus</string>
     <string name="app_content_preview_mute">Izslēgt piekabes</string>
     <string name="app_content_preview_mute_desc">Izslēdz skaņu reklāmkadriem, kas tiek atskaņoti automātiski. Reklāmkadri, kurus sākat ar OK, spēlē ar skaņu.</string>

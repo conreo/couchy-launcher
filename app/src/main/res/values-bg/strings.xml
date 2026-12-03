@@ -145,9 +145,12 @@
     <string name="mode_carousel">Въртележка</string>
     <string name="mode_grid">Решетка</string>
     <string name="mode_dock">Док</string>
+    <string name="mode_fixed_dock">Фиксиран док</string>
+    <string name="fixed_dock_overflow">Видимост на съседните редове на фиксирания док</string>
     <string name="mode_carousel_desc">Изборът остава фиксиран — иконите се превъртат под него</string>
     <string name="mode_grid_desc">Всички икони, съдържащи се на екрана — изборът се премества</string>
     <string name="mode_dock_desc">Плаващ док в долната част — Надолу се разширява върху замъглен тапет</string>
+    <string name="mode_fixed_dock_desc">Придвижвайте се нагоре или надолу през редовете с приложения в долната част на екрана.</string>
     <string name="section_elements">Елементи</string>
     <string name="section_names_label">Имена на раздели</string>
     <string name="section_size">Размер — в редовете се побират толкова икони, колкото позволява размерът + разстоянието</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Активиране на визуализация на съдържанието на приложението</string>
     <string name="app_content_preview_desc">Показвайте филмови и телевизионни произведения на изкуството, споделени от маркираното приложение. Избраният от вас тапет остава видим, когато няма наличен преглед.</string>
     <string name="wizard_content_preview_help">Само приложения, които поддържат визуализация на съдържание, могат да показват филми и телевизионни произведения на изкуството, когато са маркирани. Тази демонстрация използва примерни произведения на изкуството.</string>
+    <string name="app_preview_full_screen_auto_switch">Автоматично превключване на цял екран</string>
+    <string name="app_preview_auto_switch_disabled">Изкл</string>
     <string name="app_content_preview_trailers">Пускане на трейлъри</string>
     <string name="app_content_preview_mute">Заглушаване на трейлъри</string>
     <string name="app_content_preview_mute_desc">Заглушава трейлърите, които се възпроизвеждат автоматично. Трейлърите, които започвате с OK, се възпроизвеждат със звук.</string>

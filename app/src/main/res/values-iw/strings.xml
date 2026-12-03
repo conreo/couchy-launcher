@@ -145,9 +145,12 @@
     <string name="mode_carousel">קרוסלה</string>
     <string name="mode_grid">רשת</string>
     <string name="mode_dock">סרגל אפליקציות</string>
+    <string name="mode_fixed_dock">סרגל אפליקציות קבוע</string>
+    <string name="fixed_dock_overflow">תצוגת השורות הסמוכות לסרגל האפליקציות הקבוע</string>
     <string name="mode_carousel_desc">הבחירה נשארת במקום והסמלים נגללים מתחתיה</string>
     <string name="mode_grid_desc">כל הסמלים מוצגים במסך והבחירה זזה ביניהם</string>
     <string name="mode_dock_desc">סרגל צף בתחתית המסך. לחיצה למטה מרחיבה אותו מעל רקע מטושטש.</string>
+    <string name="mode_fixed_dock_desc">עברו למעלה או למטה בין שורות האפליקציה בתחתית המסך.</string>
     <string name="section_elements">רכיבים</string>
     <string name="section_names_label">שמות מדורים</string>
     <string name="section_size">גודל הסמלים והמרווח קובעים כמה סמלים ייכנסו בכל שורה</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">הפעלת תצוגה מקדימה</string>
     <string name="app_content_preview_desc">הצגת תמונות של סרטים וסדרות שהאפליקציה המסומנת משתפת. כשאין תצוגה מקדימה, הרקע שנבחר נשאר גלוי.</string>
     <string name="wizard_content_preview_help">רק אפליקציות התומכות בתצוגות מקדימות של תוכן יכולות להציג גרפיקה של סרטים וטלוויזיה כשהם מודגשים. הדגמה זו משתמשת בגרפיקה לדוגמה.</string>
+    <string name="app_preview_full_screen_auto_switch">מעבר אוטומטי למסך מלא</string>
+    <string name="app_preview_auto_switch_disabled">כבוי</string>
     <string name="app_content_preview_trailers">ניגון קדימונים</string>
     <string name="app_content_preview_mute">השתקת קדימונים</string>
     <string name="app_content_preview_mute_desc">משתיק קדימונים שמופעלים אוטומטית. קדימונים שמפעילים בלחיצה על אישור מתנגנים עם שמע.</string>

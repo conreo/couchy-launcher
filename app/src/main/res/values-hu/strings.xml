@@ -145,9 +145,12 @@
     <string name="mode_carousel">Körhinta</string>
     <string name="mode_grid">Rács</string>
     <string name="mode_dock">Dokk</string>
+    <string name="mode_fixed_dock">Fix dokkoló</string>
+    <string name="fixed_dock_overflow">A fix dokkoló szomszédos sorainak előnézete</string>
     <string name="mode_carousel_desc">A kijelölés rögzített marad – az ikonok alatta gördülnek</string>
     <string name="mode_grid_desc">A képernyőn látható összes ikon – a kijelölés mozog</string>
     <string name="mode_dock_desc">Lebegő dokkoló az alján – A lefelé kitágul egy elmosódott háttérkép fölé</string>
+    <string name="mode_fixed_dock_desc">Lépjen felfelé vagy lefelé a képernyő alján található alkalmazássorok között.</string>
     <string name="section_elements">Elemek</string>
     <string name="section_names_label">A szakaszok nevei</string>
     <string name="section_size">Méret – a sorok annyi ikonra férnek el, amennyit a méret + térköz enged</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Alkalmazástartalom előnézetének engedélyezése</string>
     <string name="app_content_preview_desc">A kiemelt alkalmazás által megosztott filmek és tévéműsorok megjelenítése. A kiválasztott háttérkép látható marad, ha nem érhető el előnézet.</string>
     <string name="wizard_content_preview_help">Csak a tartalom előnézetét támogató alkalmazások jeleníthetnek meg film- és tévéműalkotásokat kiemelve. Ez a demó minta grafikát használ.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatikus váltás teljes képernyőre</string>
+    <string name="app_preview_auto_switch_disabled">Ki</string>
     <string name="app_content_preview_trailers">Előzetesek lejátszása</string>
     <string name="app_content_preview_mute">Előzetesek némítása</string>
     <string name="app_content_preview_mute_desc">Elnémítja az automatikusan lejátszott előzeteseket. A OK-val kezdődő előzetesek hanggal játszanak.</string>

@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karrusel</string>
     <string name="mode_grid">Gitter</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Fast dock</string>
+    <string name="fixed_dock_overflow">Visning af rækker ved den faste dock</string>
     <string name="mode_carousel_desc">Valget forbliver fast - ikonerne ruller under det</string>
     <string name="mode_grid_desc">Alle ikoner på skærmen — valget flyttes</string>
     <string name="mode_dock_desc">Flydende dock i bunden — Ned udvides over et sløret tapet</string>
+    <string name="mode_fixed_dock_desc">Flyt op eller ned gennem app-rækkerne nederst på skærmen.</string>
     <string name="section_elements">Elementer</string>
     <string name="section_names_label">Sektionsnavne</string>
     <string name="section_size">Størrelse — rækker passer til så mange ikoner, som størrelse + mellemrum tillader</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning af appindhold</string>
     <string name="app_content_preview_desc">Vis film og tv-illustrationer delt af den fremhævede app. Dit valgte tapet forbliver synligt, når ingen forhåndsvisning er tilgængelig.</string>
     <string name="wizard_content_preview_help">Kun apps, der understøtter forhåndsvisning af indhold, kan vise film og tv-illustrationer, når de er fremhævet. Denne demo bruger eksempler på kunstværker.</string>
+    <string name="app_preview_full_screen_auto_switch">Skift automatisk til fuld skærm</string>
+    <string name="app_preview_auto_switch_disabled">Fra</string>
     <string name="app_content_preview_trailers">Spil trailere</string>
     <string name="app_content_preview_mute">Mute trailere</string>
     <string name="app_content_preview_mute_desc">Slår trailere fra, der afspilles automatisk. Trailere, du starter med OK, leger med lyd.</string>

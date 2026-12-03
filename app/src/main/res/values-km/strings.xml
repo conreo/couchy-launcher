@@ -145,9 +145,12 @@
     <string name="mode_carousel">វង់</string>
     <string name="mode_grid">ក្រឡាចត្រង្គ</string>
     <string name="mode_dock">ចត</string>
+    <string name="mode_fixed_dock">របារកម្មវិធីថេរ</string>
+    <string name="fixed_dock_overflow">មើលជាមុនជួរដែលនៅជាប់របារកម្មវិធីថេរ</string>
     <string name="mode_carousel_desc">ការជ្រើសរើសនៅតែថេរ — រូបតំណាងរមូរនៅក្រោមវា។</string>
     <string name="mode_grid_desc">រូបតំណាងទាំងអស់ដែលមាននៅលើអេក្រង់ — ជម្រើសផ្លាស់ទី</string>
     <string name="mode_dock_desc">ចតអណ្តែតនៅខាងក្រោម - ចុះក្រោមពង្រីកលើផ្ទាំងរូបភាពព្រិលៗ</string>
+    <string name="mode_fixed_dock_desc">ផ្លាស់ទីឡើងលើ ឬចុះក្រោមតាមជួរកម្មវិធីនៅខាងក្រោមអេក្រង់។</string>
     <string name="section_elements">ធាតុ</string>
     <string name="section_names_label">ឈ្មោះផ្នែក</string>
     <string name="section_size">ទំហំ — ជួរដេកសមនឹងរូបតំណាងជាច្រើនតាមទំហំ + គម្លាតអនុញ្ញាត</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">បើកការមើលមាតិកាកម្មវិធីជាមុន</string>
     <string name="app_content_preview_desc">បង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ដែលចែករំលែកដោយកម្មវិធីដែលបានរំលេច។ ផ្ទាំងរូបភាពដែលបានជ្រើសរើសរបស់អ្នកនឹងអាចមើលឃើញនៅពេលដែលមិនមានការមើលជាមុន។</string>
     <string name="wizard_content_preview_help">មានតែកម្មវិធីដែលគាំទ្រការមើលមាតិកាជាមុនប៉ុណ្ណោះដែលអាចបង្ហាញស្នាដៃសិល្បៈភាពយន្ត និងទូរទស្សន៍ នៅពេលរំលេច ការបង្ហាញនេះប្រើស្នាដៃសិល្បៈគំរូ។</string>
+    <string name="app_preview_full_screen_auto_switch">ប្ដូរទៅពេញអេក្រង់ដោយស្វ័យប្រវត្តិ</string>
+    <string name="app_preview_auto_switch_disabled">បិទ</string>
     <string name="app_content_preview_trailers">លេងឈុតខ្លីៗ</string>
     <string name="app_content_preview_mute">បិទ​សំឡេង​ភាពយន្ត</string>
     <string name="app_content_preview_mute_desc">បិទ​សំឡេង​ភាពយន្ត​ដែល​លេង​ដោយ​ស្វ័យ​ប្រវត្តិ។ ឈុតខ្លីៗដែលអ្នកចាប់ផ្តើមជាមួយ OK លេងជាមួយសំឡេង។</string>

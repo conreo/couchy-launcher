@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Fiksna dok</string>
+    <string name="fixed_dock_overflow">Pregled susjednih redova fiksne doke</string>
     <string name="mode_carousel_desc">Izbor ostaje fiksan — ikone se pomeraju ispod njega</string>
     <string name="mode_grid_desc">Sve ikone koje se nalaze na ekranu — izbor se pomera</string>
     <string name="mode_dock_desc">Plutajuća dok na dnu — Dole se širi preko zamućene pozadine</string>
+    <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz redove aplikacija na dnu ekrana.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Nazivi sekcija</string>
     <string name="section_size">Veličina — redovi odgovaraju onoliko ikona koliko veličina + razmak dozvoljavaju</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Omogućite pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>
     <string name="wizard_content_preview_help">Samo aplikacije koje podržavaju pregled sadržaja mogu prikazati filmske i TV slike kada su istaknute. Ovaj demo koristi uzorke ilustracije.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatski prelazak na cijeli ekran</string>
+    <string name="app_preview_auto_switch_disabled">Isključeno</string>
     <string name="app_content_preview_trailers">Pusti prikolice</string>
     <string name="app_content_preview_mute">Mute trailers</string>
     <string name="app_content_preview_mute_desc">Isključuje prikolice koje se reproduciraju automatski. Trejleri koje započnete sa OK igraju sa zvukom.</string>

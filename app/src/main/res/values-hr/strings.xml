@@ -145,9 +145,12 @@
     <string name="mode_carousel">vrtuljak</string>
     <string name="mode_grid">Mreža</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Fiksni dok</string>
+    <string name="fixed_dock_overflow">Pregled susjednih redaka fiksnog doka</string>
     <string name="mode_carousel_desc">Odabir ostaje fiksan — ikone se pomiču ispod njega</string>
     <string name="mode_grid_desc">Sve ikone sadržane na zaslonu — odabir se pomiče</string>
     <string name="mode_dock_desc">Plutajući dock na dnu — Dolje se širi preko zamućene pozadine</string>
+    <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz retke aplikacija na dnu zaslona.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Nazivi odjeljaka</string>
     <string name="section_size">Veličina — u redove stane onoliko ikona koliko dopušta veličina + razmak</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Omogući pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>
     <string name="wizard_content_preview_help">Samo aplikacije koje podržavaju preglede sadržaja mogu prikazivati ​​filmske i TV slike kada su istaknute. Ova demonstracija koristi primjer umjetničkog djela.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatski prelazak na cijeli zaslon</string>
+    <string name="app_preview_auto_switch_disabled">Isključeno</string>
     <string name="app_content_preview_trailers">Pustite najave</string>
     <string name="app_content_preview_mute">Nijemi najave</string>
     <string name="app_content_preview_mute_desc">Isključuje najave koje se automatski reproduciraju. Najave koje započnete sa OK sviraju sa zvukom.</string>

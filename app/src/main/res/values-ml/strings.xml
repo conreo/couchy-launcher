@@ -145,9 +145,12 @@
     <string name="mode_carousel">കറൗസൽ</string>
     <string name="mode_grid">ഗ്രിഡ്</string>
     <string name="mode_dock">ഡോക്ക്</string>
+    <string name="mode_fixed_dock">ഫിക്സഡ് ഡോക്ക്</string>
+    <string name="fixed_dock_overflow">ഫിക്സഡ് ഡോക്കിന് തൊട്ടടുത്ത വരികളുടെ പ്രിവ്യൂ</string>
     <string name="mode_carousel_desc">തിരഞ്ഞെടുക്കൽ സ്ഥിരമായി തുടരുന്നു - ഐക്കണുകൾ അതിനടിയിൽ സ്ക്രോൾ ചെയ്യുന്നു</string>
     <string name="mode_grid_desc">സ്ക്രീനിൽ അടങ്ങിയിരിക്കുന്ന എല്ലാ ഐക്കണുകളും - തിരഞ്ഞെടുക്കൽ നീങ്ങുന്നു</string>
     <string name="mode_dock_desc">താഴെയുള്ള ഫ്ലോട്ടിംഗ് ഡോക്ക് - മങ്ങിയ വാൾപേപ്പറിന് മുകളിലൂടെ താഴേക്ക് വികസിക്കുന്നു</string>
+    <string name="mode_fixed_dock_desc">സ്ക്രീനിൻ്റെ താഴെയുള്ള ആപ്പ് വരികളിലൂടെ മുകളിലേക്കോ താഴേക്കോ നീക്കുക.</string>
     <string name="section_elements">ഘടകങ്ങൾ</string>
     <string name="section_names_label">വിഭാഗങ്ങളുടെ പേരുകൾ</string>
     <string name="section_size">വലുപ്പം - വലുപ്പം + സ്‌പെയ്‌സിംഗ് അനുവദിക്കുന്നത്ര ഐക്കണുകൾക്ക് വരികൾ യോജിക്കുന്നു</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">ആപ്പ് ഉള്ളടക്ക പ്രിവ്യൂ പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="app_content_preview_desc">ഹൈലൈറ്റ് ചെയ്‌ത ആപ്പ് പങ്കിട്ട സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കുക. പ്രിവ്യൂ ലഭ്യമല്ലാത്തപ്പോൾ നിങ്ങൾ തിരഞ്ഞെടുത്ത വാൾപേപ്പർ ദൃശ്യമാകും.</string>
     <string name="wizard_content_preview_help">ഹൈലൈറ്റ് ചെയ്‌തിരിക്കുമ്പോൾ, ഉള്ളടക്ക പ്രിവ്യൂകളെ പിന്തുണയ്‌ക്കുന്ന ആപ്പുകൾക്ക് മാത്രമേ സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കാൻ കഴിയൂ. ഈ ഡെമോ സാമ്പിൾ ആർട്ട് വർക്ക് ഉപയോഗിക്കുന്നു.</string>
+    <string name="app_preview_full_screen_auto_switch">പൂർണ്ണ സ്‌ക്രീനിലേക്ക് സ്വയം മാറുക</string>
+    <string name="app_preview_auto_switch_disabled">ഓഫ്</string>
     <string name="app_content_preview_trailers">ട്രെയിലറുകൾ പ്ലേ ചെയ്യുക</string>
     <string name="app_content_preview_mute">ട്രെയിലറുകൾ നിശബ്ദമാക്കുക</string>
     <string name="app_content_preview_mute_desc">സ്വയമേവ പ്ലേ ചെയ്യുന്ന ട്രെയിലറുകൾ നിശബ്ദമാക്കുന്നു. നിങ്ങൾ OK എന്ന് തുടങ്ങുന്ന ട്രെയിലറുകൾ ശബ്ദത്തോടെ പ്ലേ ചെയ്യുന്നു.</string>

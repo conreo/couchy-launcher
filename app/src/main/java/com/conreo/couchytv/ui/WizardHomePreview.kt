@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -53,7 +54,8 @@ import com.conreo.couchytv.data.WidgetBackground
 import com.conreo.couchytv.data.localWallpaperPhotos
 import com.conreo.couchytv.data.localWallpaperVideos
 import com.conreo.couchytv.data.LAYOUT_CAROUSEL
-import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.LAYOUT_FIXED_DOCK
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.SmbProfiles
 import com.conreo.couchytv.data.TopShelf
@@ -76,7 +78,7 @@ internal fun WizardHomePreview(
     }
     val context = LocalContext.current
     val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
-    val dock = config.layout == LAYOUT_DOCK
+    val dock = config.layout.isDockLayout()
     val rows = remember(config, apps) { AppRepository.categorize(apps, config).filter { it.second.isNotEmpty() } }
     val dockApps = remember(rows, config.dockOrder) { appsInDockOrder(rows, config.dockOrder) }
     val focusedApp = (if (dock) dockApps.firstOrNull() else rows.firstOrNull()?.second?.firstOrNull())
@@ -237,6 +239,18 @@ internal fun WizardHomePreview(
                                     )
                                 }
                             }
+                        }
+                    }
+                }
+                if (config.layout == LAYOUT_FIXED_DOCK && dockApps.size > count) {
+                    val bottomSpace = fixedDockBottomPeekSpace(cardWidth)
+                    Box(Modifier.fillMaxWidth().height(bottomSpace)) {
+                        CompositionLocalProvider(LocalCornerRadius provides corner) {
+                            FixedDockPeek(
+                                dockApps.drop(count).take(count), cardWidth, smallGap, config.glassTintPercent,
+                                fixedDockPeekHeight(cardWidth, config.fixedDockOverflowPercent).coerceAtMost(bottomSpace),
+                                above = false,
+                            )
                         }
                     }
                 }

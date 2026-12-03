@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karuzela</string>
     <string name="mode_grid">Siatka</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Stały dok</string>
+    <string name="fixed_dock_overflow">Podgląd sąsiednich rzędów stałego doku</string>
     <string name="mode_carousel_desc">Wybór pozostaje stały — ikony przewijają się pod nim</string>
     <string name="mode_grid_desc">Wszystkie ikony na ekranie — wybór się porusza</string>
     <string name="mode_dock_desc">Pływający dok na dole — W dół rozwija nad rozmytym tłem</string>
+    <string name="mode_fixed_dock_desc">Poruszaj się w górę lub w dół po wierszach aplikacji u dołu ekranu.</string>
     <string name="section_elements">Elementy</string>
     <string name="section_names_label">Nazwy sekcji</string>
     <string name="section_size">Rozmiar — każdy wiersz mieści tyle ikon, ile pozwala rozmiar + odstęp</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Włącz podgląd treści</string>
     <string name="app_content_preview_desc">Pokazuje grafiki filmów i seriali udostępnione przez podświetloną aplikację. Jeśli podgląd jest niedostępny, wyświetlana jest wybrana tapeta.</string>
     <string name="wizard_content_preview_help">Tylko aplikacje obsługujące podgląd treści mogą wyświetlać grafiki filmowe i telewizyjne po podświetleniu. W tym demo wykorzystano przykładową grafikę.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatyczne przełączanie na pełny ekran</string>
+    <string name="app_preview_auto_switch_disabled">Wył.</string>
     <string name="app_content_preview_trailers">Odtwarzaj zwiastuny</string>
     <string name="app_content_preview_mute">Wycisz zwiastuny</string>
     <string name="app_content_preview_mute_desc">Wycisza automatycznie odtwarzane zwiastuny. Zwiastuny uruchomione przyciskiem OK są odtwarzane z dźwiękiem.</string>

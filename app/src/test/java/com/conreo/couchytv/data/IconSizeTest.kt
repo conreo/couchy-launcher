@@ -4,6 +4,7 @@ import androidx.compose.ui.unit.dp
 import com.conreo.couchytv.ui.GAP_SIZES
 import com.conreo.couchytv.ui.GroupedAppsSideInset
 import com.conreo.couchytv.ui.fitDockRow
+import com.conreo.couchytv.ui.fixedDockPeekHeight
 import com.conreo.couchytv.ui.fitRow
 import com.conreo.couchytv.ui.iconCardWidth
 import org.junit.Assert.assertEquals
@@ -23,6 +24,28 @@ class IconSizeTest {
                 assertEquals(gridCompact + 1, gridExtraSmall)
             }
         }
+    }
+
+    @Test fun fixedDockUsesTheSameSizingAndSurvivesBackup() {
+        val width = 1280.dp
+        val gap = 10.dp
+        assertEquals(
+            iconCardWidth(ICON_SCALE_EXTRA_SMALL, LAYOUT_DOCK, width, gap),
+            iconCardWidth(ICON_SCALE_EXTRA_SMALL, LAYOUT_FIXED_DOCK, width, gap),
+        )
+        val layout = LauncherConfig(layout = LAYOUT_FIXED_DOCK, glassTintPercent = 40, fixedDockOverflowPercent = 50)
+        assertEquals(layout, ConfigBackup.decode(ConfigBackup.encode(layout)))
+    }
+
+    @Test fun fixedDockOverflowSizesMatchTheSelectedFractionOfTheBanner() {
+        val width = 160.dp
+        val heights = listOf(9f, 18f, 27f, 45f, 90f)
+        FIXED_DOCK_OVERFLOW_LEVELS.zip(heights).forEach { (percent, height) ->
+            assertEquals(height, fixedDockPeekHeight(width, percent).value, 0.001f)
+        }
+        assertEquals(9.dp, fixedDockPeekHeight(width, -1))
+        val olderBackup = """{"layout":3,"categories":[{"id":"apps","name":"Apps"}]}"""
+        assertEquals(10, ConfigBackup.decode(olderBackup).fixedDockOverflowPercent)
     }
 
     @Test fun savedSizeStepsRetainTheirOriginalWidths() {

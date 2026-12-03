@@ -145,9 +145,12 @@
     <string name="mode_carousel">캐러셀</string>
     <string name="mode_grid">그리드</string>
     <string name="mode_dock">독</string>
+    <string name="mode_fixed_dock">고정 도크</string>
+    <string name="fixed_dock_overflow">고정 도크의 인접 행 표시 범위</string>
     <string name="mode_carousel_desc">선택 위치 고정 — 아이콘이 아래로 스크롤</string>
     <string name="mode_grid_desc">모든 아이콘이 화면에 표시 — 선택이 이동</string>
     <string name="mode_dock_desc">하단 플로팅 독 — 아래 키로 흐린 배경 위에 확장</string>
+    <string name="mode_fixed_dock_desc">화면 하단의 앱 행을 위나 아래로 이동합니다.</string>
     <string name="section_elements">요소</string>
     <string name="section_names_label">섹션 이름</string>
     <string name="section_size">크기 — 각 행에는 크기 + 간격이 허용하는 만큼 아이콘이 표시됩니다</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">앱 콘텐츠 미리보기 켜기</string>
     <string name="app_content_preview_desc">강조 표시된 앱이 제공하는 영화와 TV 프로그램 이미지를 표시합니다. 미리보기가 없으면 선택한 배경화면이 유지됩니다.</string>
     <string name="wizard_content_preview_help">콘텐츠 미리보기를 지원하는 앱만 강조표시된 영화 및 TV 작품을 표시할 수 있습니다. 이 데모에서는 샘플 아트워크를 사용합니다.</string>
+    <string name="app_preview_full_screen_auto_switch">전체 화면 자동 전환</string>
+    <string name="app_preview_auto_switch_disabled">끄기</string>
     <string name="app_content_preview_trailers">예고편 재생</string>
     <string name="app_content_preview_mute">예고편 음소거</string>
     <string name="app_content_preview_mute_desc">자동 재생되는 예고편의 소리를 끕니다. 확인 버튼으로 시작한 예고편은 소리와 함께 재생됩니다.</string>

@@ -89,7 +89,7 @@ object ConfigBackup {
             require(config.weatherLat.isFinite() && config.weatherLon.isFinite())
         }
         val password = fields["smbPassword"]?.takeUnless { it is JsonNull }?.let {
-            require(it is JsonPrimitive && it.isString && config.smbSetup?.isValid() == true) {
+            require(it is JsonPrimitive && it.isString && config.smbSetup?.isStorable() == true) {
                 "Invalid SMB credentials in backup"
             }
             it.content

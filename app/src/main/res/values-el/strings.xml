@@ -145,9 +145,12 @@
     <string name="mode_carousel">Καρουζέλ</string>
     <string name="mode_grid">Πλέγμα</string>
     <string name="mode_dock">Αποβάθρα</string>
+    <string name="mode_fixed_dock">Σταθερή γραμμή εφαρμογών</string>
+    <string name="fixed_dock_overflow">Προεπισκόπηση γειτονικών σειρών στη σταθερή γραμμή εφαρμογών</string>
     <string name="mode_carousel_desc">Η επιλογή παραμένει σταθερή — τα εικονίδια μετακινούνται κάτω από αυτήν</string>
     <string name="mode_grid_desc">Όλα τα εικονίδια που περιέχονται στην οθόνη — η επιλογή μετακινείται</string>
     <string name="mode_dock_desc">Πλωτή βάση στο κάτω μέρος — Επεκτείνεται προς τα κάτω πάνω από μια θολή ταπετσαρία</string>
+    <string name="mode_fixed_dock_desc">Μετακινηθείτε προς τα πάνω ή προς τα κάτω στις σειρές εφαρμογών στο κάτω μέρος της οθόνης.</string>
     <string name="section_elements">Στοιχεία</string>
     <string name="section_names_label">Ονόματα τμημάτων</string>
     <string name="section_size">Μέγεθος — οι σειρές χωρούν όσα εικονίδια επιτρέπουν το μέγεθος + το διάστημα</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Ενεργοποίηση προεπισκόπησης περιεχομένου εφαρμογής</string>
     <string name="app_content_preview_desc">Εμφάνιση καλλιτεχνικών ταινιών και τηλεοπτικών έργων που μοιράζονται η επισημασμένη εφαρμογή. Η επιλεγμένη ταπετσαρία σας παραμένει ορατή όταν δεν είναι διαθέσιμη προεπισκόπηση.</string>
     <string name="wizard_content_preview_help">Μόνο οι εφαρμογές που υποστηρίζουν προεπισκοπήσεις περιεχομένου μπορούν να εμφανίζουν έργα τέχνης ταινιών και τηλεόρασης όταν επισημαίνονται. Αυτή η επίδειξη χρησιμοποιεί δείγματα έργων τέχνης.</string>
+    <string name="app_preview_full_screen_auto_switch">Αυτόματη μετάβαση σε πλήρη οθόνη</string>
+    <string name="app_preview_auto_switch_disabled">Απενεργοποίηση</string>
     <string name="app_content_preview_trailers">Παίξτε τρέιλερ</string>
     <string name="app_content_preview_mute">Σίγαση τρέιλερ</string>
     <string name="app_content_preview_mute_desc">Σίγαση τρέιλερ που παίζουν αυτόματα. Τα τρέιλερ που ξεκινάτε με το OK παίζουν με ήχο.</string>

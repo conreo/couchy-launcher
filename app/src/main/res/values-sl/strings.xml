@@ -145,9 +145,12 @@
     <string name="mode_carousel">Vrtiljak</string>
     <string name="mode_grid">Mreža</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Fiksna dok</string>
+    <string name="fixed_dock_overflow">Predogled sosednjih vrstic fiksnega doka</string>
     <string name="mode_carousel_desc">Izbira ostane nespremenjena — ikone se pomikajo pod njo</string>
     <string name="mode_grid_desc">Vse ikone na zaslonu — izbor se premika</string>
     <string name="mode_dock_desc">Plavajoča dok na dnu — navzdol se razširi čez zamegljeno ozadje</string>
+    <string name="mode_fixed_dock_desc">Pomaknite se navzgor ali navzdol po vrsticah aplikacij na dnu zaslona.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Imena razdelkov</string>
     <string name="section_size">Velikost — vrstice se prilegajo toliko ikon, kolikor dovoljujeta velikost in razmik</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Omogoči predogled vsebine aplikacije</string>
     <string name="app_content_preview_desc">Pokaži filmsko in televizijsko umetniško delo, ki ga deli označena aplikacija. Vaše izbrano ozadje ostane vidno, ko predogled ni na voljo.</string>
     <string name="wizard_content_preview_help">Samo aplikacije, ki podpirajo predogled vsebine, lahko prikažejo slike filmov in TV, ko so označene. Ta predstavitev uporablja vzorčno umetniško delo.</string>
+    <string name="app_preview_full_screen_auto_switch">Samodejni preklop na celoten zaslon</string>
+    <string name="app_preview_auto_switch_disabled">Izključeno</string>
     <string name="app_content_preview_trailers">Predvajaj napovednike</string>
     <string name="app_content_preview_mute">Utišaj napovednike</string>
     <string name="app_content_preview_mute_desc">Utiša napovednike, ki se predvajajo samodejno. Napovedniki, ki jih začnete z OK, se predvajajo z zvokom.</string>

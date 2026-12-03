@@ -145,9 +145,12 @@
     <string name="mode_carousel">Băng chuyền</string>
     <string name="mode_grid">Lưới</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Dock cố định</string>
+    <string name="fixed_dock_overflow">Xem trước các hàng cạnh dock cố định</string>
     <string name="mode_carousel_desc">Lựa chọn cố định — biểu tượng cuộn bên dưới</string>
     <string name="mode_grid_desc">Tất cả biểu tượng trên màn hình — lựa chọn di chuyển</string>
     <string name="mode_dock_desc">Dock nổi ở dưới — Xuống mở rộng trên nền mờ</string>
+    <string name="mode_fixed_dock_desc">Di chuyển lên hoặc xuống qua các hàng ứng dụng ở cuối màn hình.</string>
     <string name="section_elements">Thành phần</string>
     <string name="section_names_label">Tên mục</string>
     <string name="section_size">Kích thước — mỗi hàng chứa nhiều biểu tượng nhất có thể theo kích thước + khoảng cách</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Bật xem trước nội dung</string>
     <string name="app_content_preview_desc">Hiển thị ảnh phim và chương trình TV do ứng dụng đang được tô sáng chia sẻ. Hình nền đã chọn vẫn hiển thị khi không có nội dung xem trước.</string>
     <string name="wizard_content_preview_help">Chỉ những ứng dụng hỗ trợ xem trước nội dung mới có thể hiển thị tác phẩm nghệ thuật phim và chương trình truyền hình khi được đánh dấu. Bản demo này sử dụng tác phẩm nghệ thuật mẫu.</string>
+    <string name="app_preview_full_screen_auto_switch">Tự động chuyển sang toàn màn hình</string>
+    <string name="app_preview_auto_switch_disabled">Tắt</string>
     <string name="app_content_preview_trailers">Phát đoạn giới thiệu</string>
     <string name="app_content_preview_mute">Tắt tiếng đoạn giới thiệu</string>
     <string name="app_content_preview_mute_desc">Tắt tiếng đoạn giới thiệu tự động phát. Đoạn giới thiệu bạn mở bằng nút OK sẽ phát có tiếng.</string>

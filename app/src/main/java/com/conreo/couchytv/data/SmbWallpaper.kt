@@ -116,6 +116,7 @@ internal object SmbProfiles {
             file.failWrite(stream)
             throw error
         }
+        if (!file.readFully().contentEquals(encrypted)) throw IOException("Could not commit SMB credentials")
     }
 
     @Synchronized

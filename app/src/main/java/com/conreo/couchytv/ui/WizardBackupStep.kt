@@ -135,7 +135,7 @@ internal fun WizardBackupStep(
     Text(stringResource(if (restoring) R.string.item_load_config else R.string.wizard_review_backup), style = MaterialTheme.typography.titleLarge)
     if (!restoring) {
         Text(stringResource(R.string.wizard_backup_help), style = MaterialTheme.typography.bodyMedium)
-        val mode = listOf(R.string.mode_carousel, R.string.mode_grid, R.string.mode_dock)
+        val mode = HomeLayoutLabels
         val wallpaper = when {
             config.useBuiltinAerials -> R.string.builtin_aerials
             config.useVideoWallpaper -> R.string.pick_video

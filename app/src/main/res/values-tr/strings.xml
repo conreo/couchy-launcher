@@ -145,9 +145,12 @@
     <string name="mode_carousel">Döngü</string>
     <string name="mode_grid">Izgara</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Sabit Dock</string>
+    <string name="fixed_dock_overflow">Sabit Dock yanındaki satırların önizlemesi</string>
     <string name="mode_carousel_desc">Seçim sabit kalır — simgeler altında kayar</string>
     <string name="mode_grid_desc">Tüm simgeler ekranda — seçim hareket eder</string>
     <string name="mode_dock_desc">Altta yüzen dock — Aşağı, bulanık duvar kağıdı üzerinde genişletir</string>
+    <string name="mode_fixed_dock_desc">Ekranın altındaki uygulama satırlarında yukarı veya aşağı hareket edin.</string>
     <string name="section_elements">Öğeler</string>
     <string name="section_names_label">Bölüm adları</string>
     <string name="section_size">Boyut — her satır, boyut + aralığın izin verdiği kadar simge sığdırır</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Önizlemeyi etkinleştir</string>
     <string name="app_content_preview_desc">Vurgulanan uygulamanın paylaştığı film ve dizi görsellerini gösterir. Önizleme yoksa seçtiğiniz duvar kâğıdı görünür.</string>
     <string name="wizard_content_preview_help">Yalnızca içerik önizlemelerini destekleyen uygulamalar, vurgulandığında film ve TV çizimlerini gösterebilir. Bu demoda örnek sanat eserleri kullanılmaktadır.</string>
+    <string name="app_preview_full_screen_auto_switch">Otomatik tam ekrana geçiş</string>
+    <string name="app_preview_auto_switch_disabled">Kapalı</string>
     <string name="app_content_preview_trailers">Fragmanları oynat</string>
     <string name="app_content_preview_mute">Fragmanların sesini kapat</string>
     <string name="app_content_preview_mute_desc">Otomatik oynatılan fragmanların sesini kapatır. Tamam düğmesiyle başlattığınız fragmanlar sesli oynatılır.</string>

@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Nakapirming dock</string>
+    <string name="fixed_dock_overflow">Preview ng mga katabing row sa nakapirming dock</string>
     <string name="mode_carousel_desc">Nananatiling maayos ang pagpili — ang mga icon ay nag-scroll sa ilalim nito</string>
     <string name="mode_grid_desc">Lahat ng mga icon na nasa screen — gumagalaw ang pagpili</string>
     <string name="mode_dock_desc">Lumulutang na pantalan sa ibaba — Lumalawak ang pababa sa isang blur na wallpaper</string>
+    <string name="mode_fixed_dock_desc">Ilipat pataas o pababa sa mga row ng app sa ibaba ng screen.</string>
     <string name="section_elements">Mga elemento</string>
     <string name="section_names_label">Mga pangalan ng seksyon</string>
     <string name="section_size">Sukat — ang mga hilera ay magkasya sa pinakamaraming icon hangga\'t pinapayagan ng laki + puwang</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">I-enable ang preview ng content ng app</string>
     <string name="app_content_preview_desc">Ipakita ang pelikula at TV artwork na ibinahagi ng naka-highlight na app. Mananatiling nakikita ang iyong napiling wallpaper kapag walang available na preview.</string>
     <string name="wizard_content_preview_help">Ang mga app lang na sumusuporta sa mga preview ng content ang makakapagpakita ng movie at TV artwork kapag naka-highlight. Gumagamit ang demo na ito ng sample na likhang sining.</string>
+    <string name="app_preview_full_screen_auto_switch">Awtomatikong lumipat sa full screen</string>
+    <string name="app_preview_auto_switch_disabled">Naka-off</string>
     <string name="app_content_preview_trailers">Maglaro ng mga trailer</string>
     <string name="app_content_preview_mute">I-mute ang mga trailer</string>
     <string name="app_content_preview_mute_desc">I-mute ang mga trailer na awtomatikong nagpe-play. Naglalaro nang may tunog ang mga trailer na sinimulan mo sa OK.</string>

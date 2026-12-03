@@ -145,9 +145,12 @@
     <string name="mode_carousel">دائري</string>
     <string name="mode_grid">شبكي</string>
     <string name="mode_dock">رصيف</string>
+    <string name="mode_fixed_dock">شريط تطبيقات ثابت</string>
+    <string name="fixed_dock_overflow">معاينة الصفوف المجاورة لشريط التطبيقات الثابت</string>
     <string name="mode_carousel_desc">يبقى التحديد ثابتًا — تتحرك الأيقونات أسفله</string>
     <string name="mode_grid_desc">جميع الأيقونات على الشاشة — التحديد هو الذي يتحرك</string>
     <string name="mode_dock_desc">رصيف عائم في الأسفل — الأسفل يوسع فوق خلفية ضبابية</string>
+    <string name="mode_fixed_dock_desc">انتقل لأعلى أو لأسفل خلال صفوف التطبيقات الموجودة أسفل الشاشة.</string>
     <string name="section_elements">العناصر</string>
     <string name="section_names_label">أسماء الأقسام</string>
     <string name="section_size">الحجم — كل صف يتسع لأكبر عدد من الأيقونات حسب الحجم + التباعد</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">تفعيل معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_desc">عرض صور الأفلام والمسلسلات التي يشاركها التطبيق المحدد. تظل الخلفية المختارة ظاهرة عند عدم توفر معاينة.</string>
     <string name="wizard_content_preview_help">يمكن للتطبيقات التي تدعم معاينات المحتوى فقط عرض الأفلام والأعمال الفنية التلفزيونية عند تمييزها. يستخدم هذا العرض التوضيحي عينة من الأعمال الفنية.</string>
+    <string name="app_preview_full_screen_auto_switch">التبديل التلقائي إلى ملء الشاشة</string>
+    <string name="app_preview_auto_switch_disabled">إيقاف</string>
     <string name="app_content_preview_trailers">تشغيل المقاطع الدعائية</string>
     <string name="app_content_preview_mute">كتم صوت المقاطع الدعائية</string>
     <string name="app_content_preview_mute_desc">يكتم صوت المقاطع الدعائية التي تبدأ تلقائيًا. تُشغَّل المقاطع التي تبدأها بزر موافق بالصوت.</string>

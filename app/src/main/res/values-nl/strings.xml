@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carrousel</string>
     <string name="mode_grid">Raster</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Vast dok</string>
+    <string name="fixed_dock_overflow">Voorbeeld van rijen naast het vaste dok</string>
     <string name="mode_carousel_desc">Selectie blijft vast — de pictogrammen scrollen eronder</string>
     <string name="mode_grid_desc">Alle pictogrammen op het scherm — de selectie beweegt</string>
     <string name="mode_dock_desc">Zwevend dock onderaan — Omlaag vouwt uit over een wazige achtergrond</string>
+    <string name="mode_fixed_dock_desc">Beweeg omhoog of omlaag door app-rijen onder aan het scherm.</string>
     <string name="section_elements">Elementen</string>
     <string name="section_names_label">Sectienamen</string>
     <string name="section_size">Grootte — elke rij past zoveel pictogrammen als grootte + afstand toelaten</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Voorbeelden inschakelen</string>
     <string name="app_content_preview_desc">Toont beelden van films en series die de gemarkeerde app deelt. Zonder voorbeeld blijft de gekozen achtergrond zichtbaar.</string>
     <string name="wizard_content_preview_help">Alleen apps die inhoudsvoorbeelden ondersteunen, kunnen film- en tv-illustraties weergeven wanneer deze zijn gemarkeerd. Deze demo maakt gebruik van voorbeeldillustraties.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatisch naar volledig scherm</string>
+    <string name="app_preview_auto_switch_disabled">Uit</string>
     <string name="app_content_preview_trailers">Trailers afspelen</string>
     <string name="app_content_preview_mute">Trailergeluid dempen</string>
     <string name="app_content_preview_mute_desc">Dempt trailers die automatisch worden afgespeeld. Trailers die je met OK start, worden met geluid afgespeeld.</string>

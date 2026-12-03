@@ -1,11 +1,40 @@
 package com.conreo.couchytv.data
 
+import okhttp3.HttpUrl.Companion.toHttpUrl
+
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.*
 import org.junit.Test
 
 class CinemetaTest {
+    @Test fun confirmsTitleOnlyMatchesAcrossBothCatalogs() {
+        val imdbId = "tt39149971"
+        assertEquals(imdbId, resolvePreviewTitleId(imdbId, imdbId, year = null))
+        assertNull(resolvePreviewTitleId(imdbId, null, year = null))
+        assertNull(resolvePreviewTitleId(null, imdbId, year = null))
+        assertNull(resolvePreviewTitleId(imdbId, "tt1000000", year = null))
+        assertEquals(imdbId, resolvePreviewTitleId(null, imdbId, year = 2026))
+    }
+
+    @Test fun followsCinemetaMigrationForTheSameRequest() {
+        val path = "/meta/series/tt43364795.json"
+        val original = "https://v3-cinemeta.strem.io$path".toHttpUrl()
+        val target = "https://cinemeta-live.strem.io$path"
+        assertEquals(target, cinemetaRedirect(original, 307, target)?.toString())
+        assertNull(cinemetaRedirect(original, 200, target))
+        listOf(
+            "https://example.com$path",
+            "http://cinemeta-live.strem.io$path",
+            "https://user@cinemeta-live.strem.io$path",
+            "https://cinemeta-live.strem.io:8443$path",
+            "https://cinemeta-live.strem.io/meta/series/tt0000000.json",
+            "https://cinemeta-live.strem.io$path?extra=1",
+        ).forEach { assertNull(cinemetaRedirect(original, 307, it)) }
+        assertNull(cinemetaRedirect(target.toHttpUrl(), 307, target))
+    }
+
+
     @Test fun requestsTheLargeVariantOnlyForRecognizedMetaHubBackdrops() {
         assertEquals("https://images.metahub.space/background/large/tt0000001/img",
             cinemetaLargeBackdrop("https://images.metahub.space/background/medium/tt0000001/img"))

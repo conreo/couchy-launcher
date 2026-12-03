@@ -145,9 +145,12 @@
     <string name="mode_carousel">karusel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">dok</string>
+    <string name="mode_fixed_dock">Dok tetap</string>
+    <string name="fixed_dock_overflow">Pratonton baris bersebelahan dok tetap</string>
     <string name="mode_carousel_desc">Pemilihan kekal tetap — ikon tatal di bawahnya</string>
     <string name="mode_grid_desc">Semua ikon yang terkandung pada skrin — pilihan bergerak</string>
     <string name="mode_dock_desc">Dok terapung di bahagian bawah — Bawah mengembang pada kertas dinding yang kabur</string>
+    <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris apl di bahagian bawah skrin.</string>
     <string name="section_elements">elemen</string>
     <string name="section_names_label">Nama bahagian</string>
     <string name="section_size">Saiz — baris muat seberapa banyak ikon yang dibenarkan oleh saiz + jarak</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Dayakan pratonton kandungan apl</string>
     <string name="app_content_preview_desc">Tunjukkan karya seni filem dan TV yang dikongsi oleh apl yang diserlahkan. Kertas dinding pilihan anda kekal kelihatan apabila tiada pratonton tersedia.</string>
     <string name="wizard_content_preview_help">Hanya apl yang menyokong pratonton kandungan boleh memaparkan filem dan karya seni TV apabila diserlahkan. Demo ini menggunakan contoh karya seni.</string>
+    <string name="app_preview_full_screen_auto_switch">Tukar ke skrin penuh secara automatik</string>
+    <string name="app_preview_auto_switch_disabled">Mati</string>
     <string name="app_content_preview_trailers">Main treler</string>
     <string name="app_content_preview_mute">Redamkan treler</string>
     <string name="app_content_preview_mute_desc">Membisukan treler yang dimainkan secara automatik. Treler yang anda mulakan dengan OK dimainkan dengan bunyi.</string>

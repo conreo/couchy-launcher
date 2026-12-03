@@ -145,9 +145,12 @@
     <string name="mode_carousel">Qalabka loo yaqaan \'Carousel\'</string>
     <string name="mode_grid">Shabakadda</string>
     <string name="mode_dock">Dekedda</string>
+    <string name="mode_fixed_dock">Saf barnaamij oo go’an</string>
+    <string name="fixed_dock_overflow">Muuqaalka safafka ku xiga safka barnaamijyada ee go’an</string>
     <string name="mode_carousel_desc">Xulashada waa la xalliyaa — calaamadaha hoos u scroll</string>
     <string name="mode_grid_desc">Dhammaan calaamadaha ku jira shaashadda — doorashada dhaqaaqo</string>
     <string name="mode_dock_desc">Dock dabaasha ah ee hoose — hoos u ballaariyo ka badan warqad dufcad madow</string>
+    <string name="mode_fixed_dock_desc">Kor ama hoos ugu dhaqaaq safafka abka ee hoose ee shaashadda.</string>
     <string name="section_elements">Waxyaabaha</string>
     <string name="section_names_label">Magacyada qaybaha</string>
     <string name="section_size">Size — safka ku haboon sida badan oo icon sida size + kala duwan u oggolaanaya</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Hagaajinta aragtida hore ee content app</string>
     <string name="app_content_preview_desc">Muuji muuqaalka filimada iyo TV-ga ee ay wadaagaan barnaamijka la soo bandhigay. Warqadda duubista aad dooratay waxay sii ahaaneysaa mid la arki karo marka aysan jirin aragti hore.</string>
     <string name="wizard_content_preview_help">Kaliya abka taageera tusmooyinka nuxurka ayaa muujin kara farshaxanka filimada iyo TV-ga marka la iftiimiyo. Muujintani waxay isticmaashaa farshaxan muunad ah.</string>
+    <string name="app_preview_full_screen_auto_switch">Si toos ah ugu beddel shaashad buuxda</string>
+    <string name="app_preview_auto_switch_disabled">Isku day</string>
     <string name="app_content_preview_trailers">Daawooyinka ciyaarta</string>
     <string name="app_content_preview_mute">Qalabka lagu raaco</string>
     <string name="app_content_preview_mute_desc">Waxay aamusiisaa muuqaallada hordhaca ah ee si toos ah u ciyaara. Kuwa aad ku bilowdo OK waxay ku ciyaaraan cod.</string>

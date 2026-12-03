@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karuseli</string>
     <string name="mode_grid">Rrjeti</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Dok i fiksuar</string>
+    <string name="fixed_dock_overflow">Pamje paraprake e rreshtave pranë dokut të fiksuar</string>
     <string name="mode_carousel_desc">Zgjedhja mbetet e fiksuar - ikonat lëvizin poshtë saj</string>
     <string name="mode_grid_desc">Të gjitha ikonat që gjenden në ekran — zgjedhja lëviz</string>
     <string name="mode_dock_desc">Dok lundrues në fund — Poshtë zgjerohet mbi një sfond të paqartë</string>
+    <string name="mode_fixed_dock_desc">Lëvizni lart ose poshtë nëpër rreshtat e aplikacioneve në fund të ekranit.</string>
     <string name="section_elements">Elementet</string>
     <string name="section_names_label">Emrat e seksioneve</string>
     <string name="section_size">Madhësia - rreshtat përshtaten me aq ikona sa lejojnë madhësia + hapësira</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Aktivizo pamjen paraprake të përmbajtjes së aplikacionit</string>
     <string name="app_content_preview_desc">Shfaq vepra artistike filmash dhe televizive të ndara nga aplikacioni i theksuar. Imazhi i zgjedhur i sfondit mbetet i dukshëm kur nuk ka pamje paraprake.</string>
     <string name="wizard_content_preview_help">Vetëm aplikacionet që mbështesin pamjet paraprake të përmbajtjes mund të shfaqin vepra artistike të filmave dhe TV kur theksohen. Kjo demonstrim përdor mostrën e veprave artistike.</string>
+    <string name="app_preview_full_screen_auto_switch">Kalimi automatik në ekran të plotë</string>
+    <string name="app_preview_auto_switch_disabled">Joaktiv</string>
     <string name="app_content_preview_trailers">Luaj rimorkio</string>
     <string name="app_content_preview_mute">Heshti rimorkiot</string>
     <string name="app_content_preview_mute_desc">Hesht trailerat që luhen automatikisht. Trailerat që filloni me OK luhen me zë.</string>

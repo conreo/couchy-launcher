@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carrusel</string>
     <string name="mode_grid">Cuadrícula</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Dock fijo</string>
+    <string name="fixed_dock_overflow">Vista previa de filas del dock fijo</string>
     <string name="mode_carousel_desc">La selección permanece fija — los iconos se desplazan debajo</string>
     <string name="mode_grid_desc">Todos los iconos en pantalla — la selección se mueve</string>
     <string name="mode_dock_desc">Dock flotante abajo — Abajo expande sobre fondo difuminado</string>
+    <string name="mode_fixed_dock_desc">Muévase hacia arriba o hacia abajo por las filas de aplicaciones en la parte inferior de la pantalla.</string>
     <string name="section_elements">Elementos</string>
     <string name="section_names_label">Nombres de sección</string>
     <string name="section_size">Tamaño — cada fila cabe tantos iconos como tamaño + espaciado permitan</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Activar la vista previa</string>
     <string name="app_content_preview_desc">Muestra imágenes de películas y series que comparte la app resaltada. Si no hay vista previa, se mantiene el fondo elegido.</string>
     <string name="wizard_content_preview_help">Solo las aplicaciones que admiten vistas previas de contenido pueden mostrar ilustraciones de películas y programas de televisión cuando están resaltadas. Esta demostración utiliza ilustraciones de muestra.</string>
+    <string name="app_preview_full_screen_auto_switch">Cambio automático a pantalla completa</string>
+    <string name="app_preview_auto_switch_disabled">Apagado</string>
     <string name="app_content_preview_trailers">Reproducir tráilers</string>
     <string name="app_content_preview_mute">Silenciar tráilers</string>
     <string name="app_content_preview_mute_desc">Silencia los tráileres que se reproducen automáticamente. Los que inicies con OK se reproducen con sonido.</string>

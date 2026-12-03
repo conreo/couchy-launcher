@@ -145,9 +145,12 @@
     <string name="mode_carousel">轮播</string>
     <string name="mode_grid">网格</string>
     <string name="mode_dock">停靠栏</string>
+    <string name="mode_fixed_dock">固定停靠栏</string>
+    <string name="fixed_dock_overflow">固定停靠栏相邻行的显示范围</string>
     <string name="mode_carousel_desc">选中项保持固定 — 图标在其下方滚动</string>
     <string name="mode_grid_desc">所有图标显示在屏幕内 — 选中项移动</string>
     <string name="mode_dock_desc">底部浮动停靠栏 — 按下键展开到模糊壁纸上方</string>
+    <string name="mode_fixed_dock_desc">在屏幕底部的应用程序行中向上或向下移动。</string>
     <string name="section_elements">元素</string>
     <string name="section_names_label">分类名称</string>
     <string name="section_size">大小 — 每行显示尽可能多的图标</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">启用应用内容预览</string>
     <string name="app_content_preview_desc">显示当前高亮应用分享的影视图片。没有预览时，仍显示所选壁纸。</string>
     <string name="wizard_content_preview_help">只有支持内容预览的应用程序才能在突出显示时显示电影和电视艺术作品。该演示使用示例图稿。</string>
+    <string name="app_preview_full_screen_auto_switch">自动切换到全屏</string>
+    <string name="app_preview_auto_switch_disabled">关闭</string>
     <string name="app_content_preview_trailers">播放预告片</string>
     <string name="app_content_preview_mute">将预告片静音</string>
     <string name="app_content_preview_mute_desc">将自动播放的预告片静音。按确定键手动播放的预告片会有声音。</string>

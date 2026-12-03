@@ -145,9 +145,12 @@
     <string name="mode_carousel">କାରୁସେଲ୍ |</string>
     <string name="mode_grid">ଗ୍ରୀଡ୍</string>
     <string name="mode_dock">ଡକ୍ |</string>
+    <string name="mode_fixed_dock">ସ୍ଥିର ଡକ୍</string>
+    <string name="fixed_dock_overflow">ସ୍ଥିର ଡକ୍‌ର ପାଖ ଧାଡ଼ିଗୁଡ଼ିକର ପୂର୍ବାବଲୋକନ</string>
     <string name="mode_carousel_desc">ଚୟନ ସ୍ଥିର ରହିଥାଏ - ଆଇକନ୍ଗୁଡ଼ିକ ଏହା ତଳେ ସ୍କ୍ରୋଲ୍ କରେ |</string>
     <string name="mode_grid_desc">ସ୍କ୍ରିନରେ ଥିବା ସମସ୍ତ ଆଇକନ୍ - ଚୟନ ଗତି କରେ |</string>
     <string name="mode_dock_desc">ତଳ ଭାଗରେ ଭାସମାନ ଡକ୍ - ଏକ ଅସ୍ପଷ୍ଟ ୱାଲପେପର ଉପରେ ଡାଉନ୍ ବିସ୍ତାର ହୁଏ |</string>
+    <string name="mode_fixed_dock_desc">ସ୍କ୍ରିନ୍ ତଳେ ଥିବା ଆପ୍ ଧାଡି ମାଧ୍ୟମରେ ଉପରକୁ କିମ୍ବା ତଳକୁ ଯାଆନ୍ତୁ |</string>
     <string name="section_elements">ଉପାଦାନଗୁଡିକ</string>
     <string name="section_names_label">ବିଭାଗ ନାମଗୁଡିକ</string>
     <string name="section_size">ଆକାର - ଧାଡିଗୁଡ଼ିକ ଆକାର + ବ୍ୟବଧାନ ଅନୁମତି ଦେବା ପରି ଧାଡିଗୁଡ଼ିକ ଫିଟ୍ ହୁଏ |</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">ଆପ୍ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="app_content_preview_desc">ହାଇଲାଇଟ୍ ହୋଇଥିବା ଆପ୍ ଦ୍ୱାରା ଅଂଶୀଦାର ହୋଇଥିବା ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକୃତି ଦେଖାନ୍ତୁ | କ selected ଣସି ପୂର୍ବାବଲୋକନ ଉପଲବ୍ଧ ନହେବାବେଳେ ଆପଣଙ୍କର ମନୋନୀତ ୱାଲପେପର ଦୃଶ୍ୟମାନ ରହିଥାଏ |</string>
     <string name="wizard_content_preview_help">କେବଳ ଆପ୍ ଯାହା ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନକୁ ସମର୍ଥନ କରେ, ହାଇଲାଇଟ୍ ହେବାବେଳେ ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକ work ଶଳ ପ୍ରଦର୍ଶନ କରିପାରିବ | ଏହି ଡେମୋ ନମୁନା ଚିତ୍ରକଳା ବ୍ୟବହାର କରେ |</string>
+    <string name="app_preview_full_screen_auto_switch">ସ୍ୱୟଂଚାଳିତ ଭାବେ ପୂର୍ଣ୍ଣ ପରଦାକୁ ଯାଆନ୍ତୁ</string>
+    <string name="app_preview_auto_switch_disabled">ବନ୍ଦ</string>
     <string name="app_content_preview_trailers">ଟ୍ରେଲର୍ ଚଲାନ୍ତୁ |</string>
     <string name="app_content_preview_mute">ନିରବ ଟ୍ରେଲରଗୁଡିକ |</string>
     <string name="app_content_preview_mute_desc">ସ୍ୱୟଂଚାଳିତ ଭାବରେ ଖେଳୁଥିବା ଟ୍ରେଲରଗୁଡ଼ିକୁ ମ୍ୟୁଟ୍ କରନ୍ତୁ | ଆପଣ OK ସହିତ ଆରମ୍ଭ କରୁଥିବା ଟ୍ରେଲରଗୁଡିକ ଧ୍ୱନି ସହିତ ଖେଳ |</string>

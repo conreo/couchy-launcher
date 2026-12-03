@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karuselli</string>
     <string name="mode_grid">Ruudukko</string>
     <string name="mode_dock">Telakka</string>
+    <string name="mode_fixed_dock">Kiinteä telakka</string>
+    <string name="fixed_dock_overflow">Kiinteän telakan viereisten rivien esikatselu</string>
     <string name="mode_carousel_desc">Valinta pysyy kiinteänä - kuvakkeet vierivät sen alla</string>
     <string name="mode_grid_desc">Kaikki näytössä olevat kuvakkeet — valinta liikkuu</string>
     <string name="mode_dock_desc">Kelluva telakka alareunassa – Alaosa laajenee sumean taustakuvan päälle</string>
+    <string name="mode_fixed_dock_desc">Siirry ylös- tai alaspäin sovellusriveillä näytön alareunassa.</string>
     <string name="section_elements">Elementit</string>
     <string name="section_names_label">Osion nimet</string>
     <string name="section_size">Koko — rivit sopivat niin moneen kuvakkeeseen kuin koko + välit sallivat</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Ota sovelluksen sisällön esikatselu käyttöön</string>
     <string name="app_content_preview_desc">Näytä korostetun sovelluksen jakamat elokuva- ja TV-kuvat. Valitsemasi taustakuva pysyy näkyvissä, kun esikatselua ei ole saatavilla.</string>
     <string name="wizard_content_preview_help">Vain sisällön esikatselua tukevat sovellukset voivat näyttää elokuva- ja TV-kuvia korostettuina. Tässä esittelyssä käytetään esimerkkitaideteoksia.</string>
+    <string name="app_preview_full_screen_auto_switch">Automaattinen vaihto koko näyttöön</string>
+    <string name="app_preview_auto_switch_disabled">Pois päältä</string>
     <string name="app_content_preview_trailers">Toista trailereita</string>
     <string name="app_content_preview_mute">Mykistä trailerit</string>
     <string name="app_content_preview_mute_desc">Mykistää automaattisesti toistuvat trailerit. OK:lla aloittamasi trailerit soittavat äänellä.</string>

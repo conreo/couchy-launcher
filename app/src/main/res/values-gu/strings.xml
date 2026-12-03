@@ -145,9 +145,12 @@
     <string name="mode_carousel">હિંડોળા</string>
     <string name="mode_grid">ગ્રીડ</string>
     <string name="mode_dock">ડોક</string>
+    <string name="mode_fixed_dock">સ્થિર ડોક</string>
+    <string name="fixed_dock_overflow">સ્થિર ડોકની બાજુની પંક્તિઓનું પૂર્વાવલોકન</string>
     <string name="mode_carousel_desc">પસંદગી નિશ્ચિત રહે છે — ચિહ્નો તેની નીચે સ્ક્રોલ કરે છે</string>
     <string name="mode_grid_desc">સ્ક્રીન પર સમાયેલ બધા ચિહ્નો - પસંદગી આગળ વધે છે</string>
     <string name="mode_dock_desc">તળિયે ફ્લોટિંગ ડોક — અસ્પષ્ટ વૉલપેપર પર નીચે વિસ્તરે છે</string>
+    <string name="mode_fixed_dock_desc">સ્ક્રીનના તળિયે એપ્લિકેશન પંક્તિઓ દ્વારા ઉપર અથવા નીચે ખસેડો.</string>
     <string name="section_elements">તત્વો</string>
     <string name="section_names_label">વિભાગના નામો</string>
     <string name="section_size">કદ — પંક્તિઓ કદ + અંતર પરવાનગી આપે છે તેટલા ચિહ્નો ફિટ કરે છે</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">એપ્લિકેશન સામગ્રી પૂર્વાવલોકન સક્ષમ કરો</string>
     <string name="app_content_preview_desc">હાઇલાઇટ કરેલ એપ્લિકેશન દ્વારા શેર કરેલ મૂવી અને ટીવી આર્ટવર્ક બતાવો. જ્યારે કોઈ પૂર્વાવલોકન ઉપલબ્ધ ન હોય ત્યારે તમારું પસંદ કરેલ વૉલપેપર દૃશ્યમાન રહે છે.</string>
     <string name="wizard_content_preview_help">ફક્ત એપ્સ કે જે સામગ્રી પૂર્વાવલોકનોને સમર્થન આપે છે તે જ જ્યારે હાઇલાઇટ કરવામાં આવે ત્યારે મૂવી અને ટીવી આર્ટવર્ક બતાવી શકે છે. આ ડેમો નમૂના આર્ટવર્ક વાપરે છે.</string>
+    <string name="app_preview_full_screen_auto_switch">આપમેળે પૂર્ણ સ્ક્રીન પર જાઓ</string>
+    <string name="app_preview_auto_switch_disabled">બંધ</string>
     <string name="app_content_preview_trailers">ટ્રેલર વગાડો</string>
     <string name="app_content_preview_mute">ટ્રેલર્સને મ્યૂટ કરો</string>
     <string name="app_content_preview_mute_desc">આપમેળે ચાલતા ટ્રેલરને મ્યૂટ કરે છે. તમે OK થી શરૂ કરો છો તે ટ્રેલર અવાજ સાથે ચાલે છે.</string>

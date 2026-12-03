@@ -145,9 +145,12 @@
     <string name="mode_carousel">ਕੈਰੋਸਲ</string>
     <string name="mode_grid">ਗਰਿੱਡ</string>
     <string name="mode_dock">ਡੌਕ</string>
+    <string name="mode_fixed_dock">ਸਥਿਰ ਡੌਕ</string>
+    <string name="fixed_dock_overflow">ਸਥਿਰ ਡੌਕ ਦੀਆਂ ਨਾਲ ਲੱਗਦੀਆਂ ਕਤਾਰਾਂ ਦੀ ਝਲਕ</string>
     <string name="mode_carousel_desc">ਚੋਣ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ — ਆਈਕਾਨ ਇਸਦੇ ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰਦੇ ਹਨ</string>
     <string name="mode_grid_desc">ਸਕਰੀਨ ਉੱਤੇ ਮੌਜੂਦ ਸਾਰੇ ਆਈਕਨ — ਚੋਣ ਚਲਦੀ ਹੈ</string>
     <string name="mode_dock_desc">ਹੇਠਾਂ ਫਲੋਟਿੰਗ ਡੌਕ — ਧੁੰਦਲੇ ਵਾਲਪੇਪਰ ਉੱਤੇ ਹੇਠਾਂ ਫੈਲਦਾ ਹੈ</string>
+    <string name="mode_fixed_dock_desc">ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਐਪ ਕਤਾਰਾਂ ਰਾਹੀਂ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਜਾਓ।</string>
     <string name="section_elements">ਤੱਤ</string>
     <string name="section_names_label">ਸੈਕਸ਼ਨ ਦੇ ਨਾਮ</string>
     <string name="section_size">ਆਕਾਰ — ਕਤਾਰਾਂ ਜਿੰਨੇ ਜ਼ਿਆਦਾ ਆਈਕਨਾਂ ਨੂੰ ਆਕਾਰ + ਸਪੇਸਿੰਗ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੀਆਂ ਹਨ ਫਿੱਟ ਹੁੰਦੀਆਂ ਹਨ</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">ਐਪ ਸਮੱਗਰੀ ਪ੍ਰੀਵਿਊ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="app_content_preview_desc">ਉਜਾਗਰ ਕੀਤੀ ਐਪ ਦੁਆਰਾ ਸਾਂਝੀ ਕੀਤੀ ਫਿਲਮ ਅਤੇ ਟੀਵੀ ਆਰਟਵਰਕ ਦਿਖਾਓ। ਜਦੋਂ ਕੋਈ ਪੂਰਵਦਰਸ਼ਨ ਉਪਲਬਧ ਨਹੀਂ ਹੁੰਦਾ ਤਾਂ ਤੁਹਾਡਾ ਚੁਣਿਆ ਹੋਇਆ ਵਾਲਪੇਪਰ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।</string>
     <string name="wizard_content_preview_help">ਸਿਰਫ਼ ਉਹ ਐਪਸ ਜੋ ਸਮੱਗਰੀ ਪੂਰਵ-ਝਲਕ ਦਾ ਸਮਰਥਨ ਕਰਦੀਆਂ ਹਨ, ਉਜਾਗਰ ਕੀਤੇ ਜਾਣ \'ਤੇ ਮੂਵੀ ਅਤੇ ਟੀਵੀ ਆਰਟਵਰਕ ਦਿਖਾ ਸਕਦੀਆਂ ਹਨ। ਇਹ ਡੈਮੋ ਨਮੂਨਾ ਕਲਾਕਾਰੀ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।</string>
+    <string name="app_preview_full_screen_auto_switch">ਪੂਰੀ ਸਕ੍ਰੀਨ ’ਤੇ ਆਪਣੇ ਆਪ ਜਾਓ</string>
+    <string name="app_preview_auto_switch_disabled">ਬੰਦ</string>
     <string name="app_content_preview_trailers">ਟ੍ਰੇਲਰ ਚਲਾਓ</string>
     <string name="app_content_preview_mute">ਟ੍ਰੇਲਰ ਮਿਊਟ ਕਰੋ</string>
     <string name="app_content_preview_mute_desc">ਟ੍ਰੇਲਰ ਨੂੰ ਮਿਊਟ ਕਰਦਾ ਹੈ ਜੋ ਆਟੋਮੈਟਿਕ ਹੀ ਚਲਦੇ ਹਨ। ਟ੍ਰੇਲਰ ਜੋ ਤੁਸੀਂ OK ਨਾਲ ਸ਼ੁਰੂ ਕਰਦੇ ਹੋ, ਉਹ ਆਵਾਜ਼ ਨਾਲ ਖੇਡਦੇ ਹਨ।</string>

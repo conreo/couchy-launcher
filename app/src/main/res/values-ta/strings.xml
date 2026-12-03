@@ -145,9 +145,12 @@
     <string name="mode_carousel">கொணர்வி</string>
     <string name="mode_grid">கட்டம்</string>
     <string name="mode_dock">கப்பல்துறை</string>
+    <string name="mode_fixed_dock">நிலையான பயன்பாட்டுப் பட்டை</string>
+    <string name="fixed_dock_overflow">நிலையான பயன்பாட்டுப் பட்டையின் அருகிலுள்ள வரிசைகளின் முன்னோட்டம்</string>
     <string name="mode_carousel_desc">தேர்வு நிலையாக இருக்கும் - ஐகான்கள் அதன் கீழ் உருளும்</string>
     <string name="mode_grid_desc">திரையில் உள்ள அனைத்து ஐகான்களும் - தேர்வு நகர்கிறது</string>
     <string name="mode_dock_desc">கீழே மிதக்கும் கப்பல்துறை - மங்கலான வால்பேப்பரின் மேல் விரிவடைகிறது</string>
+    <string name="mode_fixed_dock_desc">திரையின் அடிப்பகுதியில் உள்ள பயன்பாட்டு வரிசைகள் வழியாக மேலே அல்லது கீழ் நோக்கி நகர்த்தவும்.</string>
     <string name="section_elements">கூறுகள்</string>
     <string name="section_names_label">பிரிவுகளின் பெயர்கள்</string>
     <string name="section_size">அளவு - அளவு + இடைவெளி அனுமதிக்கும் அளவுக்கு வரிசைகள் பல ஐகான்களுக்கு பொருந்தும்</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">பயன்பாட்டு உள்ளடக்க மாதிரிக்காட்சியை இயக்கவும்</string>
     <string name="app_content_preview_desc">ஹைலைட் செய்யப்பட்ட ஆப்ஸால் பகிரப்பட்ட திரைப்படம் மற்றும் டிவி கலைப்படைப்புகளைக் காட்டு. முன்னோட்டம் கிடைக்காதபோது நீங்கள் தேர்ந்தெடுத்த வால்பேப்பர் தெரியும்.</string>
     <string name="wizard_content_preview_help">உள்ளடக்க மாதிரிக்காட்சிகளை ஆதரிக்கும் ஆப்ஸ் மட்டுமே ஹைலைட் செய்யும்போது திரைப்படம் மற்றும் டிவி கலைப்படைப்புகளைக் காட்ட முடியும். இந்த டெமோ மாதிரி கலைப்படைப்புகளைப் பயன்படுத்துகிறது.</string>
+    <string name="app_preview_full_screen_auto_switch">முழுத் திரைக்கு தானாக மாறு</string>
+    <string name="app_preview_auto_switch_disabled">ஆஃப்</string>
     <string name="app_content_preview_trailers">டிரெய்லர்களை இயக்கவும்</string>
     <string name="app_content_preview_mute">டிரெய்லர்களை முடக்கு</string>
     <string name="app_content_preview_mute_desc">தானாக இயங்கும் டிரெய்லர்களை முடக்குகிறது. நீங்கள் OK என்று தொடங்கும் டிரெய்லர்கள் ஒலியுடன் இயங்கும்.</string>

@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">ຕາຂ່າຍໄຟຟ້າ</string>
     <string name="mode_dock">ທ່າເຮືອ</string>
+    <string name="mode_fixed_dock">ແຖບແອັບຄົງທີ່</string>
+    <string name="fixed_dock_overflow">ຕົວຢ່າງແຖວທີ່ຢູ່ຕິດກັບແຖບແອັບຄົງທີ່</string>
     <string name="mode_carousel_desc">ການ​ເລືອກ​ຄົງ​ຄົງ​ທີ່ — ຮູບ​ສັນ​ຍາ​ລັກ​ເລື່ອນ​ລົງ​ພາຍ​ໃຕ້​ມັນ​</string>
     <string name="mode_grid_desc">ໄອຄອນທັງໝົດທີ່ຢູ່ໃນໜ້າຈໍ — ການເລືອກຍ້າຍ</string>
     <string name="mode_dock_desc">ທ່າເຮືອລອຍຢູ່ລຸ່ມສຸດ - ຂະຫຍາຍລົງລົງໃສ່ຮູບພື້ນຫຼັງມົວ</string>
+    <string name="mode_fixed_dock_desc">ເລື່ອນຂຶ້ນ ຫຼື ລົງຜ່ານແຖວແອັບຢູ່ລຸ່ມສຸດຂອງໜ້າຈໍ.</string>
     <string name="section_elements">ອົງປະກອບ</string>
     <string name="section_names_label">ຊື່ພາກສ່ວນ</string>
     <string name="section_size">ຂະໜາດ — ແຖວພໍດີກັບໄອຄອນຫຼາຍເທົ່າທີ່ຂະໜາດ + ໄລຍະຫ່າງອະນຸຍາດ</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">ເປີດໃຊ້ການສະແດງຕົວຢ່າງເນື້ອຫາຂອງແອັບຯ</string>
     <string name="app_content_preview_desc">ສະ​ແດງ​ຮູບ​ເງົາ​ແລະ TV artwork ທີ່​ແບ່ງ​ປັນ​ໂດຍ app ທີ່​ເນັ້ນ​ໃສ່​. ຮູບວໍເປເປີທີ່ເລືອກຂອງເຈົ້າຈະປາກົດຢູ່ເມື່ອບໍ່ມີການເບິ່ງຕົວຢ່າງ.</string>
     <string name="wizard_content_preview_help">ສະເພາະແອັບທີ່ຮອງຮັບການເບິ່ງຕົວຢ່າງເນື້ອຫາສາມາດສະແດງຮູບເງົາ ແລະງານສິລະປະໂທລະພາບໄດ້ເມື່ອຖືກໄຮໄລ້. ການສາທິດນີ້ໃຊ້ຕົວຢ່າງສິນລະປະ.</string>
+    <string name="app_preview_full_screen_auto_switch">ສະຫຼັບເປັນເຕັມຈໍອັດຕະໂນມັດ</string>
+    <string name="app_preview_auto_switch_disabled">ປິດ</string>
     <string name="app_content_preview_trailers">ຫຼິ້ນຕົວຢ່າງ</string>
     <string name="app_content_preview_mute">ປິດສຽງລົດພ່ວງ</string>
     <string name="app_content_preview_mute_desc">ປິດສຽງລົດພ່ວງທີ່ຫຼິ້ນໂດຍອັດຕະໂນມັດ. ຕົວຢ່າງຮູບເງົາທີ່ທ່ານເລີ່ມຕົ້ນດ້ວຍ OK ຫຼິ້ນດ້ວຍສຽງ.</string>

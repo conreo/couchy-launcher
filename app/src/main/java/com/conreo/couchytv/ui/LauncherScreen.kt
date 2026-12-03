@@ -57,6 +57,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -80,6 +81,8 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
@@ -97,7 +100,9 @@ import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.MainActivity
 import com.conreo.couchytv.R
+import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
 import com.conreo.couchytv.data.DIMMING_OFF
+import com.conreo.couchytv.data.appPreviewFullScreenDelayIndex
 import com.conreo.couchytv.data.reconcileInstalledApps
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppPlacement
@@ -128,6 +133,8 @@ import com.conreo.couchytv.data.IconPack
 import com.conreo.couchytv.data.ICON_SCALE_EXTRA_SMALL
 import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
 import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.LAYOUT_FIXED_DOCK
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.WidgetKind
@@ -151,6 +158,9 @@ import com.conreo.couchytv.data.resolveGlassStyle
 import com.conreo.couchytv.data.tvInputsFlow
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.suspendCancellableCoroutine
@@ -246,6 +256,7 @@ fun fitRow(available: Dp, cardWidth: Dp, gap: Dp): Pair<Int, Dp> {
 internal val GroupedAppsSideInset = 44.dp
 internal val DockAppsSideInset = 40.dp
 internal val DockPanelPadding = 18.dp
+internal const val DockBottomPeekFraction = 0.22f
 
 private fun dockRowWidth(width: Dp): Dp = width - (DockAppsSideInset + DockPanelPadding) * 2
 
@@ -255,7 +266,7 @@ internal fun fitDockRow(width: Dp, cardWidth: Dp, gap: Dp): Pair<Int, Dp> =
 internal fun iconCardWidth(iconScale: Int, layout: Int, screenWidth: Dp, gap: Dp): Dp {
     if (iconScale != ICON_SCALE_EXTRA_SMALL) return ICON_SIZES[iconScale.coerceIn(ICON_SIZES.indices)]
 
-    val available = if (layout == LAYOUT_DOCK) dockRowWidth(screenWidth)
+    val available = if (layout.isDockLayout()) dockRowWidth(screenWidth)
         else screenWidth - GroupedAppsSideInset * 2
     val columns = fitRow(available, ICON_SIZES.first(), gap).first + 1
     // Leave a fraction of a dp for repeated tile and gap rounding at fractional UI scales.
@@ -718,6 +729,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val gap: Dp = GAP_SIZES[config.spacing.coerceIn(0, GAP_SIZES.size - 1)]
 
     var dockExpanded by remember { mutableStateOf(false) }
+    var fixedDockPage by remember(config.layout) { mutableIntStateOf(0) }
     LaunchedEffect(config.layout) { if (config.layout != LAYOUT_DOCK) dockExpanded = false }
 
     // Decode one slide off the main thread. Keep the last visible slide while the next one loads.
@@ -851,29 +863,33 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         videoError = false
     }
 
-    var previewFocus by remember { mutableStateOf<Pair<Any, String>?>(null) }
+    var previewFocus by remember { mutableStateOf<AppPreviewFocus?>(null) }
     val reportPreviewFocus = remember {
-        { token: Any, packageName: String, focused: Boolean ->
-            if (focused) previewFocus = token to packageName
-            else if (previewFocus?.first == token) previewFocus = null
+        { target: AppPreviewFocus, focused: Boolean ->
+            if (focused) previewFocus = target
+            else if (previewFocus === target) previewFocus = null
         }
     }
+    val autoSwitchSeconds = APP_PREVIEW_FULL_SCREEN_DELAYS[
+        appPreviewFullScreenDelayIndex(config.appContentPreviewFullScreenDelaySeconds)
+    ]
+    val previewActivity = remember { MutableStateFlow(0) }
     val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
         !showTvInputs && reorderFrom == null && windowFocused
-    var immersivePreviewApp by remember { mutableStateOf<String?>(null) }
+    var immersiveApp by remember { mutableStateOf<AppPreviewFocus?>(null) }
+    var focusAfterPreview by remember { mutableStateOf<AppPreviewFocus?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
     var dockHasFocus by remember { mutableStateOf(false) }
     val trayFocus = remember { FocusRequester() }
     val dockGroup = remember { FocusRequester() }
     val layoutDirection = LocalLayoutDirection.current
-    val immersivePreview = immersivePreviewApp != null && previewAllowed &&
-        config.layout == LAYOUT_DOCK && !dockExpanded
+    val immersivePreview = immersiveApp != null && previewAllowed
     val previewPackage = if (previewAllowed) {
-        (immersivePreviewApp.takeIf { immersivePreview } ?: previewFocus?.second)?.takeUnless(parentalState::isLocked)
+        (immersiveApp ?: focusAfterPreview ?: previewFocus)?.packageName?.takeUnless(parentalState::isLocked)
     } else null
     LaunchedEffect(immersivePreview) {
         if (!immersivePreview) {
-            immersivePreviewApp = null
+            immersiveApp = null
             immersiveTray = false
         }
     }
@@ -888,11 +904,37 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val deck = rememberAppContentPreview(
         previewPackage, config.appContentPreviewTrailers, tmdbCredential, config.appContentPreviewFallback,
     )
-    fun returnToDock() {
+    val autoSwitchTarget = previewFocus?.takeIf {
+        !immersivePreview && focusAfterPreview == null && it.packageName == previewPackage &&
+            !showForecast && menuFor == null && widgetMenuSlot == null && customizeFor == null &&
+            renameFor == null && pinPrompt == null
+    }
+    LaunchedEffect(autoSwitchTarget, autoSwitchSeconds, deck, homeIntentTick) {
+        if (autoSwitchSeconds == 0 || autoSwitchTarget == null || deck == null) return@LaunchedEffect
+        previewActivity.collectLatest {
+            delay(autoSwitchSeconds * 1_000L)
+            // A focused app qualifies only once it has artwork to show.
+            snapshotFlow { deck.slide != null }.first { it }
+            immersiveApp = autoSwitchTarget
+        }
+    }
+    fun exitFullScreenPreview() {
         deck?.stopManualTrailer()
-        if (immersiveTray) dockGroup.requestFocus()
+        focusAfterPreview = immersiveApp
         immersiveTray = false
-        immersivePreviewApp = null
+        immersiveApp = null
+    }
+    LaunchedEffect(focusAfterPreview) {
+        val target = focusAfterPreview ?: return@LaunchedEffect
+        try {
+            repeat(6) {
+                withFrameNanos {}
+                if (previewFocus === target) return@LaunchedEffect
+                runCatching { target.requester.requestFocus() }
+            }
+        } finally {
+            focusAfterPreview = null
+        }
     }
     val currentPreview = deck?.slide
     val preview = if (immersivePreview && immersiveTray) {
@@ -936,7 +978,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val widgetLiquidGlass = config.widgets.background.usesLiquidGlass(liquidGlass)
     val hasWidgetLens = widgetLiquidGlass && config.widgets.hasWidgets
     val hasStatusLens = liquidGlass && config.statusBarGlass
-    val hasDockLens = liquidGlass && config.layout == LAYOUT_DOCK
+    val hasDockLens = liquidGlass && config.layout.isDockLayout()
     val videoGlassActive = videoBackdropVisible && reorderFrom == null && windowFocused &&
         (hasStatusLens || (hasDockLens && !dockExpanded) || (hasWidgetLens && !immersivePreview))
 
@@ -967,7 +1009,17 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         BoxWithConstraints(
             Modifier
                 .fillMaxSize()
+                .pointerInput(autoSwitchSeconds) {
+                    if (autoSwitchSeconds == 0) return@pointerInput
+                    awaitPointerEventScope {
+                        while (true) {
+                            awaitPointerEvent(PointerEventPass.Initial)
+                            previewActivity.value++
+                        }
+                    }
+                }
                 .onPreviewKeyEvent { event ->
+                    if (autoSwitchSeconds > 0) previewActivity.value++
                     if (reorderFrom == null && event.type == KeyEventType.KeyDown && event.key == Key.Menu) {
                         settingsSuppressRelease = false
                         openSettings()
@@ -981,7 +1033,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                     deck?.stopManualTrailer()
                                     immersiveTray = true
                                 }
-                                Key.DirectionDown -> if (event.nativeKeyEvent.repeatCount == 0) returnToDock()
+                                Key.DirectionDown -> if (event.nativeKeyEvent.repeatCount == 0) exitFullScreenPreview()
                                 Key.DirectionLeft, Key.DirectionRight -> {
                                     val forward = (event.key == Key.DirectionRight) == (layoutDirection == LayoutDirection.Ltr)
                                     deck?.move(if (forward) 1 else -1)
@@ -998,10 +1050,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         )
                     }
                     if (event.type == KeyEventType.KeyDown && event.key == Key.DirectionUp &&
-                        event.nativeKeyEvent.repeatCount == 0 && config.layout == LAYOUT_DOCK &&
-                        dockHasFocus && !dockExpanded && preview != null
+                        event.nativeKeyEvent.repeatCount == 0 && config.layout.isDockLayout() &&
+                        fixedDockPage == 0 && dockHasFocus && !dockExpanded && preview != null
                     ) {
-                        immersivePreviewApp = previewPackage
+                        immersiveApp = previewFocus
                         return@onPreviewKeyEvent true
                     }
                     false
@@ -1112,7 +1164,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 }
             val reorderStart = reorderFrom
             if (reorderStart != null) {
-                val dockMode = config.layout == LAYOUT_DOCK
+                val dockMode = config.layout.isDockLayout()
                 AppReorderScreen(
                     initialRows = sectionRows,
                     dockApps = dockApps.takeIf { dockMode },
@@ -1166,16 +1218,19 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 val sectionsList = rememberLazyListState()
                 val firstCarousel = key(categorized.firstOrNull()?.first?.id) { rememberLazyListState() }
                 var resetHomeFocus by remember { mutableStateOf(false) }
-                val isDock = config.layout == LAYOUT_DOCK
+                val isDock = config.layout.isDockLayout()
                 BackHandler(enabled = immersivePreview || trailerVisible || (isDock && dockExpanded) ||
                     (!firstAppFocused && categorized.isNotEmpty())) {
                     if (trailerVisible || immersivePreview) currentPreview?.finished?.complete(true)
                     if (immersivePreview) {
-                        returnToDock()
+                        exitFullScreenPreview()
                         return@BackHandler
                     }
                     if (isDock && dockExpanded) dockExpanded = false
-                    else if (!firstAppFocused) resetHomeFocus = true
+                    else if (!firstAppFocused) {
+                        fixedDockPage = 0
+                        resetHomeFocus = true
+                    }
                 }
                 LaunchedEffect(resetHomeFocus) {
                     if (!resetHomeFocus) return@LaunchedEffect
@@ -1246,15 +1301,35 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     }
                 }
                 if (showWidgets && (!isDock || dockExpanded || config.widgets.belowTray)) widgetContent()
+                val dockModifier = Modifier.weight(1f).fillMaxWidth()
+                    .focusRequester(dockGroup)
+                    // A later Fixed dock page has no first app tile to fall back to.
+                    .then(
+                        if (config.layout == LAYOUT_FIXED_DOCK) Modifier.focusRestorer()
+                        else Modifier.focusRestorer { firstAppFocus }
+                    )
+                    .onFocusChanged { dockHasFocus = it.hasFocus }
+                    .focusGroup()
+                    .graphicsLayer { translationY = dockSlide * size.height }
+                    .drawWithContent { if (!trailerVisible) drawContent() }
                 when (config.layout) {
+                    LAYOUT_FIXED_DOCK -> FixedDockArea(
+                        modifier = dockModifier,
+                        apps = dockApps,
+                        config = config,
+                        accent = accent,
+                        cardWidth = cardWidth,
+                        gap = gap,
+                        intro = introShown,
+                        page = fixedDockPage,
+                        onPage = { fixedDockPage = it },
+                        firstAppModifier = firstAppModifier,
+                        widgets = widgetContent.takeIf { showWidgets && !config.widgets.belowTray },
+                        onLaunch = { app -> launchApp(app.pkg) },
+                        onMenu = { app -> openAppMenu(app) },
+                    )
                     LAYOUT_DOCK -> DockArea(
-                        modifier = Modifier.weight(1f).fillMaxWidth()
-                            .focusRequester(dockGroup)
-                            .focusRestorer { firstAppFocus }
-                            .onFocusChanged { dockHasFocus = it.hasFocus }
-                            .focusGroup()
-                            .graphicsLayer { translationY = dockSlide * size.height }
-                            .drawWithContent { if (!trailerVisible) drawContent() },
+                        modifier = dockModifier,
                         apps = dockApps,
                         config = config,
                         accent = accent,
@@ -1316,7 +1391,10 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                     // Restore the last-focused card when focus returns
                                     // (e.g. coming back down from the status bar).
                                     .then(if (resetHomeFocus) Modifier else Modifier.focusRestorer())
-                                    .graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }
+                                    .graphicsLayer {
+                                        translationY = dockSlide * size.height
+                                        compositingStrategy = CompositingStrategy.Offscreen
+                                    }
                                     .drawWithContent {
                                         if (!trailerVisible) {
                                             drawContent()
@@ -1619,6 +1697,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             if (showSettings) {
                 SettingsSheet(
                     config = config,
+                    restoreRevision = restoreRevision,
+                    pendingRestorePermissionReview = pendingRestorePermissionReview,
                     smartHomeWidgetCapacity = smartHomeGrid.capacity,
                     hasTvInputs = tvInputs.isNotEmpty(),
                     apps = displayApps,
@@ -1995,7 +2075,7 @@ private fun DockArea(
         // Fixed block width shared by every row: complete rows are centered,
         // and a partial LAST row stays left-aligned with the columns above.
         val blockWidth = cardWidth * cols + gapUsed * (cols - 1)
-        val peekH = cardHeight * 0.22f
+        val peekH = cardHeight * DockBottomPeekFraction
         // Distance between the grid's row-0 spot (top, 24dp pad) and the dock's
         // row-0 spot (bottom): the grid slides straight out of / back into the
         // dock icons, so the same icons read as one set rising and sinking.

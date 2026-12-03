@@ -327,6 +327,21 @@ class CompatibilityTest {
         assertFalse(LauncherConfig().categories.any { it.useDefaultName })
     }
 
+    @Test fun freshInstallAndWizardDefaultsUseFixedDockDisplaySettings() {
+        val custom = LauncherConfig(
+            layout = LAYOUT_GRID, fixedDockOverflowPercent = 100, focusRingWidth = 2,
+            showAppLabels = true, glassTintPercent = 60,
+        )
+        for (config in listOf(newInstallDefaults(), custom.withWizardDefaults())) {
+            assertEquals(LAYOUT_FIXED_DOCK, config.layout)
+            assertEquals(20, config.fixedDockOverflowPercent)
+            assertEquals(1, config.focusRingWidth)
+            assertFalse(config.showAppLabels)
+            assertEquals(20, config.glassTintPercent)
+            assertEquals(config, ConfigBackup.decode(ConfigBackup.encode(config)))
+        }
+    }
+
     @Test fun originalBackupsGetSafeDefaultsForNewFeatures() {
         val old = """{"categories":[{"id":"apps","name":"Apps"}],"layout":2,"setupDone":true,"futureOption":true}"""
         val config = ConfigBackup.decode(old)
@@ -336,6 +351,9 @@ class CompatibilityTest {
         assertEquals(GLASS_STYLE_AUTOMATIC, config.glassStyle)
         assertEquals(0, config.accent)
         assertEquals(0, config.focusRingWidth)
+        assertTrue(config.showAppLabels)
+        assertEquals(10, config.glassTintPercent)
+        assertEquals(10, config.fixedDockOverflowPercent)
     }
 
     @Test fun glassDefaultsMatchShaderSupportAndExplicitChoicesOverrideThem() {

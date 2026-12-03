@@ -145,9 +145,12 @@
     <string name="mode_carousel">چرخ فلک</string>
     <string name="mode_grid">شبکه</string>
     <string name="mode_dock">بارانداز</string>
+    <string name="mode_fixed_dock">داک ثابت</string>
+    <string name="fixed_dock_overflow">پیش‌نمایش ردیف‌های مجاور داک ثابت</string>
     <string name="mode_carousel_desc">انتخاب ثابت می ماند - نمادها در زیر آن حرکت می کنند</string>
     <string name="mode_grid_desc">تمام نمادهای موجود در صفحه - انتخاب حرکت می کند</string>
     <string name="mode_dock_desc">حوض شناور در پایین - پایین روی یک کاغذ دیواری تار گسترش می یابد</string>
+    <string name="mode_fixed_dock_desc">در ردیف های برنامه در پایین صفحه به بالا یا پایین حرکت کنید.</string>
     <string name="section_elements">عناصر</string>
     <string name="section_names_label">نام بخش ها</string>
     <string name="section_size">اندازه - سطرها به تعداد آیکون‌هایی که اندازه + فاصله اجازه می‌دهد متناسب می‌شوند</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">پیش نمایش محتوای برنامه را فعال کنید</string>
     <string name="app_content_preview_desc">نمایش آثار هنری فیلم و تلویزیون به اشتراک گذاشته شده توسط برنامه برجسته. وقتی هیچ پیش نمایشی در دسترس نباشد، کاغذدیواری انتخابی شما قابل مشاهده می ماند.</string>
     <string name="wizard_content_preview_help">فقط برنامه‌هایی که از پیش‌نمایش محتوا پشتیبانی می‌کنند، می‌توانند آثار هنری فیلم و تلویزیون را در صورت برجسته شدن نشان دهند. این دمو از نمونه کارهای هنری استفاده می کند.</string>
+    <string name="app_preview_full_screen_auto_switch">تغییر خودکار به حالت تمام‌صفحه</string>
+    <string name="app_preview_auto_switch_disabled">خاموش</string>
     <string name="app_content_preview_trailers">پخش تریلر</string>
     <string name="app_content_preview_mute">بی‌صدا کردن تریلرها</string>
     <string name="app_content_preview_mute_desc">تریلرهایی که به صورت خودکار پخش می شوند را بی صدا می کند. تریلرهایی که با OK شروع می‌کنید با صدا پخش می‌شوند.</string>

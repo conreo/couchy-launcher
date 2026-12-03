@@ -145,9 +145,12 @@
     <string name="mode_carousel">Карусель</string>
     <string name="mode_grid">Тор</string>
     <string name="mode_dock">Док</string>
+    <string name="mode_fixed_dock">Бекітілген док</string>
+    <string name="fixed_dock_overflow">Бекітілген доктың көршілес қатарларын алдын ала қарау</string>
     <string name="mode_carousel_desc">Таңдау тұрақты болып қалады — белгішелер оның астында жылжиды</string>
     <string name="mode_grid_desc">Экрандағы барлық белгішелер — таңдау жылжытылады</string>
     <string name="mode_dock_desc">Төменгі жағындағы қалқымалы док — Төмен бұлдыр тұсқағаздың үстінен кеңейеді</string>
+    <string name="mode_fixed_dock_desc">Экранның төменгі жағындағы қолданбалар қатарында жоғары немесе төмен жылжытыңыз.</string>
     <string name="section_elements">Элементтер</string>
     <string name="section_names_label">Бөлім атаулары</string>
     <string name="section_size">Өлшем — жолдар өлшем + арақашықтық рұқсат етілгендей көптеген белгішелерге сәйкес келеді</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Қолданба мазмұнын алдын ала қарауды қосыңыз</string>
     <string name="app_content_preview_desc">Бөлектелген қолданба бөліскен фильм мен теледидар өнерін көрсету. Таңдалған тұсқағаз алдын ала қарау қол жетімді болмаған кезде көрініп тұрады.</string>
     <string name="wizard_content_preview_help">Мазмұнды алдын ала қарауды қолдайтын қолданбалар ғана бөлектелген кезде фильм мен теледидар өнерін көрсете алады. Бұл демонстрациялық үлгі өнер туындысын пайдаланады.</string>
+    <string name="app_preview_full_screen_auto_switch">Толық экранға автоматты ауысу</string>
+    <string name="app_preview_auto_switch_disabled">Өшірулі</string>
     <string name="app_content_preview_trailers">Трейлерлерді ойнату</string>
     <string name="app_content_preview_mute">Трейлерлердің дыбысын өшіру</string>
     <string name="app_content_preview_mute_desc">Автоматты түрде ойнатылатын трейлерлердің дыбысын өшіреді. OK деп бастаған трейлерлер дыбыспен ойнайды.</string>

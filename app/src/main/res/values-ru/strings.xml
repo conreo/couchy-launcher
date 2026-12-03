@@ -145,9 +145,12 @@
     <string name="mode_carousel">Карусель</string>
     <string name="mode_grid">Сетка</string>
     <string name="mode_dock">Док</string>
+    <string name="mode_fixed_dock">Фиксированный док</string>
+    <string name="fixed_dock_overflow">Предпросмотр соседних рядов фиксированного дока</string>
     <string name="mode_carousel_desc">Выбор остаётся на месте — значки прокручиваются под ним</string>
     <string name="mode_grid_desc">Все значки на экране — выбор перемещается</string>
     <string name="mode_dock_desc">Плавающий док внизу — Вниз раскрывает на размытом фоне</string>
+    <string name="mode_fixed_dock_desc">Перемещайтесь вверх или вниз по строкам приложений в нижней части экрана.</string>
     <string name="section_elements">Элементы</string>
     <string name="section_names_label">Названия разделов</string>
     <string name="section_size">Размер — в строку помещается столько значков, сколько позволяют размер + интервал</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Включить предпросмотр</string>
     <string name="app_content_preview_desc">Показывает изображения фильмов и сериалов, которыми делится выделенное приложение. Если предпросмотра нет, остаются выбранные обои.</string>
     <string name="wizard_content_preview_help">Только приложения, поддерживающие предварительный просмотр контента, могут отображать обложки фильмов и телепередач, если они выделены. В этой демонстрации используются образцы иллюстраций.</string>
+    <string name="app_preview_full_screen_auto_switch">Автопереход в полноэкранный режим</string>
+    <string name="app_preview_auto_switch_disabled">Выкл</string>
     <string name="app_content_preview_trailers">Воспроизводить трейлеры</string>
     <string name="app_content_preview_mute">Отключить звук трейлеров</string>
     <string name="app_content_preview_mute_desc">Отключает звук при автоматическом воспроизведении трейлеров. Трейлеры, запущенные кнопкой OK, воспроизводятся со звуком.</string>

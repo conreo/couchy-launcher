@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Tsayayyen layin manhajoji</string>
+    <string name="fixed_dock_overflow">Ganin layukan da ke kusa da tsayayyen layin manhajoji</string>
     <string name="mode_carousel_desc">Zaɓi yana tsayawa - gumakan gungura ƙarƙashinsa</string>
     <string name="mode_grid_desc">Duk gumakan da ke ƙunshe akan allo - zaɓin yana motsawa</string>
     <string name="mode_dock_desc">Dock mai iyo a ƙasa - Down yana faɗaɗa kan fuskar bangon waya mara kyau</string>
+    <string name="mode_fixed_dock_desc">Matsar da sama ko ƙasa ta cikin layuka na app a kasan allon.</string>
     <string name="section_elements">Abubuwa</string>
     <string name="section_names_label">Sunayen sashe</string>
     <string name="section_size">Girman - layuka sun dace da gumaka da yawa kamar girman + tazara da izini</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Kunna samfotin abun ciki na app</string>
     <string name="app_content_preview_desc">Nuna fina-finai da zane-zane na TV wanda ƙa\'idar da aka haskaka ta raba. Fuskar bangon waya da aka zaɓa tana kasancewa a bayyane lokacin da babu samfoti.</string>
     <string name="wizard_content_preview_help">Ka\'idodin da ke goyan bayan samfotin abun ciki ne kawai za su iya nuna fina-finai da zane-zane na TV lokacin da aka haskaka. Wannan demo yana amfani da samfurin zane-zane.</string>
+    <string name="app_preview_full_screen_auto_switch">Canjawa zuwa cikakken allo ta atomatik</string>
+    <string name="app_preview_auto_switch_disabled">Kashe</string>
     <string name="app_content_preview_trailers">Kunna tireloli</string>
     <string name="app_content_preview_mute">Yi shiru na tirela</string>
     <string name="app_content_preview_mute_desc">Yana kashe tirela masu wasa ta atomatik. Trailers da kuka fara da OK suna wasa da sauti.</string>

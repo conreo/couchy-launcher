@@ -156,6 +156,9 @@
     <string name="mode_carousel">Carousel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Fixed dock</string>
+    <string name="fixed_dock_overflow">Fixed dock overflow</string>
+    <string name="mode_fixed_dock_desc">Move up or down through app rows at the bottom of the screen.</string>
     <string name="mode_carousel_desc">Selection stays fixed — the icons scroll under it</string>
     <string name="mode_grid_desc">All icons contained on screen — the selection moves</string>
     <string name="mode_dock_desc">Floating dock at the bottom — Down expands over a blurred wallpaper</string>
@@ -398,10 +401,16 @@
     <string name="weather_icons_mono">Monochrome</string>
     <string name="weather_icons_color">Colored</string>
     <string name="weather_icons_animated">Animated</string>
+    <string name="app_preview_clear_cache">Clear preview cache</string>
+    <string name="app_preview_cache_cleared">Preview cache cleared.</string>
+    <string name="app_preview_cache_clear_failed">Could not clear the preview cache.</string>
     <string name="app_content_preview">App content preview</string>
     <string name="app_content_preview_toggle">Enable app content preview</string>
     <string name="app_content_preview_desc">Show movie and TV artwork shared by the highlighted app. Your selected wallpaper stays visible when no preview is available.</string>
     <string name="wizard_content_preview_help">Only apps that support content previews can show movie and TV artwork when highlighted. This demo uses sample artwork.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
+    <string name="app_preview_full_screen_auto_switch">Full screen auto-switch</string>
+    <string name="app_preview_auto_switch_disabled">Disabled</string>
     <string name="app_content_preview_trailers">Play trailers</string>
     <string name="app_content_preview_mute">Mute trailers</string>
     <string name="app_content_preview_mute_desc">Mutes trailers that play automatically. Trailers you start with OK play with sound.</string>

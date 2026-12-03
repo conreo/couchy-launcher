@@ -145,9 +145,12 @@
     <string name="mode_carousel">Карусель</string>
     <string name="mode_grid">Сүлжээ</string>
     <string name="mode_dock">Док</string>
+    <string name="mode_fixed_dock">Суурин док</string>
+    <string name="fixed_dock_overflow">Суурин докийн зэргэлдээ мөрийн харагдац</string>
     <string name="mode_carousel_desc">Сонголт тогтмол хэвээр байна - дүрсүүд нь доор нь гүйлгэдэг</string>
     <string name="mode_grid_desc">Дэлгэц дээр байгаа бүх дүрс - сонголт шилжинэ</string>
     <string name="mode_dock_desc">Доод талын хөвөгч зогсоол — Доош нь бүдгэрсэн ханын цаасан дээр тэлнэ</string>
+    <string name="mode_fixed_dock_desc">Дэлгэцийн доод хэсэгт байрлах програмын мөрүүдээр дээш эсвэл доош хөдөлнө үү.</string>
     <string name="section_elements">Элементүүд</string>
     <string name="section_names_label">Хэсгийн нэрс</string>
     <string name="section_size">Хэмжээ - мөрүүд нь хэмжээ + зайны зөвшөөрөгдсөн олон дүрстэй тохирно</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Апп контентыг урьдчилан харахыг идэвхжүүлнэ үү</string>
     <string name="app_content_preview_desc">Онцолсон програмын хуваалцсан кино, телевизийн бүтээлийг харуул. Урьдчилан үзэх боломжгүй үед таны сонгосон дэлгэцийн зураг харагдах болно.</string>
     <string name="wizard_content_preview_help">Зөвхөн контентыг урьдчилан үзэхийг дэмждэг программууд нь тодруулсан үед кино болон телевизийн урлагийн бүтээлүүдийг харуулах боломжтой. Энэхүү үзүүлэнгийн жишээ урлагийн бүтээлийг ашигладаг.</string>
+    <string name="app_preview_full_screen_auto_switch">Бүтэн дэлгэц рүү автоматаар шилжих</string>
+    <string name="app_preview_auto_switch_disabled">Унтраах</string>
     <string name="app_content_preview_trailers">Трейлер тоглох</string>
     <string name="app_content_preview_mute">Чиргүүлүүдийн дууг хаах</string>
     <string name="app_content_preview_mute_desc">Автоматаар тоглуулдаг трейлерүүдийн дууг хаа. Таны OK-аар эхэлсэн трейлерүүд дуу чимээтэй тоглодог.</string>

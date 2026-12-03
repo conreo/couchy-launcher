@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karrożelli</string>
     <string name="mode_grid">Gradilja</string>
     <string name="mode_dock">Id-dokk</string>
+    <string name="mode_fixed_dock">Dock fiss</string>
+    <string name="fixed_dock_overflow">Dehra minn qabel tar-ringieli maġenb id-dock fiss</string>
     <string name="mode_carousel_desc">Is- selezzjoni tibqa \' ffissata — l- ikoni rroll taħt tagħha</string>
     <string name="mode_grid_desc">L- ikoni kollha li jinsabu fuq l- skrin — il- għażla timxi</string>
     <string name="mode_dock_desc">Dock flotanti fl- isfel — Inżolo jespandu fuq waraq blur</string>
+    <string name="mode_fixed_dock_desc">Nimxu \'l fuq jew \'l isfel permezz ta\' ringieli tal-app fil-qiegħ tal-iskrin.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">ismijiet ta\' sezzjonijiet</string>
     <string name="section_size">Id-daqs — ir-rixxi jaqblu ma \' kemm icon daqs + spazju jippermetti</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Agħżel il- preview tal- kontenut tal- app</string>
     <string name="app_content_preview_desc">Jaraw l- art tal- film u tat- TV maqsuma mill- app enfasizzata. Il- wallpaper magħżul tiegħek jibqa \' viżibbli meta ma jkunx disponibbli preview.</string>
     <string name="wizard_content_preview_help">Apps li jappoġġjaw previews tal-kontenut biss jistgħu juru films u xogħol artistiku tat-TV meta jiġu enfasizzati. Din id-demo tuża kampjun ta\' xogħol tal-arti.</string>
+    <string name="app_preview_full_screen_auto_switch">Qlib awtomatiku għal skrin sħiħ</string>
+    <string name="app_preview_auto_switch_disabled">Tneħħi</string>
     <string name="app_content_preview_trailers">Trailers tal-logħob</string>
     <string name="app_content_preview_mute">Trajlers mute</string>
     <string name="app_content_preview_mute_desc">It-trailers li tibda b\'OK jimxu bil-ħoss.</string>

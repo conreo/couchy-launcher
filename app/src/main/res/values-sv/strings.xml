@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karusell</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Docka</string>
+    <string name="mode_fixed_dock">Fast docka</string>
+    <string name="fixed_dock_overflow">Förhandsvisning av rader intill den fasta dockan</string>
     <string name="mode_carousel_desc">Valet förblir fast – ikonerna rullar under det</string>
     <string name="mode_grid_desc">Alla ikoner på skärmen – valet flyttas</string>
     <string name="mode_dock_desc">Flytbrygga längst ner — Down expanderar över en suddig tapet</string>
+    <string name="mode_fixed_dock_desc">Flytta uppåt eller nedåt genom appraderna längst ned på skärmen.</string>
     <string name="section_elements">Element</string>
     <string name="section_names_label">Sektionsnamn</string>
     <string name="section_size">Storlek — rader passar så många ikoner som storlek + mellanrum tillåter</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Aktivera förhandsgranskning av appinnehåll</string>
     <string name="app_content_preview_desc">Visa film- och tv-bilder som delas av den markerade appen. Din valda bakgrund förblir synlig när ingen förhandsvisning är tillgänglig.</string>
     <string name="wizard_content_preview_help">Endast appar som stöder förhandsgranskning av innehåll kan visa film- och tv-bilder när de är markerade. Denna demo använder exempelkonstverk.</string>
+    <string name="app_preview_full_screen_auto_switch">Växla automatiskt till helskärm</string>
+    <string name="app_preview_auto_switch_disabled">Av</string>
     <string name="app_content_preview_trailers">Spela trailers</string>
     <string name="app_content_preview_mute">Stäng av trailers</string>
     <string name="app_content_preview_mute_desc">Stänger av för trailers som spelas automatiskt. Trailers du startar med OK leker med ljud.</string>

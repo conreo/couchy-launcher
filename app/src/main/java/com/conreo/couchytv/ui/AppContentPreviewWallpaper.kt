@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -18,6 +19,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.graphics.Brush
 import kotlinx.coroutines.CompletableDeferred
 import androidx.compose.ui.graphics.ImageBitmap
@@ -34,6 +36,7 @@ import com.conreo.couchytv.data.TopShelfArtwork
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.TrailerFallback
 import com.conreo.couchytv.data.publisherYouTubeId
+import com.conreo.couchytv.data.withCinemetaMatch
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
@@ -45,7 +48,11 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
-internal val LocalAppContentPreviewFocus = compositionLocalOf<((Any, String, Boolean) -> Unit)?> { null }
+internal class AppPreviewFocus(val packageName: String) {
+    val requester = FocusRequester()
+}
+
+internal val LocalAppContentPreviewFocus = compositionLocalOf<((AppPreviewFocus, Boolean) -> Unit)?> { null }
 
 internal data class AppPreviewSlide(
     val artwork: ImageBitmap,
@@ -117,9 +124,11 @@ internal fun rememberAppContentPreview(
     if (packageName == null) return null
     return key(packageName) {
         val context = LocalContext.current.applicationContext
+        val language = LocalContext.current.resources.configuration.locales[0].language
         val lifecycle = LocalLifecycleOwner.current.lifecycle
-        val deck = remember(playTrailers, tmdbCredential, findMissingTrailers) { AppPreviewDeck() }
-        LaunchedEffect(packageName, lifecycle, playTrailers, tmdbCredential, findMissingTrailers) {
+        val revision by TopShelfArtwork.revision.collectAsState()
+        val deck = remember(playTrailers, tmdbCredential, findMissingTrailers, revision) { AppPreviewDeck() }
+        LaunchedEffect(packageName, lifecycle, playTrailers, tmdbCredential, findMissingTrailers, language, revision) {
             lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
                 try {
                     // Fast D-pad movement should never query or download artwork.
@@ -189,14 +198,17 @@ internal fun rememberAppContentPreview(
                                         else -> false
                                     }
                                     if (!played && lookup != null && findMissingTrailers) {
-                                        val ids = readPreview { Cinemeta.lookup(lookup)?.trailers }.orEmpty()
+                                        val match = readPreview { Cinemeta.lookup(lookup, language) }
+                                        val ids = match?.preview?.trailers.orEmpty()
                                         for (id in ids) {
                                             if (id == publisherId) continue
                                             played = play(youtubeId = id)
                                             if (played) break
                                         }
                                         if (!played && tmdbCredential != null) {
-                                            val backup = readPreview { TrailerFallback.youtubeTrailers(lookup, tmdbCredential) }.orEmpty()
+                                            val backup = readPreview {
+                                                TrailerFallback.youtubeTrailers(lookup.withCinemetaMatch(match), tmdbCredential)
+                                            }.orEmpty()
                                             for (id in backup) {
                                                 if (id == publisherId || id in ids) continue
                                                 played = play(youtubeId = id)

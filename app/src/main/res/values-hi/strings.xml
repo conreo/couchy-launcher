@@ -145,9 +145,12 @@
     <string name="mode_carousel">कैरोसेल</string>
     <string name="mode_grid">ग्रिड</string>
     <string name="mode_dock">डॉक</string>
+    <string name="mode_fixed_dock">स्थिर डॉक</string>
+    <string name="fixed_dock_overflow">स्थिर डॉक की आस-पास की पंक्तियों का पूर्वावलोकन</string>
     <string name="mode_carousel_desc">चयन स्थिर रहता है — आइकन इसके नीचे स्क्रॉल होते हैं</string>
     <string name="mode_grid_desc">सभी आइकन स्क्रीन पर — चयन घूमता है</string>
     <string name="mode_dock_desc">नीचे फ़्लोटिंग डॉक — नीचे दबाने पर धुँधले वॉलपेपर पर विस्तारित होता है</string>
+    <string name="mode_fixed_dock_desc">स्क्रीन के नीचे ऐप पंक्तियों के माध्यम से ऊपर या नीचे जाएँ।</string>
     <string name="section_elements">तत्व</string>
     <string name="section_names_label">अनुभाग के नाम</string>
     <string name="section_size">आकार — प्रत्येक पंक्ति में उतने आइकन आते हैं जितने आकार + अंतराल अनुमति दें</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">ऐप का पूर्वावलोकन चालू करें</string>
     <string name="app_content_preview_desc">हाइलाइट किए गए ऐप की साझा की गई फ़िल्मों और टीवी शो की तस्वीरें दिखाएँ। पूर्वावलोकन उपलब्ध न होने पर चुना गया वॉलपेपर दिखता रहेगा।</string>
     <string name="wizard_content_preview_help">केवल सामग्री पूर्वावलोकन का समर्थन करने वाले ऐप्स ही हाइलाइट होने पर मूवी और टीवी कलाकृति दिखा सकते हैं। यह डेमो नमूना कलाकृति का उपयोग करता है।</string>
+    <string name="app_preview_full_screen_auto_switch">अपने आप पूरी स्क्रीन पर जाएँ</string>
+    <string name="app_preview_auto_switch_disabled">बंद</string>
     <string name="app_content_preview_trailers">ट्रेलर चलाएँ</string>
     <string name="app_content_preview_mute">ट्रेलर की आवाज़ बंद करें</string>
     <string name="app_content_preview_mute_desc">अपने आप चलने वाले ट्रेलर म्यूट हो जाते हैं। ठीक है दबाकर शुरू किए गए ट्रेलर आवाज़ के साथ चलते हैं।</string>

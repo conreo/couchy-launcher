@@ -145,9 +145,12 @@
     <string name="mode_carousel">კარუსელი</string>
     <string name="mode_grid">ბადე</string>
     <string name="mode_dock">დოკი</string>
+    <string name="mode_fixed_dock">ფიქსირებული დოკი</string>
+    <string name="fixed_dock_overflow">ფიქსირებული დოკის მეზობელი რიგების გადახედვა</string>
     <string name="mode_carousel_desc">შერჩევა ფიქსირებული რჩება - ხატები გადაადგილდებიან მის ქვეშ</string>
     <string name="mode_grid_desc">ეკრანზე განთავსებული ყველა ხატულა — შერჩევა მოძრაობს</string>
     <string name="mode_dock_desc">მცურავი დოკი ბოლოში — ქვევით ფართოვდება ბუნდოვან ფონზე</string>
+    <string name="mode_fixed_dock_desc">გადაიტანეთ ზევით ან ქვევით აპების რიგებში ეკრანის ბოლოში.</string>
     <string name="section_elements">ელემენტები</string>
     <string name="section_names_label">განყოფილებების სახელები</string>
     <string name="section_size">ზომა - რიგები ერგება იმდენ ხატს, რამდენიც ზომა + ინტერვალი საშუალებას იძლევა</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">აპლიკაციის კონტენტის გადახედვის ჩართვა</string>
     <string name="app_content_preview_desc">მონიშნული აპის მიერ გაზიარებული ფილმებისა და სატელევიზიო ნამუშევრების ჩვენება. თქვენი არჩეული ფონი ხილული რჩება მაშინ, როცა წინასწარი გადახედვა არ არის ხელმისაწვდომი.</string>
     <string name="wizard_content_preview_help">მხოლოდ აპებს, რომლებიც მხარს უჭერენ კონტენტის გადახედვას, შეუძლიათ აჩვენონ ფილმები და სატელევიზიო ნამუშევრები, როდესაც მონიშნულია. ეს დემო იყენებს ნამუშევრების ნიმუშს.</string>
+    <string name="app_preview_full_screen_auto_switch">სრულ ეკრანზე ავტომატური გადართვა</string>
+    <string name="app_preview_auto_switch_disabled">გამორთულია</string>
     <string name="app_content_preview_trailers">ითამაშეთ თრეილერები</string>
     <string name="app_content_preview_mute">თრეილერების დადუმება</string>
     <string name="app_content_preview_mute_desc">დადუმებს თრეილერებს, რომლებიც ავტომატურად უკრავს. თრეილერები, რომლებსაც იწყებთ OK ხმით უკრავთ.</string>

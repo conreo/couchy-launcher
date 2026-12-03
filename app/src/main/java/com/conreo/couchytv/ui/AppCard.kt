@@ -20,6 +20,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
@@ -117,11 +118,12 @@ fun AppCard(
 
     val reportFocus = LocalAppContentPreviewFocus.current
     val focusModifier = if (reportFocus == null) Modifier else {
-        val token = remember(app.pkg) { Any() }
-        DisposableEffect(reportFocus, token) {
-            onDispose { reportFocus(token, app.pkg, false) }
+        val previewFocus = remember(app.pkg) { AppPreviewFocus(app.pkg) }
+        DisposableEffect(reportFocus, previewFocus) {
+            onDispose { reportFocus(previewFocus, false) }
         }
-        Modifier.onFocusChanged { reportFocus(token, app.pkg, it.isFocused) }
+        Modifier.focusRequester(previewFocus.requester)
+            .onFocusChanged { reportFocus(previewFocus, it.isFocused) }
     }
 
     // Focus: the card grows a touch, lifts on a soft tight shadow, and gains a

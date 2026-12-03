@@ -39,7 +39,7 @@ import com.conreo.couchytv.data.AppPlacement
 import com.conreo.couchytv.data.AppRepository
 import com.conreo.couchytv.data.BuiltinAerials
 import com.conreo.couchytv.data.ConfigStore
-import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfile
@@ -142,7 +142,7 @@ internal fun WizardCustomization(
         }
         WizardStage.Apps -> {
             val rows = remember(config, apps) { AppRepository.categorize(apps, config) }
-            val dock = if (config.layout == LAYOUT_DOCK) appsInDockOrder(rows, config.dockOrder) else null
+            val dock = if (config.layout.isDockLayout()) appsInDockOrder(rows, config.dockOrder) else null
             var reorder by rememberSaveable { mutableStateOf(false) }
             val first = rows.firstOrNull { it.second.isNotEmpty() }
             val app = dock?.firstOrNull() ?: first?.second?.firstOrNull()

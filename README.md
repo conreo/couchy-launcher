@@ -39,7 +39,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 ## Features
 
 - **Built-in Home switching** - choose Couchy or keep your current launcher during setup. Launcher settings switches between Couchy and the TV’s stock launcher.
-- **Three layouts** - Carousel, Grid, or a floating glass Dock (press **Down** to expand to the full grid).
+- **Four layouts** - Carousel, Grid, Dock, and Fixed dock. In Dock, press **Down** to expand to the full grid. In Fixed dock, press **Up** or **Down** to scroll app rows through the dock. Adjust how much of the neighboring rows you see in **Settings → Display → Fixed dock overflow**. New installs use Fixed dock with 20% overflow. To return to the default display settings, run the setup wizard again from **Launcher settings** and choose **Use defaults**.
 - **App order:** Hold OK on an app and choose **Move**. Couchy opens a grid from the top in every layout, including Dock. Press OK to pick up an app, move it with the D-pad, and press OK again to drop it. You can move apps within or between sections, then press Back to save and exit.
 - **Sections** you rename, reorder and fill. An app can appear in several. In **Settings → Sections**, select a section to rename it or choose an icon from the built-in library. For **All apps**, use the pencil next to the toggle. To move apps between sections, use **Apps reorder mode**. New installs go to the first section.
 - **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
@@ -97,17 +97,19 @@ Turn on **Include subtitles for trailers** to show captions when a trailer provi
 
 In Dock mode, highlight an app with a preview and press **Up** to slide the collapsed dock off screen. **Left** and **Right** switch preview items, including during playback. The glass dots show the item count while artwork is visible. The tray stays visible over full-screen posters. When **Play trailers** is off, a glass hint across from the tray shows when **OK** can play the selected trailer. Playback returns to the same poster when it ends. Press **Up** again to focus the tray, or press **Down** or **Back** to return to the dock.
 
+Set **Full screen auto-switch** to 2, 5, 10, or 30 seconds to open full-screen artwork after you stop navigating on an app that provides previews. Press **Back** to return to the same app. Choose **Disabled** to open full-screen previews manually.
+
 ### Artwork and trailer lookups
 
 Cinemeta is the primary lookup service for artwork and trailers. It works without an account, API key, or access token. TMDB is used only as a fallback when Cinemeta has no suitable result and you have saved a TMDB API key.
 
-**Artwork.** Couchy prefers app-provided landscape backdrops at 1920 × 1080 or higher. For smaller images or portrait posters, it looks for a full-HD backdrop and title logo through Cinemeta. It matches by IMDb ID where available, or by an unambiguous exact title and release year. If the lookups find no suitable replacement, Couchy keeps the best artwork published by the app. Couchy caches up to 10 previews per app and removes artwork for items that leave its preview list.
+**Artwork.** Couchy prefers app-provided landscape backdrops at 1920 × 1080 or higher. For smaller images or portrait posters, it looks for a full-HD backdrop and title logo through Cinemeta, with TMDB as an optional fallback. If neither supplies full-HD artwork, Couchy can pair the available landscape backdrop with the title logo. Couchy caches up to 10 previews per app. Use **Settings → App content preview → Clear preview cache** to discard saved preview results across all apps and have Couchy check the artwork again.
 
 **Trailers.** Couchy plays a supported trailer supplied by the app first. Turn on **Find missing trailers** to search Cinemeta when a listing has no playable trailer. YouTube trailers use YouTube’s embedded player.
 
 To add the optional TMDB fallback, open **App Content Preview → TMDB API key (optional)** and copy the value labeled **API Key** from your [TMDB API settings](https://www.themoviedb.org/settings/api). **Set up TMDB with your phone** opens that page via QR code. You can paste the key with a paired Google TV phone remote. Save an empty field to remove the key. The setting and key are included in backups.
 
-Cinemeta receives the IMDb ID or exact title used for the lookup. If you add a key, TMDB can receive the listing ID or title and release year for its fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta)
+Couchy can look up an IMDb ID directly in Cinemeta. When an app supplies a TMDB ID, Couchy can send that ID to Wikidata to find the corresponding IMDb ID without a key. Couchy can also search by title and release year. If the year is missing, Cinemeta and Wikidata must agree before Couchy uses a title-only match. These searches can send the title and search language to Wikidata. A saved TMDB API key enables the optional TMDB artwork and trailer fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta) · [Wikidata data access](https://www.wikidata.org/wiki/Wikidata:Data_access)
 
 ### Publishing artwork and trailers from an Android TV app
 

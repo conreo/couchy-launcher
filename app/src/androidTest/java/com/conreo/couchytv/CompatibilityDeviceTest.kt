@@ -74,6 +74,49 @@ class CompatibilityDeviceTest {
         } finally { store.update { original }; file.delete() }
     }
 
+    @Test fun smbBackupRestoresTheSavedPasswordEvenWhenTheShareIsOffline() = runBlocking {
+        val store = ConfigStore(context)
+        val previousConfig = store.snapshot()
+        val previousProfile = SmbProfiles.read(context)
+        val originalBackup = File(context.cacheDir, "smb-restore-test.json")
+        val exportedAgain = File(context.cacheDir, "smb-restore-reexport-test.json")
+        val setup = SmbSetup("127.0.0.1:1/Media", "Offline test share", "viewer")
+        val password = " synthetic-password "
+        try {
+            SmbProfiles.save(context, SmbProfile(setup, password))
+            store.update { it.copy(smbSetup = setup) }
+            store.exportTo(originalBackup)
+
+            // The destination may already be configured for the same account with an old password.
+            SmbProfiles.save(context, SmbProfile(setup, "old-synthetic-password"))
+            assertTrue(store.importFrom(originalBackup))
+            val restored = checkNotNull(SmbProfiles.matching(context, setup))
+            assertTrue(restored.password == password)
+            assertFalse(restored.verified)
+            store.exportTo(exportedAgain)
+            val exported = exportedAgain.inputStream().use(ConfigBackup::readDocument)
+            assertEquals(setup, exported.config.smbSetup)
+            assertTrue(exported.smbPassword == password)
+
+            // Save and Test also persists credentials for a setup that is waiting for a server correction.
+            val pendingSetup = setup.copy(server = "smb://pending.example")
+            SmbProfiles.save(context, SmbProfile(pendingSetup, password, verified = false))
+            store.update { it.copy(smbSetup = pendingSetup) }
+            store.exportTo(originalBackup)
+            SmbProfiles.remove(context)
+            assertTrue(store.importFrom(originalBackup))
+            val pending = checkNotNull(SmbProfiles.matching(context, pendingSetup))
+            assertTrue(pending.password == password)
+            assertFalse(pending.verified)
+        } finally {
+            store.storedConfig.first().pendingRestorePermissionReview?.let { store.finishRestorePermissionReview(it) }
+            if (previousProfile == null) SmbProfiles.remove(context) else SmbProfiles.save(context, previousProfile)
+            store.update { previousConfig }
+            originalBackup.delete()
+            exportedAgain.delete()
+        }
+    }
+
     @Test fun restoringSameAerialSettingsRefreshesPlaybackRevision() = runBlocking {
         val store = ConfigStore(context)
         val original = store.snapshot()

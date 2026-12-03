@@ -12,49 +12,107 @@ import java.util.concurrent.TimeUnit
 
 internal data class PreviewArtworkLinks(val backdrop: String, val logo: String?)
 internal data class CinemetaPreview(val artwork: PreviewArtworkLinks?, val trailers: List<String>)
+internal data class CinemetaMatch(val imdbId: String, val preview: CinemetaPreview?)
 
-private val catalogId = Regex("tt[0-9]{7,12}")
+internal fun TrailerLookup.withCinemetaMatch(match: CinemetaMatch?): TrailerLookup =
+    if (imdbId == null && match != null) copy(imdbId = match.imdbId) else this
+
+internal val catalogId = Regex("tt[0-9]{7,12}")
 private val metaHubImageHosts = setOf("images.metahub.space", "live.metahub.space")
 private val mediumBackdrop = Regex("/background/medium/(tt[0-9]{7,12})/img")
 
 /** Cinemeta is used only while a preview needs metadata, never to fetch playback streams. */
 internal object Cinemeta {
     private val base = "https://v3-cinemeta.strem.io/".toHttpUrl()
-    private val client = OkHttpClient.Builder().followRedirects(false).callTimeout(5, TimeUnit.SECONDS).build()
-    private data class Cached(val preview: CinemetaPreview?, val expiresAt: Long)
-    private val results = LruCache<Triple<Boolean, String, Int?>, Cached>(48)
-
-    suspend fun lookup(lookup: TrailerLookup): CinemetaPreview? {
-        val id = lookup.imdbId?.takeIf(catalogId::matches)
-        // A name without a release year can identify two unrelated titles.
-        val title = lookup.title?.takeIf { lookup.year != null }
-        val key = Triple(lookup.film, id ?: title ?: return null, if (id == null) lookup.year else null)
-        val now = SystemClock.elapsedRealtime()
-        results.get(key)?.takeIf { now < it.expiresAt }?.let { return it.preview }
-        val type = if (lookup.film) "movie" else "series"
-        val resolved = id ?: run {
-            val url = base.newBuilder().addPathSegment("catalog").addPathSegment(type)
-                .addPathSegment("top").addPathSegment("search=$title.json").build()
-            matchCinemetaId(request(url), title.orEmpty(), lookup.year ?: return null, type)
+    private val client = OkHttpClient.Builder()
+        .followRedirects(false)
+        .callTimeout(5, TimeUnit.SECONDS)
+        .addInterceptor { chain ->
+            val request = chain.request()
+            val response = chain.proceed(request)
+            val target = cinemetaRedirect(request.url, response.code, response.header("Location"))
+            if (target == null) {
+                response
+            } else {
+                response.close()
+                chain.proceed(request.newBuilder().url(target).build())
+            }
         }
-        val preview = resolved?.let {
+        .build()
+    private data class Key(
+        val film: Boolean, val imdbId: String?, val tmdbId: Int?, val title: String?, val year: Int?, val language: String?,
+    )
+    private data class Cached(val match: CinemetaMatch?, val expiresAt: Long)
+    private val results = LruCache<Key, Cached>(48)
+
+    private var cacheRevision = 0L
+
+    fun clearCache() = synchronized(results) {
+        results.evictAll()
+        cacheRevision += 1
+    }
+
+    suspend fun lookup(lookup: TrailerLookup, language: String): CinemetaMatch? {
+        val id = lookup.imdbId?.takeIf(catalogId::matches)
+        val title = lookup.title?.takeIf { id == null }
+        val tmdbId = lookup.tmdbId?.takeIf { id == null }
+        if (id == null && tmdbId == null && title == null) return null
+        val searchLanguage = title?.let { wikidataSearchLanguage(it, language) }
+        val key = Key(lookup.film, id, tmdbId, title, lookup.year.takeIf { title != null }, searchLanguage)
+        val revisionAtLookup = synchronized(results) {
+            results.get(key)?.takeIf { SystemClock.elapsedRealtime() < it.expiresAt }?.let { return it.match }
+            cacheRevision
+        }
+        val type = if (lookup.film) "movie" else "series"
+        val resolved = id ?: tmdbId?.let { WikidataPreview.findImdbIdByTmdb(it, lookup.film) } ?: title?.let { name ->
+            val year = lookup.year
+            val url = base.newBuilder().addPathSegment("catalog").addPathSegment(type)
+                .addPathSegment("top").addPathSegment("search=$name.json").build()
+            val catalogMatch = matchCinemetaId(request(url), name, year, type)
+            val wikidataMatch = if (catalogMatch == null || year == null) {
+                WikidataPreview.findImdbId(name, year, lookup.film, searchLanguage ?: "en")
+            } else null
+            resolvePreviewTitleId(catalogMatch, wikidataMatch, year)
+        }
+        // Keep the ID even if Cinemeta has no assets, so TMDB can look up the same work.
+        val match = resolved?.let {
             val url = base.newBuilder().addPathSegment("meta").addPathSegment(type)
                 .addPathSegment("$it.json").build()
             val meta = request(url)?.get("meta") as? JsonObject
-            cinemetaPreview(meta, it, type)
+            CinemetaMatch(it, cinemetaPreview(meta, it, type))
         }
-        results.put(key, Cached(preview, now + if (preview == null) 60_000 else 600_000))
-        return preview
+        val ttl = if (match?.preview == null) 60_000L else 600_000L
+        synchronized(results) {
+            if (revisionAtLookup == cacheRevision) {
+                results.put(key, Cached(match, SystemClock.elapsedRealtime() + ttl))
+            }
+        }
+        return match
     }
 
     private suspend fun request(url: HttpUrl): JsonObject? =
         readPreviewJson(client.newCall(Request.Builder().url(url).header("Accept", "application/json").build()))
 }
 
-internal fun matchCinemetaId(response: JsonObject?, title: String, year: Int, type: String): String? =
+internal fun cinemetaRedirect(original: HttpUrl, status: Int, location: String?): HttpUrl? {
+    if (status !in 301..302 && status !in 307..308) return null
+    val target = location?.let(original::resolve) ?: return null
+    return target.takeIf {
+        original.isHttps && original.host == "v3-cinemeta.strem.io" && original.port == 443 &&
+            it.isHttps && it.host == "cinemeta-live.strem.io" && it.port == 443 &&
+            it.username.isEmpty() && it.password.isEmpty() &&
+            it.encodedPath == original.encodedPath && it.encodedQuery == original.encodedQuery
+    }
+}
+
+// A title without a year can identify unrelated works. Require both catalogs to agree.
+internal fun resolvePreviewTitleId(cinemeta: String?, wikidata: String?, year: Int?): String? =
+    if (year == null) cinemeta?.takeIf { it == wikidata } else cinemeta ?: wikidata
+
+internal fun matchCinemetaId(response: JsonObject?, title: String, year: Int?, type: String): String? =
     response?.items("metas").orEmpty().filter { item ->
         item.string("type") == type && item.string("name").equals(title, ignoreCase = true) &&
-            (item.string("releaseInfo") ?: item.string("year"))?.take(4)?.toIntOrNull() == year
+            (year == null || (item.string("releaseInfo") ?: item.string("year"))?.take(4)?.toIntOrNull() == year)
     }.mapNotNull { it.string("id")?.takeIf(catalogId::matches) }.distinct().singleOrNull()
 
 internal fun cinemetaPreview(meta: JsonObject?, id: String, type: String): CinemetaPreview? {

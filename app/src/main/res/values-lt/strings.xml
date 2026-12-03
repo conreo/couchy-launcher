@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karuselė</string>
     <string name="mode_grid">Tinklelis</string>
     <string name="mode_dock">Dokas</string>
+    <string name="mode_fixed_dock">Fiksuotas dokas</string>
+    <string name="fixed_dock_overflow">Fiksuoto doko gretimų eilučių peržiūra</string>
     <string name="mode_carousel_desc">Pasirinkimas išlieka fiksuotas – piktogramos slenka po juo</string>
     <string name="mode_grid_desc">Visos ekrane esančios piktogramos – pasirinkimas juda</string>
     <string name="mode_dock_desc">Plaukiojantis dokas apačioje – Žemyn išsiplečia virš neryškaus ekrano fono</string>
+    <string name="mode_fixed_dock_desc">Eikite aukštyn arba žemyn per programų eilutes ekrano apačioje.</string>
     <string name="section_elements">Elementai</string>
     <string name="section_names_label">Skyrių pavadinimai</string>
     <string name="section_size">Dydis – eilutėse telpa tiek piktogramų, kiek leidžia dydis + tarpai</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Įgalinti programos turinio peržiūrą</string>
     <string name="app_content_preview_desc">Rodyti filmų ir TV meno kūrinius, kuriuos bendrina paryškinta programa. Pasirinktas ekrano užsklanda lieka matomas, kai nėra peržiūros.</string>
     <string name="wizard_content_preview_help">Tik programos, palaikančios turinio peržiūrą, gali rodyti filmų ir TV meno kūrinius, kai jie paryškinti. Šioje demonstracijoje naudojami pavyzdiniai meno kūriniai.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatiškai perjungti į viso ekrano režimą</string>
+    <string name="app_preview_auto_switch_disabled">Išjungta</string>
     <string name="app_content_preview_trailers">Žaisti anonsus</string>
     <string name="app_content_preview_mute">Nutildyti priekabas</string>
     <string name="app_content_preview_mute_desc">Nutildo automatiškai leidžiamus anonsus. Anonsai, kuriuos pradedate nuo OK, groja garsu.</string>

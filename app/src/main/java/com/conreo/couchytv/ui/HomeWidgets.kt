@@ -26,6 +26,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -1023,7 +1024,9 @@ private fun widgetPhoto(target: String, smbSetup: SmbSetup?, thumbnails: Wallpap
 private fun widgetTopShelf(packageName: String, tmdbCredential: String?): ImageBitmap? {
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
-    val bitmap by produceState<ImageBitmap?>(null, packageName, lifecycle, tmdbCredential) {
+    val revision by TopShelfArtwork.revision.collectAsState()
+    val bitmap by produceState<ImageBitmap?>(null, packageName, lifecycle, tmdbCredential, revision) {
+        value = null
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             try {
                 val items = withContext(Dispatchers.IO) { TopShelf.programs(context, packageName, includeTrailers = false, includeFallback = true) }

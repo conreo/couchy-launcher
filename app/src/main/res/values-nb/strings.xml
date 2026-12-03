@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karusell</string>
     <string name="mode_grid">Rutenett</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Fast dock</string>
+    <string name="fixed_dock_overflow">Forhåndsvisning av rader ved den faste docken</string>
     <string name="mode_carousel_desc">Valget forblir fast – ikonene ruller under det</string>
     <string name="mode_grid_desc">Alle ikoner på skjermen – valget flyttes</string>
     <string name="mode_dock_desc">Flytende dock nederst — Ned utvides over et uskarpt bakgrunnsbilde</string>
+    <string name="mode_fixed_dock_desc">Flytt opp eller ned gjennom apprader nederst på skjermen.</string>
     <string name="section_elements">Elementer</string>
     <string name="section_names_label">Seksjonsnavn</string>
     <string name="section_size">Størrelse — rader passer til så mange ikoner som størrelse + mellomrom tillater</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning av appinnhold</string>
     <string name="app_content_preview_desc">Vis film- og TV-kunstverk delt av den uthevede appen. Bakgrunnen du har valgt forblir synlig når ingen forhåndsvisning er tilgjengelig.</string>
     <string name="wizard_content_preview_help">Bare apper som støtter forhåndsvisning av innhold kan vise film- og TV-grafikk når de er uthevet. Denne demoen bruker eksempler på kunstverk.</string>
+    <string name="app_preview_full_screen_auto_switch">Bytt automatisk til fullskjerm</string>
+    <string name="app_preview_auto_switch_disabled">Av</string>
     <string name="app_content_preview_trailers">Spill trailere</string>
     <string name="app_content_preview_mute">Demp trailere</string>
     <string name="app_content_preview_mute_desc">Demper trailere som spilles av automatisk. Trailere du starter med OK leker med lyd.</string>

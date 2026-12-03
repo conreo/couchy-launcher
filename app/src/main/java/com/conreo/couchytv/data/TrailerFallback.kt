@@ -96,15 +96,29 @@ internal object TrailerFallback {
     private data class CachedTrailer(val videoIds: List<String>, val expiresAt: Long)
     private val results = android.util.LruCache<TrailerLookup, CachedTrailer>(48)
 
+    private var cacheRevision = 0L
+
+    fun clearCache() = synchronized(results) {
+        results.evictAll()
+        cacheRevision += 1
+    }
+
     suspend fun validate(credential: String): Boolean = request("configuration", credential) != null
 
     suspend fun youtubeTrailers(lookup: TrailerLookup, credential: String): List<String> {
         val now = android.os.SystemClock.elapsedRealtime()
-        results.get(lookup)?.takeIf { now < it.expiresAt }?.let { return it.videoIds }
+        val revisionAtLookup = synchronized(results) {
+            results.get(lookup)?.takeIf { now < it.expiresAt }?.let { return it.videoIds }
+            cacheRevision
+        }
         val ids = matchYouTubeTrailers(lookup) { path, parameters ->
             request(path, credential, *parameters.toTypedArray())
         }
-        results.put(lookup, CachedTrailer(ids, now + if (ids.isEmpty()) 60_000 else 600_000))
+        synchronized(results) {
+            if (revisionAtLookup == cacheRevision) {
+                results.put(lookup, CachedTrailer(ids, now + if (ids.isEmpty()) 60_000 else 600_000))
+            }
+        }
         return ids
     }
 

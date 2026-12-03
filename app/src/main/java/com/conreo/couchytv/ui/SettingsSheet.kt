@@ -115,6 +115,12 @@ import com.conreo.couchytv.data.GLASS_TINT_STEP_PERCENT
 import com.conreo.couchytv.data.GLASS_TINT_STEPS
 import com.conreo.couchytv.data.glassTintStep
 import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
+import com.conreo.couchytv.data.FIXED_DOCK_OVERFLOW_LEVELS
+import com.conreo.couchytv.data.appPreviewFullScreenDelayIndex
+import com.conreo.couchytv.data.LAYOUT_FIXED_DOCK
+import com.conreo.couchytv.data.fixedDockOverflowIndex
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.HomeDiagnostics
@@ -124,6 +130,7 @@ import com.conreo.couchytv.data.ParentalControls
 import com.conreo.couchytv.data.ParentalState
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.TopShelf
+import com.conreo.couchytv.data.TopShelfArtwork
 import com.conreo.couchytv.data.TrailerFallback
 import com.conreo.couchytv.data.TelegramCloudBackup
 import com.conreo.couchytv.data.WEATHER_CLICK_APP
@@ -148,6 +155,8 @@ internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display
 @Composable
 internal fun SettingsSheet(
     config: LauncherConfig,
+    restoreRevision: Long,
+    pendingRestorePermissionReview: Long?,
     smartHomeWidgetCapacity: Int,
     hasTvInputs: Boolean,
     apps: List<AppEntry>,
@@ -188,7 +197,7 @@ internal fun SettingsSheet(
         }
     }
     var smbProfile by remember { mutableStateOf<SmbProfile?>(null) }
-    LaunchedEffect(context, config.smbSetup) {
+    LaunchedEffect(context, config.smbSetup, restoreRevision, pendingRestorePermissionReview) {
         smbProfile = withContext(Dispatchers.IO) {
             runCatching { SmbProfiles.matching(context, config.smbSetup) }.getOrNull()
         }
@@ -921,19 +930,33 @@ internal fun DisplayControls(
     update: ((LauncherConfig) -> LauncherConfig) -> Unit,
 ) {
     SettingsSectionLabel(stringResource(R.string.section_layout).uppercase())
+    val layoutIndex = config.layout.coerceIn(HomeLayoutLabels.indices)
     SelectorRow(
         modifier = layoutModifier,
         label = stringResource(R.string.view_mode),
-        value = listOf(stringResource(R.string.mode_carousel), stringResource(R.string.mode_grid), stringResource(R.string.mode_dock))[config.layout.coerceIn(0, 2)],
+        value = stringResource(HomeLayoutLabels[layoutIndex]),
         description = when (config.layout) {
             LAYOUT_GRID -> stringResource(R.string.mode_grid_desc)
             LAYOUT_DOCK -> stringResource(R.string.mode_dock_desc)
+            LAYOUT_FIXED_DOCK -> stringResource(R.string.mode_fixed_dock_desc)
             else -> stringResource(R.string.mode_carousel_desc)
         },
-        steps = 3,
-        current = config.layout.coerceIn(0, 2),
+        steps = HomeLayoutLabels.size,
+        current = layoutIndex,
         onSelect = { v -> update { it.copy(layout = v) } },
     )
+    if (config.layout == LAYOUT_FIXED_DOCK) {
+        val current = fixedDockOverflowIndex(config.fixedDockOverflowPercent)
+        val locale = LocalConfiguration.current.locales[0]
+        val formatter = remember(locale) { java.text.NumberFormat.getPercentInstance(locale) }
+        SelectorRow(
+            label = stringResource(R.string.fixed_dock_overflow),
+            value = formatter.format(FIXED_DOCK_OVERFLOW_LEVELS[current] / 100.0),
+            steps = FIXED_DOCK_OVERFLOW_LEVELS.size,
+            current = current,
+            onSelect = { index -> update { it.copy(fixedDockOverflowPercent = FIXED_DOCK_OVERFLOW_LEVELS[index]) } },
+        )
+    }
     DimmingSelector(config.scrimMode) { mode -> update { it.copy(scrimMode = mode) } }
     val glassStyle = resolveGlassStyle(config.glassStyle)
     SelectorRow(
@@ -969,7 +992,7 @@ internal fun DisplayControls(
     SettingsSectionLabel(stringResource(R.string.section_elements).uppercase())
     AppLabelsSetting(config.showAppLabels) { update { it.copy(showAppLabels = !it.showAppLabels) } }
     // Section names are only drawn in carousel/grid — hide the toggle in dock.
-    if (config.layout != LAYOUT_DOCK) {
+    if (!config.layout.isDockLayout()) {
         SettingsItem(
             onClick = { update { it.copy(showCategoryNames = !it.showCategoryNames) } },
             headlineContent = { Text(stringResource(R.string.section_names_label)) },
@@ -2621,6 +2644,8 @@ private fun AppContentPreviewScreen(
     onToggleMuted: () -> Unit,
 ) {
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
+    var clearingCache by remember { mutableStateOf(false) }
     var choosingSubtitleLanguage by remember { mutableStateOf(false) }
     var showPhoneSetup by remember { mutableStateOf(false) }
     var editingCredential by remember { mutableStateOf(false) }
@@ -2637,6 +2662,24 @@ private fun AppContentPreviewScreen(
             leadingContent = { Icon(AppIcons.Display, contentDescription = null) },
             trailingContent = { CheckMark(checked = config.appContentPreviewEnabled) },
         )
+        if (config.appContentPreviewEnabled) {
+            val delayIndex = appPreviewFullScreenDelayIndex(config.appContentPreviewFullScreenDelaySeconds)
+            val seconds = APP_PREVIEW_FULL_SCREEN_DELAYS[delayIndex]
+            val locale = LocalConfiguration.current.locales[0]
+            val timeFormat = remember(locale) {
+                android.icu.text.MeasureFormat.getInstance(locale, android.icu.text.MeasureFormat.FormatWidth.NARROW)
+            }
+            SelectorRow(
+                label = stringResource(R.string.app_preview_full_screen_auto_switch),
+                value = if (seconds == 0) stringResource(R.string.app_preview_auto_switch_disabled)
+                    else timeFormat.format(android.icu.util.Measure(seconds, android.icu.util.MeasureUnit.SECOND)),
+                steps = APP_PREVIEW_FULL_SCREEN_DELAYS.size,
+                current = delayIndex,
+                onSelect = { index ->
+                    scope.launch { store.update { it.copy(appContentPreviewFullScreenDelaySeconds = APP_PREVIEW_FULL_SCREEN_DELAYS[index]) } }
+                },
+            )
+        }
         SettingsItem(
             enabled = config.appContentPreviewEnabled,
             onClick = onToggleTrailers,
@@ -2690,6 +2733,25 @@ private fun AppContentPreviewScreen(
             onClick = { showPhoneSetup = true },
             headlineContent = { Text(stringResource(R.string.tmdb_phone_setup)) },
             leadingContent = { Icon(AppIcons.Link, contentDescription = null) },
+        )
+        SettingsItem(
+            onClick = {
+                if (!clearingCache) {
+                    clearingCache = true
+                    scope.launch {
+                        try {
+                            val cleared = withContext(Dispatchers.IO) { TopShelfArtwork.clearCache(context) }
+                            val message = if (cleared) R.string.app_preview_cache_cleared
+                                else R.string.app_preview_cache_clear_failed
+                            Actions.toast(context, context.getString(message))
+                        } finally {
+                            clearingCache = false
+                        }
+                    }
+                }
+            },
+            headlineContent = { Text(stringResource(R.string.app_preview_clear_cache)) },
+            leadingContent = { Icon(AppIcons.Delete, contentDescription = null) },
         )
     }
     if (choosingSubtitleLanguage) {

@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karussell</string>
     <string name="mode_grid">Raster</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Festes Dock</string>
+    <string name="fixed_dock_overflow">Zeilenvorschau am festen Dock</string>
     <string name="mode_carousel_desc">Auswahl bleibt fix — die Symbole scrollen darunter</string>
     <string name="mode_grid_desc">Alle Symbole auf dem Bildschirm — die Auswahl bewegt sich</string>
     <string name="mode_dock_desc">Schwebendes Dock unten — Runter erweitert über unscharfen Hintergrund</string>
+    <string name="mode_fixed_dock_desc">Navigieren Sie durch die App-Zeilen am unteren Bildschirmrand nach oben oder unten.</string>
     <string name="section_elements">Elemente</string>
     <string name="section_names_label">Abschnittsnamen</string>
     <string name="section_size">Größe — jede Zeile fasst so viele Symbole, wie Größe + Abstand erlauben</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">App-Inhaltsvorschau aktivieren</string>
     <string name="app_content_preview_desc">Zeigt Film- und Serienbilder der markierten App. Ohne Vorschau bleibt das gewählte Hintergrundbild sichtbar.</string>
     <string name="wizard_content_preview_help">Nur Apps, die Inhaltsvorschauen unterstützen, können Film- und TV-Artworks anzeigen, wenn sie hervorgehoben sind. Diese Demo verwendet Beispielgrafiken.</string>
+    <string name="app_preview_full_screen_auto_switch">Automatisch zum Vollbild wechseln</string>
+    <string name="app_preview_auto_switch_disabled">Aus</string>
     <string name="app_content_preview_trailers">Trailer abspielen</string>
     <string name="app_content_preview_mute">Trailer stummschalten</string>
     <string name="app_content_preview_mute_desc">Schaltet automatisch abgespielte Trailer stumm. Mit OK gestartete Trailer werden mit Ton abgespielt.</string>

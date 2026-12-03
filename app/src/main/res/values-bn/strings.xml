@@ -145,9 +145,12 @@
     <string name="mode_carousel">ক্যারোসেল</string>
     <string name="mode_grid">গ্রিড</string>
     <string name="mode_dock">ডক</string>
+    <string name="mode_fixed_dock">স্থায়ী ডক</string>
+    <string name="fixed_dock_overflow">স্থায়ী ডকের পাশের সারিগুলোর প্রিভিউ</string>
     <string name="mode_carousel_desc">নির্বাচন স্থির থাকে — আইকনগুলি এর নীচে স্ক্রোল করে</string>
     <string name="mode_grid_desc">স্ক্রিনে থাকা সমস্ত আইকন - নির্বাচন চলে</string>
     <string name="mode_dock_desc">নিচের দিকে ফ্লোটিং ডক — নিচে একটি ঝাপসা ওয়ালপেপারের উপর প্রসারিত হয়</string>
+    <string name="mode_fixed_dock_desc">স্ক্রিনের নীচে অ্যাপ সারিগুলির মাধ্যমে উপরে বা নীচে সরান।</string>
     <string name="section_elements">উপাদান</string>
     <string name="section_names_label">বিভাগের নাম</string>
     <string name="section_size">আকার - সারিগুলি যতগুলি আইকন আকার + ব্যবধান অনুমতি দেয় ততগুলি ফিট করে৷</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">অ্যাপ সামগ্রীর পূর্বরূপ সক্ষম করুন৷</string>
     <string name="app_content_preview_desc">হাইলাইট করা অ্যাপ দ্বারা শেয়ার করা মুভি এবং টিভি আর্টওয়ার্ক দেখান। আপনার নির্বাচিত ওয়ালপেপার দৃশ্যমান থাকে যখন কোনো পূর্বরূপ উপলব্ধ না হয়।</string>
     <string name="wizard_content_preview_help">শুধুমাত্র যে অ্যাপগুলি বিষয়বস্তুর পূর্বরূপ সমর্থন করে সেগুলি হাইলাইট করার সময় চলচ্চিত্র এবং টিভি আর্টওয়ার্ক দেখাতে পারে৷ এই ডেমো নমুনা আর্টওয়ার্ক ব্যবহার করে.</string>
+    <string name="app_preview_full_screen_auto_switch">স্বয়ংক্রিয়ভাবে পূর্ণ পর্দায় যান</string>
+    <string name="app_preview_auto_switch_disabled">বন্ধ</string>
     <string name="app_content_preview_trailers">ট্রেলার চালান</string>
     <string name="app_content_preview_mute">নিঃশব্দ ট্রেলার</string>
     <string name="app_content_preview_mute_desc">স্বয়ংক্রিয়ভাবে বাজানো ট্রেলারগুলিকে নিঃশব্দ করে৷ আপনি OK দিয়ে শুরু করা ট্রেলারগুলি শব্দের সাথে চালান।</string>

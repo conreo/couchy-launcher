@@ -145,9 +145,12 @@
     <string name="mode_carousel">Kolotoč</string>
     <string name="mode_grid">Mriežka</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Pevný dok</string>
+    <string name="fixed_dock_overflow">Náhľad susedných riadkov pevného doku</string>
     <string name="mode_carousel_desc">Výber zostane pevný – ikony sa pod ním posúvajú</string>
     <string name="mode_grid_desc">Všetky ikony na obrazovke – výber sa presunie</string>
     <string name="mode_dock_desc">Plávajúci dok v spodnej časti — Nadol sa rozšíri cez rozmazanú tapetu</string>
+    <string name="mode_fixed_dock_desc">Pohybujte sa nahor alebo nadol po riadkoch aplikácií v spodnej časti obrazovky.</string>
     <string name="section_elements">Prvky</string>
     <string name="section_names_label">Názvy sekcií</string>
     <string name="section_size">Veľkosť — do riadkov sa zmestí toľko ikon, koľko dovoľuje veľkosť + medzery</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Povoliť ukážku obsahu aplikácie</string>
     <string name="app_content_preview_desc">Zobraziť filmové a televízne umelecké diela zdieľané zvýraznenou aplikáciou. Ak nie je k dispozícii žiadny náhľad, vaša vybratá tapeta zostane viditeľná.</string>
     <string name="wizard_content_preview_help">Iba aplikácie, ktoré podporujú ukážky obsahu, môžu zobrazovať filmové a televízne obrázky, keď sú zvýraznené. Toto demo používa ukážkové umelecké diela.</string>
+    <string name="app_preview_full_screen_auto_switch">Automaticky prepnúť na celú obrazovku</string>
+    <string name="app_preview_auto_switch_disabled">Vypnuté</string>
     <string name="app_content_preview_trailers">Prehrať upútavky</string>
     <string name="app_content_preview_mute">Stlmiť upútavky</string>
     <string name="app_content_preview_mute_desc">Stlmí upútavky, ktoré sa prehrávajú automaticky. Upútavky, ktoré začnete s OK, hrajú so zvukom.</string>

@@ -145,9 +145,12 @@
     <string name="mode_carousel">Kolotoč</string>
     <string name="mode_grid">Mřížka</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Pevný Dock</string>
+    <string name="fixed_dock_overflow">Náhled sousedních řádků pevného Docku</string>
     <string name="mode_carousel_desc">Výběr zůstane pevný – ikony se pod ním posouvají</string>
     <string name="mode_grid_desc">Všechny ikony na obrazovce – výběr se přesune</string>
     <string name="mode_dock_desc">Plovoucí dok ve spodní části — Dolů se roztáhne přes rozmazanou tapetu</string>
+    <string name="mode_fixed_dock_desc">Pohyb nahoru nebo dolů po řádcích aplikací v dolní části obrazovky.</string>
     <string name="section_elements">Prvky</string>
     <string name="section_names_label">Názvy oddílů</string>
     <string name="section_size">Velikost — do řádků se vejde tolik ikon, kolik velikost + mezery dovolí</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Povolit náhled obsahu aplikace</string>
     <string name="app_content_preview_desc">Zobrazit filmovou a televizní grafiku sdílenou zvýrazněnou aplikací. Vybraná tapeta zůstane viditelná, když není k dispozici žádný náhled.</string>
     <string name="wizard_content_preview_help">Pouze aplikace, které podporují náhledy obsahu, mohou při zvýraznění zobrazovat kresbu filmů a TV. Tato ukázka používá ukázkovou kresbu.</string>
+    <string name="app_preview_full_screen_auto_switch">Automaticky přepnout na celou obrazovku</string>
+    <string name="app_preview_auto_switch_disabled">Vypnuto</string>
     <string name="app_content_preview_trailers">Přehrát upoutávky</string>
     <string name="app_content_preview_mute">Ztlumit upoutávky</string>
     <string name="app_content_preview_mute_desc">Ztlumí upoutávky, které se přehrávají automaticky. Upoutávky, které začnete s OK, hrají se zvukem.</string>

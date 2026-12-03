@@ -145,9 +145,12 @@
     <string name="mode_carousel">ካሩሰል</string>
     <string name="mode_grid">ፍርግርግ</string>
     <string name="mode_dock">መትከያ</string>
+    <string name="mode_fixed_dock">ቋሚ መትከያ</string>
+    <string name="fixed_dock_overflow">የቋሚ መትከያ አጎራባች ረድፎች ቅድመ ዕይታ</string>
     <string name="mode_carousel_desc">ምርጫው ተስተካክሎ ይቆያል - አዶዎቹ ከሱ ስር ይሸብልሉ።</string>
     <string name="mode_grid_desc">በስክሪኑ ላይ ያሉ ሁሉም አዶዎች - ምርጫው ይንቀሳቀሳል</string>
     <string name="mode_dock_desc">ከታች ተንሳፋፊ መትከያ - ታች በደበዘዘ ልጣፍ ላይ ይሰፋል</string>
+    <string name="mode_fixed_dock_desc">በማያ ገጹ ግርጌ ላይ ባሉ የመተግበሪያ ረድፎች በኩል ወደ ላይ ወይም ወደ ታች ይውሰዱ።</string>
     <string name="section_elements">ንጥረ ነገሮች</string>
     <string name="section_names_label">የክፍል ስሞች</string>
     <string name="section_size">መጠን — ረድፎች የመጠን + ክፍተት በሚፈቅደው መጠን ብዙ አዶዎችን ያስማማሉ።</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">የመተግበሪያ ይዘት ቅድመ እይታን አንቃ</string>
     <string name="app_content_preview_desc">በደመቀው መተግበሪያ የተጋሩ የፊልም እና የቲቪ ጥበብ ስራዎችን አሳይ። የመረጡት ልጣፍ ምንም ቅድመ እይታ በማይገኝበት ጊዜ የሚታይ ሆኖ ይቆያል።</string>
     <string name="wizard_content_preview_help">የይዘት ቅድመ እይታዎችን የሚደግፉ መተግበሪያዎች ብቻ ሲታዩ የፊልም እና የቲቪ ጥበብ ስራዎችን ማሳየት ይችላሉ። ይህ ማሳያ የናሙና የጥበብ ስራን ይጠቀማል።</string>
+    <string name="app_preview_full_screen_auto_switch">ወደ ሙሉ ማያ ገጽ በራስ-ሰር ቀይር</string>
+    <string name="app_preview_auto_switch_disabled">ጠፍቷል</string>
     <string name="app_content_preview_trailers">የፊልም ማስታወቂያዎችን አጫውት።</string>
     <string name="app_content_preview_mute">የፊልም ማስታወቂያዎችን ድምጸ-ከል አድርግ</string>
     <string name="app_content_preview_mute_desc">በራስ-ሰር የሚጫወቱ የፊልም ማስታወቂያዎችን ድምጸ-ከል ያደርጋል። በ OK የሚጀምሩት የፊልም ማስታወቂያዎች በድምፅ ይጫወታሉ።</string>

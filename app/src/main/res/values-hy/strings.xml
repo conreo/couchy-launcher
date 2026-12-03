@@ -145,9 +145,12 @@
     <string name="mode_carousel">Կարուսել</string>
     <string name="mode_grid">Ցանց</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Անշարժ Dock</string>
+    <string name="fixed_dock_overflow">Անշարժ Dock-ի հարակից շարքերի նախադիտում</string>
     <string name="mode_carousel_desc">Ընտրությունը մնում է ֆիքսված. պատկերակները ոլորվում են դրա տակ</string>
     <string name="mode_grid_desc">Էկրանի վրա պարունակվող բոլոր պատկերակները. ընտրությունը շարժվում է</string>
     <string name="mode_dock_desc">Լողացող նավահանգիստը ներքևում — Ներքև ընդլայնվում է մշուշոտ պաստառի վրա</string>
+    <string name="mode_fixed_dock_desc">Էկրանի ներքևում գտնվող հավելվածների տողերով շարժվեք վերև կամ վար:</string>
     <string name="section_elements">Տարրեր</string>
     <string name="section_names_label">Բաժինների անվանումները</string>
     <string name="section_size">Չափ — տողերը տեղավորվում են այնքան պատկերակներով, որքան թույլ է տալիս չափը + տարածությունը</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Միացնել հավելվածի բովանդակության նախադիտումը</string>
     <string name="app_content_preview_desc">Ցույց տալ ֆիլմերի և հեռուստատեսային արվեստի գործերը, որոնք կիսվել են ընդգծված հավելվածի կողմից: Ձեր ընտրած պաստառը տեսանելի է մնում, երբ նախադիտումը հասանելի չէ:</string>
     <string name="wizard_content_preview_help">Միայն այն հավելվածները, որոնք աջակցում են բովանդակության նախադիտումներին, կարող են ցուցադրել ֆիլմերի և հեռուստատեսային արվեստի գործեր, երբ ընդգծված են: Այս ցուցադրությունը օգտագործում է նմուշային ստեղծագործություն:</string>
+    <string name="app_preview_full_screen_auto_switch">Ավտոմատ անցում լիաէկրան ռեժիմի</string>
+    <string name="app_preview_auto_switch_disabled">Անջատված</string>
     <string name="app_content_preview_trailers">Խաղացեք թրեյլերներ</string>
     <string name="app_content_preview_mute">Անջատել թրեյլերները</string>
     <string name="app_content_preview_mute_desc">Անջատում է ավտոմատ նվագարկվող թրեյլերները: Թրեյլերները, որոնք դուք սկսում եք OK-ով, նվագում են ձայնով:</string>

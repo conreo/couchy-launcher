@@ -145,9 +145,12 @@
     <string name="mode_carousel">Carrossel</string>
     <string name="mode_grid">Grade</string>
     <string name="mode_dock">Dock</string>
+    <string name="mode_fixed_dock">Dock fixo</string>
+    <string name="fixed_dock_overflow">Pré-visualização das filas adjacentes à dock fixa</string>
     <string name="mode_carousel_desc">A seleção permanece fixa — os ícones deslizam por baixo</string>
     <string name="mode_grid_desc">Todos os ícones na tela — a seleção se move</string>
     <string name="mode_dock_desc">Dock flutuante na parte inferior — Baixo expande sobre papel de parede desfocado</string>
+    <string name="mode_fixed_dock_desc">Mova para cima ou para baixo nas linhas da aplicação na parte inferior do ecrã.</string>
     <string name="section_elements">Elementos</string>
     <string name="section_names_label">Nomes das seções</string>
     <string name="section_size">Tamanho — cada linha cabe quantos ícones o tamanho + espaçamento permitirem</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Ativar prévias</string>
     <string name="app_content_preview_desc">Mostra imagens de filmes e séries compartilhadas pelo app em destaque. O papel de parede escolhido continua visível quando não há prévia.</string>
     <string name="wizard_content_preview_help">Apenas as aplicações que suportam visualizações de conteúdo podem mostrar arte de filmes e TV quando realçadas. Esta demonstração utiliza arte de amostra.</string>
+    <string name="app_preview_full_screen_auto_switch">Mudança automática para ecrã inteiro</string>
+    <string name="app_preview_auto_switch_disabled">Desligado</string>
     <string name="app_content_preview_trailers">Reproduzir trailers</string>
     <string name="app_content_preview_mute">Silenciar trailers</string>
     <string name="app_content_preview_mute_desc">Silencia os trailers reproduzidos automaticamente. Os trailers iniciados com OK são reproduzidos com som.</string>

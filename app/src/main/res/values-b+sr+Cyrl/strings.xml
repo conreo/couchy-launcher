@@ -145,9 +145,12 @@
     <string name="mode_carousel">Вртешка</string>
     <string name="mode_grid">Грид</string>
     <string name="mode_dock">Доцк</string>
+    <string name="mode_fixed_dock">Фиксни док</string>
+    <string name="fixed_dock_overflow">Приказ суседних редова фиксног дока</string>
     <string name="mode_carousel_desc">Избор остаје фиксан — иконе се померају испод њега</string>
     <string name="mode_grid_desc">Све иконе које се налазе на екрану — избор се помера</string>
     <string name="mode_dock_desc">Плутајућа прикључна станица на дну — Доле се шири преко замућене позадине</string>
+    <string name="mode_fixed_dock_desc">Крећите се горе или доле кроз редове апликација на дну екрана.</string>
     <string name="section_elements">Елементи</string>
     <string name="section_names_label">Називи секција</string>
     <string name="section_size">Величина — редови одговарају онолико икона колико величина + размак дозвољавају</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Омогућите преглед садржаја апликације</string>
     <string name="app_content_preview_desc">Прикажите филмске и ТВ илустрације које дели истакнута апликација. Изабрана позадина остаје видљива када преглед није доступан.</string>
     <string name="wizard_content_preview_help">Само апликације које подржавају преглед садржаја могу да приказују филмске и ТВ слике када су истакнуте. Овај демо користи узорке уметничког дела.</string>
+    <string name="app_preview_full_screen_auto_switch">Аутоматски прелазак на цео екран</string>
+    <string name="app_preview_auto_switch_disabled">Офф</string>
     <string name="app_content_preview_trailers">Пусти приколице</string>
     <string name="app_content_preview_mute">Муте траилерс</string>
     <string name="app_content_preview_mute_desc">Искључује приколице које се пуштају аутоматски. Трејлери које почињете са OK играју звуком.</string>

@@ -145,9 +145,12 @@
     <string name="mode_carousel">రంగులరాట్నం</string>
     <string name="mode_grid">గ్రిడ్</string>
     <string name="mode_dock">డాక్</string>
+    <string name="mode_fixed_dock">స్థిర డాక్</string>
+    <string name="fixed_dock_overflow">స్థిర డాక్‌కు పక్కన ఉన్న వరుసల ప్రివ్యూ</string>
     <string name="mode_carousel_desc">ఎంపిక స్థిరంగా ఉంటుంది - చిహ్నాలు దాని కింద స్క్రోల్ అవుతాయి</string>
     <string name="mode_grid_desc">స్క్రీన్‌పై ఉన్న అన్ని చిహ్నాలు — ఎంపిక కదులుతుంది</string>
     <string name="mode_dock_desc">దిగువన ఫ్లోటింగ్ డాక్ - అస్పష్టమైన వాల్‌పేపర్‌పై క్రిందికి విస్తరిస్తుంది</string>
+    <string name="mode_fixed_dock_desc">స్క్రీన్ దిగువన ఉన్న యాప్ అడ్డు వరుసల ద్వారా పైకి లేదా క్రిందికి తరలించండి.</string>
     <string name="section_elements">మూలకాలు</string>
     <string name="section_names_label">విభాగాల పేర్లు</string>
     <string name="section_size">పరిమాణం - పరిమాణం + అంతరం అనుమతించేన్ని చిహ్నాలకు అడ్డు వరుసలు సరిపోతాయి</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">యాప్ కంటెంట్ ప్రివ్యూని ప్రారంభించండి</string>
     <string name="app_content_preview_desc">హైలైట్ చేసిన యాప్ ద్వారా షేర్ చేయబడిన సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌ని చూపండి. ప్రివ్యూ అందుబాటులో లేనప్పుడు మీరు ఎంచుకున్న వాల్‌పేపర్ కనిపిస్తుంది.</string>
     <string name="wizard_content_preview_help">కంటెంట్ ప్రివ్యూలను సపోర్ట్ చేసే యాప్‌లు మాత్రమే హైలైట్ చేసినప్పుడు సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌లను చూపగలవు. ఈ డెమో నమూనా కళాకృతిని ఉపయోగిస్తుంది.</string>
+    <string name="app_preview_full_screen_auto_switch">పూర్తి స్క్రీన్‌కు స్వయంచాలకంగా మారడం</string>
+    <string name="app_preview_auto_switch_disabled">ఆఫ్</string>
     <string name="app_content_preview_trailers">ట్రైలర్‌లను ప్లే చేయండి</string>
     <string name="app_content_preview_mute">ట్రైలర్‌లను మ్యూట్ చేయండి</string>
     <string name="app_content_preview_mute_desc">ఆటోమేటిక్‌గా ప్లే అయ్యే ట్రైలర్‌లను మ్యూట్ చేస్తుంది. మీరు OKతో ప్రారంభించే ట్రైలర్‌లు ధ్వనితో ప్లే అవుతాయి.</string>

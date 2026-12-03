@@ -57,6 +57,7 @@ data class LauncherConfig(
     val photoFolderUri: String = "",
     @SerialName("useTopShelf") // Preserve existing settings and backups.
     val appContentPreviewEnabled: Boolean = false,
+    val appContentPreviewFullScreenDelaySeconds: Int = 0,
     val appContentPreviewTrailers: Boolean = false,
     val appContentPreviewMuted: Boolean = true,
     val appContentPreviewSubtitles: Boolean = false,
@@ -115,6 +116,7 @@ data class LauncherConfig(
     val updateChannel: UpdateChannel = UpdateChannel.Stable,
     /** 0 = carousel (fixed selection), 1 = grid, 2 = dock */
     val layout: Int = 2, // Dock
+    val fixedDockOverflowPercent: Int = DEFAULT_FIXED_DOCK_OVERFLOW_PERCENT,
     val glassStyle: Int = GLASS_STYLE_AUTOMATIC,
     val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
     // ----- weather -----
@@ -163,6 +165,11 @@ internal fun LauncherConfig.withLocalizedSectionNames(labelFor: (Int) -> String)
 // Keep serialization defaults stable so saved settings and legacy backups decode as before.
 internal fun newInstallDefaults() = LauncherConfig(
     categories = installSections.map { it.first },
+    layout = LAYOUT_FIXED_DOCK,
+    fixedDockOverflowPercent = 20,
+    focusRingWidth = 1, // Medium
+    showAppLabels = false,
+    glassTintPercent = 20,
     useBuiltinAerials = true,
     h24 = false,
     showVpnButton = false,
@@ -176,6 +183,7 @@ internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
     return copy(
         categories = defaults.categories, sections = defaults.sections, order = defaults.order,
         dockOrder = defaults.dockOrder, layout = defaults.layout, iconScale = defaults.iconScale,
+        fixedDockOverflowPercent = defaults.fixedDockOverflowPercent,
         showAppLabels = defaults.showAppLabels, wallpaper = defaults.wallpaper,
         useBuiltinAerials = defaults.useBuiltinAerials, useCustomWallpaper = false,
         useVideoWallpaper = false, aerialQuality = defaults.aerialQuality, accent = defaults.accent,
@@ -208,9 +216,23 @@ internal const val ICON_SCALE_EXTRA_SMALL = 5
 
 internal const val DIMMING_OFF = 4
 
+internal val APP_PREVIEW_FULL_SCREEN_DELAYS = listOf(0, 2, 5, 10, 30)
+
+internal fun appPreviewFullScreenDelayIndex(seconds: Int): Int =
+    APP_PREVIEW_FULL_SCREEN_DELAYS.indexOf(seconds).coerceAtLeast(0)
+
 const val LAYOUT_CAROUSEL = 0
 const val LAYOUT_GRID = 1
 const val LAYOUT_DOCK = 2
+const val LAYOUT_FIXED_DOCK = 3
+
+internal const val DEFAULT_FIXED_DOCK_OVERFLOW_PERCENT = 10
+internal val FIXED_DOCK_OVERFLOW_LEVELS = listOf(DEFAULT_FIXED_DOCK_OVERFLOW_PERCENT, 20, 30, 50, 100)
+
+internal fun fixedDockOverflowIndex(percent: Int): Int =
+    FIXED_DOCK_OVERFLOW_LEVELS.indexOf(percent).coerceAtLeast(0)
+
+internal fun Int.isDockLayout(): Boolean = this == LAYOUT_DOCK || this == LAYOUT_FIXED_DOCK
 
 const val GLASS_STYLE_AUTOMATIC = -1
 const val GLASS_STYLE_LIQUID = 0
@@ -362,8 +384,9 @@ class ConfigStore(private val context: Context) {
 
     internal suspend fun portableBackup(): BackupDocument = withContext(Dispatchers.IO) {
         val config = flow.first()
-        val setup = config.smbSetup?.takeIf { it.isValid() }
+        val setup = config.smbSetup
         val profile = SmbProfiles.matching(context, setup)
+        BetaDiagnostics.event("Backup SMB setup present=${setup != null} password included=${profile != null}")
         val home = config.homeAssistant
         val portableHome = if (home.wasPaired == null && home.server.isNotEmpty()) {
             val hasCredentials = homeAssistantUrl(home.server)?.let { server ->
@@ -381,6 +404,7 @@ class ConfigStore(private val context: Context) {
             val setup = requireNotNull(loaded.smbSetup)
             withContext(Dispatchers.IO) {
                 val candidate = SmbProfile(setup, password, verified = false)
+                if (!setup.isValid()) return@withContext candidate
                 try {
                     SmbConnection(candidate).use { it.validate() }
                     SmbProfile(setup, password, verified = true)
@@ -403,6 +427,8 @@ class ConfigStore(private val context: Context) {
             prefs[KEY_RESTORE_REVISION] = revision
             prefs[KEY_PENDING_RESTORE_PERMISSION_REVIEW] = revision
         }
+        BetaDiagnostics.event("Restore SMB setup present=${loaded.smbSetup != null} " +
+            "password restored=${profile != null} connection verified=${profile?.verified == true}")
         Unit
     }
 

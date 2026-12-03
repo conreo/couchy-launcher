@@ -145,9 +145,12 @@
     <string name="mode_carousel">Karusel</string>
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dok</string>
+    <string name="mode_fixed_dock">Sabit dok</string>
+    <string name="fixed_dock_overflow">Sabit dokda qonşu sıraların görünüşü</string>
     <string name="mode_carousel_desc">Seçim sabit qalır — nişanlar onun altında fırlanır</string>
     <string name="mode_grid_desc">Ekranda olan bütün nişanlar — seçim hərəkət edir</string>
     <string name="mode_dock_desc">Aşağıdakı üzən dok — Aşağı bulanıq divar kağızı üzərində genişlənir</string>
+    <string name="mode_fixed_dock_desc">Ekranın altındakı tətbiq sətirləri arasında yuxarı və ya aşağı hərəkət edin.</string>
     <string name="section_elements">Elementlər</string>
     <string name="section_names_label">Bölmə adları</string>
     <string name="section_size">Ölçü - cərgələr ölçü + boşluq icazə verdiyi qədər nişanlara uyğun gəlir</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">Tətbiq məzmununun önizləməsini aktivləşdirin</string>
     <string name="app_content_preview_desc">Vurğulanmış tətbiq tərəfindən paylaşılan film və TV sənət əsərlərini göstərin. Seçdiyiniz divar kağızı heç bir önizləmə mövcud olmadıqda görünən qalır.</string>
     <string name="wizard_content_preview_help">Yalnız məzmunun önizləməsini dəstəkləyən proqramlar vurğulandıqda film və TV sənət əsərlərini göstərə bilər. Bu demo nümunə sənət əsərindən istifadə edir.</string>
+    <string name="app_preview_full_screen_auto_switch">Tam ekrana avtomatik keçid</string>
+    <string name="app_preview_auto_switch_disabled">Söndür</string>
     <string name="app_content_preview_trailers">Treylerləri oynayın</string>
     <string name="app_content_preview_mute">Treylerləri susdurun</string>
     <string name="app_content_preview_mute_desc">Avtomatik oynayan treylerləri səssizləşdirir. OK ilə başladığınız treylerlər səslə oynayır.</string>

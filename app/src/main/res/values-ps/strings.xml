@@ -145,9 +145,12 @@
     <string name="mode_carousel">کاروسل</string>
     <string name="mode_grid">گرډ</string>
     <string name="mode_dock">ډاک</string>
+    <string name="mode_fixed_dock">ثابت ډاک</string>
+    <string name="fixed_dock_overflow">د ثابت ډاک د ګاونډیو کتارونو مخکتنه</string>
     <string name="mode_carousel_desc">انتخاب ثابت پاتې کیږي - شبیهونه یې لاندې سکرول کوي</string>
     <string name="mode_grid_desc">په سکرین کې موجود ټول عکسونه - انتخاب حرکت کوي</string>
     <string name="mode_dock_desc">په ښکته کې فلوټینګ ډاک - ښکته په تیاره وال پیپر کې پراخیږي</string>
+    <string name="mode_fixed_dock_desc">د سکرین په ښکته کې د ایپ قطارونو له لارې پورته یا ښکته حرکت وکړئ.</string>
     <string name="section_elements">عناصر</string>
     <string name="section_names_label">د برخې نومونه</string>
     <string name="section_size">اندازه - قطارونه د اندازې + فاصلې اجازه ورکولو په څیر ډیری شبیهونه فټ کوي</string>
@@ -381,6 +384,8 @@
     <string name="app_content_preview_toggle">د اپلیکیشن مینځپانګې مخکتنه فعاله کړئ</string>
     <string name="app_content_preview_desc">د روښانه شوي ایپ لخوا شریک شوي فلم او تلویزیون هنر وښایاست. ستاسو ټاکل شوی وال پیپر لیدل کیږي کله چې هیڅ مخکتنه شتون نلري.</string>
     <string name="wizard_content_preview_help">یوازې هغه ایپسونه چې د مینځپانګې مخکتنې ملاتړ کوي کولی شي د فلم او تلویزیون هنر کار وښیې کله چې روښانه شي. دا ډیمو نمونه هنري کار کاروي.</string>
+    <string name="app_preview_full_screen_auto_switch">په اتومات ډول بشپړ سکرین ته اوښتل</string>
+    <string name="app_preview_auto_switch_disabled">بند</string>
     <string name="app_content_preview_trailers">ټریلرونه پلی کړئ</string>
     <string name="app_content_preview_mute">ټریلر خاموش کړئ</string>
     <string name="app_content_preview_mute_desc">ټریلرونه خاموش کوي چې په اوتومات ډول لوبې کوي. ټریلرونه چې تاسو یې د OK سره پیل کوئ د غږ سره لوبې وکړئ.</string>
