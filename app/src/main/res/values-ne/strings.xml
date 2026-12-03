@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">प्रतिलिपि गरियो।</string>
     <string name="fire_home_guide_manual_copy">चयन गरिएको आदेशलाई छुनुहोस् र होल्ड गर्नुहोस्, त्यसपछि प्रतिलिपि ट्याप गर्नुहोस्।</string>
     <string name="fire_home_guide_finish">टिभीमा, सम्पन्न चयन गर्नुहोस्। जब Couchy ले अनुमति प्रमाणित गर्छ, खोल्नुहोस् Home on Fire, यसको पहुँच सेवा सक्षम गर्नुहोस्, र लक्षित एपको रूपमा Couchy Launcher चयन गर्नुहोस्।</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy ब्याकअप रिस्टोर गर्ने हो?</string>
+    <string name="wizard_restore_no">होइन, सेटअप जारी राख्नुहोस्</string>
+    <string name="wizard_restore_yes">हो, सेटिङहरू पुनर्स्थापना गर्नुहोस्</string>
     <string name="wizard_customize_title">तपाईं कसरी Couchy सेटअप गर्न चाहनुहुन्छ?</string>
     <string name="wizard_customize">मेरो लन्चर अनुकूलित गर्नुहोस्</string>
     <string name="wizard_use_defaults">पूर्वनिर्धारित सेटिङहरू प्रयोग गर्नुहोस्</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">टिभीको मूल लन्चरमा फर्कनुहोस्</string>
     <string name="wizard_fire_confirm_home">रिमोटमा होम बटन थिच्दा कुन लन्चर खुल्छ?</string>
     <string name="wizard_fire_return_stock_help">टिभीको मूल लन्चर प्रयोग गर्न Home on Fire खोल्नुहोस् र Replace Home असक्षम गर्नुहोस्।</string>
-    <string name="wizard_restore_no">होइन, सेटअप जारी राख्नुहोस्</string>
-    <string name="wizard_restore_yes">हो, सेटिङहरू पुनर्स्थापना गर्नुहोस्</string>
 </resources>
