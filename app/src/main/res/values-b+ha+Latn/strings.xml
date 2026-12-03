@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Kwafi</string>
     <string name="fire_home_guide_manual_copy">Taɓa ka riƙe zaɓin umarni, sannan ka taɓa Kwafi.</string>
     <string name="fire_home_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Buɗe Home on Fire, ba da damar sabis ɗin samun damar sa, sannan zaɓi Couchy Launcher azaman ƙa\'idar manufa.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Maida madadin Couchy?</string>
+    <string name="wizard_restore_no">A\'a, ci gaba da saitin</string>
+    <string name="wizard_restore_yes">Ee, maido da saituna</string>
     <string name="wizard_customize_title">Ta yaya kuke son saita Couchy?</string>
     <string name="wizard_customize">Keɓance mai ƙaddamarwa na</string>
     <string name="wizard_use_defaults">Yi amfani da saitunan tsoho</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
-    <string name="wizard_restore_no">A\'a, ci gaba da saitin</string>
-    <string name="wizard_restore_yes">Ee, maido da saituna</string>
 </resources>
