@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">कॉपी केले.</string>
     <string name="fire_home_guide_manual_copy">निवडलेल्या आदेशाला स्पर्श करा आणि धरून ठेवा, नंतर कॉपी करा वर टॅप करा.</string>
     <string name="fire_home_guide_finish">टीव्हीवर, पूर्ण झाले निवडा. जेव्हा Couchy परवानगीची पडताळणी करते, तेव्हा उघडा Home on Fire निवडा, तिची प्रवेशयोग्यता सेवा सक्षम करा आणि लक्ष्य ॲप म्हणून Couchy Launcher निवडा.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy बॅकअप रिस्टोअर करायचा?</string>
+    <string name="wizard_restore_no">नाही, सेटअप सुरू ठेवा</string>
+    <string name="wizard_restore_yes">होय, सेटिंग्ज पुनर्संचयित करा</string>
     <string name="wizard_customize_title">तुम्हाला Couchy कसे सेट करायचे आहे?</string>
     <string name="wizard_customize">माझे लाँचर सानुकूलित करा</string>
     <string name="wizard_use_defaults">डीफॉल्ट सेटिंग्ज वापरा</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
     <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
     <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
-    <string name="wizard_restore_no">नाही, सेटअप सुरू ठेवा</string>
-    <string name="wizard_restore_yes">होय, सेटिंग्ज पुनर्संचयित करा</string>
 </resources>
