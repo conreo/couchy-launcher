@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">E kopjuar.</string>
     <string name="fire_home_guide_manual_copy">Prekni dhe mbani komandën e zgjedhur, më pas prekni Kopjo.</string>
     <string name="fire_home_guide_finish">Në televizor, zgjidhni \"U krye\". Kur Couchy verifikon lejen, zgjidhni Open Home on Fire, aktivizoni shërbimin e tij të aksesueshmërisë dhe zgjidhni Couchy Launcher si aplikacionin e synuar.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Të rivendoset një kopje rezervë e Couchy?</string>
+    <string name="wizard_restore_no">Jo, vazhdoni me konfigurimin</string>
+    <string name="wizard_restore_yes">Po, rivendosni cilësimet</string>
     <string name="wizard_customize_title">Si dëshironi të konfiguroni Couchy?</string>
     <string name="wizard_customize">Personalizo lëshuesin tim</string>
     <string name="wizard_use_defaults">Përdorni cilësimet e paracaktuara</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Kthehuni te lëshuesi origjinal i televizorit</string>
     <string name="wizard_fire_confirm_home">Cili lëshues hapet kur shtypni butonin Home në telekomandë?</string>
     <string name="wizard_fire_return_stock_help">Hapni Home on Fire dhe çaktivizoni Replace Home për të përdorur lëshuesin origjinal të televizorit.</string>
-    <string name="wizard_restore_no">Jo, vazhdoni me konfigurimin</string>
-    <string name="wizard_restore_yes">Po, rivendosni cilësimet</string>
 </resources>
