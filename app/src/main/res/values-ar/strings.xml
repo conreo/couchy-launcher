@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">منقول.</string>
     <string name="fire_home_guide_manual_copy">المس الأمر المحدد مع الاستمرار، ثم اضغط على \"نسخ\".</string>
     <string name="fire_home_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، اختر فتح Home on Fire، وقم بتمكين خدمة الوصول الخاصة به، وحدد Couchy Launcher باعتباره التطبيق المستهدف.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">هل تريد استعادة النسخة الاحتياطية Couchy؟</string>
+    <string name="wizard_restore_no">لا، تابع الإعداد</string>
+    <string name="wizard_restore_yes">نعم، استعادة الإعدادات</string>
     <string name="wizard_customize_title">كيف تريد إعداد Couchy؟</string>
     <string name="wizard_customize">تخصيص قاذفة بلدي</string>
     <string name="wizard_use_defaults">استخدم الإعدادات الافتراضية</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="wizard_restore_no">لا، تابع الإعداد</string>
-    <string name="wizard_restore_yes">نعم، استعادة الإعدادات</string>
 </resources>
