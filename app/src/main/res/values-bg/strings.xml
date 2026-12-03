@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Копирано.</string>
     <string name="fire_home_guide_manual_copy">Докоснете и задръжте избраната команда, след което докоснете Копиране.</string>
     <string name="fire_home_guide_finish">На телевизора изберете Готово. Когато Couchy провери разрешението, изберете Отвори Home on Fire, активирайте неговата услуга за достъпност и изберете Couchy Launcher като целево приложение.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Възстановяване на Couchy резервно копие?</string>
+    <string name="wizard_restore_no">Не, продължете с настройката</string>
+    <string name="wizard_restore_yes">Да, възстановяване на настройките</string>
     <string name="wizard_customize_title">Как искате да настроите Couchy?</string>
     <string name="wizard_customize">Персонализирайте моя стартер</string>
     <string name="wizard_use_defaults">Използвайте настройките по подразбиране</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Върнете се към оригиналния стартер на телевизора</string>
     <string name="wizard_fire_confirm_home">Кой стартер се отваря, когато натиснете бутона Home на дистанционното?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и деактивирайте Replace Home, за да използвате оригиналния стартер на телевизора.</string>
-    <string name="wizard_restore_no">Не, продължете с настройката</string>
-    <string name="wizard_restore_yes">Да, възстановяване на настройките</string>
 </resources>
