@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Көшірілген.</string>
     <string name="fire_home_guide_manual_copy">Таңдалған пәрменді түртіп, ұстап тұрыңыз, содан кейін Көшіру түймесін түртіңіз.</string>
     <string name="fire_home_guide_finish">Теледидарда Дайын опциясын таңдаңыз. Couchy рұқсатты тексергенде, Home on Fire ашу опциясын таңдаңыз, оның арнайы мүмкіндіктер қызметін қосыңыз және мақсатты қолданба ретінде Couchy Launcher таңдаңыз.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy сақтық көшірмесін қалпына келтіру керек пе?</string>
+    <string name="wizard_restore_no">Жоқ, орнатуды жалғастырыңыз</string>
+    <string name="wizard_restore_yes">Иә, параметрлерді қалпына келтіріңіз</string>
     <string name="wizard_customize_title">Couchy параметрін қалай орнатқыңыз келеді?</string>
     <string name="wizard_customize">Менің іске қосқышымды теңшеңіз</string>
     <string name="wizard_use_defaults">Әдепкі параметрлерді пайдаланыңыз</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Теледидардың бастапқы қосқышына оралыңыз</string>
     <string name="wizard_fire_confirm_home">Қашықтан басқару пультіндегі «Негізгі» түймесін басқан кезде қай қосқыш ашылады?</string>
     <string name="wizard_fire_return_stock_help">Теледидардың бастапқы қосқышын пайдалану үшін Home on Fire ашыңыз және Replace Home өшіріңіз.</string>
-    <string name="wizard_restore_no">Жоқ, орнатуды жалғастырыңыз</string>
-    <string name="wizard_restore_yes">Иә, параметрлерді қалпына келтіріңіз</string>
 </resources>
