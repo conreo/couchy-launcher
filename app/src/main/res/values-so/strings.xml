@@ -147,10 +147,10 @@
     <string name="mode_dock">Dekedda</string>
     <string name="mode_fixed_dock">Saf barnaamij oo go’an</string>
     <string name="fixed_dock_overflow">Muuqaalka safafka ku xiga safka barnaamijyada ee go’an</string>
+    <string name="mode_fixed_dock_desc">Kor ama hoos ugu dhaqaaq safafka abka ee hoose ee shaashadda.</string>
     <string name="mode_carousel_desc">Xulashada waa la xalliyaa — calaamadaha hoos u scroll</string>
     <string name="mode_grid_desc">Dhammaan calaamadaha ku jira shaashadda — doorashada dhaqaaqo</string>
     <string name="mode_dock_desc">Dock dabaasha ah ee hoose — hoos u ballaariyo ka badan warqad dufcad madow</string>
-    <string name="mode_fixed_dock_desc">Kor ama hoos ugu dhaqaaq safafka abka ee hoose ee shaashadda.</string>
     <string name="section_elements">Waxyaabaha</string>
     <string name="section_names_label">Magacyada qaybaha</string>
     <string name="section_size">Size — safka ku haboon sida badan oo icon sida size + kala duwan u oggolaanaya</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Hagaajinta aragtida hore ee content app</string>
     <string name="app_content_preview_desc">Muuji muuqaalka filimada iyo TV-ga ee ay wadaagaan barnaamijka la soo bandhigay. Warqadda duubista aad dooratay waxay sii ahaaneysaa mid la arki karo marka aysan jirin aragti hore.</string>
     <string name="wizard_content_preview_help">Kaliya abka taageera tusmooyinka nuxurka ayaa muujin kara farshaxanka filimada iyo TV-ga marka la iftiimiyo. Muujintani waxay isticmaashaa farshaxan muunad ah.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Si toos ah ugu beddel shaashad buuxda</string>
     <string name="app_preview_auto_switch_disabled">Isku day</string>
     <string name="app_content_preview_trailers">Daawooyinka ciyaarta</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">la guuriyay</string>
     <string name="fire_home_guide_manual_copy">Taabo oo hay amarka la doortay, ka dibna taabo Nuqul.</string>
     <string name="fire_home_guide_finish">TV-ga, dooro La sameeyay. Marka Couchy uu xaqiijiyo oggolaanshaha, dooro Furan Home on Fire, awood adeeg gelitaankeeda, oo dooro Couchy Launcher sidii abka bartilmaameedka ah.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Soo celi Couchy kaabkii?</string>
+    <string name="wizard_restore_no">Maya, ku sii wad dejinta</string>
+    <string name="wizard_restore_yes">Haa, soo celi dejinta</string>
     <string name="wizard_customize_title">Sideed u jeclaan lahayd inaad dejiso Couchy?</string>
     <string name="wizard_customize">Habbeebiyahayga</string>
     <string name="wizard_use_defaults">Isticmaal goobaha caadiga ah</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Ku noqo soo-saarehii asalka ahaa ee TV-ga</string>
     <string name="wizard_fire_confirm_home">Furaha furma marka aad riixdo badhanka guriga ee fogaanta?</string>
     <string name="wizard_fire_return_stock_help">Fur Home on Fire oo dami Replace Home si aad u isticmaasho soo-saarehii asalka ahaa ee TV-ga.</string>
-    <string name="wizard_restore_no">Maya, ku sii wad dejinta</string>
-    <string name="wizard_restore_yes">Haa, soo celi dejinta</string>
 </resources>
