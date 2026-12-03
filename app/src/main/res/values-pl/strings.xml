@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">Skopiowano.</string>
     <string name="fire_home_guide_manual_copy">Dotknij i przytrzymaj wybrane polecenie, a następnie stuknij opcję Kopiuj.</string>
     <string name="fire_home_guide_finish">Na telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz opcję Otwórz Home on Fire, włącz usługę ułatwień dostępu i wybierz Couchy Launcher jako aplikację docelową.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Przywrócić kopię zapasową Couchy?</string>
+    <string name="wizard_restore_no">Nie, kontynuuj konfigurację</string>
+    <string name="wizard_restore_yes">Tak, przywróć ustawienia</string>
     <string name="wizard_customize_title">Jak chcesz skonfigurować Couchy?</string>
     <string name="wizard_customize">Dostosuj mój program uruchamiający</string>
     <string name="wizard_use_defaults">Użyj ustawień domyślnych</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">Wróć do oryginalnego programu uruchamiającego telewizora</string>
     <string name="wizard_fire_confirm_home">Który program uruchamiający otwiera się po naciśnięciu przycisku Home na pilocie?</string>
     <string name="wizard_fire_return_stock_help">Otwórz Home on Fire i wyłącz Replace Home, aby użyć oryginalnego programu uruchamiającego telewizora.</string>
-    <string name="wizard_restore_no">Nie, kontynuuj konfigurację</string>
-    <string name="wizard_restore_yes">Tak, przywróć ustawienia</string>
 </resources>
