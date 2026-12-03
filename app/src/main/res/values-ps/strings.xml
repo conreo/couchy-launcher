@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">کاپي.</string>
     <string name="fire_home_guide_manual_copy">غوره شوي کمانډ ته لمس او ونیسئ ، بیا کاپي ټایپ کړئ.</string>
     <string name="fire_home_guide_finish">په تلویزیون کې، بشپړ شوی غوره کړئ. کله چې Couchy اجازه تایید کړي، خلاص Home on Fire غوره کړئ، د لاسرسي خدمت فعال کړئ، او د هدف ایپ په توګه Couchy Launcher غوره کړئ.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">د Couchy بیک اپ بحال کړئ؟</string>
+    <string name="wizard_restore_no">نه، د تنظیم کولو سره دوام ورکړئ</string>
+    <string name="wizard_restore_yes">هو، تنظیمات بحال کړئ</string>
     <string name="wizard_customize_title">تاسو څنګه غواړئ Couchy تنظیم کړئ؟</string>
     <string name="wizard_customize">زما لانچر تنظیم کړئ</string>
     <string name="wizard_use_defaults">د ډیفالټ ترتیبات وکاروئ</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
     <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
     <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
-    <string name="wizard_restore_no">نه، د تنظیم کولو سره دوام ورکړئ</string>
-    <string name="wizard_restore_yes">هو، تنظیمات بحال کړئ</string>
 </resources>
