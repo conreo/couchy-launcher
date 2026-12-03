@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">コピーされました。</string>
     <string name="fire_home_guide_manual_copy">選択したコマンドを長押しし、「コピー」をタップします。</string>
     <string name="fire_home_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認したら、Home on Fire を開くを選択し、アクセシビリティ サービスを有効にして、ターゲット アプリとして Couchy Launcher を選択します。</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy バックアップを復元しますか?</string>
+    <string name="wizard_restore_no">いいえ、セットアップを続行します</string>
+    <string name="wizard_restore_yes">はい、設定を復元します</string>
     <string name="wizard_customize_title">Couchyをどのようにセットアップしますか?</string>
     <string name="wizard_customize">ランチャーをカスタマイズする</string>
     <string name="wizard_use_defaults">デフォルト設定を使用する</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
-    <string name="wizard_restore_no">いいえ、セットアップを続行します</string>
-    <string name="wizard_restore_yes">はい、設定を復元します</string>
 </resources>
