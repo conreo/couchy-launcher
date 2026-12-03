@@ -147,10 +147,10 @@
     <string name="mode_dock">Doks</string>
     <string name="mode_fixed_dock">Fiksēts doks</string>
     <string name="fixed_dock_overflow">Fiksētā doka blakus rindu priekšskatījums</string>
+    <string name="mode_fixed_dock_desc">Pārvietojieties uz augšu vai uz leju pa lietotņu rindām ekrāna apakšdaļā.</string>
     <string name="mode_carousel_desc">Atlase paliek nemainīga — ikonas ritina zem tās</string>
     <string name="mode_grid_desc">Visas ekrānā esošās ikonas — atlase tiek pārvietota</string>
     <string name="mode_dock_desc">Peldošais doks apakšā — uz leju izplešas virs izplūdušas tapetes</string>
-    <string name="mode_fixed_dock_desc">Pārvietojieties uz augšu vai uz leju pa lietotņu rindām ekrāna apakšdaļā.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Sadaļu nosaukumi</string>
     <string name="section_size">Izmērs — rindas atbilst tik daudzām ikonām, cik pieļauj izmērs un atstarpes</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Iespējot lietotnes satura priekšskatījumu</string>
     <string name="app_content_preview_desc">Rādīt filmu un TV mākslas darbus, ko koplieto izceltā lietotne. Jūsu atlasītā fona tapete paliek redzama, ja priekšskatījums nav pieejams.</string>
     <string name="wizard_content_preview_help">Tikai programmas, kas atbalsta satura priekšskatījumus, var parādīt filmu un TV mākslas darbus, kad tie ir izcelti. Šajā demonstrācijā tiek izmantoti mākslas darbu paraugi.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automātiski pārslēgties uz pilnekrāna režīmu</string>
     <string name="app_preview_auto_switch_disabled">Izslēgts</string>
     <string name="app_content_preview_trailers">Spēlēt treilerus</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopēts.</string>
     <string name="fire_home_guide_manual_copy">Pieskarieties atlasītajai komandai un turiet to, pēc tam pieskarieties pie Kopēt.</string>
     <string name="fire_home_guide_finish">Televizorā atlasiet Gatavs. Kad Couchy pārbauda atļauju, izvēlieties Atvērt Home on Fire, iespējojiet tā pieejamības pakalpojumu un atlasiet Couchy Launcher kā mērķa lietotni.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Vai atjaunot Couchy dublējumu?</string>
+    <string name="wizard_restore_no">Nē, turpiniet iestatīšanu</string>
+    <string name="wizard_restore_yes">Jā, atjaunot iestatījumus</string>
     <string name="wizard_customize_title">Kā jūs vēlētos iestatīt Couchy?</string>
     <string name="wizard_customize">Pielāgot manu palaidēju</string>
     <string name="wizard_use_defaults">Izmantojiet noklusējuma iestatījumus</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
-    <string name="wizard_restore_no">Nē, turpiniet iestatīšanu</string>
-    <string name="wizard_restore_yes">Jā, atjaunot iestatījumus</string>
 </resources>
