@@ -147,10 +147,10 @@
     <string name="mode_dock">Dokk</string>
     <string name="mode_fixed_dock">Fix dokkoló</string>
     <string name="fixed_dock_overflow">A fix dokkoló szomszédos sorainak előnézete</string>
+    <string name="mode_fixed_dock_desc">Lépjen felfelé vagy lefelé a képernyő alján található alkalmazássorok között.</string>
     <string name="mode_carousel_desc">A kijelölés rögzített marad – az ikonok alatta gördülnek</string>
     <string name="mode_grid_desc">A képernyőn látható összes ikon – a kijelölés mozog</string>
     <string name="mode_dock_desc">Lebegő dokkoló az alján – A lefelé kitágul egy elmosódott háttérkép fölé</string>
-    <string name="mode_fixed_dock_desc">Lépjen felfelé vagy lefelé a képernyő alján található alkalmazássorok között.</string>
     <string name="section_elements">Elemek</string>
     <string name="section_names_label">A szakaszok nevei</string>
     <string name="section_size">Méret – a sorok annyi ikonra férnek el, amennyit a méret + térköz enged</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Alkalmazástartalom előnézetének engedélyezése</string>
     <string name="app_content_preview_desc">A kiemelt alkalmazás által megosztott filmek és tévéműsorok megjelenítése. A kiválasztott háttérkép látható marad, ha nem érhető el előnézet.</string>
     <string name="wizard_content_preview_help">Csak a tartalom előnézetét támogató alkalmazások jeleníthetnek meg film- és tévéműalkotásokat kiemelve. Ez a demó minta grafikát használ.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automatikus váltás teljes képernyőre</string>
     <string name="app_preview_auto_switch_disabled">Ki</string>
     <string name="app_content_preview_trailers">Előzetesek lejátszása</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Másolva.</string>
     <string name="fire_home_guide_manual_copy">Érintse meg és tartsa lenyomva a kiválasztott parancsot, majd koppintson a Másolás elemre.</string>
     <string name="fire_home_guide_finish">A TV-n válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Home on Fire megnyitása lehetőséget, engedélyezze a kisegítő lehetőségeket, és válassza ki a Couchy Launcher alkalmazást célalkalmazásként.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Visszaállít egy Couchy biztonsági másolatot?</string>
+    <string name="wizard_restore_no">Nem, folytassa a beállítással</string>
+    <string name="wizard_restore_yes">Igen, állítsa vissza a beállításokat</string>
     <string name="wizard_customize_title">Hogyan szeretné beállítani a Couchy-t?</string>
     <string name="wizard_customize">Az indító testreszabása</string>
     <string name="wizard_use_defaults">Használja az alapértelmezett beállításokat</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
-    <string name="wizard_restore_no">Nem, folytassa a beállítással</string>
-    <string name="wizard_restore_yes">Igen, állítsa vissza a beállításokat</string>
 </resources>
