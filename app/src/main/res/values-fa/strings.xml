@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">کپی شد.</string>
     <string name="fire_home_guide_manual_copy">فرمان انتخاب شده را لمس کرده و نگه دارید، سپس روی Copy ضربه بزنید.</string>
     <string name="fire_home_guide_finish">در تلویزیون، انجام شد را انتخاب کنید. وقتی Couchy مجوز را تأیید کرد، باز Home on Fire را انتخاب کنید، سرویس دسترسی آن را فعال کنید و Couchy Launcher را به عنوان برنامه هدف انتخاب کنید.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">یک نسخه پشتیبان Couchy بازیابی شود؟</string>
+    <string name="wizard_restore_no">نه، راه‌اندازی را ادامه دهید</string>
+    <string name="wizard_restore_yes">بله، تنظیمات را بازیابی کنید</string>
     <string name="wizard_customize_title">چگونه می خواهید Couchy را راه اندازی کنید؟</string>
     <string name="wizard_customize">لانچر من را سفارشی کنید</string>
     <string name="wizard_use_defaults">از تنظیمات پیش فرض استفاده کنید</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">به لانچر اصلی تلویزیون برگردید</string>
     <string name="wizard_fire_confirm_home">با فشار دادن دکمه Home روی کنترل از راه دور، کدام لانچر باز می شود؟</string>
     <string name="wizard_fire_return_stock_help">Home on Fire را باز کنید و Replace Home را غیرفعال کنید تا از راه‌انداز اصلی تلویزیون استفاده کنید.</string>
-    <string name="wizard_restore_no">نه، راه‌اندازی را ادامه دهید</string>
-    <string name="wizard_restore_yes">بله، تنظیمات را بازیابی کنید</string>
 </resources>
