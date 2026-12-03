@@ -610,7 +610,10 @@
     <string name="fire_home_guide_copied">คัดลอกแล้ว</string>
     <string name="fire_home_guide_manual_copy">แตะคำสั่งที่เลือกค้างไว้ จากนั้นแตะคัดลอก</string>
     <string name="fire_home_guide_finish">บนทีวี ให้เลือก เสร็จสิ้น เมื่อ Couchy ตรวจสอบการอนุญาต ให้เลือกเปิด Home on Fire เปิดใช้บริการการเข้าถึง และเลือก Couchy Launcher เป็นแอปเป้าหมาย</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">กู้คืนข้อมูลสำรอง Couchy หรือไม่</string>
+    <string name="wizard_restore_no">ไม่ ดำเนินการตั้งค่าต่อ</string>
+    <string name="wizard_restore_yes">ใช่ คืนค่าการตั้งค่า</string>
     <string name="wizard_customize_title">คุณต้องการตั้งค่า Couchy อย่างไร</string>
     <string name="wizard_customize">ปรับแต่งลอนเชอร์ของฉัน</string>
     <string name="wizard_use_defaults">ใช้การตั้งค่าเริ่มต้น</string>
@@ -631,6 +634,4 @@
     <string name="wizard_return_stock">กลับไปที่ตัวเรียกใช้งานดั้งเดิมของทีวี</string>
     <string name="wizard_fire_confirm_home">Launcher ตัวใดที่เปิดขึ้นเมื่อคุณกดปุ่มโฮมบนรีโมท</string>
     <string name="wizard_fire_return_stock_help">เปิด Home on Fire และปิดการใช้งาน Replace Home เพื่อใช้ Launcher ดั้งเดิมของทีวี</string>
-    <string name="wizard_restore_no">ไม่ ดำเนินการตั้งค่าต่อ</string>
-    <string name="wizard_restore_yes">ใช่ คืนค่าการตั้งค่า</string>
 </resources>
