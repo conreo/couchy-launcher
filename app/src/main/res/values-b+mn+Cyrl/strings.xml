@@ -48,6 +48,12 @@
     <string name="toast_no_store">Апп дэлгүүр байхгүй — програмыг гараар суулгана уу</string>
     <string name="toast_no_picker">Файл сонгогч програм байхгүй байна</string>
     <!-- Settings: main -->
+    <string name="settings_title">Тохиргоо</string>
+    <string name="group_content">Агуулга</string>
+    <string name="group_appearance">Гадаад төрх</string>
+    <string name="group_system">Систем</string>
+    <string name="item_app">Програмууд</string>
+    <string name="item_app_sub">Аливаа програмыг ажиллуулж, мэдээллийн хуудсыг нээнэ үү</string>
     <string name="remote_buttons">Алсын товчлуурууд</string>
     <string name="remote_buttons_description">Аппликешн дээр ажиллах товчлолуудыг тохируулна уу.</string>
     <string name="remote_enable">Алсын товчлуурын зураглалыг идэвхжүүлэх</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Худалдагчийн товчлуур %1$s</string>
     <string name="remote_capture_timeout">Энэ товчлуур илэрсэнгүй. Өөр товчлуурыг оролдож үзнэ үү эсвэл ADB дээр үйлдвэрлэгчийн товчлуурыг шалгана уу.</string>
     <string name="remote_restore_debugging">Сүлжээний ADB үйлдвэрлэгчийн товчлууруудын дибаг хийх</string>
-    <string name="update_run_customization_wizard">Шинэчлэгдсэний дараа тохируулах шидтэнг ажиллуулна уу</string>
-    <string name="settings_title">Тохиргоо</string>
-    <string name="group_content">Агуулга</string>
-    <string name="group_appearance">Гадаад төрх</string>
-    <string name="group_system">Систем</string>
-    <string name="item_app">Програмууд</string>
-    <string name="item_app_sub">Аливаа програмыг ажиллуулж, мэдээллийн хуудсыг нээнэ үү</string>
     <string name="item_launcher_settings">Эхлүүлэгчийн тохиргоо</string>
     <string name="item_launcher_settings_sub">Хэл, тохиргоогоо хадгалж, сэргээнэ үү</string>
     <string name="item_android_settings">Android тохиргоо</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Дүрс санг ачаалж байна...</string>
     <string name="icon_library_unavailable">Дүрс санг нээж чадсангүй.</string>
     <string name="update_bell">Couchy шинэчлэлт боломжтой</string>
+    <string name="update_run_customization_wizard">Шинэчлэгдсэний дараа тохируулах шидтэнг ажиллуулна уу</string>
     <string name="update_title">Шинэчлэлт боломжтой</string>
     <string name="update_release_notes">Гаргасан тэмдэглэл</string>
     <string name="update_release_notes_missing">Хувилбарын тэмдэглэл боломжгүй байна.</string>
