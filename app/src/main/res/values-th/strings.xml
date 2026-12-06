@@ -48,6 +48,12 @@
     <string name="toast_no_store">ไม่มีร้านค้าแอป — ติดตั้งแอปด้วยตนเอง</string>
     <string name="toast_no_picker">ไม่มีแอปเลือกไฟล์</string>
     <!-- Settings: main -->
+    <string name="settings_title">การตั้งค่า</string>
+    <string name="group_content">เนื้อหา</string>
+    <string name="group_appearance">รูปลักษณ์</string>
+    <string name="group_system">ระบบ</string>
+    <string name="item_app">แอป</string>
+    <string name="item_app_sub">เปิดแอปใดก็ได้ เปิดหน้าข้อมูล</string>
     <string name="remote_buttons">ปุ่มรีโมท</string>
     <string name="remote_buttons_description">ตั้งค่าทางลัดที่ใช้ได้กับแอพต่างๆ</string>
     <string name="remote_enable">เปิดใช้งานการแมปปุ่มระยะไกล</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ปุ่มผู้ขาย %1$s</string>
     <string name="remote_capture_timeout">ตรวจไม่พบปุ่มนี้ ลองใช้ปุ่มอื่นหรือตรวจสอบ ADB เพื่อหาปุ่มผู้ขาย</string>
     <string name="remote_restore_debugging">การดีบักเครือข่าย ADB สำหรับปุ่มผู้ขาย</string>
-    <string name="update_run_customization_wizard">เรียกใช้ตัวช่วยสร้างการปรับแต่งหลังจากการอัพเดต</string>
-    <string name="settings_title">การตั้งค่า</string>
-    <string name="group_content">เนื้อหา</string>
-    <string name="group_appearance">รูปลักษณ์</string>
-    <string name="group_system">ระบบ</string>
-    <string name="item_app">แอป</string>
-    <string name="item_app_sub">เปิดแอปใดก็ได้ เปิดหน้าข้อมูล</string>
     <string name="item_launcher_settings">ตั้งค่าลันเชอร์</string>
     <string name="item_launcher_settings_sub">ภาษา บันทึกและกู้คืนการตั้งค่า</string>
     <string name="item_android_settings">การตั้งค่า Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">กำลังโหลดคลังไอคอน…</string>
     <string name="icon_library_unavailable">เปิดคลังไอคอนไม่ได้</string>
     <string name="update_bell">มีอัปเดตสำหรับ Couchy</string>
+    <string name="update_run_customization_wizard">เรียกใช้ตัวช่วยสร้างการปรับแต่งหลังจากการอัพเดต</string>
     <string name="update_title">มีอัปเดต</string>
     <string name="update_release_notes">บันทึกประจำรุ่น</string>
     <string name="update_release_notes_missing">ไม่มีบันทึกประจำรุ่น</string>
