@@ -48,6 +48,12 @@
     <string name="toast_no_store">د اپلیکیشن پلورنځی شتون نلري - ایپ په لاسي ډول نصب کړئ</string>
     <string name="toast_no_picker">د فایل غوره کونکي ایپ شتون نلري</string>
     <!-- Settings: main -->
+    <string name="settings_title">ترتیبات</string>
+    <string name="group_content">منځپانګه</string>
+    <string name="group_appearance">بڼه</string>
+    <string name="group_system">سیسټم</string>
+    <string name="item_app">ایپس</string>
+    <string name="item_app_sub">هر اپلیکیشن لانچ کړئ، د هغې د معلوماتو پاڼه پرانیزئ</string>
     <string name="remote_buttons">ریموټ بټن</string>
     <string name="remote_buttons_description">شارټ کټونه تنظیم کړئ چې په ایپسونو کې کار کوي.</string>
     <string name="remote_enable">د ریموټ تڼۍ نقشه فعال کړئ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">د پلورونکي تڼۍ %1$s</string>
     <string name="remote_capture_timeout">دا تڼۍ ونه موندل شوه. بل تڼۍ هڅه وکړئ یا د پلورونکي بټونو لپاره ADB وګورئ.</string>
     <string name="remote_restore_debugging">شبکه ADB د پلورونکي بټونو لپاره ډیبګ کول</string>
-    <string name="update_run_customization_wizard">د تازه کولو وروسته د اصلاح کولو وزرډ چل کړئ</string>
-    <string name="settings_title">ترتیبات</string>
-    <string name="group_content">منځپانګه</string>
-    <string name="group_appearance">بڼه</string>
-    <string name="group_system">سیسټم</string>
-    <string name="item_app">ایپس</string>
-    <string name="item_app_sub">هر اپلیکیشن لانچ کړئ، د هغې د معلوماتو پاڼه پرانیزئ</string>
     <string name="item_launcher_settings">د لانچر تنظیمات</string>
     <string name="item_launcher_settings_sub">ژبه، خوندي کړئ او خپل ترتیب بحال کړئ</string>
     <string name="item_android_settings">Android ترتیبات</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">د آئیکون کتابتون پورته کول…</string>
     <string name="icon_library_unavailable">د آئیکون کتابتون نشي خلاصیدلی.</string>
     <string name="update_bell">Couchy اوسمهال شتون لري</string>
+    <string name="update_run_customization_wizard">د تازه کولو وروسته د اصلاح کولو وزرډ چل کړئ</string>
     <string name="update_title">اوسمهال شتون لري</string>
     <string name="update_release_notes">خوشې یادښتونه</string>
     <string name="update_release_notes_missing">د خوشې کولو یادښتونه شتون نلري.</string>
