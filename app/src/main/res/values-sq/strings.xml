@@ -48,6 +48,12 @@
     <string name="toast_no_store">Dyqani i aplikacioneve nuk disponohet — instaloni aplikacionin manualisht</string>
     <string name="toast_no_picker">Nuk disponohet asnjë aplikacion për përzgjedhjen e skedarëve</string>
     <!-- Settings: main -->
+    <string name="settings_title">Cilësimet</string>
+    <string name="group_content">përmbajtja</string>
+    <string name="group_appearance">Pamja e jashtme</string>
+    <string name="group_system">Sistemi</string>
+    <string name="item_app">Aplikacionet</string>
+    <string name="item_app_sub">Hapni çdo aplikacion, hapni faqen e tij të informacionit</string>
     <string name="remote_buttons">Butonat e telekomandës</string>
     <string name="remote_buttons_description">Cakto shkurtore që funksionojnë nëpër aplikacione.</string>
     <string name="remote_enable">Aktivizo hartën e butonave në distancë</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Butoni i shitësit %1$s</string>
     <string name="remote_capture_timeout">Ky buton nuk u zbulua. Provoni një buton tjetër ose kontrolloni ADB për butonat e shitësit.</string>
     <string name="remote_restore_debugging">Korrigjimi i rrjetit ADB për butonat e shitësit</string>
-    <string name="update_run_customization_wizard">Ekzekutoni magjistarin e personalizimit pas përditësimit</string>
-    <string name="settings_title">Cilësimet</string>
-    <string name="group_content">përmbajtja</string>
-    <string name="group_appearance">Pamja e jashtme</string>
-    <string name="group_system">Sistemi</string>
-    <string name="item_app">Aplikacionet</string>
-    <string name="item_app_sub">Hapni çdo aplikacion, hapni faqen e tij të informacionit</string>
     <string name="item_launcher_settings">Cilësimet e lëshuesit</string>
     <string name="item_launcher_settings_sub">Gjuha, ruajeni dhe rivendosni konfigurimin tuaj</string>
     <string name="item_android_settings">Cilësimet e Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Biblioteka e ikonave po ngarkohet…</string>
     <string name="icon_library_unavailable">Biblioteka e ikonave nuk mund të hapej.</string>
     <string name="update_bell">Ofrohet përditësim Couchy</string>
+    <string name="update_run_customization_wizard">Ekzekutoni magjistarin e personalizimit pas përditësimit</string>
     <string name="update_title">Ofrohet përditësim</string>
     <string name="update_release_notes">Shënimet e publikimit</string>
     <string name="update_release_notes_missing">Shënimet e publikimit nuk janë të disponueshme.</string>
