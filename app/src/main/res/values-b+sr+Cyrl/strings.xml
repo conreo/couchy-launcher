@@ -48,6 +48,12 @@
     <string name="toast_no_store">Продавница апликација није доступна — инсталирајте апликацију ручно</string>
     <string name="toast_no_picker">Није доступна апликација за бирање датотека</string>
     <!-- Settings: main -->
+    <string name="settings_title">Подешавања</string>
+    <string name="group_content">Садржај</string>
+    <string name="group_appearance">Изглед</string>
+    <string name="group_system">Систем</string>
+    <string name="item_app">Аппс</string>
+    <string name="item_app_sub">Покрените било коју апликацију, отворите њену страницу са информацијама</string>
     <string name="remote_buttons">Дугмад за даљинско управљање</string>
     <string name="remote_buttons_description">Подесите пречице које раде у различитим апликацијама.</string>
     <string name="remote_enable">Омогућите мапирање даљинског дугмета</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Дугме продавца %1$s</string>
     <string name="remote_capture_timeout">Ово дугме није откривено. Покушајте са другим дугметом или проверите ADB за дугмад добављача.</string>
     <string name="remote_restore_debugging">Мрежа ADB отклањање грешака за дугмад добављача</string>
-    <string name="update_run_customization_wizard">Покрените чаробњак за прилагођавање након ажурирања</string>
-    <string name="settings_title">Подешавања</string>
-    <string name="group_content">Садржај</string>
-    <string name="group_appearance">Изглед</string>
-    <string name="group_system">Систем</string>
-    <string name="item_app">Аппс</string>
-    <string name="item_app_sub">Покрените било коју апликацију, отворите њену страницу са информацијама</string>
     <string name="item_launcher_settings">Подешавања покретача</string>
     <string name="item_launcher_settings_sub">Језик, сачувајте и вратите подешавања</string>
     <string name="item_android_settings">Android подешавања</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Учитавање библиотеке икона…</string>
     <string name="icon_library_unavailable">Библиотеку икона није било могуће отворити.</string>
     <string name="update_bell">Couchy доступно ажурирање</string>
+    <string name="update_run_customization_wizard">Покрените чаробњак за прилагођавање након ажурирања</string>
     <string name="update_title">Доступно је ажурирање</string>
     <string name="update_release_notes">Напомене о издању</string>
     <string name="update_release_notes_missing">Напомене о издању нису доступне.</string>
