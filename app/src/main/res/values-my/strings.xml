@@ -48,6 +48,12 @@
     <string name="toast_no_store">အက်ပ်စတိုးကို မရရှိနိုင်ပါ — အက်ပ်ကို ကိုယ်တိုင်ထည့်သွင်းပါ။</string>
     <string name="toast_no_picker">ဖိုင်ရွေးချယ်မှုအက်ပ်ကို မရနိုင်ပါ။</string>
     <!-- Settings: main -->
+    <string name="settings_title">ဆက်တင်များ</string>
+    <string name="group_content">အကြောင်းအရာ</string>
+    <string name="group_appearance">အသွင်အပြင်</string>
+    <string name="group_system">စနစ်</string>
+    <string name="item_app">အက်ပ်များ</string>
+    <string name="item_app_sub">မည်သည့်အက်ပ်ကိုမဆို စတင်ပါ၊ ၎င်း၏ အချက်အလက်စာမျက်နှာကို ဖွင့်ပါ။</string>
     <string name="remote_buttons">အဝေးထိန်းခလုတ်များ</string>
     <string name="remote_buttons_description">အက်ပ်များအတွင်း အလုပ်လုပ်နိုင်သော ဖြတ်လမ်းများ သတ်မှတ်ပါ။</string>
     <string name="remote_enable">အဝေးထိန်းခလုတ် မြေပုံဆွဲခြင်းကို ဖွင့်ပါ။</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ရောင်းသူခလုတ် %1$s</string>
     <string name="remote_capture_timeout">ဤခလုတ်ကို ရှာမတွေ့ပါ။ အခြားခလုတ်ကို စမ်းကြည့်ပါ သို့မဟုတ် ရောင်းချသူခလုတ်များအတွက် ADB ကို စစ်ဆေးပါ။</string>
     <string name="remote_restore_debugging">ရောင်းချသူခလုတ်များအတွက် ကွန်ရက် ADB အမှားရှာပြင်ခြင်း။</string>
-    <string name="update_run_customization_wizard">အပ်ဒိတ်ပြီးနောက် စိတ်ကြိုက်ပြင်ဆင်မှု ဝစ်ဆာကို ဖွင့်ပါ။</string>
-    <string name="settings_title">ဆက်တင်များ</string>
-    <string name="group_content">အကြောင်းအရာ</string>
-    <string name="group_appearance">အသွင်အပြင်</string>
-    <string name="group_system">စနစ်</string>
-    <string name="item_app">အက်ပ်များ</string>
-    <string name="item_app_sub">မည်သည့်အက်ပ်ကိုမဆို စတင်ပါ၊ ၎င်း၏ အချက်အလက်စာမျက်နှာကို ဖွင့်ပါ။</string>
     <string name="item_launcher_settings">Launcher ဆက်တင်များ</string>
     <string name="item_launcher_settings_sub">ဘာသာစကား၊ သင်၏စဖွင့်သတ်မှတ်မှုကို သိမ်းဆည်းပြီး ပြန်လည်ရယူပါ။</string>
     <string name="item_android_settings">Android ဆက်တင်များ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">အိုင်ကွန်ဒစ်ဂျစ်တိုက်ကို ဖွင့်နေသည်…</string>
     <string name="icon_library_unavailable">အိုင်ကွန်ဒစ်ဂျစ်တိုက်ကို ဖွင့်၍မရပါ။</string>
     <string name="update_bell">Couchy အပ်ဒိတ် ရနိုင်ပါသည်။</string>
+    <string name="update_run_customization_wizard">အပ်ဒိတ်ပြီးနောက် စိတ်ကြိုက်ပြင်ဆင်မှု ဝစ်ဆာကို ဖွင့်ပါ။</string>
     <string name="update_title">အပ်ဒိတ်ရနိုင်သည်။</string>
     <string name="update_release_notes">ထုတ်ဝေမှုမှတ်စုများ</string>
     <string name="update_release_notes_missing">ထုတ်ဝေမှုမှတ်စုများကို မရနိုင်ပါ။</string>
