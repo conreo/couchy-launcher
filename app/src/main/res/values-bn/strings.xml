@@ -48,6 +48,12 @@
     <string name="toast_no_store">অ্যাপ স্টোর উপলব্ধ নয় — অ্যাপটি ম্যানুয়ালি ইনস্টল করুন</string>
     <string name="toast_no_picker">কোনো ফাইল পিকার অ্যাপ উপলব্ধ নেই</string>
     <!-- Settings: main -->
+    <string name="settings_title">সেটিংস</string>
+    <string name="group_content">বিষয়বস্তু</string>
+    <string name="group_appearance">চেহারা</string>
+    <string name="group_system">সিস্টেম</string>
+    <string name="item_app">অ্যাপস</string>
+    <string name="item_app_sub">যেকোন অ্যাপ চালু করুন, তার তথ্য পৃষ্ঠা খুলুন</string>
     <string name="remote_buttons">দূরবর্তী বোতাম</string>
     <string name="remote_buttons_description">অ্যাপ জুড়ে কাজ করে এমন শর্টকাট সেট করুন।</string>
     <string name="remote_enable">রিমোট বোতাম ম্যাপিং সক্ষম করুন</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">বিক্রেতা বোতাম %1$s</string>
     <string name="remote_capture_timeout">এই বোতাম সনাক্ত করা যায়নি. অন্য একটি বোতাম চেষ্টা করুন বা বিক্রেতা বোতামগুলির জন্য ADB চেক করুন৷</string>
     <string name="remote_restore_debugging">বিক্রেতা বোতামগুলির জন্য নেটওয়ার্ক ADB ডিবাগিং</string>
-    <string name="update_run_customization_wizard">আপডেটের পরে কাস্টমাইজেশন উইজার্ড চালান</string>
-    <string name="settings_title">সেটিংস</string>
-    <string name="group_content">বিষয়বস্তু</string>
-    <string name="group_appearance">চেহারা</string>
-    <string name="group_system">সিস্টেম</string>
-    <string name="item_app">অ্যাপস</string>
-    <string name="item_app_sub">যেকোন অ্যাপ চালু করুন, তার তথ্য পৃষ্ঠা খুলুন</string>
     <string name="item_launcher_settings">লঞ্চার সেটিংস</string>
     <string name="item_launcher_settings_sub">ভাষা, সংরক্ষণ করুন এবং আপনার সেটআপ পুনরুদ্ধার করুন</string>
     <string name="item_android_settings">Android সেটিংস</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">আইকন লাইব্রেরি লোড হচ্ছে...</string>
     <string name="icon_library_unavailable">আইকন লাইব্রেরি খোলা যায়নি।</string>
     <string name="update_bell">Couchy আপডেট উপলব্ধ</string>
+    <string name="update_run_customization_wizard">আপডেটের পরে কাস্টমাইজেশন উইজার্ড চালান</string>
     <string name="update_title">আপডেট উপলব্ধ</string>
     <string name="update_release_notes">রিলিজ নোট</string>
     <string name="update_release_notes_missing">রিলিজ নোট অনুপলব্ধ.</string>
