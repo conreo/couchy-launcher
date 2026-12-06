@@ -1,7 +1,12 @@
 package com.conreo.couchytv.ui
 
 import android.content.ActivityNotFoundException
+import android.content.Context
+import android.content.Intent
+import android.database.ContentObserver
 import android.os.Build
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -32,6 +37,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.Icon
@@ -65,6 +71,28 @@ import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
+@Composable
+internal fun rememberRemoteAccessibilityEnabled(context: Context): Boolean {
+    var enabled by remember(context) { mutableStateOf(remoteAccessibilityEnabled(context)) }
+    DisposableEffect(context) {
+        val resolver = context.contentResolver
+        val observer = object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean) {
+                enabled = remoteAccessibilityEnabled(context)
+            }
+        }
+        resolver.registerContentObserver(
+            Settings.Secure.getUriFor(Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES), false, observer,
+        )
+        resolver.registerContentObserver(
+            Settings.Secure.getUriFor(Settings.Secure.ACCESSIBILITY_ENABLED), false, observer,
+        )
+        enabled = remoteAccessibilityEnabled(context)
+        onDispose { resolver.unregisterContentObserver(observer) }
+    }
+    return enabled
+}
+
 private enum class RemoteSetupStep { Preparing, Debugging, Retry, Accessibility }
 
 @Composable
@@ -79,8 +107,8 @@ internal fun RemoteButtonSettingsScreen(
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val lifecycle = LocalLifecycleOwner.current.lifecycle
-    val lifecycleState by lifecycle.currentStateFlow.collectAsStateWithLifecycle()
-    val accessibilityGranted = remember(context, lifecycleState) { remoteAccessibilityEnabled(context) }
+    val lifecycleState by lifecycle.currentStateFlow.collectAsStateWithLifecycle(minActiveState = Lifecycle.State.CREATED)
+    val accessibilityGranted = rememberRemoteAccessibilityEnabled(context)
     val adbAvailable by produceState(false, settings.vendorAdb, lifecycleState) {
         value = settings.vendorAdb && LocalAdb.isNetworkDebuggingAvailable()
     }
@@ -90,7 +118,16 @@ internal fun RemoteButtonSettingsScreen(
     var confirmDisable by rememberSaveable { mutableStateOf(false) }
     var editing by remember { mutableStateOf<Pair<RemoteButton, RemotePressType>?>(null) }
     var captureFailed by remember { mutableStateOf(false) }
-    var setupStep by rememberSaveable { mutableStateOf<RemoteSetupStep?>(null) }
+    // Setup can open system settings, so require a fresh user action after process death.
+    var setupStep by remember { mutableStateOf<RemoteSetupStep?>(null) }
+    var addAfterGrant by remember { mutableStateOf<RemoteButtonSession.Capture?>(null) }
+    LaunchedEffect(accessibilityGranted, settings.enabled, lifecycleState) {
+        if (accessibilityGranted && settings.enabled && lifecycleState == Lifecycle.State.RESUMED) {
+            addAfterGrant?.let { capture = it }
+            addAfterGrant = null
+            setupStep = null
+        }
+    }
     val debuggingSettings = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
         if (setupStep == RemoteSetupStep.Debugging) setupStep = RemoteSetupStep.Preparing
     }
@@ -135,9 +172,25 @@ internal fun RemoteButtonSettingsScreen(
 
     fun openAccessibilitySettings() {
         try {
-            context.startActivity(remoteAccessibilityIntent())
+            // An update removes Couchy's activities. Keep Settings out of its task so
+            // the installer cannot uncover an old Accessibility page underneath Home.
+            context.startActivity(remoteAccessibilityIntent().addFlags(
+                Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_MULTIPLE_TASK or
+                    Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS,
+            ))
         } catch (_: ActivityNotFoundException) {
             Actions.openSystemSettings(context)
+        }
+    }
+
+    fun addButton(vendor: Boolean) {
+        val request = RemoteButtonSession.Capture(vendor)
+        captureFailed = false
+        if (remoteAccessibilityEnabled(context)) {
+            capture = request
+        } else {
+            addAfterGrant = request
+            beginAccessibilitySetup()
         }
     }
 
@@ -192,17 +245,20 @@ internal fun RemoteButtonSettingsScreen(
                 supportingContent = { Text(stringResource(R.string.adb_enable_required)) },
             )
         }
-        val canAdd = settings.enabled && accessibilityGranted && settings.mappings.size < MAX_REMOTE_MAPPINGS
+        val canAdd = settings.enabled && settings.mappings.size < MAX_REMOTE_MAPPINGS
         SettingsItem(
             enabled = canAdd,
-            onClick = { captureFailed = false; capture = RemoteButtonSession.Capture(false) },
+            onClick = { addButton(vendor = false) },
+            supportingContent = if (canAdd && !accessibilityGranted) {
+                { Text(stringResource(R.string.remote_access_required)) }
+            } else null,
             headlineContent = { Text(stringResource(R.string.remote_add)) },
             leadingContent = { Icon(AppIcons.Shortcut, null) },
         )
         if (settings.vendorAdb) {
             SettingsItem(
                 enabled = canAdd && adbAvailable,
-                onClick = { captureFailed = false; capture = RemoteButtonSession.Capture(true) },
+                onClick = { addButton(vendor = true) },
                 headlineContent = { Text(stringResource(R.string.remote_add_vendor)) },
                 leadingContent = { Icon(AppIcons.Shortcut, null) },
             )
@@ -246,7 +302,7 @@ internal fun RemoteButtonSettingsScreen(
     }
 
     setupStep?.let { step ->
-        val cancel = { setupStep = null }
+        val cancel = { setupStep = null; addAfterGrant = null }
         val message = when (step) {
             RemoteSetupStep.Preparing -> R.string.remote_access_preparing
             RemoteSetupStep.Debugging -> R.string.remote_access_debugging
@@ -286,7 +342,9 @@ internal fun RemoteButtonSettingsScreen(
                                             RemoteSetupStep.Retry -> setupStep = RemoteSetupStep.Preparing
                                             RemoteSetupStep.Accessibility -> {
                                                 setupStep = null
-                                                save(onSaved = ::openAccessibilitySettings) { it.copy(enabled = true) }
+                                                save(onSaved = {
+                                                    if (!remoteAccessibilityEnabled(context)) openAccessibilitySettings()
+                                                }) { it.copy(enabled = true) }
                                             }
                                         }
                                     },

@@ -130,7 +130,8 @@ internal fun RestorePermissionReview(
     var adbReviewed by rememberSaveable { mutableStateOf(false) }
     var settingsInFlight by rememberSaveable { mutableStateOf(false) }
     val needsRemote = config.remoteButtons.enabled
-    val needsAccessibility = needsRemote && !accessibilityReviewed && !remoteAccessibilityEnabled(context)
+    val accessibilityGranted = rememberRemoteAccessibilityEnabled(context)
+    val needsAccessibility = needsRemote && !accessibilityReviewed && !accessibilityGranted
     val needsRestrictedSettings = needsAccessibility && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
     val requiresAdb = config.remoteButtons.requiresAdbForActions() || needsRestrictedSettings
     val adbAvailable by produceState<Boolean?>(if (requiresAdb) null else true, requiresAdb, lifecycleState) {
@@ -166,6 +167,10 @@ internal fun RestorePermissionReview(
             adbReviewed = true
             Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
         } else {
+            if (remoteAccessibilityEnabled(context)) {
+                accessibilityReviewed = true
+                return@LaunchedEffect
+            }
             if (needsRestrictedSettings && LocalAdb.isNetworkDebuggingAvailable()) {
                 try {
                     val prepared = prepareRemoteAccessibility(context)
@@ -179,6 +184,7 @@ internal fun RestorePermissionReview(
                 }
             }
             accessibilityReviewed = true
+            if (remoteAccessibilityEnabled(context)) return@LaunchedEffect
             remoteAccessibilityIntent()
         }
         settingsInFlight = true
