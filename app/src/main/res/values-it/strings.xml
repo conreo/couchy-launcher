@@ -48,6 +48,12 @@
     <string name="toast_no_store">Store non disponibile — installa l\'app manualmente</string>
     <string name="toast_no_picker">Nessun selettore file disponibile</string>
     <!-- Settings: main -->
+    <string name="settings_title">Impostazioni</string>
+    <string name="group_content">Contenuti</string>
+    <string name="group_appearance">Aspetto</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">App</string>
+    <string name="item_app_sub">Avvia qualsiasi app, apri la sua pagina info</string>
     <string name="remote_buttons">Pulsanti remoti</string>
     <string name="remote_buttons_description">Imposta scorciatoie che funzionano su tutte le app.</string>
     <string name="remote_enable">Abilita la mappatura dei pulsanti remoti</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Pulsante venditore %1$s</string>
     <string name="remote_capture_timeout">Questo pulsante non è stato rilevato. Prova un altro pulsante o controlla ADB per i pulsanti del fornitore.</string>
     <string name="remote_restore_debugging">Debug della rete ADB per i pulsanti del fornitore</string>
-    <string name="update_run_customization_wizard">Esegui la procedura guidata di personalizzazione dopo l\'aggiornamento</string>
-    <string name="settings_title">Impostazioni</string>
-    <string name="group_content">Contenuti</string>
-    <string name="group_appearance">Aspetto</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">App</string>
-    <string name="item_app_sub">Avvia qualsiasi app, apri la sua pagina info</string>
     <string name="item_launcher_settings">Impostazioni Launcher</string>
     <string name="item_launcher_settings_sub">Lingua, salva e ripristina configurazione</string>
     <string name="item_android_settings">Impostazioni Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Caricamento della raccolta di icone…</string>
     <string name="icon_library_unavailable">Impossibile aprire la raccolta di icone.</string>
     <string name="update_bell">Aggiornamento di Couchy disponibile</string>
+    <string name="update_run_customization_wizard">Esegui la procedura guidata di personalizzazione dopo l\'aggiornamento</string>
     <string name="update_title">Aggiornamento disponibile</string>
     <string name="update_release_notes">Note di rilascio</string>
     <string name="update_release_notes_missing">Le note di rilascio non sono disponibili.</string>
