@@ -48,6 +48,12 @@
     <string name="toast_no_store">ऐप स्टोर उपलब्ध नहीं — मैन्युअल रूप से इंस्टॉल करें</string>
     <string name="toast_no_picker">कोई फ़ाइल चयनकर्ता उपलब्ध नहीं</string>
     <!-- Settings: main -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="group_content">सामग्री</string>
+    <string name="group_appearance">दिखावट</string>
+    <string name="group_system">सिस्टम</string>
+    <string name="item_app">ऐप्स</string>
+    <string name="item_app_sub">कोई भी ऐप लॉन्च करें, उसका जानकारी पृष्ठ खोलें</string>
     <string name="remote_buttons">रिमोट बटन</string>
     <string name="remote_buttons_description">ऐसे शॉर्टकट सेट करें जो सभी ऐप्स पर काम करते हों।</string>
     <string name="remote_enable">रिमोट बटन मैपिंग सक्षम करें</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">विक्रेता बटन %1$s</string>
     <string name="remote_capture_timeout">इस बटन का पता नहीं चला. कोई अन्य बटन आज़माएँ या विक्रेता बटन के लिए ADB जाँचें।</string>
     <string name="remote_restore_debugging">विक्रेता बटन के लिए नेटवर्क ADB डिबगिंग</string>
-    <string name="update_run_customization_wizard">अद्यतन के बाद अनुकूलन विज़ार्ड चलाएँ</string>
-    <string name="settings_title">सेटिंग्स</string>
-    <string name="group_content">सामग्री</string>
-    <string name="group_appearance">दिखावट</string>
-    <string name="group_system">सिस्टम</string>
-    <string name="item_app">ऐप्स</string>
-    <string name="item_app_sub">कोई भी ऐप लॉन्च करें, उसका जानकारी पृष्ठ खोलें</string>
     <string name="item_launcher_settings">लॉन्चर सेटिंग्स</string>
     <string name="item_launcher_settings_sub">भाषा, कॉन्फ़िगरेशन सहेजें और पुनर्स्थापित करें</string>
     <string name="item_android_settings">Android सेटिंग्स</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">आइकन लाइब्रेरी लोड हो रही है…</string>
     <string name="icon_library_unavailable">आइकन लाइब्रेरी नहीं खुल सकी।</string>
     <string name="update_bell">Couchy अपडेट उपलब्ध है</string>
+    <string name="update_run_customization_wizard">अद्यतन के बाद अनुकूलन विज़ार्ड चलाएँ</string>
     <string name="update_title">अपडेट उपलब्ध है</string>
     <string name="update_release_notes">रिलीज़ नोट</string>
     <string name="update_release_notes_missing">रिलीज़ नोट उपलब्ध नहीं हैं।</string>
