@@ -48,6 +48,12 @@
     <string name="toast_no_store">חנות האפליקציות אינה זמינה. יש להתקין את האפליקציה ידנית.</string>
     <string name="toast_no_picker">אין בורר קבצים זמין</string>
     <!-- Settings: main -->
+    <string name="settings_title">הגדרות</string>
+    <string name="group_content">תוכן</string>
+    <string name="group_appearance">מראה</string>
+    <string name="group_system">מערכת</string>
+    <string name="item_app">אפליקציות</string>
+    <string name="item_app_sub">פתיחת אפליקציות וצפייה בפרטיהן</string>
     <string name="remote_buttons">כפתורי השלט</string>
     <string name="remote_buttons_description">הגדרת קיצורי דרך שפועלים גם בתוך אפליקציות.</string>
     <string name="remote_enable">הפעלת מיפוי כפתורי השלט</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">כפתור יצרן %1$s</string>
     <string name="remote_capture_timeout">הכפתור לא זוהה. נסו כפתור אחר או בדקו את חיבור ADB לכפתורי יצרן.</string>
     <string name="remote_restore_debugging">ניפוי שגיאות דרך ADB ברשת עבור כפתורי יצרן</string>
-    <string name="update_run_customization_wizard">הפעלת אשף ההתאמה האישית לאחר העדכון</string>
-    <string name="settings_title">הגדרות</string>
-    <string name="group_content">תוכן</string>
-    <string name="group_appearance">מראה</string>
-    <string name="group_system">מערכת</string>
-    <string name="item_app">אפליקציות</string>
-    <string name="item_app_sub">פתיחת אפליקציות וצפייה בפרטיהן</string>
     <string name="item_launcher_settings">הגדרות משגר</string>
     <string name="item_launcher_settings_sub">שפה, גיבוי ושחזור הגדרות</string>
     <string name="item_android_settings">הגדרות Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ספריית הסמלים נטענת…</string>
     <string name="icon_library_unavailable">לא ניתן לפתוח את ספריית הסמלים.</string>
     <string name="update_bell">עדכון ל־Couchy זמין</string>
+    <string name="update_run_customization_wizard">הפעלת אשף ההתאמה האישית לאחר העדכון</string>
     <string name="update_title">עדכון זמין</string>
     <string name="update_release_notes">הערות גרסה</string>
     <string name="update_release_notes_missing">הערות הגרסה אינן זמינות.</string>
