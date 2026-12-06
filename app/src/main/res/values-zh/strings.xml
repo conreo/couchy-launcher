@@ -48,6 +48,12 @@
     <string name="toast_no_store">应用商店不可用 — 请手动安装应用</string>
     <string name="toast_no_picker">没有可用的文件选择器</string>
     <!-- Settings: main -->
+    <string name="settings_title">设置</string>
+    <string name="group_content">内容</string>
+    <string name="group_appearance">外观</string>
+    <string name="group_system">系统</string>
+    <string name="item_app">应用</string>
+    <string name="item_app_sub">启动任意应用，打开其信息页面</string>
     <string name="remote_buttons">遥控器按键</string>
     <string name="remote_buttons_description">设置跨应用程序使用的快捷方式。</string>
     <string name="remote_enable">启用遥控器按键映射</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">供应商按钮 %1$s</string>
     <string name="remote_capture_timeout">未检测到此按钮。尝试其他按钮或检查 ADB 供应商按钮。</string>
     <string name="remote_restore_debugging">供应商按钮的网络 ADB 调试</string>
-    <string name="update_run_customization_wizard">更新后运行自定义向导</string>
-    <string name="settings_title">设置</string>
-    <string name="group_content">内容</string>
-    <string name="group_appearance">外观</string>
-    <string name="group_system">系统</string>
-    <string name="item_app">应用</string>
-    <string name="item_app_sub">启动任意应用，打开其信息页面</string>
     <string name="item_launcher_settings">启动器设置</string>
     <string name="item_launcher_settings_sub">语言、保存和恢复配置</string>
     <string name="item_android_settings">Android 设置</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">正在加载图标库…</string>
     <string name="icon_library_unavailable">无法打开图标库。</string>
     <string name="update_bell">Couchy 有可用更新</string>
+    <string name="update_run_customization_wizard">更新后运行自定义向导</string>
     <string name="update_title">有可用更新</string>
     <string name="update_release_notes">版本说明</string>
     <string name="update_release_notes_missing">暂无版本说明。</string>
