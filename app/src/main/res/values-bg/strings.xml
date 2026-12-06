@@ -48,6 +48,12 @@
     <string name="toast_no_store">Магазинът за приложения не е наличен — инсталирайте приложението ръчно</string>
     <string name="toast_no_picker">Няма налично приложение за избор на файл</string>
     <!-- Settings: main -->
+    <string name="settings_title">Настройки</string>
+    <string name="group_content">Съдържание</string>
+    <string name="group_appearance">Външен вид</string>
+    <string name="group_system">система</string>
+    <string name="item_app">Приложения</string>
+    <string name="item_app_sub">Стартирайте произволно приложение, отворете информационната му страница</string>
     <string name="remote_buttons">Дистанционни бутони</string>
     <string name="remote_buttons_description">Задайте преки пътища, които работят в различни приложения.</string>
     <string name="remote_enable">Активиране на картографиране на дистанционни бутони</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Бутон за доставчик %1$s</string>
     <string name="remote_capture_timeout">Този бутон не беше открит. Опитайте друг бутон или проверете ADB за бутони на доставчика.</string>
     <string name="remote_restore_debugging">Мрежово ADB отстраняване на грешки за бутони на доставчика</string>
-    <string name="update_run_customization_wizard">Стартирайте съветника за персонализиране след актуализацията</string>
-    <string name="settings_title">Настройки</string>
-    <string name="group_content">Съдържание</string>
-    <string name="group_appearance">Външен вид</string>
-    <string name="group_system">система</string>
-    <string name="item_app">Приложения</string>
-    <string name="item_app_sub">Стартирайте произволно приложение, отворете информационната му страница</string>
     <string name="item_launcher_settings">Настройки на стартера</string>
     <string name="item_launcher_settings_sub">Език, запазете и възстановете настройките си</string>
     <string name="item_android_settings">Android настройки</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Библиотеката с икони се зарежда...</string>
     <string name="icon_library_unavailable">Библиотеката с икони не можа да бъде отворена.</string>
     <string name="update_bell">Couchy налична актуализация</string>
+    <string name="update_run_customization_wizard">Стартирайте съветника за персонализиране след актуализацията</string>
     <string name="update_title">Налична актуализация</string>
     <string name="update_release_notes">Бележки по изданието</string>
     <string name="update_release_notes_missing">Бележките по изданието не са налични.</string>
