@@ -48,6 +48,12 @@
     <string name="toast_no_store">Magazinul de aplicații nu este disponibil — instalați manual aplicația</string>
     <string name="toast_no_picker">Nu este disponibilă nicio aplicație de selectare a fișierelor</string>
     <!-- Settings: main -->
+    <string name="settings_title">Setări</string>
+    <string name="group_content">Conținut</string>
+    <string name="group_appearance">Aspectul</string>
+    <string name="group_system">Sistem</string>
+    <string name="item_app">Aplicații</string>
+    <string name="item_app_sub">Lansați orice aplicație, deschideți pagina de informații</string>
     <string name="remote_buttons">Butoane de la distanță</string>
     <string name="remote_buttons_description">Setați comenzi rapide care funcționează în toate aplicațiile.</string>
     <string name="remote_enable">Activați maparea butoanelor de la distanță</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Buton furnizor %1$s</string>
     <string name="remote_capture_timeout">Acest buton nu a fost detectat. Încercați alt buton sau verificați ADB pentru butoanele furnizorului.</string>
     <string name="remote_restore_debugging">Depanarea rețelei ADB pentru butoanele furnizorului</string>
-    <string name="update_run_customization_wizard">Rulați expertul de personalizare după actualizare</string>
-    <string name="settings_title">Setări</string>
-    <string name="group_content">Conținut</string>
-    <string name="group_appearance">Aspectul</string>
-    <string name="group_system">Sistem</string>
-    <string name="item_app">Aplicații</string>
-    <string name="item_app_sub">Lansați orice aplicație, deschideți pagina de informații</string>
     <string name="item_launcher_settings">Setările lansatorului</string>
     <string name="item_launcher_settings_sub">Limbă, salvați și restabiliți configurația</string>
     <string name="item_android_settings">setări Android.</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Se încarcă biblioteca de pictograme...</string>
     <string name="icon_library_unavailable">Biblioteca de pictograme nu a putut fi deschisă.</string>
     <string name="update_bell">Actualizare Couchy disponibilă</string>
+    <string name="update_run_customization_wizard">Rulați expertul de personalizare după actualizare</string>
     <string name="update_title">Actualizare disponibilă</string>
     <string name="update_release_notes">Note de lansare</string>
     <string name="update_release_notes_missing">Notele de lansare nu sunt disponibile.</string>
