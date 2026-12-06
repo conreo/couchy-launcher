@@ -48,6 +48,12 @@
     <string name="toast_no_store">Hindi available ang app store — manu-manong i-install ang app</string>
     <string name="toast_no_picker">Walang available na file picker app</string>
     <!-- Settings: main -->
+    <string name="settings_title">Mga setting</string>
+    <string name="group_content">Nilalaman</string>
+    <string name="group_appearance">Hitsura</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">Mga app</string>
+    <string name="item_app_sub">Ilunsad ang anumang app, buksan ang pahina ng impormasyon nito</string>
     <string name="remote_buttons">Mga remote na button</string>
     <string name="remote_buttons_description">Magtakda ng mga shortcut na gumagana sa mga app.</string>
     <string name="remote_enable">Paganahin ang remote na button na pagmamapa</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Button ng nagbebenta %1$s</string>
     <string name="remote_capture_timeout">Hindi nakita ang button na ito. Subukan ang isa pang button o tingnan ang ADB para sa mga button ng vendor.</string>
     <string name="remote_restore_debugging">Network ADB debugging para sa mga pindutan ng vendor</string>
-    <string name="update_run_customization_wizard">Patakbuhin ang customization wizard pagkatapos ng update</string>
-    <string name="settings_title">Mga setting</string>
-    <string name="group_content">Nilalaman</string>
-    <string name="group_appearance">Hitsura</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">Mga app</string>
-    <string name="item_app_sub">Ilunsad ang anumang app, buksan ang pahina ng impormasyon nito</string>
     <string name="item_launcher_settings">Mga setting ng launcher</string>
     <string name="item_launcher_settings_sub">Wika, i-save at i-restore ang iyong setup</string>
     <string name="item_android_settings">Mga setting ng Android.</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Nilo-load ang library ng icon…</string>
     <string name="icon_library_unavailable">Hindi mabuksan ang library ng icon.</string>
     <string name="update_bell">Available ang update ng Couchy.</string>
+    <string name="update_run_customization_wizard">Patakbuhin ang customization wizard pagkatapos ng update</string>
     <string name="update_title">Available ang update</string>
     <string name="update_release_notes">Mga tala sa paglabas</string>
     <string name="update_release_notes_missing">Hindi available ang mga tala sa paglabas.</string>
