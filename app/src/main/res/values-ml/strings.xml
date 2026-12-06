@@ -48,6 +48,12 @@
     <string name="toast_no_store">ആപ്പ് സ്റ്റോർ ലഭ്യമല്ല - ആപ്പ് സ്വമേധയാ ഇൻസ്റ്റാൾ ചെയ്യുക</string>
     <string name="toast_no_picker">ഫയൽ പിക്കർ ആപ്പൊന്നും ലഭ്യമല്ല</string>
     <!-- Settings: main -->
+    <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
+    <string name="group_content">ഉള്ളടക്കം</string>
+    <string name="group_appearance">രൂപഭാവം</string>
+    <string name="group_system">സിസ്റ്റം</string>
+    <string name="item_app">ആപ്പുകൾ</string>
+    <string name="item_app_sub">ഏതെങ്കിലും ആപ്പ് സമാരംഭിക്കുക, അതിൻ്റെ വിവര പേജ് തുറക്കുക</string>
     <string name="remote_buttons">റിമോട്ട് ബട്ടണുകൾ</string>
     <string name="remote_buttons_description">ആപ്പുകളിലുടനീളം പ്രവർത്തിക്കുന്ന കുറുക്കുവഴികൾ സജ്ജമാക്കുക.</string>
     <string name="remote_enable">റിമോട്ട് ബട്ടൺ മാപ്പിംഗ് പ്രവർത്തനക്ഷമമാക്കുക</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">വെണ്ടർ ബട്ടൺ %1$s</string>
     <string name="remote_capture_timeout">ഈ ബട്ടൺ കണ്ടെത്തിയില്ല. മറ്റൊരു ബട്ടൺ പരീക്ഷിക്കുക അല്ലെങ്കിൽ വെണ്ടർ ബട്ടണുകൾക്കായി ADB പരിശോധിക്കുക.</string>
     <string name="remote_restore_debugging">വെണ്ടർ ബട്ടണുകൾക്കായുള്ള നെറ്റ്‌വർക്ക് ADB ഡീബഗ്ഗിംഗ്</string>
-    <string name="update_run_customization_wizard">അപ്‌ഡേറ്റിന് ശേഷം കസ്റ്റമൈസേഷൻ വിസാർഡ് പ്രവർത്തിപ്പിക്കുക</string>
-    <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
-    <string name="group_content">ഉള്ളടക്കം</string>
-    <string name="group_appearance">രൂപഭാവം</string>
-    <string name="group_system">സിസ്റ്റം</string>
-    <string name="item_app">ആപ്പുകൾ</string>
-    <string name="item_app_sub">ഏതെങ്കിലും ആപ്പ് സമാരംഭിക്കുക, അതിൻ്റെ വിവര പേജ് തുറക്കുക</string>
     <string name="item_launcher_settings">ലോഞ്ചർ ക്രമീകരണങ്ങൾ</string>
     <string name="item_launcher_settings_sub">ഭാഷ, സംരക്ഷിച്ച് നിങ്ങളുടെ സജ്ജീകരണം പുനഃസ്ഥാപിക്കുക</string>
     <string name="item_android_settings">Android ക്രമീകരണങ്ങൾ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ഐക്കൺ ലൈബ്രറി ലോഡുചെയ്യുന്നു...</string>
     <string name="icon_library_unavailable">ഐക്കൺ ലൈബ്രറി തുറക്കാൻ കഴിഞ്ഞില്ല.</string>
     <string name="update_bell">Couchy അപ്‌ഡേറ്റ് ലഭ്യമാണ്</string>
+    <string name="update_run_customization_wizard">അപ്‌ഡേറ്റിന് ശേഷം കസ്റ്റമൈസേഷൻ വിസാർഡ് പ്രവർത്തിപ്പിക്കുക</string>
     <string name="update_title">അപ്ഡേറ്റ് ലഭ്യമാണ്</string>
     <string name="update_release_notes">റിലീസ് നോട്ടുകൾ</string>
     <string name="update_release_notes_missing">റിലീസ് കുറിപ്പുകൾ ലഭ്യമല്ല.</string>
