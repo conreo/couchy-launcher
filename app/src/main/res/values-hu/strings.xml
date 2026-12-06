@@ -48,6 +48,12 @@
     <string name="toast_no_store">Az App Store nem érhető el – telepítse manuálisan az alkalmazást</string>
     <string name="toast_no_picker">Nem érhető el fájlválasztó alkalmazás</string>
     <!-- Settings: main -->
+    <string name="settings_title">Beállítások elemre</string>
+    <string name="group_content">Tartalom</string>
+    <string name="group_appearance">Megjelenés</string>
+    <string name="group_system">Rendszer</string>
+    <string name="item_app">Alkalmazások elemre</string>
+    <string name="item_app_sub">Indítson el egy alkalmazást, nyissa meg az információs oldalát</string>
     <string name="remote_buttons">Távirányító gombok</string>
     <string name="remote_buttons_description">Állítson be olyan parancsikonokat, amelyek az alkalmazások között működnek.</string>
     <string name="remote_enable">Távirányító gomb leképezés engedélyezése</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Eladó gomb %1$s</string>
     <string name="remote_capture_timeout">Ez a gomb nem észlelhető. Próbáljon ki egy másik gombot, vagy ellenőrizze a ADB jelű szállítógombokat.</string>
     <string name="remote_restore_debugging">Hálózati ADB hibakeresés a gyártó gombjaihoz</string>
-    <string name="update_run_customization_wizard">Futtassa a testreszabási varázslót a frissítés után</string>
-    <string name="settings_title">Beállítások elemre</string>
-    <string name="group_content">Tartalom</string>
-    <string name="group_appearance">Megjelenés</string>
-    <string name="group_system">Rendszer</string>
-    <string name="item_app">Alkalmazások elemre</string>
-    <string name="item_app_sub">Indítson el egy alkalmazást, nyissa meg az információs oldalát</string>
     <string name="item_launcher_settings">Indító beállításai</string>
     <string name="item_launcher_settings_sub">Nyelv, mentse és állítsa vissza a beállítást</string>
     <string name="item_android_settings">Android beállítások</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ikontár betöltése…</string>
     <string name="icon_library_unavailable">Az ikontárat nem lehetett megnyitni.</string>
     <string name="update_bell">Couchy frissítés elérhető</string>
+    <string name="update_run_customization_wizard">Futtassa a testreszabási varázslót a frissítés után</string>
     <string name="update_title">Frissítés elérhető</string>
     <string name="update_release_notes">Kiadási megjegyzések</string>
     <string name="update_release_notes_missing">A kiadási megjegyzések nem érhetők el.</string>

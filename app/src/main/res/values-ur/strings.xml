@@ -48,6 +48,12 @@
     <string name="toast_no_store">ایپ اسٹور دستیاب نہیں ہے — ایپ کو دستی طور پر انسٹال کریں۔</string>
     <string name="toast_no_picker">کوئی فائل چننے والا ایپ دستیاب نہیں ہے۔</string>
     <!-- Settings: main -->
+    <string name="settings_title">ترتیبات</string>
+    <string name="group_content">مواد</string>
+    <string name="group_appearance">ظاہری شکل</string>
+    <string name="group_system">سسٹم</string>
+    <string name="item_app">ایپس</string>
+    <string name="item_app_sub">کوئی بھی ایپ لانچ کریں، اس کا معلوماتی صفحہ کھولیں۔</string>
     <string name="remote_buttons">ریموٹ بٹن</string>
     <string name="remote_buttons_description">ایسے شارٹ کٹس سیٹ کریں جو ایپس پر کام کریں۔</string>
     <string name="remote_enable">ریموٹ بٹن میپنگ کو فعال کریں۔</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">وینڈر بٹن %1$s</string>
     <string name="remote_capture_timeout">اس بٹن کا پتہ نہیں چلا۔ دوسرا بٹن آزمائیں یا وینڈر بٹن کے لیے ADB چیک کریں۔</string>
     <string name="remote_restore_debugging">وینڈر بٹنوں کے لیے نیٹ ورک ADB ڈیبگنگ</string>
-    <string name="update_run_customization_wizard">اپ ڈیٹ کے بعد حسب ضرورت وزرڈ چلائیں۔</string>
-    <string name="settings_title">ترتیبات</string>
-    <string name="group_content">مواد</string>
-    <string name="group_appearance">ظاہری شکل</string>
-    <string name="group_system">سسٹم</string>
-    <string name="item_app">ایپس</string>
-    <string name="item_app_sub">کوئی بھی ایپ لانچ کریں، اس کا معلوماتی صفحہ کھولیں۔</string>
     <string name="item_launcher_settings">لانچر کی ترتیبات</string>
     <string name="item_launcher_settings_sub">زبان، محفوظ کریں اور اپنا سیٹ اپ بحال کریں۔</string>
     <string name="item_android_settings">Android ترتیبات</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">آئیکن لائبریری لوڈ ہو رہی ہے…</string>
     <string name="icon_library_unavailable">آئیکن لائبریری نہیں کھولی جا سکی۔</string>
     <string name="update_bell">Couchy اپ ڈیٹ دستیاب ہے۔</string>
+    <string name="update_run_customization_wizard">اپ ڈیٹ کے بعد حسب ضرورت وزرڈ چلائیں۔</string>
     <string name="update_title">اپ ڈیٹ دستیاب ہے۔</string>
     <string name="update_release_notes">ریلیز نوٹس</string>
     <string name="update_release_notes_missing">ریلیز نوٹس دستیاب نہیں ہیں۔</string>

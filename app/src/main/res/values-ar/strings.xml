@@ -48,6 +48,12 @@
     <string name="toast_no_store">متجر التطبيقات غير متاح — قم بتثبيت التطبيق يدويًا</string>
     <string name="toast_no_picker">لا يتوفر تطبيق لاختيار الملفات</string>
     <!-- Settings: main -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="group_content">المحتوى</string>
+    <string name="group_appearance">المظهر</string>
+    <string name="group_system">النظام</string>
+    <string name="item_app">التطبيقات</string>
+    <string name="item_app_sub">تشغيل أي تطبيق، فتح صفحة معلوماته</string>
     <string name="remote_buttons">أزرار جهاز التحكم</string>
     <string name="remote_buttons_description">قم بتعيين الاختصارات التي تعمل عبر التطبيقات.</string>
     <string name="remote_enable">تفعيل تعيين أزرار جهاز التحكم</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">زر البائع %1$s</string>
     <string name="remote_capture_timeout">لم يتم الكشف عن هذا الزر. جرب زرًا آخر أو تحقق من ADB بحثًا عن أزرار البائع.</string>
     <string name="remote_restore_debugging">تصحيح أخطاء الشبكة ADB لأزرار البائع</string>
-    <string name="update_run_customization_wizard">قم بتشغيل معالج التخصيص بعد التحديث</string>
-    <string name="settings_title">الإعدادات</string>
-    <string name="group_content">المحتوى</string>
-    <string name="group_appearance">المظهر</string>
-    <string name="group_system">النظام</string>
-    <string name="item_app">التطبيقات</string>
-    <string name="item_app_sub">تشغيل أي تطبيق، فتح صفحة معلوماته</string>
     <string name="item_launcher_settings">إعدادات المشغل</string>
     <string name="item_launcher_settings_sub">اللغة، حفظ واستعادة الإعدادات</string>
     <string name="item_android_settings">إعدادات Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">جارٍ تحميل مكتبة الأيقونات…</string>
     <string name="icon_library_unavailable">تعذر فتح مكتبة الأيقونات.</string>
     <string name="update_bell">يتوفر تحديث لـ Couchy</string>
+    <string name="update_run_customization_wizard">قم بتشغيل معالج التخصيص بعد التحديث</string>
     <string name="update_title">يتوفر تحديث</string>
     <string name="update_release_notes">ملاحظات الإصدار</string>
     <string name="update_release_notes_missing">ملاحظات الإصدار غير متاحة.</string>

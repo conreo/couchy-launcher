@@ -48,6 +48,12 @@
     <string name="toast_no_store">యాప్ స్టోర్ అందుబాటులో లేదు - యాప్‌ను మాన్యువల్‌గా ఇన్‌స్టాల్ చేయండి</string>
     <string name="toast_no_picker">ఫైల్ పికర్ యాప్ అందుబాటులో లేదు</string>
     <!-- Settings: main -->
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="group_content">కంటెంట్</string>
+    <string name="group_appearance">స్వరూపం</string>
+    <string name="group_system">వ్యవస్థ</string>
+    <string name="item_app">యాప్‌లు</string>
+    <string name="item_app_sub">ఏదైనా యాప్‌ని ప్రారంభించండి, దాని సమాచార పేజీని తెరవండి</string>
     <string name="remote_buttons">రిమోట్ బటన్లు</string>
     <string name="remote_buttons_description">యాప్‌లలో పని చేసే షార్ట్‌కట్‌లను సెట్ చేయండి.</string>
     <string name="remote_enable">రిమోట్ బటన్ మ్యాపింగ్‌ని ప్రారంభించండి</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">విక్రేత బటన్ %1$s</string>
     <string name="remote_capture_timeout">ఈ బటన్ కనుగొనబడలేదు. మరొక బటన్‌ను ప్రయత్నించండి లేదా విక్రేత బటన్‌ల కోసం ADBని తనిఖీ చేయండి.</string>
     <string name="remote_restore_debugging">విక్రేత బటన్‌ల కోసం నెట్‌వర్క్ ADB డీబగ్గింగ్</string>
-    <string name="update_run_customization_wizard">నవీకరణ తర్వాత అనుకూలీకరణ విజార్డ్‌ని అమలు చేయండి</string>
-    <string name="settings_title">సెట్టింగ్‌లు</string>
-    <string name="group_content">కంటెంట్</string>
-    <string name="group_appearance">స్వరూపం</string>
-    <string name="group_system">వ్యవస్థ</string>
-    <string name="item_app">యాప్‌లు</string>
-    <string name="item_app_sub">ఏదైనా యాప్‌ని ప్రారంభించండి, దాని సమాచార పేజీని తెరవండి</string>
     <string name="item_launcher_settings">లాంచర్ సెట్టింగ్‌లు</string>
     <string name="item_launcher_settings_sub">మీ సెటప్‌ను భాష, సేవ్ చేయండి మరియు పునరుద్ధరించండి</string>
     <string name="item_android_settings">Android సెట్టింగ్‌లు</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ఐకాన్ లైబ్రరీని లోడ్ చేస్తోంది...</string>
     <string name="icon_library_unavailable">ఐకాన్ లైబ్రరీ తెరవబడలేదు.</string>
     <string name="update_bell">Couchy అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="update_run_customization_wizard">నవీకరణ తర్వాత అనుకూలీకరణ విజార్డ్‌ని అమలు చేయండి</string>
     <string name="update_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
     <string name="update_release_notes">విడుదల గమనికలు</string>
     <string name="update_release_notes_missing">విడుదల గమనికలు అందుబాటులో లేవు.</string>

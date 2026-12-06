@@ -48,6 +48,12 @@
     <string name="toast_no_store">Магазин приложений недоступен — установите приложение вручную</string>
     <string name="toast_no_picker">Нет доступного выбора файлов</string>
     <!-- Settings: main -->
+    <string name="settings_title">Настройки</string>
+    <string name="group_content">Содержимое</string>
+    <string name="group_appearance">Оформление</string>
+    <string name="group_system">Система</string>
+    <string name="item_app">Приложения</string>
+    <string name="item_app_sub">Запустить любое приложение, открыть его страницу информации</string>
     <string name="remote_buttons">Пульт дистанционного управления</string>
     <string name="remote_buttons_description">Установите ярлыки, которые будут работать во всех приложениях.</string>
     <string name="remote_enable">Включить сопоставление удаленных кнопок</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Кнопка продавца %1$s</string>
     <string name="remote_capture_timeout">Эта кнопка не обнаружена. Попробуйте другую кнопку или проверьте ADB на наличие кнопок поставщика.</string>
     <string name="remote_restore_debugging">Сетевая отладка ADB для кнопок вендора</string>
-    <string name="update_run_customization_wizard">Запустите мастер настройки после обновления</string>
-    <string name="settings_title">Настройки</string>
-    <string name="group_content">Содержимое</string>
-    <string name="group_appearance">Оформление</string>
-    <string name="group_system">Система</string>
-    <string name="item_app">Приложения</string>
-    <string name="item_app_sub">Запустить любое приложение, открыть его страницу информации</string>
     <string name="item_launcher_settings">Настройки лаунчера</string>
     <string name="item_launcher_settings_sub">Язык, сохранение и восстановление</string>
     <string name="item_android_settings">Настройки Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Загрузка библиотеки значков…</string>
     <string name="icon_library_unavailable">Не удалось открыть библиотеку значков.</string>
     <string name="update_bell">Доступно обновление Couchy</string>
+    <string name="update_run_customization_wizard">Запустите мастер настройки после обновления</string>
     <string name="update_title">Доступно обновление</string>
     <string name="update_release_notes">Примечания к выпуску</string>
     <string name="update_release_notes_missing">Примечания к выпуску недоступны.</string>

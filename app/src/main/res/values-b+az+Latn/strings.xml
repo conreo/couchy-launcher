@@ -48,6 +48,12 @@
     <string name="toast_no_store">Tətbiq mağazası mövcud deyil — proqramı əl ilə quraşdırın</string>
     <string name="toast_no_picker">Heç bir fayl seçmə proqramı əlçatan deyil</string>
     <!-- Settings: main -->
+    <string name="settings_title">Parametrlər</string>
+    <string name="group_content">Məzmun</string>
+    <string name="group_appearance">Görünüş</string>
+    <string name="group_system">Sistem</string>
+    <string name="item_app">Proqramlar</string>
+    <string name="item_app_sub">İstənilən proqramı işə salın, onun məlumat səhifəsini açın</string>
     <string name="remote_buttons">Uzaqdan idarəetmə düymələri</string>
     <string name="remote_buttons_description">Proqramlar arasında işləyən qısayolları təyin edin.</string>
     <string name="remote_enable">Uzaqdan düymələrin xəritələşdirilməsini aktivləşdirin</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Satıcı düyməsi %1$s</string>
     <string name="remote_capture_timeout">Bu düymə aşkarlanmadı. Başqa düyməni sınayın və ya satıcı düymələri üçün ADB-i yoxlayın.</string>
     <string name="remote_restore_debugging">Satıcı düymələri üçün şəbəkə ADB sazlama</string>
-    <string name="update_run_customization_wizard">Yeniləmədən sonra fərdiləşdirmə sihirbazını işə salın</string>
-    <string name="settings_title">Parametrlər</string>
-    <string name="group_content">Məzmun</string>
-    <string name="group_appearance">Görünüş</string>
-    <string name="group_system">Sistem</string>
-    <string name="item_app">Proqramlar</string>
-    <string name="item_app_sub">İstənilən proqramı işə salın, onun məlumat səhifəsini açın</string>
     <string name="item_launcher_settings">Başlatıcı parametrləri</string>
     <string name="item_launcher_settings_sub">Dil, quraşdırmanızı yadda saxlayın və bərpa edin</string>
     <string name="item_android_settings">Android parametrləri</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">İkon kitabxanası yüklənir...</string>
     <string name="icon_library_unavailable">İkon kitabxanasını açmaq mümkün olmadı.</string>
     <string name="update_bell">Couchy yeniləməsi mövcuddur</string>
+    <string name="update_run_customization_wizard">Yeniləmədən sonra fərdiləşdirmə sihirbazını işə salın</string>
     <string name="update_title">Yeniləmə mövcuddur</string>
     <string name="update_release_notes">Buraxılış qeydləri</string>
     <string name="update_release_notes_missing">Buraxılış qeydləri əlçatan deyil.</string>

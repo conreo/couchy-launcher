@@ -48,6 +48,12 @@
     <string name="toast_no_store">App store mhux disponibbli — installa l- app manwalment</string>
     <string name="toast_no_picker">L- ebda app fil- għażla tal- fajls disponibbli</string>
     <!-- Settings: main -->
+    <string name="settings_title">Is-Settings</string>
+    <string name="group_content">Kontenut</string>
+    <string name="group_appearance">L- apparenza</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">Applikazzjonijiet</string>
+    <string name="item_app_sub">Jniedi kwalunkwe app, tiftaħ il-paġna tal-informazzjoni tagħha</string>
     <string name="remote_buttons">Buttuni mill-bogħod</string>
     <string name="remote_buttons_description">Issettja shortcuts li jaħdmu madwar l-apps.</string>
     <string name="remote_enable">Ippermetti l-immappjar tal-buttuni mill-bogħod</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Buttuna tal-bejjiegħ %1$s</string>
     <string name="remote_capture_timeout">Din il-buttuna ma nstabitx. Ipprova buttuna oħra jew iċċekkja ADB għall-buttuni tal-bejjiegħ.</string>
     <string name="remote_restore_debugging">Debugging tan-netwerk ADB għall-buttuni tal-bejjiegħ</string>
-    <string name="update_run_customization_wizard">Mexxi l-wizard tal-personalizzazzjoni wara l-aġġornament</string>
-    <string name="settings_title">Is-Settings</string>
-    <string name="group_content">Kontenut</string>
-    <string name="group_appearance">L- apparenza</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">Applikazzjonijiet</string>
-    <string name="item_app_sub">Jniedi kwalunkwe app, tiftaħ il-paġna tal-informazzjoni tagħha</string>
     <string name="item_launcher_settings">Settings tat-tħaddim</string>
     <string name="item_launcher_settings_sub">Lingwa, iservi u rrestawra t-twaqqif tiegħek</string>
     <string name="item_android_settings">Setting tal-Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">It-tagħbija tal-librerija icon ...</string>
     <string name="icon_library_unavailable">Il- librerija tal- ikon ma setgħetx tinfetaħ.</string>
     <string name="update_bell">Couchy aġġornament disponibbli</string>
+    <string name="update_run_customization_wizard">Mexxi l-wizard tal-personalizzazzjoni wara l-aġġornament</string>
     <string name="update_title">L-aġġornament disponibbli</string>
     <string name="update_release_notes">Nota ta\' rilaxx</string>
     <string name="update_release_notes_missing">In-noti ta\' rilaxx mhumiex disponibbli.</string>

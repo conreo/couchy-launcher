@@ -48,6 +48,12 @@
     <string name="toast_no_store">앱 스토어를 사용할 수 없습니다 — 수동으로 설치하세요</string>
     <string name="toast_no_picker">파일 선택기 앱이 없습니다</string>
     <!-- Settings: main -->
+    <string name="settings_title">설정</string>
+    <string name="group_content">콘텐츠</string>
+    <string name="group_appearance">외관</string>
+    <string name="group_system">시스템</string>
+    <string name="item_app">앱</string>
+    <string name="item_app_sub">모든 앱 실행, 정보 페이지 열기</string>
     <string name="remote_buttons">원격 버튼</string>
     <string name="remote_buttons_description">여러 앱에서 작동하는 바로가기를 설정하세요.</string>
     <string name="remote_enable">원격 버튼 매핑 활성화</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">공급업체 버튼 %1$s</string>
     <string name="remote_capture_timeout">이 버튼이 감지되지 않았습니다. 다른 버튼을 시도하거나 ADB에서 공급업체 버튼을 확인하세요.</string>
     <string name="remote_restore_debugging">공급업체 버튼용 네트워크 ADB 디버깅</string>
-    <string name="update_run_customization_wizard">업데이트 후 사용자 지정 마법사 실행</string>
-    <string name="settings_title">설정</string>
-    <string name="group_content">콘텐츠</string>
-    <string name="group_appearance">외관</string>
-    <string name="group_system">시스템</string>
-    <string name="item_app">앱</string>
-    <string name="item_app_sub">모든 앱 실행, 정보 페이지 열기</string>
     <string name="item_launcher_settings">런처 설정</string>
     <string name="item_launcher_settings_sub">언어, 설정 저장 및 복원</string>
     <string name="item_android_settings">Android 설정</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">아이콘 라이브러리 불러오는 중…</string>
     <string name="icon_library_unavailable">아이콘 라이브러리를 열 수 없습니다.</string>
     <string name="update_bell">Couchy 업데이트 있음</string>
+    <string name="update_run_customization_wizard">업데이트 후 사용자 지정 마법사 실행</string>
     <string name="update_title">업데이트 있음</string>
     <string name="update_release_notes">릴리스 노트</string>
     <string name="update_release_notes_missing">릴리스 노트를 사용할 수 없습니다.</string>

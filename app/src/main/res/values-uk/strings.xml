@@ -48,6 +48,12 @@
     <string name="toast_no_store">Магазин додатків недоступний — установіть додаток вручну</string>
     <string name="toast_no_picker">Немає доступної програми вибору файлів</string>
     <!-- Settings: main -->
+    <string name="settings_title">Налаштування</string>
+    <string name="group_content">Зміст</string>
+    <string name="group_appearance">Зовнішній вигляд</string>
+    <string name="group_system">система</string>
+    <string name="item_app">програми</string>
+    <string name="item_app_sub">Запустіть будь-яку програму, відкрийте її інформаційну сторінку</string>
     <string name="remote_buttons">Кнопки дистанційного керування</string>
     <string name="remote_buttons_description">Встановіть ярлики, які працюють у різних програмах.</string>
     <string name="remote_enable">Увімкнути відображення кнопок дистанційного керування</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Кнопка постачальника %1$s</string>
     <string name="remote_capture_timeout">Цю кнопку не виявлено. Спробуйте іншу кнопку або перевірте ADB на кнопки постачальника.</string>
     <string name="remote_restore_debugging">Налагодження мережі ADB для кнопок постачальника</string>
-    <string name="update_run_customization_wizard">Запустіть майстер налаштування після оновлення</string>
-    <string name="settings_title">Налаштування</string>
-    <string name="group_content">Зміст</string>
-    <string name="group_appearance">Зовнішній вигляд</string>
-    <string name="group_system">система</string>
-    <string name="item_app">програми</string>
-    <string name="item_app_sub">Запустіть будь-яку програму, відкрийте її інформаційну сторінку</string>
     <string name="item_launcher_settings">Налаштування програми запуску</string>
     <string name="item_launcher_settings_sub">Мова, збережіть і відновіть налаштування</string>
     <string name="item_android_settings">налаштування Android.</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Завантаження бібліотеки значків…</string>
     <string name="icon_library_unavailable">Не вдалося відкрити бібліотеку значків.</string>
     <string name="update_bell">Доступне оновлення Couchy.</string>
+    <string name="update_run_customization_wizard">Запустіть майстер налаштування після оновлення</string>
     <string name="update_title">Доступне оновлення</string>
     <string name="update_release_notes">Примітки до випуску</string>
     <string name="update_release_notes_missing">Примітки до випуску недоступні.</string>

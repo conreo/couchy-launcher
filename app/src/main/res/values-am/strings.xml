@@ -48,6 +48,12 @@
     <string name="toast_no_store">የመተግበሪያ መደብር አይገኝም - መተግበሪያውን እራስዎ ይጫኑት።</string>
     <string name="toast_no_picker">ምንም ፋይል መራጭ መተግበሪያ አይገኝም</string>
     <!-- Settings: main -->
+    <string name="settings_title">ቅንብሮች</string>
+    <string name="group_content">ይዘት</string>
+    <string name="group_appearance">መልክ</string>
+    <string name="group_system">ስርዓት</string>
+    <string name="item_app">መተግበሪያዎች</string>
+    <string name="item_app_sub">ማንኛውንም መተግበሪያ ያስጀምሩ፣ የመረጃ ገጹን ይክፈቱ</string>
     <string name="remote_buttons">የርቀት አዝራሮች</string>
     <string name="remote_buttons_description">በመተግበሪያዎች ላይ የሚሰሩ አቋራጮችን ያቀናብሩ።</string>
     <string name="remote_enable">የርቀት አዝራር ካርታ ስራን አንቃ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">የሻጭ አዝራር %1$s</string>
     <string name="remote_capture_timeout">ይህ አዝራር አልተገኘም። ሌላ አዝራር ይሞክሩ ወይም ADB ለሻጭ አዝራሮች ያረጋግጡ።</string>
     <string name="remote_restore_debugging">የአውታረ መረብ ADB ለሻጭ አዝራሮች ማረም</string>
-    <string name="update_run_customization_wizard">ከዝማኔው በኋላ የማበጀት አዋቂን ያሂዱ</string>
-    <string name="settings_title">ቅንብሮች</string>
-    <string name="group_content">ይዘት</string>
-    <string name="group_appearance">መልክ</string>
-    <string name="group_system">ስርዓት</string>
-    <string name="item_app">መተግበሪያዎች</string>
-    <string name="item_app_sub">ማንኛውንም መተግበሪያ ያስጀምሩ፣ የመረጃ ገጹን ይክፈቱ</string>
     <string name="item_launcher_settings">የማስጀመሪያ ቅንብሮች</string>
     <string name="item_launcher_settings_sub">ቋንቋ፣ አስቀምጥ እና ማዋቀርህን እነበረበት መልስ</string>
     <string name="item_android_settings">Android ቅንብሮች</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">የአዶ ቤተ-መጽሐፍትን በመጫን ላይ…</string>
     <string name="icon_library_unavailable">የአዶ ቤተ መጻሕፍቱ ሊከፈት አልቻለም።</string>
     <string name="update_bell">Couchy ዝማኔ ይገኛል።</string>
+    <string name="update_run_customization_wizard">ከዝማኔው በኋላ የማበጀት አዋቂን ያሂዱ</string>
     <string name="update_title">ማዘመን አለ።</string>
     <string name="update_release_notes">የልቀት ማስታወሻዎች</string>
     <string name="update_release_notes_missing">የመልቀቂያ ማስታወሻዎች አይገኙም።</string>

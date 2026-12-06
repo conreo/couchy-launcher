@@ -48,6 +48,12 @@
     <string name="toast_no_store">යෙදුම් ගබඩාව නොමැත - යෙදුම අතින් ස්ථාපනය කරන්න</string>
     <string name="toast_no_picker">No file picker app available</string>
     <!-- Settings: main -->
+    <string name="settings_title">සැකසීම්</string>
+    <string name="group_content">අන්තර්ගතය</string>
+    <string name="group_appearance">පෙනුම</string>
+    <string name="group_system">පද්ධතිය</string>
+    <string name="item_app">යෙදුම්</string>
+    <string name="item_app_sub">Launch any app, open its info page</string>
     <string name="remote_buttons">දුරස්ථ බොත්තම්</string>
     <string name="remote_buttons_description">යෙදුම් හරහා ක්‍රියා කරන කෙටිමං සකසන්න.</string>
     <string name="remote_enable">දුරස්ථ බොත්තම සිතියම්ගත කිරීම සබල කරන්න</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">විකුණුම්කරු බොත්තම %1$s</string>
     <string name="remote_capture_timeout">මෙම බොත්තම අනාවරණය නොවීය. වෙනත් බොත්තමක් උත්සාහ කරන්න හෝ විකුණුම්කරු බොත්තම් සඳහා ADB පරීක්ෂා කරන්න.</string>
     <string name="remote_restore_debugging">ජාලය ADB වෙළෙන්දා බොත්තම් සඳහා නිදොස්කරණය</string>
-    <string name="update_run_customization_wizard">යාවත්කාලීන කිරීමෙන් පසු අභිරුචිකරණ විශාරද ධාවනය කරන්න</string>
-    <string name="settings_title">සැකසීම්</string>
-    <string name="group_content">අන්තර්ගතය</string>
-    <string name="group_appearance">පෙනුම</string>
-    <string name="group_system">පද්ධතිය</string>
-    <string name="item_app">යෙදුම්</string>
-    <string name="item_app_sub">Launch any app, open its info page</string>
     <string name="item_launcher_settings">දියත් කිරීමේ සැකසුම්</string>
     <string name="item_launcher_settings_sub">Language, save and restore your setup</string>
     <string name="item_android_settings">Android සැකසුම්</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">නිරූපක පුස්තකාලය පූරණය වෙමින්...</string>
     <string name="icon_library_unavailable">අයිකන පුස්තකාලය විවෘත කළ නොහැක.</string>
     <string name="update_bell">Couchy යාවත්කාලීන පවතී</string>
+    <string name="update_run_customization_wizard">යාවත්කාලීන කිරීමෙන් පසු අභිරුචිකරණ විශාරද ධාවනය කරන්න</string>
     <string name="update_title">යාවත්කාලීන ලබා ගත හැක</string>
     <string name="update_release_notes">නිකුත් කිරීමේ සටහන්</string>
     <string name="update_release_notes_missing">නිකුත් කිරීමේ සටහන් නොමැත.</string>

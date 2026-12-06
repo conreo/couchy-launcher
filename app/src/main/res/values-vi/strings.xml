@@ -48,6 +48,12 @@
     <string name="toast_no_store">Cửa hàng ứng dụng không khả dụng — cài đặt ứng dụng thủ công</string>
     <string name="toast_no_picker">Không có ứng dụng chọn tệp</string>
     <!-- Settings: main -->
+    <string name="settings_title">Cài đặt</string>
+    <string name="group_content">Nội dung</string>
+    <string name="group_appearance">Giao diện</string>
+    <string name="group_system">Hệ thống</string>
+    <string name="item_app">Ứng dụng</string>
+    <string name="item_app_sub">Khởi chạy ứng dụng bất kỳ, mở trang thông tin</string>
     <string name="remote_buttons">Nút điều khiển từ xa</string>
     <string name="remote_buttons_description">Đặt phím tắt hoạt động trên các ứng dụng.</string>
     <string name="remote_enable">Bật ánh xạ nút từ xa</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Nút nhà cung cấp %1$s</string>
     <string name="remote_capture_timeout">Nút này không được phát hiện. Hãy thử nút khác hoặc kiểm tra ADB để tìm các nút của nhà cung cấp.</string>
     <string name="remote_restore_debugging">Gỡ lỗi mạng ADB cho các nút của nhà cung cấp</string>
-    <string name="update_run_customization_wizard">Chạy trình hướng dẫn tùy chỉnh sau khi cập nhật</string>
-    <string name="settings_title">Cài đặt</string>
-    <string name="group_content">Nội dung</string>
-    <string name="group_appearance">Giao diện</string>
-    <string name="group_system">Hệ thống</string>
-    <string name="item_app">Ứng dụng</string>
-    <string name="item_app_sub">Khởi chạy ứng dụng bất kỳ, mở trang thông tin</string>
     <string name="item_launcher_settings">Cài đặt Launcher</string>
     <string name="item_launcher_settings_sub">Ngôn ngữ, lưu và khôi phục cấu hình</string>
     <string name="item_android_settings">Cài đặt Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Đang tải thư viện biểu tượng…</string>
     <string name="icon_library_unavailable">Không thể mở thư viện biểu tượng.</string>
     <string name="update_bell">Có bản cập nhật Couchy</string>
+    <string name="update_run_customization_wizard">Chạy trình hướng dẫn tùy chỉnh sau khi cập nhật</string>
     <string name="update_title">Có bản cập nhật</string>
     <string name="update_release_notes">Ghi chú phát hành</string>
     <string name="update_release_notes_missing">Không có ghi chú phát hành.</string>

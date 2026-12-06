@@ -48,6 +48,12 @@
     <string name="toast_no_store">Trgovina z aplikacijami ni na voljo — aplikacijo namestite ročno</string>
     <string name="toast_no_picker">Na voljo ni nobena aplikacija za izbirnik datotek</string>
     <!-- Settings: main -->
+    <string name="settings_title">nastavitve</string>
+    <string name="group_content">Vsebina</string>
+    <string name="group_appearance">Videz</string>
+    <string name="group_system">Sistem</string>
+    <string name="item_app">Aplikacije</string>
+    <string name="item_app_sub">Zaženite katero koli aplikacijo, odprite njeno stran z informacijami</string>
     <string name="remote_buttons">Gumbi na daljinskem upravljalniku</string>
     <string name="remote_buttons_description">Nastavite bližnjice, ki delujejo med aplikacijami.</string>
     <string name="remote_enable">Omogoči preslikavo gumbov na daljavo</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Gumb prodajalca %1$s</string>
     <string name="remote_capture_timeout">Ta gumb ni bil zaznan. Poskusite z drugim gumbom ali preverite ADB za gumbe prodajalca.</string>
     <string name="remote_restore_debugging">Omrežno odpravljanje napak ADB za gumbe prodajalca</string>
-    <string name="update_run_customization_wizard">Po posodobitvi zaženite čarovnika za prilagajanje</string>
-    <string name="settings_title">nastavitve</string>
-    <string name="group_content">Vsebina</string>
-    <string name="group_appearance">Videz</string>
-    <string name="group_system">Sistem</string>
-    <string name="item_app">Aplikacije</string>
-    <string name="item_app_sub">Zaženite katero koli aplikacijo, odprite njeno stran z informacijami</string>
     <string name="item_launcher_settings">Nastavitve zaganjalnika</string>
     <string name="item_launcher_settings_sub">Jezik, shranite in obnovite nastavitve</string>
     <string name="item_android_settings">nastavitve Android.</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Nalaganje knjižnice ikon …</string>
     <string name="icon_library_unavailable">Knjižnice ikon ni bilo mogoče odpreti.</string>
     <string name="update_bell">Na voljo je posodobitev Couchy.</string>
+    <string name="update_run_customization_wizard">Po posodobitvi zaženite čarovnika za prilagajanje</string>
     <string name="update_title">Na voljo je posodobitev</string>
     <string name="update_release_notes">Opombe ob izdaji</string>
     <string name="update_release_notes_missing">Opombe ob izdaji niso na voljo.</string>

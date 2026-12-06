@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store не е достапна — инсталирајте ја апликацијата рачно</string>
     <string name="toast_no_picker">Нема апликација за избор на датотеки достапна</string>
     <!-- Settings: main -->
+    <string name="settings_title">Настройки</string>
+    <string name="group_content">Содржина</string>
+    <string name="group_appearance">Изглед</string>
+    <string name="group_system">Система</string>
+    <string name="item_app">Апликации</string>
+    <string name="item_app_sub">Пуштете било која апликација, отворете ја страницата за информации</string>
     <string name="remote_buttons">Далечински копчиња</string>
     <string name="remote_buttons_description">Поставете кратенки што работат низ апликациите.</string>
     <string name="remote_enable">Овозможете мапирање на далечински копчиња</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Копче за продавач %1$s</string>
     <string name="remote_capture_timeout">Ова копче не беше откриено. Обидете се со друго копче или проверете го ADB за копчиња на продавачот.</string>
     <string name="remote_restore_debugging">Мрежа ADB дебагирање за копчињата на продавачот</string>
-    <string name="update_run_customization_wizard">Стартувај го волшебникот за прилагодување по ажурирањето</string>
-    <string name="settings_title">Настройки</string>
-    <string name="group_content">Содржина</string>
-    <string name="group_appearance">Изглед</string>
-    <string name="group_system">Система</string>
-    <string name="item_app">Апликации</string>
-    <string name="item_app_sub">Пуштете било која апликација, отворете ја страницата за информации</string>
     <string name="item_launcher_settings">Настройки на ланчерот</string>
     <string name="item_launcher_settings_sub">Јазик, за да го спасите и да го вратите поставката</string>
     <string name="item_android_settings">Настройки на Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Кренување на библиотека со икони...</string>
     <string name="icon_library_unavailable">Библиотеката на иконите не можела да се отвори.</string>
     <string name="update_bell">Couchy ажурирање достапно</string>
+    <string name="update_run_customization_wizard">Стартувај го волшебникот за прилагодување по ажурирањето</string>
     <string name="update_title">Актуализација достапна</string>
     <string name="update_release_notes">Ноти за ослободување</string>
     <string name="update_release_notes_missing">Нотите за ослободување не се достапни.</string>

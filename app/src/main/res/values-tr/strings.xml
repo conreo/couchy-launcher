@@ -48,6 +48,12 @@
     <string name="toast_no_store">Uygulama mağazası kullanılamıyor — uygulamayı manuel olarak yükleyin</string>
     <string name="toast_no_picker">Dosya seçici uygulaması yok</string>
     <!-- Settings: main -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="group_content">İçerik</string>
+    <string name="group_appearance">Görünüm</string>
+    <string name="group_system">Sistem</string>
+    <string name="item_app">Uygulamalar</string>
+    <string name="item_app_sub">Herhangi bir uygulamayı başlat, bilgi sayfasını aç</string>
     <string name="remote_buttons">Uzaktan düğmeler</string>
     <string name="remote_buttons_description">Uygulamalarda çalışan kısayollar ayarlayın.</string>
     <string name="remote_enable">Uzak düğme eşlemesini etkinleştir</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Satıcı düğmesi %1$s</string>
     <string name="remote_capture_timeout">Bu düğme algılanmadı. Başka bir düğme deneyin veya satıcı düğmeleri için ADB\'yi kontrol edin.</string>
     <string name="remote_restore_debugging">Satıcı düğmeleri için ağ ADB hata ayıklama</string>
-    <string name="update_run_customization_wizard">Güncellemeden sonra özelleştirme sihirbazını çalıştırın</string>
-    <string name="settings_title">Ayarlar</string>
-    <string name="group_content">İçerik</string>
-    <string name="group_appearance">Görünüm</string>
-    <string name="group_system">Sistem</string>
-    <string name="item_app">Uygulamalar</string>
-    <string name="item_app_sub">Herhangi bir uygulamayı başlat, bilgi sayfasını aç</string>
     <string name="item_launcher_settings">Başlatıcı Ayarları</string>
     <string name="item_launcher_settings_sub">Dil, yapılandırmayı kaydet ve geri yükle</string>
     <string name="item_android_settings">Android ayarları</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Simge kitaplığı yükleniyor…</string>
     <string name="icon_library_unavailable">Simge kitaplığı açılamadı.</string>
     <string name="update_bell">Couchy güncellemesi var</string>
+    <string name="update_run_customization_wizard">Güncellemeden sonra özelleştirme sihirbazını çalıştırın</string>
     <string name="update_title">Güncelleme var</string>
     <string name="update_release_notes">Sürüm notları</string>
     <string name="update_release_notes_missing">Sürüm notları mevcut değil.</string>

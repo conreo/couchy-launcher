@@ -48,6 +48,12 @@
     <string name="toast_no_store">Հավելվածների խանութը հասանելի չէ. տեղադրել հավելվածը ձեռքով</string>
     <string name="toast_no_picker">Ֆայլ ընտրող հավելված չկա</string>
     <!-- Settings: main -->
+    <string name="settings_title">Կարգավորումներ</string>
+    <string name="group_content">Բովանդակություն</string>
+    <string name="group_appearance">Արտաքին տեսք</string>
+    <string name="group_system">Համակարգ</string>
+    <string name="item_app">Հավելվածներ</string>
+    <string name="item_app_sub">Գործարկեք ցանկացած հավելված, բացեք դրա տեղեկատվական էջը</string>
     <string name="remote_buttons">Հեռակառավարման կոճակներ</string>
     <string name="remote_buttons_description">Սահմանեք դյուրանցումներ, որոնք աշխատում են բոլոր հավելվածներում:</string>
     <string name="remote_enable">Միացնել հեռակա կոճակի քարտեզագրումը</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Վաճառողի կոճակ %1$s</string>
     <string name="remote_capture_timeout">Այս կոճակը չի հայտնաբերվել: Փորձեք մեկ այլ կոճակ կամ ստուգեք ADB վաճառողի կոճակների համար:</string>
     <string name="remote_restore_debugging">Ցանցի ADB վրիպազերծում վաճառողի կոճակների համար</string>
-    <string name="update_run_customization_wizard">Թարմացումից հետո գործարկեք անհատականացման մոգը</string>
-    <string name="settings_title">Կարգավորումներ</string>
-    <string name="group_content">Բովանդակություն</string>
-    <string name="group_appearance">Արտաքին տեսք</string>
-    <string name="group_system">Համակարգ</string>
-    <string name="item_app">Հավելվածներ</string>
-    <string name="item_app_sub">Գործարկեք ցանկացած հավելված, բացեք դրա տեղեկատվական էջը</string>
     <string name="item_launcher_settings">Գործարկիչի կարգավորումներ</string>
     <string name="item_launcher_settings_sub">Լեզուն, պահպանեք և վերականգնեք ձեր կարգավորումները</string>
     <string name="item_android_settings">Android կարգավորումներ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Սրբապատկերների գրադարանը բեռնվում է…</string>
     <string name="icon_library_unavailable">Սրբապատկերների գրադարանը չհաջողվեց բացել:</string>
     <string name="update_bell">Couchy թարմացումը հասանելի է</string>
+    <string name="update_run_customization_wizard">Թարմացումից հետո գործարկեք անհատականացման մոգը</string>
     <string name="update_title">Թարմացումը հասանելի է</string>
     <string name="update_release_notes">Թողարկման նշումներ</string>
     <string name="update_release_notes_missing">Թողարկման նշումներն անհասանելի են:</string>

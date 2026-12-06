@@ -48,6 +48,12 @@
     <string name="toast_no_store">ហាងកម្មវិធីមិនមានទេ — ដំឡើងកម្មវិធីដោយដៃ</string>
     <string name="toast_no_picker">មិនមានកម្មវិធីជ្រើសរើសឯកសារទេ។</string>
     <!-- Settings: main -->
+    <string name="settings_title">ការកំណត់</string>
+    <string name="group_content">មាតិកា</string>
+    <string name="group_appearance">រូបរាង</string>
+    <string name="group_system">ប្រព័ន្ធ</string>
+    <string name="item_app">កម្មវិធី</string>
+    <string name="item_app_sub">បើកដំណើរការកម្មវិធីណាមួយ បើកទំព័រព័ត៌មានរបស់វា។</string>
     <string name="remote_buttons">ប៊ូតុងពីចម្ងាយ</string>
     <string name="remote_buttons_description">កំណត់ផ្លូវកាត់ដែលដំណើរការលើកម្មវិធីនានា។</string>
     <string name="remote_enable">បើកការគូសផែនទីប៊ូតុងពីចម្ងាយ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ប៊ូតុងអ្នកលក់ %1$s</string>
     <string name="remote_capture_timeout">ប៊ូតុងនេះមិនត្រូវបានរកឃើញទេ។ សាកល្បងប៊ូតុងផ្សេងទៀត ឬពិនិត្យមើល ADB សម្រាប់ប៊ូតុងអ្នកលក់។</string>
     <string name="remote_restore_debugging">ការកែកំហុសបណ្តាញ ADB សម្រាប់ប៊ូតុងអ្នកលក់</string>
-    <string name="update_run_customization_wizard">ដំណើរការអ្នកជំនួយការប្ដូរតាមបំណងបន្ទាប់ពីការអាប់ដេត</string>
-    <string name="settings_title">ការកំណត់</string>
-    <string name="group_content">មាតិកា</string>
-    <string name="group_appearance">រូបរាង</string>
-    <string name="group_system">ប្រព័ន្ធ</string>
-    <string name="item_app">កម្មវិធី</string>
-    <string name="item_app_sub">បើកដំណើរការកម្មវិធីណាមួយ បើកទំព័រព័ត៌មានរបស់វា។</string>
     <string name="item_launcher_settings">ការកំណត់កម្មវិធីចាប់ផ្ដើម</string>
     <string name="item_launcher_settings_sub">ភាសា រក្សាទុក និងស្ដារការដំឡើងរបស់អ្នក។</string>
     <string name="item_android_settings">ការកំណត់ Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">កំពុងផ្ទុកបណ្ណាល័យរូបតំណាង...</string>
     <string name="icon_library_unavailable">បណ្ណាល័យរូបតំណាងមិនអាចបើកបានទេ។</string>
     <string name="update_bell">ការអាប់ដេត Couchy មាន</string>
+    <string name="update_run_customization_wizard">ដំណើរការអ្នកជំនួយការប្ដូរតាមបំណងបន្ទាប់ពីការអាប់ដេត</string>
     <string name="update_title">ការអាប់ដេតមាន</string>
     <string name="update_release_notes">កំណត់ចំណាំចេញផ្សាយ</string>
     <string name="update_release_notes_missing">កំណត់ចំណាំចេញផ្សាយគឺមិនមានទេ។</string>

@@ -48,6 +48,12 @@
     <string name="toast_no_store">アプリストアが利用できません — 手動でインストールしてください</string>
     <string name="toast_no_picker">ファイル選択アプリがありません</string>
     <!-- Settings: main -->
+    <string name="settings_title">設定</string>
+    <string name="group_content">コンテンツ</string>
+    <string name="group_appearance">外観</string>
+    <string name="group_system">システム</string>
+    <string name="item_app">アプリ</string>
+    <string name="item_app_sub">アプリを起動、情報ページを開く</string>
     <string name="remote_buttons">リモコンボタン</string>
     <string name="remote_buttons_description">アプリ間で機能するショートカットを設定します。</string>
     <string name="remote_enable">リモコンボタンの割り当てを有効にする</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ベンダーボタン %1$s</string>
     <string name="remote_capture_timeout">このボタンは検出されませんでした。別のボタンを試すか、ベンダー ボタンの ADB を確認してください。</string>
     <string name="remote_restore_debugging">ベンダー ボタンのネットワーク ADB デバッグ</string>
-    <string name="update_run_customization_wizard">更新後にカスタマイズ ウィザードを実行する</string>
-    <string name="settings_title">設定</string>
-    <string name="group_content">コンテンツ</string>
-    <string name="group_appearance">外観</string>
-    <string name="group_system">システム</string>
-    <string name="item_app">アプリ</string>
-    <string name="item_app_sub">アプリを起動、情報ページを開く</string>
     <string name="item_launcher_settings">ランチャー設定</string>
     <string name="item_launcher_settings_sub">言語、設定の保存と復元</string>
     <string name="item_android_settings">Android設定</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">アイコンライブラリを読み込み中…</string>
     <string name="icon_library_unavailable">アイコンライブラリを開けませんでした。</string>
     <string name="update_bell">Couchyのアップデートがあります</string>
+    <string name="update_run_customization_wizard">更新後にカスタマイズ ウィザードを実行する</string>
     <string name="update_title">アップデートがあります</string>
     <string name="update_release_notes">リリースノート</string>
     <string name="update_release_notes_missing">リリースノートはありません。</string>

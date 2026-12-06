@@ -48,6 +48,12 @@
     <string name="toast_no_store">Rakendustepood pole saadaval – installige rakendus käsitsi</string>
     <string name="toast_no_picker">Failivalija rakendus pole saadaval</string>
     <!-- Settings: main -->
+    <string name="settings_title">Seaded</string>
+    <string name="group_content">Sisu</string>
+    <string name="group_appearance">Välimus</string>
+    <string name="group_system">Süsteem</string>
+    <string name="item_app">Rakendused</string>
+    <string name="item_app_sub">Käivitage mis tahes rakendus, avage selle teabeleht</string>
     <string name="remote_buttons">Remote buttons</string>
     <string name="remote_buttons_description">Määrake otseteed, mis töötavad erinevates rakendustes.</string>
     <string name="remote_enable">Luba kaugjuhtimisnuppude kaardistamine</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Müüja nupp %1$s</string>
     <string name="remote_capture_timeout">Seda nuppu ei tuvastatud. Proovige teist nuppu või kontrollige müüja nuppude jaoks ADB.</string>
     <string name="remote_restore_debugging">Võrgu ADB silumine tarnija nuppude jaoks</string>
-    <string name="update_run_customization_wizard">Pärast värskendamist käivitage kohandamisviisard</string>
-    <string name="settings_title">Seaded</string>
-    <string name="group_content">Sisu</string>
-    <string name="group_appearance">Välimus</string>
-    <string name="group_system">Süsteem</string>
-    <string name="item_app">Rakendused</string>
-    <string name="item_app_sub">Käivitage mis tahes rakendus, avage selle teabeleht</string>
     <string name="item_launcher_settings">Käivitusprogrammi seaded</string>
     <string name="item_launcher_settings_sub">Keel, salvestage ja taastage oma seadistus</string>
     <string name="item_android_settings">Android seaded</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ikoonide teegi laadimine…</string>
     <string name="icon_library_unavailable">Ikooniteeki ei saanud avada.</string>
     <string name="update_bell">Couchy värskendus on saadaval</string>
+    <string name="update_run_customization_wizard">Pärast värskendamist käivitage kohandamisviisard</string>
     <string name="update_title">Värskendus saadaval</string>
     <string name="update_release_notes">Väljalaske märkmed</string>
     <string name="update_release_notes_missing">Väljalaskemärkmed pole saadaval.</string>

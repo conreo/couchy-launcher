@@ -48,6 +48,12 @@
     <string name="toast_no_store">ॲप स्टोअर उपलब्ध नाही — ॲप व्यक्तिचलितपणे स्थापित करा</string>
     <string name="toast_no_picker">फाइल पिकर ॲप उपलब्ध नाही</string>
     <!-- Settings: main -->
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="group_content">सामग्री</string>
+    <string name="group_appearance">देखावा</string>
+    <string name="group_system">प्रणाली</string>
+    <string name="item_app">ॲप्स</string>
+    <string name="item_app_sub">कोणतेही ॲप लाँच करा, त्याचे माहिती पृष्ठ उघडा</string>
     <string name="remote_buttons">रिमोट बटणे</string>
     <string name="remote_buttons_description">ॲप्सवर काम करणारे शॉर्टकट सेट करा.</string>
     <string name="remote_enable">रिमोट बटण मॅपिंग सक्षम करा</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">विक्रेता बटण %1$s</string>
     <string name="remote_capture_timeout">हे बटण आढळले नाही. दुसरे बटण वापरून पहा किंवा विक्रेता बटणांसाठी ADB तपासा.</string>
     <string name="remote_restore_debugging">विक्रेता बटणांसाठी नेटवर्क ADB डीबगिंग</string>
-    <string name="update_run_customization_wizard">अद्यतनानंतर सानुकूलन विझार्ड चालवा</string>
-    <string name="settings_title">सेटिंग्ज</string>
-    <string name="group_content">सामग्री</string>
-    <string name="group_appearance">देखावा</string>
-    <string name="group_system">प्रणाली</string>
-    <string name="item_app">ॲप्स</string>
-    <string name="item_app_sub">कोणतेही ॲप लाँच करा, त्याचे माहिती पृष्ठ उघडा</string>
     <string name="item_launcher_settings">लाँचर सेटिंग्ज</string>
     <string name="item_launcher_settings_sub">भाषा, जतन करा आणि तुमचा सेटअप पुनर्संचयित करा</string>
     <string name="item_android_settings">Android सेटिंग्ज</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">आयकॉन लायब्ररी लोड करत आहे...</string>
     <string name="icon_library_unavailable">आयकॉन लायब्ररी उघडता आली नाही.</string>
     <string name="update_bell">Couchy अपडेट उपलब्ध</string>
+    <string name="update_run_customization_wizard">अद्यतनानंतर सानुकूलन विझार्ड चालवा</string>
     <string name="update_title">अपडेट उपलब्ध</string>
     <string name="update_release_notes">रिलीझ नोट्स</string>
     <string name="update_release_notes_missing">रिलीझ नोट्स अनुपलब्ध आहेत.</string>

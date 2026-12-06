@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store მიუწვდომელია — დააინსტალირეთ აპლიკაცია ხელით</string>
     <string name="toast_no_picker">ფაილის ამომრჩევი აპი მიუწვდომელია</string>
     <!-- Settings: main -->
+    <string name="settings_title">პარამეტრები</string>
+    <string name="group_content">შინაარსი</string>
+    <string name="group_appearance">გარეგნობა</string>
+    <string name="group_system">სისტემა</string>
+    <string name="item_app">აპები</string>
+    <string name="item_app_sub">გაუშვით ნებისმიერი აპლიკაცია, გახსენით მისი ინფორმაციის გვერდი</string>
     <string name="remote_buttons">დისტანციური ღილაკები</string>
     <string name="remote_buttons_description">დააყენეთ მალსახმობები, რომლებიც მუშაობს აპებში.</string>
     <string name="remote_enable">დისტანციური ღილაკის რუკების ჩართვა</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">გამყიდველის ღილაკი %1$s</string>
     <string name="remote_capture_timeout">ეს ღილაკი არ იქნა აღმოჩენილი. სცადეთ სხვა ღილაკი ან შეამოწმეთ ADB გამყიდველის ღილაკებისთვის.</string>
     <string name="remote_restore_debugging">ქსელის ADB გამართვა გამყიდველის ღილაკებისთვის</string>
-    <string name="update_run_customization_wizard">განახლების შემდეგ გაუშვით პერსონალიზაციის ოსტატი</string>
-    <string name="settings_title">პარამეტრები</string>
-    <string name="group_content">შინაარსი</string>
-    <string name="group_appearance">გარეგნობა</string>
-    <string name="group_system">სისტემა</string>
-    <string name="item_app">აპები</string>
-    <string name="item_app_sub">გაუშვით ნებისმიერი აპლიკაცია, გახსენით მისი ინფორმაციის გვერდი</string>
     <string name="item_launcher_settings">გამშვების პარამეტრები</string>
     <string name="item_launcher_settings_sub">ენა, შეინახეთ და აღადგინეთ თქვენი კონფიგურაცია</string>
     <string name="item_android_settings">Android პარამეტრები</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ხატულების ბიბლიოთეკის ჩატვირთვა…</string>
     <string name="icon_library_unavailable">ხატების ბიბლიოთეკის გახსნა ვერ მოხერხდა.</string>
     <string name="update_bell">Couchy განახლება ხელმისაწვდომია</string>
+    <string name="update_run_customization_wizard">განახლების შემდეგ გაუშვით პერსონალიზაციის ოსტატი</string>
     <string name="update_title">განახლება ხელმისაწვდომია</string>
     <string name="update_release_notes">გამოშვების შენიშვნები</string>
     <string name="update_release_notes_missing">გამოშვების შენიშვნები მიუწვდომელია.</string>

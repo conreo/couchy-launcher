@@ -48,6 +48,12 @@
     <string name="toast_no_store">Obchod s aplikáciami nie je dostupný – nainštalujte aplikáciu manuálne</string>
     <string name="toast_no_picker">Nie je k dispozícii žiadna aplikácia na výber súborov</string>
     <!-- Settings: main -->
+    <string name="settings_title">Nastavenia</string>
+    <string name="group_content">Obsah</string>
+    <string name="group_appearance">Vzhľad</string>
+    <string name="group_system">Systém</string>
+    <string name="item_app">Aplikácie</string>
+    <string name="item_app_sub">Spustite ľubovoľnú aplikáciu, otvorte jej informačnú stránku</string>
     <string name="remote_buttons">Diaľkové tlačidlá</string>
     <string name="remote_buttons_description">Nastavte si skratky, ktoré fungujú vo všetkých aplikáciách.</string>
     <string name="remote_enable">Povoliť mapovanie tlačidiel diaľkového ovládania</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Tlačidlo dodávateľa %1$s</string>
     <string name="remote_capture_timeout">Toto tlačidlo nebolo zistené. Skúste iné tlačidlo alebo skontrolujte ADB pre tlačidlá dodávateľa.</string>
     <string name="remote_restore_debugging">Ladenie siete ADB pre tlačidlá dodávateľa</string>
-    <string name="update_run_customization_wizard">Po aktualizácii spustite sprievodcu prispôsobením</string>
-    <string name="settings_title">Nastavenia</string>
-    <string name="group_content">Obsah</string>
-    <string name="group_appearance">Vzhľad</string>
-    <string name="group_system">Systém</string>
-    <string name="item_app">Aplikácie</string>
-    <string name="item_app_sub">Spustite ľubovoľnú aplikáciu, otvorte jej informačnú stránku</string>
     <string name="item_launcher_settings">Nastavenia spúšťača</string>
     <string name="item_launcher_settings_sub">Jazyk, uložte a obnovte svoje nastavenie</string>
     <string name="item_android_settings">nastavenia Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Načítava sa knižnica ikon…</string>
     <string name="icon_library_unavailable">Knižnicu ikon nebolo možné otvoriť.</string>
     <string name="update_bell">K dispozícii je aktualizácia Couchy</string>
+    <string name="update_run_customization_wizard">Po aktualizácii spustite sprievodcu prispôsobením</string>
     <string name="update_title">K dispozícii je aktualizácia</string>
     <string name="update_release_notes">Poznámky k vydaniu</string>
     <string name="update_release_notes_missing">Poznámky k vydaniu nie sú k dispozícii.</string>

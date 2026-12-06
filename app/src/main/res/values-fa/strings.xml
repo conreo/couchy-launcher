@@ -48,6 +48,12 @@
     <string name="toast_no_store">فروشگاه برنامه در دسترس نیست - برنامه را به صورت دستی نصب کنید</string>
     <string name="toast_no_picker">هیچ برنامه انتخاب کننده فایل موجود نیست</string>
     <!-- Settings: main -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="group_content">محتوا</string>
+    <string name="group_appearance">ظاهر</string>
+    <string name="group_system">سیستم</string>
+    <string name="item_app">برنامه ها</string>
+    <string name="item_app_sub">هر برنامه ای را راه اندازی کنید، صفحه اطلاعات آن را باز کنید</string>
     <string name="remote_buttons">دکمه های راه دور</string>
     <string name="remote_buttons_description">میانبرهایی را تنظیم کنید که در بین برنامه ها کار کنند.</string>
     <string name="remote_enable">نگاشت دکمه از راه دور را فعال کنید</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">دکمه فروشنده %1$s</string>
     <string name="remote_capture_timeout">این دکمه شناسایی نشد. دکمه دیگری را امتحان کنید یا ADB را برای دکمه های فروشنده بررسی کنید.</string>
     <string name="remote_restore_debugging">اشکال زدایی شبکه ADB برای دکمه های فروشنده</string>
-    <string name="update_run_customization_wizard">پس از به روز رسانی، ویزارد سفارشی سازی را اجرا کنید</string>
-    <string name="settings_title">تنظیمات</string>
-    <string name="group_content">محتوا</string>
-    <string name="group_appearance">ظاهر</string>
-    <string name="group_system">سیستم</string>
-    <string name="item_app">برنامه ها</string>
-    <string name="item_app_sub">هر برنامه ای را راه اندازی کنید، صفحه اطلاعات آن را باز کنید</string>
     <string name="item_launcher_settings">تنظیمات لانچر</string>
     <string name="item_launcher_settings_sub">زبان، ذخیره و بازیابی تنظیمات خود را</string>
     <string name="item_android_settings">تنظیمات Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">در حال بارگیری کتابخانه نماد…</string>
     <string name="icon_library_unavailable">کتابخانه نماد باز نشد.</string>
     <string name="update_bell">به روز رسانی Couchy در دسترس است</string>
+    <string name="update_run_customization_wizard">پس از به روز رسانی، ویزارد سفارشی سازی را اجرا کنید</string>
     <string name="update_title">به روز رسانی موجود است</string>
     <string name="update_release_notes">یادداشت های انتشار</string>
     <string name="update_release_notes_missing">یادداشت‌های انتشار در دسترس نیستند.</string>

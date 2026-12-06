@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store inte tillgänglig – installera appen manuellt</string>
     <string name="toast_no_picker">Ingen filväljarapp tillgänglig</string>
     <!-- Settings: main -->
+    <string name="settings_title">Inställningar</string>
+    <string name="group_content">Innehåll</string>
+    <string name="group_appearance">Utseende</string>
+    <string name="group_system">System</string>
+    <string name="item_app">Appar</string>
+    <string name="item_app_sub">Starta valfri app, öppna dess infosida</string>
     <string name="remote_buttons">Fjärrkontrollknappar</string>
     <string name="remote_buttons_description">Ställ in genvägar som fungerar i alla appar.</string>
     <string name="remote_enable">Aktivera mappning av fjärrknappar</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Leverantörsknapp %1$s</string>
     <string name="remote_capture_timeout">Den här knappen upptäcktes inte. Försök med en annan knapp eller kolla ADB för leverantörsknappar.</string>
     <string name="remote_restore_debugging">Nätverks ADB-felsökning för leverantörsknappar</string>
-    <string name="update_run_customization_wizard">Kör anpassningsguiden efter uppdateringen</string>
-    <string name="settings_title">Inställningar</string>
-    <string name="group_content">Innehåll</string>
-    <string name="group_appearance">Utseende</string>
-    <string name="group_system">System</string>
-    <string name="item_app">Appar</string>
-    <string name="item_app_sub">Starta valfri app, öppna dess infosida</string>
     <string name="item_launcher_settings">Launcher-inställningar</string>
     <string name="item_launcher_settings_sub">Språk, spara och återställ dina inställningar</string>
     <string name="item_android_settings">Android inställningar</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Laddar ikonbibliotek ...</string>
     <string name="icon_library_unavailable">Ikonbiblioteket kunde inte öppnas.</string>
     <string name="update_bell">Couchy uppdatering tillgänglig</string>
+    <string name="update_run_customization_wizard">Kör anpassningsguiden efter uppdateringen</string>
     <string name="update_title">Uppdatering tillgänglig</string>
     <string name="update_release_notes">Release notes</string>
     <string name="update_release_notes_missing">Releasenotes är inte tillgängliga.</string>

@@ -48,6 +48,12 @@
     <string name="toast_no_store">Ile itaja ohun elo ko si - fi ohun elo naa sori ẹrọ pẹlu ọwọ</string>
     <string name="toast_no_picker">Ko si ohun elo oluyan faili ti o wa</string>
     <!-- Settings: main -->
+    <string name="settings_title">Eto</string>
+    <string name="group_content">Akoonu</string>
+    <string name="group_appearance">Ifarahan</string>
+    <string name="group_system">Eto</string>
+    <string name="item_app">Awọn ohun elo</string>
+    <string name="item_app_sub">Lọlẹ eyikeyi app, ṣi awọn oniwe-info iwe</string>
     <string name="remote_buttons">Awọn bọtini latọna jijin</string>
     <string name="remote_buttons_description">Ṣeto awọn ọna abuja ti o ṣiṣẹ kọja awọn ohun elo.</string>
     <string name="remote_enable">Mu awọn aworan aworan bọtini latọna jijin ṣiṣẹ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Bọtini ataja %1$s</string>
     <string name="remote_capture_timeout">Bọtini yii ko rii. Gbiyanju bọtini miiran tabi ṣayẹwo ADB fun awọn bọtini ataja.</string>
     <string name="remote_restore_debugging">N ṣatunṣe aṣiṣe nẹtiwọki ADB fun awọn bọtini ataja</string>
-    <string name="update_run_customization_wizard">Ṣiṣe oluṣeto isọdi lẹhin imudojuiwọn</string>
-    <string name="settings_title">Eto</string>
-    <string name="group_content">Akoonu</string>
-    <string name="group_appearance">Ifarahan</string>
-    <string name="group_system">Eto</string>
-    <string name="item_app">Awọn ohun elo</string>
-    <string name="item_app_sub">Lọlẹ eyikeyi app, ṣi awọn oniwe-info iwe</string>
     <string name="item_launcher_settings">Awọn eto ifilọlẹ</string>
     <string name="item_launcher_settings_sub">Ede, fipamọ ati mimu-pada sipo iṣeto rẹ</string>
     <string name="item_android_settings">Android eto</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ikojọpọ aami ikawe…</string>
     <string name="icon_library_unavailable">Ile ikawe aami ko le ṣii.</string>
     <string name="update_bell">imudojuiwọn Couchy wa</string>
+    <string name="update_run_customization_wizard">Ṣiṣe oluṣeto isọdi lẹhin imudojuiwọn</string>
     <string name="update_title">Imudojuiwọn wa</string>
     <string name="update_release_notes">Awọn akọsilẹ idasilẹ</string>
     <string name="update_release_notes_missing">Awọn akọsilẹ itusilẹ ko si.</string>

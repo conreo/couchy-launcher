@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store není k dispozici – nainstalujte aplikaci ručně</string>
     <string name="toast_no_picker">Není k dispozici žádná aplikace pro výběr souborů</string>
     <!-- Settings: main -->
+    <string name="settings_title">Nastavení</string>
+    <string name="group_content">Obsah</string>
+    <string name="group_appearance">Vzhled</string>
+    <string name="group_system">Systém</string>
+    <string name="item_app">Aplikace</string>
+    <string name="item_app_sub">Spusťte libovolnou aplikaci, otevřete její informační stránku</string>
     <string name="remote_buttons">Dálková tlačítka</string>
     <string name="remote_buttons_description">Nastavte zkratky, které fungují napříč aplikacemi.</string>
     <string name="remote_enable">Povolit mapování tlačítek dálkového ovládání</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Tlačítko dodavatele %1$s</string>
     <string name="remote_capture_timeout">Toto tlačítko nebylo detekováno. Zkuste jiné tlačítko nebo zkontrolujte ADB pro tlačítka dodavatele.</string>
     <string name="remote_restore_debugging">Ladění sítě ADB pro tlačítka dodavatele</string>
-    <string name="update_run_customization_wizard">Po aktualizaci spusťte průvodce přizpůsobením</string>
-    <string name="settings_title">Nastavení</string>
-    <string name="group_content">Obsah</string>
-    <string name="group_appearance">Vzhled</string>
-    <string name="group_system">Systém</string>
-    <string name="item_app">Aplikace</string>
-    <string name="item_app_sub">Spusťte libovolnou aplikaci, otevřete její informační stránku</string>
     <string name="item_launcher_settings">Nastavení spouštěče</string>
     <string name="item_launcher_settings_sub">Jazyk, uložte a obnovte nastavení</string>
     <string name="item_android_settings">nastavení Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Načítání knihovny ikon…</string>
     <string name="icon_library_unavailable">Knihovnu ikon nelze otevřít.</string>
     <string name="update_bell">K dispozici aktualizace Couchy</string>
+    <string name="update_run_customization_wizard">Po aktualizaci spusťte průvodce přizpůsobením</string>
     <string name="update_title">Aktualizace k dispozici</string>
     <string name="update_release_notes">Poznámky k vydání</string>
     <string name="update_release_notes_missing">Poznámky k vydání nejsou k dispozici.</string>

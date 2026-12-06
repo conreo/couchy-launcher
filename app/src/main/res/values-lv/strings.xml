@@ -48,6 +48,12 @@
     <string name="toast_no_store">Lietotņu veikals nav pieejams — instalējiet lietotni manuāli</string>
     <string name="toast_no_picker">Failu atlasītāja lietotne nav pieejama</string>
     <!-- Settings: main -->
+    <string name="settings_title">Iestatījumi</string>
+    <string name="group_content">Saturs</string>
+    <string name="group_appearance">Izskats</string>
+    <string name="group_system">Sistēma</string>
+    <string name="item_app">Lietotnes</string>
+    <string name="item_app_sub">Palaidiet jebkuru lietotni, atveriet tās informācijas lapu</string>
     <string name="remote_buttons">Remote buttons</string>
     <string name="remote_buttons_description">Iestatiet saīsnes, kas darbojas dažādās lietotnēs.</string>
     <string name="remote_enable">Iespējot tālvadības pogu kartēšanu</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Pārdevēja poga %1$s</string>
     <string name="remote_capture_timeout">Šī poga netika noteikta. Izmēģiniet citu pogu vai pārbaudiet, vai ADB nav pārdevēja pogas.</string>
     <string name="remote_restore_debugging">Tīkla ADB atkļūdošana pārdevēja pogām</string>
-    <string name="update_run_customization_wizard">Pēc atjaunināšanas palaidiet pielāgošanas vedni</string>
-    <string name="settings_title">Iestatījumi</string>
-    <string name="group_content">Saturs</string>
-    <string name="group_appearance">Izskats</string>
-    <string name="group_system">Sistēma</string>
-    <string name="item_app">Lietotnes</string>
-    <string name="item_app_sub">Palaidiet jebkuru lietotni, atveriet tās informācijas lapu</string>
     <string name="item_launcher_settings">Palaišanas programmas iestatījumi</string>
     <string name="item_launcher_settings_sub">Valoda, saglabājiet un atjaunojiet iestatījumus</string>
     <string name="item_android_settings">Android iestatījumi</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Notiek ikonu bibliotēkas ielāde…</string>
     <string name="icon_library_unavailable">Ikonu bibliotēku nevarēja atvērt.</string>
     <string name="update_bell">Pieejams Couchy atjauninājums</string>
+    <string name="update_run_customization_wizard">Pēc atjaunināšanas palaidiet pielāgošanas vedni</string>
     <string name="update_title">Pieejams atjauninājums</string>
     <string name="update_release_notes">Izlaiduma piezīmes</string>
     <string name="update_release_notes_missing">Izlaiduma piezīmes nav pieejamas.</string>

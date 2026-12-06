@@ -48,6 +48,12 @@
     <string name="toast_no_store">ਐਪ ਸਟੋਰ ਉਪਲਬਧ ਨਹੀਂ ਹੈ — ਐਪ ਨੂੰ ਹੱਥੀਂ ਸਥਾਪਿਤ ਕਰੋ</string>
     <string name="toast_no_picker">ਕੋਈ ਫ਼ਾਈਲ ਚੋਣਕਾਰ ਐਪ ਉਪਲਬਧ ਨਹੀਂ ਹੈ</string>
     <!-- Settings: main -->
+    <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
+    <string name="group_content">ਸਮੱਗਰੀ</string>
+    <string name="group_appearance">ਦਿੱਖ</string>
+    <string name="group_system">ਸਿਸਟਮ</string>
+    <string name="item_app">ਐਪਸ</string>
+    <string name="item_app_sub">ਕੋਈ ਵੀ ਐਪ ਲਾਂਚ ਕਰੋ, ਉਸਦਾ ਜਾਣਕਾਰੀ ਪੰਨਾ ਖੋਲ੍ਹੋ</string>
     <string name="remote_buttons">ਰਿਮੋਟ ਬਟਨ</string>
     <string name="remote_buttons_description">ਐਪਸ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲੇ ਸ਼ਾਰਟਕੱਟ ਸੈੱਟ ਕਰੋ।</string>
     <string name="remote_enable">ਰਿਮੋਟ ਬਟਨ ਮੈਪਿੰਗ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ਵਿਕਰੇਤਾ ਬਟਨ %1$s</string>
     <string name="remote_capture_timeout">ਇਹ ਬਟਨ ਖੋਜਿਆ ਨਹੀਂ ਗਿਆ ਸੀ। ਕੋਈ ਹੋਰ ਬਟਨ ਅਜ਼ਮਾਓ ਜਾਂ ਵਿਕਰੇਤਾ ਬਟਨਾਂ ਲਈ ADB ਦੀ ਜਾਂਚ ਕਰੋ।</string>
     <string name="remote_restore_debugging">ਵਿਕਰੇਤਾ ਬਟਨਾਂ ਲਈ ਨੈੱਟਵਰਕ ADB ਡੀਬੱਗਿੰਗ</string>
-    <string name="update_run_customization_wizard">ਅੱਪਡੇਟ ਤੋਂ ਬਾਅਦ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ ਵਿਜ਼ਾਰਡ ਚਲਾਓ</string>
-    <string name="settings_title">ਸੈਟਿੰਗਾਂ</string>
-    <string name="group_content">ਸਮੱਗਰੀ</string>
-    <string name="group_appearance">ਦਿੱਖ</string>
-    <string name="group_system">ਸਿਸਟਮ</string>
-    <string name="item_app">ਐਪਸ</string>
-    <string name="item_app_sub">ਕੋਈ ਵੀ ਐਪ ਲਾਂਚ ਕਰੋ, ਉਸਦਾ ਜਾਣਕਾਰੀ ਪੰਨਾ ਖੋਲ੍ਹੋ</string>
     <string name="item_launcher_settings">ਲਾਂਚਰ ਸੈਟਿੰਗਾਂ</string>
     <string name="item_launcher_settings_sub">ਭਾਸ਼ਾ, ਸੁਰੱਖਿਅਤ ਕਰੋ ਅਤੇ ਆਪਣਾ ਸੈੱਟਅੱਪ ਰੀਸਟੋਰ ਕਰੋ</string>
     <string name="item_android_settings">Android ਸੈਟਿੰਗਾਂ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ਆਈਕਨ ਲਾਇਬ੍ਰੇਰੀ ਲੋਡ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ...</string>
     <string name="icon_library_unavailable">ਆਈਕਨ ਲਾਇਬ੍ਰੇਰੀ ਨੂੰ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ।</string>
     <string name="update_bell">Couchy ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
+    <string name="update_run_customization_wizard">ਅੱਪਡੇਟ ਤੋਂ ਬਾਅਦ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ ਵਿਜ਼ਾਰਡ ਚਲਾਓ</string>
     <string name="update_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
     <string name="update_release_notes">ਰੀਲੀਜ਼ ਨੋਟਸ</string>
     <string name="update_release_notes_missing">ਰੀਲੀਜ਼ ਨੋਟਸ ਉਪਲਬਧ ਨਹੀਂ ਹਨ।</string>

@@ -48,6 +48,12 @@
     <string name="toast_no_store">Loja de apps indisponível — instale o app manualmente</string>
     <string name="toast_no_picker">Nenhum seletor de arquivos disponível</string>
     <!-- Settings: main -->
+    <string name="settings_title">Configurações</string>
+    <string name="group_content">Conteúdo</string>
+    <string name="group_appearance">Aparência</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">Aplicativos</string>
+    <string name="item_app_sub">Iniciar qualquer app, abrir sua página de info</string>
     <string name="remote_buttons">Botões remotos</string>
     <string name="remote_buttons_description">Defina atalhos que funcionem em várias aplicações.</string>
     <string name="remote_enable">Ativar mapeamento de botão remoto</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Botão do fornecedor %1$s</string>
     <string name="remote_capture_timeout">Este botão não foi detetado. Experimente outro botão ou verifique ADB para os botões do fornecedor.</string>
     <string name="remote_restore_debugging">Depuração de rede ADB para botões de fornecedor</string>
-    <string name="update_run_customization_wizard">Execute o assistente de personalização após a atualização</string>
-    <string name="settings_title">Configurações</string>
-    <string name="group_content">Conteúdo</string>
-    <string name="group_appearance">Aparência</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">Aplicativos</string>
-    <string name="item_app_sub">Iniciar qualquer app, abrir sua página de info</string>
     <string name="item_launcher_settings">Configurações do Launcher</string>
     <string name="item_launcher_settings_sub">Idioma, salvar e restaurar configuração</string>
     <string name="item_android_settings">Configurações Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Carregando biblioteca de ícones…</string>
     <string name="icon_library_unavailable">Não foi possível abrir a biblioteca de ícones.</string>
     <string name="update_bell">Atualização do Couchy disponível</string>
+    <string name="update_run_customization_wizard">Execute o assistente de personalização após a atualização</string>
     <string name="update_title">Atualização disponível</string>
     <string name="update_release_notes">Notas da versão</string>
     <string name="update_release_notes_missing">As notas da versão não estão disponíveis.</string>

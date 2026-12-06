@@ -48,6 +48,12 @@
     <string name="toast_no_store">Το App Store δεν είναι διαθέσιμο — εγκαταστήστε την εφαρμογή μη αυτόματα</string>
     <string name="toast_no_picker">Δεν υπάρχει διαθέσιμη εφαρμογή επιλογής αρχείων</string>
     <!-- Settings: main -->
+    <string name="settings_title">Ρυθμίσεις</string>
+    <string name="group_content">περιεχόμενο</string>
+    <string name="group_appearance">Εμφάνιση</string>
+    <string name="group_system">Σύστημα</string>
+    <string name="item_app">Εφαρμογές</string>
+    <string name="item_app_sub">Εκκινήστε οποιαδήποτε εφαρμογή, ανοίξτε τη σελίδα πληροφοριών της</string>
     <string name="remote_buttons">Κουμπιά τηλεχειριστηρίου</string>
     <string name="remote_buttons_description">Ορίστε συντομεύσεις που λειτουργούν σε όλες τις εφαρμογές.</string>
     <string name="remote_enable">Ενεργοποίηση απομακρυσμένης αντιστοίχισης κουμπιών</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Κουμπί προμηθευτή %1$s</string>
     <string name="remote_capture_timeout">Αυτό το κουμπί δεν εντοπίστηκε. Δοκιμάστε ένα άλλο κουμπί ή ελέγξτε το ADB για κουμπιά προμηθευτή.</string>
     <string name="remote_restore_debugging">Εντοπισμός σφαλμάτων δικτύου ADB για κουμπιά προμηθευτή</string>
-    <string name="update_run_customization_wizard">Εκτελέστε τον οδηγό προσαρμογής μετά την ενημέρωση</string>
-    <string name="settings_title">Ρυθμίσεις</string>
-    <string name="group_content">περιεχόμενο</string>
-    <string name="group_appearance">Εμφάνιση</string>
-    <string name="group_system">Σύστημα</string>
-    <string name="item_app">Εφαρμογές</string>
-    <string name="item_app_sub">Εκκινήστε οποιαδήποτε εφαρμογή, ανοίξτε τη σελίδα πληροφοριών της</string>
     <string name="item_launcher_settings">Ρυθμίσεις εκκίνησης</string>
     <string name="item_launcher_settings_sub">Γλώσσα, αποθηκεύστε και επαναφέρετε τις ρυθμίσεις σας</string>
     <string name="item_android_settings">Ρυθμίσεις Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Φόρτωση βιβλιοθήκης εικονιδίων…</string>
     <string name="icon_library_unavailable">Δεν ήταν δυνατό το άνοιγμα της βιβλιοθήκης εικονιδίων.</string>
     <string name="update_bell">Διατίθεται ενημέρωση Couchy</string>
+    <string name="update_run_customization_wizard">Εκτελέστε τον οδηγό προσαρμογής μετά την ενημέρωση</string>
     <string name="update_title">Διαθέσιμη ενημέρωση</string>
     <string name="update_release_notes">Σημειώσεις έκδοσης</string>
     <string name="update_release_notes_missing">Οι σημειώσεις έκδοσης δεν είναι διαθέσιμες.</string>

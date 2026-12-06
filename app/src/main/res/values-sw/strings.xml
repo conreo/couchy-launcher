@@ -48,6 +48,12 @@
     <string name="toast_no_store">Duka la programu halipatikani - sakinisha programu wewe mwenyewe</string>
     <string name="toast_no_picker">Hakuna programu ya kiteua faili inayopatikana</string>
     <!-- Settings: main -->
+    <string name="settings_title">Mipangilio</string>
+    <string name="group_content">Maudhui</string>
+    <string name="group_appearance">Muonekano</string>
+    <string name="group_system">Mfumo</string>
+    <string name="item_app">Programu</string>
+    <string name="item_app_sub">Fungua programu yoyote, fungua ukurasa wake wa maelezo</string>
     <string name="remote_buttons">Vifungo vya mbali</string>
     <string name="remote_buttons_description">Weka njia za mkato zinazofanya kazi kwenye programu zote.</string>
     <string name="remote_enable">Washa ramani ya kitufe cha mbali</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Kitufe cha muuzaji %1$s</string>
     <string name="remote_capture_timeout">Kitufe hiki hakijatambuliwa. Jaribu kitufe kingine au angalia ADB kwa vitufe vya muuzaji.</string>
     <string name="remote_restore_debugging">Mtandao wa ADB utatua kwa vifungo vya muuzaji</string>
-    <string name="update_run_customization_wizard">Endesha mchawi wa ubinafsishaji baada ya sasisho</string>
-    <string name="settings_title">Mipangilio</string>
-    <string name="group_content">Maudhui</string>
-    <string name="group_appearance">Muonekano</string>
-    <string name="group_system">Mfumo</string>
-    <string name="item_app">Programu</string>
-    <string name="item_app_sub">Fungua programu yoyote, fungua ukurasa wake wa maelezo</string>
     <string name="item_launcher_settings">Mipangilio ya kizindua</string>
     <string name="item_launcher_settings_sub">Lugha, hifadhi na urejeshe usanidi wako</string>
     <string name="item_android_settings">Android mipangilio</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Inapakia maktaba ya ikoni...</string>
     <string name="icon_library_unavailable">Maktaba ya ikoni haikuweza kufunguliwa.</string>
     <string name="update_bell">Couchy sasisho linapatikana</string>
+    <string name="update_run_customization_wizard">Endesha mchawi wa ubinafsishaji baada ya sasisho</string>
     <string name="update_title">Sasisho linapatikana</string>
     <string name="update_release_notes">Toa maelezo</string>
     <string name="update_release_notes_missing">Maelezo ya toleo hayapatikani.</string>

@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store aan la heli karin — ku rakib app gacanta</string>
     <string name="toast_no_picker">Ma jiro barnaamij fayl-bixiye la heli karo</string>
     <!-- Settings: main -->
+    <string name="settings_title">Goobaha</string>
+    <string name="group_content">Waxyaabaha ku jira</string>
+    <string name="group_appearance">Muuqaalka</string>
+    <string name="group_system">Nidaamka</string>
+    <string name="item_app">Codsiyada</string>
+    <string name="item_app_sub">Bilow barnaamij kasta, fur boggeeda macluumaadka</string>
     <string name="remote_buttons">Badhamada fogfog</string>
     <string name="remote_buttons_description">Deji jid-gaabyada ka shaqeeya abka.</string>
     <string name="remote_enable">Daar khariidaynta badhanka fog</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Badhanka iibiyaha %1$s</string>
     <string name="remote_capture_timeout">Badhankan lama ogaan Isku day badhan kale ama ka hubi ADB badhamada iibiyaha.</string>
     <string name="remote_restore_debugging">Shabakadda ADB ka-hortagga badhanka iibiyaha</string>
-    <string name="update_run_customization_wizard">Orod saaxir wax ka beddelka ka dib cusboonaysiinta</string>
-    <string name="settings_title">Goobaha</string>
-    <string name="group_content">Waxyaabaha ku jira</string>
-    <string name="group_appearance">Muuqaalka</string>
-    <string name="group_system">Nidaamka</string>
-    <string name="item_app">Codsiyada</string>
-    <string name="item_app_sub">Bilow barnaamij kasta, fur boggeeda macluumaadka</string>
     <string name="item_launcher_settings">Goobaha bilowga</string>
     <string name="item_launcher_settings_sub">Luqadda, keydso oo soo celiso qaabeyntaada</string>
     <string name="item_android_settings">Goobaha Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ku rakibida maktabadda astaamaha...</string>
     <string name="icon_library_unavailable">Maktabadda calaamadaha lama furi karin.</string>
     <string name="update_bell">Couchy cusbooneysiinta la heli karo</string>
+    <string name="update_run_customization_wizard">Orod saaxir wax ka beddelka ka dib cusboonaysiinta</string>
     <string name="update_title">Cusboonaysiinta la heli karo</string>
     <string name="update_release_notes">Xogta sii deynta</string>
     <string name="update_release_notes_missing">Xisaabaadka sii deynta lama heli karo.</string>
