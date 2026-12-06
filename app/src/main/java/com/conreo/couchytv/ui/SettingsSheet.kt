@@ -169,6 +169,7 @@ internal fun SettingsSheet(
     onAppInfo: (String) -> Unit,
     onUninstallApp: (String) -> Unit,
     onWallpaperChanged: () -> Unit,
+    onPlaySearchedMood: (List<String>) -> Unit,
     onRestartAerials: () -> Unit,
     onRerunWizard: () -> Unit,
     onHomeSetupComplete: () -> Unit,
@@ -520,6 +521,7 @@ internal fun SettingsSheet(
                         hasTvInputs = hasTvInputs,
                         apps = apps,
                         store = store,
+                        onPlaySearchedMood = onPlaySearchedMood,
                         onBack = { screen = SettingsScreen.Main },
                     )
                     SettingsScreen.Weather -> WeatherScreen(
@@ -1611,9 +1613,11 @@ private fun StatusBarScreen(
     apps: List<AppEntry>,
     store: ConfigStore,
     onBack: () -> Unit,
+    onPlaySearchedMood: (List<String>) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
     var pickVpn by remember { mutableStateOf(false) }
+    var searchMood by remember { mutableStateOf(false) }
     val vpnLabel = apps.firstOrNull { it.pkg == config.vpnApp }?.label ?: stringResource(R.string.vpn_system)
 
     SettingsPage {
@@ -1671,6 +1675,47 @@ private fun StatusBarScreen(
             headlineContent = { Text(stringResource(R.string.vpn_opens)) },
             supportingContent = { Text(vpnLabel) },
             leadingContent = { Icon(AppIcons.Vpn, contentDescription = null) },
+        )
+        SettingsItem(
+            onClick = { scope.launch { store.update { it.copy(showMoodButton = !it.showMoodButton) } } },
+            headlineContent = { Text(stringResource(R.string.show_mood_button)) },
+            leadingContent = { Icon(AppIcons.Mood, null) },
+            trailingContent = { CheckMark(checked = config.showMoodButton) },
+        )
+        val choices = listOf<Mood?>(null) + Mood.entries
+        val mood = Mood.fromId(config.moodSelection)
+        SelectorRow(
+            label = stringResource(R.string.mood_selector),
+            value = stringResource(mood?.label ?: R.string.mood_choose_on_launch),
+            steps = choices.size,
+            current = choices.indexOf(mood),
+            onSelect = { index ->
+                scope.launch { store.update { it.copy(moodSelection = choices[index]?.id.orEmpty()) } }
+            },
+        )
+        SettingsItem(
+            onClick = { scope.launch { store.update { it.copy(moodMuted = !it.moodMuted) } } },
+            headlineContent = { Text(stringResource(R.string.mood_muted)) },
+            leadingContent = { Icon(AppIcons.Audio, null) },
+            trailingContent = { CheckMark(checked = config.moodMuted) },
+        )
+        SettingsItem(
+            onClick = { searchMood = true },
+            headlineContent = { Text(stringResource(R.string.mood_search)) },
+            supportingContent = { Text(stringResource(R.string.mood_search_description)) },
+            leadingContent = { Icon(AppIcons.Search, null) },
+        )
+    }
+
+    if (searchMood) {
+        MoodSearchDialog(
+            initialQuery = config.moodSearchQuery,
+            onSaveQuery = { query -> store.update { it.copy(moodSearchQuery = query) } },
+            onResults = { videos ->
+                searchMood = false
+                onPlaySearchedMood(videos)
+            },
+            onDismiss = { searchMood = false },
         )
     }
 

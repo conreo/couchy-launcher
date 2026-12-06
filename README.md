@@ -286,6 +286,12 @@ Local and Telegram backups include the SMB setup, saved password, and wallpaper 
 
 On compatible Android TV and Google TV sets, turn on **Settings → Status bar → Show TV Inputs**. Open the new tray icon to pick a source. Couchy uses your TV's custom source names when available and hands the selection to the system TV app. If the setting is missing, your device did not report compatible inputs. [TV Inputs illustrated guide](docs/wiki/Status-Bar-and-Weather.md#switch-tv-inputs)
 
+### Mood mode
+
+Turn on **Settings → Status bar → Show mood button** to add Mood mode to the tray. Set **Mood selector** to a preset for one-press playback, or choose **Choose on launch** to open the Mood picker. Use Left and Right to switch videos and Back to return Home. **Play mood muted** is on by default.
+
+Use **Search mood videos** to create a temporary queue of up to five YouTube videos. The phrase you save or submit in **Status bar** settings is included in backups and fills the search field each time you open the tray picker. You can replace it for one search in the picker. To remove the saved phrase, clear the field in settings and select **Save**.
+
 ## Android shortcuts
 
 **Settings → Android shortcuts** sits below **Launcher settings**. **Screen resize** opens the TV’s system display settings. On supported Amlogic devices such as the MECOOL, choose **Display → Screen position**, then **Zoom in screen** or **Zoom out screen**. This changes the TV’s output for all apps. Available controls vary by firmware.

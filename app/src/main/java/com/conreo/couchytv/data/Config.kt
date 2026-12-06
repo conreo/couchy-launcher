@@ -94,6 +94,10 @@ data class LauncherConfig(
     /** package of the app the VPN icon opens; empty = system VPN settings */
     val vpnApp: String = "",
     val showVpnButton: Boolean = true,
+    val showMoodButton: Boolean = false,
+    val moodSelection: String = "",
+    val moodMuted: Boolean = true,
+    val moodSearchQuery: String = "",
     /** wrap the status-bar icons in the same glass panel as dock mode */
     val statusBarGlass: Boolean = true,
     /** index into DATE_FORMATS; 0 = no date shown */
@@ -193,6 +197,8 @@ internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
         uiScale = defaults.uiScale, showCategoryNames = defaults.showCategoryNames,
         h24 = defaults.h24, showStatusBar = defaults.showStatusBar,
         showTvInputs = false, showVpnButton = false, weatherEnabled = false,
+        showMoodButton = defaults.showMoodButton, moodSelection = defaults.moodSelection, moodMuted = defaults.moodMuted,
+        moodSearchQuery = defaults.moodSearchQuery,
         appContentPreviewEnabled = false, appContentPreviewTrailers = false,
         appContentPreviewMuted = defaults.appContentPreviewMuted,
         homeAssistant = homeAssistant.copy(enabled = false), widgets = defaults.widgets,

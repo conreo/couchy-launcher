@@ -185,6 +185,7 @@ internal fun WizardHomePreview(
                         }
                         if (config.showTvInputs) Icon(AppIcons.TvInputs, null, Modifier.size(13.dp))
                         if (config.showVpnButton) Icon(AppIcons.Vpn, null, Modifier.size(13.dp))
+                        if (config.showMoodButton) Icon(AppIcons.Mood, null, Modifier.size(13.dp))
                         Icon(AppIcons.Wifi, null, Modifier.size(13.dp))
                         if (config.homeAssistant.enabled) Icon(AppIcons.Home, null, Modifier.size(13.dp))
                         Icon(AppIcons.Gear, null, Modifier.size(13.dp))

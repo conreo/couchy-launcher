@@ -24,6 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.viewinterop.AndroidView
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.youtubeIdPattern
 import kotlinx.coroutines.delay
@@ -34,13 +35,16 @@ internal fun YouTubePreview(
     videoId: String,
     muted: Boolean,
     subtitleLanguage: String?,
-    artwork: ImageBitmap,
-    coverBrush: Brush,
+    artwork: ImageBitmap?,
+    coverBrush: Brush?,
+    inline: Boolean = false,
+    onPlaybackChanged: (Boolean) -> Unit = {},
     onPlaying: () -> Unit,
     onFinished: (Boolean) -> Unit,
 ) {
     val reportPlaying by rememberUpdatedState(onPlaying)
     val finish by rememberUpdatedState(onFinished)
+    val playbackChanged by rememberUpdatedState(onPlaybackChanged)
     var playing by remember { mutableStateOf(false) }
     var readyPlayer by remember { mutableStateOf<WebView?>(null) }
     LaunchedEffect(readyPlayer) {
@@ -63,17 +67,26 @@ internal fun YouTubePreview(
         }
     }
 
-    if (readyPlayer == null) AppPreviewArtwork(artwork, coverBrush, Modifier.fillMaxSize())
+    if (readyPlayer == null && artwork != null && coverBrush != null) {
+        AppPreviewArtwork(artwork, coverBrush, Modifier.fillMaxSize())
+    }
     val launcherView = LocalView.current
-    DisposableEffect(launcherView, videoId, muted, subtitleLanguage) {
+    var inlineHost by remember { mutableStateOf<FrameLayout?>(null) }
+    if (inline) AndroidView(
+        factory = { context -> FrameLayout(context).also { inlineHost = it } },
+        modifier = Modifier.fillMaxSize(),
+    )
+    val host = if (inline) inlineHost else launcherView.rootView.findViewById<FrameLayout>(android.R.id.content)
+    DisposableEffect(host, videoId, muted, subtitleLanguage) {
         // Give Chromium a regular Android view in the launcher window. This
         // avoids routing the video layer through Compose's interop drawing pass.
-        val host = launcherView.rootView.findViewById<FrameLayout>(android.R.id.content)
+        if (inline && host == null) return@DisposableEffect onDispose { }
         val webView = host?.let { runCatching { WebView(it.context) }.getOrNull() }
         if (host == null || webView == null) {
             finish(false)
             return@DisposableEffect onDispose { }
         }
+        var disposed = false
         webView.apply {
             setBackgroundColor(AndroidColor.BLACK)
             alpha = 0f
@@ -88,7 +101,7 @@ internal fun YouTubePreview(
                     request.isForMainFrame
 
                 override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
-                    if (request.isForMainFrame) {
+                    if (!disposed && request.isForMainFrame) {
                         BetaDiagnostics.event("YouTube frame error code=${error.errorCode}")
                         finish(false)
                     }
@@ -96,12 +109,13 @@ internal fun YouTubePreview(
 
                 override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
                     BetaDiagnostics.event("YouTube render process gone crashed=${detail.didCrash()}")
-                    finish(false)
+                    if (!disposed) finish(false)
                     return true
                 }
             }
             webChromeClient = object : WebChromeClient() {
                 override fun onReceivedTitle(view: WebView, title: String?) {
+                    if (disposed) return
                     when (title) {
                         "couchy-ready" -> {
                             view.alpha = 1f
@@ -111,9 +125,11 @@ internal fun YouTubePreview(
                         }
                         "couchy-playing" -> {
                             playing = true
-                            Log.d("CouchyPreview", "YouTube trailer playing")
+                            playbackChanged(true)
+                            Log.d("CouchyPreview", "YouTube playback started")
                         }
                         "couchy-ended" -> finish(playing)
+                        "couchy-paused" -> playbackChanged(false)
                         "couchy-autoplay-blocked", "couchy-api-error", "couchy-buffering" -> {
                             BetaDiagnostics.event("YouTube playback unavailable state=$title")
                             Log.w("CouchyPreview", "YouTube playback unavailable: $title")
@@ -135,6 +151,7 @@ internal fun YouTubePreview(
             FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT,
         ))
         onDispose {
+            disposed = true
             host.removeView(webView)
             webView.stopLoading()
             webView.destroy()
@@ -153,7 +170,7 @@ private fun embedPage(origin: String, videoId: String, muted: Boolean, subtitleL
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <style>html,body,#player{width:100%;height:100%;margin:0;border:0}#player{display:block}</style>
         <iframe id="player" src="https://www.youtube.com/embed/$videoId?enablejsapi=1&amp;playsinline=1&amp;controls=0&amp;disablekb=1&amp;fs=0&amp;rel=0&amp;origin=$origin$captions"
-          referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media" title="YouTube trailer"></iframe>
+          referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media" title="YouTube video"></iframe>
         <script>
           let progress, stall, player;
           function couchyPlay() {
@@ -183,6 +200,7 @@ private fun embedPage(origin: String, videoId: String, muted: Boolean, subtitleL
                   if (event.data === YT.PlayerState.BUFFERING) {
                     stall = setTimeout(function() { document.title = 'couchy-buffering'; }, 8000);
                   }
+                  if (event.data === YT.PlayerState.PAUSED) document.title = 'couchy-paused';
                   if (event.data === YT.PlayerState.ENDED) document.title = 'couchy-ended';
                 },
                 onError: function(event) { document.title = 'couchy-error:' + event.data; },

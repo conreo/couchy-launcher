@@ -289,6 +289,21 @@ class CompatibilityTest {
         }
     }
 
+    @Test fun moodSettingsAreOptInMutedByDefaultAndBackedUp() {
+        val legacy = ConfigBackup.decode("""{"categories":[{"id":"apps","name":"Apps"}]}""")
+        assertFalse(legacy.showMoodButton)
+        assertTrue(legacy.moodMuted)
+        assertEquals("", legacy.moodSelection)
+        assertEquals("", legacy.moodSearchQuery)
+        val selected = legacy.copy(
+            showMoodButton = true,
+            moodSelection = "aquarium",
+            moodMuted = false,
+            moodSearchQuery = "Cozy café ambience",
+        )
+        assertEquals(selected, ConfigBackup.decode(ConfigBackup.encode(selected)))
+    }
+
     @Test
     fun legacyBackupsPreserveTopShelfAndDefaultMissingPreviewToOff() {
         val categories = """ "categories":[{"id":"apps","name":"Apps"}] """

@@ -186,6 +186,9 @@ internal fun WizardCustomization(
                 update { it.copy(showTvInputs = !it.showTvInputs) }
             }
             WizardOption(R.string.show_vpn_button, config.showVpnButton) { update { it.copy(showVpnButton = !it.showVpnButton) } }
+            WizardOption(R.string.show_mood_button, config.showMoodButton) {
+                update { it.copy(showMoodButton = !it.showMoodButton) }
+            }
             var vpn by rememberSaveable { mutableStateOf(false) }
             if (config.showVpnButton) SettingsItem(onClick = { vpn = true }, headlineContent = { Text(stringResource(R.string.vpn_opens)) })
             if (vpn) Dialog(onDismissRequest = { vpn = false }) {

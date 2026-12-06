@@ -38,6 +38,51 @@ object AppIcons {
     val Install by lazy {
         icon("Install", "M21 16v5H3v-5h2v3h14v-3zM11 2h2v10l3-3 1.4 1.4L12 16l-5.4-5.6L8 9l3 3z")
     }
+    val Search by lazy {
+        icon("Search", "M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 5L20.5 19zM9.5 14a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z")
+    }
+    val Mood by lazy {
+        icon("Sunglasses smiley", "M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zM12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM5 8h14v1h-1v2a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-1h-2v1a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V9H5zM8 14h1.5a2.7 2.7 0 0 0 5 0H16a4.2 4.2 0 0 1-8 0z")
+    }
+    val MoodFireplace by lazy {
+        icon("Fireplace", "M13 2c2 5 6 6.5 6 12a7 7 0 0 1-14 0c0-3 1.5-5.5 4-7 0 2 1 3.5 2 4.5C12.5 9 13 6 13 2zM12 12c-1 2-3 3.5-3 5.5a3 3 0 0 0 6 0c0-1.7-1.2-3.3-3-5.5z")
+    }
+    val MoodAquarium by lazy {
+        icon("Aquarium", "M2 12c3-4 6-6 10-6 3 0 5 1.5 6.5 3L22 6v12l-3.5-3C17 16.5 15 18 12 18c-4 0-7-2-10-6zM8 10a1 1 0 1 0 0 2 1 1 0 0 0 0-2z")
+    }
+    val MoodChristmas by lazy {
+        icon("Christmas tree", "M12 2 7 8h2l-4 5h3l-5 6h7v3h4v-3h7l-5-6h3l-4-5h2z")
+    }
+    val MoodNewYear by lazy {
+        icon("Fireworks", "M12 2l1.2 5.8L19 6l-3.6 4.7L21 13l-6 1 2 6-5-3.7L7 20l2-6-6-1 5.6-2.3L5 6l5.8 1.8zM4 2l.5 1.5L6 4l-1.5.5L4 6l-.5-1.5L2 4l1.5-.5zM20 17l.5 1.5 1.5.5-1.5.5L20 21l-.5-1.5-1.5-.5 1.5-.5z")
+    }
+    val MoodThanksgiving by lazy {
+        icon("Harvest leaf", "M21 2c-5 2-11-1-15 3a7 7 0 0 0-1 9l-3 5 1.5 1L7 15.5A7 7 0 0 0 16 15c4-3 5-8 5-13zM7 15l-1-1c3-4 7-7 11-8l.5 1.3C13.5 8.5 10 11 7 15z")
+    }
+    val MoodDogs by lazy {
+        icon("Dog", "M12 4c-2 0-3.5.5-5 1.5L3 4 1 10l3 5 2-1v2c0 3 2.7 5 6 5s6-2 6-5v-2l2 1 3-5-2-6-4 1.5A9 9 0 0 0 12 4zM8 10a1 1 0 1 0 2 0 1 1 0 0 0-2 0zM14 10a1 1 0 1 0 2 0 1 1 0 0 0-2 0zM9 15l3 3 3-3z")
+    }
+    val MoodCats by lazy {
+        icon("Cat", "M4 3l5 4a10 10 0 0 1 6 0l5-4v8c1 1 2 2.5 2 4 0 3.8-4.5 6-10 6s-10-2.2-10-6c0-1.5 1-3 2-4zM8 11a1 1 0 1 0 2 0 1 1 0 0 0-2 0zM14 11a1 1 0 1 0 2 0 1 1 0 0 0-2 0zM10 15l2 2 2-2z")
+    }
+    val MoodHorses by lazy {
+        icon("Horse", "M13 2l2 4c4 1 6 5 6 9v6H9v-3c0-2 1-3 3-5l-4 1-2 2-4-2V11l6-5V3l3 2zM8 9a1 1 0 1 0 2 0 1 1 0 0 0-2 0z")
+    }
+    val MoodRain by lazy {
+        icon("Rain on a window", "M3 3h18v18H3zm2 2v5h6V5zm8 0v5h6V5zM5 12v7h6v-7zm8 0v7h6v-7zM7 7h2v2H7zm8 0h2v2h-2zM7 15h2v2H7zm8-1h2v2h-2z")
+    }
+    val MoodOcean by lazy {
+        icon("Ocean waves", "M2 13c4 0 4-4 8-4 2.5 0 3.7 1.4 5.3 2.7C17.2 13.2 19 13 22 13v2c-3.5 0-5.7.2-8-1.7C12.6 12.1 11.7 11 10 11c-2.5 0-3.5 4-8 4zm0 5c4 0 4-3 8-3s5 3 9 3h3v2h-3c-5 0-6.4-3-9-3-2.8 0-3.8 3-8 3z")
+    }
+    val MoodForest by lazy {
+        icon("Forest stream", "M8 2l-5 7h2l-3 5h5v3h2v-3h5l-3-5h2zM16 6l-3 4h2l-2 4h2v2h2v-2h4l-3-4h2zM2 21c4-3 5-1 8-2 2-.5 3-2 6-2 2 0 3 1 6 1v2c-3 0-5-1-6-1-2 0-3 1.5-5 2-3 1-5-.5-9 2z")
+    }
+    val MoodAurora by lazy {
+        icon("Northern lights", "M2 16c4-7 8-7 13-5 2 1 4 1 7-1v2c-3 2-6 2-8 1-5-2-8-1-12 5zm0 4c4-5 8-5 13-3 2 1 4 0 7-2v2c-3 2-5 3-8 2-5-2-8-1-12 3zM7 2l.5 2.5L10 5l-2.5.5L7 8l-.5-2.5L4 5l2.5-.5zM18 3l.5 2.5L21 6l-2.5.5L18 9l-.5-2.5L15 6l2.5-.5z")
+    }
+    val MoodBirds by lazy {
+        icon("Bird", "M3 18l3-4c1-2 1-4 3-5 1.5-.8 3-.5 4 1 .5-2.3 2.2-4 4.5-4 1.8 0 3.2 1 3.5 2.4L23 10l-2.2 1c-.7 4.7-4.5 8-9.2 8H9l-4 2 1-3zm14.5-9a.8.8 0 1 0 0-1.6.8.8 0 0 0 0 1.6z")
+    }
     val Play by lazy { icon("Play", "M8 5v14l11-7z") }
     val Audio by lazy {
         icon("Audio", "M3 9v6h4l5 5V4L7 9H3zm11 .2v5.6a3 3 0 0 0 0-5.6zm0-5.9v2a7 7 0 0 1 0 13.4v2a9 9 0 0 0 0-17.4z")

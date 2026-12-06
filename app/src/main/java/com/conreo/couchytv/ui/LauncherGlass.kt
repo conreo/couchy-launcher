@@ -76,11 +76,13 @@ internal fun Modifier.launcherGlass(
     panel: GlassPanel,
     liquidGlass: Boolean? = null,
     tintPercent: Int? = null,
+    sampleBackdrop: Boolean = true,
 ): Modifier {
-    val backdrop = LocalLauncherBackdrop.current
+    val glassSettings = LocalLauncherBackdrop.current
+    val backdrop = glassSettings.takeIf { sampleBackdrop }
     val shape = remember(radius) { SmoothCornerShape(radius) }
-    if ((liquidGlass ?: backdrop?.liquidGlass) == false) {
-        val tint = tintPercent ?: backdrop?.glassTintPercent ?: DEFAULT_GLASS_TINT_PERCENT
+    if ((liquidGlass ?: glassSettings?.liquidGlass) == false) {
+        val tint = tintPercent ?: glassSettings?.glassTintPercent ?: DEFAULT_GLASS_TINT_PERCENT
         return clip(shape).background(Color.Black.copy(alpha = glassTintAlpha(tint)))
     }
     val density = LocalDensity.current

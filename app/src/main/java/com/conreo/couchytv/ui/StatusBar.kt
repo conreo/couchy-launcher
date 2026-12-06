@@ -93,6 +93,8 @@ fun StatusBar(
     onSmartHomeClick: (() -> Unit)? = null,
     onTvInputsClick: (() -> Unit)? = null,
     tvInputsFocus: FocusRequester? = null,
+    onMoodClick: (() -> Unit)? = null,
+    moodFocus: FocusRequester? = null,
 ) {
     // Optional glass panel behind the icon cluster — same look as the dock
     // panel, corners follow the roundness setting.
@@ -133,6 +135,13 @@ fun StatusBar(
                 active = net.vpn,
                 contentDescription = stringResource(R.string.cd_vpn),
                 onClick = onVpnClick,
+            )
+        }
+        if (onMoodClick != null) {
+            StatusIcon(
+                icon = AppIcons.Mood, active = true, contentDescription = stringResource(R.string.mood_mode),
+                onClick = onMoodClick,
+                modifier = moodFocus?.let { Modifier.focusRequester(it) } ?: Modifier,
             )
         }
         StatusIcon(

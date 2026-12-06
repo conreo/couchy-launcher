@@ -569,6 +569,22 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
     var showSmartHome by remember { mutableStateOf(false) }
     var showTvInputs by remember { mutableStateOf(false) }
+    var pickingMood by remember { mutableStateOf(false) }
+    var activeMood by remember { mutableStateOf<List<String>?>(null) }
+    val moodFocus = remember { FocusRequester() }
+    LaunchedEffect(homeIntentTick, config.showMoodButton, config.showStatusBar) {
+        pickingMood = false
+        activeMood = null
+    }
+    val moodOverlayVisible = pickingMood || activeMood != null
+    val dismissMood: () -> Unit = {
+        pickingMood = false
+        activeMood = null
+        scope.launch {
+            withFrameNanos { }
+            runCatching { moodFocus.requestFocus() }
+        }
+    }
     val tvInputs by remember(context, resumeTick) { tvInputsFlow(context).flowOn(Dispatchers.IO) }
         .collectAsStateWithLifecycle(initialValue = emptyList())
     val tvInputsFocus = remember { FocusRequester() }
@@ -875,7 +891,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     ]
     val previewActivity = remember { MutableStateFlow(0) }
     val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
-        !showTvInputs && reorderFrom == null && windowFocused
+        !showTvInputs && !moodOverlayVisible && reorderFrom == null && windowFocused
     var immersiveApp by remember { mutableStateOf<AppPreviewFocus?>(null) }
     var focusAfterPreview by remember { mutableStateOf<AppPreviewFocus?>(null) }
     var immersiveTray by remember { mutableStateOf(false) }
@@ -899,7 +915,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             trayFocus.requestFocus()
         }
     }
-    val playsWallpaperVideo = readyForVideo && wallpaperVideo != null && videoAvailable && !coolingDown
+    val playsWallpaperVideo = readyForVideo && !moodOverlayVisible && wallpaperVideo != null && videoAvailable && !coolingDown
     val tmdbCredential = config.appContentPreviewTmdbCredential.takeIf(String::isNotEmpty)
     val deck = rememberAppContentPreview(
         previewPackage, config.appContentPreviewTrailers, tmdbCredential, config.appContentPreviewFallback,
@@ -1292,6 +1308,11 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         tvInputsFocus = tvInputsFocus,
                         onTvInputsClick = if (config.showTvInputs && tvInputs.isNotEmpty()) ({ showTvInputs = true }) else null,
                         onSmartHomeClick = if (config.homeAssistant.enabled && smartHome != null) ({ openSmartHome(true) }) else null,
+                        moodFocus = moodFocus,
+                        onMoodClick = if (config.showMoodButton) ({
+                            activeMood = Mood.fromId(config.moodSelection)?.videos
+                            pickingMood = activeMood == null
+                        }) else null,
                     )
                 }
                 val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
@@ -1498,7 +1519,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             }
 
             if (showPreviewDots && deck != null && deck.count > 0) {
-                PreviewPageDots(deck.index, deck.count, Modifier.align(Alignment.BottomCenter).padding(bottom = 24.dp))
+                PreviewPageDots(deck.index, deck.count, Modifier.align(Alignment.BottomCenter))
             }
 
             // ----- dialogs -----
@@ -1713,6 +1734,11 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         showSettings = false
                         settingsSuppressRelease = false
                     },
+                    onPlaySearchedMood = { videos ->
+                        showSettings = false
+                        settingsSuppressRelease = false
+                        activeMood = videos
+                    },
                     onWallpaperChanged = { wallpaperVersion++ },
                     onRestartAerials = {
                         aerialHttpClient.connectionPool.evictAll()
@@ -1743,6 +1769,20 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             }
 
             HomeCameraWorkflowMonitor(smartHome, config.homeAssistant.cameraWorkflow, config.homeAssistant.favorites)
+
+            if (pickingMood) MoodPicker(
+                initialQuery = config.moodSearchQuery,
+                onSelect = { mood ->
+                    pickingMood = false
+                    activeMood = mood.videos
+                },
+                onSearchResults = { videos ->
+                    pickingMood = false
+                    activeMood = videos
+                },
+                onDismiss = dismissMood,
+            )
+            activeMood?.let { MoodPlayback(it, config.moodMuted, dismissMood) }
 
             if (showTvInputs && tvInputs.isNotEmpty()) {
                 TvInputsDialog(tvInputs) {
@@ -2007,9 +2047,14 @@ private fun GridSection(
 }
 
 @Composable
-private fun PreviewPageDots(index: Int, count: Int, modifier: Modifier = Modifier) {
+internal fun PreviewPageDots(
+    index: Int,
+    count: Int,
+    modifier: Modifier = Modifier,
+    sampleBackdrop: Boolean = true,
+) {
     Row(
-        modifier.launcherGlass(14.dp, GlassPanel.PreviewDots)
+        modifier.padding(bottom = 24.dp).launcherGlass(14.dp, GlassPanel.PreviewDots, sampleBackdrop = sampleBackdrop)
             .padding(horizontal = 12.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.spacedBy(7.dp),
         verticalAlignment = Alignment.CenterVertically,
