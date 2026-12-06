@@ -48,6 +48,12 @@
     <string name="toast_no_store">Boutique indisponible — installez l\'appli manuellement</string>
     <string name="toast_no_picker">Aucun sélecteur de fichiers disponible</string>
     <!-- Settings: main -->
+    <string name="settings_title">Paramètres</string>
+    <string name="group_content">Contenu</string>
+    <string name="group_appearance">Apparence</string>
+    <string name="group_system">Système</string>
+    <string name="item_app">Applis</string>
+    <string name="item_app_sub">Lancer une appli, ouvrir sa page d\'infos</string>
     <string name="remote_buttons">Boutons de la télécommande</string>
     <string name="remote_buttons_description">Définissez des raccourcis qui fonctionnent dans toutes les applications.</string>
     <string name="remote_enable">Activer l’attribution d’actions aux boutons de la télécommande</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Bouton du fournisseur %1$s</string>
     <string name="remote_capture_timeout">Ce bouton n\'a pas été détecté. Essayez un autre bouton ou vérifiez ADB pour les boutons du fournisseur.</string>
     <string name="remote_restore_debugging">Débogage du réseau ADB pour les boutons du fournisseur</string>
-    <string name="update_run_customization_wizard">Lancer l’assistant de personnalisation après la mise à jour</string>
-    <string name="settings_title">Paramètres</string>
-    <string name="group_content">Contenu</string>
-    <string name="group_appearance">Apparence</string>
-    <string name="group_system">Système</string>
-    <string name="item_app">Applis</string>
-    <string name="item_app_sub">Lancer une appli, ouvrir sa page d\'infos</string>
     <string name="item_launcher_settings">Paramètres du launcher</string>
     <string name="item_launcher_settings_sub">Langue, sauvegarder et restaurer la configuration</string>
     <string name="item_android_settings">Paramètres Android</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Chargement de la bibliothèque d’icônes…</string>
     <string name="icon_library_unavailable">Impossible d’ouvrir la bibliothèque d’icônes.</string>
     <string name="update_bell">Mise à jour de Couchy disponible</string>
+    <string name="update_run_customization_wizard">Lancer l’assistant de personnalisation après la mise à jour</string>
     <string name="update_title">Mise à jour disponible</string>
     <string name="update_release_notes">Notes de version</string>
     <string name="update_release_notes_missing">Les notes de version sont indisponibles.</string>
