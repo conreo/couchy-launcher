@@ -48,6 +48,12 @@
     <string name="toast_no_store">एप स्टोर उपलब्ध छैन — एप म्यानुअल रूपमा स्थापना गर्नुहोस्</string>
     <string name="toast_no_picker">कुनै फाइल पिकर एप उपलब्ध छैन</string>
     <!-- Settings: main -->
+    <string name="settings_title">सेटिङहरू</string>
+    <string name="group_content">सामग्री</string>
+    <string name="group_appearance">उपस्थिति</string>
+    <string name="group_system">प्रणाली</string>
+    <string name="item_app">एपहरू</string>
+    <string name="item_app_sub">कुनै पनि एप सुरु गर्नुहोस्, यसको जानकारी पृष्ठ खोल्नुहोस्</string>
     <string name="remote_buttons">रिमोट बटनहरू</string>
     <string name="remote_buttons_description">एपहरूमा काम गर्ने सर्टकटहरू सेट गर्नुहोस्।</string>
     <string name="remote_enable">रिमोट बटन म्यापिङ सक्षम गर्नुहोस्</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">विक्रेता बटन %1$s</string>
     <string name="remote_capture_timeout">यो बटन पत्ता लागेन। अर्को बटन प्रयास गर्नुहोस् वा विक्रेता बटनहरूको लागि ADB जाँच गर्नुहोस्।</string>
     <string name="remote_restore_debugging">विक्रेता बटनहरूको लागि नेटवर्क ADB डिबगिङ</string>
-    <string name="update_run_customization_wizard">अद्यावधिक पछि अनुकूलन विजार्ड चलाउनुहोस्</string>
-    <string name="settings_title">सेटिङहरू</string>
-    <string name="group_content">सामग्री</string>
-    <string name="group_appearance">उपस्थिति</string>
-    <string name="group_system">प्रणाली</string>
-    <string name="item_app">एपहरू</string>
-    <string name="item_app_sub">कुनै पनि एप सुरु गर्नुहोस्, यसको जानकारी पृष्ठ खोल्नुहोस्</string>
     <string name="item_launcher_settings">लन्चर सेटिङहरू</string>
     <string name="item_launcher_settings_sub">भाषा, बचत गर्नुहोस् र आफ्नो सेटअप पुनर्स्थापना गर्नुहोस्</string>
     <string name="item_android_settings">Android सेटिङहरू</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">प्रतिमा पुस्तकालय लोड गर्दै...</string>
     <string name="icon_library_unavailable">प्रतिमा पुस्तकालय खोल्न सकिएन।</string>
     <string name="update_bell">Couchy अद्यावधिक उपलब्ध छ</string>
+    <string name="update_run_customization_wizard">अद्यावधिक पछि अनुकूलन विजार्ड चलाउनुहोस्</string>
     <string name="update_title">अपडेट उपलब्ध छ</string>
     <string name="update_release_notes">रिलिज नोटहरू</string>
     <string name="update_release_notes_missing">रिलीज नोटहरू उपलब्ध छैनन्।</string>
