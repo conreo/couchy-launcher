@@ -48,6 +48,12 @@
     <string name="toast_no_store">Toepassingswinkel nie beskikbaar nie — installeer die toepassing met die hand</string>
     <string name="toast_no_picker">Geen lêerkieserprogram beskikbaar nie</string>
     <!-- Settings: main -->
+    <string name="settings_title">Instellings</string>
+    <string name="group_content">Inhoud</string>
+    <string name="group_appearance">Voorkoms</string>
+    <string name="group_system">Stelsel</string>
+    <string name="item_app">Toepassings</string>
+    <string name="item_app_sub">Begin enige toepassing, maak sy inligtingbladsy oop</string>
     <string name="remote_buttons">Afgeleë knoppies</string>
     <string name="remote_buttons_description">Stel kortpaaie wat oor programme werk.</string>
     <string name="remote_enable">Aktiveer afstandbeheerknoppie-kartering</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Verkoper knoppie %1$s</string>
     <string name="remote_capture_timeout">Hierdie knoppie is nie bespeur nie. Probeer \'n ander knoppie of kyk na ADB vir verkoperknoppies.</string>
     <string name="remote_restore_debugging">Netwerk ADB ontfouting vir verkoperknoppies</string>
-    <string name="update_run_customization_wizard">Begin pasmaaktowenaar na die opdatering</string>
-    <string name="settings_title">Instellings</string>
-    <string name="group_content">Inhoud</string>
-    <string name="group_appearance">Voorkoms</string>
-    <string name="group_system">Stelsel</string>
-    <string name="item_app">Toepassings</string>
-    <string name="item_app_sub">Begin enige toepassing, maak sy inligtingbladsy oop</string>
     <string name="item_launcher_settings">Launcher instellings</string>
     <string name="item_launcher_settings_sub">Taal, stoor en herstel jou opstelling</string>
     <string name="item_android_settings">Android instellings</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Laai tans ikoonbiblioteek …</string>
     <string name="icon_library_unavailable">Die ikoonbiblioteek kon nie oopgemaak word nie.</string>
     <string name="update_bell">Couchy opdatering beskikbaar</string>
+    <string name="update_run_customization_wizard">Begin pasmaaktowenaar na die opdatering</string>
     <string name="update_title">Opdatering beskikbaar</string>
     <string name="update_release_notes">Vrystelling notas</string>
     <string name="update_release_notes_missing">Vrystellingnotas is nie beskikbaar nie.</string>
