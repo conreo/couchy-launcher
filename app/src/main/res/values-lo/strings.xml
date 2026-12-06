@@ -48,6 +48,12 @@
     <string name="toast_no_store">App store ບໍ່ສາມາດໃຊ້ໄດ້ — ຕິດຕັ້ງແອັບດ້ວຍຕົນເອງ</string>
     <string name="toast_no_picker">ບໍ່ມີແອັບຕົວເລືອກໄຟລ໌ທີ່ມີຢູ່</string>
     <!-- Settings: main -->
+    <string name="settings_title">ການຕັ້ງຄ່າ</string>
+    <string name="group_content">ເນື້ອໃນ</string>
+    <string name="group_appearance">ຮູບລັກສະນະ</string>
+    <string name="group_system">ລະບົບ</string>
+    <string name="item_app">ແອັບ</string>
+    <string name="item_app_sub">ເປີດໃຊ້ແອັບໃດກໍໄດ້, ເປີດໜ້າຂໍ້ມູນຂອງມັນ</string>
     <string name="remote_buttons">ປຸ່ມໄລຍະໄກ</string>
     <string name="remote_buttons_description">ຕັ້ງທາງລັດທີ່ເຮັດວຽກໃນທົ່ວແອັບຯ.</string>
     <string name="remote_enable">ເປີດໃຊ້ການສ້າງແຜນທີ່ປຸ່ມທາງໄກ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ປຸ່ມຜູ້ຂາຍ %1$s</string>
     <string name="remote_capture_timeout">ປຸ່ມນີ້ບໍ່ຖືກກວດພົບ. ລອງປຸ່ມອື່ນ ຫຼືກວດເບິ່ງ ADB ສໍາລັບປຸ່ມຜູ້ຂາຍ.</string>
     <string name="remote_restore_debugging">ການດີບັກເຄືອຂ່າຍ ADB ສໍາລັບປຸ່ມຜູ້ຂາຍ</string>
-    <string name="update_run_customization_wizard">ດໍາເນີນການຕົວຊ່ວຍສ້າງການປັບແຕ່ງຫຼັງຈາກການອັບເດດ</string>
-    <string name="settings_title">ການຕັ້ງຄ່າ</string>
-    <string name="group_content">ເນື້ອໃນ</string>
-    <string name="group_appearance">ຮູບລັກສະນະ</string>
-    <string name="group_system">ລະບົບ</string>
-    <string name="item_app">ແອັບ</string>
-    <string name="item_app_sub">ເປີດໃຊ້ແອັບໃດກໍໄດ້, ເປີດໜ້າຂໍ້ມູນຂອງມັນ</string>
     <string name="item_launcher_settings">ການຕັ້ງຄ່າຕົວເປີດໃຊ້</string>
     <string name="item_launcher_settings_sub">ພາສາ, ບັນທຶກແລະຟື້ນຟູການຕັ້ງຄ່າຂອງທ່ານ</string>
     <string name="item_android_settings">Android ການຕັ້ງຄ່າ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ກຳລັງໂຫຼດຫ້ອງສະໝຸດໄອຄອນ...</string>
     <string name="icon_library_unavailable">ບໍ່ສາມາດເປີດຫ້ອງສະໝຸດໄອຄອນໄດ້.</string>
     <string name="update_bell">Couchy ມີການອັບເດດ</string>
+    <string name="update_run_customization_wizard">ດໍາເນີນການຕົວຊ່ວຍສ້າງການປັບແຕ່ງຫຼັງຈາກການອັບເດດ</string>
     <string name="update_title">ມີອັບເດດ</string>
     <string name="update_release_notes">ບັນທຶກການປ່ອຍ</string>
     <string name="update_release_notes_missing">ບັນທຶກການປ່ອຍບໍ່ສາມາດໃຊ້ໄດ້.</string>
