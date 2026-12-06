@@ -48,6 +48,12 @@
     <string name="toast_no_store">Programėlių parduotuvė nepasiekiama – įdiekite programą rankiniu būdu</string>
     <string name="toast_no_picker">Nėra failų rinkiklio programos</string>
     <!-- Settings: main -->
+    <string name="settings_title">Nustatymai</string>
+    <string name="group_content">Turinys</string>
+    <string name="group_appearance">Išvaizda</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">Programėlės</string>
+    <string name="item_app_sub">Paleiskite bet kurią programą, atidarykite jos informacijos puslapį</string>
     <string name="remote_buttons">Nuotolinio valdymo mygtukai</string>
     <string name="remote_buttons_description">Nustatykite sparčiuosius klavišus, veikiančius įvairiose programose.</string>
     <string name="remote_enable">Įgalinti nuotolinio mygtuko susiejimą</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Pardavėjo mygtukas %1$s</string>
     <string name="remote_capture_timeout">Šis mygtukas nebuvo aptiktas. Išbandykite kitą mygtuką arba patikrinkite, ar ADB nėra pardavėjo mygtukų.</string>
     <string name="remote_restore_debugging">Tiekėjo mygtukų tinklo ADB derinimas</string>
-    <string name="update_run_customization_wizard">Po atnaujinimo paleiskite tinkinimo vedlį</string>
-    <string name="settings_title">Nustatymai</string>
-    <string name="group_content">Turinys</string>
-    <string name="group_appearance">Išvaizda</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">Programėlės</string>
-    <string name="item_app_sub">Paleiskite bet kurią programą, atidarykite jos informacijos puslapį</string>
     <string name="item_launcher_settings">Paleidimo priemonės nustatymai</string>
     <string name="item_launcher_settings_sub">Kalba, išsaugokite ir atkurkite sąranką</string>
     <string name="item_android_settings">Android nustatymai</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Įkeliama piktogramų biblioteka…</string>
     <string name="icon_library_unavailable">Nepavyko atidaryti piktogramų bibliotekos.</string>
     <string name="update_bell">Galimas Couchy atnaujinimas</string>
+    <string name="update_run_customization_wizard">Po atnaujinimo paleiskite tinkinimo vedlį</string>
     <string name="update_title">Galimas atnaujinimas</string>
     <string name="update_release_notes">Išleidimo pastabos</string>
     <string name="update_release_notes_missing">Išleidimo pastabos nepasiekiamos.</string>
