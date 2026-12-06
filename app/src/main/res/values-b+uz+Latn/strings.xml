@@ -48,6 +48,12 @@
     <string name="toast_no_store">Ilovalar doʻkoni mavjud emas — ilovani qoʻlda oʻrnating</string>
     <string name="toast_no_picker">Hech qanday fayl tanlash ilovasi mavjud emas</string>
     <!-- Settings: main -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="group_content">Tarkib</string>
+    <string name="group_appearance">Tashqi ko\'rinish</string>
+    <string name="group_system">Tizim</string>
+    <string name="item_app">Ilovalar</string>
+    <string name="item_app_sub">Har qanday ilovani ishga tushiring, uning ma\'lumot sahifasini oching</string>
     <string name="remote_buttons">Masofadan boshqarish tugmalari</string>
     <string name="remote_buttons_description">Ilovalarda ishlaydigan yorliqlarni o\'rnating.</string>
     <string name="remote_enable">Masofaviy tugmalar xaritasini yoqish</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Sotuvchi tugmasi %1$s</string>
     <string name="remote_capture_timeout">Bu tugma aniqlanmadi. Boshqa tugmani sinab ko\'ring yoki sotuvchi tugmalari uchun ADB ni tekshiring.</string>
     <string name="remote_restore_debugging">Sotuvchi tugmalari uchun tarmoq ADB disk raskadrovka</string>
-    <string name="update_run_customization_wizard">Yangilashdan keyin sozlash ustasini ishga tushiring</string>
-    <string name="settings_title">Sozlamalar</string>
-    <string name="group_content">Tarkib</string>
-    <string name="group_appearance">Tashqi ko\'rinish</string>
-    <string name="group_system">Tizim</string>
-    <string name="item_app">Ilovalar</string>
-    <string name="item_app_sub">Har qanday ilovani ishga tushiring, uning ma\'lumot sahifasini oching</string>
     <string name="item_launcher_settings">Launcher sozlamalari</string>
     <string name="item_launcher_settings_sub">Til, sozlamalaringizni saqlang va tiklang</string>
     <string name="item_android_settings">Android sozlamalari</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Belgilar kutubxonasi yuklanmoqda…</string>
     <string name="icon_library_unavailable">Belgilar kutubxonasini ochib bo‘lmadi.</string>
     <string name="update_bell">Couchy yangilanishi mavjud</string>
+    <string name="update_run_customization_wizard">Yangilashdan keyin sozlash ustasini ishga tushiring</string>
     <string name="update_title">Yangilanish mavjud</string>
     <string name="update_release_notes">Chiqarish qaydlari</string>
     <string name="update_release_notes_missing">Chiqarish qaydlari mavjud emas.</string>
