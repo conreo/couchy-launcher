@@ -48,6 +48,12 @@
     <string name="toast_no_store">Қолданбалар дүкені қолжетімді емес — қолданбаны қолмен орнатыңыз</string>
     <string name="toast_no_picker">Файл таңдау қолданбасы қолжетімді емес</string>
     <!-- Settings: main -->
+    <string name="settings_title">Параметрлер</string>
+    <string name="group_content">Мазмұны</string>
+    <string name="group_appearance">Сыртқы түрі</string>
+    <string name="group_system">Жүйе</string>
+    <string name="item_app">Қолданбалар</string>
+    <string name="item_app_sub">Кез келген қолданбаны іске қосыңыз, оның ақпарат бетін ашыңыз</string>
     <string name="remote_buttons">Қашықтан басқару түймелері</string>
     <string name="remote_buttons_description">Қолданбаларда жұмыс істейтін таңбашаларды орнатыңыз.</string>
     <string name="remote_enable">Қашықтағы түймені салыстыруды қосыңыз</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Жеткізуші түймесі %1$s</string>
     <string name="remote_capture_timeout">Бұл түйме анықталмады. Басқа түймені қолданып көріңіз немесе жеткізуші түймелерінің бар-жоғын ADB тексеріңіз.</string>
     <string name="remote_restore_debugging">Жеткізуші түймелері үшін ADB желісін жөндеу</string>
-    <string name="update_run_customization_wizard">Жаңартудан кейін теңшеу шеберін іске қосыңыз</string>
-    <string name="settings_title">Параметрлер</string>
-    <string name="group_content">Мазмұны</string>
-    <string name="group_appearance">Сыртқы түрі</string>
-    <string name="group_system">Жүйе</string>
-    <string name="item_app">Қолданбалар</string>
-    <string name="item_app_sub">Кез келген қолданбаны іске қосыңыз, оның ақпарат бетін ашыңыз</string>
     <string name="item_launcher_settings">Іске қосу құрылғысының параметрлері</string>
     <string name="item_launcher_settings_sub">Тіл, орнатуды сақтаңыз және қалпына келтіріңіз</string>
     <string name="item_android_settings">Android параметрлері</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Белгіше кітапханасы жүктелуде…</string>
     <string name="icon_library_unavailable">Белгіше кітапханасын ашу мүмкін болмады.</string>
     <string name="update_bell">Couchy жаңарту қолжетімді</string>
+    <string name="update_run_customization_wizard">Жаңартудан кейін теңшеу шеберін іске қосыңыз</string>
     <string name="update_title">Жаңарту қолжетімді</string>
     <string name="update_release_notes">Жазбаларды шығару</string>
     <string name="update_release_notes_missing">Шығарылым ескертпесі қолжетімді емес.</string>
