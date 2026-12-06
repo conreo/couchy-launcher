@@ -147,10 +147,10 @@
     <string name="mode_dock">ଡକ୍ |</string>
     <string name="mode_fixed_dock">ସ୍ଥିର ଡକ୍</string>
     <string name="fixed_dock_overflow">ସ୍ଥିର ଡକ୍‌ର ପାଖ ଧାଡ଼ିଗୁଡ଼ିକର ପୂର୍ବାବଲୋକନ</string>
+    <string name="mode_fixed_dock_desc">ସ୍କ୍ରିନ୍ ତଳେ ଥିବା ଆପ୍ ଧାଡି ମାଧ୍ୟମରେ ଉପରକୁ କିମ୍ବା ତଳକୁ ଯାଆନ୍ତୁ |</string>
     <string name="mode_carousel_desc">ଚୟନ ସ୍ଥିର ରହିଥାଏ - ଆଇକନ୍ଗୁଡ଼ିକ ଏହା ତଳେ ସ୍କ୍ରୋଲ୍ କରେ |</string>
     <string name="mode_grid_desc">ସ୍କ୍ରିନରେ ଥିବା ସମସ୍ତ ଆଇକନ୍ - ଚୟନ ଗତି କରେ |</string>
     <string name="mode_dock_desc">ତଳ ଭାଗରେ ଭାସମାନ ଡକ୍ - ଏକ ଅସ୍ପଷ୍ଟ ୱାଲପେପର ଉପରେ ଡାଉନ୍ ବିସ୍ତାର ହୁଏ |</string>
-    <string name="mode_fixed_dock_desc">ସ୍କ୍ରିନ୍ ତଳେ ଥିବା ଆପ୍ ଧାଡି ମାଧ୍ୟମରେ ଉପରକୁ କିମ୍ବା ତଳକୁ ଯାଆନ୍ତୁ |</string>
     <string name="section_elements">ଉପାଦାନଗୁଡିକ</string>
     <string name="section_names_label">ବିଭାଗ ନାମଗୁଡିକ</string>
     <string name="section_size">ଆକାର - ଧାଡିଗୁଡ଼ିକ ଆକାର + ବ୍ୟବଧାନ ଅନୁମତି ଦେବା ପରି ଧାଡିଗୁଡ଼ିକ ଫିଟ୍ ହୁଏ |</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">ଆପ୍ ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="app_content_preview_desc">ହାଇଲାଇଟ୍ ହୋଇଥିବା ଆପ୍ ଦ୍ୱାରା ଅଂଶୀଦାର ହୋଇଥିବା ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକୃତି ଦେଖାନ୍ତୁ | କ selected ଣସି ପୂର୍ବାବଲୋକନ ଉପଲବ୍ଧ ନହେବାବେଳେ ଆପଣଙ୍କର ମନୋନୀତ ୱାଲପେପର ଦୃଶ୍ୟମାନ ରହିଥାଏ |</string>
     <string name="wizard_content_preview_help">କେବଳ ଆପ୍ ଯାହା ବିଷୟବସ୍ତୁ ପୂର୍ବାବଲୋକନକୁ ସମର୍ଥନ କରେ, ହାଇଲାଇଟ୍ ହେବାବେଳେ ଚଳଚ୍ଚିତ୍ର ଏବଂ ଟିଭି କଳାକ work ଶଳ ପ୍ରଦର୍ଶନ କରିପାରିବ | ଏହି ଡେମୋ ନମୁନା ଚିତ୍ରକଳା ବ୍ୟବହାର କରେ |</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">ସ୍ୱୟଂଚାଳିତ ଭାବେ ପୂର୍ଣ୍ଣ ପରଦାକୁ ଯାଆନ୍ତୁ</string>
     <string name="app_preview_auto_switch_disabled">ବନ୍ଦ</string>
     <string name="app_content_preview_trailers">ଟ୍ରେଲର୍ ଚଲାନ୍ତୁ |</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">କପି କରାଯାଇଛି |</string>
     <string name="fire_home_guide_manual_copy">ମନୋନୀତ ନିର୍ଦ୍ଦେଶକୁ ସ୍ପର୍ଶ କରନ୍ତୁ ଏବଂ ଧରି ରଖନ୍ତୁ, ତାପରେ କପି ଟ୍ୟାପ୍ କରନ୍ତୁ |</string>
     <string name="fire_home_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ଖୋଲନ୍ତୁ Home on Fire ବାଛନ୍ତୁ, ଏହାର ଉପଲବ୍ଧତା ସେବାକୁ ସକ୍ଷମ କରନ୍ତୁ ଏବଂ ଟାର୍ଗେଟ୍ ଆପ୍ ଭାବରେ Couchy Launcher ଚୟନ କରନ୍ତୁ |</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ଏକ Couchy ନକଲ ସଂରକ୍ଷଣ କରନ୍ତୁ?</string>
+    <string name="wizard_restore_no">ନା, ସେଟଅପ୍ ସହିତ ଜାରି ରଖ |</string>
+    <string name="wizard_restore_yes">ହଁ, ସେଟିଂସମୂହ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
     <string name="wizard_customize_title">ଆପଣ Couchy କିପରି ସେଟ୍ ଅପ୍ କରିବାକୁ ଚାହାଁନ୍ତି?</string>
     <string name="wizard_customize">ମୋ ଲଞ୍ଚର୍ କଷ୍ଟୋମାଇଜ୍ କରନ୍ତୁ |</string>
     <string name="wizard_use_defaults">ଡିଫଲ୍ଟ ସେଟିଂସମୂହ ବ୍ୟବହାର କରନ୍ତୁ |</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
     <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
     <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
-    <string name="wizard_restore_no">ନା, ସେଟଅପ୍ ସହିତ ଜାରି ରଖ |</string>
-    <string name="wizard_restore_yes">ହଁ, ସେଟିଂସମୂହ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
 </resources>

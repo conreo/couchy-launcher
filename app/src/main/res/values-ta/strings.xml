@@ -147,10 +147,10 @@
     <string name="mode_dock">கப்பல்துறை</string>
     <string name="mode_fixed_dock">நிலையான பயன்பாட்டுப் பட்டை</string>
     <string name="fixed_dock_overflow">நிலையான பயன்பாட்டுப் பட்டையின் அருகிலுள்ள வரிசைகளின் முன்னோட்டம்</string>
+    <string name="mode_fixed_dock_desc">திரையின் அடிப்பகுதியில் உள்ள பயன்பாட்டு வரிசைகள் வழியாக மேலே அல்லது கீழ் நோக்கி நகர்த்தவும்.</string>
     <string name="mode_carousel_desc">தேர்வு நிலையாக இருக்கும் - ஐகான்கள் அதன் கீழ் உருளும்</string>
     <string name="mode_grid_desc">திரையில் உள்ள அனைத்து ஐகான்களும் - தேர்வு நகர்கிறது</string>
     <string name="mode_dock_desc">கீழே மிதக்கும் கப்பல்துறை - மங்கலான வால்பேப்பரின் மேல் விரிவடைகிறது</string>
-    <string name="mode_fixed_dock_desc">திரையின் அடிப்பகுதியில் உள்ள பயன்பாட்டு வரிசைகள் வழியாக மேலே அல்லது கீழ் நோக்கி நகர்த்தவும்.</string>
     <string name="section_elements">கூறுகள்</string>
     <string name="section_names_label">பிரிவுகளின் பெயர்கள்</string>
     <string name="section_size">அளவு - அளவு + இடைவெளி அனுமதிக்கும் அளவுக்கு வரிசைகள் பல ஐகான்களுக்கு பொருந்தும்</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">பயன்பாட்டு உள்ளடக்க மாதிரிக்காட்சியை இயக்கவும்</string>
     <string name="app_content_preview_desc">ஹைலைட் செய்யப்பட்ட ஆப்ஸால் பகிரப்பட்ட திரைப்படம் மற்றும் டிவி கலைப்படைப்புகளைக் காட்டு. முன்னோட்டம் கிடைக்காதபோது நீங்கள் தேர்ந்தெடுத்த வால்பேப்பர் தெரியும்.</string>
     <string name="wizard_content_preview_help">உள்ளடக்க மாதிரிக்காட்சிகளை ஆதரிக்கும் ஆப்ஸ் மட்டுமே ஹைலைட் செய்யும்போது திரைப்படம் மற்றும் டிவி கலைப்படைப்புகளைக் காட்ட முடியும். இந்த டெமோ மாதிரி கலைப்படைப்புகளைப் பயன்படுத்துகிறது.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">முழுத் திரைக்கு தானாக மாறு</string>
     <string name="app_preview_auto_switch_disabled">ஆஃப்</string>
     <string name="app_content_preview_trailers">டிரெய்லர்களை இயக்கவும்</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">நகலெடுக்கப்பட்டது.</string>
     <string name="fire_home_guide_manual_copy">தேர்ந்தெடுக்கப்பட்ட கட்டளையைத் தொட்டுப் பிடிக்கவும், பின்னர் நகலெடு என்பதைத் தட்டவும்.</string>
     <string name="fire_home_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​திற Home on Fire என்பதைத் தேர்வுசெய்து, அதன் அணுகல்தன்மை சேவையை இயக்கி, இலக்கு பயன்பாடாக Couchy Launcher என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy காப்புப்பிரதியை மீட்டெடுக்கவா?</string>
+    <string name="wizard_restore_no">இல்லை, அமைவைத் தொடரவும்</string>
+    <string name="wizard_restore_yes">ஆம், அமைப்புகளை மீட்டமைக்கவும்</string>
     <string name="wizard_customize_title">Couchy எப்படி அமைக்க விரும்புகிறீர்கள்?</string>
     <string name="wizard_customize">எனது துவக்கியைத் தனிப்பயனாக்கு</string>
     <string name="wizard_use_defaults">இயல்புநிலை அமைப்புகளைப் பயன்படுத்தவும்</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">டிவியின் அசல் துவக்கிக்குத் திரும்பு</string>
     <string name="wizard_fire_confirm_home">ரிமோட்டில் உள்ள ஹோம் பட்டனை அழுத்தினால் எந்த லாஞ்சர் திறக்கும்?</string>
     <string name="wizard_fire_return_stock_help">டிவியின் அசல் துவக்கியைப் பயன்படுத்த Home on Fire ஐத் திறந்து Replace Home ஐ முடக்கவும்.</string>
-    <string name="wizard_restore_no">இல்லை, அமைவைத் தொடரவும்</string>
-    <string name="wizard_restore_yes">ஆம், அமைப்புகளை மீட்டமைக்கவும்</string>
 </resources>

@@ -147,10 +147,10 @@
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Суурин док</string>
     <string name="fixed_dock_overflow">Суурин докийн зэргэлдээ мөрийн харагдац</string>
+    <string name="mode_fixed_dock_desc">Дэлгэцийн доод хэсэгт байрлах програмын мөрүүдээр дээш эсвэл доош хөдөлнө үү.</string>
     <string name="mode_carousel_desc">Сонголт тогтмол хэвээр байна - дүрсүүд нь доор нь гүйлгэдэг</string>
     <string name="mode_grid_desc">Дэлгэц дээр байгаа бүх дүрс - сонголт шилжинэ</string>
     <string name="mode_dock_desc">Доод талын хөвөгч зогсоол — Доош нь бүдгэрсэн ханын цаасан дээр тэлнэ</string>
-    <string name="mode_fixed_dock_desc">Дэлгэцийн доод хэсэгт байрлах програмын мөрүүдээр дээш эсвэл доош хөдөлнө үү.</string>
     <string name="section_elements">Элементүүд</string>
     <string name="section_names_label">Хэсгийн нэрс</string>
     <string name="section_size">Хэмжээ - мөрүүд нь хэмжээ + зайны зөвшөөрөгдсөн олон дүрстэй тохирно</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Апп контентыг урьдчилан харахыг идэвхжүүлнэ үү</string>
     <string name="app_content_preview_desc">Онцолсон програмын хуваалцсан кино, телевизийн бүтээлийг харуул. Урьдчилан үзэх боломжгүй үед таны сонгосон дэлгэцийн зураг харагдах болно.</string>
     <string name="wizard_content_preview_help">Зөвхөн контентыг урьдчилан үзэхийг дэмждэг программууд нь тодруулсан үед кино болон телевизийн урлагийн бүтээлүүдийг харуулах боломжтой. Энэхүү үзүүлэнгийн жишээ урлагийн бүтээлийг ашигладаг.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Бүтэн дэлгэц рүү автоматаар шилжих</string>
     <string name="app_preview_auto_switch_disabled">Унтраах</string>
     <string name="app_content_preview_trailers">Трейлер тоглох</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Хууллаа.</string>
     <string name="fire_home_guide_manual_copy">Сонгосон командыг удаан дарж, дараа нь Хуулахыг товшино уу.</string>
     <string name="fire_home_guide_finish">On the TV, select Done. Couchy зөвшөөрлийг баталгаажуулах үед Нээлттэй Home on Fire-г сонгоод, түүний хүртээмжийн үйлчилгээг идэвхжүүлж, зорилтот апп болгон Couchy Launcher-г сонгоно уу.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy нөөцлөлтийг сэргээх үү?</string>
+    <string name="wizard_restore_no">Үгүй, тохиргоогоо үргэлжлүүлнэ үү</string>
+    <string name="wizard_restore_yes">Тийм ээ, тохиргоог сэргээнэ үү</string>
     <string name="wizard_customize_title">Та Couchy-г хэрхэн тохируулахыг хүсэж байна вэ?</string>
     <string name="wizard_customize">Миний эхлүүлэгчийг өөрчил</string>
     <string name="wizard_use_defaults">Өгөгдмөл тохиргоог ашиглана уу</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
     <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
     <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
-    <string name="wizard_restore_no">Үгүй, тохиргоогоо үргэлжлүүлнэ үү</string>
-    <string name="wizard_restore_yes">Тийм ээ, тохиргоог сэргээнэ үү</string>
 </resources>

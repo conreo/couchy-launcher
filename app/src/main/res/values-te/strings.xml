@@ -147,10 +147,10 @@
     <string name="mode_dock">డాక్</string>
     <string name="mode_fixed_dock">స్థిర డాక్</string>
     <string name="fixed_dock_overflow">స్థిర డాక్‌కు పక్కన ఉన్న వరుసల ప్రివ్యూ</string>
+    <string name="mode_fixed_dock_desc">స్క్రీన్ దిగువన ఉన్న యాప్ అడ్డు వరుసల ద్వారా పైకి లేదా క్రిందికి తరలించండి.</string>
     <string name="mode_carousel_desc">ఎంపిక స్థిరంగా ఉంటుంది - చిహ్నాలు దాని కింద స్క్రోల్ అవుతాయి</string>
     <string name="mode_grid_desc">స్క్రీన్‌పై ఉన్న అన్ని చిహ్నాలు — ఎంపిక కదులుతుంది</string>
     <string name="mode_dock_desc">దిగువన ఫ్లోటింగ్ డాక్ - అస్పష్టమైన వాల్‌పేపర్‌పై క్రిందికి విస్తరిస్తుంది</string>
-    <string name="mode_fixed_dock_desc">స్క్రీన్ దిగువన ఉన్న యాప్ అడ్డు వరుసల ద్వారా పైకి లేదా క్రిందికి తరలించండి.</string>
     <string name="section_elements">మూలకాలు</string>
     <string name="section_names_label">విభాగాల పేర్లు</string>
     <string name="section_size">పరిమాణం - పరిమాణం + అంతరం అనుమతించేన్ని చిహ్నాలకు అడ్డు వరుసలు సరిపోతాయి</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">యాప్ కంటెంట్ ప్రివ్యూని ప్రారంభించండి</string>
     <string name="app_content_preview_desc">హైలైట్ చేసిన యాప్ ద్వారా షేర్ చేయబడిన సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌ని చూపండి. ప్రివ్యూ అందుబాటులో లేనప్పుడు మీరు ఎంచుకున్న వాల్‌పేపర్ కనిపిస్తుంది.</string>
     <string name="wizard_content_preview_help">కంటెంట్ ప్రివ్యూలను సపోర్ట్ చేసే యాప్‌లు మాత్రమే హైలైట్ చేసినప్పుడు సినిమా మరియు టీవీ ఆర్ట్‌వర్క్‌లను చూపగలవు. ఈ డెమో నమూనా కళాకృతిని ఉపయోగిస్తుంది.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">పూర్తి స్క్రీన్‌కు స్వయంచాలకంగా మారడం</string>
     <string name="app_preview_auto_switch_disabled">ఆఫ్</string>
     <string name="app_content_preview_trailers">ట్రైలర్‌లను ప్లే చేయండి</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">కాపీ చేయబడింది.</string>
     <string name="fire_home_guide_manual_copy">ఎంచుకున్న ఆదేశాన్ని తాకి, పట్టుకోండి, ఆపై కాపీని నొక్కండి.</string>
     <string name="fire_home_guide_finish">టీవీలో, పూర్తయింది ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, తెరువు Home on Fireని ఎంచుకుని, దాని ప్రాప్యత సేవను ప్రారంభించి, Couchy Launcherని లక్ష్య యాప్‌గా ఎంచుకోండి.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy బ్యాకప్‌ని పునరుద్ధరించాలా?</string>
+    <string name="wizard_restore_no">లేదు, సెటప్‌తో కొనసాగండి</string>
+    <string name="wizard_restore_yes">అవును, సెట్టింగ్‌లను పునరుద్ధరించండి</string>
     <string name="wizard_customize_title">మీరు Couchyని ఎలా సెటప్ చేయాలనుకుంటున్నారు?</string>
     <string name="wizard_customize">నా లాంచర్‌ని అనుకూలీకరించండి</string>
     <string name="wizard_use_defaults">డిఫాల్ట్ సెట్టింగ్‌లను ఉపయోగించండి</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
-    <string name="wizard_restore_no">లేదు, సెటప్‌తో కొనసాగండి</string>
-    <string name="wizard_restore_yes">అవును, సెట్టింగ్‌లను పునరుద్ధరించండి</string>
 </resources>

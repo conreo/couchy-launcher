@@ -147,10 +147,10 @@
     <string name="mode_dock">डॉक</string>
     <string name="mode_fixed_dock">स्थिर डॉक</string>
     <string name="fixed_dock_overflow">स्थिर डॉकच्या शेजारच्या ओळींचे पूर्वावलोकन</string>
+    <string name="mode_fixed_dock_desc">स्क्रीनच्या तळाशी असलेल्या ॲप पंक्तींमधून वर किंवा खाली हलवा.</string>
     <string name="mode_carousel_desc">निवड स्थिर राहते — त्याखालील चिन्ह स्क्रोल करतात</string>
     <string name="mode_grid_desc">स्क्रीनवर असलेले सर्व चिन्ह — निवड हलते</string>
     <string name="mode_dock_desc">तळाशी फ्लोटिंग डॉक — अस्पष्ट वॉलपेपरवर खाली विस्तृत होते</string>
-    <string name="mode_fixed_dock_desc">स्क्रीनच्या तळाशी असलेल्या ॲप पंक्तींमधून वर किंवा खाली हलवा.</string>
     <string name="section_elements">घटक</string>
     <string name="section_names_label">विभागांची नावे</string>
     <string name="section_size">आकार — पंक्ती आकार + अंतर अनुमती देईल तितक्या चिन्हांमध्ये बसतात</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">ॲप सामग्री पूर्वावलोकन सक्षम करा</string>
     <string name="app_content_preview_desc">हायलाइट केलेल्या ॲपद्वारे शेअर केलेले चित्रपट आणि टीव्ही आर्टवर्क दाखवा. कोणतेही पूर्वावलोकन उपलब्ध नसताना तुमचा निवडलेला वॉलपेपर दृश्यमान राहतो.</string>
     <string name="wizard_content_preview_help">केवळ सामग्री पूर्वावलोकनांना समर्थन देणारे ॲप्स हायलाइट केल्यावर चित्रपट आणि टीव्ही कलाकृती दर्शवू शकतात. हा डेमो नमुना कलाकृती वापरतो.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">आपोआप पूर्ण स्क्रीनवर जा</string>
     <string name="app_preview_auto_switch_disabled">बंद</string>
     <string name="app_content_preview_trailers">ट्रेलर प्ले करा</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">कॉपी केले.</string>
     <string name="fire_home_guide_manual_copy">निवडलेल्या आदेशाला स्पर्श करा आणि धरून ठेवा, नंतर कॉपी करा वर टॅप करा.</string>
     <string name="fire_home_guide_finish">टीव्हीवर, पूर्ण झाले निवडा. जेव्हा Couchy परवानगीची पडताळणी करते, तेव्हा उघडा Home on Fire निवडा, तिची प्रवेशयोग्यता सेवा सक्षम करा आणि लक्ष्य ॲप म्हणून Couchy Launcher निवडा.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy बॅकअप रिस्टोअर करायचा?</string>
+    <string name="wizard_restore_no">नाही, सेटअप सुरू ठेवा</string>
+    <string name="wizard_restore_yes">होय, सेटिंग्ज पुनर्संचयित करा</string>
     <string name="wizard_customize_title">तुम्हाला Couchy कसे सेट करायचे आहे?</string>
     <string name="wizard_customize">माझे लाँचर सानुकूलित करा</string>
     <string name="wizard_use_defaults">डीफॉल्ट सेटिंग्ज वापरा</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
     <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
     <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
-    <string name="wizard_restore_no">नाही, सेटअप सुरू ठेवा</string>
-    <string name="wizard_restore_yes">होय, सेटिंग्ज पुनर्संचयित करा</string>
 </resources>

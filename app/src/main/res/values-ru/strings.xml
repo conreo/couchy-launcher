@@ -147,10 +147,10 @@
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фиксированный док</string>
     <string name="fixed_dock_overflow">Предпросмотр соседних рядов фиксированного дока</string>
+    <string name="mode_fixed_dock_desc">Перемещайтесь вверх или вниз по строкам приложений в нижней части экрана.</string>
     <string name="mode_carousel_desc">Выбор остаётся на месте — значки прокручиваются под ним</string>
     <string name="mode_grid_desc">Все значки на экране — выбор перемещается</string>
     <string name="mode_dock_desc">Плавающий док внизу — Вниз раскрывает на размытом фоне</string>
-    <string name="mode_fixed_dock_desc">Перемещайтесь вверх или вниз по строкам приложений в нижней части экрана.</string>
     <string name="section_elements">Элементы</string>
     <string name="section_names_label">Названия разделов</string>
     <string name="section_size">Размер — в строку помещается столько значков, сколько позволяют размер + интервал</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Включить предпросмотр</string>
     <string name="app_content_preview_desc">Показывает изображения фильмов и сериалов, которыми делится выделенное приложение. Если предпросмотра нет, остаются выбранные обои.</string>
     <string name="wizard_content_preview_help">Только приложения, поддерживающие предварительный просмотр контента, могут отображать обложки фильмов и телепередач, если они выделены. В этой демонстрации используются образцы иллюстраций.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Автопереход в полноэкранный режим</string>
     <string name="app_preview_auto_switch_disabled">Выкл</string>
     <string name="app_content_preview_trailers">Воспроизводить трейлеры</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Скопировано.</string>
     <string name="fire_home_guide_manual_copy">Коснитесь и удерживайте выбранную команду, затем коснитесь «Копировать».</string>
     <string name="fire_home_guide_finish">На телевизоре выберите «Готово». Когда Couchy проверит разрешение, выберите «Открыть Home on Fire, включите его службу специальных возможностей и выберите Couchy Launcher в качестве целевого приложения.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Восстановить резервную копию Couchy?</string>
+    <string name="wizard_restore_no">Нет, продолжить настройку</string>
+    <string name="wizard_restore_yes">Да, восстановить настройки</string>
     <string name="wizard_customize_title">Как бы вы хотели настроить Couchy?</string>
     <string name="wizard_customize">Настроить мой лаунчер</string>
     <string name="wizard_use_defaults">Использовать настройки по умолчанию</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Вернитесь к исходному лаунчеру телевизора</string>
     <string name="wizard_fire_confirm_home">Какой лаунчер открывается при нажатии кнопки «Домой» на пульте?</string>
     <string name="wizard_fire_return_stock_help">Откройте Home on Fire и отключите Replace Home, чтобы использовать исходную программу запуска телевизора.</string>
-    <string name="wizard_restore_no">Нет, продолжить настройку</string>
-    <string name="wizard_restore_yes">Да, восстановить настройки</string>
 </resources>

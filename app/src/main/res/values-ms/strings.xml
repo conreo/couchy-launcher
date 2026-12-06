@@ -147,10 +147,10 @@
     <string name="mode_dock">dok</string>
     <string name="mode_fixed_dock">Dok tetap</string>
     <string name="fixed_dock_overflow">Pratonton baris bersebelahan dok tetap</string>
+    <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris apl di bahagian bawah skrin.</string>
     <string name="mode_carousel_desc">Pemilihan kekal tetap — ikon tatal di bawahnya</string>
     <string name="mode_grid_desc">Semua ikon yang terkandung pada skrin — pilihan bergerak</string>
     <string name="mode_dock_desc">Dok terapung di bahagian bawah — Bawah mengembang pada kertas dinding yang kabur</string>
-    <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris apl di bahagian bawah skrin.</string>
     <string name="section_elements">elemen</string>
     <string name="section_names_label">Nama bahagian</string>
     <string name="section_size">Saiz — baris muat seberapa banyak ikon yang dibenarkan oleh saiz + jarak</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Dayakan pratonton kandungan apl</string>
     <string name="app_content_preview_desc">Tunjukkan karya seni filem dan TV yang dikongsi oleh apl yang diserlahkan. Kertas dinding pilihan anda kekal kelihatan apabila tiada pratonton tersedia.</string>
     <string name="wizard_content_preview_help">Hanya apl yang menyokong pratonton kandungan boleh memaparkan filem dan karya seni TV apabila diserlahkan. Demo ini menggunakan contoh karya seni.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Tukar ke skrin penuh secara automatik</string>
     <string name="app_preview_auto_switch_disabled">Mati</string>
     <string name="app_content_preview_trailers">Main treler</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan arahan yang dipilih, kemudian ketik Salin.</string>
     <string name="fire_home_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Buka Home on Fire, dayakan perkhidmatan kebolehaksesannya dan pilih Couchy Launcher sebagai apl sasaran.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Pulihkan sandaran Couchy?</string>
+    <string name="wizard_restore_no">Tidak, teruskan dengan persediaan</string>
+    <string name="wizard_restore_yes">Ya, pulihkan tetapan</string>
     <string name="wizard_customize_title">Bagaimanakah anda ingin menyediakan Couchy?</string>
     <string name="wizard_customize">Sesuaikan pelancar saya</string>
     <string name="wizard_use_defaults">Gunakan tetapan lalai</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
-    <string name="wizard_restore_no">Tidak, teruskan dengan persediaan</string>
-    <string name="wizard_restore_yes">Ya, pulihkan tetapan</string>
 </resources>

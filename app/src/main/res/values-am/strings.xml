@@ -147,10 +147,10 @@
     <string name="mode_dock">መትከያ</string>
     <string name="mode_fixed_dock">ቋሚ መትከያ</string>
     <string name="fixed_dock_overflow">የቋሚ መትከያ አጎራባች ረድፎች ቅድመ ዕይታ</string>
+    <string name="mode_fixed_dock_desc">በማያ ገጹ ግርጌ ላይ ባሉ የመተግበሪያ ረድፎች በኩል ወደ ላይ ወይም ወደ ታች ይውሰዱ።</string>
     <string name="mode_carousel_desc">ምርጫው ተስተካክሎ ይቆያል - አዶዎቹ ከሱ ስር ይሸብልሉ።</string>
     <string name="mode_grid_desc">በስክሪኑ ላይ ያሉ ሁሉም አዶዎች - ምርጫው ይንቀሳቀሳል</string>
     <string name="mode_dock_desc">ከታች ተንሳፋፊ መትከያ - ታች በደበዘዘ ልጣፍ ላይ ይሰፋል</string>
-    <string name="mode_fixed_dock_desc">በማያ ገጹ ግርጌ ላይ ባሉ የመተግበሪያ ረድፎች በኩል ወደ ላይ ወይም ወደ ታች ይውሰዱ።</string>
     <string name="section_elements">ንጥረ ነገሮች</string>
     <string name="section_names_label">የክፍል ስሞች</string>
     <string name="section_size">መጠን — ረድፎች የመጠን + ክፍተት በሚፈቅደው መጠን ብዙ አዶዎችን ያስማማሉ።</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">የመተግበሪያ ይዘት ቅድመ እይታን አንቃ</string>
     <string name="app_content_preview_desc">በደመቀው መተግበሪያ የተጋሩ የፊልም እና የቲቪ ጥበብ ስራዎችን አሳይ። የመረጡት ልጣፍ ምንም ቅድመ እይታ በማይገኝበት ጊዜ የሚታይ ሆኖ ይቆያል።</string>
     <string name="wizard_content_preview_help">የይዘት ቅድመ እይታዎችን የሚደግፉ መተግበሪያዎች ብቻ ሲታዩ የፊልም እና የቲቪ ጥበብ ስራዎችን ማሳየት ይችላሉ። ይህ ማሳያ የናሙና የጥበብ ስራን ይጠቀማል።</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">ወደ ሙሉ ማያ ገጽ በራስ-ሰር ቀይር</string>
     <string name="app_preview_auto_switch_disabled">ጠፍቷል</string>
     <string name="app_content_preview_trailers">የፊልም ማስታወቂያዎችን አጫውት።</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">ተገልብጧል።</string>
     <string name="fire_home_guide_manual_copy">የተመረጠውን ትዕዛዝ ይንኩ እና ይያዙ እና ከዚያ ቅዳ የሚለውን ይንኩ።</string>
     <string name="fire_home_guide_finish">በቴሌቪዥኑ ላይ፣ ተከናውኗል የሚለውን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ ክፈት Home on Fire የሚለውን ምረጥ፣ የተደራሽነት አገልግሎቱን አንቃ እና Couchy Launcher እንደ ኢላማ መተግበሪያ ምረጥ።</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">የCouchy ምትኬ ወደነበረበት ይመለስ?</string>
+    <string name="wizard_restore_no">አይ፣ በማዋቀር ይቀጥሉ</string>
+    <string name="wizard_restore_yes">አዎ ቅንብሮችን ወደነበረበት መልስ</string>
     <string name="wizard_customize_title">Couchyን እንዴት ማዋቀር ይፈልጋሉ?</string>
     <string name="wizard_customize">አስጀማሪዬን አብጅ</string>
     <string name="wizard_use_defaults">ነባሪ ቅንብሮችን ተጠቀም</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
-    <string name="wizard_restore_no">አይ፣ በማዋቀር ይቀጥሉ</string>
-    <string name="wizard_restore_yes">አዎ ቅንብሮችን ወደነበረበት መልስ</string>
 </resources>

@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock cố định</string>
     <string name="fixed_dock_overflow">Xem trước các hàng cạnh dock cố định</string>
+    <string name="mode_fixed_dock_desc">Di chuyển lên hoặc xuống qua các hàng ứng dụng ở cuối màn hình.</string>
     <string name="mode_carousel_desc">Lựa chọn cố định — biểu tượng cuộn bên dưới</string>
     <string name="mode_grid_desc">Tất cả biểu tượng trên màn hình — lựa chọn di chuyển</string>
     <string name="mode_dock_desc">Dock nổi ở dưới — Xuống mở rộng trên nền mờ</string>
-    <string name="mode_fixed_dock_desc">Di chuyển lên hoặc xuống qua các hàng ứng dụng ở cuối màn hình.</string>
     <string name="section_elements">Thành phần</string>
     <string name="section_names_label">Tên mục</string>
     <string name="section_size">Kích thước — mỗi hàng chứa nhiều biểu tượng nhất có thể theo kích thước + khoảng cách</string>
@@ -192,7 +192,7 @@
     <string name="aerial_src_all">Tất cả</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">Cộng đồng %1$d</string>
+    <string name="aerial_src_community">Cộng đồng %1$d</string>
     <string name="color_gradient">Dải màu</string>
     <string name="preset_label">Màu đặt trước</string>
     <string name="pick_video">Chọn video…</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Bật xem trước nội dung</string>
     <string name="app_content_preview_desc">Hiển thị ảnh phim và chương trình TV do ứng dụng đang được tô sáng chia sẻ. Hình nền đã chọn vẫn hiển thị khi không có nội dung xem trước.</string>
     <string name="wizard_content_preview_help">Chỉ những ứng dụng hỗ trợ xem trước nội dung mới có thể hiển thị tác phẩm nghệ thuật phim và chương trình truyền hình khi được đánh dấu. Bản demo này sử dụng tác phẩm nghệ thuật mẫu.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Tự động chuyển sang toàn màn hình</string>
     <string name="app_preview_auto_switch_disabled">Tắt</string>
     <string name="app_content_preview_trailers">Phát đoạn giới thiệu</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Đã sao chép.</string>
     <string name="fire_home_guide_manual_copy">Chạm và giữ lệnh đã chọn, sau đó chạm vào Sao chép.</string>
     <string name="fire_home_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Mở Home on Fire, bật dịch vụ trợ năng của nó và chọn Couchy Launcher làm ứng dụng đích.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Khôi phục bản sao lưu Couchy?</string>
+    <string name="wizard_restore_no">Không, tiếp tục thiết lập</string>
+    <string name="wizard_restore_yes">Có, khôi phục cài đặt</string>
     <string name="wizard_customize_title">Bạn muốn thiết lập Couchy như thế nào?</string>
     <string name="wizard_customize">Tùy chỉnh trình khởi chạy của tôi</string>
     <string name="wizard_use_defaults">Sử dụng cài đặt mặc định</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
     <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
     <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
-    <string name="wizard_restore_no">Không, tiếp tục thiết lập</string>
-    <string name="wizard_restore_yes">Có, khôi phục cài đặt</string>
 </resources>

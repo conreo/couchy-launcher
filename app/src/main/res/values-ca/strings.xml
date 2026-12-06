@@ -147,10 +147,10 @@
     <string name="mode_dock">Moll</string>
     <string name="mode_fixed_dock">Barra d’aplicacions fixa</string>
     <string name="fixed_dock_overflow">Vista prèvia de les files adjacents a la barra fixa</string>
+    <string name="mode_fixed_dock_desc">Mou-te cap amunt o cap avall per les files d\'aplicacions a la part inferior de la pantalla.</string>
     <string name="mode_carousel_desc">La selecció es manté fixa: les icones es desplacen per sota</string>
     <string name="mode_grid_desc">Totes les icones contingudes a la pantalla: la selecció es mou</string>
     <string name="mode_dock_desc">Moll flotant a la part inferior: cap avall s\'expandeix sobre un fons de pantalla borrós</string>
-    <string name="mode_fixed_dock_desc">Mou-te cap amunt o cap avall per les files d\'aplicacions a la part inferior de la pantalla.</string>
     <string name="section_elements">Elements</string>
     <string name="section_names_label">Noms de seccions</string>
     <string name="section_size">Mida: les files s\'ajusten a tantes icones com ho permetin la mida + l\'espaiat</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Activa la previsualització del contingut de l\'aplicació</string>
     <string name="app_content_preview_desc">Mostra obres d\'art de pel·lícules i televisió compartides per l\'aplicació destacada. El fons de pantalla seleccionat es manté visible quan no hi ha cap previsualització disponible.</string>
     <string name="wizard_content_preview_help">Només les aplicacions que admeten visualitzacions prèvies de contingut poden mostrar il·lustracions de pel·lícules i televisió quan es destaquen. Aquesta demostració utilitza un exemple d\'il·lustració.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Canvi automàtic a pantalla completa</string>
     <string name="app_preview_auto_switch_disabled">Apagat</string>
     <string name="app_content_preview_trailers">Reprodueix tràilers</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Copiat.</string>
     <string name="fire_home_guide_manual_copy">Manteniu premuda l\'ordre seleccionada i, a continuació, toqueu Copia.</string>
     <string name="fire_home_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, trieu Obre Home on Fire, activeu el seu servei d\'accessibilitat i seleccioneu Couchy Launcher com a aplicació de destinació.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Voleu restaurar una còpia de seguretat Couchy?</string>
+    <string name="wizard_restore_no">No, continua amb la configuració</string>
+    <string name="wizard_restore_yes">Sí, restaura la configuració</string>
     <string name="wizard_customize_title">Com us agradaria configurar Couchy?</string>
     <string name="wizard_customize">Personalitza el meu llançador</string>
     <string name="wizard_use_defaults">Utilitzeu la configuració predeterminada</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Torna al llançador original del televisor</string>
     <string name="wizard_fire_confirm_home">Quin llançador s\'obre quan premeu el botó d\'inici del comandament a distància?</string>
     <string name="wizard_fire_return_stock_help">Obriu Home on Fire i desactiveu Replace Home per utilitzar el llançador original del televisor.</string>
-    <string name="wizard_restore_no">No, continua amb la configuració</string>
-    <string name="wizard_restore_yes">Sí, restaura la configuració</string>
 </resources>

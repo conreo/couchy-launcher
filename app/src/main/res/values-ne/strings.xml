@@ -147,10 +147,10 @@
     <string name="mode_dock">डक</string>
     <string name="mode_fixed_dock">स्थिर डक</string>
     <string name="fixed_dock_overflow">स्थिर डकको छेउका पङ्क्तिहरूको पूर्वावलोकन</string>
+    <string name="mode_fixed_dock_desc">स्क्रिनको तल एप पङ्क्तिहरू मार्फत माथि वा तल सार्नुहोस्।</string>
     <string name="mode_carousel_desc">चयन स्थिर रहन्छ - आइकनहरू यसको मुनि स्क्रोल</string>
     <string name="mode_grid_desc">स्क्रिनमा समावेश सबै आइकनहरू - चयन चाल</string>
     <string name="mode_dock_desc">तलमा फ्लोटिंग डक - धमिलो वालपेपरमा तल विस्तार हुन्छ</string>
-    <string name="mode_fixed_dock_desc">स्क्रिनको तल एप पङ्क्तिहरू मार्फत माथि वा तल सार्नुहोस्।</string>
     <string name="section_elements">तत्वहरू</string>
     <string name="section_names_label">खण्ड नामहरू</string>
     <string name="section_size">साइज - पङ्क्तिहरू आकार + स्पेसिङले अनुमति दिएका धेरै आइकनहरू फिट हुन्छन्</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">एप सामग्री पूर्वावलोकन सक्षम गर्नुहोस्</string>
     <string name="app_content_preview_desc">हाइलाइट गरिएको एपद्वारा साझा गरिएको चलचित्र र टिभी कलाकृति देखाउनुहोस्। तपाइँको चयन गरिएको वालपेपर कुनै पूर्वावलोकन उपलब्ध नभएको बेला देखिने रहन्छ।</string>
     <string name="wizard_content_preview_help">सामग्री पूर्वावलोकन समर्थन गर्ने एपहरूले मात्र हाइलाइट हुँदा चलचित्र र टिभी कलाकृति देखाउन सक्छन्। यो डेमो नमूना कलाकृति प्रयोग गर्दछ।</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">स्वतः पूर्ण स्क्रिनमा स्विच गर्नुहोस्</string>
     <string name="app_preview_auto_switch_disabled">बन्द</string>
     <string name="app_content_preview_trailers">ट्रेलरहरू प्ले गर्नुहोस्</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">प्रतिलिपि गरियो।</string>
     <string name="fire_home_guide_manual_copy">चयन गरिएको आदेशलाई छुनुहोस् र होल्ड गर्नुहोस्, त्यसपछि प्रतिलिपि ट्याप गर्नुहोस्।</string>
     <string name="fire_home_guide_finish">टिभीमा, सम्पन्न चयन गर्नुहोस्। जब Couchy ले अनुमति प्रमाणित गर्छ, खोल्नुहोस् Home on Fire, यसको पहुँच सेवा सक्षम गर्नुहोस्, र लक्षित एपको रूपमा Couchy Launcher चयन गर्नुहोस्।</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy ब्याकअप रिस्टोर गर्ने हो?</string>
+    <string name="wizard_restore_no">होइन, सेटअप जारी राख्नुहोस्</string>
+    <string name="wizard_restore_yes">हो, सेटिङहरू पुनर्स्थापना गर्नुहोस्</string>
     <string name="wizard_customize_title">तपाईं कसरी Couchy सेटअप गर्न चाहनुहुन्छ?</string>
     <string name="wizard_customize">मेरो लन्चर अनुकूलित गर्नुहोस्</string>
     <string name="wizard_use_defaults">पूर्वनिर्धारित सेटिङहरू प्रयोग गर्नुहोस्</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">टिभीको मूल लन्चरमा फर्कनुहोस्</string>
     <string name="wizard_fire_confirm_home">रिमोटमा होम बटन थिच्दा कुन लन्चर खुल्छ?</string>
     <string name="wizard_fire_return_stock_help">टिभीको मूल लन्चर प्रयोग गर्न Home on Fire खोल्नुहोस् र Replace Home असक्षम गर्नुहोस्।</string>
-    <string name="wizard_restore_no">होइन, सेटअप जारी राख्नुहोस्</string>
-    <string name="wizard_restore_yes">हो, सेटिङहरू पुनर्स्थापना गर्नुहोस्</string>
 </resources>

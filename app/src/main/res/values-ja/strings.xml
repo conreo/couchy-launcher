@@ -147,10 +147,10 @@
     <string name="mode_dock">ドック</string>
     <string name="mode_fixed_dock">固定ドック</string>
     <string name="fixed_dock_overflow">固定ドックの前後の行の表示範囲</string>
+    <string name="mode_fixed_dock_desc">画面下部のアプリ行を上下に移動します。</string>
     <string name="mode_carousel_desc">選択位置は固定 — アイコンがその下をスクロール</string>
     <string name="mode_grid_desc">すべてのアイコンが画面内に収まる — 選択が移動</string>
     <string name="mode_dock_desc">下部にフローティングドック — 下キーでぼかし壁紙上に展開</string>
-    <string name="mode_fixed_dock_desc">画面下部のアプリ行を上下に移動します。</string>
     <string name="section_elements">要素</string>
     <string name="section_names_label">セクション名</string>
     <string name="section_size">サイズ — 行にはサイズと間隔が許す限りのアイコンが収まります</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">コンテンツプレビューを有効にする</string>
     <string name="app_content_preview_desc">選択中のアプリが提供する映画やテレビ番組の画像を表示します。プレビューがない場合は、選択した壁紙を表示します。</string>
     <string name="wizard_content_preview_help">コンテンツ プレビューをサポートするアプリのみが、強調表示されたときに映画やテレビのアートワークを表示できます。このデモではサンプル アートワークを使用しています。</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">全画面への自動切り替え</string>
     <string name="app_preview_auto_switch_disabled">オフ</string>
     <string name="app_content_preview_trailers">予告編を再生</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">コピーされました。</string>
     <string name="fire_home_guide_manual_copy">選択したコマンドを長押しし、「コピー」をタップします。</string>
     <string name="fire_home_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認したら、Home on Fire を開くを選択し、アクセシビリティ サービスを有効にして、ターゲット アプリとして Couchy Launcher を選択します。</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Couchy バックアップを復元しますか?</string>
+    <string name="wizard_restore_no">いいえ、セットアップを続行します</string>
+    <string name="wizard_restore_yes">はい、設定を復元します</string>
     <string name="wizard_customize_title">Couchyをどのようにセットアップしますか?</string>
     <string name="wizard_customize">ランチャーをカスタマイズする</string>
     <string name="wizard_use_defaults">デフォルト設定を使用する</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
-    <string name="wizard_restore_no">いいえ、セットアップを続行します</string>
-    <string name="wizard_restore_yes">はい、設定を復元します</string>
 </resources>

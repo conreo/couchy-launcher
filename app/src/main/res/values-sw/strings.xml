@@ -147,10 +147,10 @@
     <string name="mode_dock">Gati</string>
     <string name="mode_fixed_dock">Upau wa programu usiobadilika</string>
     <string name="fixed_dock_overflow">Mwonekano wa safu zilizo karibu na upau wa programu usiobadilika</string>
+    <string name="mode_fixed_dock_desc">Sogeza juu au chini kupitia safu mlalo za programu chini ya skrini.</string>
     <string name="mode_carousel_desc">Uteuzi hukaa sawa - ikoni husogea chini yake</string>
     <string name="mode_grid_desc">Ikoni zote zilizomo kwenye skrini - uteuzi unasonga</string>
     <string name="mode_dock_desc">Gati inayoelea chini - Chini inapanuka juu ya mandhari yenye ukungu</string>
-    <string name="mode_fixed_dock_desc">Sogeza juu au chini kupitia safu mlalo za programu chini ya skrini.</string>
     <string name="section_elements">Vipengele</string>
     <string name="section_names_label">Majina ya sehemu</string>
     <string name="section_size">Ukubwa - safu mlalo inafaa aikoni nyingi kadri ukubwa na nafasi inavyoruhusu</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Washa onyesho la kukagua maudhui ya programu</string>
     <string name="app_content_preview_desc">Onyesha mchoro wa filamu na TV ulioshirikiwa na programu iliyoangaziwa. Mandhari uliyochagua hubakia kuonekana wakati hakuna onyesho la kuchungulia linalopatikana.</string>
     <string name="wizard_content_preview_help">Programu zinazoauni onyesho la kuchungulia maudhui pekee ndizo zinazoweza kuonyesha mchoro wa filamu na TV unapoangaziwa. Onyesho hili linatumia sampuli ya mchoro.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Badilisha kiotomatiki hadi skrini nzima</string>
     <string name="app_preview_auto_switch_disabled">Imezimwa</string>
     <string name="app_content_preview_trailers">Cheza trela</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Imenakiliwa.</string>
     <string name="fire_home_guide_manual_copy">Gusa na ushikilie amri iliyochaguliwa, kisha uguse Nakili.</string>
     <string name="fire_home_guide_finish">Kwenye TV, chagua Nimemaliza. Couchy inapothibitisha ruhusa, chagua Fungua Home on Fire, washa huduma yake ya ufikivu, na uchague Couchy Launcher kama programu inayolengwa.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Ungependa kurejesha nakala rudufu ya Couchy?</string>
+    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
+    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
     <string name="wizard_customize_title">Je, ungependa kusanidi vipi Couchy?</string>
     <string name="wizard_customize">Binafsisha kizindua changu</string>
     <string name="wizard_use_defaults">Tumia mipangilio chaguo-msingi</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
     <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
     <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
-    <string name="wizard_restore_no">Hapana, endelea na usanidi</string>
-    <string name="wizard_restore_yes">Ndiyo, rudisha mipangilio</string>
 </resources>

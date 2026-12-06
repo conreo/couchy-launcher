@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Nakapirming dock</string>
     <string name="fixed_dock_overflow">Preview ng mga katabing row sa nakapirming dock</string>
+    <string name="mode_fixed_dock_desc">Ilipat pataas o pababa sa mga row ng app sa ibaba ng screen.</string>
     <string name="mode_carousel_desc">Nananatiling maayos ang pagpili — ang mga icon ay nag-scroll sa ilalim nito</string>
     <string name="mode_grid_desc">Lahat ng mga icon na nasa screen — gumagalaw ang pagpili</string>
     <string name="mode_dock_desc">Lumulutang na pantalan sa ibaba — Lumalawak ang pababa sa isang blur na wallpaper</string>
-    <string name="mode_fixed_dock_desc">Ilipat pataas o pababa sa mga row ng app sa ibaba ng screen.</string>
     <string name="section_elements">Mga elemento</string>
     <string name="section_names_label">Mga pangalan ng seksyon</string>
     <string name="section_size">Sukat — ang mga hilera ay magkasya sa pinakamaraming icon hangga\'t pinapayagan ng laki + puwang</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">I-enable ang preview ng content ng app</string>
     <string name="app_content_preview_desc">Ipakita ang pelikula at TV artwork na ibinahagi ng naka-highlight na app. Mananatiling nakikita ang iyong napiling wallpaper kapag walang available na preview.</string>
     <string name="wizard_content_preview_help">Ang mga app lang na sumusuporta sa mga preview ng content ang makakapagpakita ng movie at TV artwork kapag naka-highlight. Gumagamit ang demo na ito ng sample na likhang sining.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Awtomatikong lumipat sa full screen</string>
     <string name="app_preview_auto_switch_disabled">Naka-off</string>
     <string name="app_content_preview_trailers">Maglaro ng mga trailer</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kinopya.</string>
     <string name="fire_home_guide_manual_copy">Pindutin nang matagal ang napiling command, pagkatapos ay tapikin ang Kopyahin.</string>
     <string name="fire_home_guide_finish">Sa TV, piliin ang Tapos na. Kapag na-verify ng Couchy ang pahintulot, piliin ang Buksan Home on Fire, paganahin ang serbisyo sa pagiging naa-access nito, at piliin ang Couchy Launcher bilang target na app.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Ibalik ang isang Couchy backup?</string>
+    <string name="wizard_restore_no">Hindi, magpatuloy sa pag-setup</string>
+    <string name="wizard_restore_yes">Oo, ibalik ang mga setting</string>
     <string name="wizard_customize_title">Paano mo gustong i-set up ang Couchy?</string>
     <string name="wizard_customize">I-customize ang aking launcher</string>
     <string name="wizard_use_defaults">Gamitin ang mga default na setting</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
     <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
     <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
-    <string name="wizard_restore_no">Hindi, magpatuloy sa pag-setup</string>
-    <string name="wizard_restore_yes">Oo, ibalik ang mga setting</string>
 </resources>

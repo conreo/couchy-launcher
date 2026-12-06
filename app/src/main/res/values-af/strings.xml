@@ -147,10 +147,10 @@
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Vaste dok</string>
     <string name="fixed_dock_overflow">Voorskou van rye by die vaste dok</string>
+    <string name="mode_fixed_dock_desc">Beweeg op of af deur toepassingsrye aan die onderkant van die skerm.</string>
     <string name="mode_carousel_desc">Seleksie bly vas - die ikone blaai daaronder</string>
     <string name="mode_grid_desc">Alle ikone op die skerm - die keuse beweeg</string>
     <string name="mode_dock_desc">Drywende dok aan die onderkant — Af brei uit oor \'n vae muurpapier</string>
-    <string name="mode_fixed_dock_desc">Beweeg op of af deur toepassingsrye aan die onderkant van die skerm.</string>
     <string name="section_elements">Elemente</string>
     <string name="section_names_label">Afdeling name</string>
     <string name="section_size">Grootte - rye pas by soveel ikone as wat grootte + spasiëring toelaat</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Aktiveer programinhoudvoorskou</string>
     <string name="app_content_preview_desc">Wys fliek- en TV-kunswerk wat deur die gemerkte toepassing gedeel word. Jou geselekteerde muurpapier bly sigbaar wanneer geen voorskou beskikbaar is nie.</string>
     <string name="wizard_content_preview_help">Slegs programme wat inhoudvoorskoue ondersteun, kan fliek- en TV-kunswerk wys wanneer dit uitgelig is. Hierdie demonstrasie gebruik voorbeeldkunswerk.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Skakel outomaties na volskerm</string>
     <string name="app_preview_auto_switch_disabled">Af</string>
     <string name="app_content_preview_trailers">Speel sleepwaens</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Gekopieer.</string>
     <string name="fire_home_guide_manual_copy">Raak en hou die geselekteerde opdrag, tik dan op Kopieer.</string>
     <string name="fire_home_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Maak oop Home on Fire, aktiveer sy toeganklikheiddiens en kies Couchy Launcher as die teikentoepassing.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Herstel \'n Couchy rugsteun?</string>
+    <string name="wizard_restore_no">Nee, gaan voort met opstelling</string>
+    <string name="wizard_restore_yes">Ja, herstel instellings</string>
     <string name="wizard_customize_title">Hoe wil jy Couchy opstel?</string>
     <string name="wizard_customize">Pas my lanseerder aan</string>
     <string name="wizard_use_defaults">Gebruik verstekinstellings</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
     <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
     <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
-    <string name="wizard_restore_no">Nee, gaan voort met opstelling</string>
-    <string name="wizard_restore_yes">Ja, herstel instellings</string>
 </resources>

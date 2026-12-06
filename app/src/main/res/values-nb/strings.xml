@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fast dock</string>
     <string name="fixed_dock_overflow">Forhåndsvisning av rader ved den faste docken</string>
+    <string name="mode_fixed_dock_desc">Flytt opp eller ned gjennom apprader nederst på skjermen.</string>
     <string name="mode_carousel_desc">Valget forblir fast – ikonene ruller under det</string>
     <string name="mode_grid_desc">Alle ikoner på skjermen – valget flyttes</string>
     <string name="mode_dock_desc">Flytende dock nederst — Ned utvides over et uskarpt bakgrunnsbilde</string>
-    <string name="mode_fixed_dock_desc">Flytt opp eller ned gjennom apprader nederst på skjermen.</string>
     <string name="section_elements">Elementer</string>
     <string name="section_names_label">Seksjonsnavn</string>
     <string name="section_size">Størrelse — rader passer til så mange ikoner som størrelse + mellomrom tillater</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Aktiver forhåndsvisning av appinnhold</string>
     <string name="app_content_preview_desc">Vis film- og TV-kunstverk delt av den uthevede appen. Bakgrunnen du har valgt forblir synlig når ingen forhåndsvisning er tilgjengelig.</string>
     <string name="wizard_content_preview_help">Bare apper som støtter forhåndsvisning av innhold kan vise film- og TV-grafikk når de er uthevet. Denne demoen bruker eksempler på kunstverk.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Bytt automatisk til fullskjerm</string>
     <string name="app_preview_auto_switch_disabled">Av</string>
     <string name="app_content_preview_trailers">Spill trailere</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopiert.</string>
     <string name="fire_home_guide_manual_copy">Trykk og hold den valgte kommandoen, og trykk deretter på Kopier.</string>
     <string name="fire_home_guide_finish">Velg Ferdig på TV-en. Når Couchy bekrefter tillatelsen, velg Åpne Home on Fire, aktiver tilgjengelighetstjenesten og velg Couchy Launcher som målappen.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Gjenopprette en Couchy-sikkerhetskopi?</string>
+    <string name="wizard_restore_no">Nei, fortsett med oppsettet</string>
+    <string name="wizard_restore_yes">Ja, gjenopprett innstillinger</string>
     <string name="wizard_customize_title">Hvordan vil du sette opp Couchy?</string>
     <string name="wizard_customize">Tilpass startprogrammet mitt</string>
     <string name="wizard_use_defaults">Bruk standardinnstillinger</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
     <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
-    <string name="wizard_restore_no">Nei, fortsett med oppsettet</string>
-    <string name="wizard_restore_yes">Ja, gjenopprett innstillinger</string>
 </resources>

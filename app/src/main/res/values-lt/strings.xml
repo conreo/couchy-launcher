@@ -147,10 +147,10 @@
     <string name="mode_dock">Dokas</string>
     <string name="mode_fixed_dock">Fiksuotas dokas</string>
     <string name="fixed_dock_overflow">Fiksuoto doko gretimų eilučių peržiūra</string>
+    <string name="mode_fixed_dock_desc">Eikite aukštyn arba žemyn per programų eilutes ekrano apačioje.</string>
     <string name="mode_carousel_desc">Pasirinkimas išlieka fiksuotas – piktogramos slenka po juo</string>
     <string name="mode_grid_desc">Visos ekrane esančios piktogramos – pasirinkimas juda</string>
     <string name="mode_dock_desc">Plaukiojantis dokas apačioje – Žemyn išsiplečia virš neryškaus ekrano fono</string>
-    <string name="mode_fixed_dock_desc">Eikite aukštyn arba žemyn per programų eilutes ekrano apačioje.</string>
     <string name="section_elements">Elementai</string>
     <string name="section_names_label">Skyrių pavadinimai</string>
     <string name="section_size">Dydis – eilutėse telpa tiek piktogramų, kiek leidžia dydis + tarpai</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Įgalinti programos turinio peržiūrą</string>
     <string name="app_content_preview_desc">Rodyti filmų ir TV meno kūrinius, kuriuos bendrina paryškinta programa. Pasirinktas ekrano užsklanda lieka matomas, kai nėra peržiūros.</string>
     <string name="wizard_content_preview_help">Tik programos, palaikančios turinio peržiūrą, gali rodyti filmų ir TV meno kūrinius, kai jie paryškinti. Šioje demonstracijoje naudojami pavyzdiniai meno kūriniai.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automatiškai perjungti į viso ekrano režimą</string>
     <string name="app_preview_auto_switch_disabled">Išjungta</string>
     <string name="app_content_preview_trailers">Žaisti anonsus</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Nukopijuota.</string>
     <string name="fire_home_guide_manual_copy">Palieskite ir palaikykite pasirinktą komandą, tada bakstelėkite „Kopijuoti“.</string>
     <string name="fire_home_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Atidaryti Home on Fire, įgalinkite pritaikymo neįgaliesiems paslaugą ir pasirinkite Couchy Launcher kaip tikslinę programą.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Atkurti Couchy atsarginę kopiją?</string>
+    <string name="wizard_restore_no">Ne, tęskite sąranką</string>
+    <string name="wizard_restore_yes">Taip, atkurti nustatymus</string>
     <string name="wizard_customize_title">Kaip norėtumėte nustatyti Couchy?</string>
     <string name="wizard_customize">Tinkinti mano paleidimo priemonę</string>
     <string name="wizard_use_defaults">Naudokite numatytuosius nustatymus</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
-    <string name="wizard_restore_no">Ne, tęskite sąranką</string>
-    <string name="wizard_restore_yes">Taip, atkurti nustatymus</string>
 </resources>

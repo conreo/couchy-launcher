@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock tetap</string>
     <string name="fixed_dock_overflow">Pratinjau baris di sekitar dock tetap</string>
+    <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris aplikasi di bagian bawah layar.</string>
     <string name="mode_carousel_desc">Pilihan tetap — ikon bergulir di bawahnya</string>
     <string name="mode_grid_desc">Semua ikon di layar — pilihan yang bergerak</string>
     <string name="mode_dock_desc">Dock mengambang di bawah — Bawah memperluas di atas wallpaper buram</string>
-    <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris aplikasi di bagian bawah layar.</string>
     <string name="section_elements">Elemen</string>
     <string name="section_names_label">Nama bagian</string>
     <string name="section_size">Ukuran — setiap baris memuat ikon sebanyak yang diizinkan ukuran + jarak</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Aktifkan pratinjau</string>
     <string name="app_content_preview_desc">Tampilkan gambar film dan acara TV dari aplikasi yang disorot. Wallpaper pilihan tetap terlihat jika pratinjau tidak tersedia.</string>
     <string name="wizard_content_preview_help">Hanya aplikasi yang mendukung pratinjau konten yang dapat menampilkan karya seni film dan TV saat disorot. Demo ini menggunakan contoh karya seni.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Otomatis beralih ke layar penuh</string>
     <string name="app_preview_auto_switch_disabled">Mati</string>
     <string name="app_content_preview_trailers">Putar trailer</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Disalin.</string>
     <string name="fire_home_guide_manual_copy">Sentuh dan tahan perintah yang dipilih, lalu ketuk Salin.</string>
     <string name="fire_home_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Buka Home on Fire, aktifkan layanan aksesibilitasnya, dan pilih Couchy Launcher sebagai aplikasi target.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Pulihkan cadangan Couchy?</string>
+    <string name="wizard_restore_no">Tidak, lanjutkan dengan penyiapan</string>
+    <string name="wizard_restore_yes">Ya, pulihkan pengaturan</string>
     <string name="wizard_customize_title">Bagaimana Anda ingin menyiapkan Couchy?</string>
     <string name="wizard_customize">Sesuaikan peluncur saya</string>
     <string name="wizard_use_defaults">Gunakan pengaturan default</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Kembali ke peluncur asli TV</string>
     <string name="wizard_fire_confirm_home">Peluncur mana yang terbuka saat Anda menekan tombol Beranda di remote?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan nonaktifkan Replace Home untuk menggunakan peluncur asli TV.</string>
-    <string name="wizard_restore_no">Tidak, lanjutkan dengan penyiapan</string>
-    <string name="wizard_restore_yes">Ya, pulihkan pengaturan</string>
 </resources>

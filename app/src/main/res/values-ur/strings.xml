@@ -147,10 +147,10 @@
     <string name="mode_dock">گودی</string>
     <string name="mode_fixed_dock">مقررہ ڈاک</string>
     <string name="fixed_dock_overflow">مقررہ ڈاک کی ملحقہ قطاروں کا پیش منظر</string>
+    <string name="mode_fixed_dock_desc">اسکرین کے نیچے ایپ کی قطاروں کے ذریعے اوپر یا نیچے کی طرف جائیں۔</string>
     <string name="mode_carousel_desc">انتخاب طے رہتا ہے — شبیہیں اس کے نیچے سکرول کرتی ہیں۔</string>
     <string name="mode_grid_desc">اسکرین پر موجود تمام شبیہیں - انتخاب حرکت کرتا ہے۔</string>
     <string name="mode_dock_desc">نیچے تیرتی گودی — نیچے ایک دھندلے وال پیپر پر پھیلتا ہے۔</string>
-    <string name="mode_fixed_dock_desc">اسکرین کے نیچے ایپ کی قطاروں کے ذریعے اوپر یا نیچے کی طرف جائیں۔</string>
     <string name="section_elements">عناصر</string>
     <string name="section_names_label">سیکشن کے نام</string>
     <string name="section_size">سائز - قطاریں اتنے ہی شبیہیں فٹ کرتی ہیں جتنا سائز + وقفہ کاری کی اجازت ہے۔</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">ایپ کے مواد کا پیش نظارہ فعال کریں۔</string>
     <string name="app_content_preview_desc">نمایاں کردہ ایپ کے ذریعہ اشتراک کردہ مووی اور ٹی وی آرٹ ورک دکھائیں۔ جب کوئی پیش نظارہ دستیاب نہیں ہوتا ہے تو آپ کا منتخب کردہ وال پیپر نظر آتا ہے۔</string>
     <string name="wizard_content_preview_help">صرف وہ ایپس جو مواد کے پیش نظارہ کو سپورٹ کرتی ہیں وہ فلم اور ٹی وی آرٹ ورک کو نمایاں ہونے پر دکھا سکتی ہیں۔ یہ ڈیمو نمونہ آرٹ ورک کا استعمال کرتا ہے۔</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">خودکار طور پر پوری اسکرین پر جائیں</string>
     <string name="app_preview_auto_switch_disabled">آف</string>
     <string name="app_content_preview_trailers">ٹریلرز چلائیں۔</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">کاپی</string>
     <string name="fire_home_guide_manual_copy">منتخب کردہ کمانڈ کو ٹچ کریں اور دبائے رکھیں، پھر کاپی پر ٹیپ کریں۔</string>
     <string name="fire_home_guide_finish">TV پر منتخب کریں مکمل۔ جب Couchy اجازت کی تصدیق کرتا ہے، کھولیں Home on Fire کو منتخب کریں، اس کی ایکسیسبیلٹی سروس کو فعال کریں، اور Couchy Launcher کو ہدف ایپ کے بطور منتخب کریں۔</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ایک Couchy بیک اپ بحال کریں؟</string>
+    <string name="wizard_restore_no">نہیں، سیٹ اپ جاری رکھیں</string>
+    <string name="wizard_restore_yes">ہاں، ترتیبات کو بحال کریں۔</string>
     <string name="wizard_customize_title">آپ Couchy کو کیسے ترتیب دینا چاہیں گے؟</string>
     <string name="wizard_customize">میرے لانچر کو حسب ضرورت بنائیں</string>
     <string name="wizard_use_defaults">پہلے سے طے شدہ ترتیبات استعمال کریں۔</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">TV کے اصل لانچر پر واپس جائیں۔</string>
     <string name="wizard_fire_confirm_home">جب آپ ریموٹ پر ہوم بٹن دباتے ہیں تو کون سا لانچر کھلتا ہے؟</string>
     <string name="wizard_fire_return_stock_help">TV کا اصل لانچر استعمال کرنے کے لیے Home on Fire کھولیں اور Replace Home کو غیر فعال کریں۔</string>
-    <string name="wizard_restore_no">نہیں، سیٹ اپ جاری رکھیں</string>
-    <string name="wizard_restore_yes">ہاں، ترتیبات کو بحال کریں۔</string>
 </resources>

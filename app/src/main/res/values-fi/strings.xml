@@ -147,10 +147,10 @@
     <string name="mode_dock">Telakka</string>
     <string name="mode_fixed_dock">Kiinteä telakka</string>
     <string name="fixed_dock_overflow">Kiinteän telakan viereisten rivien esikatselu</string>
+    <string name="mode_fixed_dock_desc">Siirry ylös- tai alaspäin sovellusriveillä näytön alareunassa.</string>
     <string name="mode_carousel_desc">Valinta pysyy kiinteänä - kuvakkeet vierivät sen alla</string>
     <string name="mode_grid_desc">Kaikki näytössä olevat kuvakkeet — valinta liikkuu</string>
     <string name="mode_dock_desc">Kelluva telakka alareunassa – Alaosa laajenee sumean taustakuvan päälle</string>
-    <string name="mode_fixed_dock_desc">Siirry ylös- tai alaspäin sovellusriveillä näytön alareunassa.</string>
     <string name="section_elements">Elementit</string>
     <string name="section_names_label">Osion nimet</string>
     <string name="section_size">Koko — rivit sopivat niin moneen kuvakkeeseen kuin koko + välit sallivat</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Ota sovelluksen sisällön esikatselu käyttöön</string>
     <string name="app_content_preview_desc">Näytä korostetun sovelluksen jakamat elokuva- ja TV-kuvat. Valitsemasi taustakuva pysyy näkyvissä, kun esikatselua ei ole saatavilla.</string>
     <string name="wizard_content_preview_help">Vain sisällön esikatselua tukevat sovellukset voivat näyttää elokuva- ja TV-kuvia korostettuina. Tässä esittelyssä käytetään esimerkkitaideteoksia.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automaattinen vaihto koko näyttöön</string>
     <string name="app_preview_auto_switch_disabled">Pois päältä</string>
     <string name="app_content_preview_trailers">Toista trailereita</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopioitu.</string>
     <string name="fire_home_guide_manual_copy">Kosketa ja pidä valittua komentoa ja napauta sitten Kopioi.</string>
     <string name="fire_home_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Avaa Home on Fire, ota sen esteettömyyspalvelu käyttöön ja valitse Couchy Launcher kohdesovellukseksi.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Palautetaanko Couchy-varmuuskopio?</string>
+    <string name="wizard_restore_no">Ei, jatka asennusta</string>
+    <string name="wizard_restore_yes">Kyllä, palauta asetukset</string>
     <string name="wizard_customize_title">Kuinka haluat määrittää Couchy?</string>
     <string name="wizard_customize">Mukauta kantorakettiani</string>
     <string name="wizard_use_defaults">Käytä oletusasetuksia</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
     <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
     <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
-    <string name="wizard_restore_no">Ei, jatka asennusta</string>
-    <string name="wizard_restore_yes">Kyllä, palauta asetukset</string>
 </resources>

@@ -147,10 +147,10 @@
     <string name="mode_dock">ഡോക്ക്</string>
     <string name="mode_fixed_dock">ഫിക്സഡ് ഡോക്ക്</string>
     <string name="fixed_dock_overflow">ഫിക്സഡ് ഡോക്കിന് തൊട്ടടുത്ത വരികളുടെ പ്രിവ്യൂ</string>
+    <string name="mode_fixed_dock_desc">സ്ക്രീനിൻ്റെ താഴെയുള്ള ആപ്പ് വരികളിലൂടെ മുകളിലേക്കോ താഴേക്കോ നീക്കുക.</string>
     <string name="mode_carousel_desc">തിരഞ്ഞെടുക്കൽ സ്ഥിരമായി തുടരുന്നു - ഐക്കണുകൾ അതിനടിയിൽ സ്ക്രോൾ ചെയ്യുന്നു</string>
     <string name="mode_grid_desc">സ്ക്രീനിൽ അടങ്ങിയിരിക്കുന്ന എല്ലാ ഐക്കണുകളും - തിരഞ്ഞെടുക്കൽ നീങ്ങുന്നു</string>
     <string name="mode_dock_desc">താഴെയുള്ള ഫ്ലോട്ടിംഗ് ഡോക്ക് - മങ്ങിയ വാൾപേപ്പറിന് മുകളിലൂടെ താഴേക്ക് വികസിക്കുന്നു</string>
-    <string name="mode_fixed_dock_desc">സ്ക്രീനിൻ്റെ താഴെയുള്ള ആപ്പ് വരികളിലൂടെ മുകളിലേക്കോ താഴേക്കോ നീക്കുക.</string>
     <string name="section_elements">ഘടകങ്ങൾ</string>
     <string name="section_names_label">വിഭാഗങ്ങളുടെ പേരുകൾ</string>
     <string name="section_size">വലുപ്പം - വലുപ്പം + സ്‌പെയ്‌സിംഗ് അനുവദിക്കുന്നത്ര ഐക്കണുകൾക്ക് വരികൾ യോജിക്കുന്നു</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">ആപ്പ് ഉള്ളടക്ക പ്രിവ്യൂ പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="app_content_preview_desc">ഹൈലൈറ്റ് ചെയ്‌ത ആപ്പ് പങ്കിട്ട സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കുക. പ്രിവ്യൂ ലഭ്യമല്ലാത്തപ്പോൾ നിങ്ങൾ തിരഞ്ഞെടുത്ത വാൾപേപ്പർ ദൃശ്യമാകും.</string>
     <string name="wizard_content_preview_help">ഹൈലൈറ്റ് ചെയ്‌തിരിക്കുമ്പോൾ, ഉള്ളടക്ക പ്രിവ്യൂകളെ പിന്തുണയ്‌ക്കുന്ന ആപ്പുകൾക്ക് മാത്രമേ സിനിമയും ടിവി ആർട്ട്‌വർക്കുകളും കാണിക്കാൻ കഴിയൂ. ഈ ഡെമോ സാമ്പിൾ ആർട്ട് വർക്ക് ഉപയോഗിക്കുന്നു.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">പൂർണ്ണ സ്‌ക്രീനിലേക്ക് സ്വയം മാറുക</string>
     <string name="app_preview_auto_switch_disabled">ഓഫ്</string>
     <string name="app_content_preview_trailers">ട്രെയിലറുകൾ പ്ലേ ചെയ്യുക</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">പകർത്തി.</string>
     <string name="fire_home_guide_manual_copy">തിരഞ്ഞെടുത്ത കമാൻഡ് സ്‌പർശിച്ച് പിടിക്കുക, തുടർന്ന് പകർത്തുക ടാപ്പുചെയ്യുക.</string>
     <string name="fire_home_guide_finish">ടിവിയിൽ, പൂർത്തിയായത് തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, തുറക്കുക Home on Fire തിരഞ്ഞെടുക്കുക, അതിൻ്റെ പ്രവേശനക്ഷമത സേവനം പ്രവർത്തനക്ഷമമാക്കുക, ടാർഗെറ്റ് ആപ്പായി Couchy Launcher തിരഞ്ഞെടുക്കുക.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">ഒരു Couchy ബാക്കപ്പ് പുനഃസ്ഥാപിക്കണോ?</string>
+    <string name="wizard_restore_no">ഇല്ല, സജ്ജീകരണം തുടരുക</string>
+    <string name="wizard_restore_yes">അതെ, ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
     <string name="wizard_customize_title">നിങ്ങൾ എങ്ങനെയാണ് Couchy സജ്ജീകരിക്കാൻ ആഗ്രഹിക്കുന്നത്?</string>
     <string name="wizard_customize">എൻ്റെ ലോഞ്ചർ ഇഷ്ടാനുസൃതമാക്കുക</string>
     <string name="wizard_use_defaults">സ്ഥിരസ്ഥിതി ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
     <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
     <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
-    <string name="wizard_restore_no">ഇല്ല, സജ്ജീകരണം തുടരുക</string>
-    <string name="wizard_restore_yes">അതെ, ക്രമീകരണങ്ങൾ പുനഃസ്ഥാപിക്കുക</string>
 </resources>

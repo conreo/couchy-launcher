@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixe</string>
     <string name="fixed_dock_overflow">Aperçu des rangées autour du dock fixe</string>
+    <string name="mode_fixed_dock_desc">Déplacez-vous vers le haut ou vers le bas dans les lignes d’applications en bas de l’écran.</string>
     <string name="mode_carousel_desc">La sélection reste fixe — les icônes défilent dessous</string>
     <string name="mode_grid_desc">Toutes les icônes tiennent à l\'écran — la sélection se déplace</string>
     <string name="mode_dock_desc">Dock flottant en bas — Bas déplie sur fond flouté</string>
-    <string name="mode_fixed_dock_desc">Déplacez-vous vers le haut ou vers le bas dans les lignes d’applications en bas de l’écran.</string>
     <string name="section_elements">Éléments</string>
     <string name="section_names_label">Noms des sections</string>
     <string name="section_size">Taille — chaque rangée contient autant d\'icônes que taille + espacement le permettent</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Activer les aperçus</string>
     <string name="app_content_preview_desc">Affiche les images de films et de séries partagées par l’application sélectionnée. Le fond d’écran choisi reste visible en l’absence d’aperçu.</string>
     <string name="wizard_content_preview_help">Seules les applications prenant en charge les aperçus de contenu peuvent afficher des illustrations de films et de séries télévisées lorsqu\'elles sont mises en surbrillance. Cette démo utilise des exemples d’illustrations.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Passage automatique en plein écran</string>
     <string name="app_preview_auto_switch_disabled">Désactivé</string>
     <string name="app_content_preview_trailers">Lire les bandes-annonces</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Copié.</string>
     <string name="fire_home_guide_manual_copy">Touchez et maintenez la commande sélectionnée, puis appuyez sur Copier.</string>
     <string name="fire_home_guide_finish">Sur le téléviseur, sélectionnez Terminé. Lorsque Couchy vérifie l\'autorisation, choisissez Ouvrir Home on Fire, activez son service d\'accessibilité et sélectionnez Couchy Launcher comme application cible.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Restaurer une sauvegarde Couchy ?</string>
+    <string name="wizard_restore_no">Non, continuez la configuration</string>
+    <string name="wizard_restore_yes">Oui, restaurer les paramètres</string>
     <string name="wizard_customize_title">Comment souhaitez-vous configurer Couchy ?</string>
     <string name="wizard_customize">Personnaliser mon lanceur</string>
     <string name="wizard_use_defaults">Utiliser les paramètres par défaut</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Revenir au lanceur d\'origine du téléviseur</string>
     <string name="wizard_fire_confirm_home">Quel lanceur s\'ouvre lorsque vous appuyez sur le bouton Accueil de la télécommande ?</string>
     <string name="wizard_fire_return_stock_help">Ouvrez Home on Fire et désactivez Replace Home pour utiliser le lanceur d\'origine du téléviseur.</string>
-    <string name="wizard_restore_no">Non, continuez la configuration</string>
-    <string name="wizard_restore_yes">Oui, restaurer les paramètres</string>
 </resources>

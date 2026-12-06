@@ -147,10 +147,10 @@
     <string name="mode_dock">ډاک</string>
     <string name="mode_fixed_dock">ثابت ډاک</string>
     <string name="fixed_dock_overflow">د ثابت ډاک د ګاونډیو کتارونو مخکتنه</string>
+    <string name="mode_fixed_dock_desc">د سکرین په ښکته کې د ایپ قطارونو له لارې پورته یا ښکته حرکت وکړئ.</string>
     <string name="mode_carousel_desc">انتخاب ثابت پاتې کیږي - شبیهونه یې لاندې سکرول کوي</string>
     <string name="mode_grid_desc">په سکرین کې موجود ټول عکسونه - انتخاب حرکت کوي</string>
     <string name="mode_dock_desc">په ښکته کې فلوټینګ ډاک - ښکته په تیاره وال پیپر کې پراخیږي</string>
-    <string name="mode_fixed_dock_desc">د سکرین په ښکته کې د ایپ قطارونو له لارې پورته یا ښکته حرکت وکړئ.</string>
     <string name="section_elements">عناصر</string>
     <string name="section_names_label">د برخې نومونه</string>
     <string name="section_size">اندازه - قطارونه د اندازې + فاصلې اجازه ورکولو په څیر ډیری شبیهونه فټ کوي</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">د اپلیکیشن مینځپانګې مخکتنه فعاله کړئ</string>
     <string name="app_content_preview_desc">د روښانه شوي ایپ لخوا شریک شوي فلم او تلویزیون هنر وښایاست. ستاسو ټاکل شوی وال پیپر لیدل کیږي کله چې هیڅ مخکتنه شتون نلري.</string>
     <string name="wizard_content_preview_help">یوازې هغه ایپسونه چې د مینځپانګې مخکتنې ملاتړ کوي کولی شي د فلم او تلویزیون هنر کار وښیې کله چې روښانه شي. دا ډیمو نمونه هنري کار کاروي.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">په اتومات ډول بشپړ سکرین ته اوښتل</string>
     <string name="app_preview_auto_switch_disabled">بند</string>
     <string name="app_content_preview_trailers">ټریلرونه پلی کړئ</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">کاپي.</string>
     <string name="fire_home_guide_manual_copy">غوره شوي کمانډ ته لمس او ونیسئ ، بیا کاپي ټایپ کړئ.</string>
     <string name="fire_home_guide_finish">په تلویزیون کې، بشپړ شوی غوره کړئ. کله چې Couchy اجازه تایید کړي، خلاص Home on Fire غوره کړئ، د لاسرسي خدمت فعال کړئ، او د هدف ایپ په توګه Couchy Launcher غوره کړئ.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">د Couchy بیک اپ بحال کړئ؟</string>
+    <string name="wizard_restore_no">نه، د تنظیم کولو سره دوام ورکړئ</string>
+    <string name="wizard_restore_yes">هو، تنظیمات بحال کړئ</string>
     <string name="wizard_customize_title">تاسو څنګه غواړئ Couchy تنظیم کړئ؟</string>
     <string name="wizard_customize">زما لانچر تنظیم کړئ</string>
     <string name="wizard_use_defaults">د ډیفالټ ترتیبات وکاروئ</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
     <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
     <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
-    <string name="wizard_restore_no">نه، د تنظیم کولو سره دوام ورکړئ</string>
-    <string name="wizard_restore_yes">هو، تنظیمات بحال کړئ</string>
 </resources>

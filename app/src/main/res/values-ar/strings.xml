@@ -147,10 +147,10 @@
     <string name="mode_dock">رصيف</string>
     <string name="mode_fixed_dock">شريط تطبيقات ثابت</string>
     <string name="fixed_dock_overflow">معاينة الصفوف المجاورة لشريط التطبيقات الثابت</string>
+    <string name="mode_fixed_dock_desc">انتقل لأعلى أو لأسفل خلال صفوف التطبيقات الموجودة أسفل الشاشة.</string>
     <string name="mode_carousel_desc">يبقى التحديد ثابتًا — تتحرك الأيقونات أسفله</string>
     <string name="mode_grid_desc">جميع الأيقونات على الشاشة — التحديد هو الذي يتحرك</string>
     <string name="mode_dock_desc">رصيف عائم في الأسفل — الأسفل يوسع فوق خلفية ضبابية</string>
-    <string name="mode_fixed_dock_desc">انتقل لأعلى أو لأسفل خلال صفوف التطبيقات الموجودة أسفل الشاشة.</string>
     <string name="section_elements">العناصر</string>
     <string name="section_names_label">أسماء الأقسام</string>
     <string name="section_size">الحجم — كل صف يتسع لأكبر عدد من الأيقونات حسب الحجم + التباعد</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">تفعيل معاينة محتوى التطبيقات</string>
     <string name="app_content_preview_desc">عرض صور الأفلام والمسلسلات التي يشاركها التطبيق المحدد. تظل الخلفية المختارة ظاهرة عند عدم توفر معاينة.</string>
     <string name="wizard_content_preview_help">يمكن للتطبيقات التي تدعم معاينات المحتوى فقط عرض الأفلام والأعمال الفنية التلفزيونية عند تمييزها. يستخدم هذا العرض التوضيحي عينة من الأعمال الفنية.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">التبديل التلقائي إلى ملء الشاشة</string>
     <string name="app_preview_auto_switch_disabled">إيقاف</string>
     <string name="app_content_preview_trailers">تشغيل المقاطع الدعائية</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">منقول.</string>
     <string name="fire_home_guide_manual_copy">المس الأمر المحدد مع الاستمرار، ثم اضغط على \"نسخ\".</string>
     <string name="fire_home_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، اختر فتح Home on Fire، وقم بتمكين خدمة الوصول الخاصة به، وحدد Couchy Launcher باعتباره التطبيق المستهدف.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">هل تريد استعادة النسخة الاحتياطية Couchy؟</string>
+    <string name="wizard_restore_no">لا، تابع الإعداد</string>
+    <string name="wizard_restore_yes">نعم، استعادة الإعدادات</string>
     <string name="wizard_customize_title">كيف تريد إعداد Couchy؟</string>
     <string name="wizard_customize">تخصيص قاذفة بلدي</string>
     <string name="wizard_use_defaults">استخدم الإعدادات الافتراضية</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="wizard_restore_no">لا، تابع الإعداد</string>
-    <string name="wizard_restore_yes">نعم، استعادة الإعدادات</string>
 </resources>

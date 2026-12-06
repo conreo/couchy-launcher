@@ -147,10 +147,10 @@
     <string name="mode_dock">Dokk</string>
     <string name="mode_fixed_dock">Fikseeritud dokk</string>
     <string name="fixed_dock_overflow">Fikseeritud doki naaberridade eelvaade</string>
+    <string name="mode_fixed_dock_desc">Liikuge ekraani allosas olevate rakenduste ridade kaudu üles või alla.</string>
     <string name="mode_carousel_desc">Valik jääb fikseerituks – ikoonid kerivad selle all</string>
     <string name="mode_grid_desc">Kõik ekraanil olevad ikoonid — valik liigub</string>
     <string name="mode_dock_desc">Ujuvdokk allosas – allapoole laieneb üle ähmane tapeedi</string>
-    <string name="mode_fixed_dock_desc">Liikuge ekraani allosas olevate rakenduste ridade kaudu üles või alla.</string>
     <string name="section_elements">Elemendid</string>
     <string name="section_names_label">Sektsioonide nimed</string>
     <string name="section_size">Suurus — ridadesse mahub nii palju ikoone, kui suurus + vahekaugus lubab</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Luba rakenduse sisu eelvaade</string>
     <string name="app_content_preview_desc">Näidake esiletõstetud rakenduse jagatud filmide ja telesaadete kunstiteoseid. Teie valitud taustapilt jääb nähtavaks, kui eelvaade pole saadaval.</string>
     <string name="wizard_content_preview_help">Ainult sisu eelvaateid toetavad rakendused saavad esiletõstmisel näidata filmide ja telesaadete kunstiteoseid. See demo kasutab näidiskunstiteoseid.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automaatne täisekraanile lülitumine</string>
     <string name="app_preview_auto_switch_disabled">Väljas</string>
     <string name="app_content_preview_trailers">Mängi treilereid</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopeeritud.</string>
     <string name="fire_home_guide_manual_copy">Puudutage ja hoidke valitud käsku, seejärel puudutage Kopeeri.</string>
     <string name="fire_home_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Ava Home on Fire, lubage selle juurdepääsetavuse teenus ja valige sihtrakenduseks Couchy Launcher.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Kas taastada Couchy varukoopia?</string>
+    <string name="wizard_restore_no">Ei, jätka seadistamisega</string>
+    <string name="wizard_restore_yes">Jah, taasta seaded</string>
     <string name="wizard_customize_title">Kuidas soovite Couchy seadistada?</string>
     <string name="wizard_customize">Kohandage minu käivitajat</string>
     <string name="wizard_use_defaults">Kasutage vaikeseadeid</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
     <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
     <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
-    <string name="wizard_restore_no">Ei, jätka seadistamisega</string>
-    <string name="wizard_restore_yes">Jah, taasta seaded</string>
 </resources>

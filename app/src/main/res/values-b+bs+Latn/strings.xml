@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fiksna dok</string>
     <string name="fixed_dock_overflow">Pregled susjednih redova fiksne doke</string>
+    <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz redove aplikacija na dnu ekrana.</string>
     <string name="mode_carousel_desc">Izbor ostaje fiksan — ikone se pomeraju ispod njega</string>
     <string name="mode_grid_desc">Sve ikone koje se nalaze na ekranu — izbor se pomera</string>
     <string name="mode_dock_desc">Plutajuća dok na dnu — Dole se širi preko zamućene pozadine</string>
-    <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz redove aplikacija na dnu ekrana.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Nazivi sekcija</string>
     <string name="section_size">Veličina — redovi odgovaraju onoliko ikona koliko veličina + razmak dozvoljavaju</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Omogućite pregled sadržaja aplikacije</string>
     <string name="app_content_preview_desc">Prikaži filmske i TV slike koje dijeli istaknuta aplikacija. Vaša odabrana pozadina ostaje vidljiva kada pregled nije dostupan.</string>
     <string name="wizard_content_preview_help">Samo aplikacije koje podržavaju pregled sadržaja mogu prikazati filmske i TV slike kada su istaknute. Ovaj demo koristi uzorke ilustracije.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automatski prelazak na cijeli ekran</string>
     <string name="app_preview_auto_switch_disabled">Isključeno</string>
     <string name="app_content_preview_trailers">Pusti prikolice</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dodirnite i držite odabranu komandu, a zatim dodirnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na TV-u izaberite Gotovo. Kada Couchy potvrdi dozvolu, odaberite Otvori Home on Fire, omogućite njegovu uslugu pristupačnosti i odaberite Couchy Launcher kao ciljnu aplikaciju.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Vratiti Couchy sigurnosnu kopiju?</string>
+    <string name="wizard_restore_no">Ne, nastavite s postavljanjem</string>
+    <string name="wizard_restore_yes">Da, vrati postavke</string>
     <string name="wizard_customize_title">Kako biste željeli postaviti Couchy?</string>
     <string name="wizard_customize">Prilagodite moj pokretač</string>
     <string name="wizard_use_defaults">Koristi zadane postavke</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Vratite se na originalni pokretač TV-a</string>
     <string name="wizard_fire_confirm_home">Koji se pokretač otvara kada pritisnete tipku Home na daljinskom?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač TV-a.</string>
-    <string name="wizard_restore_no">Ne, nastavite s postavljanjem</string>
-    <string name="wizard_restore_yes">Da, vrati postavke</string>
 </resources>

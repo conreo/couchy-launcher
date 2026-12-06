@@ -147,10 +147,10 @@
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Festes Dock</string>
     <string name="fixed_dock_overflow">Zeilenvorschau am festen Dock</string>
+    <string name="mode_fixed_dock_desc">Navigieren Sie durch die App-Zeilen am unteren Bildschirmrand nach oben oder unten.</string>
     <string name="mode_carousel_desc">Auswahl bleibt fix — die Symbole scrollen darunter</string>
     <string name="mode_grid_desc">Alle Symbole auf dem Bildschirm — die Auswahl bewegt sich</string>
     <string name="mode_dock_desc">Schwebendes Dock unten — Runter erweitert über unscharfen Hintergrund</string>
-    <string name="mode_fixed_dock_desc">Navigieren Sie durch die App-Zeilen am unteren Bildschirmrand nach oben oder unten.</string>
     <string name="section_elements">Elemente</string>
     <string name="section_names_label">Abschnittsnamen</string>
     <string name="section_size">Größe — jede Zeile fasst so viele Symbole, wie Größe + Abstand erlauben</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">App-Inhaltsvorschau aktivieren</string>
     <string name="app_content_preview_desc">Zeigt Film- und Serienbilder der markierten App. Ohne Vorschau bleibt das gewählte Hintergrundbild sichtbar.</string>
     <string name="wizard_content_preview_help">Nur Apps, die Inhaltsvorschauen unterstützen, können Film- und TV-Artworks anzeigen, wenn sie hervorgehoben sind. Diese Demo verwendet Beispielgrafiken.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Automatisch zum Vollbild wechseln</string>
     <string name="app_preview_auto_switch_disabled">Aus</string>
     <string name="app_content_preview_trailers">Trailer abspielen</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopiert.</string>
     <string name="fire_home_guide_manual_copy">Berühren und halten Sie den ausgewählten Befehl und tippen Sie dann auf Kopieren.</string>
     <string name="fire_home_guide_finish">Wählen Sie auf dem Fernseher „Fertig“. Wenn Couchy die Berechtigung überprüft, wählen Sie „Home on Fire öffnen“, aktivieren Sie den Eingabehilfedienst und wählen Sie Couchy Launcher als Ziel-App aus.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Ein Couchy-Backup wiederherstellen?</string>
+    <string name="wizard_restore_no">Nein, fahren Sie mit der Einrichtung fort</string>
+    <string name="wizard_restore_yes">Ja, Einstellungen wiederherstellen</string>
     <string name="wizard_customize_title">Wie möchten Sie Couchy einrichten?</string>
     <string name="wizard_customize">Passen Sie meinen Launcher an</string>
     <string name="wizard_use_defaults">Verwenden Sie Standardeinstellungen</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
     <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
     <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
-    <string name="wizard_restore_no">Nein, fahren Sie mit der Einrichtung fort</string>
-    <string name="wizard_restore_yes">Ja, Einstellungen wiederherstellen</string>
 </resources>

@@ -147,10 +147,10 @@
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Fiksna dok</string>
     <string name="fixed_dock_overflow">Predogled sosednjih vrstic fiksnega doka</string>
+    <string name="mode_fixed_dock_desc">Pomaknite se navzgor ali navzdol po vrsticah aplikacij na dnu zaslona.</string>
     <string name="mode_carousel_desc">Izbira ostane nespremenjena — ikone se pomikajo pod njo</string>
     <string name="mode_grid_desc">Vse ikone na zaslonu — izbor se premika</string>
     <string name="mode_dock_desc">Plavajoča dok na dnu — navzdol se razširi čez zamegljeno ozadje</string>
-    <string name="mode_fixed_dock_desc">Pomaknite se navzgor ali navzdol po vrsticah aplikacij na dnu zaslona.</string>
     <string name="section_elements">Elementi</string>
     <string name="section_names_label">Imena razdelkov</string>
     <string name="section_size">Velikost — vrstice se prilegajo toliko ikon, kolikor dovoljujeta velikost in razmik</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">Omogoči predogled vsebine aplikacije</string>
     <string name="app_content_preview_desc">Pokaži filmsko in televizijsko umetniško delo, ki ga deli označena aplikacija. Vaše izbrano ozadje ostane vidno, ko predogled ni na voljo.</string>
     <string name="wizard_content_preview_help">Samo aplikacije, ki podpirajo predogled vsebine, lahko prikažejo slike filmov in TV, ko so označene. Ta predstavitev uporablja vzorčno umetniško delo.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">Samodejni preklop na celoten zaslon</string>
     <string name="app_preview_auto_switch_disabled">Izključeno</string>
     <string name="app_content_preview_trailers">Predvajaj napovednike</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">Kopirano.</string>
     <string name="fire_home_guide_manual_copy">Dotaknite se izbranega ukaza in ga pridržite, nato tapnite Kopiraj.</string>
     <string name="fire_home_guide_finish">Na televizorju izberite Končano. Ko Couchy preveri dovoljenje, izberite Odpri Home on Fire, omogočite njegovo storitev dostopnosti in izberite Couchy Launcher kot ciljno aplikacijo.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">Obnoviti varnostno kopijo Couchy?</string>
+    <string name="wizard_restore_no">Ne, nadaljuj z nastavitvijo</string>
+    <string name="wizard_restore_yes">Da, obnovi nastavitve</string>
     <string name="wizard_customize_title">Kako želite nastaviti Couchy?</string>
     <string name="wizard_customize">Prilagodite moj zaganjalnik</string>
     <string name="wizard_use_defaults">Uporabite privzete nastavitve</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">Vrnite se na prvotni zaganjalnik televizorja</string>
     <string name="wizard_fire_confirm_home">Kateri zaganjalnik se odpre, ko na daljinskem upravljalniku pritisnete gumb Domov?</string>
     <string name="wizard_fire_return_stock_help">Odprite Home on Fire in onemogočite Replace Home, če želite uporabiti originalni zaganjalnik televizorja.</string>
-    <string name="wizard_restore_no">Ne, nadaljuj z nastavitvijo</string>
-    <string name="wizard_restore_yes">Da, obnovi nastavitve</string>
 </resources>

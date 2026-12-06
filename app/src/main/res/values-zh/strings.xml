@@ -147,10 +147,10 @@
     <string name="mode_dock">停靠栏</string>
     <string name="mode_fixed_dock">固定停靠栏</string>
     <string name="fixed_dock_overflow">固定停靠栏相邻行的显示范围</string>
+    <string name="mode_fixed_dock_desc">在屏幕底部的应用程序行中向上或向下移动。</string>
     <string name="mode_carousel_desc">选中项保持固定 — 图标在其下方滚动</string>
     <string name="mode_grid_desc">所有图标显示在屏幕内 — 选中项移动</string>
     <string name="mode_dock_desc">底部浮动停靠栏 — 按下键展开到模糊壁纸上方</string>
-    <string name="mode_fixed_dock_desc">在屏幕底部的应用程序行中向上或向下移动。</string>
     <string name="section_elements">元素</string>
     <string name="section_names_label">分类名称</string>
     <string name="section_size">大小 — 每行显示尽可能多的图标</string>
@@ -192,7 +192,7 @@
     <string name="aerial_src_all">全部</string>
     <string name="aerial_src_apple">Apple</string>
     <string name="aerial_src_amazon">Amazon</string>
-    <string name="aerial_src_community" comment="Aerial wallpaper collection name. The number identifies one of the community collections. Preserve %1$d.">社区 %1$d</string>
+    <string name="aerial_src_community">社区 %1$d</string>
     <string name="color_gradient">颜色渐变</string>
     <string name="preset_label">颜色预设</string>
     <string name="pick_video">选择视频…</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">启用应用内容预览</string>
     <string name="app_content_preview_desc">显示当前高亮应用分享的影视图片。没有预览时，仍显示所选壁纸。</string>
     <string name="wizard_content_preview_help">只有支持内容预览的应用程序才能在突出显示时显示电影和电视艺术作品。该演示使用示例图稿。</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">自动切换到全屏</string>
     <string name="app_preview_auto_switch_disabled">关闭</string>
     <string name="app_content_preview_trailers">播放预告片</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">已复制。</string>
     <string name="fire_home_guide_manual_copy">触摸并按住所选命令，然后点击复制。</string>
     <string name="fire_home_guide_finish">在电视上，选择“完成”。当Couchy验证权限后，选择打开Home on Fire，启用其无障碍服务，并选择Couchy Launcher作为目标应用程序。</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">恢复Couchy备份？</string>
+    <string name="wizard_restore_no">否，继续设置</string>
+    <string name="wizard_restore_yes">是的，恢复设置</string>
     <string name="wizard_customize_title">您想如何设置Couchy？</string>
     <string name="wizard_customize">自定义我的启动器</string>
     <string name="wizard_use_defaults">使用默认设置</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">返回电视原来的启动器</string>
     <string name="wizard_fire_confirm_home">当您按下遥控器上的“主页”按钮时会打开哪个启动器？</string>
     <string name="wizard_fire_return_stock_help">打开Home on Fire并禁用Replace Home以使用电视的原始启动器。</string>
-    <string name="wizard_restore_no">否，继续设置</string>
-    <string name="wizard_restore_yes">是的，恢复设置</string>
 </resources>

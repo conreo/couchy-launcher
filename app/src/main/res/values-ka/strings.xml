@@ -147,10 +147,10 @@
     <string name="mode_dock">დოკი</string>
     <string name="mode_fixed_dock">ფიქსირებული დოკი</string>
     <string name="fixed_dock_overflow">ფიქსირებული დოკის მეზობელი რიგების გადახედვა</string>
+    <string name="mode_fixed_dock_desc">გადაიტანეთ ზევით ან ქვევით აპების რიგებში ეკრანის ბოლოში.</string>
     <string name="mode_carousel_desc">შერჩევა ფიქსირებული რჩება - ხატები გადაადგილდებიან მის ქვეშ</string>
     <string name="mode_grid_desc">ეკრანზე განთავსებული ყველა ხატულა — შერჩევა მოძრაობს</string>
     <string name="mode_dock_desc">მცურავი დოკი ბოლოში — ქვევით ფართოვდება ბუნდოვან ფონზე</string>
-    <string name="mode_fixed_dock_desc">გადაიტანეთ ზევით ან ქვევით აპების რიგებში ეკრანის ბოლოში.</string>
     <string name="section_elements">ელემენტები</string>
     <string name="section_names_label">განყოფილებების სახელები</string>
     <string name="section_size">ზომა - რიგები ერგება იმდენ ხატს, რამდენიც ზომა + ინტერვალი საშუალებას იძლევა</string>
@@ -387,6 +387,7 @@
     <string name="app_content_preview_toggle">აპლიკაციის კონტენტის გადახედვის ჩართვა</string>
     <string name="app_content_preview_desc">მონიშნული აპის მიერ გაზიარებული ფილმებისა და სატელევიზიო ნამუშევრების ჩვენება. თქვენი არჩეული ფონი ხილული რჩება მაშინ, როცა წინასწარი გადახედვა არ არის ხელმისაწვდომი.</string>
     <string name="wizard_content_preview_help">მხოლოდ აპებს, რომლებიც მხარს უჭერენ კონტენტის გადახედვას, შეუძლიათ აჩვენონ ფილმები და სატელევიზიო ნამუშევრები, როდესაც მონიშნულია. ეს დემო იყენებს ნამუშევრების ნიმუშს.</string>
+    <!-- Settings control: switch to a full-screen app preview after inactivity. -->
     <string name="app_preview_full_screen_auto_switch">სრულ ეკრანზე ავტომატური გადართვა</string>
     <string name="app_preview_auto_switch_disabled">გამორთულია</string>
     <string name="app_content_preview_trailers">ითამაშეთ თრეილერები</string>
@@ -618,7 +619,10 @@
     <string name="fire_home_guide_copied">კოპირებულია.</string>
     <string name="fire_home_guide_manual_copy">ხანგრძლივად შეეხეთ არჩეულ ბრძანებას, შემდეგ შეეხეთ კოპირებას.</string>
     <string name="fire_home_guide_finish">ტელევიზორში აირჩიეთ შესრულებულია. როდესაც Couchy დაადასტურებს ნებართვას, აირჩიეთ გახსნა Home on Fire, ჩართეთ მისი ხელმისაწვდომობის სერვისი და აირჩიეთ Couchy Launcher, როგორც სამიზნე აპლიკაცია.</string>
+    <!-- Setup wizard -->
     <string name="wizard_restore_title">გსურთ Couchy-ის სარეზერვო ასლის აღდგენა?</string>
+    <string name="wizard_restore_no">არა, გააგრძელეთ დაყენება</string>
+    <string name="wizard_restore_yes">დიახ, აღადგინეთ პარამეტრები</string>
     <string name="wizard_customize_title">როგორ გსურთ Couchy-ის დაყენება?</string>
     <string name="wizard_customize">ჩემი გამშვების მორგება</string>
     <string name="wizard_use_defaults">გამოიყენეთ ნაგულისხმევი პარამეტრები</string>
@@ -639,6 +643,4 @@
     <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
     <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
     <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
-    <string name="wizard_restore_no">არა, გააგრძელეთ დაყენება</string>
-    <string name="wizard_restore_yes">დიახ, აღადგინეთ პარამეტრები</string>
 </resources>
