@@ -48,6 +48,12 @@
     <string name="toast_no_store">એપ સ્ટોર ઉપલબ્ધ નથી — એપને મેન્યુઅલી ઇન્સ્ટોલ કરો</string>
     <string name="toast_no_picker">કોઈ ફાઇલ પીકર એપ્લિકેશન ઉપલબ્ધ નથી</string>
     <!-- Settings: main -->
+    <string name="settings_title">સેટિંગ્સ</string>
+    <string name="group_content">સામગ્રી</string>
+    <string name="group_appearance">દેખાવ</string>
+    <string name="group_system">સિસ્ટમ</string>
+    <string name="item_app">એપ્લિકેશન્સ</string>
+    <string name="item_app_sub">કોઈપણ એપ્લિકેશન લોંચ કરો, તેનું માહિતી પૃષ્ઠ ખોલો</string>
     <string name="remote_buttons">દૂરસ્થ બટનો</string>
     <string name="remote_buttons_description">શૉર્ટકટ્સ સેટ કરો જે સમગ્ર એપ પર કામ કરે છે.</string>
     <string name="remote_enable">રિમોટ બટન મેપિંગ સક્ષમ કરો</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">વેન્ડર બટન %1$s</string>
     <string name="remote_capture_timeout">આ બટન મળ્યું નથી. બીજું બટન અજમાવો અથવા વિક્રેતા બટનો માટે ADB તપાસો.</string>
     <string name="remote_restore_debugging">વિક્રેતા બટનો માટે નેટવર્ક ADB ડિબગીંગ</string>
-    <string name="update_run_customization_wizard">અપડેટ પછી કસ્ટમાઇઝેશન વિઝાર્ડ ચલાવો</string>
-    <string name="settings_title">સેટિંગ્સ</string>
-    <string name="group_content">સામગ્રી</string>
-    <string name="group_appearance">દેખાવ</string>
-    <string name="group_system">સિસ્ટમ</string>
-    <string name="item_app">એપ્લિકેશન્સ</string>
-    <string name="item_app_sub">કોઈપણ એપ્લિકેશન લોંચ કરો, તેનું માહિતી પૃષ્ઠ ખોલો</string>
     <string name="item_launcher_settings">લૉન્ચર સેટિંગ્સ</string>
     <string name="item_launcher_settings_sub">ભાષા, સાચવો અને તમારું સેટઅપ પુનઃસ્થાપિત કરો</string>
     <string name="item_android_settings">Android સેટિંગ્સ</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">આઇકન લાઇબ્રેરી લોડ કરી રહ્યું છે...</string>
     <string name="icon_library_unavailable">આઇકન લાઇબ્રેરી ખોલી શકાઈ નથી.</string>
     <string name="update_bell">Couchy અપડેટ ઉપલબ્ધ છે</string>
+    <string name="update_run_customization_wizard">અપડેટ પછી કસ્ટમાઇઝેશન વિઝાર્ડ ચલાવો</string>
     <string name="update_title">અપડેટ ઉપલબ્ધ છે</string>
     <string name="update_release_notes">પ્રકાશન નોંધો</string>
     <string name="update_release_notes_missing">પ્રકાશન નોંધો અનુપલબ્ધ છે.</string>
