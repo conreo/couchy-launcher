@@ -19,10 +19,10 @@ internal fun FillDialogWindow() {
 }
 
 @Composable
-internal fun PositionDialogAboveKeyboard() {
+internal fun PositionDialogAboveKeyboard(resizeForKeyboard: Boolean = true) {
     val window = (LocalView.current.parent as? DialogWindowProvider)?.window
     val topPadding = with(LocalDensity.current) { 24.dp.roundToPx() }
-    DisposableEffect(window, topPadding) {
+    DisposableEffect(window, topPadding, resizeForKeyboard) {
         if (window != null) {
             val originalGravity = window.attributes.gravity
             val originalY = window.attributes.y
@@ -31,9 +31,14 @@ internal fun PositionDialogAboveKeyboard() {
                 gravity = Gravity.TOP or Gravity.CENTER_HORIZONTAL
                 y = topPadding
             }
+            val keyboardAdjustment = if (resizeForKeyboard) {
+                WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE
+            } else {
+                WindowManager.LayoutParams.SOFT_INPUT_ADJUST_NOTHING
+            }
             window.setSoftInputMode(
                 (originalSoftInputMode and WindowManager.LayoutParams.SOFT_INPUT_MASK_ADJUST.inv()) or
-                    WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE,
+                    keyboardAdjustment,
             )
             onDispose {
                 window.attributes = window.attributes.apply {

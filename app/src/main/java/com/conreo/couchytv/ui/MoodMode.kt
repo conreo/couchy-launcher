@@ -147,6 +147,8 @@ internal fun MoodPicker(
     onDismiss: () -> Unit,
 ) {
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
+        // Keep the search at the top while the TV keyboard covers the lower grid rows.
+        PositionDialogAboveKeyboard(resizeForKeyboard = false)
         Surface(shape = RoundedCornerShape(24.dp), modifier = Modifier.fillMaxWidth(.88f)) {
             Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 SettingsTitle(stringResource(R.string.mood_selector))
