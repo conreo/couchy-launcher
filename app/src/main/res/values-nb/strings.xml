@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store ikke tilgjengelig – installer appen manuelt</string>
     <string name="toast_no_picker">Ingen filvelger-app tilgjengelig</string>
     <!-- Settings: main -->
+    <string name="settings_title">Innstillinger</string>
+    <string name="group_content">Innhold</string>
+    <string name="group_appearance">Utseende</string>
+    <string name="group_system">System</string>
+    <string name="item_app">Apper</string>
+    <string name="item_app_sub">Start en hvilken som helst app, åpne informasjonssiden</string>
     <string name="remote_buttons">Fjernkontrollknapper</string>
     <string name="remote_buttons_description">Angi snarveier som fungerer på tvers av apper.</string>
     <string name="remote_enable">Aktiver kartlegging av ekstern knapp</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Leverandørknapp %1$s</string>
     <string name="remote_capture_timeout">Denne knappen ble ikke oppdaget. Prøv en annen knapp eller sjekk ADB for leverandørknapper.</string>
     <string name="remote_restore_debugging">Nettverk ADB feilsøking for leverandørknapper</string>
-    <string name="update_run_customization_wizard">Kjør tilpasningsveiviseren etter oppdateringen</string>
-    <string name="settings_title">Innstillinger</string>
-    <string name="group_content">Innhold</string>
-    <string name="group_appearance">Utseende</string>
-    <string name="group_system">System</string>
-    <string name="item_app">Apper</string>
-    <string name="item_app_sub">Start en hvilken som helst app, åpne informasjonssiden</string>
     <string name="item_launcher_settings">Launcher-innstillinger</string>
     <string name="item_launcher_settings_sub">Språk, lagre og gjenopprett oppsettet ditt</string>
     <string name="item_android_settings">Android-innstillinger</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Laster inn ikonbibliotek …</string>
     <string name="icon_library_unavailable">Ikonbiblioteket kunne ikke åpnes.</string>
     <string name="update_bell">Couchy oppdatering tilgjengelig</string>
+    <string name="update_run_customization_wizard">Kjør tilpasningsveiviseren etter oppdateringen</string>
     <string name="update_title">Oppdatering tilgjengelig</string>
     <string name="update_release_notes">Utgivelsesnotater</string>
     <string name="update_release_notes_missing">Versjonsnotater er utilgjengelige.</string>
