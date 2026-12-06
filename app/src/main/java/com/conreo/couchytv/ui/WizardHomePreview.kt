@@ -72,10 +72,8 @@ import kotlinx.coroutines.withContext
 internal fun WizardHomePreview(
     config: LauncherConfig, apps: List<AppEntry>, step: WizardStage, isAppLocked: (String) -> Boolean,
 ) {
-    if (step == WizardStage.Content) {
-        WizardContentPreviewDemo(config)
-        return
-    }
+    val contentStep = step == WizardStage.Content
+    val showDemoBackdrops = contentStep && config.appContentPreviewEnabled
     val context = LocalContext.current
     val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
     val dock = config.layout.isDockLayout()
@@ -83,8 +81,9 @@ internal fun WizardHomePreview(
     val dockApps = remember(rows, config.dockOrder) { appsInDockOrder(rows, config.dockOrder) }
     val focusedApp = (if (dock) dockApps.firstOrNull() else rows.firstOrNull()?.second?.firstOrNull())
         ?.takeUnless { isAppLocked(it.pkg) }
-    val art by produceState<ImageBitmap?>(null, config.appContentPreviewEnabled, focusedApp?.pkg) {
+    val liveArt by produceState<ImageBitmap?>(null, contentStep, config.appContentPreviewEnabled, focusedApp?.pkg) {
         value = null
+        if (contentStep) return@produceState
         val app = focusedApp ?: return@produceState
         if (!config.appContentPreviewEnabled || !TopShelf.hasPermission(context)) return@produceState
         value = withContext(Dispatchers.IO) {
@@ -95,6 +94,7 @@ internal fun WizardHomePreview(
             catch (_: Exception) { null }
         }
     }
+    val art = liveArt.takeUnless { contentStep }
     val media by rememberWizardWallpaper(config)
     val video by produceState<String?>(null, config.useBuiltinAerials, config.builtinSource, config.aerialQuality,
         config.useVideoWallpaper, config.videoUri, config.videoUris, config.videoFolderUri, config.indexedVideoFiles, config.smbSetup) {
@@ -125,6 +125,7 @@ internal fun WizardHomePreview(
         WizardStage.Apps -> R.string.menu_reorder
         WizardStage.Status -> R.string.item_statusbar
         WizardStage.Weather -> R.string.item_weather
+        WizardStage.Content -> R.string.app_content_preview
         WizardStage.SmartHome -> R.string.smart_home
         WizardStage.Widgets -> R.string.widgets
         else -> R.string.wizard_review_backup
@@ -155,10 +156,15 @@ internal fun WizardHomePreview(
             val corner = CORNER_RADII[config.cornerRadius.coerceIn(CORNER_RADII.indices)] * previewScale
             val ring = APP_FOCUS_RING_WIDTHS[config.focusRingWidth.coerceIn(APP_FOCUS_RING_WIDTHS.indices)]
             val selectedVideo = video
-            if (art == null && selectedVideo != null) {
-                VideoWallpaper(selectedVideo, coverBrush = wallpaper, glassActive = false, coverArtwork = media,
-                    remoteCache = config.useBuiltinAerials, useTextureSurface = true)
-            } else (art ?: media)?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+            when {
+                showDemoBackdrops -> WizardContentPreviewBackdrops()
+                art != null -> Image(art, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+                selectedVideo != null -> VideoWallpaper(
+                    selectedVideo, coverBrush = wallpaper, glassActive = false, coverArtwork = media,
+                    remoteCache = config.useBuiltinAerials, useTextureSurface = true,
+                )
+                else -> media?.let { Image(it, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop) }
+            }
             scrim?.let { Box(Modifier.fillMaxSize().background(it)) }
             Column(Modifier.fillMaxSize().padding(padding), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 if (config.showStatusBar || step in listOf(WizardStage.Status, WizardStage.Weather, WizardStage.SmartHome)) {

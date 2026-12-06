@@ -98,6 +98,7 @@ data class LauncherConfig(
     val moodSelection: String = "",
     val moodMuted: Boolean = true,
     val moodSearchQuery: String = "",
+    val remoteButtons: RemoteButtonSettings = RemoteButtonSettings(),
     /** wrap the status-bar icons in the same glass panel as dock mode */
     val statusBarGlass: Boolean = true,
     /** index into DATE_FORMATS; 0 = no date shown */

@@ -84,6 +84,11 @@ internal class LocalAdb private constructor(
         }
     }
 
+    /** Stream this TV's raw remote events over its existing authorized local connection. */
+    suspend fun monitorRemoteInput(onLine: (String) -> Unit) = authenticated(null) { session, remoteMax ->
+        session.monitorRemoteInput(remoteMax, onLine)
+    }
+
     /** Request a normal Android reboot on the same TV over the authenticated local transport. */
     suspend fun reboot(): Boolean = authenticated(operationTimeoutMs) { session, _ ->
         session.reboot(operationTimeoutMs).also {
@@ -92,9 +97,11 @@ internal class LocalAdb private constructor(
     }
 
     private suspend fun <T> authenticated(
-        operationBudget: Long,
+        operationBudget: Long?,
         operation: (AdbSession, Int) -> T,
-    ): T = withTimeout(CONNECT_TIMEOUT_MS.toLong() + authTimeoutMs + operationBudget + TIMEOUT_HEADROOM_MS) {
+    ): T = withTimeout(
+        operationBudget?.let { CONNECT_TIMEOUT_MS + authTimeoutMs + it + TIMEOUT_HEADROOM_MS } ?: Long.MAX_VALUE,
+    ) {
         withContext(Dispatchers.IO) {
             // Cancel blocked reads without leaving a detached worker.
             suspendCancellableCoroutine { continuation ->
@@ -269,29 +276,61 @@ private class AdbSession(
         val marker = "__COUCHY_EXIT_${UUID.randomUUID().toString().replace("-", "")}:"
         // Run in a subshell so an explicit exit or shell state change cannot skip the exit marker.
         val script = "(\n$command\n)\n__couchy_exit=\$?\nprintf '\\n${marker}%s\\n' \"\$__couchy_exit\""
+        val response = ByteArrayOutputStream()
+        streamShell(script, remoteMax, localId, operationDeadline) { payload ->
+            if (response.size() + payload.size > MAX_RESPONSE_BYTES)
+                throw IOException("Local ADB response exceeds the output limit")
+            response.write(payload)
+        }
+        return parseResult(response.toString("UTF-8"), marker)
+    }
+
+    fun monitorRemoteInput(remoteMax: Int, onLine: (String) -> Unit) {
+        val line = ByteArrayOutputStream()
+        var oversized = false
+        streamShell("exec getevent -l", remoteMax, 1, Long.MAX_VALUE) { payload ->
+            for (byte in payload) {
+                if (byte == '\n'.code.toByte()) {
+                    if (!oversized) onLine(line.toString("UTF-8").trimEnd('\r'))
+                    line.reset()
+                    oversized = false
+                } else if (line.size() < 512) {
+                    line.write(byte.toInt())
+                } else {
+                    oversized = true
+                }
+            }
+        }
+        throw IOException("Local ADB remote input ended")
+    }
+
+    private fun streamShell(
+        script: String,
+        remoteMax: Int,
+        localId: Int,
+        operationDeadline: Long,
+        onChunk: (ByteArray) -> Unit,
+    ) {
         val service = ("shell:" + script + '\u0000').toByteArray(Charsets.UTF_8)
         if (service.size > remoteMax) throw IOException("Command exceeds this ADB daemon's service limit")
         send(AdbWire.OPEN, localId, 0, service)
-        val opened = readForShell(operationDeadline, localId)
+        val opened = readForShell(minOf(operationDeadline, deadline(15_000)), localId)
         if (opened.command != AdbWire.OKAY || opened.arg0 == 0 || opened.arg1 != localId || opened.payload.isNotEmpty())
             throw IOException("Local ADB shell service was refused")
         val remoteId = opened.arg0
-        val response = ByteArrayOutputStream()
         while (true) {
             val packet = readForShell(operationDeadline, localId)
             if (packet.arg0 != remoteId || packet.arg1 != localId)
                 throw IOException("Local ADB shell stream did not match")
             when (packet.command) {
                 AdbWire.WRTE -> {
-                    if (response.size() + packet.payload.size > MAX_RESPONSE_BYTES)
-                        throw IOException("Local ADB response exceeds the output limit")
-                    response.write(packet.payload)
+                    onChunk(packet.payload)
                     send(AdbWire.OKAY, localId, remoteId)
                 }
                 AdbWire.CLSE -> {
                     if (packet.payload.isNotEmpty()) throw IOException("Invalid local ADB close packet")
                     send(AdbWire.CLSE, localId, remoteId)
-                    return parseResult(response.toString("UTF-8"), marker)
+                    return
                 }
                 else -> throw IOException("Unexpected local ADB shell packet")
             }

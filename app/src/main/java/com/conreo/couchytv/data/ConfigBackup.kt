@@ -86,6 +86,7 @@ object ConfigBackup {
                     (spec.homeDevices == null || (spec.kind == WidgetKind.SmartHome && spec.homeDevices.isValid())) &&
                     (if (spec.kind == WidgetKind.HomeCamera) spec.camera?.isValid() == true else spec.camera == null)
             })
+            require(config.remoteButtons.valid())
             require(config.weatherLat.isFinite() && config.weatherLon.isFinite())
         }
         val password = fields["smbPassword"]?.takeUnless { it is JsonNull }?.let {

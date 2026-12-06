@@ -4,7 +4,7 @@
 
 ## Update Couchy
 
-The GitHub build checks for updates automatically. To check immediately, open **Settings → Check for updates**, above **About**. **Update** downloads the APK and opens Android’s installer. **Later** dismisses the prompt for that version. Select the bell in the tray to reopen it and the circled information button to read the release notes. Android may ask you to approve Couchy as an install source.
+The GitHub build checks when Couchy starts and schedules a background check every six hours. Android may defer background checks. To check immediately, open **Settings → Check for updates**, above **About**. **Update** downloads the APK and opens Android’s installer. To start the customization wizard after installation, check **Run customization wizard after the update**. **Later** dismisses the prompt for that version. Select the bell in the tray to reopen it and the circled information button to read the release notes. Android may ask you to approve Couchy as an install source.
 
 In **Settings → About → Update channel**, use Left and Right to select **Stable** or **Beta**. Stable follows stable releases. Beta also offers prereleases and can receive a newer stable build. Switching channels does not downgrade an already installed build.
 
@@ -21,6 +21,8 @@ In **Settings → About → Update channel**, use Left and Right to select **Sta
 | **Restart** | Reboots the TV through authorized local ADB |
 
 **Android settings** in the main Couchy Settings opens the system settings directly.
+
+Use **Settings → Remote buttons** to assign supported Android actions to a remote button. [Configure remote buttons](Remote-Buttons.md)
 
 ## Troubleshoot by symptom
 

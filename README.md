@@ -45,6 +45,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
 - **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Cinemeta looks up higher-quality artwork and missing trailers without an API key or access token. TMDB is an optional fallback. Play MP4 and live HLS directly and choose a subtitle language. [Set up App Content Preview](#app-content-preview).
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
+- **Remote button mapping** assigns different actions to a single click, double click, and press and hold. Map named buttons to apps, Mood presets or searches, launcher features, and Android actions. [Set up remote buttons](#remote-buttons).
 - **Widgets** - pin weather, network, App content preview, Smart home, cameras, photos, or VPN in Grid or Dock view. [Set up widgets](#widgets).
 - **Save & load** your full configuration — categories, layout, wallpaper, and all settings - as a JSON file.
 - **72 languages** - The launcher supports both right-to-left (RTL) and left-to-right (LTR) orientation based on the selected language. Arabic, Hebrew, Persian, Urdu, and Pashto mirror the interface, menus, dialogs, and D-pad controls. English and other LTR languages use left-to-right orientation. Choose a language in **Settings → Launcher settings → Language**, or select **System default** to follow your TV.
@@ -138,23 +139,23 @@ The wizard starts in the TV’s system language. Keep **System language** or sel
 
 - **Restore settings** loads a local backup or your latest Couchy backup in Telegram Saved Messages. After any required sign-in and permission review, continue to the Home launcher step.
 - **Use default settings** goes straight to the Home launcher step.
-- **Customize my launcher** lets you choose layout and Display options, wallpaper, app order, tray shortcuts, weather, app content preview, Smart home, and widgets. The mini home preview carries your choices forward. The app content preview step uses bundled sample movie artwork. Widgets show live content after setup.
+- **Customize my launcher** lets you choose layout and Display options, wallpaper, app order, tray shortcuts, weather, app content preview, Smart home, and widgets. The mini home preview carries your choices forward. The app content preview step uses the shared Home preview. The toggle switches between your selected wallpaper and rotating sample artwork. Widgets show live content after setup.
 
 In the **Status bar** step, select **Show weather** to open weather setup. Turn it on to choose the location source, find a city, select Celsius or Fahrenheit, and set what the tray shows. Press **Next** to save the choices and continue. The wizard also offers an optional local or Telegram backup before Home setup. Use **Back** to revisit your choices. [Illustrated setup guide](docs/wiki/Install-and-Setup.md#complete-the-wizard)
 
 ### Android TV and Google TV setup
 
-Use **Use Couchy as Home** in the final wizard step to set Couchy as the device’s Home launcher. If the wizard asks for debugging, use its buttons to open Android settings. To reveal **Developer options**, select **Android TV OS build** seven times under **Settings → System → About** (on some TVs, **Settings → Device Preferences → About**). Then enable **USB debugging** and follow the wizard’s prompts. After the switch is verified, press **Home** on the remote. See [Set or switch the Home launcher](#set-or-switch-the-home-launcher) for switching back and troubleshooting.
+Use **Use Couchy as Home** in the Home launcher step to set Couchy as the device’s Home launcher. If the wizard asks for debugging, use its buttons to open Android settings. To reveal **Developer options**, select **Android TV OS build** seven times under **Settings → System → About** (on some TVs, **Settings → Device Preferences → About**). Then enable **USB debugging** and follow the wizard’s prompts. After Home setup, the final **Remote buttons** step lets you add mappings or continue with **Done**. If Couchy then asks you to confirm the new Home launcher, press **Home** on the remote. See [Set or switch the Home launcher](#set-or-switch-the-home-launcher) for switching back and troubleshooting.
 
 ### Fire TV setup
 
 Fire TV uses **Home on Fire** to redirect the remote’s Home button to Couchy.
 
-On compatible Fire OS 7 and 8 devices, Couchy's final setup step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+On compatible Fire OS 7 and 8 devices, Couchy’s Home launcher step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
 
 Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
 
-In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote's Home button to Couchy. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote’s Home button to Couchy. Return to Couchy to complete the final **Remote buttons** step. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
 
 Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
 
@@ -164,7 +165,7 @@ The GitHub APK uses this fork’s release signing key. Before switching from an 
 
 ### In-app updates
 
-Starting with 1.1.1, the GitHub APK checks for updates on launch and every six hours while Couchy Home is open. Choose **Update** to download and open Android’s installer, or **Later** to dismiss that version’s prompt. Select the bell in the status bar to reopen it. To check immediately, open **Settings → Check for updates**, just above **About**. Android may ask you to allow installs from Couchy and confirm the installation. The GitHub updater checks the APK checksum and requires the same signing key as the installed app.
+The GitHub APK checks at launch and schedules a background check every six hours. Android can defer the check until the TV is available and connected. Choose **Update** to download and open Android’s installer, or **Later** to dismiss that version’s prompt. To start the customization wizard after installing the update, check **Run customization wizard after the update**. Select the bell in the status bar to reopen it. To check immediately, open **Settings → Check for updates**, just above **About**. Android may ask you to allow installs from Couchy and confirm the installation. The GitHub updater checks the APK checksum and requires the same signing key as the installed app.
 
 Open **Settings → About → Update channel** to choose **Stable** or **Beta**. Stable is the default and follows releases from the main branch. Beta also offers prereleases from **Development**, and both channels receive a newer stable release. Switching back to Stable waits for a newer stable build compatible with Android's upgrade rules.
 
@@ -281,6 +282,14 @@ When weather is enabled, Open-Meteo is the primary forecast provider. If the for
 3. Open **Settings → Wallpaper** and choose **Pick a photo**, **Pick a video**, or the **Pick a folder** option beneath either one. Select **SMB storage**, then your connection name. Browse the thumbnails and check the files you want, or open a folder and choose **Use this folder**. Couchy shuffles the selected media and plays video wallpapers muted.
 
 Local and Telegram backups include the SMB setup, saved password, and wallpaper selection. Treat backup files as sensitive. Couchy checks the connection after restore and offers to reconnect if the saved credentials no longer work or an older backup did not include the password. Couchy connects to SMB 2.0.2 or 2.1 shares.
+
+## Remote buttons
+
+Open **Settings → Remote buttons** or use the final setup wizard step. Turn on **Enable remote button mapping** and follow the Accessibility prompt. On Android versions that restrict Accessibility for sideloaded apps, Couchy can prepare access through authorized local ADB. If prompted, enable USB debugging and the TV’s network ADB option, authorize Couchy, then enable **Couchy remote buttons** in Android Accessibility settings.
+
+Choose **Add button**, press and release the remote button, and keep or edit its name before choosing **Add**. Select the circled **1**, circled **2**, or timer on its row to assign a single click, double click, or press and hold. Choose an app, a Mood preset or saved search, Weather, Smart home, Launcher settings, Android settings, or an item in **Android actions**. Restart and Turn off require authorized ADB. Some buttons depend on firmware support and can be captured through **Vendor buttons via ADB**, which may also let the TV perform the button’s original action.
+
+On supported TVs, **Android actions → TV Inputs** opens the input picker even when its status bar icon is hidden. Button names and assignments are included in Couchy backups. Accessibility authorization is handled on the destination TV. [Remote buttons user guide](docs/wiki/Remote-Buttons.md)
 
 ## TV inputs
 

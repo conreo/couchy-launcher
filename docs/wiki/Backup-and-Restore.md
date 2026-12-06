@@ -30,6 +30,6 @@ To restore an older Telegram backup, save the older file from Saved Messages and
 
 ### What carries over
 
-Backups include configuration such as app order, section names and icons, appearance, language, weather, widget slots, Smart home favorites and camera workflows, and supported service settings. They can also include saved SMB passwords and the configured TMDB key. Keep backup files private. Couchy can test restored SMB credentials and offer to reconnect.
+Backups include configuration such as app order, section names and icons, appearance, language, weather, widget slots, Smart home favorites and camera workflows, remote button names and assignments, and supported service settings. They can also include saved SMB passwords and the configured TMDB key. Keep backup files private. Couchy can test restored SMB credentials and offer to reconnect. For enabled remote mappings, it checks whether the destination TV has the required Accessibility access and prompts if needed. [Remote buttons](Remote-Buttons.md)
 
 Install the same apps and icon packs on the new TV. Bring over any media files or custom artwork you still need, and reselect them if their locations changed. Home Assistant and Telegram credentials, system Home choice, Android permission grants, and the parental PIN and locks are device-local.

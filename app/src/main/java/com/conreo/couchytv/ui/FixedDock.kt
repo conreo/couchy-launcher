@@ -81,6 +81,7 @@ internal fun FixedDockArea(
     page: Int,
     onPage: (Int) -> Unit,
     firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     widgets: (@Composable () -> Unit)?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
@@ -104,6 +105,15 @@ internal fun FixedDockArea(
         LaunchedEffect(page, currentPage) {
             if (page != currentPage) onPage(currentPage)
         }
+        LaunchedEffect(uninstallFocus, apps, columns, currentPage, intro) {
+            val target = uninstallFocus ?: return@LaunchedEffect
+            if (!intro) return@LaunchedEffect
+            val index = apps.indexOfFirst { it.pkg == target.position.packageName }
+            if (index < 0) return@LaunchedEffect
+            focusColumn = index % columns
+            val targetPage = index / columns
+            if (currentPage != targetPage) onPage(targetPage) else target.request()
+        }
         Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
             if (widgets == null) Spacer(Modifier.weight(1f))
             else Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) { widgets() }
@@ -124,7 +134,7 @@ internal fun FixedDockArea(
                         key(app.pkg) {
                             val first = if (interactive && row == 0 && index == 0) firstAppModifier else Modifier
                             var focused by remember { mutableStateOf(false) }
-                            val targetFocus = if (interactive && index == selectedColumn) {
+                            val targetFocus = if (uninstallFocus == null && interactive && index == selectedColumn) {
                                 val requester = remember { FocusRequester() }
                                 LaunchedEffect(requester) {
                                     // Allow the incoming tile to attach and confirm it owns focus.
@@ -140,6 +150,7 @@ internal fun FixedDockArea(
                                 app, isMoving = false, isHidden = app.pkg in config.hidden, accent = accent,
                                 focusRingWidth = config.focusRingWidth, cardWidth = cardWidth, showLabel = config.showAppLabels,
                                 modifier = first.then(targetFocus)
+                                    .then(if (interactive) uninstallFocus?.modifierFor(app.pkg) ?: Modifier else Modifier)
                                     .onFocusChanged { focused = it.isFocused }
                                     // Keep focus in the dock while the incoming row is attaching.
                                     .focusProperties { canFocus = interactive || focused }

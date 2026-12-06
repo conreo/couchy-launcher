@@ -20,6 +20,7 @@ import okhttp3.Response
 
 private const val MAX_SEARCH_PAGE_BYTES = 4L * 1024 * 1024
 private const val MOOD_RESULTS = 5
+internal const val MAX_MOOD_QUERY_LENGTH = 120
 private val searchDataMarker = Regex("""(?:var\s+ytInitialData|window\["ytInitialData"\])\s*=\s*""")
 
 /** Reads public search results. Playback still uses the official YouTube embed. */
@@ -31,7 +32,7 @@ internal object MoodVideoSearch {
         .build()
 
     suspend fun search(input: String): List<String> {
-        val query = input.trim().take(120)
+        val query = input.trim().take(MAX_MOOD_QUERY_LENGTH)
         if (query.isEmpty()) return emptyList()
         val searchUrl = base.newBuilder().addPathSegment("results")
             .addQueryParameter("search_query", query).addQueryParameter("hl", "en").build()

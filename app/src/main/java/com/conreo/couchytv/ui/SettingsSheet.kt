@@ -145,7 +145,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 
-internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display, StatusBar, Weather, Apps, RecommendedApps, Categories, IconPack, Parental, Launcher, SmartHome, Widgets, AndroidShortcuts, About }
+internal enum class SettingsScreen { Main, Wallpaper, AppContentPreview, Display, StatusBar, Weather, Apps, RecommendedApps, Categories, IconPack, Parental, Launcher, RemoteButtons, SmartHome, Widgets, AndroidShortcuts, About }
 
 /**
  * Settings panel built entirely from focusable rows and buttons — every
@@ -168,6 +168,7 @@ internal fun SettingsSheet(
     onLaunchApp: (String) -> Unit,
     onAppInfo: (String) -> Unit,
     onUninstallApp: (String) -> Unit,
+    uninstallFocus: UninstallFocus?,
     onWallpaperChanged: () -> Unit,
     onPlaySearchedMood: (List<String>) -> Unit,
     onRestartAerials: () -> Unit,
@@ -448,6 +449,7 @@ internal fun SettingsSheet(
                         onIconPack = { openSettings(SettingsScreen.IconPack) },
                         onParental = { openSettings(SettingsScreen.Parental) },
                         onLauncher = { openSettings(SettingsScreen.Launcher) },
+                        onRemoteButtons = { openSettings(SettingsScreen.RemoteButtons) },
                         onSmartHome = { openSettings(SettingsScreen.SmartHome) },
                         onWidgets = { openSettings(SettingsScreen.Widgets) },
                         onAndroidShortcuts = { openSettings(SettingsScreen.AndroidShortcuts) },
@@ -551,6 +553,7 @@ internal fun SettingsSheet(
                         onLaunch = onLaunchApp,
                         onAppInfo = onAppInfo,
                         onUninstall = onUninstallApp,
+                        uninstallFocus = uninstallFocus,
                         onToggleHide = { pkg ->
                             scope.launch {
                                 store.update { c ->
@@ -575,6 +578,7 @@ internal fun SettingsSheet(
                         updateChannel = config.updateChannel.takeIf { BuildConfig.GITHUB_UPDATES },
                         onSelectChannel = { channel -> scope.launch { store.update { it.copy(updateChannel = channel) } } },
                     )
+                    SettingsScreen.RemoteButtons -> RemoteButtonSettingsScreen(config.remoteButtons, apps, store, config.moodSearchQuery, hasTvInputs)
                     SettingsScreen.Launcher -> LauncherSettingsSubscreen(
                         config = config,
                         store = store,
@@ -657,6 +661,7 @@ private fun MainScreen(
     onIconPack: () -> Unit,
     onParental: () -> Unit,
     onLauncher: () -> Unit,
+    onRemoteButtons: () -> Unit,
     onSmartHome: () -> Unit,
     onWidgets: () -> Unit,
     onAndroidShortcuts: () -> Unit,
@@ -764,6 +769,13 @@ private fun MainScreen(
             leadingContent = {
                 Icon(painterResource(R.drawable.brand_silhouette), contentDescription = null, modifier = Modifier.size(24.dp))
             },
+        )
+        SettingsItem(
+            onClick = onRemoteButtons,
+            modifier = focusFor(SettingsScreen.RemoteButtons),
+            headlineContent = { Text(stringResource(R.string.remote_buttons)) },
+            supportingContent = { Text(stringResource(R.string.remote_buttons_description)) },
+            leadingContent = { Icon(AppIcons.Dpad, null) },
         )
         SettingsItem(
             onClick = onWidgets,
@@ -1136,6 +1148,7 @@ private fun AppsScreen(
     onLaunch: (String) -> Unit,
     onAppInfo: (String) -> Unit,
     onUninstall: (String) -> Unit,
+    uninstallFocus: UninstallFocus?,
     onToggleHide: (String) -> Unit,
 ) {
     val catNames = remember(config.categories) { config.categories.associate { it.id to it.name } }
@@ -1149,8 +1162,20 @@ private fun AppsScreen(
             modifier = Modifier.padding(bottom = 12.dp, start = 8.dp),
         )
         val f = initialFocus()
+        val list = rememberLazyListState()
+        val windowFocused = androidx.compose.ui.platform.LocalWindowInfo.current.isWindowFocused
+        LaunchedEffect(uninstallFocus, apps, windowFocused) {
+            if (!windowFocused) return@LaunchedEffect
+            val target = uninstallFocus ?: return@LaunchedEffect
+            val index = apps.indexOfFirst { it.pkg == target.position.packageName }
+            if (index >= 0) {
+                list.scrollToItem(index)
+                target.request()
+            }
+        }
         LazyColumn(
             Modifier.fillMaxSize(),
+            state = list,
             verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
         ) {
             items(apps.size, key = { apps[it].pkg }) { i ->
@@ -1163,7 +1188,8 @@ private fun AppsScreen(
                     Box(Modifier.weight(1f)) {
                         SettingsItem(
                             onClick = { onLaunch(app.pkg) },
-                            modifier = if (i == 0) Modifier.focusRequester(f) else Modifier,
+                            modifier = (if (i == 0) Modifier.focusRequester(f) else Modifier)
+                                .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier),
                             headlineContent = { Text(app.label) },
                             supportingContent = {
                                 val names = AppRepository.sectionsOf(app, config)

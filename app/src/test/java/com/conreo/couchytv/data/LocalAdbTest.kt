@@ -269,6 +269,36 @@ class LocalAdbTest {
         assertTrue("A blocked writer must obey the complete operation budget", System.nanoTime() - started < 8_000_000_000L)
     }
 
+    @Test fun remoteInputEmitsLinesAcrossPacketsAndClosesOnCancellation() = runBlocking {
+        val delivered = CountDownLatch(2)
+        val lines = mutableListOf<String>()
+        fakeServer(handler = { socket ->
+            val input = socket.getInputStream()
+            val output = socket.getOutputStream()
+            AdbWire.read(input, false)
+            authorize(output)
+            val request = AdbWire.read(input, false)
+            assertEquals("shell:exec getevent -l\u0000", request.payload.toString(Charsets.UTF_8))
+            AdbWire.write(output, AdbPacket(AdbWire.OKAY, 91, request.arg0))
+            for (chunk in listOf("one\r", "\ntwo\n")) {
+                AdbWire.write(output, AdbPacket(AdbWire.WRTE, 91, request.arg0, chunk.toByteArray()))
+                val reply = runCatching { AdbWire.read(input, false) }.getOrNull() ?: break
+                assertEquals(AdbWire.OKAY, reply.command)
+            }
+            assertEquals(-1, input.read())
+        }) { port ->
+            val task = async(Dispatchers.Default) {
+                LocalAdb(TestKey(), port).monitorRemoteInput {
+                    lines += it
+                    delivered.countDown()
+                }
+            }
+            assertTrue(delivered.await(4, TimeUnit.SECONDS))
+            task.cancelAndJoin()
+            assertEquals(listOf("one", "two"), lines)
+        }
+    }
+
     private fun authorize(output: java.io.OutputStream) =
         AdbWire.write(output, AdbPacket(AdbWire.CNXN, AdbWire.VERSION, AdbWire.MAX_PACKET_BYTES, "device::\u0000".toByteArray()))
 

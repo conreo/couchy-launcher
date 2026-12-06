@@ -1,5 +1,6 @@
 package com.conreo.couchytv.ui
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -78,18 +79,19 @@ fun IconSourceMenu(
     MenuDialog(title = app.label, entries = entries, onDismiss = onDismiss)
 }
 
-/** Full-screen searchable grid of every other installed app's icon. */
+/** Full-screen searchable grid of installed apps and their artwork. */
 @Composable
 fun AppIconPickDialog(
     apps: List<AppEntry>,
     onPick: (AppEntry) -> Unit,
     onDismiss: () -> Unit,
+    @StringRes titleRes: Int = R.string.icon_pick_apps_title,
 ) {
     var query by remember { mutableStateOf("") }
     val filtered = remember(apps, query) {
         if (query.isBlank()) apps else apps.filter { it.label.contains(query, ignoreCase = true) }
     }
-    IconPickerScaffold(title = stringResource(R.string.icon_pick_apps_title), query = query, onQueryChange = { query = it }, onDismiss = onDismiss) { firstFocus ->
+    IconPickerScaffold(title = stringResource(titleRes), query = query, onQueryChange = { query = it }, onDismiss = onDismiss) { firstFocus ->
         items(filtered.size, key = { filtered[it].pkg }) { i ->
             val app = filtered[i]
             IconPickTile(

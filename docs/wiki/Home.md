@@ -1,6 +1,6 @@
 # Couchy Launcher user wiki
 
-Couchy is an open-source Home launcher for Android TV and Google TV. This guide follows the English menus in Couchy 1.3.1. Firmware, installed apps, and optional integrations can change which controls appear.
+Couchy is an open-source Home launcher for Android TV and Google TV. This guide follows the English menus in Couchy. Firmware, installed apps, and optional integrations can change which controls appear.
 
 ![Illustrated Couchy Home with a clock, tray icons, weather and network widgets, and a dock of fictional apps](images/home-dock.png)
 
@@ -9,6 +9,7 @@ All illustrations use fictional apps, locations, and devices. The screens are mo
 | Start here | What you can learn |
 |---|---|
 | [Install and first-run setup](Install-and-Setup.md) | Install on Android TV, Google TV, or Fire TV and choose defaults, customization, or restore |
+| [Remote buttons](Remote-Buttons.md) | Name remote buttons and assign single-click, double-click, and hold actions |
 | [Home, apps, and sections](Home-Apps-and-Sections.md) | Navigate with the remote, organize apps, customize artwork, and lock apps |
 | [Display, wallpaper, and media](Display-and-Wallpaper.md) | Tune layout, glass, focus, aerial playback, and local or SMB media |
 | [Status bar and weather](Status-Bar-and-Weather.md) | Set the clock, VPN shortcut, weather location, and forecast style |

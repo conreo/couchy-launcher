@@ -54,11 +54,9 @@ object Actions {
         }
     }
 
-    fun uninstall(context: Context, pkg: String) {
-        runCatching {
-            context.startActivity(Intent(Intent.ACTION_DELETE, Uri.parse("package:$pkg")))
-        }
-    }
+    internal fun uninstallIntent(pkg: String): Intent =
+        Intent(Intent.ACTION_DELETE, Uri.fromParts("package", pkg, null))
+            .putExtra(Intent.EXTRA_RETURN_RESULT, true)
 
     internal enum class CloseResult { Complete, Stopped, AdbUnavailable, Unavailable }
 
@@ -78,9 +76,16 @@ object Actions {
         }
     }
 
-    internal suspend fun restartDevice(context: Context) {
+    internal suspend fun restartDevice(context: Context) = runAdbPowerAction(context, "restart") { reboot() }
+
+    internal suspend fun turnOffDevice(context: Context) = runAdbPowerAction(context, "shutdown") {
+        val result = shell("svc power shutdown")
+        result.exitCode == 0 && result.output.isBlank()
+    }
+
+    private suspend fun runAdbPowerAction(context: Context, action: String, run: suspend LocalAdb.() -> Boolean) {
         val error = try {
-            if (LocalAdb(context).reboot()) return
+            if (run(LocalAdb(context))) return
             R.string.recommended_action_failed
         } catch (_: IOException) {
             R.string.adb_enable_required
@@ -89,7 +94,7 @@ object Actions {
         } catch (cancelled: CancellationException) {
             throw cancelled
         } catch (error: Exception) {
-            BetaDiagnostics.failure("Android restart shortcut", error)
+            BetaDiagnostics.failure("Android power action $action", error)
             R.string.recommended_action_failed
         }
         toast(context, context.getString(error))

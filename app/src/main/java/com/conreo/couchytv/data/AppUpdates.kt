@@ -21,6 +21,7 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
 
+@Serializable
 internal data class AppUpdate(
     val version: String,
     val url: String,
@@ -187,6 +188,7 @@ internal class AppUpdates(context: Context) {
             "application/vnd.android.package-archive",
         )
         addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        putExtra(Intent.EXTRA_RETURN_RESULT, true)
     }
 
     private fun isMatchingUpdate(apk: File, update: AppUpdate): Boolean {

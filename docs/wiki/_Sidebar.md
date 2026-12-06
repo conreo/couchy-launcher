@@ -2,6 +2,7 @@
 
 - [Wiki home](Home.md)
 - [Install and setup](Install-and-Setup.md)
+- [Remote buttons](Remote-Buttons.md)
 - [Home, apps, and sections](Home-Apps-and-Sections.md)
 - [Display and wallpaper](Display-and-Wallpaper.md)
 - [Status bar and weather](Status-Bar-and-Weather.md)

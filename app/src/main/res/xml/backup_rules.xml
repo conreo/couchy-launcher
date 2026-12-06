@@ -8,4 +8,5 @@
     <exclude domain="sharedpref" path="home_diagnostics.xml" />
     <exclude domain="sharedpref" path="recommended_downloads.xml" />
     <exclude domain="sharedpref" path="startup.xml" />
+    <exclude domain="sharedpref" path="app_update_device.xml" />
 </full-backup-content>

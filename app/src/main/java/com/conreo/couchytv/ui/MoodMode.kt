@@ -15,10 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.grid.GridCells
-import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
@@ -40,8 +37,6 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
-import androidx.compose.ui.graphics.luminance
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
@@ -61,13 +56,12 @@ import androidx.compose.ui.window.DialogWindowProvider
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.tv.material3.Icon
-import androidx.tv.material3.LocalContentColor
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.R
+import com.conreo.couchytv.data.MAX_MOOD_QUERY_LENGTH
 import com.conreo.couchytv.data.MoodVideoSearch
 import java.io.IOException
 import kotlinx.coroutines.awaitCancellation
@@ -145,6 +139,7 @@ internal fun MoodPicker(
     onSelect: (Mood) -> Unit,
     onSearchResults: (List<String>) -> Unit,
     onDismiss: () -> Unit,
+    onChooseQuery: ((String) -> Unit)? = null,
 ) {
     Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         // Keep the search at the top while the TV keyboard covers the lower grid rows.
@@ -155,19 +150,16 @@ internal fun MoodPicker(
                 val focus = initialFocus()
                 MoodSearchInput(
                     onResults = onSearchResults,
+                    onChooseQuery = onChooseQuery,
                     initialQuery = initialQuery,
                     searchModifier = if (initialQuery.isNotBlank()) Modifier.focusRequester(focus) else Modifier,
                 )
-                LazyVerticalGrid(
-                    columns = GridCells.Fixed(4),
-                    modifier = Modifier.fillMaxWidth().heightIn(max = 290.dp),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp),
-                    verticalArrangement = Arrangement.spacedBy(10.dp),
-                ) {
+                SettingsTileGrid {
                     items(Mood.entries, key = Mood::id) { mood ->
-                        val tile = Modifier.fillMaxWidth()
-                        val modifier = if (initialQuery.isBlank() && mood == Mood.entries.first()) tile.focusRequester(focus) else tile
-                        SettingsControl({ onSelect(mood) }, modifier, filled = true) { MoodTileContent(mood) }
+                        val modifier = if (initialQuery.isBlank() && mood == Mood.entries.first()) {
+                            Modifier.focusRequester(focus)
+                        } else Modifier
+                        MoodTile(mood, modifier) { onSelect(mood) }
                     }
                 }
             }
@@ -208,17 +200,23 @@ private fun MoodSearchInput(
     searchModifier: Modifier = Modifier,
     onSaveQuery: (suspend (String) -> Unit)? = null,
     onSaved: () -> Unit = {},
+    onChooseQuery: ((String) -> Unit)? = null,
 ) {
     val scope = rememberCoroutineScope()
     val keyboard = LocalSoftwareKeyboardController.current
-    var query by remember { mutableStateOf(initialQuery.take(120)) }
+    var query by remember { mutableStateOf(initialQuery.take(MAX_MOOD_QUERY_LENGTH)) }
     var focused by remember { mutableStateOf(false) }
     var searching by remember { mutableStateOf(false) }
     var status by remember { mutableStateOf<Int?>(null) }
     fun search() {
         if (query.isBlank() || searching) return
-        val submittedQuery = query.trim()
+        val submittedQuery = query.filterNot(Char::isISOControl).trim()
+        if (submittedQuery.isEmpty()) return
         keyboard?.hide()
+        if (onChooseQuery != null) {
+            onChooseQuery(submittedQuery)
+            return
+        }
         searching = true
         status = R.string.mood_search_loading
         scope.launch {
@@ -249,7 +247,7 @@ private fun MoodSearchInput(
             BasicTextField(
                 value = query,
                 onValueChange = {
-                    query = it.take(120)
+                    query = it.take(MAX_MOOD_QUERY_LENGTH)
                     status = null
                 },
                 modifier = Modifier.weight(1f)
@@ -265,8 +263,8 @@ private fun MoodSearchInput(
                 singleLine = true,
                 textStyle = textStyle,
                 cursorBrush = SolidColor(Color.White),
-                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-                keyboardActions = KeyboardActions(onSearch = { search() }),
+                keyboardOptions = KeyboardOptions(imeAction = if (onChooseQuery == null) ImeAction.Search else ImeAction.Done),
+                keyboardActions = KeyboardActions(onSearch = { search() }, onDone = { search() }),
                 decorationBox = { field ->
                     Box(
                         Modifier.fillMaxWidth().heightIn(min = 48.dp).padding(horizontal = 14.dp),
@@ -284,7 +282,7 @@ private fun MoodSearchInput(
                 modifier = searchModifier,
                 enabled = query.isNotBlank() && !searching,
             ) {
-                Text(stringResource(R.string.icon_pick_search_hint))
+                Text(stringResource(if (onChooseQuery == null) R.string.icon_pick_search_hint else R.string.save))
             }
             if (onSaveQuery != null) {
                 SettingsButton(
@@ -314,7 +312,7 @@ private fun MoodSearchInput(
 }
 
 @Composable
-private fun MoodTileContent(mood: Mood) {
+private fun MoodTile(mood: Mood, modifier: Modifier, onClick: () -> Unit) {
     val (icon, accent) = when (mood) {
         Mood.Fireplace -> AppIcons.MoodFireplace to Color(0xFFFFA15C)
         Mood.Aquarium -> AppIcons.MoodAquarium to Color(0xFF70D8EF)
@@ -331,18 +329,7 @@ private fun MoodTileContent(mood: Mood) {
         Mood.Snow -> AppIcons.WeatherSnow to Color(0xFFB9E5FF)
         Mood.Birds -> AppIcons.MoodBirds to Color(0xFFF7CF65)
     }
-    val background = if (LocalContentColor.current.luminance() > .5f) accent.copy(alpha = .18f) else Color(0xFF28333E)
-    Row(
-        Modifier.fillMaxWidth().heightIn(min = 66.dp).padding(horizontal = 11.dp, vertical = 7.dp),
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(36.dp).background(background, CircleShape), contentAlignment = Alignment.Center) {
-            Icon(icon, contentDescription = null, modifier = Modifier.size(22.dp), tint = accent)
-        }
-        Text(stringResource(mood.label), style = MaterialTheme.typography.titleSmall,
-            maxLines = 2, overflow = TextOverflow.Ellipsis)
-    }
+    SettingsPickerTile(stringResource(mood.label), icon, onClick, modifier, iconTint = accent)
 }
 
 @Composable

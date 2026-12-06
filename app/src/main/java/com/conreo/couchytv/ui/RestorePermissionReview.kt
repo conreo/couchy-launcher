@@ -1,6 +1,10 @@
 package com.conreo.couchytv.ui
 
+import android.content.ActivityNotFoundException
+import android.os.Build
+import android.content.Intent
 import android.content.pm.PackageManager
+import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.StringRes
@@ -42,6 +46,10 @@ import com.conreo.couchytv.data.HomeAssistantAuthException
 import com.conreo.couchytv.data.HomeAssistantCredentials
 import com.conreo.couchytv.data.restoredHomeAssistantServer
 import com.conreo.couchytv.data.LauncherConfig
+import com.conreo.couchytv.data.LocalAdb
+import com.conreo.couchytv.data.prepareRemoteAccessibility
+import com.conreo.couchytv.data.remoteAccessibilityEnabled
+import com.conreo.couchytv.data.remoteAccessibilityIntent
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfile
 import com.conreo.couchytv.data.SmbProfiles
@@ -57,6 +65,7 @@ import com.conreo.couchytv.data.wallpaperVideoPermission
 import com.conreo.couchytv.data.wallpaperVideoPermissions
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import okhttp3.HttpUrl
@@ -117,6 +126,23 @@ internal fun RestorePermissionReview(
         }
         inFlight = null
     }
+    var accessibilityReviewed by rememberSaveable { mutableStateOf(false) }
+    var adbReviewed by rememberSaveable { mutableStateOf(false) }
+    var settingsInFlight by rememberSaveable { mutableStateOf(false) }
+    val needsRemote = config.remoteButtons.enabled
+    val needsAccessibility = needsRemote && !accessibilityReviewed && !remoteAccessibilityEnabled(context)
+    val needsRestrictedSettings = needsAccessibility && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+    val requiresAdb = config.remoteButtons.requiresAdbForActions() || needsRestrictedSettings
+    val adbAvailable by produceState<Boolean?>(if (requiresAdb) null else true, requiresAdb, lifecycleState) {
+        if (lifecycleState == Lifecycle.State.RESUMED) {
+            value = !requiresAdb || LocalAdb.isNetworkDebuggingAvailable()
+        }
+    }
+    val needsAdb = requiresAdb && !adbReviewed && adbAvailable == false
+    val specialSettings = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        settingsInFlight = false
+    }
+
     val missing = restoredRuntimePermissions.filter {
         it.required(config) && it.name !in attempted && !it.granted(context)
     }
@@ -131,13 +157,53 @@ internal fun RestorePermissionReview(
         }
     }
 
-    if (next == null && inFlight == null) {
+    LaunchedEffect(lifecycleState, approved, next, inFlight, needsAccessibility, adbAvailable, needsAdb, settingsInFlight) {
+        if (!approved || next != null || inFlight != null || settingsInFlight ||
+            (requiresAdb && !adbReviewed && adbAvailable == null) ||
+            lifecycleState != Lifecycle.State.RESUMED || (!needsAccessibility && !needsAdb)
+        ) return@LaunchedEffect
+        val intent = if (needsAdb) {
+            adbReviewed = true
+            Intent(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
+        } else {
+            if (needsRestrictedSettings && LocalAdb.isNetworkDebuggingAvailable()) {
+                try {
+                    val prepared = prepareRemoteAccessibility(context)
+                    BetaDiagnostics.event("Restored remote Accessibility prepared=$prepared")
+                } catch (timeout: TimeoutCancellationException) {
+                    BetaDiagnostics.failure("Restored remote Accessibility preparation", timeout)
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    BetaDiagnostics.failure("Restored remote Accessibility preparation", error)
+                }
+            }
+            accessibilityReviewed = true
+            remoteAccessibilityIntent()
+        }
+        settingsInFlight = true
+        try {
+            specialSettings.launch(intent)
+        } catch (_: ActivityNotFoundException) {
+            try {
+                specialSettings.launch(Intent(Settings.ACTION_SETTINGS))
+            } catch (_: ActivityNotFoundException) {
+                settingsInFlight = false
+            }
+        }
+    }
+
+    if (next == null && inFlight == null && !settingsInFlight &&
+        (adbAvailable != null || adbReviewed) && !needsAccessibility && !needsAdb
+    ) {
         if (!smbReviewed) {
             RestoredSmbReview(restoredSetup, onSmbChanged, onFinished = { smbReviewed = true })
         } else {
             RestoredHomeAssistantReview(restoredHomeServer, onHomeAssistantPaired, onFinished)
         }
-    } else if (missing.isNotEmpty() && !approved) {
+    } else if ((missing.isNotEmpty() || needsAccessibility || needsAdb) && !approved &&
+        (!requiresAdb || adbAvailable != null)
+    ) {
         Dialog(
             onDismissRequest = {},
             properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false),
@@ -151,6 +217,22 @@ internal fun RestorePermissionReview(
                     Text(stringResource(R.string.restore_permissions_body), style = MaterialTheme.typography.bodyMedium)
                     missing.forEach {
                         Text(stringResource(it.label), style = MaterialTheme.typography.bodyMedium)
+                    }
+                    if (needsAccessibility) {
+                        Text(
+                            stringResource(R.string.remote_access_required),
+                            style = MaterialTheme.typography.bodyMedium,
+                        )
+                        Text(stringResource(R.string.remote_access_description), style = MaterialTheme.typography.bodySmall)
+                        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                            Text(stringResource(R.string.remote_access_restricted), style = MaterialTheme.typography.bodySmall)
+                        }
+                    }
+                    if (needsAdb) {
+                        val message = if (config.remoteButtons.vendorAdb && !needsRestrictedSettings) {
+                            R.string.remote_restore_debugging
+                        } else R.string.adb_enable_required
+                        Text(stringResource(message), style = MaterialTheme.typography.bodyMedium)
                     }
                     val focus = initialFocus()
                     SettingsButton(onClick = { approved = true }, modifier = Modifier.focusRequester(focus)) {

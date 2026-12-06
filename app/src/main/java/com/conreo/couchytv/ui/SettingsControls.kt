@@ -13,9 +13,14 @@ import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyGridScope
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
@@ -28,9 +33,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
@@ -38,6 +45,7 @@ import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.toggleableState
 import androidx.compose.ui.state.ToggleableState
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.tv.material3.Border
 import androidx.tv.material3.ClickableSurfaceDefaults
@@ -198,9 +206,58 @@ internal fun CheckMark(checked: Boolean) {
 }
 
 @Composable
-internal fun SettingsIconButton(icon: ImageVector, label: String, onClick: () -> Unit) {
-    SettingsControl(onClick = onClick, modifier = Modifier.size(42.dp), filled = true) {
-        Icon(icon, contentDescription = label, modifier = Modifier.align(Alignment.Center).size(20.dp))
+internal fun SettingsTileGrid(content: LazyGridScope.() -> Unit) {
+    LazyVerticalGrid(
+        columns = GridCells.Fixed(4),
+        modifier = Modifier.fillMaxWidth().heightIn(max = 290.dp),
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+        content = content,
+    )
+}
+
+@Composable
+internal fun SettingsPickerTile(
+    label: String,
+    icon: ImageVector,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    iconTint: Color = Color.White,
+) {
+    SettingsControl(onClick, modifier.fillMaxWidth(), filled = true) {
+        val background = if (LocalContentColor.current.luminance() > .5f) {
+            iconTint.copy(alpha = .18f)
+        } else {
+            Color(0xFF28333E)
+        }
+        Row(
+            Modifier.fillMaxWidth().heightIn(min = 66.dp).padding(horizontal = 11.dp, vertical = 7.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Box(Modifier.size(36.dp).background(background, CircleShape), contentAlignment = Alignment.Center) {
+                Icon(icon, contentDescription = null, modifier = Modifier.size(22.dp), tint = iconTint)
+            }
+            Text(label, style = MaterialTheme.typography.titleSmall, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        }
+    }
+}
+
+@Composable
+internal fun SettingsIconButton(
+    icon: ImageVector,
+    label: String,
+    iconAlpha: Float = 1f,
+    outlined: Boolean = false,
+    onClick: () -> Unit,
+) {
+    val outline = if (outlined) Modifier.border(1.dp, Color.White, ControlShape) else Modifier
+    SettingsControl(onClick = onClick, modifier = Modifier.size(42.dp).then(outline), filled = true) {
+        Icon(
+            icon,
+            contentDescription = label,
+            modifier = Modifier.align(Alignment.Center).size(20.dp).alpha(iconAlpha),
+        )
     }
 }
 

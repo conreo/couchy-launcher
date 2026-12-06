@@ -15,11 +15,14 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshots.Snapshot
 import androidx.lifecycle.lifecycleScope
+import com.conreo.couchytv.data.AppUpdateChecks
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.ConfigStore
 import com.conreo.couchytv.data.HomeDiagnostics
 import com.conreo.couchytv.ui.LauncherApp
 import java.util.Locale
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
@@ -29,6 +32,10 @@ class MainActivity : ComponentActivity() {
     /** Bumped whenever a package is installed/removed so the app grid rescans. */
     var rescanTick by mutableIntStateOf(0)
         private set
+
+    internal fun refreshInstalledApps() {
+        rescanTick++
+    }
 
     private var artworkGeneration by mutableIntStateOf(0)
     private var screensaverActive by mutableStateOf(false)
@@ -64,7 +71,7 @@ class MainActivity : ComponentActivity() {
                     packageManager.getLaunchIntentForPackage(pkg) != null
                 )
             if (intent.action == Intent.ACTION_PACKAGE_REMOVED || launchable) {
-                rescanTick++
+                refreshInstalledApps()
             }
         }
     }
@@ -149,6 +156,24 @@ class MainActivity : ComponentActivity() {
         if (intent.action == Intent.ACTION_MAIN && intent.hasCategory(Intent.CATEGORY_HOME)) {
             homeIntentTick++
             BetaDiagnostics.event("Home intent sequence=$homeIntentTick artworkGeneration=$artworkGeneration")
+        }
+    }
+
+    private var launchUpdateCheck: Job? = null
+
+    override fun onStart() {
+        super.onStart()
+        if (BuildConfig.GITHUB_UPDATES) {
+            launchUpdateCheck?.cancel()
+            launchUpdateCheck = lifecycleScope.launch {
+                try {
+                    AppUpdateChecks.checkAutomatically(applicationContext, schedulePeriodic = true)
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    BetaDiagnostics.failure("Launch update check", error)
+                }
+            }
         }
     }
 

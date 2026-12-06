@@ -7,6 +7,7 @@
         <exclude domain="sharedpref" path="home_diagnostics.xml" />
         <exclude domain="sharedpref" path="recommended_downloads.xml" />
         <exclude domain="sharedpref" path="startup.xml" />
+        <exclude domain="sharedpref" path="app_update_device.xml" />
     </cloud-backup>
     <device-transfer>
         <exclude domain="file" path="tdlib/" />
@@ -15,5 +16,6 @@
         <exclude domain="sharedpref" path="home_diagnostics.xml" />
         <exclude domain="sharedpref" path="recommended_downloads.xml" />
         <exclude domain="sharedpref" path="startup.xml" />
+        <exclude domain="sharedpref" path="app_update_device.xml" />
     </device-transfer>
 </data-extraction-rules>

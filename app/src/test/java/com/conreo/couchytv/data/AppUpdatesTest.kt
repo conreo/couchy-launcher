@@ -4,9 +4,20 @@ import java.io.IOException
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Assert.assertFalse
 import org.junit.Test
 
 class AppUpdatesTest {
+    @Test fun postUpdateWizardRequiresTheSelectedVersionAndAnUpgrade() {
+        assertTrue(shouldRunUpdateWizard("1.4.4", 42, "1.4.4", 43))
+        assertFalse(shouldRunUpdateWizard(null, 42, "1.4.4", 43))
+        assertFalse(shouldRunUpdateWizard("1.4.4", 42, "1.4.3", 42))
+        assertFalse(shouldRunUpdateWizard("1.4.4", 42, "1.4.4", 42))
+        assertFalse(shouldRunUpdateWizard("1.4.4", 42, "1.4.5", 44))
+        assertFalse(shouldRunUpdateWizard("1.4.4", -1, "1.4.4", 43))
+    }
+
     private val sha = "2".repeat(64)
 
     private fun release(

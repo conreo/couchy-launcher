@@ -18,7 +18,7 @@ Hold **OK** on an app tile to open the app menu.
 | **Customize** | Rename the tile, choose different artwork, or reset its appearance. The app’s Android package name stays the same |
 | **App info** | Opens Android’s information page for that app |
 | **Close & clear cache** | Requests a force stop and a cache-only clear through authorized network ADB. Firmware must support cache-only clearing |
-| **Uninstall** | Opens Android’s uninstall confirmation if the app can be uninstalled |
+| **Uninstall** | Opens Android’s uninstall confirmation if the app can be uninstalled. After removal, focus moves to the next app or, when removing the last app, the previous one |
 
 ![Mock app tile menu for the fictional Orbit Cinema app](images/app-menu.png)
 

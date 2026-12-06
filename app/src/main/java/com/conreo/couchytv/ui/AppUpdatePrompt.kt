@@ -3,7 +3,6 @@ package com.conreo.couchytv.ui
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
-import android.os.SystemClock
 import android.provider.Settings
 import android.text.format.Formatter
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -24,6 +23,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -33,25 +33,24 @@ import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
-import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.compose.LocalLifecycleOwner
-import androidx.lifecycle.repeatOnLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
 import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.AppUpdate
+import com.conreo.couchytv.data.AppUpdateChecks
 import com.conreo.couchytv.data.AppUpdates
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.UpdateChannel
+import com.conreo.couchytv.data.UpdateWizardRequest
+import java.io.IOException
 import java.text.NumberFormat
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -63,7 +62,7 @@ internal enum class UpdateCheckStatus(val message: Int) {
 
 @Stable
 internal class AppUpdatePrompt(
-    context: Context,
+    private val context: Context,
     private val repository: AppUpdates,
     private val scope: CoroutineScope,
     private val channel: UpdateChannel,
@@ -72,6 +71,7 @@ internal class AppUpdatePrompt(
     private val deferredKey = if (channel == UpdateChannel.Stable) "deferred_version" else "deferred_version_beta"
     private var deferred by mutableStateOf(preferences.getString(deferredKey, null))
     private var inFlight: Deferred<Result<AppUpdate?>>? = null
+    private var latestKnown: AppUpdate? = null
     var checkStatus by mutableStateOf<UpdateCheckStatus?>(null)
         private set
     var available by mutableStateOf<AppUpdate?>(null)
@@ -90,7 +90,8 @@ internal class AppUpdatePrompt(
         scope.launch {
             checkOnline().fold(
                 onSuccess = { update ->
-                    available = update
+                    latestKnown = update
+                    if (!visible) available = update
                     checkStatus = if (update == null) UpdateCheckStatus.UpToDate else null
                     open()
                 },
@@ -99,12 +100,11 @@ internal class AppUpdatePrompt(
         }
     }
 
-    suspend fun checkPeriodically() {
-        checkOnline().onSuccess { update ->
-            if (!visible && checkStatus != UpdateCheckStatus.Checking) {
-                available = update
-                if (update != null) checkStatus = null
-            }
+    fun acceptBackgroundResult(update: AppUpdate?) {
+        latestKnown = update
+        if (!visible && checkStatus != UpdateCheckStatus.Checking) {
+            available = update
+            if (update != null) checkStatus = null
         }
     }
 
@@ -112,10 +112,7 @@ internal class AppUpdatePrompt(
         // If a periodic check is already running, give the manual check its result too.
         val lookup = inFlight?.takeUnless { it.isCompleted } ?: scope.async {
             try {
-                BetaDiagnostics.event("Update check channel=$channel")
-                val update = repository.check(channel)
-                BetaDiagnostics.event("Update check completed channel=$channel candidate=${update?.version ?: "none"}")
-                Result.success(update)
+                Result.success(AppUpdateChecks.check(context, repository, channel))
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (error: Exception) {
@@ -130,21 +127,17 @@ internal class AppUpdatePrompt(
         deferred = available?.version
         preferences.edit().putString(deferredKey, deferred).apply()
         visible = false
+        available = latestKnown
     }
 }
-
-private const val CHECK_INTERVAL_MS = 6 * 60 * 60 * 1000L
-private const val INITIAL_DELAY_MS = 6_000L
 
 @Composable
 internal fun rememberAppUpdatePrompt(
     channel: UpdateChannel,
-    connected: Boolean,
     homeIdle: Boolean,
 ): AppUpdatePrompt? = key(channel) {
     if (!BuildConfig.GITHUB_UPDATES) return@key null
     val context = LocalContext.current.applicationContext
-    val lifecycle = LocalLifecycleOwner.current.lifecycle
     val focused = LocalWindowInfo.current.isWindowFocused
     val repository = remember(context) { AppUpdates(context) }
     val scope = rememberCoroutineScope()
@@ -152,25 +145,10 @@ internal fun rememberAppUpdatePrompt(
     val supported by produceState(false, repository) {
         value = withContext(Dispatchers.IO) { repository.isSupported() }
     }
-    val checkClock = remember { longArrayOf(0L) }
-    LaunchedEffect(supported, connected, lifecycle) {
-        if (!supported || !connected) return@LaunchedEffect
-        lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
-            while (true) {
-                val remaining = if (checkClock[0] == 0L) INITIAL_DELAY_MS
-                else (checkClock[0] + CHECK_INTERVAL_MS - SystemClock.elapsedRealtime()).coerceAtLeast(0L)
-                delay(remaining)
-                checkClock[0] = SystemClock.elapsedRealtime()
-                try {
-                    prompt.checkPeriodically()
-                } catch (cancelled: CancellationException) {
-                    checkClock[0] = 0L
-                    throw cancelled
-                }
-            }
-        }
+    LaunchedEffect(prompt, supported) {
+        if (supported) AppUpdateChecks.results(context, channel).collect(prompt::acceptBackgroundResult)
     }
-    LaunchedEffect(prompt.available, focused, homeIdle) {
+    LaunchedEffect(prompt.shouldOffer, focused, homeIdle) {
         if (focused && homeIdle && prompt.shouldOffer) prompt.open()
     }
     prompt.takeIf { supported }
@@ -185,23 +163,39 @@ internal fun AppUpdateDialog(prompt: AppUpdatePrompt) {
     val scope = rememberCoroutineScope()
     var status by remember(update) { mutableStateOf(UpdateStatus.Ready) }
     var progress by remember(update) { mutableStateOf(0) }
+    var runWizard by rememberSaveable(update.version) { mutableStateOf(false) }
     var showReleaseNotes by remember(update) { mutableStateOf(false) }
     val locale = context.resources.configuration.locales[0]
     val percentFormat = remember(locale) { NumberFormat.getPercentInstance(locale) }
 
+    val installer = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == android.app.Activity.RESULT_OK) {
+            prompt.later()
+        } else {
+            UpdateWizardRequest.cancel(context, update.version)
+            status = if (result.resultCode == android.app.Activity.RESULT_CANCELED) UpdateStatus.Ready
+                else UpdateStatus.Failed
+        }
+    }
+
     fun downloadAndInstall() {
+        val requestWizard = runWizard
         status = UpdateStatus.Downloading
         scope.launch {
             try {
                 val apk = BetaDiagnostics.operation("Update APK download ${update.version}") {
                     repository.download(update) { progress = it }
                 }
-                context.startActivity(repository.installerIntent(apk))
+                if (!withContext(Dispatchers.IO) { UpdateWizardRequest.save(context, update.version, requestWizard) }) {
+                    throw IOException("Could not save the update wizard choice")
+                }
+                status = UpdateStatus.Installing
+                installer.launch(repository.installerIntent(apk))
                 BetaDiagnostics.event("Update installer launched version=${update.version}")
-                prompt.later()
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (error: Exception) {
+                UpdateWizardRequest.cancel(context, update.version)
                 BetaDiagnostics.failure("Update install flow", error)
                 status = UpdateStatus.Failed
             }
@@ -228,7 +222,8 @@ internal fun AppUpdateDialog(prompt: AppUpdatePrompt) {
         }
     }
 
-    Dialog(onDismissRequest = prompt::later) {
+    val installing = status == UpdateStatus.Installing || status == UpdateStatus.Downloading
+    Dialog(onDismissRequest = { if (!installing) prompt.later() }) {
         Surface(shape = RoundedCornerShape(20.dp)) {
             Column(Modifier.width(390.dp).padding(22.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 Row(
@@ -248,19 +243,25 @@ internal fun AppUpdateDialog(prompt: AppUpdatePrompt) {
                 }
                 Text(stringResource(R.string.update_available, update.version, Formatter.formatShortFileSize(context, update.size)))
                 val statusText = when (status) {
-                    UpdateStatus.Ready -> null
+                    UpdateStatus.Ready, UpdateStatus.Installing -> null
                     UpdateStatus.Downloading -> stringResource(R.string.update_downloading, percentFormat.format(progress / 100.0))
                     UpdateStatus.PermissionRequired -> stringResource(R.string.update_permission)
                     UpdateStatus.Failed -> stringResource(R.string.update_failed)
                 }
                 if (statusText != null) Text(statusText, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                SettingsItem(
+                    enabled = !installing,
+                    onClick = { runWizard = !runWizard },
+                    headlineContent = { Text(stringResource(R.string.update_run_customization_wizard)) },
+                    trailingContent = { CheckMark(runWizard) },
+                )
                 val focus = initialFocus()
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(SettingsControlGap),
                     verticalAlignment = Alignment.CenterVertically) {
-                    SettingsButton(onClick = prompt::later, modifier = Modifier.focusRequester(focus)) {
+                    SettingsButton(onClick = prompt::later, modifier = Modifier.focusRequester(focus), enabled = !installing) {
                         Text(stringResource(R.string.update_later))
                     }
-                    SettingsButton(onClick = ::requestUpdate, enabled = status != UpdateStatus.Downloading) {
+                    SettingsButton(onClick = ::requestUpdate, enabled = !installing) {
                         Text(stringResource(R.string.update_action))
                     }
                 }
@@ -270,4 +271,4 @@ internal fun AppUpdateDialog(prompt: AppUpdatePrompt) {
     if (showReleaseNotes) ReleaseNotesDialog(update) { showReleaseNotes = false }
 }
 
-private enum class UpdateStatus { Ready, Downloading, PermissionRequired, Failed }
+private enum class UpdateStatus { Ready, Downloading, Installing, PermissionRequired, Failed }

@@ -100,6 +100,11 @@ import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.MainActivity
 import com.conreo.couchytv.R
+import com.conreo.couchytv.data.UpdateWizardRequest
+import com.conreo.couchytv.data.MoodVideoSearch
+import com.conreo.couchytv.data.RemoteAction
+import com.conreo.couchytv.data.RemoteButtonSession
+import com.conreo.couchytv.data.RemoteSystemAction
 import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
 import com.conreo.couchytv.data.DIMMING_OFF
 import com.conreo.couchytv.data.appPreviewFullScreenDelayIndex
@@ -114,7 +119,6 @@ import com.conreo.couchytv.data.AppRepository
 import com.conreo.couchytv.data.AerialVideoCache
 import com.conreo.couchytv.data.AerialLoadErrorPolicy
 import com.conreo.couchytv.data.BetaDiagnostics
-import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.hasLocalVideoWallpaper
 import com.conreo.couchytv.data.hasWallpaperVideoAccess
 import com.conreo.couchytv.data.hasWallpaperMediaAccess
@@ -365,7 +369,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val view = LocalView.current
     val windowFocused = LocalWindowInfo.current.isWindowFocused
     val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
-    var rerunWizard by rememberSaveable { mutableStateOf(false) }
+    val updateWizard = remember(context) { UpdateWizardRequest.isReady(context) }
+    var rerunWizard by rememberSaveable { mutableStateOf(updateWizard) }
     val homeActivity = activity as? MainActivity
     val rebuildWindow = homeActivity != null && config.setupDone && !rerunWizard &&
         !screensaverActive && artworkGeneration != windowArtworkGeneration
@@ -423,20 +428,17 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     useInitialIpLocation = useInitialIpLocation,
                     pendingRestoreReview = pendingRestorePermissionReview,
                     isAppLocked = parentalState::isLocked,
-                    onDone = { pressHome, openHomeOnFire ->
+                    onDone = { pressHome ->
                         if (!savingSetup) {
                             savingSetup = true
                             scope.launch {
                                 try {
                                     store.update { it.copy(setupDone = true) }
                                     // Persist completion before the system delivers the Home intent.
+                                    if (updateWizard) UpdateWizardRequest.complete(context)
                                     rerunWizard = false
                                     BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome")
                                     if (pressHome) pressHomeAtTick = homeIntentTick
-                                    if (openHomeOnFire) {
-                                        BetaDiagnostics.event("Setup handed off Fire TV Home configuration")
-                                        Actions.launchApp(context, FireHome.PACKAGE)
-                                    }
                                 } catch (_: IOException) {
                                     Actions.toast(context, context.getString(R.string.toast_config_save_failed))
                                 } finally {
@@ -571,8 +573,29 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     var showTvInputs by remember { mutableStateOf(false) }
     var pickingMood by remember { mutableStateOf(false) }
     var activeMood by remember { mutableStateOf<List<String>?>(null) }
+    var remoteMoodSearch by remember { mutableStateOf<RemoteButtonSession.Launch?>(null) }
+    val moodLifecycleState by lifecycleOwner.lifecycle.currentStateFlow.collectAsStateWithLifecycle()
+    LaunchedEffect(remoteMoodSearch, moodLifecycleState) {
+        val request = remoteMoodSearch ?: return@LaunchedEffect
+        if (lifecycleOwner.lifecycle.currentState != androidx.lifecycle.Lifecycle.State.RESUMED) {
+            remoteMoodSearch = null
+            return@LaunchedEffect
+        }
+        Actions.toast(context, context.getString(R.string.mood_search_loading))
+        try {
+            val videos = MoodVideoSearch.search(request.assignment.moodQuery)
+            if (remoteMoodSearch !== request) return@LaunchedEffect
+            if (videos.isEmpty()) Actions.toast(context, context.getString(R.string.mood_search_empty))
+            else activeMood = videos
+        } catch (_: IOException) {
+            if (remoteMoodSearch === request) Actions.toast(context, context.getString(R.string.mood_search_unavailable))
+        } finally {
+            if (remoteMoodSearch === request) remoteMoodSearch = null
+        }
+    }
     val moodFocus = remember { FocusRequester() }
     LaunchedEffect(homeIntentTick, config.showMoodButton, config.showStatusBar) {
+        remoteMoodSearch = null
         pickingMood = false
         activeMood = null
     }
@@ -585,11 +608,15 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             runCatching { moodFocus.requestFocus() }
         }
     }
-    val tvInputs by remember(context, resumeTick) { tvInputsFlow(context).flowOn(Dispatchers.IO) }
-        .collectAsStateWithLifecycle(initialValue = emptyList())
+    val tvInputState by remember(context, resumeTick) { tvInputsFlow(context).flowOn(Dispatchers.IO) }
+        .collectAsStateWithLifecycle(initialValue = null)
+    val tvInputs = tvInputState.orEmpty()
     val tvInputsFocus = remember { FocusRequester() }
-    LaunchedEffect(tvInputs.isEmpty(), config.showTvInputs, config.showStatusBar) {
-        if (tvInputs.isEmpty() || !config.showTvInputs || !config.showStatusBar) showTvInputs = false
+    LaunchedEffect(showTvInputs, tvInputState) {
+        if (showTvInputs && tvInputState?.isEmpty() == true) {
+            showTvInputs = false
+            Actions.toast(context, context.getString(R.string.remote_android_unavailable, context.getString(R.string.tv_inputs)))
+        }
     }
     var smartHomeWidget by remember { mutableStateOf<WidgetSpec?>(null) }
     var homeWidgetRefresh by remember { mutableIntStateOf(0) }
@@ -603,6 +630,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         photoWidgetSlot: Int? = null,
         widgetSlot: Int? = null,
     ) {
+        remoteMoodSearch = null
         settingsStartScreen = screen
         settingsPhotoWidgetSlot = photoWidgetSlot
         settingsWidgetSlot = widgetSlot
@@ -642,7 +670,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
 
     fun launchApp(pkg: String) = protectedAction(pkg) { Actions.launchApp(context, pkg) }
     fun appInfo(pkg: String) = protectedAction(pkg) { Actions.openAppInfo(context, pkg) }
-    fun uninstallApp(pkg: String) = protectedAction(pkg) { Actions.uninstall(context, pkg) }
 
     fun closeApp(pkg: String) {
         if (closingApp) return
@@ -696,6 +723,53 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         }
     }
 
+    fun openMood() {
+        remoteMoodSearch = null
+        activeMood = Mood.fromId(config.moodSelection)?.videos
+        pickingMood = activeMood == null
+    }
+
+    val remoteLaunch by RemoteButtonSession.launch.collectAsStateWithLifecycle(
+        minActiveState = androidx.lifecycle.Lifecycle.State.RESUMED,
+    )
+    LaunchedEffect(remoteLaunch) {
+        val pending = remoteLaunch ?: return@LaunchedEffect
+        if (!RemoteButtonSession.launch.compareAndSet(pending, null)) return@LaunchedEffect
+        val assignment = pending.assignment
+        if (android.os.SystemClock.elapsedRealtime() - pending.at > 10_000 ||
+            !config.remoteButtons.enabled ||
+            config.remoteButtons.mappings.firstOrNull { it.button == pending.button }?.assignment(pending.type) != assignment ||
+            pendingRestorePermissionReview != null
+        ) return@LaunchedEffect
+        showSettings = false
+        showForecast = false
+        showSmartHome = false
+        showTvInputs = false
+        remoteMoodSearch = null
+        pickingMood = false
+        activeMood = null
+        when (assignment.action) {
+            RemoteAction.App -> {
+                if (apps.any { it.pkg == assignment.app }) launchApp(assignment.app)
+                else Actions.toast(context, context.getString(R.string.remote_app_missing))
+            }
+            RemoteAction.Mood -> {
+                val preset = Mood.fromId(assignment.moodId)
+                when {
+                    preset != null -> activeMood = preset.videos
+                    assignment.moodQuery.isNotEmpty() -> remoteMoodSearch = pending
+                    else -> openMood()
+                }
+            }
+            RemoteAction.Weather -> if (weather != null) onWeatherClick() else openWeatherSettings()
+            RemoteAction.SmartHome -> openSmartHome(false)
+            RemoteAction.Settings -> openSettings()
+            RemoteAction.AndroidSettings -> Actions.openSystemSettings(context)
+            RemoteAction.AndroidActions -> { showTvInputs = assignment.systemAction == RemoteSystemAction.TvInputs }
+        }
+    }
+
+
     // Icon picker for the per-app "Customize" menu — same OpenDocument pattern
     // SettingsSheet uses for the wallpaper photo picker. Only one slot (banner)
     // is written to — see the comment by IconSourceMenu's usage below.
@@ -708,7 +782,6 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     var libraryIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
     val updatePrompt = rememberAppUpdatePrompt(
         channel = config.updateChannel,
-        connected = net.connected,
         homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null && menuFor == null && widgetMenuSlot == null &&
             customizeFor == null && renameFor == null && pinPrompt == null &&
             closeFailure == null && iconSourceFor == null && appIconPickFor == null &&
@@ -738,6 +811,53 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     val dockApps = remember(categorized, config.dockOrder) {
         appsInDockOrder(categorized, config.dockOrder)
     }
+    val homeAppOrder = remember(categorized, dockApps, config.layout) {
+        if (config.layout.isDockLayout()) dockApps.map { AppFocusPosition(it.pkg) }
+        else categorized.flatMap { (section, entries) -> entries.map { AppFocusPosition(it.pkg, section.id) } }
+    }
+    val settingsAppOrder = remember(displayApps) { displayApps.map { AppFocusPosition(it.pkg) } }
+    var pendingUninstall by rememberSaveable(stateSaver = pendingUninstallSaver) {
+        mutableStateOf<PendingUninstall?>(null)
+    }
+    val uninstallLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        val pending = pendingUninstall ?: return@rememberLauncherForActivityResult
+        if (Actions.isInstalled(context, pending.removed.packageName)) pendingUninstall = null
+        else (activity as? com.conreo.couchytv.MainActivity)?.refreshInstalledApps()
+    }
+    fun uninstallApp(pkg: String, fromSettings: Boolean = false) = protectedAction(pkg) {
+        val order = if (fromSettings) settingsAppOrder else homeAppOrder
+        val sectionId = if (fromSettings || config.layout.isDockLayout()) "" else menuSectionId.orEmpty()
+        val position = order.firstOrNull {
+            it.packageName == pkg && it.sectionId == sectionId
+        } ?: order.firstOrNull { it.packageName == pkg } ?: AppFocusPosition(pkg)
+        pendingUninstall = PendingUninstall(position, order, fromSettings)
+        try {
+            uninstallLauncher.launch(Actions.uninstallIntent(pkg))
+        } catch (_: android.content.ActivityNotFoundException) {
+            pendingUninstall = null
+            Actions.toast(context, context.getString(R.string.toast_cannot_open))
+        } catch (_: SecurityException) {
+            pendingUninstall = null
+            Actions.toast(context, context.getString(R.string.toast_cannot_open))
+        }
+    }
+    val removed = pendingUninstall?.takeIf { pending ->
+        apps.none { it.pkg == pending.removed.packageName } &&
+            displayApps.none { it.pkg == pending.removed.packageName }
+    }
+    val nextUninstallPosition = removed?.nextPosition(
+        if (removed.fromSettings) settingsAppOrder else homeAppOrder,
+    )
+    val uninstallFocus = remember(removed, nextUninstallPosition) {
+        nextUninstallPosition?.let { position ->
+            UninstallFocus(position) { if (pendingUninstall == removed) pendingUninstall = null }
+        }
+    }
+    LaunchedEffect(removed, uninstallFocus) {
+        if (removed != null && uninstallFocus == null) pendingUninstall = null
+    }
+    val homeUninstallFocus = uninstallFocus.takeIf { removed?.fromSettings == false && windowFocused && !showSettings }
+
     val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
 
     // ----- display dimensions: size + spacing drive everything, columns
@@ -1235,6 +1355,15 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 val firstCarousel = key(categorized.firstOrNull()?.first?.id) { rememberLazyListState() }
                 var resetHomeFocus by remember { mutableStateOf(false) }
                 val isDock = config.layout.isDockLayout()
+                LaunchedEffect(homeUninstallFocus, isDock) {
+                    val target = homeUninstallFocus ?: return@LaunchedEffect
+                    if (!isDock) {
+                        val section = categorized.indexOfFirst { it.first.id == target.position.sectionId }
+                        if (section >= 0 && sectionsList.layoutInfo.visibleItemsInfo.none { it.index == section }) {
+                            sectionsList.scrollToItem(section)
+                        }
+                    }
+                }
                 BackHandler(enabled = immersivePreview || trailerVisible || (isDock && dockExpanded) ||
                     (!firstAppFocused && categorized.isNotEmpty())) {
                     if (trailerVisible || immersivePreview) currentPreview?.finished?.complete(true)
@@ -1309,10 +1438,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         onTvInputsClick = if (config.showTvInputs && tvInputs.isNotEmpty()) ({ showTvInputs = true }) else null,
                         onSmartHomeClick = if (config.homeAssistant.enabled && smartHome != null) ({ openSmartHome(true) }) else null,
                         moodFocus = moodFocus,
-                        onMoodClick = if (config.showMoodButton) ({
-                            activeMood = Mood.fromId(config.moodSelection)?.videos
-                            pickingMood = activeMood == null
-                        }) else null,
+                        onMoodClick = if (config.showMoodButton) ::openMood else null,
                     )
                 }
                 val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
@@ -1345,6 +1471,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         page = fixedDockPage,
                         onPage = { fixedDockPage = it },
                         firstAppModifier = firstAppModifier,
+                        uninstallFocus = homeUninstallFocus,
                         widgets = widgetContent.takeIf { showWidgets && !config.widgets.belowTray },
                         onLaunch = { app -> launchApp(app.pkg) },
                         onMenu = { app -> openAppMenu(app) },
@@ -1360,6 +1487,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         expanded = dockExpanded,
                         dockFocus = firstAppFocus,
                         firstAppModifier = firstAppModifier,
+                        uninstallFocus = homeUninstallFocus,
                         widgets = widgetContent.takeIf { showWidgets && !dockExpanded && !config.widgets.belowTray },
                         onExpandChange = { dockExpanded = it },
                         onLaunch = { app -> launchApp(app.pkg) },
@@ -1464,6 +1592,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                         catApps, config, accent,
                                         cardWidth, gap, introShown,
                                         firstAppModifier = if (rowIndex == 0) firstAppModifier else Modifier,
+                                        uninstallFocus = homeUninstallFocus.takeIf { it?.position?.sectionId == cat.id },
                                         onLaunch = { app -> launchApp(app.pkg) },
                                         onMenu = { app -> openAppMenu(app, cat.id) },
                                     )
@@ -1473,6 +1602,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                                         cardWidth, gap,
                                         state = if (rowIndex == 0) firstCarousel else rememberLazyListState(),
                                         firstAppModifier = if (rowIndex == 0) firstAppModifier else Modifier,
+                                        uninstallFocus = homeUninstallFocus.takeIf { it?.position?.sectionId == cat.id },
                                         onLaunch = { app -> launchApp(app.pkg) },
                                         onMenu = { app -> openAppMenu(app, cat.id) },
                                     )
@@ -1729,7 +1859,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     parentalState = parentalState,
                     onLaunchApp = ::launchApp,
                     onAppInfo = ::appInfo,
-                    onUninstallApp = ::uninstallApp,
+                    onUninstallApp = { uninstallApp(it, fromSettings = true) },
+                    uninstallFocus = uninstallFocus.takeIf { removed?.fromSettings == true },
                     onDismiss = {
                         showSettings = false
                         settingsSuppressRelease = false
@@ -1770,6 +1901,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
 
             HomeCameraWorkflowMonitor(smartHome, config.homeAssistant.cameraWorkflow, config.homeAssistant.favorites)
 
+            BackHandler(enabled = remoteMoodSearch != null) { remoteMoodSearch = null }
             if (pickingMood) MoodPicker(
                 initialQuery = config.moodSearchQuery,
                 onSelect = { mood ->
@@ -1787,7 +1919,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
             if (showTvInputs && tvInputs.isNotEmpty()) {
                 TvInputsDialog(tvInputs) {
                     showTvInputs = false
-                    scope.launch {
+                    if (config.showTvInputs && config.showStatusBar) scope.launch {
                         withFrameNanos { }
                         runCatching { tvInputsFocus.requestFocus() }
                     }
@@ -1930,9 +2062,19 @@ private fun CarouselSection(
     gap: Dp,
     state: LazyListState,
     firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
+    LaunchedEffect(uninstallFocus, catApps) {
+        val target = uninstallFocus ?: return@LaunchedEffect
+        val index = catApps.indexOfFirst { it.pkg == target.position.packageName }
+        if (index >= 0) {
+            state.scrollToItem(index)
+            target.request()
+        }
+    }
+
     // Pivot scrolling done RIGHT: instead of letting the default
     // bring-into-view scroll minimally and then re-pinning by hand (two
     // fighting animations = the janky feel), we replace the scroll spec so
@@ -1966,7 +2108,8 @@ private fun CarouselSection(
                     focusRingWidth = config.focusRingWidth,
                     cardWidth = cardWidth,
                     showLabel = config.showAppLabels,
-                    modifier = if (i == 0) firstAppModifier else Modifier,
+                    modifier = (if (i == 0) firstAppModifier else Modifier)
+                        .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier),
                     onLaunch = { onLaunch(app) },
                     onLongPress = { onMenu(app) },
                 )
@@ -1988,9 +2131,14 @@ private fun GridSection(
     gap: Dp,
     intro: Boolean,
     firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
+    LaunchedEffect(uninstallFocus, intro) {
+        if (intro) uninstallFocus?.request()
+    }
+
     BoxWithConstraints(
         Modifier.fillMaxWidth().padding(horizontal = GroupedAppsSideInset),
         contentAlignment = Alignment.TopStart,
@@ -2030,7 +2178,9 @@ private fun GridSection(
                             focusRingWidth = config.focusRingWidth,
                             cardWidth = cardWidth,
                             showLabel = config.showAppLabels,
-                            modifier = (if (r == 0 && c == 0) firstAppModifier else Modifier).graphicsLayer {
+                            modifier = (if (r == 0 && c == 0) firstAppModifier else Modifier)
+                                .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier)
+                                .graphicsLayer {
                                     alpha = bloom
                                     val s = 0.8f + 0.2f * bloom
                                     scaleX = s
@@ -2081,6 +2231,7 @@ private fun DockArea(
     expanded: Boolean,
     dockFocus: FocusRequester,
     firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     widgets: (@Composable () -> Unit)?,
     onExpandChange: (Boolean) -> Unit,
     onLaunch: (AppEntry) -> Unit,
@@ -2091,7 +2242,7 @@ private fun DockArea(
     // that column of the 2nd row — pressing Down moves down, not back to icon #1.
     var expandFromCol by remember { mutableIntStateOf(0) }
     LaunchedEffect(expanded, intro) {
-        if (!intro) return@LaunchedEffect // wait for the launch entrance
+        if (!intro || uninstallFocus != null) return@LaunchedEffect // wait for the launch entrance
         // Claim focus over the first few frames (not after a delay): otherwise the
         // focus, briefly orphaned when the old row's node leaves, snaps to the first
         // focusable — the status-bar VPN icon — and flashes selected before we grab it.
@@ -2112,6 +2263,20 @@ private fun DockArea(
         val hasOverflow = rows.size > 1
         LaunchedEffect(hasOverflow, expanded) {
             if (!hasOverflow && expanded) onExpandChange(false)
+        }
+        val gridList = rememberLazyListState()
+        LaunchedEffect(uninstallFocus, apps, cols, expanded, intro) {
+            val target = uninstallFocus ?: return@LaunchedEffect
+            if (!intro) return@LaunchedEffect
+            val index = apps.indexOfFirst { it.pkg == target.position.packageName }
+            if (index < 0) return@LaunchedEffect
+            if (!expanded && index >= cols) {
+                onExpandChange(true)
+                return@LaunchedEffect
+            }
+            if (expanded && !hasOverflow) return@LaunchedEffect
+            if (expanded) gridList.scrollToItem(index / cols)
+            target.request()
         }
         // The grid opens focused on row 0, same column as the dock icon we came
         // from (row 0 is those same icons) — focus stays put, it doesn't jump down.
@@ -2151,6 +2316,7 @@ private fun DockArea(
                     config = config,
                     accent = accent,
                     firstAppModifier = firstAppModifier,
+                    uninstallFocus = uninstallFocus.takeUnless { expanded },
                     cardWidth = cardWidth,
                     gapUsed = gapUsed,
                     innerPadding = DockPanelPadding,
@@ -2197,6 +2363,7 @@ private fun DockArea(
             modifier = Modifier.fillMaxSize(),
         ) {
             LazyColumn(
+                state = gridList,
                 modifier = Modifier.fillMaxSize(),
                 contentPadding = PaddingValues(vertical = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(rowGap),
@@ -2220,7 +2387,9 @@ private fun DockArea(
                                         modifier = (when {
                                             r == targetRow && c == targetCol -> Modifier.focusRequester(gridFocus)
                                             else -> Modifier
-                                        }).onPreviewKeyEvent { event ->
+                                        }).then(
+                                            uninstallFocus.takeIf { expanded }?.modifierFor(app.pkg) ?: Modifier,
+                                        ).onPreviewKeyEvent { event ->
                                             if (
                                                 r == 0 &&
                                                 event.type == KeyEventType.KeyDown &&
@@ -2259,6 +2428,7 @@ private fun DockGlassPanel(
     config: LauncherConfig,
     accent: Color,
     firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     cardWidth: Dp,
     gapUsed: Dp,
     innerPadding: Dp,
@@ -2304,7 +2474,9 @@ private fun DockGlassPanel(
                         focusRingWidth = config.focusRingWidth,
                         cardWidth = cardWidth,
                         showLabel = config.showAppLabels,
-                        modifier = (if (i == 0) firstAppModifier else Modifier).onPreviewKeyEvent { e ->
+                        modifier = (if (i == 0) firstAppModifier else Modifier)
+                            .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier)
+                            .onPreviewKeyEvent { e ->
                             if (
                                 e.type == KeyEventType.KeyDown &&
                                 e.key == Key.DirectionDown

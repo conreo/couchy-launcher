@@ -22,6 +22,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.key
@@ -55,14 +56,18 @@ import com.conreo.couchytv.data.LANGUAGE_REGIONS
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.ConfigStore
+import com.conreo.couchytv.data.FireHome
+import com.conreo.couchytv.data.RemoteButtonSession
 import com.conreo.couchytv.data.homeAssistantUrl
 import com.conreo.couchytv.data.withWizardDefaults
+import com.conreo.couchytv.data.tvInputsFlow
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import java.io.IOException
 import java.util.Locale
 import kotlinx.coroutines.launch
 
 internal enum class WizardStage {
-    Language, Restore, RestoreSource, Path, Layout, Wallpaper, Apps, Status, Weather, Content, SmartHome, Widgets, Backup, Home;
+    Language, Restore, RestoreSource, Path, Layout, Wallpaper, Apps, Status, Weather, Content, SmartHome, Widgets, Backup, Home, RemoteButtons;
 
     val preview: Boolean get() = this in Layout..Backup
 }
@@ -78,12 +83,17 @@ internal fun SetupWizard(
     useInitialIpLocation: Boolean,
     pendingRestoreReview: Long?,
     isAppLocked: (String) -> Boolean,
-    onDone: (pressHome: Boolean, openHomeOnFire: Boolean) -> Unit,
+    onDone: (pressHome: Boolean) -> Unit,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var route by rememberSaveable { mutableStateOf(arrayListOf(WizardStage.Language.name)) }
     val stage = WizardStage.valueOf(route.last())
+    var pressHomeAfterSetup by rememberSaveable { mutableStateOf(false) }
+    DisposableEffect(Unit) {
+        RemoteButtonSession.inSetupWizard.value = true
+        onDispose { RemoteButtonSession.inSetupWizard.value = false }
+    }
     var restore by rememberSaveable { mutableStateOf(false) }
     var customize by rememberSaveable { mutableStateOf(true) }
     var choosingLanguage by rememberSaveable { mutableStateOf(false) }
@@ -173,8 +183,38 @@ internal fun SetupWizard(
                     onRestored = {}, onBack = ::back, onNext = { next(WizardStage.Home) })
             }
             WizardStage.Home -> HomeSetupContent(
-                ::back, saving, openWizardSettings, { onDone(it, false) }, { onDone(false, true) }, rerun,
+                onBack = ::back,
+                saving = saving,
+                openSettings = openWizardSettings,
+                onDone = { pressHome ->
+                    pressHomeAfterSetup = pressHome
+                    next(WizardStage.RemoteButtons)
+                },
+                onFireDone = {
+                    pressHomeAfterSetup = false
+                    next(WizardStage.RemoteButtons)
+                    scope.launch {
+                        withFrameNanos {}
+                        Actions.launchApp(context, FireHome.PACKAGE)
+                    }
+                },
+                rerun = rerun,
             )
+            WizardStage.RemoteButtons -> {
+                val inputs by remember(context) { tvInputsFlow(context) }.collectAsStateWithLifecycle(initialValue = emptyList())
+                RemoteButtonSettingsScreen(
+                    settings = config.remoteButtons,
+                    apps = apps,
+                    store = store,
+                    savedMoodQuery = config.moodSearchQuery,
+                    hasTvInputs = inputs.isNotEmpty(),
+                    wizardFooter = {
+                        WizardNavigation(back = ::back, nextEnabled = !saving, nextLabel = R.string.done) {
+                            onDone(pressHomeAfterSetup)
+                        }
+                    },
+                )
+            }
             else -> {
                 val target = when (stage) {
                     WizardStage.Layout -> WizardStage.Wallpaper
@@ -388,11 +428,12 @@ private fun Title(text: String) {
 internal fun WizardNavigation(
     back: (() -> Unit)? = null,
     nextEnabled: Boolean = true,
+    nextLabel: Int = R.string.next,
     onNext: () -> Unit,
 ) {
     Row(Modifier.padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(SettingsControlGap)) {
         if (back != null) SettingsButton(onClick = back) { Text(stringResource(R.string.back)) }
-        SettingsButton(onClick = onNext, enabled = nextEnabled) { Text(stringResource(R.string.next)) }
+        SettingsButton(onClick = onNext, enabled = nextEnabled) { Text(stringResource(nextLabel)) }
     }
 }
 
