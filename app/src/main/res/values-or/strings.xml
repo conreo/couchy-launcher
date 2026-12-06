@@ -48,6 +48,12 @@
     <string name="toast_no_store">ଆପ୍ ଷ୍ଟୋର୍‌ ଉପଲବ୍ଧ ନାହିଁ - ଆପ୍ ମାନୁଆଲ୍ ଇନଷ୍ଟଲ୍ କରନ୍ତୁ |</string>
     <string name="toast_no_picker">କ file ଣସି ଫାଇଲ୍ ପିକର୍ ଆପ୍ ଉପଲବ୍ଧ ନାହିଁ |</string>
     <!-- Settings: main -->
+    <string name="settings_title">ସେଟିଂସମୂହ</string>
+    <string name="group_content">ବିଷୟବସ୍ତୁ</string>
+    <string name="group_appearance">ଦୃଶ୍ୟ</string>
+    <string name="group_system">ସିଷ୍ଟମ୍ |</string>
+    <string name="item_app">ଅନୁପ୍ରୟୋଗଗୁଡିକ</string>
+    <string name="item_app_sub">ଯେକ any ଣସି ଆପ୍ ଲଞ୍ଚ କର, ଏହାର ସୂଚନା ପୃଷ୍ଠା ଖୋଲ |</string>
     <string name="remote_buttons">ସୁଦୂର ବଟନ୍ |</string>
     <string name="remote_buttons_description">ଆପ୍ସରେ କାମ କରୁଥିବା ସର୍ଟକଟ୍ ସେଟ୍ କରନ୍ତୁ |</string>
     <string name="remote_enable">ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ସକ୍ଷମ କରନ୍ତୁ |</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ବିକ୍ରେତା ବଟନ୍ %1$s |</string>
     <string name="remote_capture_timeout">ଏହି ବଟନ୍ ଚିହ୍ନଟ ହୋଇନାହିଁ | ଅନ୍ୟ ଏକ ବଟନ୍ ଚେଷ୍ଟା କରନ୍ତୁ କିମ୍ବା ବିକ୍ରେତା ବଟନ୍ ପାଇଁ ADB ଯାଞ୍ଚ କରନ୍ତୁ |</string>
     <string name="remote_restore_debugging">ବିକ୍ରେତା ବଟନ୍ ପାଇଁ ନେଟୱର୍କ ADB ତ୍ରୁଟି ନିବାରଣ |</string>
-    <string name="update_run_customization_wizard">ଅଦ୍ୟତନ ପରେ କଷ୍ଟମାଇଜେସନ୍ ୱିଜାର୍ଡ ଚଲାନ୍ତୁ |</string>
-    <string name="settings_title">ସେଟିଂସମୂହ</string>
-    <string name="group_content">ବିଷୟବସ୍ତୁ</string>
-    <string name="group_appearance">ଦୃଶ୍ୟ</string>
-    <string name="group_system">ସିଷ୍ଟମ୍ |</string>
-    <string name="item_app">ଅନୁପ୍ରୟୋଗଗୁଡିକ</string>
-    <string name="item_app_sub">ଯେକ any ଣସି ଆପ୍ ଲଞ୍ଚ କର, ଏହାର ସୂଚନା ପୃଷ୍ଠା ଖୋଲ |</string>
     <string name="item_launcher_settings">ଲଞ୍ଚର୍ ସେଟିଂସମୂହ |</string>
     <string name="item_launcher_settings_sub">ଭାଷା, ସଂରକ୍ଷଣ ଏବଂ ଆପଣଙ୍କର ସେଟଅପ୍ ପୁନ restore ସ୍ଥାପନ କରନ୍ତୁ |</string>
     <string name="item_android_settings">Android ସେଟିଙ୍ଗ୍ |</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ଆଇକନ୍ ଲାଇବ୍ରେରୀ ଲୋଡ୍ କରୁଛି…</string>
     <string name="icon_library_unavailable">ଆଇକନ୍ ଲାଇବ୍ରେରୀ ଖୋଲାଯାଇ ପାରିଲା ନାହିଁ |</string>
     <string name="update_bell">Couchy ଅଦ୍ୟତନ ଉପଲବ୍ଧ |</string>
+    <string name="update_run_customization_wizard">ଅଦ୍ୟତନ ପରେ କଷ୍ଟମାଇଜେସନ୍ ୱିଜାର୍ଡ ଚଲାନ୍ତୁ |</string>
     <string name="update_title">ଅଦ୍ୟତନ ଉପଲବ୍ଧ |</string>
     <string name="update_release_notes">ଟିପ୍ପଣୀଗୁଡିକ ପ୍ରକାଶ କରନ୍ତୁ</string>
     <string name="update_release_notes_missing">ରିଲିଜ୍ ନୋଟ୍ ଉପଲବ୍ଧ ନାହିଁ |</string>
