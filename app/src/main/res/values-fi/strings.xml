@@ -48,6 +48,12 @@
     <string name="toast_no_store">App Store ei ole saatavilla – asenna sovellus manuaalisesti</string>
     <string name="toast_no_picker">Tiedostonvalitsinsovellusta ei ole saatavilla</string>
     <!-- Settings: main -->
+    <string name="settings_title">Asetukset</string>
+    <string name="group_content">Sisältö</string>
+    <string name="group_appearance">Ulkonäkö</string>
+    <string name="group_system">Järjestelmä</string>
+    <string name="item_app">Sovellukset</string>
+    <string name="item_app_sub">Käynnistä mikä tahansa sovellus, avaa sen tietosivu</string>
     <string name="remote_buttons">Kaukosäätimen painikkeet</string>
     <string name="remote_buttons_description">Aseta pikakuvakkeet, jotka toimivat eri sovelluksissa.</string>
     <string name="remote_enable">Ota käyttöön kaukosäätimen painikkeiden kartoitus</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Myyjäpainike %1$s</string>
     <string name="remote_capture_timeout">Tätä painiketta ei havaittu. Kokeile toista painiketta tai tarkista valmistajan painikkeet ADB.</string>
     <string name="remote_restore_debugging">Verkko-ADB-virheenkorjaus toimittajapainikkeille</string>
-    <string name="update_run_customization_wizard">Suorita ohjattu mukautustoiminto päivityksen jälkeen</string>
-    <string name="settings_title">Asetukset</string>
-    <string name="group_content">Sisältö</string>
-    <string name="group_appearance">Ulkonäkö</string>
-    <string name="group_system">Järjestelmä</string>
-    <string name="item_app">Sovellukset</string>
-    <string name="item_app_sub">Käynnistä mikä tahansa sovellus, avaa sen tietosivu</string>
     <string name="item_launcher_settings">Käynnistysohjelman asetukset</string>
     <string name="item_launcher_settings_sub">Kieli, tallenna ja palauta asetukset</string>
     <string name="item_android_settings">Android asetukset</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ladataan kuvakekirjastoa…</string>
     <string name="icon_library_unavailable">Kuvakekirjastoa ei voitu avata.</string>
     <string name="update_bell">Couchy päivitys saatavilla</string>
+    <string name="update_run_customization_wizard">Suorita ohjattu mukautustoiminto päivityksen jälkeen</string>
     <string name="update_title">Päivitys saatavilla</string>
     <string name="update_release_notes">Julkaisutiedot</string>
     <string name="update_release_notes_missing">Julkaisutiedot eivät ole saatavilla.</string>
