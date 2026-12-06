@@ -48,6 +48,12 @@
     <string name="toast_no_store">ಆಪ್ ಸ್ಟೋರ್ ಲಭ್ಯವಿಲ್ಲ - ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ಸ್ಥಾಪಿಸಿ</string>
     <string name="toast_no_picker">ಯಾವುದೇ ಫೈಲ್ ಪಿಕರ್ ಅಪ್ಲಿಕೇಶನ್ ಲಭ್ಯವಿಲ್ಲ</string>
     <!-- Settings: main -->
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="group_content">ವಿಷಯ</string>
+    <string name="group_appearance">ಗೋಚರತೆ</string>
+    <string name="group_system">ವ್ಯವಸ್ಥೆ</string>
+    <string name="item_app">ಅಪ್ಲಿಕೇಶನ್ಗಳು</string>
+    <string name="item_app_sub">ಯಾವುದೇ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ, ಅದರ ಮಾಹಿತಿ ಪುಟವನ್ನು ತೆರೆಯಿರಿ</string>
     <string name="remote_buttons">ರಿಮೋಟ್ ಬಟನ್‌ಗಳು</string>
     <string name="remote_buttons_description">ಅಪ್ಲಿಕೇಶನ್‌ಗಳಾದ್ಯಂತ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ಹೊಂದಿಸಿ.</string>
     <string name="remote_enable">ರಿಮೋಟ್ ಬಟನ್ ಮ್ಯಾಪಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">ವೆಂಡರ್ ಬಟನ್ %1$s</string>
     <string name="remote_capture_timeout">ಈ ಬಟನ್ ಪತ್ತೆಯಾಗಿಲ್ಲ. ಮತ್ತೊಂದು ಬಟನ್ ಅನ್ನು ಪ್ರಯತ್ನಿಸಿ ಅಥವಾ ವೆಂಡರ್ ಬಟನ್‌ಗಳಿಗಾಗಿ ADB ಅನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
     <string name="remote_restore_debugging">ವೆಂಡರ್ ಬಟನ್‌ಗಳಿಗಾಗಿ ನೆಟ್‌ವರ್ಕ್ ADB ಡೀಬಗ್ ಮಾಡುವಿಕೆ</string>
-    <string name="update_run_customization_wizard">ನವೀಕರಣದ ನಂತರ ಗ್ರಾಹಕೀಕರಣ ವಿಝಾರ್ಡ್ ಅನ್ನು ರನ್ ಮಾಡಿ</string>
-    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
-    <string name="group_content">ವಿಷಯ</string>
-    <string name="group_appearance">ಗೋಚರತೆ</string>
-    <string name="group_system">ವ್ಯವಸ್ಥೆ</string>
-    <string name="item_app">ಅಪ್ಲಿಕೇಶನ್ಗಳು</string>
-    <string name="item_app_sub">ಯಾವುದೇ ಅಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಪ್ರಾರಂಭಿಸಿ, ಅದರ ಮಾಹಿತಿ ಪುಟವನ್ನು ತೆರೆಯಿರಿ</string>
     <string name="item_launcher_settings">ಲಾಂಚರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
     <string name="item_launcher_settings_sub">ಭಾಷೆ, ಉಳಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸೆಟಪ್ ಮರುಸ್ಥಾಪಿಸಿ</string>
     <string name="item_android_settings">Android ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">ಐಕಾನ್ ಲೈಬ್ರರಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
     <string name="icon_library_unavailable">ಐಕಾನ್ ಲೈಬ್ರರಿಯನ್ನು ತೆರೆಯಲಾಗಲಿಲ್ಲ.</string>
     <string name="update_bell">Couchy ನವೀಕರಣ ಲಭ್ಯವಿದೆ</string>
+    <string name="update_run_customization_wizard">ನವೀಕರಣದ ನಂತರ ಗ್ರಾಹಕೀಕರಣ ವಿಝಾರ್ಡ್ ಅನ್ನು ರನ್ ಮಾಡಿ</string>
     <string name="update_title">ನವೀಕರಣ ಲಭ್ಯವಿದೆ</string>
     <string name="update_release_notes">ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು</string>
     <string name="update_release_notes_missing">ಬಿಡುಗಡೆ ಟಿಪ್ಪಣಿಗಳು ಲಭ್ಯವಿಲ್ಲ.</string>
