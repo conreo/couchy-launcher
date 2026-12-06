@@ -48,6 +48,12 @@
     <string name="toast_no_store">App-winkel niet beschikbaar — installeer de app handmatig</string>
     <string name="toast_no_picker">Geen bestandskiezer-app beschikbaar</string>
     <!-- Settings: main -->
+    <string name="settings_title">Instellingen</string>
+    <string name="group_content">Inhoud</string>
+    <string name="group_appearance">Uiterlijk</string>
+    <string name="group_system">Systeem</string>
+    <string name="item_app">Apps</string>
+    <string name="item_app_sub">Start elke app, open de info-pagina</string>
     <string name="remote_buttons">Knoppen op afstand</string>
     <string name="remote_buttons_description">Stel snelkoppelingen in die in verschillende apps werken.</string>
     <string name="remote_enable">Schakel toewijzing van knoppen op afstand in</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Leveranciersknop %1$s</string>
     <string name="remote_capture_timeout">Deze knop is niet gedetecteerd. Probeer een andere knop of controleer ADB voor leveranciersknoppen.</string>
     <string name="remote_restore_debugging">Netwerk ADB foutopsporing voor leveranciersknoppen</string>
-    <string name="update_run_customization_wizard">Voer de aanpassingswizard uit na de update</string>
-    <string name="settings_title">Instellingen</string>
-    <string name="group_content">Inhoud</string>
-    <string name="group_appearance">Uiterlijk</string>
-    <string name="group_system">Systeem</string>
-    <string name="item_app">Apps</string>
-    <string name="item_app_sub">Start elke app, open de info-pagina</string>
     <string name="item_launcher_settings">Launcher-instellingen</string>
     <string name="item_launcher_settings_sub">Taal, configuratie opslaan en herstellen</string>
     <string name="item_android_settings">Android-instellingen</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Pictogrambibliotheek laden…</string>
     <string name="icon_library_unavailable">De pictogrambibliotheek kon niet worden geopend.</string>
     <string name="update_bell">Couchy-update beschikbaar</string>
+    <string name="update_run_customization_wizard">Voer de aanpassingswizard uit na de update</string>
     <string name="update_title">Update beschikbaar</string>
     <string name="update_release_notes">Versieopmerkingen</string>
     <string name="update_release_notes_missing">Er zijn geen versieopmerkingen beschikbaar.</string>
