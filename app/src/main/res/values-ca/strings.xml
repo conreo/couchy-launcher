@@ -48,6 +48,12 @@
     <string name="toast_no_store">La botiga d\'aplicacions no està disponible: instal·leu l\'aplicació manualment</string>
     <string name="toast_no_picker">No hi ha cap aplicació de selecció de fitxers disponible</string>
     <!-- Settings: main -->
+    <string name="settings_title">Configuració</string>
+    <string name="group_content">Contingut</string>
+    <string name="group_appearance">Aparença</string>
+    <string name="group_system">Sistema</string>
+    <string name="item_app">Aplicacions</string>
+    <string name="item_app_sub">Inicieu qualsevol aplicació, obriu la seva pàgina d\'informació</string>
     <string name="remote_buttons">Botons a distància</string>
     <string name="remote_buttons_description">Estableix dreceres que funcionin entre aplicacions.</string>
     <string name="remote_enable">Activa l\'assignació de botons remots</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Botó de proveïdor %1$s</string>
     <string name="remote_capture_timeout">Aquest botó no s\'ha detectat. Proveu amb un altre botó o comproveu ADB per als botons del proveïdor.</string>
     <string name="remote_restore_debugging">Depuració de la xarxa ADB per als botons del proveïdor</string>
-    <string name="update_run_customization_wizard">Executeu l\'assistent de personalització després de l\'actualització</string>
-    <string name="settings_title">Configuració</string>
-    <string name="group_content">Contingut</string>
-    <string name="group_appearance">Aparença</string>
-    <string name="group_system">Sistema</string>
-    <string name="item_app">Aplicacions</string>
-    <string name="item_app_sub">Inicieu qualsevol aplicació, obriu la seva pàgina d\'informació</string>
     <string name="item_launcher_settings">Configuració del llançador</string>
     <string name="item_launcher_settings_sub">Idioma, deseu i restaurau la vostra configuració</string>
     <string name="item_android_settings">Configuració Android.</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">S\'està carregant la biblioteca d\'icones...</string>
     <string name="icon_library_unavailable">No s\'ha pogut obrir la biblioteca d\'icones.</string>
     <string name="update_bell">Couchy actualització disponible</string>
+    <string name="update_run_customization_wizard">Executeu l\'assistent de personalització després de l\'actualització</string>
     <string name="update_title">Actualització disponible</string>
     <string name="update_release_notes">Notes de publicació</string>
     <string name="update_release_notes_missing">Les notes de la versió no estan disponibles.</string>
