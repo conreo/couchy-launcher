@@ -48,6 +48,12 @@
     <string name="toast_no_store">Ba a samun Store Store - shigar da app da hannu</string>
     <string name="toast_no_picker">Babu ƙa\'idar mai ɗaukar fayil da ke akwai</string>
     <!-- Settings: main -->
+    <string name="settings_title">Saituna</string>
+    <string name="group_content">Abun ciki</string>
+    <string name="group_appearance">Bayyanar</string>
+    <string name="group_system">Tsari</string>
+    <string name="item_app">Aikace-aikace</string>
+    <string name="item_app_sub">Kaddamar da kowane app, buɗe shafin bayanin sa</string>
     <string name="remote_buttons">Maɓallan nesa</string>
     <string name="remote_buttons_description">Saita gajerun hanyoyin da ke aiki a cikin ƙa\'idodi.</string>
     <string name="remote_enable">Kunna taswirar maɓallin nesa</string>
@@ -96,13 +102,6 @@
     <string name="remote_vendor_button_format">Maɓallin mai siyarwa %1$s</string>
     <string name="remote_capture_timeout">Ba a gano wannan maɓallin ba. Gwada wani maɓalli ko duba ADB don maɓallin mai siyarwa.</string>
     <string name="remote_restore_debugging">Zane ADB na cibiyar sadarwa don maɓallan mai siyarwa</string>
-    <string name="update_run_customization_wizard">Gudun mayen keɓancewa bayan sabuntawa</string>
-    <string name="settings_title">Saituna</string>
-    <string name="group_content">Abun ciki</string>
-    <string name="group_appearance">Bayyanar</string>
-    <string name="group_system">Tsari</string>
-    <string name="item_app">Aikace-aikace</string>
-    <string name="item_app_sub">Kaddamar da kowane app, buɗe shafin bayanin sa</string>
     <string name="item_launcher_settings">Saitunan ƙaddamarwa</string>
     <string name="item_launcher_settings_sub">Harshe, ajiye kuma mayar da saitin ku</string>
     <string name="item_android_settings">Android saituna</string>
@@ -509,6 +508,7 @@
     <string name="icon_library_loading">Ana loda alamar ɗakin karatu…</string>
     <string name="icon_library_unavailable">Ba a iya buɗe ɗakin karatu na gunkin ba.</string>
     <string name="update_bell">Couchy akwai sabuntawa</string>
+    <string name="update_run_customization_wizard">Gudun mayen keɓancewa bayan sabuntawa</string>
     <string name="update_title">Akwai sabuntawa</string>
     <string name="update_release_notes">Bayanan sanarwa</string>
     <string name="update_release_notes_missing">Babu bayanan sakewa.</string>
