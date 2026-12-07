@@ -59,6 +59,13 @@
     <string name="remote_enable">원격 버튼 매핑 활성화</string>
     <string name="remote_disable_confirm">원격 버튼 매핑을 비활성화하면 할당된 모든 작업이 지워집니다. 계속하다?</string>
     <string name="remote_disable_clear">매핑 비활성화 및 지우기</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy 원격 버튼</string>
     <string name="remote_access_description">Couchy는 접근성을 사용하여 다른 앱이 열려 있는 동안에도 원격 버튼을 감지하고 할당한 단축키를 실행합니다. 화면 내용을 읽거나 키 누름을 어디로든 보내지 않습니다.</string>
     <string name="remote_open_accessibility">접근성 설정 열기</string>
