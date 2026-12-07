@@ -22,6 +22,10 @@
     <!-- Show the system uninstall dialog -->
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
 
+    <permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" android:protectionLevel="signature" />
+    <uses-permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
+    <queries><package android:name="com.conreo.couchytv.remote" /></queries>
+
     <application
         android:allowBackup="true"
         android:fullBackupContent="@xml/backup_rules"
@@ -62,15 +66,7 @@
         <service
             android:name=".RemoteButtonService"
             android:exported="true"
-            android:label="@string/remote_access_title"
-            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
-            <intent-filter>
-                <action android:name="android.accessibilityservice.AccessibilityService" />
-            </intent-filter>
-            <meta-data
-                android:name="android.accessibilityservice"
-                android:resource="@xml/remote_button_accessibility" />
-        </service>
+            android:permission="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
 
         <!-- ADB save/restore of Downloads/CouchyBackup.json. No launcher category. -->
         <activity

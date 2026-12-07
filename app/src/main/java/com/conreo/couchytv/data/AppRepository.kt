@@ -119,7 +119,9 @@ object AppRepository {
         for (intent in intents) {
             for (ri in pm.queryIntentActivities(intent, 0)) {
                 val pkg = ri.activityInfo?.packageName ?: continue
-                if (pkg != context.packageName && pkg !in candidates) candidates[pkg] = ri
+                if (pkg != context.packageName && pkg != RemoteCompanion.PACKAGE && pkg !in candidates) {
+                    candidates[pkg] = ri
+                }
             }
         }
 

@@ -104,6 +104,7 @@ import com.conreo.couchytv.data.UpdateWizardRequest
 import com.conreo.couchytv.data.MoodVideoSearch
 import com.conreo.couchytv.data.RemoteAction
 import com.conreo.couchytv.data.RemoteButtonSession
+import com.conreo.couchytv.data.RemoteCompanion
 import com.conreo.couchytv.data.RemoteSystemAction
 import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
 import com.conreo.couchytv.data.DIMMING_OFF
@@ -292,7 +293,7 @@ private fun android.content.Context.findActivity(): android.app.Activity? {
     androidx.compose.ui.ExperimentalComposeUiApi::class,
 )
 @Composable
-fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, screensaverActive: Boolean) {
+fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, screensaverActive: Boolean, launcherEntryTick: Int = 0) {
     val context = LocalContext.current
     val store = remember(context) { ConfigStore(context) }
     val scope = rememberCoroutineScope()
@@ -780,12 +781,35 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     var appIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
     var packIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
     var libraryIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
+    val homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null &&
+        menuFor == null && widgetMenuSlot == null && customizeFor == null && renameFor == null &&
+        pinPrompt == null && closeFailure == null && iconSourceFor == null && appIconPickFor == null &&
+        packIconPickFor == null && libraryIconPickFor == null
+    var pendingRemoteAccessCheck by remember(launcherEntryTick) { mutableStateOf(true) }
+    val remoteMappingEnabled = config.remoteButtons.enabled
+    val remoteAccessGranted = if (pendingRemoteAccessCheck && remoteMappingEnabled) {
+        rememberRemoteAccessibilityEnabled(context)
+    } else false
+    var showRemoteAccessReview by remember(launcherEntryTick) { mutableStateOf(false) }
+    fun finishRemoteAccessReview() {
+        pendingRemoteAccessCheck = false
+        showRemoteAccessReview = false
+    }
+    LaunchedEffect(pendingRemoteAccessCheck, homeIdle, windowFocused, moodLifecycleState, remoteAccessGranted,
+        remoteMappingEnabled, pendingRestorePermissionReview, screensaverActive, moodOverlayVisible, showSmartHome, showTvInputs) {
+        if (!pendingRemoteAccessCheck) return@LaunchedEffect
+        if (pendingRestorePermissionReview != null || !remoteMappingEnabled) {
+            finishRemoteAccessReview()
+        } else if (homeIdle && windowFocused && moodLifecycleState == androidx.lifecycle.Lifecycle.State.RESUMED &&
+            !screensaverActive && !moodOverlayVisible && !showSmartHome && !showTvInputs
+        ) {
+            if (remoteAccessGranted) finishRemoteAccessReview()
+            else showRemoteAccessReview = true
+        }
+    }
     val updatePrompt = rememberAppUpdatePrompt(
         channel = config.updateChannel,
-        homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null && menuFor == null && widgetMenuSlot == null &&
-            customizeFor == null && renameFor == null && pinPrompt == null &&
-            closeFailure == null && iconSourceFor == null && appIconPickFor == null &&
-            packIconPickFor == null && libraryIconPickFor == null,
+        homeIdle = homeIdle && !pendingRemoteAccessCheck,
     )
     val iconPacks by produceState(initialValue = emptyList<com.conreo.couchytv.data.IconPackInfo>(), apps, resumeTick) {
         value = withContext(Dispatchers.IO) { IconPack.installedIconPacks(context.applicationContext) }
@@ -1969,7 +1993,31 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 )
             }
             pinPrompt?.let { PinDialog(it) { pinPrompt = null } }
-            updatePrompt?.let { AppUpdateDialog(it) }
+            if (showRemoteAccessReview) {
+                val companionInstalled = remember(context, resumeTick) { RemoteCompanion.isInstalled(context) }
+                MenuDialog(
+                    title = stringResource(R.string.remote_access_title),
+                    description = stringResource(
+                        if (companionInstalled) R.string.remote_access_required else R.string.remote_companion_required,
+                    ),
+                    entries = listOf(
+                        MenuEntry(stringResource(
+                            if (companionInstalled) R.string.remote_open_accessibility else R.string.remote_buttons,
+                        ), AppIcons.Dpad) {
+                            finishRemoteAccessReview()
+                            if (companionInstalled) {
+                                runCatching { context.startActivity(RemoteCompanion.settingsIntent("OPEN_ACCESSIBILITY")) }
+                                    .onFailure { openSettings(SettingsScreen.RemoteButtons) }
+                            } else openSettings(SettingsScreen.RemoteButtons)
+                        },
+                        MenuEntry(stringResource(R.string.update_later), AppIcons.Stop, ::finishRemoteAccessReview),
+                    ),
+                    onDismiss = ::finishRemoteAccessReview,
+                )
+            }
+            if (!showRemoteAccessReview) updatePrompt?.let {
+                AppUpdateDialog(it, onCompanionUpdated = { pendingRemoteAccessCheck = true })
+            }
             if (showSetupHomePrompt) PressHomeDialog(waitForHome = true) {}
             if (pendingRestorePermissionReview != null &&
                 (activity as? com.conreo.couchytv.MainActivity)?.attachedLanguage == config.language

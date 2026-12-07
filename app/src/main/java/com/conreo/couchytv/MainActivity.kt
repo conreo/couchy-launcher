@@ -57,6 +57,7 @@ class MainActivity : ComponentActivity() {
     }
 
     private var homeIntentTick by mutableIntStateOf(0)
+    private var launcherEntryTick by mutableIntStateOf(0)
 
     internal var attachedLanguage: String = ""
         private set
@@ -131,7 +132,7 @@ class MainActivity : ComponentActivity() {
         // language differs from the system language.
         window.decorView.layoutDirection = resources.configuration.layoutDirection
         setContent {
-            LauncherApp(rescanTick, homeIntentTick, artworkGeneration, screensaverActive)
+            LauncherApp(rescanTick, homeIntentTick, artworkGeneration, screensaverActive, launcherEntryTick)
         }
     }
 
@@ -153,6 +154,9 @@ class MainActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        if (intent.action == Intent.ACTION_MAIN && (intent.hasCategory(Intent.CATEGORY_HOME) ||
+            intent.hasCategory(Intent.CATEGORY_LEANBACK_LAUNCHER) || intent.hasCategory(Intent.CATEGORY_LAUNCHER))
+        ) launcherEntryTick++
         if (intent.action == Intent.ACTION_MAIN && intent.hasCategory(Intent.CATEGORY_HOME)) {
             homeIntentTick++
             BetaDiagnostics.event("Home intent sequence=$homeIntentTick artworkGeneration=$artworkGeneration")

@@ -58,6 +58,7 @@ import com.conreo.couchytv.data.RemoteAssignment
 import com.conreo.couchytv.data.RemoteButton
 import com.conreo.couchytv.data.RemoteButtonSession
 import com.conreo.couchytv.data.RemoteButtonSettings
+import com.conreo.couchytv.data.RemoteCompanion
 import com.conreo.couchytv.data.RemoteMapping
 import com.conreo.couchytv.data.RemotePressType
 import com.conreo.couchytv.data.RemoteSystemAction
@@ -121,6 +122,8 @@ internal fun RemoteButtonSettingsScreen(
     // Setup can open system settings, so require a fresh user action after process death.
     var setupStep by remember { mutableStateOf<RemoteSetupStep?>(null) }
     var addAfterGrant by remember { mutableStateOf<RemoteButtonSession.Capture?>(null) }
+    var companionInstall by rememberSaveable { mutableStateOf(false) }
+    var companionInstalled by remember(context, lifecycleState) { mutableStateOf(RemoteCompanion.isInstalled(context)) }
     LaunchedEffect(accessibilityGranted, settings.enabled, lifecycleState) {
         if (accessibilityGranted && settings.enabled && lifecycleState == Lifecycle.State.RESUMED) {
             addAfterGrant?.let { capture = it }
@@ -151,6 +154,10 @@ internal fun RemoteButtonSettingsScreen(
     }
 
     fun beginAccessibilitySetup() {
+        if (!RemoteCompanion.isInstalled(context)) {
+            companionInstall = true
+            return
+        }
         setupStep = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
             RemoteSetupStep.Preparing
         } else {
@@ -172,12 +179,7 @@ internal fun RemoteButtonSettingsScreen(
 
     fun openAccessibilitySettings() {
         try {
-            // An update removes Couchy's activities. Keep Settings out of its task so
-            // the installer cannot uncover an old Accessibility page underneath Home.
-            context.startActivity(remoteAccessibilityIntent().addFlags(
-                Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_MULTIPLE_TASK or
-                    Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS,
-            ))
+            context.startActivity(remoteAccessibilityIntent())
         } catch (_: ActivityNotFoundException) {
             Actions.openSystemSettings(context)
         }
@@ -214,20 +216,24 @@ internal fun RemoteButtonSettingsScreen(
         if (settings.enabled && !accessibilityGranted) {
             SettingsItem(
                 onClick = ::beginAccessibilitySetup,
-                headlineContent = { Text(stringResource(R.string.remote_open_accessibility)) },
-                supportingContent = { Text(stringResource(R.string.remote_access_required)) },
+                headlineContent = { Text(stringResource(
+                    if (companionInstalled) R.string.remote_open_accessibility else R.string.remote_companion_download,
+                )) },
+                supportingContent = { Text(stringResource(
+                    if (companionInstalled) R.string.remote_access_required else R.string.remote_companion_required,
+                )) },
             )
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            if (companionInstalled && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 SettingsItem(
                     onClick = {
                         try {
-                            context.startActivity(remoteAppInfoIntent(context))
+                            context.startActivity(remoteAppInfoIntent())
                         } catch (_: ActivityNotFoundException) {
                             Actions.openSystemSettings(context)
                         }
                     },
-                    headlineContent = { Text(stringResource(R.string.remote_open_app_info)) },
-                    supportingContent = { Text(stringResource(R.string.remote_access_restricted)) },
+                    headlineContent = { Text(stringResource(R.string.remote_companion_app_info)) },
+                    supportingContent = { Text(stringResource(R.string.remote_companion_restricted)) },
                 )
             }
         }
@@ -301,6 +307,18 @@ internal fun RemoteButtonSettingsScreen(
         }
     }
 
+    if (companionInstall) {
+        RemoteCompanionInstall(
+            onInstalled = {
+                companionInstalled = true
+                companionInstall = false
+                if (remoteAccessibilityEnabled(context)) save { it.copy(enabled = true) }
+                else beginAccessibilitySetup()
+            },
+            onDismiss = { companionInstall = false; addAfterGrant = null },
+        )
+    }
+
     setupStep?.let { step ->
         val cancel = { setupStep = null; addAfterGrant = null }
         val message = when (step) {
@@ -350,6 +368,13 @@ internal fun RemoteButtonSettingsScreen(
                                     },
                                     modifier = Modifier.focusRequester(focus),
                                     headlineContent = { Text(stringResource(action)) },
+                                )
+                            }
+                            if (step == RemoteSetupStep.Debugging || step == RemoteSetupStep.Retry) {
+                                SettingsItem(
+                                    onClick = { setupStep = RemoteSetupStep.Accessibility },
+                                    headlineContent = { Text(stringResource(R.string.remote_open_accessibility)) },
+                                    supportingContent = { Text(stringResource(R.string.remote_companion_restricted)) },
                                 )
                             }
                             SettingsItem(

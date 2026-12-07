@@ -1,15 +1,10 @@
 package com.conreo.couchytv.data
 
-import android.content.ComponentName
 import android.content.Context
-import android.content.Intent
-import android.net.Uri
 import android.provider.Settings
 import android.view.KeyEvent
 import androidx.annotation.StringRes
-import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
-import com.conreo.couchytv.RemoteButtonService
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.serialization.Serializable
 
@@ -178,21 +173,21 @@ internal const val MAX_REMOTE_MAPPINGS = 32
 
 internal fun remoteAccessibilityEnabled(context: Context): Boolean {
     if (Settings.Secure.getInt(context.contentResolver, Settings.Secure.ACCESSIBILITY_ENABLED, 0) == 0) return false
-    val component = ComponentName(context, RemoteButtonService::class.java)
+    val component = RemoteCompanion.ACCESSIBILITY_COMPONENT
     return Settings.Secure.getString(context.contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES)
-        .orEmpty().split(':').any { ComponentName.unflattenFromString(it) == component }
+        .orEmpty().split(':').any { android.content.ComponentName.unflattenFromString(it) == component } &&
+        RemoteCompanion.isInstalled(context)
 }
 
 /** Prepare only this installation's restricted settings through the authorized local ADB session. */
 internal suspend fun prepareRemoteAccessibility(context: Context): Boolean =
-    LocalAdb(context).shell(
-        "cmd appops set ${BuildConfig.APPLICATION_ID} ACCESS_RESTRICTED_SETTINGS allow",
+    RemoteCompanion.isInstalled(context) && LocalAdb(context).shell(
+        "cmd appops set ${RemoteCompanion.PACKAGE} ACCESS_RESTRICTED_SETTINGS allow",
     ).exitCode == 0
 
-internal fun remoteAppInfoIntent(context: Context) =
-    Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null))
+internal fun remoteAppInfoIntent() = RemoteCompanion.settingsIntent("OPEN_APP_INFO")
 
-internal fun remoteAccessibilityIntent() = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
+internal fun remoteAccessibilityIntent() = RemoteCompanion.settingsIntent("OPEN_ACCESSIBILITY")
 
 internal object RemoteButtonSession {
     class Capture(val vendor: Boolean)

@@ -2,4 +2,5 @@
 <paths>
     <cache-path name="verified-update" path="app-updates/" />
     <cache-path name="verified-fire-home" path="fire-home-install/" />
+    <cache-path name="verified-remote-companion" path="remote-companion-install/" />
 </paths>

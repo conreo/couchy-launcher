@@ -28,7 +28,14 @@ internal data class AppUpdate(
     val size: Long,
     val sha256: String,
     val releaseNotes: String = "",
+    val target: UpdateTarget = UpdateTarget.Launcher,
 )
+
+@Serializable
+internal enum class UpdateTarget(val asset: String, val maxBytes: Long) {
+    Launcher("Couchy-Launcher.apk", 200L * 1024 * 1024),
+    Companion("Couchy-Remote-Buttons.apk", 8L * 1024 * 1024),
+}
 
 @Serializable
 enum class UpdateChannel { Stable, Beta }
@@ -55,8 +62,7 @@ private data class GitHubAsset(
 )
 
 private const val RELEASE_REPO = "dikodahan/couchy-launcher"
-private const val RELEASE_APK = "Couchy-Launcher.apk"
-private const val MAX_APK_BYTES = 200L * 1024 * 1024
+private const val COMPANION_TAG_PREFIX = "remote-buttons-v"
 private const val NUMBER = "(0|[1-9][0-9]{0,7})"
 private val versionPattern = Regex("$NUMBER\\.$NUMBER\\.$NUMBER(?:-beta\\.([1-9][0-9]{0,7}))?")
 private val digestPattern = Regex("sha256:[a-f0-9]{64}")
@@ -91,13 +97,29 @@ internal fun parseAppUpdate(
         entry to parsed
     }.maxByOrNull { it.second }?.first ?: return null
     val version = release.tag.drop(1)
-    val url = "https://github.com/$RELEASE_REPO/releases/download/${release.tag}/$RELEASE_APK"
-    val asset = release.assets.singleOrNull { it.name == RELEASE_APK } ?: throw IOException("Missing release APK")
+    return release.asUpdate(version, UpdateTarget.Launcher)
+}
+
+internal fun parseCompanionUpdate(releasesJson: String?, installed: String): AppUpdate? {
+    val current = updateVersion(installed)?.takeIf { it.beta == null } ?: return null
+    val releases = releasesJson?.let { releaseJson.decodeFromString<List<GitHubRelease>>(it) }.orEmpty()
+    val release = releases.filter { !it.draft && it.prerelease && it.tag.startsWith(COMPANION_TAG_PREFIX) }
+        .mapNotNull { release ->
+            val version = updateVersion(release.tag.removePrefix(COMPANION_TAG_PREFIX))
+                ?.takeIf { it.beta == null && it > current } ?: return@mapNotNull null
+            release to version
+        }.maxByOrNull { it.second }?.first ?: return null
+    return release.asUpdate(release.tag.removePrefix(COMPANION_TAG_PREFIX), UpdateTarget.Companion)
+}
+
+private fun GitHubRelease.asUpdate(version: String, target: UpdateTarget): AppUpdate {
+    val url = "https://github.com/$RELEASE_REPO/releases/download/$tag/${target.asset}"
+    val asset = assets.singleOrNull { it.name == target.asset } ?: throw IOException("Missing release APK")
     val digest = asset.digest?.takeIf(digestPattern::matches) ?: throw IOException("Invalid release APK checksum")
-    if (asset.state != "uploaded" || asset.url != url || asset.size !in 1..MAX_APK_BYTES) {
+    if (asset.state != "uploaded" || asset.url != url || asset.size !in 1..target.maxBytes) {
         throw IOException("Invalid release APK metadata")
     }
-    return AppUpdate(version, url, asset.size, digest.removePrefix("sha256:"), release.body.orEmpty().trim())
+    return AppUpdate(version, url, asset.size, digest.removePrefix("sha256:"), body.orEmpty().trim(), target)
 }
 
 internal class AppUpdates(context: Context) {
@@ -112,10 +134,16 @@ internal class AppUpdates(context: Context) {
         installed.signerDigests() == setOf(RELEASE_CERTIFICATE)
     }.getOrDefault(false)
 
-    suspend fun check(channel: UpdateChannel): AppUpdate? = withContext(Dispatchers.IO) {
+    fun companionVersionCode(): Long? = RemoteCompanion.installedPackage(app)?.longVersionCode
+
+    suspend fun check(channel: UpdateChannel): List<AppUpdate> = withContext(Dispatchers.IO) {
         val stable = releaseMetadata("/latest")
-        val betas = if (channel == UpdateChannel.Beta) releaseMetadata("?per_page=20") else null
-        parseAppUpdate(stable, installed.versionName.orEmpty(), betas)
+        val companion = RemoteCompanion.installedPackage(app)
+        val releases = if (channel == UpdateChannel.Beta || companion != null) releaseMetadata("?per_page=30") else null
+        listOfNotNull(
+            parseAppUpdate(stable, installed.versionName.orEmpty(), releases.takeIf { channel == UpdateChannel.Beta }),
+            companion?.versionName?.let { parseCompanionUpdate(releases, it) },
+        )
     }
 
     private fun releaseMetadata(path: String): String? {
@@ -133,7 +161,7 @@ internal class AppUpdates(context: Context) {
     suspend fun download(update: AppUpdate, progress: (Int) -> Unit): File = withContext(Dispatchers.IO) {
         val directory = File(app.cacheDir, "app-updates")
         if (!directory.isDirectory && !directory.mkdirs()) throw IOException("Missing update cache")
-        val apk = File(directory, RELEASE_APK)
+        val apk = File(directory, update.target.asset)
         if (apk.length() == update.size && sha256(apk) == update.sha256 && isMatchingUpdate(apk, update)) {
             return@withContext apk
         }
@@ -194,10 +222,14 @@ internal class AppUpdates(context: Context) {
     private fun isMatchingUpdate(apk: File, update: AppUpdate): Boolean {
         val archive = packageManager.getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNING_CERTIFICATES)
             ?: return false
-        val installedSigners = installed.signerDigests()
-        return archive.packageName == app.packageName &&
+        val current = when (update.target) {
+            UpdateTarget.Launcher -> installed
+            UpdateTarget.Companion -> RemoteCompanion.installedPackage(app) ?: return false
+        }
+        val installedSigners = current.signerDigests()
+        return archive.packageName == current.packageName &&
             archive.versionName == update.version &&
-            archive.longVersionCode > installed.longVersionCode &&
+            archive.longVersionCode > current.longVersionCode &&
             installedSigners.isNotEmpty() && archive.signerDigests() == installedSigners
     }
 
@@ -214,11 +246,6 @@ internal class AppUpdates(context: Context) {
         }
         throw IOException("Too many APK redirects")
     }
-
-    private fun PackageInfo.signerDigests(): Set<String> =
-        signingInfo?.apkContentsSigners.orEmpty().map { cert ->
-            MessageDigest.getInstance("SHA-256").digest(cert.toByteArray()).hex()
-        }.toSet()
 
     private fun sha256(file: File): String = file.inputStream().use { input ->
         val digest = MessageDigest.getInstance("SHA-256")

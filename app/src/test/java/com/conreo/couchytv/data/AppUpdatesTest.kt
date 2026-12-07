@@ -96,4 +96,32 @@ class AppUpdatesTest {
         assertThrows(IOException::class.java) { parseAppUpdate(release(size = 0), "1.1.0") }
         assertThrows(IOException::class.java) { parseAppUpdate(release(size = 800_000_000), "1.1.0") }
     }
+    @Test
+    fun companionUpdatesUseTheirOwnTagAssetAndVersion() {
+        val companion = release(
+            "remote-buttons-v1.0.10", prerelease = true, assetName = "Couchy-Remote-Buttons.apk", size = 32_000,
+        )
+        val older = release(
+            "remote-buttons-v1.0.9", prerelease = true, assetName = "Couchy-Remote-Buttons.apk", size = 32_000,
+        )
+        val draft = release(
+            "remote-buttons-v9.0.0", prerelease = true, draft = true, assetName = "Couchy-Remote-Buttons.apk", size = 32_000,
+        )
+        val launcher = release("v2.0.0", prerelease = true, target = "Development")
+        val updates = "[$older,$launcher,$draft,$companion]"
+        assertEquals(UpdateTarget.Companion, parseCompanionUpdate(updates, "1.0.0")?.target)
+        assertEquals("1.0.10", parseCompanionUpdate(updates, "1.0.0")?.version)
+        assertNull(parseCompanionUpdate(updates, "1.0.10"))
+        assertNull(parseAppUpdate(null, "1.0.0", "[$companion]"))
+    }
+
+    @Test
+    fun companionUpdateRequiresAVerifiedReleaseAsset() {
+        val tag = "remote-buttons-v1.0.1"
+        val unverified = release(tag, prerelease = true, assetName = "Couchy-Remote-Buttons.apk", digest = "", size = 32_000)
+        val wrongKind = release(tag, prerelease = true, size = 32_000)
+        assertThrows(IOException::class.java) { parseCompanionUpdate("[$unverified]", "1.0.0") }
+        assertThrows(IOException::class.java) { parseCompanionUpdate("[$wrongKind]", "1.0.0") }
+    }
+
 }

@@ -285,11 +285,15 @@ Local and Telegram backups include the SMB setup, saved password, and wallpaper 
 
 ## Remote buttons
 
-Open **Settings → Remote buttons** or use the final setup wizard step. Turn on **Enable remote button mapping** and follow the Accessibility prompt. On Android versions that restrict Accessibility for sideloaded apps, Couchy can prepare access through authorized local ADB. If prompted, enable USB debugging and the TV’s network ADB option, authorize Couchy, then enable **Couchy remote buttons** in Android Accessibility settings.
+Open **Settings → Remote buttons** or use the final setup wizard step. Turn on **Enable remote button mapping**, accept **Download companion**, and install **Couchy remote buttons** when Android opens the installer. The companion stays hidden from the app grid, dock, and app picker. Manage every mapping from Couchy.
+
+After installation, choose **Open Accessibility settings** and enable **Couchy remote buttons**. If your TV blocks the service, open the companion’s **App info** and choose **Allow restricted settings** if available. On supported TVs, Couchy can also prepare access through authorized local ADB.
+
+Couchy checks for companion updates alongside launcher updates. Both appear through the update bell, with separate installs. A launcher update leaves the companion package in place. On launch, Couchy checks Accessibility for enabled remote mapping and offers to reopen settings if access is missing, including after a companion update.
 
 Choose **Add button**, press and release the remote button, and keep or edit its name before choosing **Add**. Select the circled **1**, circled **2**, or timer on its row to assign a single click, double click, or press and hold. Choose an app, a Mood preset or saved search, Weather, Smart home, Launcher settings, Android settings, or an item in **Android actions**. Restart and Turn off require authorized ADB. Some buttons depend on firmware support and can be captured through **Vendor buttons via ADB**, which may also let the TV perform the button’s original action.
 
-On supported TVs, **Android actions → TV Inputs** opens the input picker even when its status bar icon is hidden. Button names and assignments are included in Couchy backups. Accessibility authorization is handled on the destination TV. [Remote buttons user guide](docs/wiki/Remote-Buttons.md)
+On supported TVs, **Android actions → TV Inputs** opens the input picker even when its status bar icon is hidden. Button names and assignments are included in Couchy backups. On a restored TV, install the companion and approve Accessibility there when Couchy prompts. [Remote buttons user guide](docs/wiki/Remote-Buttons.md)
 
 ## TV inputs
 

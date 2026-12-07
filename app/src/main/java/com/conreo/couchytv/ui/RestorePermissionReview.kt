@@ -48,8 +48,8 @@ import com.conreo.couchytv.data.restoredHomeAssistantServer
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.LocalAdb
 import com.conreo.couchytv.data.prepareRemoteAccessibility
+import com.conreo.couchytv.data.RemoteCompanion
 import com.conreo.couchytv.data.remoteAccessibilityEnabled
-import com.conreo.couchytv.data.remoteAccessibilityIntent
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.SmbProfile
 import com.conreo.couchytv.data.SmbProfiles
@@ -130,10 +130,13 @@ internal fun RestorePermissionReview(
     var adbReviewed by rememberSaveable { mutableStateOf(false) }
     var settingsInFlight by rememberSaveable { mutableStateOf(false) }
     val needsRemote = config.remoteButtons.enabled
+    var companionReviewed by rememberSaveable { mutableStateOf(false) }
+    var companionInstalled by remember(context, lifecycleState) { mutableStateOf(RemoteCompanion.isInstalled(context)) }
+    val needsCompanion = needsRemote && !companionInstalled && !companionReviewed
     val accessibilityGranted = rememberRemoteAccessibilityEnabled(context)
-    val needsAccessibility = needsRemote && !accessibilityReviewed && !accessibilityGranted
+    val needsAccessibility = needsRemote && companionInstalled && !accessibilityReviewed && !accessibilityGranted
     val needsRestrictedSettings = needsAccessibility && Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
-    val requiresAdb = config.remoteButtons.requiresAdbForActions() || needsRestrictedSettings
+    val requiresAdb = (companionInstalled && config.remoteButtons.requiresAdbForActions()) || needsRestrictedSettings
     val adbAvailable by produceState<Boolean?>(if (requiresAdb) null else true, requiresAdb, lifecycleState) {
         if (lifecycleState == Lifecycle.State.RESUMED) {
             value = !requiresAdb || LocalAdb.isNetworkDebuggingAvailable()
@@ -158,8 +161,8 @@ internal fun RestorePermissionReview(
         }
     }
 
-    LaunchedEffect(lifecycleState, approved, next, inFlight, needsAccessibility, adbAvailable, needsAdb, settingsInFlight) {
-        if (!approved || next != null || inFlight != null || settingsInFlight ||
+    LaunchedEffect(lifecycleState, approved, next, inFlight, needsAccessibility, adbAvailable, needsAdb, settingsInFlight, needsCompanion) {
+        if (!approved || next != null || inFlight != null || settingsInFlight || needsCompanion ||
             (requiresAdb && !adbReviewed && adbAvailable == null) ||
             lifecycleState != Lifecycle.State.RESUMED || (!needsAccessibility && !needsAdb)
         ) return@LaunchedEffect
@@ -185,7 +188,7 @@ internal fun RestorePermissionReview(
             }
             accessibilityReviewed = true
             if (remoteAccessibilityEnabled(context)) return@LaunchedEffect
-            remoteAccessibilityIntent()
+            Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
         }
         settingsInFlight = true
         try {
@@ -199,15 +202,20 @@ internal fun RestorePermissionReview(
         }
     }
 
-    if (next == null && inFlight == null && !settingsInFlight &&
-        (adbAvailable != null || adbReviewed) && !needsAccessibility && !needsAdb
+    if (approved && next == null && inFlight == null && needsCompanion) {
+        RemoteCompanionInstall(
+            onInstalled = { companionInstalled = true; companionReviewed = true },
+            onDismiss = { companionReviewed = true },
+        )
+    } else if (next == null && inFlight == null && !settingsInFlight &&
+        (adbAvailable != null || adbReviewed) && !needsAccessibility && !needsAdb && !needsCompanion
     ) {
         if (!smbReviewed) {
             RestoredSmbReview(restoredSetup, onSmbChanged, onFinished = { smbReviewed = true })
         } else {
             RestoredHomeAssistantReview(restoredHomeServer, onHomeAssistantPaired, onFinished)
         }
-    } else if ((missing.isNotEmpty() || needsAccessibility || needsAdb) && !approved &&
+    } else if ((missing.isNotEmpty() || needsAccessibility || needsAdb || needsCompanion) && !approved &&
         (!requiresAdb || adbAvailable != null)
     ) {
         Dialog(
@@ -224,6 +232,9 @@ internal fun RestorePermissionReview(
                     missing.forEach {
                         Text(stringResource(it.label), style = MaterialTheme.typography.bodyMedium)
                     }
+                    if (needsCompanion) {
+                        Text(stringResource(R.string.remote_companion_required), style = MaterialTheme.typography.bodyMedium)
+                    }
                     if (needsAccessibility) {
                         Text(
                             stringResource(R.string.remote_access_required),
@@ -231,7 +242,7 @@ internal fun RestorePermissionReview(
                         )
                         Text(stringResource(R.string.remote_access_description), style = MaterialTheme.typography.bodySmall)
                         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                            Text(stringResource(R.string.remote_access_restricted), style = MaterialTheme.typography.bodySmall)
+                            Text(stringResource(R.string.remote_companion_restricted), style = MaterialTheme.typography.bodySmall)
                         }
                     }
                     if (needsAdb) {

@@ -97,6 +97,7 @@ internal fun MenuDialog(
     // an item in the PREVIOUS menu — OK is already fully released by then, so
     // gating on a first release would just eat that click's own next press.
     openedByHold: Boolean = false,
+    description: String? = null,
 ) {
     // Consume the held repeats and release. The previous window may receive the
     // release before this dialog gets focus, so also recognize a fresh key-down.
@@ -121,7 +122,8 @@ internal fun MenuDialog(
             },
         ) {
             Column(
-                Modifier.width(320.dp).heightIn(max = 540.dp).padding(12.dp).verticalScroll(rememberScrollState()),
+                Modifier.width(if (description == null) 320.dp else 400.dp).heightIn(max = 540.dp)
+                    .padding(12.dp).verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(SettingsRowGap),
             ) {
                 Text(
@@ -130,6 +132,14 @@ internal fun MenuDialog(
                     fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
                     modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
                 )
+                if (description != null) {
+                    Text(
+                        text = description,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp),
+                    )
+                }
                 val firstFocus = initialFocus()
                 entries.forEachIndexed { index, entry ->
                     SettingsItem(

@@ -35,7 +35,7 @@ internal object AppUpdateChecks {
     private val checkLock = Mutex()
 
     @Serializable
-    private data class CachedResult(val installedCode: Int, val candidate: AppUpdate?)
+    private data class CachedResult(val installedCode: Int, val companionCode: Long?, val candidates: List<AppUpdate>)
 
     fun schedule(context: Context) {
         val scheduler = context.getSystemService(JobScheduler::class.java) ?: return
@@ -49,16 +49,17 @@ internal object AppUpdateChecks {
             .onFailure { BetaDiagnostics.failure("Update check scheduling", it) }
     }
 
-    suspend fun check(context: Context, repository: AppUpdates, channel: UpdateChannel): AppUpdate? =
+    suspend fun check(context: Context, repository: AppUpdates, channel: UpdateChannel): List<AppUpdate> =
         checkLock.withLock {
             BetaDiagnostics.event("Update check channel=$channel")
-            val candidate = repository.check(channel)
+            val companionCode = repository.companionVersionCode()
+            val candidates = repository.check(channel)
             updateDevicePrefs(context).edit().putString(
                 cacheKey(channel),
-                Json.encodeToString(CachedResult.serializer(), CachedResult(BuildConfig.VERSION_CODE, candidate)),
+                Json.encodeToString(CachedResult.serializer(), CachedResult(BuildConfig.VERSION_CODE, companionCode, candidates)),
             ).apply()
-            BetaDiagnostics.event("Update check completed channel=$channel candidate=${candidate?.version ?: "none"}")
-            candidate
+            BetaDiagnostics.event("Update check completed channel=$channel candidates=${candidates.map { it.version }}")
+            candidates
         }
 
     suspend fun checkAutomatically(context: Context, schedulePeriodic: Boolean = false) {
@@ -77,7 +78,13 @@ internal object AppUpdateChecks {
             val cached = prefs.getString(key, null)?.let { encoded ->
                 runCatching { Json.decodeFromString(CachedResult.serializer(), encoded) }.getOrNull()
             }
-            trySend(cached?.takeIf { it.installedCode == BuildConfig.VERSION_CODE }?.candidate)
+            val installedCompanion = RemoteCompanion.installedPackage(context)?.longVersionCode
+            trySend(cached?.candidates.orEmpty().filter { update ->
+                when (update.target) {
+                    UpdateTarget.Launcher -> cached?.installedCode == BuildConfig.VERSION_CODE
+                    UpdateTarget.Companion -> installedCompanion != null && cached?.companionCode == installedCompanion
+                }
+            })
         }
         val listener = SharedPreferences.OnSharedPreferenceChangeListener { _, changed ->
             if (changed == key) publish()
@@ -87,7 +94,7 @@ internal object AppUpdateChecks {
         awaitClose { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
     }.distinctUntilChanged()
 
-    private fun cacheKey(channel: UpdateChannel) = "update_candidate_${channel.name}"
+    private fun cacheKey(channel: UpdateChannel) = "update_candidates_${channel.name}"
 }
 
 /** The periodic check is independent of the Home activity's lifetime. */

@@ -1,22 +1,32 @@
 package com.conreo.couchytv
 
 import android.accessibilityservice.AccessibilityService
-import android.accessibilityservice.AccessibilityServiceInfo
+import android.app.Service
 import android.content.Intent
+import android.os.Binder
+import android.os.Handler
+import android.os.Looper
+import android.os.RemoteException
 import android.os.SystemClock
 import android.view.KeyEvent
 import android.view.ViewConfiguration
-import android.view.accessibility.AccessibilityEvent
 import com.conreo.couchytv.data.ConfigStore
 import com.conreo.couchytv.data.LocalAdb
 import com.conreo.couchytv.data.RemoteAction
 import com.conreo.couchytv.data.RemoteAssignment
 import com.conreo.couchytv.data.RemoteButton
+import com.conreo.couchytv.data.RemoteCompanion
 import com.conreo.couchytv.data.RemoteButtonSession
 import com.conreo.couchytv.data.RemoteButtonSettings
 import com.conreo.couchytv.data.RemotePressType
 import com.conreo.couchytv.data.RemoteSystemAction
 import com.conreo.couchytv.data.VendorRemoteEvents
+import com.conreo.couchytv.remote.ipc.IRemoteCompanion
+import com.conreo.couchytv.remote.ipc.IRemoteHost
+import java.util.concurrent.ExecutionException
+import java.util.concurrent.FutureTask
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.TimeoutException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -31,11 +41,74 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 
-/** Handles only configured remote keys. Android binds this service after explicit user approval. */
-class RemoteButtonService : AccessibilityService() {
+/** Private mapping engine bound by the same-signed Accessibility companion. */
+class RemoteButtonService : Service() {
+    private val main = Handler(Looper.getMainLooper())
+    private var companion: IRemoteCompanion? = null
+    private var requestKeys = false
+
+    private val binder = object : IRemoteHost.Stub() {
+        override fun connect(remote: IRemoteCompanion) {
+            enforceCompanion()
+            main.post {
+                companion = remote
+                clearPresses()
+                updateKeyFilter(requestKeys)
+            }
+        }
+
+        override fun filterKey(event: KeyEvent): Boolean {
+            enforceCompanion()
+            val task = FutureTask { onKeyEvent(event) }
+            main.post(task)
+            // Leave a key alone if the launcher main thread cannot respond promptly.
+            return try {
+                task.get(100, TimeUnit.MILLISECONDS)
+            } catch (_: TimeoutException) {
+                task.cancel(false)
+                false
+            } catch (_: InterruptedException) {
+                task.cancel(false)
+                Thread.currentThread().interrupt()
+                false
+            } catch (_: ExecutionException) {
+                false
+            }
+        }
+
+        override fun interruptKeys() {
+            enforceCompanion()
+            main.post { clearPresses() }
+        }
+
+        override fun globalActionFailed(action: Int) {
+            enforceCompanion()
+            val actionLabel = when (action) {
+                AccessibilityService.GLOBAL_ACTION_HOME -> RemoteSystemAction.Home
+                AccessibilityService.GLOBAL_ACTION_RECENTS -> RemoteSystemAction.Recents
+                AccessibilityService.GLOBAL_ACTION_LOCK_SCREEN -> RemoteSystemAction.Sleep
+                AccessibilityService.GLOBAL_ACTION_POWER_DIALOG -> RemoteSystemAction.PowerMenu
+                else -> return
+            }
+            main.post { Actions.toast(this@RemoteButtonService, getString(R.string.remote_android_unavailable, getString(actionLabel.label))) }
+        }
+    }
+
+    private fun enforceCompanion() {
+        if (RemoteCompanion.PACKAGE !in packageManager.getPackagesForUid(Binder.getCallingUid()).orEmpty()) {
+            throw SecurityException("Remote bridge requires the Couchy companion")
+        }
+    }
+
+    override fun onBind(intent: Intent) = binder
+
+    override fun onUnbind(intent: Intent): Boolean {
+        companion = null
+        clearPresses()
+        return false
+    }
+
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
-    private var configJob: Job? = null
-    private var vendorJob: Job? = null
     private var powerJob: Job? = null
     private var settings = RemoteButtonSettings()
     private val pressed = mutableMapOf<RemoteButton, Press>()
@@ -52,14 +125,13 @@ class RemoteButtonService : AccessibilityService() {
 
     private data class PendingClick(val deadline: Long, val job: Job)
 
-    override fun onServiceConnected() {
-        configJob?.cancel()
-        vendorJob?.cancel()
+    override fun onCreate() {
+        super.onCreate()
         val config = ConfigStore(applicationContext).storedConfig.map {
             val remote = it.config.remoteButtons
             remote.copy(enabled = remote.enabled && it.pendingRestorePermissionReview == null) to it.config.setupDone
         }.distinctUntilChanged()
-        configJob = scope.launch {
+        scope.launch {
             combine(config, RemoteButtonSession.capture, RemoteButtonSession.inSetupWizard) { (current, setupDone), capture, inWizard ->
                 Triple(current, capture, setupDone && !inWizard)
             }.collect { (current, capture, dispatchAllowed) ->
@@ -72,7 +144,7 @@ class RemoteButtonService : AccessibilityService() {
                 updateKeyFilter(requestKeys)
             }
         }
-        vendorJob = scope.launch {
+        scope.launch {
             combine(
                 config,
                 RemoteButtonSession.capture,
@@ -105,17 +177,23 @@ class RemoteButtonService : AccessibilityService() {
         }
     }
 
-    private fun updateKeyFilter(requestKeys: Boolean) {
-        val info = serviceInfo
-        val flag = AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS
-        val flags = if (requestKeys) info.flags or flag else info.flags and flag.inv()
-        if (info.flags != flags) {
-            info.flags = flags
-            serviceInfo = info
+    private fun updateKeyFilter(enabled: Boolean) {
+        requestKeys = enabled
+        withCompanion { requestKeyFilter(enabled) }
+    }
+
+    private inline fun withCompanion(action: IRemoteCompanion.() -> Unit): Boolean {
+        val active = companion ?: return false
+        return try {
+            active.action()
+            true
+        } catch (_: RemoteException) {
+            companion = null
+            false
         }
     }
 
-    override fun onKeyEvent(event: KeyEvent): Boolean {
+    private fun onKeyEvent(event: KeyEvent): Boolean {
         val button = RemoteButton.from(event) ?: return false
         if (event.action != KeyEvent.ACTION_DOWN && event.action != KeyEvent.ACTION_UP) return false
         return handle(button, event.action == KeyEvent.ACTION_DOWN, event.repeatCount > 0)
@@ -191,10 +269,7 @@ class RemoteButtonService : AccessibilityService() {
             return
         }
         RemoteButtonSession.launch.value = launch
-        try {
-            startActivity(Intent(this, MainActivity::class.java)
-                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP))
-        } catch (_: RuntimeException) {
+        if (!withCompanion { openCouchy() }) {
             RemoteButtonSession.launch.compareAndSet(launch, null)
         }
     }
@@ -208,19 +283,16 @@ class RemoteButtonService : AccessibilityService() {
                 }
                 return
             }
-            RemoteSystemAction.Sleep -> GLOBAL_ACTION_LOCK_SCREEN
-            RemoteSystemAction.PowerMenu -> GLOBAL_ACTION_POWER_DIALOG
-            RemoteSystemAction.Home -> GLOBAL_ACTION_HOME
-            RemoteSystemAction.Recents -> GLOBAL_ACTION_RECENTS
+            RemoteSystemAction.Sleep -> AccessibilityService.GLOBAL_ACTION_LOCK_SCREEN
+            RemoteSystemAction.PowerMenu -> AccessibilityService.GLOBAL_ACTION_POWER_DIALOG
+            RemoteSystemAction.Home -> AccessibilityService.GLOBAL_ACTION_HOME
+            RemoteSystemAction.Recents -> AccessibilityService.GLOBAL_ACTION_RECENTS
             RemoteSystemAction.TvInputs -> return // Couchy displays its own input picker.
         }
-        if (!performGlobalAction(globalAction)) {
+        if (!withCompanion { runGlobalAction(globalAction) }) {
             Actions.toast(this, getString(R.string.remote_android_unavailable, getString(action.label)))
         }
     }
-
-    override fun onAccessibilityEvent(event: AccessibilityEvent?) = Unit
-    override fun onInterrupt() { clearPresses() }
 
     override fun onDestroy() {
         clearPresses()

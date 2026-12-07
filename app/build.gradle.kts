@@ -43,8 +43,8 @@ android {
         applicationId = "com.conreo.couchytv"
         minSdk = 28
         targetSdk = 34
-        versionCode = 44
-        versionName = "1.5.1"
+        versionCode = 45
+        versionName = "1.5.2"
         buildConfigField("boolean", "GITHUB_UPDATES", githubUpdates.toString())
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -116,9 +116,11 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+        aidl = true
     }
     sourceSets {
         getByName("main") {
+            aidl.srcDir(rootProject.file("remote-protocol"))
             jniLibs.srcDir(layout.buildDirectory.dir("generated/tdlibJni"))
         }
     }
