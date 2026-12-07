@@ -59,6 +59,13 @@
     <string name="remote_enable">ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="remote_disable_confirm">ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ଅକ୍ଷମ କରିବା ଦ୍ assigned ାରା ଦିଆଯାଇଥିବା ସମସ୍ତ କାର୍ଯ୍ୟ ସଫା ହୁଏ | ଜାରି ରଖନ୍ତୁ?</string>
     <string name="remote_disable_clear">ମ୍ୟାପିଂ ଅକ୍ଷମ କରନ୍ତୁ ଏବଂ ସଫା କରନ୍ତୁ |</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy ସୁଦୂର ବଟନଗୁଡ଼ିକ |</string>
     <string name="remote_access_description">ଅନ୍ୟ ଏକ ଆପ୍ ଖୋଲା ଥିବାବେଳେ, Couchy ସୁଦୂର ବଟନ୍ଗୁଡ଼ିକୁ ଚିହ୍ନଟ କରିବା ଏବଂ ଆପଣ ନ୍ୟସ୍ତ ହୋଇଥିବା ସର୍ଟକଟ୍ ଚଲାଇବା ପାଇଁ ଆକ୍ସେସିବିଲିଟି ବ୍ୟବହାର କରେ | ଏହା ସ୍କ୍ରିନ୍ ବିଷୟବସ୍ତୁ ପ read େ ନାହିଁ କିମ୍ବା କ press ଣସି ସ୍ଥାନରେ କି ପ୍ରେସ୍ ପଠାଏ ନାହିଁ |</string>
     <string name="remote_open_accessibility">ଆକ୍ସେସିବିଲିଟି ସେଟିଂସମୂହ ଖୋଲନ୍ତୁ |</string>
