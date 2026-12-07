@@ -59,6 +59,13 @@
     <string name="remote_enable">Activer l’attribution d’actions aux boutons de la télécommande</string>
     <string name="remote_disable_confirm">Désactiver cette option supprime toutes les actions attribuées aux boutons de la télécommande. Continuer ?</string>
     <string name="remote_disable_clear">Désactiver et effacer les mappages</string>
+    <string name="remote_companion_required">Le mappage des boutons distants à l’échelle du système nécessite le compagnon Couchy remote buttons. Téléchargez-le et installez-le pour continuer.</string>
+    <string name="remote_companion_download">Télécharger le compagnon</string>
+    <string name="remote_companion_manual">Installez le compagnon Couchy remote buttons signé avec la même clé que cette version, puis revenez ici.</string>
+    <string name="remote_companion_app_info">Ouvrir les informations sur l\'application compagnon</string>
+    <string name="remote_companion_restricted">Si Android bloque le service, ouvrez Couchy remote buttons dans les informations sur l\'application et autorisez les paramètres restreints si votre téléviseur le propose. Activez ensuite Couchy remote buttons dans Accessibilité.</string>
+    <string name="remote_companion_update_available">%1$s %2$s est prêt à être installé. Taille du téléchargement : %3$s.</string>
+    <string name="remote_companion_downloading">Compagnon de téléchargement…</string>
     <string name="remote_access_title">Boutons de la télécommande Couchy</string>
     <string name="remote_access_description">Couchy utilise le service d’accessibilité pour détecter les boutons de la télécommande et exécuter les raccourcis attribués, même lorsqu’une autre application est ouverte. Le service ne lit pas l’écran et ne transmet aucune pression de touche.</string>
     <string name="remote_open_accessibility">Ouvrir les paramètres d\'accessibilité</string>

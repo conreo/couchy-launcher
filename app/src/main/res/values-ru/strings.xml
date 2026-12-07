@@ -59,6 +59,13 @@
     <string name="remote_enable">Включить сопоставление удаленных кнопок</string>
     <string name="remote_disable_confirm">Отключение назначения удаленных кнопок удаляет все назначенные действия. Продолжать?</string>
     <string name="remote_disable_clear">Отключить и очистить сопоставления</string>
+    <string name="remote_companion_required">Для общесистемного сопоставления удаленных кнопок требуется сопутствующий Couchy remote buttons. Загрузите и установите его, чтобы продолжить.</string>
+    <string name="remote_companion_download">Скачать компаньон</string>
+    <string name="remote_companion_manual">Установите сопутствующий файл Couchy remote buttons, подписанный тем же ключом, что и эта сборка, а затем вернитесь сюда.</string>
+    <string name="remote_companion_app_info">Открыть информацию о сопутствующем приложении</string>
+    <string name="remote_companion_restricted">Если Android блокирует эту услугу, откройте Couchy remote buttons в разделе «Информация о приложении» и разрешите ограниченные настройки, если ваш телевизор предлагает такую возможность. Затем включите Couchy remote buttons в разделе «Доступность».</string>
+    <string name="remote_companion_update_available">%1$s %2$s готов к установке. Размер загрузки: %3$s.</string>
+    <string name="remote_companion_downloading">Загрузка сопутствующего…</string>
     <string name="remote_access_title">Couchy кнопки дистанционного управления</string>
     <string name="remote_access_description">Couchy использует специальные возможности для обнаружения удаленных кнопок и запуска назначенных вами ярлыков, даже когда открыто другое приложение. Он не читает содержимое экрана и никуда не отправляет нажатия клавиш.</string>
     <string name="remote_open_accessibility">Открыть настройки специальных возможностей</string>

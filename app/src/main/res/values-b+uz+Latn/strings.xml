@@ -59,6 +59,13 @@
     <string name="remote_enable">Masofaviy tugmalar xaritasini yoqish</string>
     <string name="remote_disable_confirm">Masofaviy tugmalar xaritasini o\'chirib qo\'yish barcha tayinlangan harakatlarni o\'chiradi. Davom ettirilsinmi?</string>
     <string name="remote_disable_clear">Xaritalarni o\'chirish va tozalash</string>
+    <string name="remote_companion_required">Butun tizim boʻylab masofadan turib tugmani xaritalash Couchy remote buttons hamkorini talab qiladi. Davom etish uchun uni yuklab oling va o\'rnating.</string>
+    <string name="remote_companion_download">Yordamchi yuklab olish</string>
+    <string name="remote_companion_manual">Ushbu tuzilma bilan bir xil kalit bilan imzolangan Couchy remote buttons hamrohini o\'rnating, keyin bu yerga qayting.</string>
+    <string name="remote_companion_app_info">Yordamchi ilova maʼlumotlarini oching</string>
+    <string name="remote_companion_restricted">Agar Android xizmatni bloklasa, Ilova ma\'lumotida Couchy remote buttons ni oching va televizoringiz taklif qilsa, cheklangan sozlamalarga ruxsat bering. Keyin maxsus imkoniyatlarda Couchy remote buttons ni yoqing.</string>
+    <string name="remote_companion_update_available">%1$s %2$s o\'rnatishga tayyor. Yuklab olish hajmi: %3$s.</string>
+    <string name="remote_companion_downloading">Hamkor yuklab olinmoqda…</string>
     <string name="remote_access_title">Couchy masofadan boshqarish tugmalari</string>
     <string name="remote_access_description">Couchy masofaviy tugmalarni aniqlash va siz tayinlagan yorliqlarni boshqa ilova ochiq bo\'lsa ham ishga tushirish uchun Maxsus imkoniyatlardan foydalanadi. U ekran tarkibini o\'qimaydi yoki tugmachalarni bosishni hech qanday joyga yubormaydi.</string>
     <string name="remote_open_accessibility">Maxsus imkoniyatlar sozlamalarini oching</string>

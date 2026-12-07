@@ -59,6 +59,13 @@
     <string name="remote_enable">Activa l\'assignació de botons remots</string>
     <string name="remote_disable_confirm">La desactivació de l\'assignació de botons remots esborra totes les accions assignades. Continuar?</string>
     <string name="remote_disable_clear">Desactiva i esborra els mapes</string>
+    <string name="remote_companion_required">L\'assignació de botons remots a tot el sistema requereix el complement Couchy remote buttons. Baixeu-lo i instal·leu-lo per continuar.</string>
+    <string name="remote_companion_download">Descarrega l\'acompanyant</string>
+    <string name="remote_companion_manual">Instal·leu el complement Couchy remote buttons signat amb la mateixa clau que aquesta compilació i torneu aquí.</string>
+    <string name="remote_companion_app_info">Obriu la informació de l\'aplicació complementària</string>
+    <string name="remote_companion_restricted">Si Android bloqueja el servei, obre Couchy remote buttons a la informació de l\'aplicació i permet la configuració restringida si el teu televisor ho ofereix. A continuació, activeu Couchy remote buttons a Accessibilitat.</string>
+    <string name="remote_companion_update_available">%1$s %2$s està llest per instal·lar-se. Mida de la descàrrega: %3$s.</string>
+    <string name="remote_companion_downloading">S\'està baixant el complement…</string>
     <string name="remote_access_title">Botons a distància Couchy</string>
     <string name="remote_access_description">Couchy utilitza Accessibilitat per detectar botons remots i executar les dreceres que assigneu, fins i tot mentre hi ha una altra aplicació oberta. No llegeix el contingut de la pantalla ni envia pressions de tecles enlloc.</string>
     <string name="remote_open_accessibility">Obriu la configuració d\'accessibilitat</string>

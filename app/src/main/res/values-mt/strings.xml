@@ -59,6 +59,13 @@
     <string name="remote_enable">Ippermetti l-immappjar tal-buttuni mill-bogħod</string>
     <string name="remote_disable_confirm">Id-diżattivazzjoni tal-immappjar tal-buttuni mill-bogħod ineħħi l-azzjonijiet kollha assenjati. Kompli?</string>
     <string name="remote_disable_clear">Iddiżattiva u ċara mappings</string>
+    <string name="remote_companion_required">L-immappjar tal-buttuni mill-bogħod fis-sistema kollha jeħtieġ il-kumpann Couchy remote buttons. Niżżel u installah biex tkompli.</string>
+    <string name="remote_companion_download">Niżżel il-kumpann</string>
+    <string name="remote_companion_manual">Installa l-kumpann Couchy remote buttons iffirmat bl-istess ċavetta bħal din il-bini, imbagħad lura hawn.</string>
+    <string name="remote_companion_app_info">Iftaħ l-informazzjoni tal-app anċillari</string>
+    <string name="remote_companion_restricted">Jekk Android jimblokka s-servizz, iftaħ Couchy remote buttons fl-App info u ħalla settings ristretti jekk it-TV tiegħek joffrih. Imbagħad ippermetti Couchy remote buttons fl-Aċċessibilità.</string>
+    <string name="remote_companion_update_available">%1$s %2$s hija lesta biex tinstalla. Niżżel id-daqs: %3$s.</string>
+    <string name="remote_companion_downloading">Niżżel il-kumpann...</string>
     <string name="remote_access_title">Buttuni remoti Couchy</string>
     <string name="remote_access_description">Couchy juża l-Aċċessibilità biex jiskopri buttuni mill-bogħod u jħaddem is-shortcuts li tassenja, anke waqt li tkun miftuħa app oħra. Ma jaqrax il-kontenut tal-iskrin jew jibgħat presses ewlenin kullimkien.</string>
     <string name="remote_open_accessibility">Iftaħ is-settings tal-Aċċessibilità</string>

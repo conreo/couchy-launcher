@@ -59,6 +59,13 @@
     <string name="remote_enable">Bật ánh xạ nút từ xa</string>
     <string name="remote_disable_confirm">Việc tắt ánh xạ nút từ xa sẽ xóa tất cả hành động được chỉ định. Tiếp tục?</string>
     <string name="remote_disable_clear">Vô hiệu hóa và xóa ánh xạ</string>
+    <string name="remote_companion_required">Ánh xạ nút từ xa trên toàn hệ thống yêu cầu phải có Couchy remote buttons đồng hành. Tải xuống và cài đặt nó để tiếp tục.</string>
+    <string name="remote_companion_download">Tải xuống đồng hành</string>
+    <string name="remote_companion_manual">Cài đặt đồng hành Couchy remote buttons được ký bằng cùng khóa với bản dựng này, sau đó quay lại đây.</string>
+    <string name="remote_companion_app_info">Mở thông tin ứng dụng đồng hành</string>
+    <string name="remote_companion_restricted">Nếu Android chặn dịch vụ, hãy mở Couchy remote buttons trong Thông tin ứng dụng và cho phép cài đặt hạn chế nếu TV của bạn cung cấp dịch vụ đó. Sau đó kích hoạt Couchy remote buttons trong Trợ năng.</string>
+    <string name="remote_companion_update_available">%1$s %2$s đã sẵn sàng để cài đặt. Kích thước tải xuống: %3$s.</string>
+    <string name="remote_companion_downloading">Đang tải xuống đồng hành…</string>
     <string name="remote_access_title">Nút điều khiển từ xa Couchy</string>
     <string name="remote_access_description">Couchy sử dụng Trợ năng để phát hiện các nút từ xa và chạy các phím tắt bạn chỉ định, ngay cả khi một ứng dụng khác đang mở. Nó không đọc nội dung màn hình hoặc gửi phím bấm ở bất cứ đâu.</string>
     <string name="remote_open_accessibility">Mở cài đặt Trợ năng</string>

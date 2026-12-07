@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktiver kartlegging av ekstern knapp</string>
     <string name="remote_disable_confirm">Deaktivering av ekstern knapptilordning sletter alle tildelte handlinger. Fortsette?</string>
     <string name="remote_disable_clear">Deaktiver og fjern kartlegginger</string>
+    <string name="remote_companion_required">Systemomfattende tilordning av fjernkontrollknapper krever Couchy remote buttons-kompanjongen. Last ned og installer den for å fortsette.</string>
+    <string name="remote_companion_download">Last ned ledsager</string>
+    <string name="remote_companion_manual">Installer Couchy remote buttons-kompanjonen signert med samme nøkkel som denne versjonen, og gå tilbake hit.</string>
+    <string name="remote_companion_app_info">Åpne informasjon om følgeapper</string>
+    <string name="remote_companion_restricted">Hvis Android blokkerer tjenesten, åpne Couchy remote buttons i appinfo og tillat begrensede innstillinger hvis TV-en din tilbyr det. Aktiver deretter Couchy remote buttons i Tilgjengelighet.</string>
+    <string name="remote_companion_update_available">%1$s %2$s er klar til installasjon. Nedlastningsstørrelse: %3$s.</string>
+    <string name="remote_companion_downloading">Laster ned ledsager …</string>
     <string name="remote_access_title">Couchy fjernkontrollknapper</string>
     <string name="remote_access_description">Couchy bruker Tilgjengelighet til å oppdage eksterne knapper og kjøre snarveiene du tilordner, selv mens en annen app er åpen. Den leser ikke skjerminnhold eller sender tastetrykk hvor som helst.</string>
     <string name="remote_open_accessibility">Åpne Tilgjengelighetsinnstillinger</string>

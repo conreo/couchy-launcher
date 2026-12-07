@@ -59,6 +59,13 @@
     <string name="remote_enable">Увімкнути відображення кнопок дистанційного керування</string>
     <string name="remote_disable_confirm">Якщо вимкнути зіставлення віддалених кнопок, усі призначені дії буде видалено. Продовжити?</string>
     <string name="remote_disable_clear">Вимкнути та очистити зіставлення</string>
+    <string name="remote_companion_required">Для відображення віддалених кнопок у системі потрібен компаньйон Couchy remote buttons. Завантажте та встановіть його, щоб продовжити.</string>
+    <string name="remote_companion_download">Завантажити компаньйон</string>
+    <string name="remote_companion_manual">Установіть компаньйон Couchy remote buttons, підписаний тим самим ключем, що й ця збірка, а потім поверніться сюди.</string>
+    <string name="remote_companion_app_info">Відкрити інформацію про супутню програму</string>
+    <string name="remote_companion_restricted">Якщо Android блокує службу, відкрийте Couchy remote buttons у розділі «Інформація про програму» та дозвольте обмежені налаштування, якщо ваш телевізор це пропонує. Потім увімкніть Couchy remote buttons у доступності.</string>
+    <string name="remote_companion_update_available">%1$s %2$s готовий до встановлення. Розмір завантаження: %3$s.</string>
+    <string name="remote_companion_downloading">Завантаження компаньйона…</string>
     <string name="remote_access_title">Кнопки дистанційного керування Couchy</string>
     <string name="remote_access_description">Couchy використовує спеціальні можливості для виявлення кнопок дистанційного керування та запуску призначених вами ярликів, навіть якщо відкрита інша програма. Він не зчитує вміст екрана та не посилає натискання клавіш.</string>
     <string name="remote_open_accessibility">Відкрийте налаштування доступності</string>

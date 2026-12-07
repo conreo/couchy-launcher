@@ -59,6 +59,13 @@
     <string name="remote_enable">បើកការគូសផែនទីប៊ូតុងពីចម្ងាយ</string>
     <string name="remote_disable_confirm">ការបិទការគូសផែនទីពីចម្ងាយ សម្អាតរាល់សកម្មភាពដែលបានកំណត់។ បន្ត?</string>
     <string name="remote_disable_clear">បិទ និងសម្អាតផែនទី</string>
+    <string name="remote_companion_required">ការគូសផែនទីប៊ូតុងពីចម្ងាយទូទាំងប្រព័ន្ធទាមទារដៃគូ Couchy remote buttons ។ ទាញយក និងដំឡើងវាដើម្បីបន្ត។</string>
+    <string name="remote_companion_download">ទាញយកដៃគូ</string>
+    <string name="remote_companion_manual">ដំឡើងដៃគូ Couchy remote buttons ដែលបានចុះហត្ថលេខាជាមួយសោដូចគ្នានឹងការស្ថាបនានេះ បន្ទាប់មកត្រឡប់មកទីនេះ។</string>
+    <string name="remote_companion_app_info">បើកព័ត៌មានកម្មវិធីដៃគូ</string>
+    <string name="remote_companion_restricted">ប្រសិនបើ Android រារាំងសេវាកម្មនោះ សូមបើក Couchy remote buttons នៅក្នុងព័ត៌មានកម្មវិធី ហើយអនុញ្ញាតឱ្យមានការកំណត់កម្រិត ប្រសិនបើទូរទស្សន៍របស់អ្នកផ្តល់ជូនវា។ បន្ទាប់មកបើក Couchy remote buttons នៅក្នុង Accessibility ។</string>
+    <string name="remote_companion_update_available">%1$s %2$s រួចរាល់ក្នុងការដំឡើង។ ទំហំទាញយក៖ %3$s ។</string>
+    <string name="remote_companion_downloading">កំពុងទាញយកដៃគូ...</string>
     <string name="remote_access_title">ប៊ូតុងពីចម្ងាយ Couchy</string>
     <string name="remote_access_description">Couchy ប្រើមធ្យោបាយងាយស្រួលដើម្បីស្វែងរកប៊ូតុងពីចម្ងាយ និងដំណើរការផ្លូវកាត់ដែលអ្នកបានកំណត់ បើទោះបីជាកម្មវិធីផ្សេងទៀតបើកក៏ដោយ។ វាមិនអានមាតិកាអេក្រង់ ឬផ្ញើការចុចគ្រាប់ចុចគ្រប់ទីកន្លែង។</string>
     <string name="remote_open_accessibility">បើកការកំណត់ភាពងាយស្រួល</string>

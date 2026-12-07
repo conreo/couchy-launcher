@@ -59,6 +59,13 @@
     <string name="remote_enable">Daar khariidaynta badhanka fog</string>
     <string name="remote_disable_confirm">Deminta khariidaynta badhanka fog waxay tirtirtaa dhammaan ficillada loo xilsaaray. Sii wad?</string>
     <string name="remote_disable_clear">Dami oo nadiifi khariidadaha</string>
+    <string name="remote_companion_required">Khariidaynta badhanka fog ee balaadhan waxay u baahantahay saaxiibka Couchy remote buttons. Soo deji oo rakib si aad u sii waddo.</string>
+    <string name="remote_companion_download">Soo deji wehel</string>
+    <string name="remote_companion_manual">Ku rakib saaxiibka Couchy remote buttons oo lagu saxeexay isla furaha dhismahan, ka dibna halkan ku soo celi.</string>
+    <string name="remote_companion_app_info">Fur macluumaadka abka</string>
+    <string name="remote_companion_restricted">Haddii Android uu xannibo adeegga, fur Couchy remote buttons gudaha macluumaadka Appka oo oggolow dejinta xaddidan haddii TV-gaagu bixiyo. Markaa awood u yeelo Couchy remote buttons xagga Helitaanka.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ayaa diyaar u ah in la rakibo. Cabbirka soo dejinta: %3$s.</string>
+    <string name="remote_companion_downloading">Soo dejinaya saaxiibka…</string>
     <string name="remote_access_title">Couchy badhamada fog</string>
     <string name="remote_access_description">Couchy waxay isticmaashaa Helitaanka si ay u ogaato badhamada fog oo ay socodsiiso dariiqyada gaaban ee aad meelayso, xitaa marka uu app kale furan yahay. Ma akhriyo waxa ku jira shaashadda mana soo dirto taabashooyinka muhiimka ah meel kasta.</string>
     <string name="remote_open_accessibility">Fur goobaha gelida</string>

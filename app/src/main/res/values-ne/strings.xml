@@ -59,6 +59,13 @@
     <string name="remote_enable">रिमोट बटन म्यापिङ सक्षम गर्नुहोस्</string>
     <string name="remote_disable_confirm">रिमोट बटन म्यापिङ असक्षम गर्नाले सबै तोकिएका कार्यहरू खाली गर्दछ। जारी राख्ने हो?</string>
     <string name="remote_disable_clear">म्यापिङहरू असक्षम र खाली गर्नुहोस्</string>
+    <string name="remote_companion_required">प्रणाली-व्यापी रिमोट बटन म्यापिङलाई Couchy remote buttons साथी चाहिन्छ। जारी राख्न यसलाई डाउनलोड र स्थापना गर्नुहोस्।</string>
+    <string name="remote_companion_download">साथी डाउनलोड गर्नुहोस्</string>
+    <string name="remote_companion_manual">यो बिल्ड जस्तै एउटै कुञ्जीमा हस्ताक्षर गरिएको Couchy remote buttons साथी स्थापना गर्नुहोस्, त्यसपछि यहाँ फर्कनुहोस्।</string>
+    <string name="remote_companion_app_info">साथी एप जानकारी खोल्नुहोस्</string>
+    <string name="remote_companion_restricted">यदि Android ले सेवा रोक्छ भने, एप जानकारीमा Couchy remote buttons खोल्नुहोस् र यदि तपाईंको टिभीले प्रस्ताव गर्दछ भने प्रतिबन्धित सेटिङहरूलाई अनुमति दिनुहोस्। त्यसपछि पहुँचमा Couchy remote buttons सक्षम गर्नुहोस्।</string>
+    <string name="remote_companion_update_available">%1$s %2$s स्थापना गर्न तयार छ। डाउनलोड साइज: %3$s।</string>
+    <string name="remote_companion_downloading">साथी डाउनलोड गर्दै...</string>
     <string name="remote_access_title">Couchy रिमोट बटनहरू</string>
     <string name="remote_access_description">Couchy ले रिमोट बटनहरू पत्ता लगाउन र तपाईंले तोक्नुभएको सर्टकटहरू चलाउन पहुँचको प्रयोग गर्दछ, अर्को एप खुला हुँदा पनि। यसले स्क्रिन सामग्री पढ्दैन वा कुञ्जी प्रेसहरू कहिँ पनि पठाउँदैन।</string>
     <string name="remote_open_accessibility">पहुँच सेटिङहरू खोल्नुहोस्</string>

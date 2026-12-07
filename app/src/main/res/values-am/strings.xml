@@ -59,6 +59,13 @@
     <string name="remote_enable">የርቀት አዝራር ካርታ ስራን አንቃ</string>
     <string name="remote_disable_confirm">የርቀት አዝራር ካርታን ማሰናከል ሁሉንም የተመደቡ ድርጊቶችን ያጸዳል። ይቀጥል?</string>
     <string name="remote_disable_clear">ካርታዎችን አሰናክል እና አጽዳ</string>
+    <string name="remote_companion_required">ስርዓት-ሰፊ የርቀት አዝራር ካርታ ስራ የCouchy remote buttons ጓደኛ ያስፈልገዋል። ለመቀጠል ያውርዱ እና ይጫኑት።</string>
+    <string name="remote_companion_download">ተጓዳኝ አውርድ</string>
+    <string name="remote_companion_manual">ከዚህ ግንብ ጋር በተመሳሳዩ ቁልፍ የተፈረመውን የCouchy remote buttons ጓደኛን ይጫኑ እና ከዚያ ወደዚህ ይመለሱ።</string>
+    <string name="remote_companion_app_info">የአጃቢ መተግበሪያ መረጃን ክፈት</string>
+    <string name="remote_companion_restricted">Android አገልግሎቱን ካገደው Couchy remote buttons በመተግበሪያ መረጃ ውስጥ ይክፈቱ እና ቲቪዎ የሚያቀርበው ከሆነ የተከለከሉ ቅንብሮችን ይፍቀዱ። ከዚያ በተደራሽነት ውስጥ Couchy remote buttonsን ያንቁ።</string>
+    <string name="remote_companion_update_available">%1$s %2$s ለመጫን ዝግጁ ነው። የማውረድ መጠን፡ %3$s</string>
+    <string name="remote_companion_downloading">ተጓዳኝ በማውረድ ላይ…</string>
     <string name="remote_access_title">Couchy የርቀት አዝራሮች</string>
     <string name="remote_access_description">Couchy የርቀት አዝራሮችን ለማግኘት ተደራሽነትን ይጠቀማል እና እርስዎ የሚመድቧቸውን አቋራጮች ለማሄድ፣ ሌላ መተግበሪያ ክፍት ቢሆንም። የስክሪን ይዘት አያነብም ወይም የቁልፍ መጫኖችን ወደ የትኛውም ቦታ አይልክም።</string>
     <string name="remote_open_accessibility">የተደራሽነት ቅንብሮችን ክፈት</string>

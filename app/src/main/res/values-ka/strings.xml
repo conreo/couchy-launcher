@@ -59,6 +59,13 @@
     <string name="remote_enable">დისტანციური ღილაკის რუკების ჩართვა</string>
     <string name="remote_disable_confirm">დისტანციური ღილაკის რუკების გამორთვა ასუფთავებს ყველა დანიშნულ მოქმედებას. გაგრძელება?</string>
     <string name="remote_disable_clear">გამორთეთ და გაასუფთავეთ რუკები</string>
+    <string name="remote_companion_required">სისტემის მასშტაბით დისტანციური ღილაკების შედგენა საჭიროებს Couchy remote buttons კომპანიონს. ჩამოტვირთეთ და დააინსტალირეთ გასაგრძელებლად.</string>
+    <string name="remote_companion_download">ჩამოტვირთეთ კომპანიონი</string>
+    <string name="remote_companion_manual">დააინსტალირეთ Couchy remote buttons კომპანიონი, რომელიც ხელმოწერილია იმავე გასაღებით, როგორც ეს build, შემდეგ დაბრუნდით აქ.</string>
+    <string name="remote_companion_app_info">გახსენით კომპანიონი აპის ინფორმაცია</string>
+    <string name="remote_companion_restricted">თუ Android დაბლოკავს სერვისს, გახსენით Couchy remote buttons აპის ინფორმაციაში და დაუშვით შეზღუდული პარამეტრები, თუ ამას თქვენი ტელევიზორი გთავაზობთ. შემდეგ ჩართეთ Couchy remote buttons ხელმისაწვდომობაში.</string>
+    <string name="remote_companion_update_available">%1$s %2$s მზად არის ინსტალაციისთვის. ჩამოტვირთვის ზომა: %3$s.</string>
+    <string name="remote_companion_downloading">მიმდინარეობს კომპანიონის ჩამოტვირთვა…</string>
     <string name="remote_access_title">Couchy დისტანციური ღილაკები</string>
     <string name="remote_access_description">Couchy იყენებს ხელმისაწვდომობას დისტანციური მართვის ღილაკების აღმოსაჩენად და თქვენ მიერ მინიჭებული მალსახმობების გასაშვებად, მაშინაც კი, როცა სხვა აპლიკაცია ღიაა. ის არ კითხულობს ეკრანის შინაარსს და არ აგზავნის ღილაკების დაჭერას სადმე.</string>
     <string name="remote_open_accessibility">გახსენით ხელმისაწვდომობის პარამეტრები</string>

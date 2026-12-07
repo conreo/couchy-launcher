@@ -59,6 +59,13 @@
     <string name="remote_enable">เปิดใช้งานการแมปปุ่มระยะไกล</string>
     <string name="remote_disable_confirm">การปิดใช้งานการแมปปุ่มระยะไกลจะล้างการกระทำที่ได้รับมอบหมายทั้งหมด ดำเนินการต่อ?</string>
     <string name="remote_disable_clear">ปิดการใช้งานและล้างการแมป</string>
+    <string name="remote_companion_required">การแมปปุ่มระยะไกลทั้งระบบต้องใช้ตัวช่วย Couchy remote buttons ดาวน์โหลดและติดตั้งเพื่อดำเนินการต่อ</string>
+    <string name="remote_companion_download">ดาวน์โหลดสหาย</string>
+    <string name="remote_companion_manual">ติดตั้งตัวช่วย Couchy remote buttons ที่เซ็นชื่อด้วยคีย์เดียวกันกับบิลด์นี้ จากนั้นกลับมาที่นี่</string>
+    <string name="remote_companion_app_info">เปิดข้อมูลแอปที่แสดงร่วม</string>
+    <string name="remote_companion_restricted">หาก Android บล็อกบริการ ให้เปิด Couchy remote buttons ในข้อมูลแอป และอนุญาตการตั้งค่าแบบจำกัดหากทีวีของคุณมีให้บริการ จากนั้นเปิดใช้งาน Couchy remote buttons ในการเข้าถึง</string>
+    <string name="remote_companion_update_available">%1$s %2$s พร้อมติดตั้ง ขนาดการดาวน์โหลด: %3$s</string>
+    <string name="remote_companion_downloading">กำลังดาวน์โหลดสหาย...</string>
     <string name="remote_access_title">ปุ่มรีโมท Couchy</string>
     <string name="remote_access_description">Couchy ใช้การเข้าถึงเพื่อตรวจจับปุ่มระยะไกลและเรียกใช้ทางลัดที่คุณกำหนด แม้ว่าแอปอื่นจะเปิดอยู่ก็ตาม มันไม่อ่านเนื้อหาบนหน้าจอหรือส่งการกดปุ่มไปที่ใดก็ได้</string>
     <string name="remote_open_accessibility">เปิดการตั้งค่าการเข้าถึง</string>

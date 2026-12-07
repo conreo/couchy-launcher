@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktifkan pemetaan tombol jarak jauh</string>
     <string name="remote_disable_confirm">Menonaktifkan pemetaan tombol jarak jauh akan menghapus semua tindakan yang ditetapkan. Melanjutkan?</string>
     <string name="remote_disable_clear">Nonaktifkan dan hapus pemetaan</string>
+    <string name="remote_companion_required">Pemetaan tombol jarak jauh di seluruh sistem memerlukan pendamping Couchy remote buttons. Unduh dan instal untuk melanjutkan.</string>
+    <string name="remote_companion_download">Unduh pendamping</string>
+    <string name="remote_companion_manual">Instal pendamping Couchy remote buttons yang ditandatangani dengan kunci yang sama dengan build ini, lalu kembali ke sini.</string>
+    <string name="remote_companion_app_info">Buka info aplikasi pendamping</string>
+    <string name="remote_companion_restricted">Jika Android memblokir layanan, buka Couchy remote buttons di Info aplikasi dan izinkan pengaturan terbatas jika TV Anda menawarkannya. Kemudian aktifkan Couchy remote buttons di Aksesibilitas.</string>
+    <string name="remote_companion_update_available">%1$s %2$s siap dipasang. Ukuran unduhan: %3$s.</string>
+    <string name="remote_companion_downloading">Mengunduh pendamping…</string>
     <string name="remote_access_title">Tombol jarak jauh Couchy</string>
     <string name="remote_access_description">Couchy menggunakan Aksesibilitas untuk mendeteksi tombol jarak jauh dan menjalankan pintasan yang Anda tetapkan, bahkan saat aplikasi lain terbuka. Itu tidak membaca konten layar atau mengirim penekanan tombol ke mana pun.</string>
     <string name="remote_open_accessibility">Buka pengaturan Aksesibilitas</string>

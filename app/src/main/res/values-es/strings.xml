@@ -59,6 +59,13 @@
     <string name="remote_enable">Activar la asignación de botones del mando</string>
     <string name="remote_disable_confirm">Si desactivas la asignación de botones del mando, se eliminarán todas las acciones asignadas. ¿Continuar?</string>
     <string name="remote_disable_clear">Deshabilitar y borrar asignaciones</string>
+    <string name="remote_companion_required">Para asignar los botones del mando en todo el sistema necesitas la aplicación complementaria Couchy remote buttons. Descárgala e instálala para continuar.</string>
+    <string name="remote_companion_download">Descargar aplicación complementaria</string>
+    <string name="remote_companion_manual">Instala Couchy remote buttons con la misma firma que esta versión y vuelve aquí.</string>
+    <string name="remote_companion_app_info">Abrir información de la aplicación complementaria</string>
+    <string name="remote_companion_restricted">Si Android bloquea el servicio, abre la información de Couchy remote buttons y permite los ajustes restringidos si tu televisor ofrece esa opción. Después, activa Couchy remote buttons en Accesibilidad.</string>
+    <string name="remote_companion_update_available">%1$s %2$s está disponible para instalar. Tamaño de la descarga: %3$s.</string>
+    <string name="remote_companion_downloading">Descargando la aplicación complementaria…</string>
     <string name="remote_access_title">Botones del mando de Couchy</string>
     <string name="remote_access_description">Couchy usa Accesibilidad para detectar los botones del mando y ejecutar los accesos directos que les asignes, incluso con otra aplicación abierta. No lee el contenido de la pantalla ni transmite las pulsaciones.</string>
     <string name="remote_open_accessibility">Abrir configuración de accesibilidad</string>

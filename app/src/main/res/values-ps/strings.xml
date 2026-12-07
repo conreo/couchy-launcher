@@ -59,6 +59,13 @@
     <string name="remote_enable">د ریموټ تڼۍ نقشه فعال کړئ</string>
     <string name="remote_disable_confirm">د ریموټ تڼۍ نقشه غیر فعال کول ټول ټاکل شوي کړنې پاکوي. ادامه ورکوئ؟</string>
     <string name="remote_disable_clear">نقشه بندول او پاکول</string>
+    <string name="remote_companion_required">د سیسټم پراخه ریموټ تڼۍ نقشه کول د Couchy remote buttons ملګري ته اړتیا لري. د دوام لپاره یې ډاونلوډ او نصب کړئ.</string>
+    <string name="remote_companion_download">ملګری ډاونلوډ کړئ</string>
+    <string name="remote_companion_manual">Couchy remote buttons ملګری د ورته کیلي سره لاسلیک شوی د دې جوړونې په څیر نصب کړئ ، بیا دلته بیرته راشئ.</string>
+    <string name="remote_companion_app_info">د ملګري ایپ معلومات خلاص کړئ</string>
+    <string name="remote_companion_restricted">که Android خدمت بند کړي، د اپلیکیشن معلوماتو کې Couchy remote buttons خلاص کړئ او محدود ترتیباتو ته اجازه ورکړئ که ستاسو تلویزیون وړاندیز کوي. بیا په لاسرسي کې Couchy remote buttons فعال کړئ.</string>
+    <string name="remote_companion_update_available">%1$s %2$s نصبولو ته چمتو دی. د کښته کولو اندازه: %3$s.</string>
+    <string name="remote_companion_downloading">ملګري ډاونلوډ کول…</string>
     <string name="remote_access_title">Couchy ریموټ بټن</string>
     <string name="remote_access_description">Couchy د ریموټ بټنونو موندلو لپاره د لاسرسي څخه کار اخلي او هغه شارټ کټونه چلوي چې تاسو یې ټاکلي، حتی پداسې حال کې چې بل اپلیکیشن خلاص وي. دا د سکرین مینځپانګه نه لولي یا هرچیرې کلیدي فشارونه نه لیږي.</string>
     <string name="remote_open_accessibility">د لاسرسي ترتیبات خلاص کړئ</string>

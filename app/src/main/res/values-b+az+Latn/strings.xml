@@ -59,6 +59,13 @@
     <string name="remote_enable">Uzaqdan düymələrin xəritələşdirilməsini aktivləşdirin</string>
     <string name="remote_disable_confirm">Uzaqdan düymənin xəritələşdirilməsini deaktiv etmək bütün təyin edilmiş əməliyyatları təmizləyir. Davam edilsin?</string>
     <string name="remote_disable_clear">Xəritəçəkmələri söndürün və silin</string>
+    <string name="remote_companion_required">Sistem miqyasında uzaqdan düymələrin xəritələşdirilməsi Couchy remote buttons yoldaşını tələb edir. Davam etmək üçün onu endirin və quraşdırın.</string>
+    <string name="remote_companion_download">Yoldaş yükləyin</string>
+    <string name="remote_companion_manual">Bu quruluşla eyni açarla imzalanmış Couchy remote buttons yoldaşını quraşdırın, sonra bura qayıdın.</string>
+    <string name="remote_companion_app_info">Yoldaş tətbiq məlumatını açın</string>
+    <string name="remote_companion_restricted">Android xidməti bloklayırsa, Tətbiq məlumatında Couchy remote buttons-i açın və televizorunuz bunu təklif edirsə, məhdudlaşdırılmış parametrlərə icazə verin. Sonra Əlçatanlıqda Couchy remote buttons-ni aktivləşdirin.</string>
+    <string name="remote_companion_update_available">%1$s %2$s quraşdırmaya hazırdır. Yükləmə ölçüsü: %3$s.</string>
+    <string name="remote_companion_downloading">Yoldaş endirilir...</string>
     <string name="remote_access_title">Couchy uzaqdan idarəetmə düymələri</string>
     <string name="remote_access_description">Couchy hətta başqa proqram açıq olduqda belə uzaqdan düymələri aşkar etmək və təyin etdiyiniz qısayolları işə salmaq üçün Əlçatanlıqdan istifadə edir. O, ekran məzmununu oxumur və ya heç bir yerə düymələri basmır.</string>
     <string name="remote_open_accessibility">Əlçatımlılıq parametrlərini açın</string>

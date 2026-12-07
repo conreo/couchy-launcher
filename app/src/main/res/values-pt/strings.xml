@@ -59,6 +59,13 @@
     <string name="remote_enable">Ativar mapeamento de botão remoto</string>
     <string name="remote_disable_confirm">Desativar o mapeamento de botões remotos limpa todas as ações atribuídas. Continuar?</string>
     <string name="remote_disable_clear">Desativar e limpar mapeamentos</string>
+    <string name="remote_companion_required">O mapeamento de botões remotos em todo o sistema requer o complemento Couchy remote buttons. Descarregue e instale-o para continuar.</string>
+    <string name="remote_companion_download">Baixar companheiro</string>
+    <string name="remote_companion_manual">Instale o add-on Couchy remote buttons assinado com a mesma chave desta compilação e volte aqui.</string>
+    <string name="remote_companion_app_info">Abrir informações da aplicação complementar</string>
+    <string name="remote_companion_restricted">Se Android bloquear o serviço, abra Couchy remote buttons em Informação da aplicação e permita definições restritas se o seu televisor oferecer isso. Em seguida, ative Couchy remote buttons em Acessibilidade.</string>
+    <string name="remote_companion_update_available">%1$s %2$s está pronto a instalar. Tamanho do download: %3$s.</string>
+    <string name="remote_companion_downloading">Baixando companheiro…</string>
     <string name="remote_access_title">Botões remotos Couchy</string>
     <string name="remote_access_description">O Couchy utiliza a acessibilidade para detetar botões remotos e executar os atalhos atribuídos, mesmo quando outra aplicação está aberta. Não lê o conteúdo do ecrã nem envia pressionamentos de teclas para qualquer lugar.</string>
     <string name="remote_open_accessibility">Abra as definições de acessibilidade</string>

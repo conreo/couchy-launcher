@@ -59,6 +59,13 @@
     <string name="remote_enable">Omogući mapiranje daljinskog gumba</string>
     <string name="remote_disable_confirm">Onemogućivanjem mapiranja daljinskog gumba brišu se sve dodijeljene radnje. Nastaviti?</string>
     <string name="remote_disable_clear">Onemogući i izbriši preslikavanja</string>
+    <string name="remote_companion_required">Mapiranje daljinskog gumba na cijelom sustavu zahtijeva Couchy remote buttons pratioca. Preuzmite ga i instalirajte za nastavak.</string>
+    <string name="remote_companion_download">Preuzimanje pratitelja</string>
+    <string name="remote_companion_manual">Instalirajte Couchy remote buttons pratitelja potpisanog istim ključem kao i ova verzija, a zatim se vratite ovamo.</string>
+    <string name="remote_companion_app_info">Otvorite informacije o popratnoj aplikaciji</string>
+    <string name="remote_companion_restricted">Ako Android blokira uslugu, otvorite Couchy remote buttons u informacijama o aplikaciji i dopustite ograničene postavke ako ih vaš TV nudi. Zatim omogućite Couchy remote buttons u Pristupačnosti.</string>
+    <string name="remote_companion_update_available">%1$s %2$s je spreman za instalaciju. Veličina preuzimanja: %3$s.</string>
+    <string name="remote_companion_downloading">Preuzimanje pratitelja…</string>
     <string name="remote_access_title">Couchy daljinski gumbi</string>
     <string name="remote_access_description">Couchy koristi Pristupačnost za otkrivanje daljinskih gumba i pokretanje prečaca koje dodijelite, čak i dok je druga aplikacija otvorena. Ne čita sadržaj zaslona niti bilo gdje šalje pritiske tipki.</string>
     <string name="remote_open_accessibility">Otvorite postavke pristupačnosti</string>

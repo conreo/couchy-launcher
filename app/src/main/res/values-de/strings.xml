@@ -59,6 +59,13 @@
     <string name="remote_enable">Fernbedienungstasten belegen</string>
     <string name="remote_disable_confirm">Wenn Sie die Tastenbelegung deaktivieren, werden alle zugewiesenen Aktionen gelöscht. Fortfahren?</string>
     <string name="remote_disable_clear">Zuordnungen deaktivieren und löschen</string>
+    <string name="remote_companion_required">Für die systemweite Belegung der Fernbedienungstasten ist die Begleit-App Couchy remote buttons erforderlich. Lade sie herunter und installiere sie, um fortzufahren.</string>
+    <string name="remote_companion_download">Begleit-App herunterladen</string>
+    <string name="remote_companion_manual">Installiere die Begleit-App Couchy remote buttons mit derselben Signatur wie diese Version und kehre hierher zurück.</string>
+    <string name="remote_companion_app_info">App-Info der Begleit-App öffnen</string>
+    <string name="remote_companion_restricted">Wenn Android den Dienst blockiert, öffne die App-Info für Couchy remote buttons und erlaube eingeschränkte Einstellungen, sofern dein Fernseher diese Option anbietet. Aktiviere Couchy remote buttons anschließend in den Bedienungshilfen.</string>
+    <string name="remote_companion_update_available">%1$s %2$s kann installiert werden. Downloadgröße: %3$s.</string>
+    <string name="remote_companion_downloading">Begleit-App wird heruntergeladen…</string>
     <string name="remote_access_title">Couchy Fernbedienungstasten</string>
     <string name="remote_access_description">Couchy nutzt Barrierefreiheit, um Fernbedienungstasten zu erkennen und die von Ihnen zugewiesenen Verknüpfungen auszuführen, selbst wenn eine andere App geöffnet ist. Es liest weder Bildschirminhalte noch sendet es Tastendrücke irgendwohin.</string>
     <string name="remote_open_accessibility">Öffnen Sie die Barrierefreiheitseinstellungen</string>

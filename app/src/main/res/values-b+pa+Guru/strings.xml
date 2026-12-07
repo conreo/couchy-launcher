@@ -59,6 +59,13 @@
     <string name="remote_enable">ਰਿਮੋਟ ਬਟਨ ਮੈਪਿੰਗ ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ</string>
     <string name="remote_disable_confirm">ਰਿਮੋਟ ਬਟਨ ਮੈਪਿੰਗ ਨੂੰ ਅਯੋਗ ਕਰਨ ਨਾਲ ਸਾਰੀਆਂ ਨਿਰਧਾਰਤ ਕਾਰਵਾਈਆਂ ਸਾਫ਼ ਹੋ ਜਾਂਦੀਆਂ ਹਨ। ਜਾਰੀ ਰੱਖਣਾ ਹੈ?</string>
     <string name="remote_disable_clear">ਮੈਪਿੰਗ ਨੂੰ ਅਸਮਰੱਥ ਅਤੇ ਸਾਫ਼ ਕਰੋ</string>
+    <string name="remote_companion_required">ਸਿਸਟਮ-ਵਿਆਪਕ ਰਿਮੋਟ ਬਟਨ ਮੈਪਿੰਗ ਲਈ Couchy remote buttons ਸਾਥੀ ਦੀ ਲੋੜ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਇਸਨੂੰ ਡਾਊਨਲੋਡ ਅਤੇ ਸਥਾਪਿਤ ਕਰੋ।</string>
+    <string name="remote_companion_download">ਸਾਥੀ ਡਾਊਨਲੋਡ ਕਰੋ</string>
+    <string name="remote_companion_manual">ਇਸ ਬਿਲਡ ਦੇ ਸਮਾਨ ਕੁੰਜੀ ਨਾਲ ਹਸਤਾਖਰ ਕੀਤੇ Couchy remote buttons ਸਾਥੀ ਨੂੰ ਸਥਾਪਿਤ ਕਰੋ, ਫਿਰ ਇੱਥੇ ਵਾਪਸ ਜਾਓ।</string>
+    <string name="remote_companion_app_info">ਸਾਥੀ ਐਪ ਜਾਣਕਾਰੀ ਖੋਲ੍ਹੋ</string>
+    <string name="remote_companion_restricted">ਜੇਕਰ Android ਸੇਵਾ ਨੂੰ ਬਲੌਕ ਕਰਦਾ ਹੈ, ਤਾਂ ਐਪ ਜਾਣਕਾਰੀ ਵਿੱਚ Couchy remote buttons ਖੋਲ੍ਹੋ ਅਤੇ ਜੇਕਰ ਤੁਹਾਡਾ ਟੀਵੀ ਇਸਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦਾ ਹੈ ਤਾਂ ਪ੍ਰਤਿਬੰਧਿਤ ਸੈਟਿੰਗਾਂ ਦੀ ਆਗਿਆ ਦਿਓ। ਫਿਰ ਪਹੁੰਚਯੋਗਤਾ ਵਿੱਚ Couchy remote buttons ਨੂੰ ਸਮਰੱਥ ਬਣਾਓ।</string>
+    <string name="remote_companion_update_available">%1$s %2$s ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਤਿਆਰ ਹੈ। ਡਾਊਨਲੋਡ ਆਕਾਰ: %3$s.</string>
+    <string name="remote_companion_downloading">ਸਾਥੀ ਨੂੰ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ...</string>
     <string name="remote_access_title">Couchy ਰਿਮੋਟ ਬਟਨ</string>
     <string name="remote_access_description">Couchy ਰਿਮੋਟ ਬਟਨਾਂ ਦਾ ਪਤਾ ਲਗਾਉਣ ਅਤੇ ਤੁਹਾਡੇ ਦੁਆਰਾ ਨਿਰਧਾਰਤ ਕੀਤੇ ਸ਼ਾਰਟਕੱਟਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਪਹੁੰਚਯੋਗਤਾ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ, ਭਾਵੇਂ ਕੋਈ ਹੋਰ ਐਪ ਖੁੱਲ੍ਹੀ ਹੋਵੇ। ਇਹ ਸਕ੍ਰੀਨ ਸਮਗਰੀ ਨੂੰ ਨਹੀਂ ਪੜ੍ਹਦਾ ਜਾਂ ਕਿਤੇ ਵੀ ਕੁੰਜੀ ਪ੍ਰੈਸ ਨਹੀਂ ਭੇਜਦਾ ਹੈ।</string>
     <string name="remote_open_accessibility">ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ</string>

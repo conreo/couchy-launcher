@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktivera mappning av fjärrknappar</string>
     <string name="remote_disable_confirm">Om du inaktiverar mappning av fjärrknappar rensas alla tilldelade åtgärder. Fortsätta?</string>
     <string name="remote_disable_clear">Inaktivera och rensa mappningar</string>
+    <string name="remote_companion_required">Systemomfattande mappning av fjärrkontrollknappar kräver Couchy remote buttons-kompanjonen. Ladda ner och installera den för att fortsätta.</string>
+    <string name="remote_companion_download">Ladda ner följeslagare</string>
+    <string name="remote_companion_manual">Installera Couchy remote buttons-kompanjonen signerad med samma nyckel som den här builden och återvänd sedan hit.</string>
+    <string name="remote_companion_app_info">Öppna information om kompletterande app</string>
+    <string name="remote_companion_restricted">Om Android blockerar tjänsten, öppna Couchy remote buttons i Appinfo och tillåt begränsade inställningar om din TV erbjuder det. Aktivera sedan Couchy remote buttons i tillgänglighet.</string>
+    <string name="remote_companion_update_available">%1$s %2$s är klar att installera. Nedladdningsstorlek: %3$s.</string>
+    <string name="remote_companion_downloading">Laddar ned medföljande ...</string>
     <string name="remote_access_title">Couchy fjärrkontrollknappar</string>
     <string name="remote_access_description">Couchy använder tillgänglighet för att upptäcka fjärrknappar och köra genvägarna du tilldelar, även när en annan app är öppen. Den läser inte skärminnehåll eller skickar knapptryckningar någonstans.</string>
     <string name="remote_open_accessibility">Öppna inställningar för tillgänglighet</string>

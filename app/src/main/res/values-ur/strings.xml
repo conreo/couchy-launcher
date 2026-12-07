@@ -59,6 +59,13 @@
     <string name="remote_enable">ریموٹ بٹن میپنگ کو فعال کریں۔</string>
     <string name="remote_disable_confirm">ریموٹ بٹن میپنگ کو غیر فعال کرنے سے تفویض کردہ تمام اعمال صاف ہو جاتے ہیں۔ جاری رکھیں؟</string>
     <string name="remote_disable_clear">میپنگ کو غیر فعال اور صاف کریں۔</string>
+    <string name="remote_companion_required">سسٹم وائڈ ریموٹ بٹن میپنگ کے لیے Couchy remote buttons ساتھی کی ضرورت ہے۔ جاری رکھنے کے لیے اسے ڈاؤن لوڈ اور انسٹال کریں۔</string>
+    <string name="remote_companion_download">ساتھی ڈاؤن لوڈ کریں۔</string>
+    <string name="remote_companion_manual">اسی کلید کے ساتھ دستخط شدہ Couchy remote buttons ساتھی کو انسٹال کریں جس کی اس تعمیر میں ہے، پھر یہاں واپس جائیں۔</string>
+    <string name="remote_companion_app_info">ساتھی ایپ کی معلومات کھولیں۔</string>
+    <string name="remote_companion_restricted">اگر Android سروس کو روکتا ہے، تو ایپ کی معلومات میں Couchy remote buttons کھولیں اور اگر آپ کا TV اسے پیش کرتا ہے تو محدود ترتیبات کی اجازت دیں۔ پھر ایکسیسبیلٹی میں Couchy remote buttons کو فعال کریں۔</string>
+    <string name="remote_companion_update_available">%1$s %2$s انسٹال کرنے کے لیے تیار ہے۔ ڈاؤن لوڈ سائز: %3$s۔</string>
+    <string name="remote_companion_downloading">ساتھی ڈاؤن لوڈ ہو رہا ہے…</string>
     <string name="remote_access_title">Couchy ریموٹ بٹن</string>
     <string name="remote_access_description">Couchy ریموٹ بٹنوں کا پتہ لگانے اور آپ کے تفویض کردہ شارٹ کٹس کو چلانے کے لیے ایکسیسبیلٹی کا استعمال کرتا ہے، یہاں تک کہ جب کوئی اور ایپ کھلی ہو۔ یہ اسکرین کے مواد کو نہیں پڑھتا ہے اور نہ ہی کہیں بھی کلیدی پریس بھیجتا ہے۔</string>
     <string name="remote_open_accessibility">رسائی کی ترتیبات کھولیں۔</string>

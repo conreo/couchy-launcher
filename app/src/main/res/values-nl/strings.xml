@@ -59,6 +59,13 @@
     <string name="remote_enable">Schakel toewijzing van knoppen op afstand in</string>
     <string name="remote_disable_confirm">Als u de toewijzing van knoppen op afstand uitschakelt, worden alle toegewezen acties gewist. Doorgaan?</string>
     <string name="remote_disable_clear">Schakel toewijzingen uit en wis ze</string>
+    <string name="remote_companion_required">Systeembrede toewijzing van knoppen op afstand vereist de Couchy remote buttons-begeleider. Download en installeer het om door te gaan.</string>
+    <string name="remote_companion_download">Metgezel downloaden</string>
+    <string name="remote_companion_manual">Installeer de Couchy remote buttons-metgezel, ondertekend met dezelfde sleutel als deze build, en kom dan hier terug.</string>
+    <string name="remote_companion_app_info">Informatie over de begeleidende app openen</string>
+    <string name="remote_companion_restricted">Als Android de dienst blokkeert, open dan Couchy remote buttons in App-info en sta beperkte instellingen toe als uw tv dit aanbiedt. Schakel vervolgens Couchy remote buttons in Toegankelijkheid in.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is klaar voor installatie. Downloadgrootte: %3$s.</string>
+    <string name="remote_companion_downloading">Begeleiding downloaden…</string>
     <string name="remote_access_title">Couchy afstandsbedieningsknoppen</string>
     <string name="remote_access_description">Couchy gebruikt Toegankelijkheid om knoppen op afstand te detecteren en de snelkoppelingen uit te voeren die u toewijst, zelfs terwijl een andere app geopend is. Het leest de scherminhoud niet en verzendt nergens toetsaanslagen.</string>
     <string name="remote_open_accessibility">Open Toegankelijkheidsinstellingen</string>

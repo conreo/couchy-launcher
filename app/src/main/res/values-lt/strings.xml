@@ -59,6 +59,13 @@
     <string name="remote_enable">Įgalinti nuotolinio mygtuko susiejimą</string>
     <string name="remote_disable_confirm">Išjungus nuotolinio mygtuko susiejimą išvalomi visi priskirti veiksmai. Tęsti?</string>
     <string name="remote_disable_clear">Išjungti ir išvalyti žemėlapius</string>
+    <string name="remote_companion_required">Sistemos nuotolinio mygtuko atvaizdavimui reikalingas Couchy remote buttons kompanionas. Atsisiųskite ir įdiekite, kad tęstumėte.</string>
+    <string name="remote_companion_download">Atsisiuntimo kompanionas</string>
+    <string name="remote_companion_manual">Įdiekite Couchy remote buttons kompanioną, pasirašytą tuo pačiu raktu kaip ir ši versija, tada grįžkite čia.</string>
+    <string name="remote_companion_app_info">Atidarykite papildomos programos informaciją</string>
+    <string name="remote_companion_restricted">Jei Android blokuoja paslaugą, programėlės informacijoje atidarykite Couchy remote buttons ir leiskite ribotus nustatymus, jei tai siūlo jūsų televizorius. Tada pritaikymo neįgaliesiems įgalinkite Couchy remote buttons.</string>
+    <string name="remote_companion_update_available">%1$s %2$s paruoštas montuoti. Atsisiuntimo dydis: %3$s.</string>
+    <string name="remote_companion_downloading">Atsisiunčiamas palydovas…</string>
     <string name="remote_access_title">Couchy nuotolinio valdymo mygtukai</string>
     <string name="remote_access_description">Couchy naudoja pritaikymą neįgaliesiems, kad aptiktų nuotolinio valdymo mygtukus ir paleistų jūsų priskirtus sparčiuosius klavišus, net kai atidaryta kita programa. Jis neskaito ekrano turinio ir niekur nesiunčia klavišų paspaudimų.</string>
     <string name="remote_open_accessibility">Atidarykite pritaikymo neįgaliesiems nustatymus</string>

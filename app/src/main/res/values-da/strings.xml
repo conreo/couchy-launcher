@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktiver kortlægning af fjernbetjeningsknap</string>
     <string name="remote_disable_confirm">Deaktivering af kortlægning af fjernbetjeningsknapper sletter alle tildelte handlinger. Fortsætte?</string>
     <string name="remote_disable_clear">Deaktiver og ryd kortlægninger</string>
+    <string name="remote_companion_required">Systemdækkende fjernbetjeningsknaptilknytning kræver Couchy remote buttons-ledsageren. Download og installer det for at fortsætte.</string>
+    <string name="remote_companion_download">Download ledsager</string>
+    <string name="remote_companion_manual">Installer Couchy remote buttons-ledsageren signeret med den samme nøgle som denne build, og vend derefter tilbage hertil.</string>
+    <string name="remote_companion_app_info">Åbn oplysninger om ledsagende app</string>
+    <string name="remote_companion_restricted">Hvis Android blokerer tjenesten, skal du åbne Couchy remote buttons i App info og tillade begrænsede indstillinger, hvis dit tv tilbyder det. Aktiver derefter Couchy remote buttons i Tilgængelighed.</string>
+    <string name="remote_companion_update_available">%1$s %2$s er klar til installation. Downloadstørrelse: %3$s.</string>
+    <string name="remote_companion_downloading">Downloader ledsager...</string>
     <string name="remote_access_title">Couchy fjernbetjeningsknapper</string>
     <string name="remote_access_description">Couchy bruger tilgængelighed til at registrere fjernbetjeningsknapper og køre de genveje, du tildeler, selv mens en anden app er åben. Den læser ikke skærmindhold eller sender tastetryk nogen steder.</string>
     <string name="remote_open_accessibility">Åbn indstillinger for tilgængelighed</string>

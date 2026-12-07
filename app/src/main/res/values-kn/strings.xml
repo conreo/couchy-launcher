@@ -59,6 +59,13 @@
     <string name="remote_enable">ರಿಮೋಟ್ ಬಟನ್ ಮ್ಯಾಪಿಂಗ್ ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
     <string name="remote_disable_confirm">ರಿಮೋಟ್ ಬಟನ್ ಮ್ಯಾಪಿಂಗ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದರಿಂದ ಎಲ್ಲಾ ನಿಯೋಜಿಸಲಾದ ಕ್ರಿಯೆಗಳನ್ನು ತೆರವುಗೊಳಿಸುತ್ತದೆ. ಮುಂದುವರಿಸುವುದೇ?</string>
     <string name="remote_disable_clear">ಮ್ಯಾಪಿಂಗ್‌ಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ ಮತ್ತು ತೆರವುಗೊಳಿಸಿ</string>
+    <string name="remote_companion_required">ಸಿಸ್ಟಮ್-ವೈಡ್ ರಿಮೋಟ್ ಬಟನ್ ಮ್ಯಾಪಿಂಗ್‌ಗೆ Couchy remote buttons ಕಂಪ್ಯಾನಿಯನ್ ಅಗತ್ಯವಿದೆ. ಮುಂದುವರಿಸಲು ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ಸ್ಥಾಪಿಸಿ.</string>
+    <string name="remote_companion_download">ಒಡನಾಡಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="remote_companion_manual">Couchy remote buttons ಕಂಪ್ಯಾನಿಯನ್ ಅನ್ನು ಈ ಬಿಲ್ಡ್‌ನ ಅದೇ ಕೀಲಿಯೊಂದಿಗೆ ಸಹಿ ಮಾಡಿ, ನಂತರ ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ.</string>
+    <string name="remote_companion_app_info">ಕಂಪ್ಯಾನಿಯನ್ ಅಪ್ಲಿಕೇಶನ್ ಮಾಹಿತಿಯನ್ನು ತೆರೆಯಿರಿ</string>
+    <string name="remote_companion_restricted">Android ಸೇವೆಯನ್ನು ನಿರ್ಬಂಧಿಸಿದರೆ, ಅಪ್ಲಿಕೇಶನ್ ಮಾಹಿತಿಯಲ್ಲಿ Couchy remote buttons ಅನ್ನು ತೆರೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ಟಿವಿ ಅದನ್ನು ಒದಗಿಸಿದರೆ ನಿರ್ಬಂಧಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ. ನಂತರ ಪ್ರವೇಶಿಸುವಿಕೆಯಲ್ಲಿ Couchy remote buttons ಅನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ಸ್ಥಾಪಿಸಲು ಸಿದ್ಧವಾಗಿದೆ. ಡೌನ್‌ಲೋಡ್ ಗಾತ್ರ: %3$s.</string>
+    <string name="remote_companion_downloading">ಕಂಪ್ಯಾನಿಯನ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...</string>
     <string name="remote_access_title">Couchy ರಿಮೋಟ್ ಬಟನ್‌ಗಳು</string>
     <string name="remote_access_description">Couchy ರಿಮೋಟ್ ಬಟನ್‌ಗಳನ್ನು ಪತ್ತೆಹಚ್ಚಲು ಮತ್ತು ಇನ್ನೊಂದು ಅಪ್ಲಿಕೇಶನ್ ತೆರೆದಿರುವಾಗಲೂ ನೀವು ನಿಯೋಜಿಸುವ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳನ್ನು ರನ್ ಮಾಡಲು ಪ್ರವೇಶಿಸುವಿಕೆಯನ್ನು ಬಳಸುತ್ತದೆ. ಇದು ಪರದೆಯ ವಿಷಯವನ್ನು ಓದುವುದಿಲ್ಲ ಅಥವಾ ಕೀ ಪ್ರೆಸ್‌ಗಳನ್ನು ಎಲ್ಲಿಯೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.</string>
     <string name="remote_open_accessibility">ಪ್ರವೇಶಿಸುವಿಕೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ</string>

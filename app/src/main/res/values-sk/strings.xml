@@ -59,6 +59,13 @@
     <string name="remote_enable">Povoliť mapovanie tlačidiel diaľkového ovládania</string>
     <string name="remote_disable_confirm">Vypnutím mapovania diaľkového ovládača sa vymažú všetky priradené akcie. Pokračovať?</string>
     <string name="remote_disable_clear">Zakázať a vymazať mapovania</string>
+    <string name="remote_companion_required">Mapovanie tlačidiel diaľkového ovládania v celom systéme vyžaduje sprievodcu Couchy remote buttons. Pre pokračovanie si ho stiahnite a nainštalujte.</string>
+    <string name="remote_companion_download">Stiahnite si spoločníka</string>
+    <string name="remote_companion_manual">Nainštalujte sprievodcu Couchy remote buttons podpísanú rovnakým kľúčom ako táto zostava a potom sa vráťte sem.</string>
+    <string name="remote_companion_app_info">Otvoriť informácie o sprievodnej aplikácii</string>
+    <string name="remote_companion_restricted">Ak Android blokuje službu, otvorte Couchy remote buttons v informáciách o aplikácii a povoľte obmedzené nastavenia, ak to váš televízor ponúka. Potom povoľte Couchy remote buttons v časti Prístupnosť.</string>
+    <string name="remote_companion_update_available">%1$s %2$s je pripravený na inštaláciu. Veľkosť na stiahnutie: %3$s.</string>
+    <string name="remote_companion_downloading">Sťahuje sa sprievodca…</string>
     <string name="remote_access_title">Tlačidlá diaľkového ovládania Couchy</string>
     <string name="remote_access_description">Couchy používa Accessibility na zisťovanie diaľkových tlačidiel a spúšťanie skratiek, ktoré priradíte, aj keď je otvorená iná aplikácia. Nečíta obsah obrazovky ani neposiela stlačenia klávesov.</string>
     <string name="remote_open_accessibility">Otvorte nastavenia dostupnosti</string>

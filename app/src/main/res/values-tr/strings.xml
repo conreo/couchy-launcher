@@ -59,6 +59,13 @@
     <string name="remote_enable">Uzak düğme eşlemesini etkinleştir</string>
     <string name="remote_disable_confirm">Uzak düğme eşlemesinin devre dışı bırakılması, atanan tüm eylemleri temizler. Devam etmek?</string>
     <string name="remote_disable_clear">Eşlemeleri devre dışı bırakın ve temizleyin</string>
+    <string name="remote_companion_required">Sistem genelinde uzaktan düğme eşleme, Couchy remote buttons yardımcısını gerektirir. Devam etmek için indirip yükleyin.</string>
+    <string name="remote_companion_download">Tamamlayıcıyı indirin</string>
+    <string name="remote_companion_manual">Bu yapıyla aynı anahtarla imzalanmış Couchy remote buttons tamamlayıcısını yükleyin, ardından buraya geri dönün.</string>
+    <string name="remote_companion_app_info">Tamamlayıcı uygulama bilgilerini aç</string>
+    <string name="remote_companion_restricted">Android hizmeti engelliyorsa Uygulama bilgilerinde Couchy remote buttons\'yi açın ve TV\'niz sunuyorsa kısıtlı ayarlara izin verin. Ardından Erişilebilirlik\'te Couchy remote buttons\'yi etkinleştirin.</string>
+    <string name="remote_companion_update_available">%1$s %2$s kuruluma hazır. İndirme boyutu: %3$s.</string>
+    <string name="remote_companion_downloading">Yardımcı indiriliyor…</string>
     <string name="remote_access_title">Couchy uzaktan kumanda düğmeleri</string>
     <string name="remote_access_description">Couchy, başka bir uygulama açıkken bile uzak düğmeleri algılamak ve atadığınız kısayolları çalıştırmak için Erişilebilirlik\'i kullanır. Ekran içeriğini okumaz veya herhangi bir yere basılan tuşlara göndermez.</string>
     <string name="remote_open_accessibility">Erişilebilirlik ayarlarını aç</string>

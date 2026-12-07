@@ -59,6 +59,13 @@
     <string name="remote_enable">Włącz zdalne mapowanie przycisków</string>
     <string name="remote_disable_confirm">Wyłączenie zdalnego mapowania przycisków powoduje usunięcie wszystkich przypisanych akcji. Kontynuować?</string>
     <string name="remote_disable_clear">Wyłącz i wyczyść mapowania</string>
+    <string name="remote_companion_required">Mapowanie przycisków zdalnych w całym systemie wymaga modułu towarzyszącego Couchy remote buttons. Pobierz i zainstaluj, aby kontynuować.</string>
+    <string name="remote_companion_download">Pobierz towarzysza</string>
+    <string name="remote_companion_manual">Zainstaluj dodatek Couchy remote buttons podpisany tym samym kluczem co ta kompilacja, a następnie wróć tutaj.</string>
+    <string name="remote_companion_app_info">Otwórz informacje o aplikacji towarzyszącej</string>
+    <string name="remote_companion_restricted">Jeśli Android blokuje usługę, otwórz Couchy remote buttons w Informacje o aplikacji i zezwól na ograniczone ustawienia, jeśli Twój telewizor to oferuje. Następnie włącz Couchy remote buttons w Dostępności.</string>
+    <string name="remote_companion_update_available">%1$s %2$s jest gotowy do montażu. Rozmiar pliku do pobrania: %3$s.</string>
+    <string name="remote_companion_downloading">Pobieram towarzysza…</string>
     <string name="remote_access_title">Przyciski pilota Couchy</string>
     <string name="remote_access_description">Couchy wykorzystuje funkcję Dostępność do wykrywania zdalnych przycisków i uruchamiania przypisanych skrótów, nawet gdy otwarta jest inna aplikacja. Nie czyta zawartości ekranu ani nie wysyła nigdzie naciśnięć klawiszy.</string>
     <string name="remote_open_accessibility">Otwórz ustawienia dostępności</string>

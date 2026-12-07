@@ -59,6 +59,13 @@
     <string name="remote_enable">રિમોટ બટન મેપિંગ સક્ષમ કરો</string>
     <string name="remote_disable_confirm">રિમોટ બટન મેપિંગને અક્ષમ કરવાથી બધી સોંપાયેલ ક્રિયાઓ સાફ થઈ જાય છે. ચાલુ રાખીએ?</string>
     <string name="remote_disable_clear">અક્ષમ કરો અને મેપિંગ્સ સાફ કરો</string>
+    <string name="remote_companion_required">સિસ્ટમ-વ્યાપી રિમોટ બટન મેપિંગ માટે Couchy remote buttons સાથી જરૂરી છે. ચાલુ રાખવા માટે તેને ડાઉનલોડ અને ઇન્સ્ટોલ કરો.</string>
+    <string name="remote_companion_download">સાથી ડાઉનલોડ કરો</string>
+    <string name="remote_companion_manual">આ બિલ્ડ જેવી જ કી વડે સહી કરેલ Couchy remote buttons સાથીદારને ઇન્સ્ટોલ કરો, પછી અહીં પાછા ફરો.</string>
+    <string name="remote_companion_app_info">સાથી એપ્લિકેશન માહિતી ખોલો</string>
+    <string name="remote_companion_restricted">જો Android સેવાને બ્લૉક કરે છે, તો ઍપ માહિતીમાં Couchy remote buttons ખોલો અને જો તમારું ટીવી ઑફર કરતું હોય તો પ્રતિબંધિત સેટિંગ્સને મંજૂરી આપો. પછી ઍક્સેસિબિલિટીમાં Couchy remote buttons સક્ષમ કરો.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ઇન્સ્ટોલ કરવા માટે તૈયાર છે. ડાઉનલોડ કદ: %3$s.</string>
+    <string name="remote_companion_downloading">સાથી ડાઉનલોડ કરી રહ્યાં છીએ…</string>
     <string name="remote_access_title">Couchy રિમોટ બટનો</string>
     <string name="remote_access_description">Couchy રીમોટ બટનો શોધવા અને અન્ય એપ્લિકેશન ખુલ્લી હોય ત્યારે પણ તમે સોંપેલ શૉર્ટકટ્સ ચલાવવા માટે ઍક્સેસિબિલિટીનો ઉપયોગ કરે છે. તે સ્ક્રીનની સામગ્રીને વાંચતું નથી અથવા ક્યાંય કી પ્રેસ મોકલતું નથી.</string>
     <string name="remote_open_accessibility">ઍક્સેસિબિલિટી સેટિંગ્સ ખોલો</string>

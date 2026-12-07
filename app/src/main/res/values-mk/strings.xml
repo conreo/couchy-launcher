@@ -59,6 +59,13 @@
     <string name="remote_enable">Овозможете мапирање на далечински копчиња</string>
     <string name="remote_disable_confirm">Оневозможувањето на далечинско мапирање на копчињата ги брише сите доделени дејства. Продолжи?</string>
     <string name="remote_disable_clear">Оневозможете и исчистете ги мапирањата</string>
+    <string name="remote_companion_required">За мапирање на далечински копчиња на целиот систем е потребен придружник Couchy remote buttons. Преземете го и инсталирајте го за да продолжите.</string>
+    <string name="remote_companion_download">Преземи придружник</string>
+    <string name="remote_companion_manual">Инсталирајте го придружникот Couchy remote buttons потпишан со истиот клуч како оваа верзија, а потоа вратете се овде.</string>
+    <string name="remote_companion_app_info">Отворете ги информациите за придружната апликација</string>
+    <string name="remote_companion_restricted">Ако Android ја блокира услугата, отворете го Couchy remote buttons во Информации за апликацијата и дозволете ограничени поставки доколку тоа го нуди вашиот телевизор. Потоа овозможете Couchy remote buttons во Пристапност.</string>
+    <string name="remote_companion_update_available">%1$s %2$s е подготвен за инсталирање. Големина на преземање: %3$s.</string>
+    <string name="remote_companion_downloading">Се презема придружник…</string>
     <string name="remote_access_title">Далечински копчиња Couchy</string>
     <string name="remote_access_description">Couchy користи Пристапност за откривање копчиња на далечинскиот управувач и за извршување на кратенките што ги доделувате, дури и додека друга апликација е отворена. Не ја чита содржината на екранот или не испраќа притискање на копчињата насекаде.</string>
     <string name="remote_open_accessibility">Отворете ги поставките за пристапност</string>

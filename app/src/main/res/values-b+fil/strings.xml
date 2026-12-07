@@ -59,6 +59,13 @@
     <string name="remote_enable">Paganahin ang remote na button na pagmamapa</string>
     <string name="remote_disable_confirm">Ang hindi pagpapagana ng remote na button mapping ay nag-aalis ng lahat ng nakatalagang pagkilos. Magpatuloy?</string>
     <string name="remote_disable_clear">Huwag paganahin at i-clear ang mga pagmamapa</string>
+    <string name="remote_companion_required">Ang pagmamapa ng remote na button sa buong system ay nangangailangan ng kasamang Couchy remote buttons. I-download at i-install ito upang magpatuloy.</string>
+    <string name="remote_companion_download">I-download ang kasama</string>
+    <string name="remote_companion_manual">I-install ang Couchy remote buttons companion na nilagdaan ng parehong key tulad ng build na ito, pagkatapos ay bumalik dito.</string>
+    <string name="remote_companion_app_info">Buksan ang impormasyon ng kasamang app</string>
+    <string name="remote_companion_restricted">Kung hinarangan ng Android ang serbisyo, buksan ang Couchy remote buttons sa Impormasyon ng App at payagan ang mga pinaghihigpitang setting kung inaalok ito ng iyong TV. Pagkatapos ay paganahin ang Couchy remote buttons sa Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ay handa nang i-install. Laki ng pag-download: %3$s.</string>
+    <string name="remote_companion_downloading">Dina-download ang kasama…</string>
     <string name="remote_access_title">Couchy mga remote na button</string>
     <string name="remote_access_description">Gumagamit ang Couchy ng Accessibility para makita ang mga remote na button at patakbuhin ang mga shortcut na itinalaga mo, kahit na bukas ang isa pang app. Hindi ito nagbabasa ng nilalaman ng screen o nagpapadala ng mga pagpindot sa key kahit saan.</string>
     <string name="remote_open_accessibility">Buksan ang mga setting ng Accessibility</string>

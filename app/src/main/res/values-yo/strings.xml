@@ -59,6 +59,13 @@
     <string name="remote_enable">Mu awọn aworan aworan bọtini latọna jijin ṣiṣẹ</string>
     <string name="remote_disable_confirm">Sisẹ maapu bọtini isakoṣo latọna jijin nu gbogbo awọn iṣe ti a yàn kuro. Tesiwaju bi?</string>
     <string name="remote_disable_clear">Pa ki o si ko awọn maapu</string>
+    <string name="remote_companion_required">Bọtini isakoṣo latọna jijin jakejado eto nbeere ẹlẹgbẹ Couchy remote buttons. Ṣe igbasilẹ ati fi sii lati tẹsiwaju.</string>
+    <string name="remote_companion_download">Ṣe igbasilẹ ẹlẹgbẹ</string>
+    <string name="remote_companion_manual">Fi sori ẹrọ ẹlẹgbẹ Couchy remote buttons ti o fowo si pẹlu bọtini kanna bi kikọ yii, lẹhinna pada si ibi.</string>
+    <string name="remote_companion_app_info">Ṣii alaye app ẹlẹgbẹ</string>
+    <string name="remote_companion_restricted">Ti Android ba ṣe idiwọ iṣẹ naa, ṣii Couchy remote buttons ni alaye App ki o gba awọn eto ihamọ laaye ti TV rẹ ba funni. Lẹhinna mu Couchy remote buttons ṣiṣẹ ni Wiwọle.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ti šetan lati fi sori ẹrọ. Gbigba iwọn: %3$s.</string>
+    <string name="remote_companion_downloading">Ṣiṣe igbasilẹ ẹlẹgbẹ…</string>
     <string name="remote_access_title">Couchy awọn bọtini latọna jijin</string>
     <string name="remote_access_description">Couchy nlo Wiwọle lati ṣawari awọn bọtini isakoṣo latọna jijin ati ṣiṣe awọn ọna abuja ti o yan, paapaa lakoko ti ohun elo miiran wa ni sisi. Ko ka akoonu iboju tabi fi awọn titẹ bọtini ranṣẹ nibikibi.</string>
     <string name="remote_open_accessibility">Ṣii awọn eto Wiwọle</string>

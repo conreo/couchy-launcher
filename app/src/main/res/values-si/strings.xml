@@ -59,6 +59,13 @@
     <string name="remote_enable">දුරස්ථ බොත්තම සිතියම්ගත කිරීම සබල කරන්න</string>
     <string name="remote_disable_confirm">දුරස්ථ බොත්තම් සිතියම්ගත කිරීම අක්‍රිය කිරීම පවරා ඇති සියලුම ක්‍රියා ඉවත් කරයි. දිගටම කරගෙන යන්නද?</string>
     <string name="remote_disable_clear">සිතියම්ගත කිරීම් අක්‍රිය කර ඉවත් කරන්න</string>
+    <string name="remote_companion_required">පද්ධතිය පුරා දුරස්ථ බොත්තම සිතියම්ගත කිරීම සඳහා Couchy remote buttons සහකාරිය අවශ්‍ය වේ. ඉදිරියට යාමට එය බාගත කර ස්ථාපනය කරන්න.</string>
+    <string name="remote_companion_download">සහකාරිය බාගන්න</string>
+    <string name="remote_companion_manual">Couchy remote buttons සහකාරිය මෙම ගොඩනැගීමට සමාන යතුරකින් අත්සන් කර ස්ථාපනය කරන්න, ඉන්පසු මෙහි ආපසු එන්න.</string>
+    <string name="remote_companion_app_info">සහකාර යෙදුම් තොරතුරු විවෘත කරන්න</string>
+    <string name="remote_companion_restricted">Android සේවාව අවහිර කරන්නේ නම්, යෙදුම් තොරතුරු තුළ Couchy remote buttons විවෘත කර ඔබේ රූපවාහිනිය එය පිරිනමන්නේ නම් සීමා කළ සැකසීම්වලට ඉඩ දෙන්න. ඉන්පසු ප්‍රවේශ්‍යතාව තුළ Couchy remote buttons සක්‍රීය කරන්න.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ස්ථාපනය කිරීමට සූදානම්. බාගත කිරීමේ ප්‍රමාණය: %3$s.</string>
+    <string name="remote_companion_downloading">සහකාරිය බාගනිමින්…</string>
     <string name="remote_access_title">Couchy දුරස්ථ බොත්තම්</string>
     <string name="remote_access_description">Couchy වෙනත් යෙදුමක් විවෘතව තිබියදී පවා, දුරස්ථ බොත්තම් හඳුනා ගැනීමට සහ ඔබ පවරන කෙටිමං ධාවනය කිරීමට ප්‍රවේශ්‍යතාව භාවිත කරයි. එය තිරයේ අන්තර්ගතය කියවීම හෝ ඕනෑම තැනක යතුරු එබීම සිදු නොකරයි.</string>
     <string name="remote_open_accessibility">ප්‍රවේශ්‍යතා සැකසුම් විවෘත කරන්න</string>

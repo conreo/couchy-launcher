@@ -59,6 +59,13 @@
     <string name="remote_enable">リモコンボタンの割り当てを有効にする</string>
     <string name="remote_disable_confirm">ボタンの割り当てを無効にすると、設定した操作がすべて削除されます。続行しますか？</string>
     <string name="remote_disable_clear">マッピングを無効にしてクリアする</string>
+    <string name="remote_companion_required">システム全体のリモート ボタン マッピングには、Couchy remote buttons コンパニオンが必要です。続行するには、ダウンロードしてインストールします。</string>
+    <string name="remote_companion_download">コンパニオンをダウンロード</string>
+    <string name="remote_companion_manual">このビルドと同じキーで署名された Couchy remote buttons コンパニオンをインストールしてから、ここに戻ります。</string>
+    <string name="remote_companion_app_info">コンパニオンアプリ情報を開く</string>
+    <string name="remote_companion_restricted">Android がサービスをブロックする場合は、アプリ情報で Couchy remote buttons を開き、テレビで提供されている場合は制限付き設定を許可します。次に、アクセシビリティで Couchy remote buttons を有効にします。</string>
+    <string name="remote_companion_update_available">%1$s %2$s をインストールする準備ができました。ダウンロードサイズ: %3$s。</string>
+    <string name="remote_companion_downloading">コンパニオンをダウンロード中…</string>
     <string name="remote_access_title">Couchy リモート ボタン</string>
     <string name="remote_access_description">Couchy は、別のアプリが開いているときでも、アクセシビリティを使用してリモート ボタンを検出し、割り当てたショートカットを実行します。画面の内容を読み取ったり、キーの押下をどこにも送信したりしません。</string>
     <string name="remote_open_accessibility">アクセシビリティ設定を開く</string>

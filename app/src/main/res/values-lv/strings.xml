@@ -59,6 +59,13 @@
     <string name="remote_enable">Iespējot tālvadības pogu kartēšanu</string>
     <string name="remote_disable_confirm">Atspējojot tālvadības pogu kartēšanu, tiek dzēstas visas piešķirtās darbības. Vai turpināt?</string>
     <string name="remote_disable_clear">Atspējot un notīrīt kartējumus</string>
+    <string name="remote_companion_required">Sistēmas mēroga tālvadības pogu kartēšanai nepieciešams Couchy remote buttons pavadonis. Lai turpinātu, lejupielādējiet un instalējiet to.</string>
+    <string name="remote_companion_download">Lejupielādes pavadonis</string>
+    <string name="remote_companion_manual">Instalējiet Couchy remote buttons pavadoni, kas parakstīts ar to pašu atslēgu kā šī būvējuma, un pēc tam atgriezieties šeit.</string>
+    <string name="remote_companion_app_info">Atveriet pavadošās lietotnes informāciju</string>
+    <string name="remote_companion_restricted">Ja Android bloķē pakalpojumu, atveriet Couchy remote buttons sadaļā App info un atļaujiet ierobežotus iestatījumus, ja jūsu televizors to piedāvā. Pēc tam sadaļā Pieejamība iespējojiet Couchy remote buttons.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ir gatavs instalēšanai. Lejupielādes izmērs: %3$s.</string>
+    <string name="remote_companion_downloading">Notiek pavadoņa lejupielāde…</string>
     <string name="remote_access_title">Couchy remote buttons</string>
     <string name="remote_access_description">Couchy izmanto funkciju Pieejamība, lai noteiktu tālvadības pogas un palaistu piešķirtos saīsnes, pat ja ir atvērta cita lietotne. Tas nelasa ekrāna saturu un nekur nesūta taustiņu nospiešanu.</string>
     <string name="remote_open_accessibility">Atveriet pieejamības iestatījumus</string>

@@ -59,6 +59,13 @@
     <string name="remote_enable">Алсын товчлуурын зураглалыг идэвхжүүлэх</string>
     <string name="remote_disable_confirm">Алсын товчлуурын зураглалыг идэвхгүй болгосноор өгсөн бүх үйлдлийг арилгана. Үргэлжлүүлэх үү?</string>
     <string name="remote_disable_clear">Зураглалыг идэвхгүй болгож, арилгах</string>
+    <string name="remote_companion_required">Системийн хэмжээнд алсаас товчлуурын зураглал хийхэд Couchy remote buttons хамтрагч шаардлагатай. Үргэлжлүүлэхийн тулд татаж аваад суулгана уу.</string>
+    <string name="remote_companion_download">Хамтрагч татаж авах</string>
+    <string name="remote_companion_manual">Энэ бүтэцтэй ижил түлхүүрээр гарын үсэг зурсан Couchy remote buttons хамтрагчийг суулгаад энд буцна уу.</string>
+    <string name="remote_companion_app_info">Хамтрагч програмын мэдээллийг нээнэ үү</string>
+    <string name="remote_companion_restricted">Хэрэв Android уг үйлчилгээг блоклодог бол App info дотроос Couchy remote buttons-г нээж, таны ТВ санал болгож байгаа бол хязгаарлагдмал тохиргоог зөвшөөрнө үү. Дараа нь \"Хүртээмж\" хэсэгт Couchy remote buttons-г идэвхжүүлнэ үү.</string>
+    <string name="remote_companion_update_available">%1$s %2$s суулгахад бэлэн боллоо. Татаж авах хэмжээ: %3$s.</string>
+    <string name="remote_companion_downloading">Хамтрагчийг татаж байна...</string>
     <string name="remote_access_title">Couchy алсын удирдлагатай товчлуурууд</string>
     <string name="remote_access_description">Couchy нь өөр програм нээлттэй байхад ч алсын удирдлагатай товчлууруудыг илрүүлж, таны өгсөн товчлолыг ажиллуулахын тулд Хүртээмжийг ашигладаг. Энэ нь дэлгэцийн агуулгыг уншихгүй, товчлуур дарахыг хаана ч илгээдэггүй.</string>
     <string name="remote_open_accessibility">Хандалтын тохиргоог нээнэ үү</string>

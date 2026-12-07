@@ -59,6 +59,13 @@
     <string name="remote_enable">रिमोट बटन मैपिंग सक्षम करें</string>
     <string name="remote_disable_confirm">रिमोट बटन मैपिंग को अक्षम करने से सभी निर्दिष्ट क्रियाएं साफ़ हो जाती हैं। जारी रखना?</string>
     <string name="remote_disable_clear">मैपिंग अक्षम और साफ़ करें</string>
+    <string name="remote_companion_required">सिस्टम-वाइड रिमोट बटन मैपिंग के लिए Couchy remote buttons साथी की आवश्यकता होती है। जारी रखने के लिए इसे डाउनलोड और इंस्टॉल करें।</string>
+    <string name="remote_companion_download">साथी डाउनलोड करें</string>
+    <string name="remote_companion_manual">इस बिल्ड के समान कुंजी के साथ हस्ताक्षरित Couchy remote buttons साथी स्थापित करें, फिर यहां वापस आएं।</string>
+    <string name="remote_companion_app_info">साथी ऐप की जानकारी खोलें</string>
+    <string name="remote_companion_restricted">यदि Android सेवा को अवरुद्ध करता है, तो ऐप जानकारी में Couchy remote buttons खोलें और यदि आपका टीवी इसे प्रदान करता है तो प्रतिबंधित सेटिंग्स की अनुमति दें। फिर एक्सेसिबिलिटी में Couchy remote buttons को इनेबल करें।</string>
+    <string name="remote_companion_update_available">%1$s %2$s इंस्टाल करने के लिए तैयार है। डाउनलोड आकार: %3$s.</string>
+    <string name="remote_companion_downloading">साथी डाउनलोड हो रहा है...</string>
     <string name="remote_access_title">Couchy रिमोट बटन</string>
     <string name="remote_access_description">Couchy रिमोट बटन का पता लगाने और आपके द्वारा निर्दिष्ट शॉर्टकट चलाने के लिए एक्सेसिबिलिटी का उपयोग करता है, भले ही कोई अन्य ऐप खुला हो। यह स्क्रीन सामग्री को नहीं पढ़ता है या कुंजी दबाने को कहीं भी नहीं भेजता है।</string>
     <string name="remote_open_accessibility">एक्सेसिबिलिटी सेटिंग्स खोलें</string>

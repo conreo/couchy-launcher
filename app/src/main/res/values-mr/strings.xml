@@ -59,6 +59,13 @@
     <string name="remote_enable">रिमोट बटण मॅपिंग सक्षम करा</string>
     <string name="remote_disable_confirm">रिमोट बटण मॅपिंग अक्षम केल्याने नियुक्त केलेल्या सर्व क्रिया साफ होतात. सुरू ठेवायचे?</string>
     <string name="remote_disable_clear">मॅपिंग अक्षम करा आणि साफ करा</string>
+    <string name="remote_companion_required">सिस्टम-व्यापी रिमोट बटण मॅपिंगसाठी Couchy remote buttons सहचर आवश्यक आहे. सुरू ठेवण्यासाठी ते डाउनलोड आणि स्थापित करा.</string>
+    <string name="remote_companion_download">साथीदार डाउनलोड करा</string>
+    <string name="remote_companion_manual">या बिल्डच्या समान की सह स्वाक्षरी केलेला Couchy remote buttons सहचर स्थापित करा, नंतर येथे परत या.</string>
+    <string name="remote_companion_app_info">सहचर ॲप माहिती उघडा</string>
+    <string name="remote_companion_restricted">Android सेवा अवरोधित करत असल्यास, ॲप माहितीमध्ये Couchy remote buttons उघडा आणि तुमचा टीव्ही ऑफर करत असल्यास प्रतिबंधित सेटिंग्जला अनुमती द्या. त्यानंतर प्रवेशयोग्यतेमध्ये Couchy remote buttons सक्षम करा.</string>
+    <string name="remote_companion_update_available">%1$s %2$s स्थापित करण्यासाठी तयार आहे. डाउनलोड आकार: %3$s.</string>
+    <string name="remote_companion_downloading">सहचर डाउनलोड करत आहे...</string>
     <string name="remote_access_title">Couchy रिमोट बटणे</string>
     <string name="remote_access_description">Couchy रिमोट बटणे शोधण्यासाठी आणि तुम्ही नियुक्त केलेले शॉर्टकट चालवण्यासाठी प्रवेशयोग्यता वापरते, जरी दुसरे ॲप उघडे असले तरीही. हे स्क्रीन सामग्री वाचत नाही किंवा कुठेही की दाबत नाही.</string>
     <string name="remote_open_accessibility">प्रवेशयोग्यता सेटिंग्ज उघडा</string>

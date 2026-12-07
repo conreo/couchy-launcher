@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktiveer afstandbeheerknoppie-kartering</string>
     <string name="remote_disable_confirm">As u afstandknoppie-kartering deaktiveer, word alle toegewysde handelinge uitgevee. Gaan voort?</string>
     <string name="remote_disable_clear">Deaktiveer en maak kaarte skoon</string>
+    <string name="remote_companion_required">Stelselwye afstandbeheerknoppie-kartering vereis die Couchy remote buttons-metgesel. Laai dit af en installeer dit om voort te gaan.</string>
+    <string name="remote_companion_download">Laai metgesel af</string>
+    <string name="remote_companion_manual">Installeer die Couchy remote buttons-metgesel onderteken met dieselfde sleutel as hierdie bou, en keer dan terug hierheen.</string>
+    <string name="remote_companion_app_info">Maak metgeselprograminligting oop</string>
+    <string name="remote_companion_restricted">As Android die diens blokkeer, maak Couchy remote buttons oop in App-inligting en laat beperkte instellings toe as jou TV dit bied. Aktiveer dan Couchy remote buttons in Toeganklikheid.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is gereed om te installeer. Aflaai grootte: %3$s.</string>
+    <string name="remote_companion_downloading">Laai tans metgesel af …</string>
     <string name="remote_access_title">Couchy afstandbeheerknoppies</string>
     <string name="remote_access_description">Couchy gebruik Toeganklikheid om afstandbeheerknoppies op te spoor en die kortpaaie wat jy toewys, te laat loop, selfs terwyl \'n ander toepassing oop is. Dit lees nie skerminhoud of stuur nêrens sleuteldruk nie.</string>
     <string name="remote_open_accessibility">Maak toeganklikheidinstellings oop</string>

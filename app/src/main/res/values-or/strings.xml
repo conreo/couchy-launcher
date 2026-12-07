@@ -59,6 +59,13 @@
     <string name="remote_enable">ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="remote_disable_confirm">ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ଅକ୍ଷମ କରିବା ଦ୍ assigned ାରା ଦିଆଯାଇଥିବା ସମସ୍ତ କାର୍ଯ୍ୟ ସଫା ହୁଏ | ଜାରି ରଖନ୍ତୁ?</string>
     <string name="remote_disable_clear">ମ୍ୟାପିଂ ଅକ୍ଷମ କରନ୍ତୁ ଏବଂ ସଫା କରନ୍ତୁ |</string>
+    <string name="remote_companion_required">ସିଷ୍ଟମ୍-ୱାଇଡ୍ ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ Couchy remote buttons ସାଥୀ ଆବଶ୍ୟକ କରେ | ଜାରି ରଖିବାକୁ ଏହାକୁ ଡାଉନଲୋଡ୍ ଏବଂ ସଂସ୍ଥାପନ କର |</string>
+    <string name="remote_companion_download">ସାଥୀ ଡାଉନଲୋଡ୍ କରନ୍ତୁ |</string>
+    <string name="remote_companion_manual">ଏହି ବିଲ୍ଡ ସହିତ ସମାନ ଚାବି ସହିତ ଦସ୍ତଖତ ହୋଇଥିବା Couchy remote buttons ସାଥୀ ସଂସ୍ଥାପନ କରନ୍ତୁ, ତାପରେ ଏଠାକୁ ଫେରନ୍ତୁ |</string>
+    <string name="remote_companion_app_info">ସାଥୀ ଆପ୍ ସୂଚନା ଖୋଲନ୍ତୁ |</string>
+    <string name="remote_companion_restricted">ଯଦି Android ସେବାକୁ ଅବରୋଧ କରେ, ଆପ୍ ସୂଚନାରେ Couchy remote buttons ଖୋଲନ୍ତୁ ଏବଂ ଯଦି ଆପଣଙ୍କର ଟିଭି ଏହା ପ୍ରଦାନ କରେ ତେବେ ସୀମିତ ସେଟିଂକୁ ଅନୁମତି ଦିଅନ୍ତୁ | ତାପରେ ଆକ୍ସେସିବିଲିଟିରେ Couchy remote buttons ସକ୍ଷମ କରନ୍ତୁ |</string>
+    <string name="remote_companion_update_available">%1$s %2$s ସଂସ୍ଥାପନ ପାଇଁ ପ୍ରସ୍ତୁତ | ଡାଉନଲୋଡ୍ ଆକାର: %3$s |</string>
+    <string name="remote_companion_downloading">ସାଥୀ ଡାଉନଲୋଡ୍…</string>
     <string name="remote_access_title">Couchy ସୁଦୂର ବଟନଗୁଡ଼ିକ |</string>
     <string name="remote_access_description">ଅନ୍ୟ ଏକ ଆପ୍ ଖୋଲା ଥିବାବେଳେ, Couchy ସୁଦୂର ବଟନ୍ଗୁଡ଼ିକୁ ଚିହ୍ନଟ କରିବା ଏବଂ ଆପଣ ନ୍ୟସ୍ତ ହୋଇଥିବା ସର୍ଟକଟ୍ ଚଲାଇବା ପାଇଁ ଆକ୍ସେସିବିଲିଟି ବ୍ୟବହାର କରେ | ଏହା ସ୍କ୍ରିନ୍ ବିଷୟବସ୍ତୁ ପ read େ ନାହିଁ କିମ୍ବା କ press ଣସି ସ୍ଥାନରେ କି ପ୍ରେସ୍ ପଠାଏ ନାହିଁ |</string>
     <string name="remote_open_accessibility">ଆକ୍ସେସିବିଲିଟି ସେଟିଂସମୂହ ଖୋଲନ୍ତୁ |</string>

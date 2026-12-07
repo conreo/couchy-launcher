@@ -59,6 +59,13 @@
     <string name="remote_enable">Активиране на картографиране на дистанционни бутони</string>
     <string name="remote_disable_confirm">Деактивирането на картографирането на дистанционни бутони изчиства всички присвоени действия. Продължаване?</string>
     <string name="remote_disable_clear">Деактивирайте и изчистете съпоставянията</string>
+    <string name="remote_companion_required">Картографирането на дистанционни бутони за цялата система изисква придружителя Couchy remote buttons. Изтеглете и го инсталирайте, за да продължите.</string>
+    <string name="remote_companion_download">Изтегляне на придружител</string>
+    <string name="remote_companion_manual">Инсталирайте придружителя Couchy remote buttons, подписан със същия ключ като тази компилация, след което се върнете тук.</string>
+    <string name="remote_companion_app_info">Отворете информацията за придружаващото приложение</string>
+    <string name="remote_companion_restricted">Ако Android блокира услугата, отворете Couchy remote buttons в информация за приложението и разрешете ограничени настройки, ако вашият телевизор ги предлага. След това активирайте Couchy remote buttons в Достъпност.</string>
+    <string name="remote_companion_update_available">%1$s %2$s е готов за инсталиране. Размер за изтегляне: %3$s.</string>
+    <string name="remote_companion_downloading">Изтегля се придружител...</string>
     <string name="remote_access_title">Couchy дистанционни бутони</string>
     <string name="remote_access_description">Couchy използва Достъпност, за да открие дистанционни бутони и да изпълни преките пътища, които задавате, дори когато е отворено друго приложение. Той не чете съдържанието на екрана и не изпраща натискания на клавиши навсякъде.</string>
     <string name="remote_open_accessibility">Отворете настройките за достъпност</string>

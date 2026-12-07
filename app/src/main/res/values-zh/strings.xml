@@ -59,6 +59,13 @@
     <string name="remote_enable">启用遥控器按键映射</string>
     <string name="remote_disable_confirm">关闭遥控器按键映射将清除所有已分配的操作。是否继续？</string>
     <string name="remote_disable_clear">禁用和清除映射</string>
+    <string name="remote_companion_required">系统范围的远程按钮映射需要 Couchy remote buttons 配套产品。下载并安装它以继续。</string>
+    <string name="remote_companion_download">下载伴侣</string>
+    <string name="remote_companion_manual">安装使用与此版本相同的密钥签名的 Couchy remote buttons 配套软件，然后返回此处。</string>
+    <string name="remote_companion_app_info">打开配套应用程序信息</string>
+    <string name="remote_companion_restricted">如果 Android 阻止该服务，请在应用程序信息中打开 Couchy remote buttons 并允许受限设置（如果您的电视提供）。然后在辅助功能中启用Couchy remote buttons。</string>
+    <string name="remote_companion_update_available">%1$s %2$s 已准备好安装。下载大小：%3$s。</string>
+    <string name="remote_companion_downloading">正在下载伴侣...</string>
     <string name="remote_access_title">Couchy 远程按钮</string>
     <string name="remote_access_description">Couchy 使用辅助功能来检测远程按钮并运行您分配的快捷方式，即使在另一个应用程序打开时也是如此。它不会读取屏幕内容或在任何地方发送按键。</string>
     <string name="remote_open_accessibility">打开辅助功能设置</string>

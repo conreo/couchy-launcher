@@ -59,6 +59,13 @@
     <string name="remote_enable">Távirányító gomb leképezés engedélyezése</string>
     <string name="remote_disable_confirm">A távoli gombok hozzárendelésének letiltása törli az összes hozzárendelt műveletet. Folytatja?</string>
     <string name="remote_disable_clear">Leképezések letiltása és törlése</string>
+    <string name="remote_companion_required">A rendszerszintű távvezérlőgomb-leképezéshez a Couchy remote buttons kiegészítő szükséges. Töltse le és telepítse a folytatáshoz.</string>
+    <string name="remote_companion_download">Letöltési társ</string>
+    <string name="remote_companion_manual">Telepítse a Couchy remote buttons kiegészítőt, amely ugyanazzal a kulccsal van aláírva, mint ez a build, majd térjen vissza ide.</string>
+    <string name="remote_companion_app_info">Nyissa meg a kísérőalkalmazás adatait</string>
+    <string name="remote_companion_restricted">Ha a Android blokkolja a szolgáltatást, nyissa meg a Couchy remote buttons elemet az Alkalmazásinformációkban, és engedélyezze a korlátozott beállításokat, ha a TV-je ezt kínálja. Ezután engedélyezze a Couchy remote buttons-t a Kisegítő lehetőségek között.</string>
+    <string name="remote_companion_update_available">%1$s A %2$s telepítésre kész. Letöltés mérete: %3$s.</string>
+    <string name="remote_companion_downloading">Társ letöltése…</string>
     <string name="remote_access_title">Couchy távirányító gombok</string>
     <string name="remote_access_description">A Couchy a Kisegítő lehetőségeket használja a távoli gombok észlelésére és a hozzárendelt parancsikonok futtatására, még akkor is, ha egy másik alkalmazás nyitva van. Nem olvassa be a képernyő tartalmát, és nem küld gombnyomásokat sehova.</string>
     <string name="remote_open_accessibility">Nyissa meg a Kisegítő lehetőségek beállításait</string>

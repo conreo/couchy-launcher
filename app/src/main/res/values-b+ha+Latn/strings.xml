@@ -59,6 +59,13 @@
     <string name="remote_enable">Kunna taswirar maɓallin nesa</string>
     <string name="remote_disable_confirm">Kashe taswirar maɓallin nesa yana share duk ayyukan da aka sanya. Ci gaba?</string>
     <string name="remote_disable_clear">Kashe kuma share taswira</string>
+    <string name="remote_companion_required">Taswirar maɓallin nesa mai faɗin tsarin yana buƙatar abokin Couchy remote buttons. Zazzage kuma shigar da shi don ci gaba.</string>
+    <string name="remote_companion_download">Zazzage abokin tarayya</string>
+    <string name="remote_companion_manual">Sanya abokin Couchy remote buttons da aka sanya hannu tare da maɓalli iri ɗaya da wannan ginin, sannan komawa nan.</string>
+    <string name="remote_companion_app_info">Buɗe bayanan ƙa\'idar abokin aiki</string>
+    <string name="remote_companion_restricted">Idan Android ya toshe sabis ɗin, buɗe Couchy remote buttons a cikin bayanan App kuma ba da izinin ƙuntataccen saituna idan TV ɗin ku ya ba da shi. Sannan kunna Couchy remote buttons a cikin Dama.</string>
+    <string name="remote_companion_update_available">%1$s %2$s yana shirye don shigarwa. Girman saukewa: %3$s.</string>
+    <string name="remote_companion_downloading">Ana saukewa abokin aiki…</string>
     <string name="remote_access_title">Couchy maɓallan nesa</string>
     <string name="remote_access_description">Couchy yana amfani da Dama don gano maɓallan nesa da gudanar da gajerun hanyoyin da kuka sanya, koda yayin da wani app ke buɗe. Baya karanta abun ciki na allo ko aika latsa maɓalli a ko\'ina.</string>
     <string name="remote_open_accessibility">Buɗe Saitunan Dama</string>

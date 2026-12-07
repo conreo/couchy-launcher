@@ -59,6 +59,13 @@
     <string name="remote_enable">Ενεργοποίηση απομακρυσμένης αντιστοίχισης κουμπιών</string>
     <string name="remote_disable_confirm">Η απενεργοποίηση της απομακρυσμένης αντιστοίχισης κουμπιών διαγράφει όλες τις ενέργειες που έχουν εκχωρηθεί. Συνεχίζω;</string>
     <string name="remote_disable_clear">Απενεργοποιήστε και διαγράψτε τις αντιστοιχίσεις</string>
+    <string name="remote_companion_required">Η αντιστοίχιση απομακρυσμένου κουμπιού σε όλο το σύστημα απαιτεί το συνοδευτικό Couchy remote buttons. Κάντε λήψη και εγκαταστήστε το για να συνεχίσετε.</string>
+    <string name="remote_companion_download">Λήψη συνοδευτικού</string>
+    <string name="remote_companion_manual">Εγκαταστήστε το συνοδευτικό Couchy remote buttons υπογεγραμμένο με το ίδιο κλειδί με αυτήν την έκδοση και, στη συνέχεια, επιστρέψτε εδώ.</string>
+    <string name="remote_companion_app_info">Ανοίξτε τις πληροφορίες συνοδευτικής εφαρμογής</string>
+    <string name="remote_companion_restricted">Εάν το Android μπλοκάρει την υπηρεσία, ανοίξτε το Couchy remote buttons στις Πληροφορίες εφαρμογής και επιτρέψτε περιορισμένες ρυθμίσεις εάν το προσφέρει η τηλεόρασή σας. Στη συνέχεια, ενεργοποιήστε το Couchy remote buttons στην Προσβασιμότητα.</string>
+    <string name="remote_companion_update_available">%1$s Το %2$s είναι έτοιμο για εγκατάσταση. Μέγεθος λήψης: %3$s.</string>
+    <string name="remote_companion_downloading">Λήψη συνοδευτικού…</string>
     <string name="remote_access_title">Κουμπιά τηλεχειριστηρίου Couchy</string>
     <string name="remote_access_description">Το Couchy χρησιμοποιεί την Προσβασιμότητα για να ανιχνεύσει κουμπιά απομακρυσμένου και να εκτελέσει τις συντομεύσεις που εκχωρείτε, ακόμη και όταν μια άλλη εφαρμογή είναι ανοιχτή. Δεν διαβάζει περιεχόμενο οθόνης ούτε στέλνει πατήματα πλήκτρων πουθενά.</string>
     <string name="remote_open_accessibility">Ανοίξτε τις ρυθμίσεις προσβασιμότητας</string>

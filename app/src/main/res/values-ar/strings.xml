@@ -59,6 +59,13 @@
     <string name="remote_enable">تفعيل تعيين أزرار جهاز التحكم</string>
     <string name="remote_disable_confirm">سيؤدي إيقاف تعيين أزرار جهاز التحكم إلى حذف جميع الإجراءات المعيّنة. هل تريد المتابعة؟</string>
     <string name="remote_disable_clear">تعطيل ومسح التعيينات</string>
+    <string name="remote_companion_required">يتطلب تعيين الأزرار البعيدة على مستوى النظام وجود رفيق Couchy remote buttons. قم بتنزيله وتثبيته للمتابعة.</string>
+    <string name="remote_companion_download">تحميل رفيق</string>
+    <string name="remote_companion_manual">قم بتثبيت رفيق Couchy remote buttons الموقع بنفس مفتاح هذا الإصدار، ثم ارجع هنا.</string>
+    <string name="remote_companion_app_info">افتح معلومات التطبيق المصاحب</string>
+    <string name="remote_companion_restricted">إذا قام Android بحظر الخدمة، فافتح Couchy remote buttons في معلومات التطبيق واسمح بالإعدادات المقيدة إذا كان تلفزيونك يوفرها. ثم قم بتمكين Couchy remote buttons في إمكانية الوصول.</string>
+    <string name="remote_companion_update_available">%1$s %2$s جاهز للتثبيت. حجم التحميل: %3$s.</string>
+    <string name="remote_companion_downloading">جارٍ تنزيل الرفيق…</string>
     <string name="remote_access_title">أزرار جهاز التحكم في Couchy</string>
     <string name="remote_access_description">يستخدم Couchy خدمة تسهيل الاستخدام للتعرّف على ضغطات أزرار جهاز التحكم وتشغيل الاختصارات التي تعيّنها، حتى أثناء استخدام تطبيق آخر. لا يقرأ محتوى الشاشة ولا يرسل بيانات ضغطات الأزرار.</string>
     <string name="remote_open_accessibility">افتح إعدادات إمكانية الوصول</string>

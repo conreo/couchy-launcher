@@ -59,6 +59,13 @@
     <string name="remote_enable">Washa ramani ya kitufe cha mbali</string>
     <string name="remote_disable_confirm">Kuzima upangaji wa vitufe vya mbali hufuta vitendo vyote vilivyokabidhiwa. Ungependa kuendelea?</string>
     <string name="remote_disable_clear">Zima na ufute upangaji ramani</string>
+    <string name="remote_companion_required">Upangaji wa vitufe vya mbali vya mfumo mzima unahitaji mwenzi wa Couchy remote buttons. Pakua na uisakinishe ili kuendelea.</string>
+    <string name="remote_companion_download">Pakua mwenzi</string>
+    <string name="remote_companion_manual">Sakinisha mwenzi wa Couchy remote buttons uliotiwa saini na ufunguo sawa na muundo huu, kisha urudi hapa.</string>
+    <string name="remote_companion_app_info">Fungua maelezo ya programu shirikishi</string>
+    <string name="remote_companion_restricted">Android ikizuia huduma, fungua Couchy remote buttons katika maelezo ya Programu na uruhusu mipangilio iliyowekewa vikwazo ikiwa TV yako inatoa. Kisha uwashe Couchy remote buttons katika Ufikivu.</string>
+    <string name="remote_companion_update_available">%1$s %2$s iko tayari kusakinishwa. Ukubwa wa upakuaji: %3$s.</string>
+    <string name="remote_companion_downloading">Inapakua mwandani...</string>
     <string name="remote_access_title">Vifungo vya mbali vya Couchy</string>
     <string name="remote_access_description">Couchy hutumia Ufikivu kutambua vitufe vya mbali na kutumia njia za mkato unazokabidhi, hata programu nyingine ikiwa imefunguliwa. Haisomi maudhui ya skrini au kutuma mibonyezo ya vitufe popote.</string>
     <string name="remote_open_accessibility">Fungua mipangilio ya Ufikivu</string>

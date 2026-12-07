@@ -59,6 +59,13 @@
     <string name="remote_enable">Povolit mapování tlačítek dálkového ovládání</string>
     <string name="remote_disable_confirm">Zakázání mapování tlačítek dálkového ovládání vymaže všechny přiřazené akce. Pokračovat?</string>
     <string name="remote_disable_clear">Zakázat a vymazat mapování</string>
+    <string name="remote_companion_required">Mapování tlačítek dálkového ovládání v celém systému vyžaduje doprovod Couchy remote buttons. Pro pokračování si jej stáhněte a nainstalujte.</string>
+    <string name="remote_companion_download">Stáhnout společník</string>
+    <string name="remote_companion_manual">Nainstalujte doprovodný soubor Couchy remote buttons podepsaný stejným klíčem jako toto sestavení a poté se vraťte sem.</string>
+    <string name="remote_companion_app_info">Otevřete informace o doprovodné aplikaci</string>
+    <string name="remote_companion_restricted">Pokud Android službu blokuje, otevřete Couchy remote buttons v Info o aplikaci a povolte omezená nastavení, pokud to váš televizor nabízí. Poté v Usnadnění povolte Couchy remote buttons.</string>
+    <string name="remote_companion_update_available">%1$s %2$s je připraven k instalaci. Velikost ke stažení: %3$s.</string>
+    <string name="remote_companion_downloading">Stahování společníka…</string>
     <string name="remote_access_title">Tlačítka dálkového ovládání Couchy</string>
     <string name="remote_access_description">Couchy používá Usnadnění k detekci vzdálených tlačítek a spouštění zkratek, které přiřadíte, i když je otevřená jiná aplikace. Nečte obsah obrazovky ani nikam neodesílá stisknutí kláves.</string>
     <string name="remote_open_accessibility">Otevřete Nastavení usnadnění</string>

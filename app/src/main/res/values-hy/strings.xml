@@ -59,6 +59,13 @@
     <string name="remote_enable">Միացնել հեռակա կոճակի քարտեզագրումը</string>
     <string name="remote_disable_confirm">Հեռակառավարման կոճակի քարտեզագրումն անջատելը ջնջում է հանձնարարված բոլոր գործողությունները: Շարունակե՞լ</string>
     <string name="remote_disable_clear">Անջատել և մաքրել քարտեզագրումները</string>
+    <string name="remote_companion_required">Համակարգի ողջ տարածքում հեռակառավարվող կոճակի քարտեզագրման համար անհրաժեշտ է Couchy remote buttons ուղեկիցը: Ներբեռնեք և տեղադրեք այն շարունակելու համար:</string>
+    <string name="remote_companion_download">Ներբեռնեք ուղեկիցը</string>
+    <string name="remote_companion_manual">Տեղադրեք Couchy remote buttons ուղեկիցը, որը ստորագրված է նույն բանալիով, ինչ այս սարքը, ապա վերադարձեք այստեղ:</string>
+    <string name="remote_companion_app_info">Բացեք ուղեկից հավելվածի տվյալները</string>
+    <string name="remote_companion_restricted">Եթե Android-ն արգելափակում է ծառայությունը, բացեք Couchy remote buttons հավելվածի տեղեկություններում և թույլատրեք սահմանափակ կարգավորումներ, եթե ձեր հեռուստացույցն այն առաջարկում է: Այնուհետև միացրեք Couchy remote buttons-ը Մատչելիության մեջ:</string>
+    <string name="remote_companion_update_available">%1$s %2$s-ը պատրաստ է տեղադրման: Ներբեռնման չափը՝ %3$s:</string>
+    <string name="remote_companion_downloading">Ուղեկիցը ներբեռնվում է…</string>
     <string name="remote_access_title">Couchy հեռակառավարման կոճակներ</string>
     <string name="remote_access_description">Couchy-ն օգտագործում է Մատչելիությունը՝ հայտնաբերելու հեռակառավարման կոճակները և գործարկելու ձեր նշանակած դյուրանցումները, նույնիսկ երբ մեկ այլ հավելված բաց է: Այն չի կարդում էկրանի բովանդակությունը և ոչ մի տեղ չի ուղարկում ստեղնաշարի սեղմումներ:</string>
     <string name="remote_open_accessibility">Բացեք Մատչելիության կարգավորումները</string>

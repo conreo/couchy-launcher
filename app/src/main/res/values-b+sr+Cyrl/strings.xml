@@ -59,6 +59,13 @@
     <string name="remote_enable">Омогућите мапирање даљинског дугмета</string>
     <string name="remote_disable_confirm">Онемогућавање мапирања даљинског дугмета брише све додељене радње. Наставити?</string>
     <string name="remote_disable_clear">Онемогућите и обришите мапирања</string>
+    <string name="remote_companion_required">За мапирање даљинских тастера у целом систему потребан је пратилац Couchy remote buttons. Преузмите и инсталирајте га да бисте наставили.</string>
+    <string name="remote_companion_download">Довнлоад цомпанион</string>
+    <string name="remote_companion_manual">Инсталирајте пратилац Couchy remote buttons потписан истим кључем као и ова верзија, а затим се вратите овде.</string>
+    <string name="remote_companion_app_info">Отворите информације о пратећој апликацији</string>
+    <string name="remote_companion_restricted">Ако Android блокира услугу, отворите Couchy remote buttons у Информације о апликацији и дозволите ограничена подешавања ако ваш ТВ то нуди. Затим омогућите Couchy remote buttons у Приступачност.</string>
+    <string name="remote_companion_update_available">%1$s %2$s је спреман за инсталацију. Величина преузимања: %3$s.</string>
+    <string name="remote_companion_downloading">Преузимање пратећег садржаја…</string>
     <string name="remote_access_title">Couchy даљински тастери</string>
     <string name="remote_access_description">Couchy користи Приступачност за откривање даљинских дугмади и покретање пречица које доделите, чак и док је друга апликација отворена. Не чита садржај са екрана нити никуда шаље притиске на тастере.</string>
     <string name="remote_open_accessibility">Отворите подешавања приступачности</string>

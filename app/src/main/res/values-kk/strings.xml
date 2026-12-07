@@ -59,6 +59,13 @@
     <string name="remote_enable">Қашықтағы түймені салыстыруды қосыңыз</string>
     <string name="remote_disable_confirm">Қашықтағы түймені салыстыруды өшіру барлық тағайындалған әрекеттерді жояды. Жалғастыру керек пе?</string>
     <string name="remote_disable_clear">Салыстыруларды өшіру және тазалау</string>
+    <string name="remote_companion_required">Жүйе бойынша қашықтан басқару түймелерін салыстыру Couchy remote buttons серіктесін қажет етеді. Жалғастыру үшін жүктеп алып, орнатыңыз.</string>
+    <string name="remote_companion_download">Серіктесті жүктеп алыңыз</string>
+    <string name="remote_companion_manual">Осы құрастырумен бірдей кілтпен қол қойылған Couchy remote buttons серіктесін орнатыңыз, содан кейін осы жерге оралыңыз.</string>
+    <string name="remote_companion_app_info">Серіктес қолданба туралы ақпаратты ашыңыз</string>
+    <string name="remote_companion_restricted">Егер Android қызметті блоктаса, қолданба ақпаратында Couchy remote buttons ашыңыз және теледидар оны ұсынса, шектеулі параметрлерге рұқсат беріңіз. Содан кейін Арнайы мүмкіндіктерде Couchy remote buttons қосыңыз.</string>
+    <string name="remote_companion_update_available">%1$s %2$s орнатуға дайын. Жүктеп алу өлшемі: %3$s.</string>
+    <string name="remote_companion_downloading">Серіктес жүктеп алынуда…</string>
     <string name="remote_access_title">Couchy қашықтан басқару түймелері</string>
     <string name="remote_access_description">Couchy қашықтағы түймелерді анықтау және басқа қолданба ашық болса да тағайындалған таңбашаларды іске қосу үшін арнайы мүмкіндіктерді пайдаланады. Ол экран мазмұнын оқымайды немесе пернелерді басқа жерге жібермейді.</string>
     <string name="remote_open_accessibility">Арнайы мүмкіндіктер параметрлерін ашыңыз</string>

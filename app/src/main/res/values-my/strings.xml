@@ -59,6 +59,13 @@
     <string name="remote_enable">အဝေးထိန်းခလုတ် မြေပုံဆွဲခြင်းကို ဖွင့်ပါ။</string>
     <string name="remote_disable_confirm">အဝေးထိန်းခလုတ် မြေပုံဆွဲခြင်းကို ပိတ်ခြင်းသည် သတ်မှတ်ထားသော လုပ်ဆောင်ချက်များအားလုံးကို ရှင်းလင်းစေသည်။ ဆက်မလား။</string>
     <string name="remote_disable_clear">မြေပုံများကို ပိတ်ပြီး ရှင်းလင်းပါ။</string>
+    <string name="remote_companion_required">စနစ်တစ်ခုလုံး အဝေးထိန်းခလုတ်ကို ပုံဖော်ရာတွင် Couchy remote buttons အဖော် လိုအပ်သည်။ ဆက်လုပ်ရန် ဒေါင်းလုဒ်လုပ်ပြီး ထည့်သွင်းပါ။</string>
+    <string name="remote_companion_download">အဖော်ကို ဒေါင်းလုဒ်လုပ်ပါ။</string>
+    <string name="remote_companion_manual">ဤတည်ဆောက်မှုကဲ့သို့တူညီသောသော့ဖြင့် ရေးထိုးထားသော Couchy remote buttons အဖော်ကို ထည့်သွင်းပါ၊ ထို့နောက် ဤနေရာတွင် ပြန်ပါ။</string>
+    <string name="remote_companion_app_info">အဖော်အက်ပ်အချက်အလက်ကို ဖွင့်ပါ။</string>
+    <string name="remote_companion_restricted">Android ဝန်ဆောင်မှုကို ပိတ်ဆို့ပါက၊ အက်ပ်အချက်အလက်တွင် Couchy remote buttons ကိုဖွင့်ပြီး သင့် TV ကမ်းလှမ်းပါက ကန့်သတ်ဆက်တင်များကို ခွင့်ပြုပါ။ ထို့နောက် Accessibility တွင် Couchy remote buttons ကိုဖွင့်ပါ။</string>
+    <string name="remote_companion_update_available">%1$s %2$s တပ်ဆင်ရန် အသင့်ဖြစ်ပါပြီ။ ဒေါင်းလုဒ်အရွယ်အစား- %3$s။</string>
+    <string name="remote_companion_downloading">အဖော်ကို ဒေါင်းလုဒ်လုပ်နေသည်...</string>
     <string name="remote_access_title">Couchy အဝေးထိန်းခလုတ်များ</string>
     <string name="remote_access_description">Couchy သည် အခြားအက်ပ်ကိုဖွင့်ထားစဉ်တွင်ပင် အဝေးမှခလုတ်များကိုရှာဖွေရန်နှင့် သင်သတ်မှတ်ပေးထားသည့်ဖြတ်လမ်းများကိုဖွင့်ရန် Accessibility ကိုအသုံးပြုသည်။ ၎င်းသည် စခရင်အကြောင်းအရာကို ဖတ်ခြင်း သို့မဟုတ် ခလုတ်နှိပ်ခြင်းများကို မည်သည့်နေရာတွင်မျှ ပေးပို့ခြင်းမပြုပါ။</string>
     <string name="remote_open_accessibility">အများသုံးစွဲနိုင်မှု ဆက်တင်များကို ဖွင့်ပါ။</string>

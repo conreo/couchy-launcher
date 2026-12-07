@@ -59,6 +59,13 @@
     <string name="remote_enable">Omogoči preslikavo gumbov na daljavo</string>
     <string name="remote_disable_confirm">Če onemogočite preslikavo oddaljenih gumbov, počistite vsa dodeljena dejanja. Nadaljevati?</string>
     <string name="remote_disable_clear">Onemogoči in počisti preslikave</string>
+    <string name="remote_companion_required">Za preslikavo gumbov na daljavo v celotnem sistemu je potreben spremljevalec Couchy remote buttons. Za nadaljevanje ga prenesite in namestite.</string>
+    <string name="remote_companion_download">Prenesite spremljevalca</string>
+    <string name="remote_companion_manual">Namestite spremljevalca Couchy remote buttons, podpisanega z istim ključem kot ta zgradba, nato se vrnite sem.</string>
+    <string name="remote_companion_app_info">Odprite informacije o spremljevalni aplikaciji</string>
+    <string name="remote_companion_restricted">Če Android blokira storitev, odprite Couchy remote buttons v informacijah o aplikaciji in omogočite omejene nastavitve, če jih vaš TV ponuja. Nato omogočite Couchy remote buttons v Dostopnosti.</string>
+    <string name="remote_companion_update_available">%1$s %2$s je pripravljen za namestitev. Velikost prenosa: %3$s.</string>
+    <string name="remote_companion_downloading">Prenašanje spremljevalca …</string>
     <string name="remote_access_title">Couchy daljinski gumbi</string>
     <string name="remote_access_description">Couchy uporablja dostopnost za zaznavanje daljinskih gumbov in zagon bližnjic, ki jih dodelite, tudi ko je odprta druga aplikacija. Ne bere vsebine zaslona ali nikamor pošilja pritiskov tipk.</string>
     <string name="remote_open_accessibility">Odprite nastavitve dostopnosti</string>

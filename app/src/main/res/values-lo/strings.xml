@@ -59,6 +59,13 @@
     <string name="remote_enable">ເປີດໃຊ້ການສ້າງແຜນທີ່ປຸ່ມທາງໄກ</string>
     <string name="remote_disable_confirm">ການປິດການໃຊ້ງານການສ້າງແຜນທີ່ປຸ່ມທາງໄກຈະລຶບລ້າງການກະທຳທີ່ໄດ້ຮັບມອບໝາຍທັງໝົດ. ສືບຕໍ່?</string>
     <string name="remote_disable_clear">ປິດການນຳໃຊ້ ແລະລຶບແຜນທີ່</string>
+    <string name="remote_companion_required">ການສ້າງແຜນທີ່ປຸ່ມຣີໂໝດທົ່ວລະບົບຕ້ອງການຄູ່ Couchy remote buttons. ດາວໂຫລດແລະຕິດຕັ້ງມັນເພື່ອສືບຕໍ່.</string>
+    <string name="remote_companion_download">ດາວໂຫຼດຄູ່</string>
+    <string name="remote_companion_manual">ຕິດຕັ້ງຄູ່ Couchy remote buttons ທີ່ເຊັນດ້ວຍກະແຈດຽວກັນກັບການກໍ່ສ້າງນີ້, ຫຼັງຈາກນັ້ນກັບຄືນມາທີ່ນີ້.</string>
+    <string name="remote_companion_app_info">ເປີດຂໍ້ມູນແອັບຄູ່</string>
+    <string name="remote_companion_restricted">ຖ້າ Android ຂັດຂວາງການບໍລິການ, ເປີດ Couchy remote buttons ໃນຂໍ້ມູນແອັບຯແລະອະນຸຍາດໃຫ້ມີການຕັ້ງຄ່າທີ່ຈໍາກັດຖ້າໂທລະພາບຂອງທ່ານສະເຫນີມັນ. ຈາກນັ້ນເປີດໃຊ້ Couchy remote buttons ໃນການເຂົ້າເຖິງ.</string>
+    <string name="remote_companion_update_available">%1$s %2$s ພ້ອມຕິດຕັ້ງ. ຂະໜາດດາວໂຫລດ: %3$s.</string>
+    <string name="remote_companion_downloading">ກຳລັງດາວໂຫຼດຄູ່ຮ່ວມ…</string>
     <string name="remote_access_title">ປຸ່ມຣີໂມດ Couchy</string>
     <string name="remote_access_description">Couchy ໃຊ້ການຊ່ວຍເຂົ້າເຖິງເພື່ອກວດຫາປຸ່ມທາງໄກ ແລະເປີດໃຊ້ທາງລັດທີ່ທ່ານມອບໝາຍ, ເຖິງແມ່ນວ່າຈະເປີດແອັບອື່ນຢູ່ກໍຕາມ. ມັນ​ບໍ່​ໄດ້​ອ່ານ​ເນື້ອ​ໃນ​ຫນ້າ​ຈໍ​ຫຼື​ສົ່ງ​ກົດ​ປຸ່ມ​ໄປ​ທຸກ​ບ່ອນ​.</string>
     <string name="remote_open_accessibility">ເປີດການຕັ້ງຄ່າການຊ່ວຍເຂົ້າເຖິງ</string>
