@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Tani Fire TV ma daaha ka qaadayso bogga dejinta wakhti wakhti korontadu.</string>
     <string name="fire_tv_restart_path">Gudahayga Fire TV, dooro Dib u Bilow.</string>
     <string name="item_fire_tv_settings">Fire TV dejinta</string>
+    <string name="fire_companion_home_intro">Isticmaal saaxiibka Couchy si aad u furto Couchy marka aad riixdo Guriga kan Fire TV.</string>
+    <string name="fire_companion_required">Saaxiibka Couchy ayaa gacanta ku haya guriga iyo badhanka fogaanta. Ku rakib si aad u sii waddo</string>
+    <string name="fire_companion_access_help">Daar u geli Couchy remote buttons xagga Helitaanka Haddii goobta la heli waayo, isticmaal hagaha taleefanka.</string>
+    <string name="fire_companion_enable_failed">Ma beddeli karo goobta guriga Fire TV Hubi wehelka iyo oggolaanshaha gelitaankiisa.</string>
+    <string name="fire_companion_previous_service">Home on Fire wali waa daaran yahay. Demi dib u habaynta guriga ka hor inta aanad tijaabin saaxiibka Couchy.</string>
+    <string name="fire_companion_phone_qr">Koodhka QR ee hagaha taleefanka saaxiibka Couchy</string>
+    <string name="fire_companion_guide_title">Habaynta saaxiibka Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Deji saaxiibka Couchy</string>
+    <string name="fire_companion_guide_intro">Telefoonkaaga iyo Fire TV ku hay shabakad isku mid ah. U daa saaxir Couchy furan. Ku rakib saaxiibka Couchy oo shid Daar ADB Dejinta ka hor inta aanad bilaabin amarka.</string>
+    <string name="fire_companion_guide_finish">TV-ga, dooro Waa la sameeyay. Marka Couchy uu xaqiijiyo ogolaanshaha, dooro Isticmaal Couchy sida guriga.</string>
     <string name="fire_home_developer_steps">Haddii Ikhtiyaarada Horumarintu qarsoon yihiin, fur My Fire TV → About, door magaca aaladda, oo taabo OK todoba jeer.</string>
     <string name="fire_home_enable_adb">Daar ADB Dejinta</string>
     <string name="fire_home_adb_steps">Gudahayga Fire TV → Ikhtiyaarada Horumarinta, shid ADB Debugging, dabadeed taabo Back.</string>
