@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">この Fire TV では、電源タイムアウト設定ページは公開されていません。</string>
     <string name="fire_tv_restart_path">[私の Fire TV] で、[再起動] を選択します。</string>
     <string name="item_fire_tv_settings">Fire TV設定</string>
+    <string name="fire_companion_home_intro">Use the Couchy companion to open Couchy when you press Home on this Fire TV.</string>
+    <string name="fire_companion_required">The Couchy companion handles Home and remote button mapping. Install it to continue.</string>
+    <string name="fire_companion_access_help">Enable Couchy remote buttons in Accessibility. If the setting is unavailable, use the phone guide.</string>
+    <string name="fire_companion_enable_failed">Could not change the Fire TV Home setting. Check the companion and its Accessibility permission.</string>
+    <string name="fire_companion_previous_service">Home on Fire is still enabled. Turn off its Home redirect before testing the Couchy companion.</string>
+    <string name="fire_companion_phone_qr">QR code for the Couchy companion phone guide</string>
+    <string name="fire_companion_guide_title">Couchy companion setup · Fire TV</string>
+    <string name="fire_companion_guide_heading">Set up the Couchy companion</string>
+    <string name="fire_companion_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open. Install the Couchy companion and turn on ADB Debugging before running the command.</string>
+    <string name="fire_companion_guide_finish">On the TV, select Done. When Couchy verifies the permission, select Use Couchy as Home.</string>
     <string name="fire_home_developer_steps">開発者向けオプションが非表示になっている場合は、「My Fire TV」→「About」を開き、デバイス名を選択してOKを7回押します。</string>
     <string name="fire_home_enable_adb">ADB デバッグを有効にする</string>
     <string name="fire_home_adb_steps">[私の Fire TV → 開発者向けオプション] で、ADB デバッグをオンにして、[戻る] を押します。</string>
