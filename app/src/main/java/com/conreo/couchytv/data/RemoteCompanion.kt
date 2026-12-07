@@ -18,12 +18,17 @@ import kotlinx.coroutines.withContext
 internal object RemoteCompanion {
     const val PACKAGE = "com.conreo.couchytv.remote"
     private const val MIN_API_VERSION = 1L
-    private const val RELEASE = "https://github.com/dikodahan/couchy-launcher/releases/tag/remote-buttons-v1.0.1"
+    const val FIRE_HOME_VERSION = 3L
+    private const val LOCAL_TEST_APK = "couchy-companion-test.apk"
+    private const val RELEASE = "https://github.com/dikodahan/couchy-launcher/releases/tag/remote-buttons-v1.0.2"
     val download = RecommendedApp(
         "Couchy Launcher", "Couchy remote buttons",
-        "https://github.com/dikodahan/couchy-launcher/releases/download/remote-buttons-v1.0.1/Couchy-Remote-Buttons.apk",
+        "https://github.com/dikodahan/couchy-launcher/releases/download/remote-buttons-v1.0.2/Couchy-Remote-Buttons.apk",
     )
     fun downloads(context: Context) = RecommendedApps(context, RELEASE)
+
+    fun hasLocalTestApk(context: Context): Boolean =
+        context.assets.list("")?.contains(LOCAL_TEST_APK) == true
 
     val ACCESSIBILITY_COMPONENT = ComponentName(PACKAGE, "$PACKAGE.RemoteAccessibilityService")
 
@@ -43,14 +48,21 @@ internal object RemoteCompanion {
     }
 
     @Suppress("DEPRECATION")
-    suspend fun installer(context: Context, downloads: RecommendedApps): Intent = withContext(Dispatchers.IO) {
+    suspend fun installer(
+        context: Context,
+        downloads: RecommendedApps,
+        minimumVersion: Long,
+        localTestApk: Boolean,
+    ): Intent = withContext(Dispatchers.IO) {
         val directory = File(context.cacheDir, "remote-companion-install")
         if (!directory.isDirectory && !directory.mkdirs()) throw IOException("Missing companion APK cache")
         val candidate = File.createTempFile("companion-", ".apk", context.cacheDir)
         val apk = File(directory, "Couchy-Remote-Buttons.apk")
         val job = currentCoroutineContext()
         try {
-            ParcelFileDescriptor.AutoCloseInputStream(downloads.openCompletedApk(download)).use { input ->
+            val source = if (localTestApk) context.assets.open(LOCAL_TEST_APK)
+                else ParcelFileDescriptor.AutoCloseInputStream(downloads.openCompletedApk(download))
+            source.use { input ->
                 candidate.outputStream().use { output ->
                     val buffer = ByteArray(32 * 1024)
                     var remaining = 8 * 1024 * 1024
@@ -68,7 +80,7 @@ internal object RemoteCompanion {
             val archive = pm.getPackageArchiveInfo(candidate.path, PackageManager.GET_SIGNING_CERTIFICATES)
             val launcherSigners = pm.getPackageInfo(context.packageName, PackageManager.GET_SIGNING_CERTIFICATES)
                 .signerDigests()
-            if (archive?.packageName != PACKAGE || archive.longVersionCode < MIN_API_VERSION ||
+            if (archive?.packageName != PACKAGE || archive.longVersionCode < minimumVersion ||
                 launcherSigners.isEmpty() || archive.signerDigests() != launcherSigners
             ) throw IOException("Unverified Couchy companion APK")
             job.ensureActive()

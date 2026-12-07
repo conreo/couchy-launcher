@@ -1,11 +1,8 @@
 package com.conreo.couchytv.ui
 
 import android.content.Intent
-import android.net.Uri
 import android.provider.Settings
 import androidx.activity.compose.BackHandler
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -22,8 +19,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
@@ -33,27 +30,19 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import androidx.lifecycle.withResumed
 import androidx.tv.material3.Icon
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
-import com.conreo.couchytv.Actions
-import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.FireHomePhoneGuide
-import com.conreo.couchytv.data.LocalAdb
-import com.conreo.couchytv.data.RecommendedApps
-import com.conreo.couchytv.data.RecommendedDownload
-import java.io.IOException
+import com.conreo.couchytv.data.remoteAccessibilityEnabled
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import kotlinx.coroutines.withTimeout
 
 @Composable
 internal fun FireHomeSetup(
@@ -66,201 +55,141 @@ internal fun FireHomeSetup(
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     val scope = rememberCoroutineScope()
-    val entry = FireHome.companion
-    val inAppInstall = BuildConfig.GITHUB_UPDATES && !BuildConfig.DEBUG
-    val downloads = remember(context) { RecommendedApps(context, FireHome.RELEASES) }
-    var installed by remember(context) { mutableStateOf(Actions.isInstalled(context, FireHome.PACKAGE)) }
-    var official by remember(context) { mutableStateOf(installed && FireHome.isOfficial(context)) }
-    var granted by remember(context) { mutableStateOf(official && FireHome.hasGrant(context)) }
-    var debugging by remember { mutableStateOf<Boolean?>(null) }
-    var waitingForInstallPermission by rememberSaveable { mutableStateOf(false) }
-    var installing by rememberSaveable { mutableStateOf(false) }
-    var granting by remember { mutableStateOf(false) }
+    val nativeAccessibility = remember(context) {
+        Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS).resolveActivity(context.packageManager)
+            ?.className?.endsWith("CTSDummyIntentHandler") == false
+    }
+    var installed by remember(context) { mutableStateOf(FireHome.hasCompanion(context)) }
+    var accessible by remember(context) { mutableStateOf(remoteAccessibilityEnabled(context)) }
+    var granted by remember(context) { mutableStateOf(FireHome.hasGrant(context)) }
+    var active by remember(context) { mutableStateOf(FireHome.isActive(context)) }
+    var oldService by remember(context) { mutableStateOf(FireHome.oldServiceEnabled(context)) }
+    var install by rememberSaveable { mutableStateOf(false) }
+    var adbSetup by rememberSaveable { mutableStateOf(false) }
     var phoneStep by rememberSaveable { mutableStateOf(false) }
+    var busy by remember { mutableStateOf(false) }
     var message by rememberSaveable { mutableStateOf<Int?>(null) }
-    val busy = saving || installing || granting
 
     LaunchedEffect(context, lifecycle) {
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             while (true) {
-                installed = Actions.isInstalled(context, FireHome.PACKAGE)
-                official = installed && FireHome.isOfficial(context)
-                granted = official && FireHome.hasGrant(context)
-                debugging = LocalAdb.isNetworkDebuggingAvailable()
-                if (official && !granted && debugging == true) phoneStep = true
-                if (waitingForInstallPermission && context.packageManager.canRequestPackageInstalls()) {
-                    waitingForInstallPermission = false
-                    if (!installed) {
-                        message = null
-                        installing = true
-                    }
-                }
-                delay(1_500)
+                installed = FireHome.hasCompanion(context)
+                accessible = remoteAccessibilityEnabled(context)
+                granted = FireHome.hasGrant(context)
+                active = FireHome.isActive(context)
+                oldService = FireHome.oldServiceEnabled(context)
+                delay(750)
             }
         }
     }
-
-    val allowInstalls = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
-        // Fire OS may recreate Couchy before delivering the result. The resume check
-        // handles permission changes even when the settings activity returns early.
-    }
-    LaunchedEffect(installing) {
-        if (!installing) return@LaunchedEffect
-        try {
-            downloads.enqueue(entry, appSpecific = true)
-            withTimeout(120_000) {
-                var state = downloads.downloads(listOf(entry))[entry.key]
-                while (state is RecommendedDownload.Active) {
-                    delay(350)
-                    state = downloads.downloads(listOf(entry))[entry.key]
-                }
-                if (state != RecommendedDownload.Ready) throw IOException("Home on Fire download failed")
-            }
-            val installer = FireHome.installer(context, downloads)
-            lifecycle.withResumed {
-                if (!Actions.isInstalled(context, FireHome.PACKAGE)) context.startActivity(installer)
-            }
-        } catch (_: TimeoutCancellationException) {
-            message = R.string.recommended_download_failed
-        } catch (cancelled: CancellationException) {
-            throw cancelled
-        } catch (error: Exception) {
-            BetaDiagnostics.failure("Home on Fire download or install", error)
-            message = if (error is IOException) R.string.recommended_download_failed else R.string.toast_cannot_open
-        } finally {
-            installing = false
+    fun activate() {
+        busy = true
+        message = null
+        scope.launch {
+            try {
+                if (withContext(Dispatchers.IO) { FireHome.setActive(context, true) }) onDone()
+                else message = R.string.fire_companion_enable_failed
+            } finally { busy = false }
         }
     }
 
-    BackHandler { if (!busy) onBack() }
-    if (official && phoneStep && (debugging == true || granted)) {
+    BackHandler(enabled = !install) {
+        if (!busy && !saving) {
+            if (phoneStep) { phoneStep = false; message = null }
+            else if (adbSetup) adbSetup = false
+            else onBack()
+        }
+    }
+    if (install) {
+        RemoteCompanionInstall(
+            onInstalled = { installed = true; install = false },
+            onDismiss = { install = false },
+            fireHome = true,
+        )
+    }
+    if (installed && phoneStep) {
         FireHomePhoneStep(
-            granting = granting,
+            granting = busy,
             message = message,
-            showLocalGrant = !granted,
-            onLocalGrant = {
-                message = null
-                granting = true
-                scope.launch {
-                    try {
-                        if (FireHome.grant(context)) granted = true
-                        else message = R.string.fire_home_grant_failed
-                    } catch (_: TimeoutCancellationException) {
-                        message = R.string.fire_home_adb_external
-                    } catch (cancelled: CancellationException) {
-                        throw cancelled
-                    } catch (error: IOException) {
-                        BetaDiagnostics.failure("Home on Fire grant ADB", error)
-                        message = R.string.fire_home_adb_external
-                    } catch (error: Exception) {
-                        BetaDiagnostics.failure("Home on Fire permission grant", error)
-                        message = R.string.fire_home_grant_failed
-                    } finally {
-                        granting = false
-                    }
-                }
-            },
             onConfirm = {
-                granted = FireHome.isOfficial(context) && FireHome.hasGrant(context)
-                if (granted) {
+                if (FireHome.hasGrant(context) || remoteAccessibilityEnabled(context)) {
+                    granted = FireHome.hasGrant(context)
                     phoneStep = false
+                    adbSetup = false
                     message = null
-                } else {
-                    message = R.string.fire_home_grant_pending
-                }
+                } else message = R.string.fire_home_grant_pending
             },
             onSkip = onSkip,
-            onBack = onBack,
+            onBack = { phoneStep = false; message = null },
         )
         return
     }
-    val showDebugSteps = !granted && debugging == false
-    val focus = key(showDebugSteps, installed, granted) { initialFocus() }
-    if (showDebugSteps) {
-        SettingsItem(
-            onClick = { openSettings(Settings.ACTION_DEVICE_INFO_SETTINGS) },
-            enabled = !busy,
+    val focus = key(installed, accessible || granted, adbSetup) { initialFocus() }
+    Text(stringResource(R.string.fire_companion_home_intro), color = Color.White)
+    when {
+        !installed -> SettingsItem(
+            onClick = { install = true },
+            enabled = !saving,
             modifier = Modifier.focusRequester(focus),
-            headlineContent = { Text(stringResource(R.string.wizard_developer_options)) },
-            supportingContent = { Text(stringResource(R.string.fire_home_developer_steps)) },
-            leadingContent = { Icon(AppIcons.Info, null) },
-        )
-        SettingsItem(
-            onClick = { openSettings(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
-            enabled = !busy,
-            headlineContent = { Text(stringResource(R.string.fire_home_enable_adb)) },
-            supportingContent = { Text(stringResource(R.string.fire_home_adb_steps)) },
-            leadingContent = { Icon(AppIcons.Gear, null) },
-        )
-    }
-    if (!installed) {
-        SettingsItem(
-            onClick = {
-                message = null
-                if (!inAppInstall) {
-                    runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(FireHome.RELEASES))) }
-                        .onFailure { message = R.string.toast_cannot_open }
-                } else if (context.packageManager.canRequestPackageInstalls()) {
-                    waitingForInstallPermission = false
-                    installing = true
-                } else {
-                    val unknownSources = Intent(
-                        Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:${context.packageName}"),
-                    )
-                    val developerSettings = Actions.settingsIntents(context, Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
-                    message = R.string.fire_home_allow_install
-                    waitingForInstallPermission = true
-                    val opened = (listOf(unknownSources) + developerSettings).any { intent ->
-                        runCatching { allowInstalls.launch(intent) }.isSuccess
-                    }
-                    if (!opened) waitingForInstallPermission = false
-                }
-            },
-            enabled = !busy,
-            modifier = if (showDebugSteps) Modifier else Modifier.focusRequester(focus),
-            headlineContent = {
-                Text(stringResource(if (inAppInstall) R.string.fire_home_install else R.string.fire_home_download))
-            },
+            headlineContent = { Text(stringResource(R.string.remote_companion_download)) },
             supportingContent = { Text(stringResource(R.string.fire_home_installer_done)) },
             leadingContent = { Icon(AppIcons.Download, null) },
         )
-    }
-    if (granted) {
-        SettingsItem(
-            onClick = {
-                if (FireHome.isOfficial(context) && FireHome.hasGrant(context)) onDone()
-                else granted = false
-            },
-            enabled = !busy,
+        accessible || granted -> SettingsItem(
+            onClick = { if (active) onDone() else activate() },
+            enabled = !busy && !saving,
             modifier = Modifier.focusRequester(focus),
-            headlineContent = { Text(stringResource(R.string.fire_home_open)) },
-            supportingContent = { Text(stringResource(R.string.fire_home_handoff)) },
+            headlineContent = { Text(stringResource(if (active) R.string.done else R.string.home_use_couchy)) },
             leadingContent = { Icon(AppIcons.Home, null) },
         )
+        adbSetup -> {
+            SettingsItem(
+                onClick = { openSettings(Settings.ACTION_DEVICE_INFO_SETTINGS) },
+                modifier = Modifier.focusRequester(focus),
+                headlineContent = { Text(stringResource(R.string.wizard_developer_options)) },
+                supportingContent = { Text(stringResource(R.string.fire_home_developer_steps)) },
+                leadingContent = { Icon(AppIcons.Info, null) },
+            )
+            SettingsItem(
+                onClick = { openSettings(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
+                headlineContent = { Text(stringResource(R.string.fire_home_enable_adb)) },
+                supportingContent = { Text(stringResource(R.string.fire_home_adb_steps)) },
+                leadingContent = { Icon(AppIcons.Gear, null) },
+            )
+            SettingsItem(
+                onClick = { phoneStep = true },
+                headlineContent = { Text(stringResource(R.string.fire_home_phone_title)) },
+                leadingContent = { Icon(AppIcons.Info, null) },
+            )
+        }
+        else -> {
+            if (nativeAccessibility) {
+                SettingsItem(
+                    onClick = { openSettings(Settings.ACTION_ACCESSIBILITY_SETTINGS) },
+                    modifier = Modifier.focusRequester(focus),
+                    headlineContent = { Text(stringResource(R.string.remote_open_accessibility)) },
+                    supportingContent = { Text(stringResource(R.string.fire_companion_access_help)) },
+                    leadingContent = { Icon(AppIcons.Gear, null) },
+                )
+            }
+            SettingsItem(
+                onClick = { adbSetup = true },
+                modifier = if (nativeAccessibility) Modifier else Modifier.focusRequester(focus),
+                headlineContent = { Text(stringResource(R.string.fire_home_phone_title)) },
+                leadingContent = { Icon(AppIcons.Info, null) },
+            )
+        }
     }
-    val status = when {
-        granting -> R.string.home_connecting
-        installing -> R.string.fire_home_downloading
-        installed && !official -> R.string.fire_home_unverified
-        else -> message
-    }
-    if (status != null) Text(stringResource(status), color = Color.White)
-    SettingsButton(
-        onClick = onSkip,
-        enabled = !busy,
-        modifier = if (!showDebugSteps && installed && !granted) {
-            Modifier.focusRequester(focus)
-        } else Modifier,
-    ) { Text(stringResource(R.string.home_keep_current)) }
-    SettingsButton(onClick = onBack, enabled = !busy) { Text(stringResource(R.string.back)) }
+    if (oldService) Text(stringResource(R.string.fire_companion_previous_service), color = Color.White)
+    message?.let { Text(stringResource(it), color = Color.White) }
+    SettingsButton(onClick = onSkip, enabled = !busy && !saving) { Text(stringResource(R.string.home_keep_current)) }
+    SettingsButton(onClick = onBack, enabled = !busy && !saving) { Text(stringResource(R.string.back)) }
 }
 
 @Composable
 private fun FireHomePhoneStep(
     granting: Boolean,
     message: Int?,
-    showLocalGrant: Boolean,
-    onLocalGrant: () -> Unit,
     onConfirm: () -> Unit,
     onSkip: () -> Unit,
     onBack: () -> Unit,
@@ -278,8 +207,11 @@ private fun FireHomePhoneStep(
                 }
             }
             unavailable = true
-        } catch (error: IOException) {
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (error: Exception) {
             BetaDiagnostics.failure("Fire TV phone guide", error)
+            qr = null
             unavailable = true
         }
     }
@@ -287,7 +219,7 @@ private fun FireHomePhoneStep(
     Row(horizontalArrangement = Arrangement.spacedBy(18.dp), verticalAlignment = Alignment.CenterVertically) {
         qr?.let {
             Image(
-                it, stringResource(R.string.fire_home_phone_qr),
+                it, stringResource(R.string.fire_companion_phone_qr),
                 Modifier.size(188.dp).background(Color.White).padding(8.dp),
             )
         }
@@ -305,11 +237,6 @@ private fun FireHomePhoneStep(
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         SettingsButton(onClick = onConfirm, enabled = !granting, modifier = Modifier.focusRequester(focus)) {
             Text(stringResource(R.string.done))
-        }
-        if (showLocalGrant) {
-            SettingsButton(onClick = onLocalGrant, enabled = !granting) {
-                Text(stringResource(R.string.fire_home_try_on_tv))
-            }
         }
         SettingsButton(onClick = onSkip, enabled = !granting) { Text(stringResource(R.string.home_keep_current)) }
         SettingsButton(onClick = onBack, enabled = !granting) { Text(stringResource(R.string.back)) }

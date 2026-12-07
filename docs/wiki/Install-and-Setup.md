@@ -35,8 +35,8 @@ Later, open **Settings → Launcher settings → Home launcher**. **Switch to �
 
 ## Set Couchy as Home on Fire TV
 
-The Home launcher step guides you to enable **ADB Debugging**, install Home on Fire if needed, and run the one-time permission command using the phone QR guide or a computer. After Couchy verifies the grant, open Home on Fire, turn on its accessibility service, select **Couchy Launcher** as the target and enable **Replace Home**. Then return to Couchy to complete **Remote buttons**. [Detailed Fire TV setup](../../README.md#fire-tv-setup)
+The Home launcher step can install the **Couchy remote buttons** companion. Enable the companion in Accessibility, or use **Grant permission with your phone** if the TV does not offer that setting. That route guides you through enabling **ADB Debugging** and running the one-time command. Select **Use Couchy as Home** to finish. The same companion handles optional remote button mappings. [Detailed Fire TV setup](../../README.md#fire-tv-setup)
 
 ## Run setup again
 
-Open **Settings → Launcher settings → Run setup wizard again** and confirm. If Couchy is already Home, the Home launcher step offers to keep it or return to the stock launcher. On Fire TV, follow the prompt to turn off **Replace Home** in Home on Fire if you want the stock launcher back.
+Open **Settings → Launcher settings → Run setup wizard again** and confirm. If Couchy is already Home, the Home launcher step offers to keep it or return to the stock launcher. On Fire TV, you can also open **Settings → Launcher settings → Home launcher → Switch to Stock launcher**.

@@ -24,7 +24,11 @@
 
     <permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" android:protectionLevel="signature" />
     <uses-permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
-    <queries><package android:name="com.conreo.couchytv.remote" /></queries>
+    <queries>
+        <intent><action android:name="android.settings.ACCESSIBILITY_SETTINGS" /></intent>
+        <package android:name="com.conreo.couchytv.remote" />
+        <package android:name="com.amazon.tv.launcher" />
+    </queries>
 
     <application
         android:allowBackup="true"

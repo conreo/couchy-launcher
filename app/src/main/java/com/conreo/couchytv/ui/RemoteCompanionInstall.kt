@@ -30,6 +30,7 @@ import androidx.lifecycle.withResumed
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
+import com.conreo.couchytv.Actions
 import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.BetaDiagnostics
@@ -44,16 +45,22 @@ import kotlinx.coroutines.withTimeout
 private enum class CompanionInstallStep { Consent, AllowInstalls, Download, Installing, Failed }
 
 @Composable
-internal fun RemoteCompanionInstall(onInstalled: () -> Unit, onDismiss: () -> Unit) {
+internal fun RemoteCompanionInstall(
+    onInstalled: () -> Unit,
+    onDismiss: () -> Unit,
+    fireHome: Boolean = false,
+) {
     val context = LocalContext.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     val downloads = remember(context) { RemoteCompanion.downloads(context) }
     var step by rememberSaveable { mutableStateOf(CompanionInstallStep.Consent) }
+    val minimumVersion = if (fireHome) RemoteCompanion.FIRE_HOME_VERSION else 1L
+    val localTestApk = remember(context) { RemoteCompanion.hasLocalTestApk(context) }
     val inAppInstall = BuildConfig.GITHUB_UPDATES && !BuildConfig.DEBUG
 
     var installationDelivered by remember { mutableStateOf(false) }
     fun finishIfInstalled(): Boolean {
-        if (!RemoteCompanion.isInstalled(context)) return false
+        if ((RemoteCompanion.installedPackage(context)?.longVersionCode ?: 0L) < minimumVersion) return false
         if (!installationDelivered) {
             installationDelivered = true
             onInstalled()
@@ -76,16 +83,18 @@ internal fun RemoteCompanionInstall(onInstalled: () -> Unit, onDismiss: () -> Un
         if (step != CompanionInstallStep.Download || finishIfInstalled()) return@LaunchedEffect
         try {
             val entry = RemoteCompanion.download
-            downloads.enqueue(entry, appSpecific = true)
-            withTimeout(120_000) {
-                var state = downloads.downloads(listOf(entry))[entry.key]
-                while (state is RecommendedDownload.Active) {
-                    delay(350)
-                    state = downloads.downloads(listOf(entry))[entry.key]
+            if (!localTestApk) {
+                downloads.enqueue(entry, appSpecific = true)
+                withTimeout(120_000) {
+                    var state = downloads.downloads(listOf(entry))[entry.key]
+                    while (state is RecommendedDownload.Active) {
+                        delay(350)
+                        state = downloads.downloads(listOf(entry))[entry.key]
+                    }
+                    if (state != RecommendedDownload.Ready) throw IOException("Companion download failed")
                 }
-                if (state != RecommendedDownload.Ready) throw IOException("Companion download failed")
             }
-            val intent = RemoteCompanion.installer(context, downloads)
+            val intent = RemoteCompanion.installer(context, downloads, minimumVersion, localTestApk)
             lifecycle.withResumed {
                 if (!finishIfInstalled()) {
                     step = CompanionInstallStep.Installing
@@ -106,12 +115,13 @@ internal fun RemoteCompanionInstall(onInstalled: () -> Unit, onDismiss: () -> Un
     Dialog(onDismissRequest = { if (!busy) onDismiss() }) {
         Surface(shape = RoundedCornerShape(20.dp)) {
             Column(Modifier.widthIn(max = 480.dp).padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-                Text(stringResource(R.string.remote_access_title), style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(if (fireHome) R.string.home_use_couchy else R.string.remote_access_title), style = MaterialTheme.typography.titleMedium)
                 Text(stringResource(when {
                     !inAppInstall -> R.string.remote_companion_manual
                     step == CompanionInstallStep.Failed -> R.string.recommended_download_failed
                     step == CompanionInstallStep.Download -> R.string.remote_companion_downloading
                     step == CompanionInstallStep.Installing -> R.string.recommended_install
+                    fireHome -> R.string.fire_companion_required
                     else -> R.string.remote_companion_required
                 }))
                 val focus = initialFocus()
@@ -120,15 +130,17 @@ internal fun RemoteCompanionInstall(onInstalled: () -> Unit, onDismiss: () -> Un
                         onClick = {
                             if (context.packageManager.canRequestPackageInstalls()) step = CompanionInstallStep.Download
                             else {
-                                try {
-                                    step = CompanionInstallStep.AllowInstalls
-                                    unknownSources.launch(Intent(
-                                        Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
-                                        Uri.fromParts("package", context.packageName, null),
-                                    ))
-                                } catch (_: RuntimeException) {
-                                    step = CompanionInstallStep.Failed
-                                }
+                                step = CompanionInstallStep.AllowInstalls
+                                val packageSettings = Intent(
+                                    Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                                    Uri.fromParts("package", context.packageName, null),
+                                )
+                                val fireSettings = if (Actions.isFireTv(context)) {
+                                    Actions.settingsIntents(context, Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS)
+                                } else emptyList()
+                                if ((listOf(packageSettings) + fireSettings).none {
+                                    runCatching { unknownSources.launch(it) }.isSuccess
+                                }) step = CompanionInstallStep.Failed
                             }
                         },
                         modifier = Modifier.focusRequester(focus),

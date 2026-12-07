@@ -50,9 +50,9 @@ internal class FireHomePhoneGuide private constructor(
             val address = localIpv4Address(context) ?: return null
             val configuration = context.resources.configuration
             val strings = mapOf(
-                "TITLE" to R.string.fire_home_guide_title,
-                "HEADING" to R.string.fire_home_guide_heading,
-                "INTRO" to R.string.fire_home_guide_intro,
+                "TITLE" to R.string.fire_companion_guide_title,
+                "HEADING" to R.string.fire_companion_guide_heading,
+                "INTRO" to R.string.fire_companion_guide_intro,
                 "INSTALL" to R.string.fire_home_guide_install,
                 "CONNECT" to R.string.fire_home_guide_connect,
                 "ADDRESS" to R.string.fire_home_guide_address,
@@ -61,10 +61,10 @@ internal class FireHomePhoneGuide private constructor(
                 "COPY" to R.string.fire_home_guide_copy,
                 "COPIED" to R.string.fire_home_guide_copied,
                 "MANUAL_COPY" to R.string.fire_home_guide_manual_copy,
-                "FINISH" to R.string.fire_home_guide_finish,
+                "FINISH" to R.string.fire_companion_guide_finish,
             )
             val page = context.assets.open("fire-home-phone.html").bufferedReader().use { it.readText() }
-            val localizedPage = Regex("""\{\{([A-Z_]+)}}""").replace(page) { match ->
+            val localizedPage = Regex("""\{\{([A-Z_]+)\}\}""").replace(page) { match ->
                 val value = when (val key = match.groupValues[1]) {
                     "LANG" -> configuration.locales[0].toLanguageTag()
                     "DIR" -> if (configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL) "rtl" else "ltr"

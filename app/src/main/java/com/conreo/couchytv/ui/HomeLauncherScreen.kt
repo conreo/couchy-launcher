@@ -44,20 +44,50 @@ import com.conreo.couchytv.data.StockHomeStillActive
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.launch
 
 @Composable
 internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
     val context = LocalContext.current
     var showHomeSetup by rememberSaveable { mutableStateOf(false) }
+    val scope = rememberCoroutineScope()
+    val fireTv = Actions.isFireTv(context)
+    var fireHomeActive by remember(context) { mutableStateOf(fireTv && FireHome.isActive(context)) }
+    var switching by remember { mutableStateOf(false) }
+    val lifecycle = LocalLifecycleOwner.current.lifecycle
+    LaunchedEffect(lifecycle, fireTv) {
+        if (fireTv) lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
+            fireHomeActive = FireHome.isActive(context)
+        }
+    }
     SettingsPage {
         SettingsTitle(stringResource(R.string.home_launcher_title))
-        if (Actions.isFireTv(context)) {
+        if (fireTv) {
             val focus = initialFocus()
             SettingsItem(
-                onClick = { showHomeSetup = true },
+                onClick = {
+                    if (!fireHomeActive) showHomeSetup = true
+                    else {
+                        switching = true
+                        scope.launch {
+                            val disabled = withContext(Dispatchers.IO) { FireHome.setActive(context, false) }
+                            switching = false
+                            if (disabled) {
+                                fireHomeActive = false
+                                runCatching { context.startActivity(FireHome.stockHomeIntent()) }
+                            } else Actions.toast(context, context.getString(R.string.fire_companion_enable_failed))
+                        }
+                    }
+                },
+                enabled = !switching,
                 modifier = Modifier.focusRequester(focus),
-                headlineContent = { Text(FireHome.companion.name) },
+                headlineContent = {
+                    val launcher = stringResource(if (fireHomeActive) R.string.home_stock_launcher else R.string.app_name)
+                    Text(stringResource(R.string.home_switch_to, launcher))
+                },
+                supportingContent = { Text(stringResource(R.string.fire_companion_home_intro)) },
                 leadingContent = { Icon(AppIcons.Home, contentDescription = null) },
             )
         } else {
@@ -71,11 +101,9 @@ internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
             properties = DialogProperties(usePlatformDefaultWidth = false, dismissOnClickOutside = false),
         ) {
             FillDialogWindow()
-            HomeSetupStep(onBack = close, onFireDone = {
+            HomeSetupStep(onBack = close) { pressHome ->
                 close()
-                Actions.launchApp(context, FireHome.PACKAGE)
-            }) { pressHome ->
-                close()
+                if (fireTv) fireHomeActive = FireHome.isActive(context)
                 if (pressHome) onHomeSetupComplete()
             }
         }

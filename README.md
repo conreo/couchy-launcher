@@ -67,7 +67,7 @@ Fresh installations use the built-in aerial video wallpapers by default. They st
 - **Android TV, Google TV, or a compatible Fire TV** (requires the `leanback` feature — it won't install on phones/tablets).
 - **Android 9 (Pie/API 28) or newer** - Android TV and Google TV devices on supported Android versions.
 - **ARM (32- or 64-bit), x86 or x86_64** - one universal APK covers these architectures. The launcher, local backups and Telegram integration all require **Android 9/API 28 or newer**.
-- **No Google Play Services required.** Couchy also runs on AOSP devices. Replacing the Home launcher on Fire TV uses Home on Fire.
+- **No Google Play Services required.** Couchy also runs on AOSP devices. The Couchy remote buttons companion handles the Home button on compatible Fire TVs.
 - Driven entirely by the **remote / D-pad**; no touchscreen needed.
 
 ---
@@ -149,19 +149,22 @@ Use **Use Couchy as Home** in the Home launcher step to set Couchy as the device
 
 ### Fire TV setup
 
-Fire TV uses **Home on Fire** to redirect the remote’s Home button to Couchy.
+On compatible Fire TV devices, **Couchy remote buttons** opens Couchy when you press Home. The same companion can also remap other remote buttons.
 
-On compatible Fire OS 7 and 8 devices, Couchy’s Home launcher step shows how to reveal **Developer Options** and enable **ADB Debugging**. If [Home on Fire](https://github.com/toolicious/home-on-fire#installation) is missing, the GitHub build of Couchy offers to download the latest official APK and open the system installer. After installation, choose **Done** in the installer to return to the wizard.
+1. In the setup wizard, open **Set as your home screen**. After setup, use **Settings → Launcher settings → Home launcher → Switch to Couchy Launcher**.
+2. If prompted, choose **Download companion**, install it, then choose **Done** in the system installer. Couchy reuses a compatible companion that's already installed.
+3. Enable **Couchy remote buttons** in Accessibility if your Fire TV offers that option. If the option is unavailable, enable **ADB Debugging** and choose **Grant permission with your phone**. Scan the QR code with an iPhone or Android phone on the same network and follow the guide. You can also run the displayed command from a computer connected over ADB.
+4. Choose **Done** after the grant, then select **Use Couchy as Home**. The Home launcher setting also lets you switch back to the stock launcher.
 
-Couchy shows a QR guide after it verifies Home on Fire is installed and needs the permission. Scan it with an iPhone or Android phone on the same network, open the matching atvTools store link, and follow the steps to copy and run the one-time command. You can also run the displayed command from a computer connected over ADB. Choose **Done** on the TV after running it. Couchy verifies the grant before showing **Open Home on Fire**.
+If Fire TV hides **Developer Options**, open **Settings → My Fire TV → About**, highlight the device name, and press **OK** seven times. Then go back to **Developer Options** and turn on **ADB Debugging**. If the installer asks for permission, allow Couchy to install unknown apps.
 
-In Home on Fire, turn on **Accessibility service**, choose **Couchy Launcher** under **Choose target app…**, and make sure **Replace Home** is on. Home on Fire uses those settings to redirect the remote’s Home button to Couchy. Return to Couchy to complete the final **Remote buttons** step. For Fire OS versions that need additional setup to enable the service, follow the companion's installation guide. To revisit those settings, open **Settings → Launcher settings → Home launcher → Home on Fire** in Couchy.
+For setup from a computer using [Amazon’s ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device), install the companion first, then run:
 
-Some Fire OS versions reject ADB connections from the TV itself. On these devices, use the phone guide or connect from a computer using [Amazon's Fire TV ADB guide](https://developer.amazon.com/docs/fire-tv/connecting-adb-to-device).
+```sh
+adb shell pm grant --user current com.conreo.couchytv.remote android.permission.WRITE_SECURE_SETTINGS
+```
 
----
-
-The GitHub APK uses this fork’s release signing key. Before switching from an upstream, F-Droid, or local test build signed with a different key, export your settings. Android requires replacing the old app before installing the differently signed APK. Restore the backup after installation.
+If you previously used Home on Fire, turn off its Home redirect before activating the companion. A brief appearance of Amazon Home or a delay before Couchy opens can depend on Fire OS and device firmware.
 
 ### In-app updates
 

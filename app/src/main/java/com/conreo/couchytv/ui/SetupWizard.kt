@@ -56,7 +56,6 @@ import com.conreo.couchytv.data.LANGUAGE_REGIONS
 import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.ConfigStore
-import com.conreo.couchytv.data.FireHome
 import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.RemoteButtonSession
 import com.conreo.couchytv.data.TopShelf
@@ -193,14 +192,6 @@ internal fun SetupWizard(
                     pressHomeAfterSetup = pressHome
                     next(WizardStage.RemoteButtons)
                 },
-                onFireDone = {
-                    pressHomeAfterSetup = false
-                    next(WizardStage.RemoteButtons)
-                    scope.launch {
-                        withFrameNanos {}
-                        Actions.launchApp(context, FireHome.PACKAGE)
-                    }
-                },
                 rerun = rerun,
             )
             WizardStage.RemoteButtons -> {
@@ -281,9 +272,9 @@ internal fun SetupWizard(
 }
 
 @Composable
-internal fun HomeSetupStep(onBack: () -> Unit, onFireDone: () -> Unit, onDone: (Boolean) -> Unit) {
+internal fun HomeSetupStep(onBack: () -> Unit, onDone: (Boolean) -> Unit) {
     WizardPage(step = WizardStage.Home.ordinal, home = true) { openSettings ->
-        HomeSetupContent(onBack, saving = false, openSettings = openSettings, onDone = onDone, onFireDone = onFireDone)
+        HomeSetupContent(onBack, saving = false, openSettings = openSettings, onDone = onDone)
     }
 }
 
@@ -293,13 +284,12 @@ private fun HomeSetupContent(
     saving: Boolean,
     openSettings: (String) -> Unit,
     onDone: (Boolean) -> Unit,
-    onFireDone: () -> Unit,
     rerun: Boolean = false,
 ) {
     Title(stringResource(R.string.wizard_home_title))
     if (Actions.isFireTv(LocalContext.current)) {
-        if (rerun) WizardFireHomeRerun(onBack, saving, openSettings, onFireDone, onDone)
-        else FireHomeSetup(onBack, saving, openSettings, onFireDone, onSkip = { onDone(false) })
+        if (rerun) WizardFireHomeRerun(onBack, saving, openSettings) { onDone(false) }
+        else FireHomeSetup(onBack, saving, openSettings, onDone = { onDone(false) }, onSkip = { onDone(false) })
         return
     }
     HomeLauncherControls(
