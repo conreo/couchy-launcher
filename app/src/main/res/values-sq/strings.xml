@@ -59,6 +59,13 @@
     <string name="remote_enable">Aktivizo hartën e butonave në distancë</string>
     <string name="remote_disable_confirm">Çaktivizimi i hartës së butonit në distancë fshin të gjitha veprimet e caktuara. Të vazhdohet?</string>
     <string name="remote_disable_clear">Çaktivizoni dhe pastroni hartografimin</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Butonat e telekomandës Couchy</string>
     <string name="remote_access_description">Couchy përdor Accessibility për të zbuluar butonat e telekomandës dhe për të ekzekutuar shkurtoret që caktoni, edhe kur një aplikacion tjetër është i hapur. Ai nuk lexon përmbajtjen e ekranit ose nuk dërgon shtypje të tasteve askund.</string>
     <string name="remote_open_accessibility">Hap cilësimet e aksesueshmërisë</string>
