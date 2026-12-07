@@ -1457,7 +1457,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         onSettingsClick = { settingsSuppressRelease = false; openSettings() },
                         onWeatherClick = { if (weather != null) onWeatherClick() else openWeatherSettings() },
                         onWeatherLongClick = { openWeatherSettings(suppressRelease = true) },
-                        onUpdateClick = updatePrompt?.takeIf { it.available != null }?.let { it::open },
+                        onUpdateClick = updatePrompt?.takeIf { it.available != null }?.let { it::checkFromBell },
                         settingsFocus = trayFocus,
                         smartHomeFocus = smartHomeFocus,
                         tvInputsFocus = tvInputsFocus,

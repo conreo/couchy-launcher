@@ -16,6 +16,7 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import okhttp3.CacheControl
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -148,7 +149,9 @@ internal class AppUpdates(context: Context) {
 
     private fun releaseMetadata(path: String): String? {
         val request = Request.Builder().url("https://api.github.com/repos/$RELEASE_REPO/releases$path")
-            .header("Accept", "application/vnd.github+json").build()
+            .header("Accept", "application/vnd.github+json")
+            .cacheControl(CacheControl.FORCE_NETWORK)
+            .build()
         return metadataClient.newCall(request).execute().use { response ->
             if (response.code == 404 && path == "/latest") return@use null
             if (!response.isSuccessful) throw IOException("GitHub returned HTTP ${response.code}")

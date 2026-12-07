@@ -36,6 +36,7 @@ import androidx.compose.ui.window.Dialog
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
+import com.conreo.couchytv.Actions
 import com.conreo.couchytv.BuildConfig
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.AppUpdate
@@ -49,9 +50,7 @@ import java.io.IOException
 import java.text.NumberFormat
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.async
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -75,7 +74,6 @@ internal class AppUpdatePrompt(
     }
 
     private var deferred by mutableStateOf(UpdateTarget.entries.associateWith { preferences.getString(deferredKey(it), null) })
-    private var inFlight: Deferred<Result<List<AppUpdate>>>? = null
     private var candidates by mutableStateOf(emptyList<AppUpdate>())
     var active by mutableStateOf<AppUpdate?>(null)
         private set
@@ -86,24 +84,34 @@ internal class AppUpdatePrompt(
         get() = nextOffer() ?: candidates.firstOrNull()
 
     val shouldOffer: Boolean
-        get() = active == null && nextOffer() != null
+        get() = checkStatus == null && active == null && nextOffer() != null
 
     private fun nextOffer(): AppUpdate? = candidates.firstOrNull { it.version != deferred[it.target] }
 
     fun open() { if (active == null) active = available }
 
-    fun checkNow() {
+    fun checkNow() = refresh(showFeedback = false)
+
+    fun checkFromBell() = refresh(showFeedback = true)
+
+    private fun refresh(showFeedback: Boolean) {
         if (checkStatus == UpdateCheckStatus.Checking) return
-        checkStatus = UpdateCheckStatus.Checking
+        fun report(status: UpdateCheckStatus?) {
+            checkStatus = status
+            if (showFeedback && status != null) Actions.toast(context, context.getString(status.message))
+        }
+        report(UpdateCheckStatus.Checking)
         scope.launch {
-            checkOnline().fold(
-                onSuccess = { updates ->
-                    candidates = updates
-                    checkStatus = if (updates.isEmpty()) UpdateCheckStatus.UpToDate else null
-                    open()
-                },
-                onFailure = { checkStatus = UpdateCheckStatus.Failed },
-            )
+            try {
+                candidates = AppUpdateChecks.check(context, repository, channel)
+                report(if (candidates.isEmpty()) UpdateCheckStatus.UpToDate else null)
+                open()
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                BetaDiagnostics.event("Update check failed channel=$channel type=${error.javaClass.simpleName}")
+                report(UpdateCheckStatus.Failed)
+            }
         }
     }
 
@@ -112,20 +120,6 @@ internal class AppUpdatePrompt(
             candidates = updates
             if (updates.isNotEmpty()) checkStatus = null
         }
-    }
-
-    private suspend fun checkOnline(): Result<List<AppUpdate>> {
-        val lookup = inFlight?.takeUnless { it.isCompleted } ?: scope.async {
-            try {
-                Result.success(AppUpdateChecks.check(context, repository, channel))
-            } catch (cancelled: CancellationException) {
-                throw cancelled
-            } catch (error: Exception) {
-                BetaDiagnostics.event("Update check failed channel=$channel type=${error.javaClass.simpleName}")
-                Result.failure(error)
-            }
-        }.also { inFlight = it }
-        return lookup.await()
     }
 
     fun later() {
@@ -149,7 +143,7 @@ internal fun rememberAppUpdatePrompt(
     homeIdle: Boolean,
 ): AppUpdatePrompt? = key(channel) {
     if (!BuildConfig.GITHUB_UPDATES) return@key null
-    val context = LocalContext.current.applicationContext
+    val context = LocalContext.current
     val focused = LocalWindowInfo.current.isWindowFocused
     val repository = remember(context) { AppUpdates(context) }
     val scope = rememberCoroutineScope()
