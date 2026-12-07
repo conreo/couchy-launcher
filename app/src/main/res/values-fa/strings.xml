@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">این Fire TV صفحه تنظیمات زمان قطع برق را نمایش نمی دهد.</string>
     <string name="fire_tv_restart_path">در Fire TV من، Restart را انتخاب کنید.</string>
     <string name="item_fire_tv_settings">تنظیمات Fire TV</string>
+    <string name="fire_companion_home_intro">Use the Couchy companion to open Couchy when you press Home on this Fire TV.</string>
+    <string name="fire_companion_required">The Couchy companion handles Home and remote button mapping. Install it to continue.</string>
+    <string name="fire_companion_access_help">Enable Couchy remote buttons in Accessibility. If the setting is unavailable, use the phone guide.</string>
+    <string name="fire_companion_enable_failed">Could not change the Fire TV Home setting. Check the companion and its Accessibility permission.</string>
+    <string name="fire_companion_previous_service">Home on Fire is still enabled. Turn off its Home redirect before testing the Couchy companion.</string>
+    <string name="fire_companion_phone_qr">QR code for the Couchy companion phone guide</string>
+    <string name="fire_companion_guide_title">Couchy companion setup · Fire TV</string>
+    <string name="fire_companion_guide_heading">Set up the Couchy companion</string>
+    <string name="fire_companion_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open. Install the Couchy companion and turn on ADB Debugging before running the command.</string>
+    <string name="fire_companion_guide_finish">On the TV, select Done. When Couchy verifies the permission, select Use Couchy as Home.</string>
     <string name="fire_home_developer_steps">اگر Developer Options پنهان است، Fire TV → About را باز کنید، نام دستگاه را انتخاب کنید و OK را هفت بار فشار دهید.</string>
     <string name="fire_home_enable_adb">اشکال زدایی ADB را فعال کنید</string>
     <string name="fire_home_adb_steps">در My Fire TV → Developer Options، ADB Debugging را روشن کنید، سپس Back را فشار دهید.</string>
