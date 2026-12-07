@@ -59,6 +59,13 @@
     <string name="remote_enable">రిమోట్ బటన్ మ్యాపింగ్‌ని ప్రారంభించండి</string>
     <string name="remote_disable_confirm">రిమోట్ బటన్ మ్యాపింగ్‌ని నిలిపివేయడం వలన కేటాయించబడిన అన్ని చర్యలు క్లియర్ చేయబడతాయి. కొనసాగించాలా?</string>
     <string name="remote_disable_clear">మ్యాపింగ్‌లను నిలిపివేయండి మరియు క్లియర్ చేయండి</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy రిమోట్ బటన్లు</string>
     <string name="remote_access_description">Couchy రిమోట్ బటన్‌లను గుర్తించడానికి మరియు మీరు కేటాయించిన షార్ట్‌కట్‌లను అమలు చేయడానికి ప్రాప్యతను ఉపయోగిస్తుంది, మరొక యాప్ తెరిచి ఉన్నప్పటికీ. ఇది స్క్రీన్ కంటెంట్‌ను చదవదు లేదా ఎక్కడా కీ ప్రెస్‌లను పంపదు.</string>
     <string name="remote_open_accessibility">యాక్సెసిబిలిటీ సెట్టింగ్‌లను తెరవండి</string>
