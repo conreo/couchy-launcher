@@ -117,11 +117,14 @@ class RemoteButtonService : Service() {
     private var activeCapture: RemoteButtonSession.Capture? = null
     private var lastLaunch: RemoteButtonSession.Launch? = null
 
-    private data class Press(
+    private class Press(
         val startedAt: Long,
         val secondClick: Boolean,
         val capture: RemoteButtonSession.Capture?,
-    )
+    ) {
+        var longPressJob: Job? = null
+        var longPressFired = false
+    }
 
     private data class PendingClick(val deadline: Long, val job: Job)
 
@@ -196,28 +199,40 @@ class RemoteButtonService : Service() {
     private fun onKeyEvent(event: KeyEvent): Boolean {
         val button = RemoteButton.from(event) ?: return false
         if (event.action != KeyEvent.ACTION_DOWN && event.action != KeyEvent.ACTION_UP) return false
-        return handle(button, event.action == KeyEvent.ACTION_DOWN, event.repeatCount > 0)
+        return handle(button, event.action == KeyEvent.ACTION_DOWN, event.repeatCount > 0, event.isCanceled)
     }
 
-    private fun handle(button: RemoteButton, down: Boolean, repeated: Boolean): Boolean {
-        val now = SystemClock.elapsedRealtime()
+    private fun handle(button: RemoteButton, down: Boolean, repeated: Boolean, cancelled: Boolean = false): Boolean {
+        val now = SystemClock.uptimeMillis()
         if (down) {
             if (button in pressed) return true
             if (!settings.enabled || (button.vendor && !settings.vendorAdb) || repeated) return false
             val capture = RemoteButtonSession.capture.value
             if (capture != null && capture.vendor != button.vendor) return false
-            if (capture == null && (!canDispatch || RemoteButtonSession.inSetupWizard.value ||
-                    settings.mappings.none { it.button == button && it.hasActions })) return false
+            val mapping = settings.mappings.firstOrNull { it.button == button && it.hasActions }
+            if (capture == null && (!canDispatch || RemoteButtonSession.inSetupWizard.value || mapping == null)) return false
             val pending = pendingClicks.remove(button)
             pending?.job?.cancel()
             val secondClick = pending != null && now < pending.deadline && capture == null
             if (pending != null && now >= pending.deadline && capture == null) {
                 dispatch(button, RemotePressType.Single)
             }
-            pressed[button] = Press(now, secondClick, capture)
+            val press = Press(now, secondClick, capture)
+            pressed[button] = press
+            if (capture == null && mapping?.longPress != null) {
+                press.longPressJob = scope.launch {
+                    delay(ViewConfiguration.getLongPressTimeout().toLong())
+                    if (pressed[button] === press) {
+                        press.longPressFired = true
+                        dispatch(button, RemotePressType.Long)
+                    }
+                }
+            }
             return true
         }
         val press = pressed.remove(button) ?: return false
+        press.longPressJob?.cancel()
+        if (cancelled || press.longPressFired) return true
         val capture = press.capture
         if (capture != null) {
             if (RemoteButtonSession.capture.compareAndSet(capture, null)) {
@@ -242,7 +257,9 @@ class RemoteButtonService : Service() {
     }
 
     private fun clearPresses(vendorOnly: Boolean = false) {
-        pressed.keys.removeAll { !vendorOnly || it.vendor }
+        for (button in pressed.keys.filter { !vendorOnly || it.vendor }) {
+            pressed.remove(button)?.longPressJob?.cancel()
+        }
         for (button in pendingClicks.keys.filter { !vendorOnly || it.vendor }) {
             pendingClicks.remove(button)?.job?.cancel()
         }
