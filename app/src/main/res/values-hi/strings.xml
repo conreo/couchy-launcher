@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">यह Fire TV पावर टाइमआउट सेटिंग पेज को उजागर नहीं करता है।</string>
     <string name="fire_tv_restart_path">मेरे Fire TV में, पुनरारंभ करें चुनें।</string>
     <string name="item_fire_tv_settings">Fire TV सेटिंग्स</string>
+    <string name="fire_companion_home_intro">Use the Couchy companion to open Couchy when you press Home on this Fire TV.</string>
+    <string name="fire_companion_required">The Couchy companion handles Home and remote button mapping. Install it to continue.</string>
+    <string name="fire_companion_access_help">Enable Couchy remote buttons in Accessibility. If the setting is unavailable, use the phone guide.</string>
+    <string name="fire_companion_enable_failed">Could not change the Fire TV Home setting. Check the companion and its Accessibility permission.</string>
+    <string name="fire_companion_previous_service">Home on Fire is still enabled. Turn off its Home redirect before testing the Couchy companion.</string>
+    <string name="fire_companion_phone_qr">QR code for the Couchy companion phone guide</string>
+    <string name="fire_companion_guide_title">Couchy companion setup · Fire TV</string>
+    <string name="fire_companion_guide_heading">Set up the Couchy companion</string>
+    <string name="fire_companion_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open. Install the Couchy companion and turn on ADB Debugging before running the command.</string>
+    <string name="fire_companion_guide_finish">On the TV, select Done. When Couchy verifies the permission, select Use Couchy as Home.</string>
     <string name="fire_home_developer_steps">यदि डेवलपर विकल्प छिपा हुआ है, तो My Fire TV → About खोलें, डिवाइस का नाम चुनें, और OK सात बार दबाएं।</string>
     <string name="fire_home_enable_adb">ADB डिबगिंग सक्षम करें</string>
     <string name="fire_home_adb_steps">मेरे Fire TV → डेवलपर विकल्पों में, ADB डिबगिंग चालू करें, फिर वापस दबाएँ।</string>
