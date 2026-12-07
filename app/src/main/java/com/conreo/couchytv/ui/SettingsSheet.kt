@@ -749,7 +749,7 @@ private fun MainScreen(
             onClick = onWeather,
             modifier = focusFor(SettingsScreen.Weather),
             headlineContent = { Text(stringResource(R.string.item_weather)) },
-            supportingContent = { Text(stringResource(R.string.item_weather_sub)) },
+            supportingContent = { Text(stringResource(R.string.weather_find_city_sub)) },
             leadingContent = { Icon(AppIcons.WeatherPartlyCloudy, contentDescription = null) },
         )
         SettingsItem(
@@ -1815,7 +1815,7 @@ private fun WeatherScreen(
     SettingsPage {
         SettingsTitle(stringResource(R.string.item_weather))
         Text(
-            stringResource(R.string.weather_hint),
+            stringResource(R.string.weather_find_city_sub),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.padding(bottom = 12.dp, start = 8.dp),

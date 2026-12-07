@@ -345,14 +345,21 @@ class CompatibilityTest {
     @Test fun freshInstallAndWizardDefaultsUseFixedDockDisplaySettings() {
         val custom = LauncherConfig(
             layout = LAYOUT_GRID, fixedDockOverflowPercent = 100, focusRingWidth = 2,
-            showAppLabels = true, glassTintPercent = 60,
+            showAppLabels = false, glassTintPercent = 60,
         )
         for (config in listOf(newInstallDefaults(), custom.withWizardDefaults())) {
             assertEquals(LAYOUT_FIXED_DOCK, config.layout)
             assertEquals(20, config.fixedDockOverflowPercent)
             assertEquals(1, config.focusRingWidth)
-            assertFalse(config.showAppLabels)
+            assertTrue(config.showAppLabels)
             assertEquals(20, config.glassTintPercent)
+            assertEquals(13, config.accent)
+            assertTrue(config.appContentPreviewEnabled)
+            assertEquals(30, config.appContentPreviewFullScreenDelaySeconds)
+            assertFalse(config.appContentPreviewTrailers)
+            assertTrue(config.appContentPreviewFallback)
+            assertTrue(config.appContentPreviewTmdbCredential.isEmpty())
+            assertTrue(config.showMoodButton)
             assertEquals(config, ConfigBackup.decode(ConfigBackup.encode(config)))
         }
     }

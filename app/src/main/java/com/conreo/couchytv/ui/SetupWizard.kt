@@ -57,7 +57,9 @@ import com.conreo.couchytv.data.LauncherConfig
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.ConfigStore
 import com.conreo.couchytv.data.FireHome
+import com.conreo.couchytv.data.READ_TV_LISTINGS
 import com.conreo.couchytv.data.RemoteButtonSession
+import com.conreo.couchytv.data.TopShelf
 import com.conreo.couchytv.data.homeAssistantUrl
 import com.conreo.couchytv.data.withWizardDefaults
 import com.conreo.couchytv.data.tvInputsFlow
@@ -156,6 +158,7 @@ internal fun SetupWizard(
                 val focus = initialFocus()
                 WizardOption(R.string.wizard_customize, customize, modifier = if (customize) Modifier.focusRequester(focus) else Modifier) { customize = true }
                 WizardOption(R.string.wizard_use_defaults, !customize, modifier = if (!customize) Modifier.focusRequester(focus) else Modifier) { customize = false }
+                if (!customize) Text(stringResource(R.string.weather_geoip_notice), style = MaterialTheme.typography.bodyMedium)
                 WizardNavigation(backAction, nextEnabled = !defaultsInProgress) {
                     if (customize) next(WizardStage.Layout)
                     else if (!defaultsInProgress) {
@@ -202,6 +205,19 @@ internal fun SetupWizard(
             )
             WizardStage.RemoteButtons -> {
                 val inputs by remember(context) { tvInputsFlow(context) }.collectAsStateWithLifecycle(initialValue = emptyList())
+                var finishing by remember { mutableStateOf(false) }
+                val listingsPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+                    scope.launch {
+                        try {
+                            if (!granted) store.update { it.copy(appContentPreviewEnabled = false) }
+                            onDone(pressHomeAfterSetup)
+                        } catch (_: IOException) {
+                            Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                        } finally {
+                            finishing = false
+                        }
+                    }
+                }
                 RemoteButtonSettingsScreen(
                     settings = config.remoteButtons,
                     apps = apps,
@@ -209,8 +225,11 @@ internal fun SetupWizard(
                     savedMoodQuery = config.moodSearchQuery,
                     hasTvInputs = inputs.isNotEmpty(),
                     wizardFooter = {
-                        WizardNavigation(back = ::back, nextEnabled = !saving, nextLabel = R.string.done) {
-                            onDone(pressHomeAfterSetup)
+                        WizardNavigation(back = ::back, nextEnabled = !saving && !finishing, nextLabel = R.string.done) {
+                            if (!restored && config.appContentPreviewEnabled && !TopShelf.hasPermission(context)) {
+                                finishing = true
+                                listingsPermission.launch(READ_TV_LISTINGS)
+                            } else onDone(pressHomeAfterSetup)
                         }
                     },
                 )

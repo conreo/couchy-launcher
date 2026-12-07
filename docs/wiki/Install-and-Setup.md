@@ -18,7 +18,7 @@ Android can update an existing Couchy installation in place if the APK signing k
 6. Try the sample backdrops in the shared Home preview, then choose whether to connect Home Assistant and set up widgets. Use **Show widgets** to hide or show their rows. Widgets show live content when setup is complete. [Choose widgets](Widgets.md)
 7. Save a local or Telegram backup if you want one. Use **Skip backup** to continue without saving. Use **Back** to revisit your choices.
 8. Choose whether Couchy opens when you press **Home**. Follow the instructions for your device below.
-9. In the final **Remote buttons** step, enable mapping and assign actions if you want. Select **Done** to complete setup. [Configure remote buttons](Remote-Buttons.md)
+9. In the final **Remote buttons** step, turn on mapping if you want it. Download and install **Couchy remote buttons**, then enable the companion in Android Accessibility and return to the wizard to assign actions. Select **Done** to complete setup. If app content preview is enabled, Android may ask to read TV listings. [Configure remote buttons](Remote-Buttons.md)
 
 ![Mock setup wizard highlighting Use Couchy as Home beside the option to keep the current launcher](images/home-setup.png)
 

@@ -39,8 +39,9 @@ class WeatherTest {
         assertFalse(fresh.showVpnButton)
         assertEquals(WEATHER_ICONS_ANIMATED, fresh.weatherForecastIconStyle)
         assertFalse(fresh.setupDone)
-        assertFalse(fresh.weatherEnabled)
-        assertFalse(fresh.weatherGeoJsEnabled)
+        assertTrue(fresh.weatherEnabled)
+        assertTrue(fresh.weatherGeoJsEnabled)
+        assertEquals(WEATHER_SRC_GEOIP, WeatherRequest.from(fresh)?.source)
         assertFalse(fresh.recommendedAppsEnabled)
         assertTrue(fresh.recommendedAppsUrl.isEmpty())
         assertTrue(fresh.order.isEmpty())
@@ -51,6 +52,8 @@ class WeatherTest {
         assertTrue(legacy.h24)
         assertTrue(legacy.showVpnButton)
         assertEquals(0, legacy.weatherUnit)
+        assertFalse(legacy.weatherEnabled)
+        assertFalse(legacy.weatherGeoJsEnabled)
     }
 
     @Test fun disabledAndInvalidInputsProduceNoRequest() {

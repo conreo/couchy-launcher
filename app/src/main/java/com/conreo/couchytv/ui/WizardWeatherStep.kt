@@ -135,7 +135,9 @@ internal fun WizardWeatherStep(
     val focus = initialFocus()
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(stringResource(R.string.item_weather), style = MaterialTheme.typography.titleLarge, color = Color.White)
-        Text(stringResource(R.string.weather_hint), style = MaterialTheme.typography.bodyMedium, color = Color.White)
+        if (selection.enabled && selection.source == WEATHER_SRC_GEOIP) {
+            Text(stringResource(R.string.weather_geoip_notice), style = MaterialTheme.typography.bodyMedium, color = Color.White)
+        }
         WizardOption(R.string.weather_enable, selection.enabled, Modifier.focusRequester(focus)) {
             if (!saving) selection = selection.copy(enabled = !selection.enabled)
         }

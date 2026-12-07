@@ -126,7 +126,7 @@ data class LauncherConfig(
     val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
     // ----- weather -----
     val weatherEnabled: Boolean = false,
-    // Forecasts use IP-based location only when the user opts into that source.
+    // Keep legacy backups on their original location mode unless explicitly changed.
     /** 0 = GeoIP, 1 = manual lat/long, 2 = zip/postal code */
     val weatherLocationSource: Int = 1,
     val weatherGeoJsEnabled: Boolean = false,
@@ -173,12 +173,19 @@ internal fun newInstallDefaults() = LauncherConfig(
     layout = LAYOUT_FIXED_DOCK,
     fixedDockOverflowPercent = 20,
     focusRingWidth = 1, // Medium
-    showAppLabels = false,
+    showAppLabels = true,
     glassTintPercent = 20,
+    accent = 13, // Teal
+    appContentPreviewEnabled = true,
+    appContentPreviewFullScreenDelaySeconds = 30,
     useBuiltinAerials = true,
     h24 = false,
     showVpnButton = false,
+    showMoodButton = true,
     dateFormat = 2,
+    weatherEnabled = true,
+    weatherLocationSource = WEATHER_SRC_GEOIP,
+    weatherGeoJsEnabled = true,
     weatherForecastIconStyle = WEATHER_ICONS_ANIMATED,
 )
 
@@ -197,11 +204,21 @@ internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
         focusRingWidth = defaults.focusRingWidth, cornerRadius = defaults.cornerRadius,
         uiScale = defaults.uiScale, showCategoryNames = defaults.showCategoryNames,
         h24 = defaults.h24, showStatusBar = defaults.showStatusBar,
-        showTvInputs = false, showVpnButton = false, weatherEnabled = false,
+        statusBarGlass = defaults.statusBarGlass, dateFormat = defaults.dateFormat,
+        showTvInputs = defaults.showTvInputs, showVpnButton = defaults.showVpnButton, vpnApp = defaults.vpnApp,
+        weatherEnabled = defaults.weatherEnabled, weatherLocationSource = defaults.weatherLocationSource,
+        weatherGeoJsEnabled = defaults.weatherGeoJsEnabled, weatherDisplay = defaults.weatherDisplay,
+        weatherClickAction = defaults.weatherClickAction, weatherForecastView = defaults.weatherForecastView,
+        weatherForecastIconStyle = defaults.weatherForecastIconStyle,
         showMoodButton = defaults.showMoodButton, moodSelection = defaults.moodSelection, moodMuted = defaults.moodMuted,
         moodSearchQuery = defaults.moodSearchQuery,
-        appContentPreviewEnabled = false, appContentPreviewTrailers = false,
+        appContentPreviewEnabled = defaults.appContentPreviewEnabled,
+        appContentPreviewFullScreenDelaySeconds = defaults.appContentPreviewFullScreenDelaySeconds,
+        appContentPreviewTrailers = defaults.appContentPreviewTrailers,
         appContentPreviewMuted = defaults.appContentPreviewMuted,
+        appContentPreviewSubtitles = defaults.appContentPreviewSubtitles,
+        appContentPreviewSubtitleLanguage = defaults.appContentPreviewSubtitleLanguage,
+        appContentPreviewFallback = defaults.appContentPreviewFallback,
         homeAssistant = homeAssistant.copy(enabled = false), widgets = defaults.widgets,
     )
 }
