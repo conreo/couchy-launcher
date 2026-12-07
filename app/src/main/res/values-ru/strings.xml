@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Этот Fire TV не открывает страницу настроек тайм-аута питания.</string>
     <string name="fire_tv_restart_path">В разделе «Мой Fire TV» выберите «Перезагрузить».</string>
     <string name="item_fire_tv_settings">настройки Fire TV</string>
+    <string name="fire_companion_home_intro">Use the Couchy companion to open Couchy when you press Home on this Fire TV.</string>
+    <string name="fire_companion_required">The Couchy companion handles Home and remote button mapping. Install it to continue.</string>
+    <string name="fire_companion_access_help">Enable Couchy remote buttons in Accessibility. If the setting is unavailable, use the phone guide.</string>
+    <string name="fire_companion_enable_failed">Could not change the Fire TV Home setting. Check the companion and its Accessibility permission.</string>
+    <string name="fire_companion_previous_service">Home on Fire is still enabled. Turn off its Home redirect before testing the Couchy companion.</string>
+    <string name="fire_companion_phone_qr">QR code for the Couchy companion phone guide</string>
+    <string name="fire_companion_guide_title">Couchy companion setup · Fire TV</string>
+    <string name="fire_companion_guide_heading">Set up the Couchy companion</string>
+    <string name="fire_companion_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open. Install the Couchy companion and turn on ADB Debugging before running the command.</string>
+    <string name="fire_companion_guide_finish">On the TV, select Done. When Couchy verifies the permission, select Use Couchy as Home.</string>
     <string name="fire_home_developer_steps">Если параметры разработчика скрыты, откройте «Мой Fire TV → О программе», выберите имя устройства и нажмите OK семь раз.</string>
     <string name="fire_home_enable_adb">Включить ADB Отладку</string>
     <string name="fire_home_adb_steps">В разделе «Мои Fire TV → Параметры разработчика» включите ADB «Отладка», затем нажмите «Назад».</string>
