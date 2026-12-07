@@ -17,7 +17,7 @@ All illustrations use fictional apps, locations, and devices. The screens are mo
 | [Widgets](Widgets.md) | Set up widget slots, choose content, and reorder widgets with the remote |
 | [Smart home and cameras](Smart-Home.md) | Pair Home Assistant, control favorites, and trigger camera previews |
 | [Backups and moving to a new TV](Backup-and-Restore.md) | Save and restore locally or with Telegram |
-| [Recommended apps](Recommended-Apps.md) | Connect a personal catalog and use its download, install, and delete controls |
+| [Recommended apps](Recommended-Apps.md) | Build a personal catalog with the wizard and use its download, install, and delete controls |
 | [Updates, shortcuts, and troubleshooting](Updates-and-Troubleshooting.md) | Find releases, open Android controls, and collect a useful report |
 
 Press **Home** on your remote to return to the TV’s default launcher. In Couchy, **OK** opens the selected item, **hold OK** opens actions for an app or widget, and **Back** dismisses the current overlay or returns to the previous settings page. When browsing Home without a dialog, **Back** can return focus to the first app.

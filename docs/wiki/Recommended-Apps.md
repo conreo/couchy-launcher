@@ -2,9 +2,18 @@
 
 [Wiki home](Home.md)
 
+## Build or edit a catalog
+
+Download the [Recommended Apps Wizard](../../recommended-apps/README.md) and open its HTML file in your browser. Start a new catalog, import a local JSON file, or load an existing public catalog with **Live JSON**.
+
+1. Add categories, then add apps with their HTTPS APK links. For GitHub APKs, use **Check releases** to find the assets and see whether their filenames are consistent across releases.
+2. Add icons if you want them. You can paste a public image URL, use a suggested icon, or extract an icon from an APK and upload that image separately.
+3. Add ADB commands if you need them, then check the preview and select **Review and export → Download JSON**.
+4. Upload the catalog JSON to a public HTTPS location. Use the raw file URL if you host it on GitHub.
+
 ## Connect your catalog
 
-The GitHub build can display a catalog you maintain. Start with the project’s sample JSON, replace its example URLs with real HTTPS links you trust, and publish the file to a public HTTPS URL. A GitHub-hosted catalog needs a raw file URL. A shortened URL works when it follows HTTPS redirects to the JSON. [Sample catalog](../../recommended-apps.json)
+The GitHub build can display a catalog you maintain. You can also edit the sample directly by replacing the example URLs with real HTTPS links you trust. A GitHub-hosted catalog needs a raw file URL. A shortened URL works when it follows HTTPS redirects to the JSON. [Sample catalog](../../recommended-apps.json)
 
 1. Open **Settings → Launcher settings → Add recommended apps**.
 2. Enable the option, then select **Configuration URL** to enter the link.
