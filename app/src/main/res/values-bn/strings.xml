@@ -59,6 +59,13 @@
     <string name="remote_enable">রিমোট বোতাম ম্যাপিং সক্ষম করুন</string>
     <string name="remote_disable_confirm">রিমোট বোতাম ম্যাপিং অক্ষম করা সমস্ত অ্যাসাইন করা অ্যাকশন সাফ করে। চালিয়ে যান?</string>
     <string name="remote_disable_clear">অক্ষম করুন এবং ম্যাপিং পরিষ্কার করুন</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy রিমোট বোতাম</string>
     <string name="remote_access_description">Couchy দূরবর্তী বোতাম শনাক্ত করতে অ্যাক্সেসযোগ্যতা ব্যবহার করে এবং অন্য অ্যাপ খোলা থাকা অবস্থায়ও আপনার বরাদ্দ করা শর্টকাট চালায়। এটি স্ক্রীনের বিষয়বস্তু পড়ে না বা কোথাও কী প্রেস পাঠায় না।</string>
     <string name="remote_open_accessibility">অ্যাক্সেসিবিলিটি সেটিংস খুলুন</string>
