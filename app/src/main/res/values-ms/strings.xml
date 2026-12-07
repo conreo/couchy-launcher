@@ -59,6 +59,13 @@
     <string name="remote_enable">Dayakan pemetaan butang jauh</string>
     <string name="remote_disable_confirm">Melumpuhkan pemetaan butang jauh mengosongkan semua tindakan yang diberikan. teruskan?</string>
     <string name="remote_disable_clear">Lumpuhkan dan kosongkan pemetaan</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Butang jauh Couchy</string>
     <string name="remote_access_description">Couchy menggunakan Kebolehcapaian untuk mengesan butang jauh dan menjalankan pintasan yang anda tetapkan, walaupun semasa apl lain dibuka. Ia tidak membaca kandungan skrin atau menghantar tekanan kekunci ke mana-mana sahaja.</string>
     <string name="remote_open_accessibility">Buka tetapan Kebolehcapaian</string>
