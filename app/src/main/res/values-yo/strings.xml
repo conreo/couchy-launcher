@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Eyi Fire TV ko ṣe afihan oju-iwe awọn eto akoko ipari agbara kan.</string>
     <string name="fire_tv_restart_path">Ninu Mi Fire TV, yan Tun bẹrẹ.</string>
     <string name="item_fire_tv_settings">Fire TV eto</string>
+    <string name="fire_companion_home_intro">Lo ẹlẹgbẹ Couchy lati ṣii Couchy nigbati o ba tẹ Ile lori Fire TV yii.</string>
+    <string name="fire_companion_required">Alabaṣepọ Couchy n ṣe itọju Ile ati ṣiṣe aworan bọtini latọna jijin. Fi sii lati tẹsiwaju.</string>
+    <string name="fire_companion_access_help">Mu Couchy remote buttons ṣiṣẹ ni Wiwọle. Ti eto ko ba si, lo itọsọna foonu.</string>
+    <string name="fire_companion_enable_failed">Ko le yi eto Ile Fire TV pada. Ṣayẹwo ẹlẹgbẹ ati igbanilaaye Wiwọle rẹ.</string>
+    <string name="fire_companion_previous_service">Home on Fire ti wa ni ṣiṣiṣẹ. Pa a àtúnjúwe Ilé rẹ ṣaaju idanwo ẹlẹgbẹ Couchy.</string>
+    <string name="fire_companion_phone_qr">Koodu QR fun itọsọna foonu ẹlẹgbẹ Couchy</string>
+    <string name="fire_companion_guide_title">Eto ẹlẹgbẹ Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Ṣeto ẹlẹgbẹ Couchy</string>
+    <string name="fire_companion_guide_intro">Tọju foonu rẹ ati Fire TV sori nẹtiwọki kanna. Fi oluṣeto Couchy silẹ ṣii. Fi ẹlẹgbẹ Couchy sori ẹrọ ati tan-an Mu ADB ṣiṣẹ n ṣatunṣe aṣiṣe ṣaaju ṣiṣe aṣẹ naa.</string>
+    <string name="fire_companion_guide_finish">Lori TV, yan Ti ṣe. Nigbati Couchy jẹrisi igbanilaaye, yan Lo Couchy bi ohun elo iboju ile.</string>
     <string name="fire_home_developer_steps">Ti Awọn aṣayan Olùgbéejáde ti wa ni pamọ, ṣii Mi Fire TV → Nipa, yan orukọ ẹrọ, ki o tẹ OK ni igba meje.</string>
     <string name="fire_home_enable_adb">Mu ADB ṣiṣẹ n ṣatunṣe aṣiṣe</string>
     <string name="fire_home_adb_steps">Ninu Mi Fire TV → Awọn aṣayan Olùgbéejáde, tan-an ADB Ṣatunkọ, lẹhinna tẹ Pada.</string>
