@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">இது Fire TV பவர் டைம்அவுட் அமைப்புகளின் பக்கத்தை வெளிப்படுத்தாது.</string>
     <string name="fire_tv_restart_path">எனது Fire TV இல், மறுதொடக்கம் என்பதைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="item_fire_tv_settings">Fire TV அமைப்புகள்</string>
+    <string name="fire_companion_home_intro">Use the Couchy companion to open Couchy when you press Home on this Fire TV.</string>
+    <string name="fire_companion_required">The Couchy companion handles Home and remote button mapping. Install it to continue.</string>
+    <string name="fire_companion_access_help">Enable Couchy remote buttons in Accessibility. If the setting is unavailable, use the phone guide.</string>
+    <string name="fire_companion_enable_failed">Could not change the Fire TV Home setting. Check the companion and its Accessibility permission.</string>
+    <string name="fire_companion_previous_service">Home on Fire is still enabled. Turn off its Home redirect before testing the Couchy companion.</string>
+    <string name="fire_companion_phone_qr">QR code for the Couchy companion phone guide</string>
+    <string name="fire_companion_guide_title">Couchy companion setup · Fire TV</string>
+    <string name="fire_companion_guide_heading">Set up the Couchy companion</string>
+    <string name="fire_companion_guide_intro">Keep your phone and Fire TV on the same network. Leave the Couchy wizard open. Install the Couchy companion and turn on ADB Debugging before running the command.</string>
+    <string name="fire_companion_guide_finish">On the TV, select Done. When Couchy verifies the permission, select Use Couchy as Home.</string>
     <string name="fire_home_developer_steps">டெவலப்பர் விருப்பங்கள் மறைக்கப்பட்டிருந்தால், My Fire TV → About என்பதைத் திறந்து, சாதனத்தின் பெயரைத் தேர்ந்தெடுத்து, OK ஏழு முறை அழுத்தவும்.</string>
     <string name="fire_home_enable_adb">ADB பிழைத்திருத்தத்தை இயக்கு</string>
     <string name="fire_home_adb_steps">எனது Fire TV → டெவலப்பர் விருப்பங்களில், ADB பிழைத்திருத்தத்தை இயக்கி, பின் என்பதை அழுத்தவும்.</string>
