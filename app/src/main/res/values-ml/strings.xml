@@ -59,6 +59,13 @@
     <string name="remote_enable">റിമോട്ട് ബട്ടൺ മാപ്പിംഗ് പ്രവർത്തനക്ഷമമാക്കുക</string>
     <string name="remote_disable_confirm">റിമോട്ട് ബട്ടൺ മാപ്പിംഗ് പ്രവർത്തനരഹിതമാക്കുന്നത് എല്ലാ നിയുക്ത പ്രവർത്തനങ്ങളും മായ്‌ക്കുന്നു. തുടരണോ?</string>
     <string name="remote_disable_clear">മാപ്പിംഗുകൾ പ്രവർത്തനരഹിതമാക്കി മായ്‌ക്കുക</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy റിമോട്ട് ബട്ടണുകൾ</string>
     <string name="remote_access_description">Couchy, മറ്റൊരു ആപ്പ് തുറന്നിരിക്കുമ്പോൾ പോലും റിമോട്ട് ബട്ടണുകൾ കണ്ടെത്തുന്നതിനും നിങ്ങൾ അസൈൻ ചെയ്യുന്ന കുറുക്കുവഴികൾ പ്രവർത്തിപ്പിക്കുന്നതിനും പ്രവേശനക്ഷമത ഉപയോഗിക്കുന്നു. ഇത് സ്‌ക്രീൻ ഉള്ളടക്കം വായിക്കുകയോ എവിടെയും കീ അമർത്തലുകൾ അയയ്‌ക്കുകയോ ചെയ്യുന്നില്ല.</string>
     <string name="remote_open_accessibility">പ്രവേശനക്ഷമത ക്രമീകരണങ്ങൾ തുറക്കുക</string>
