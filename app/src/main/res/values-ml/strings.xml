@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
     <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
     <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
+    <string name="fire_companion_home_intro">നിങ്ങൾ ഈ Fire TV-ൽ ഹോം അമർത്തുമ്പോൾ Couchy തുറക്കാൻ Couchy കമ്പാനിയൻ ഉപയോഗിക്കുക.</string>
+    <string name="fire_companion_required">Couchy കമ്പാനിയൻ ഹോം, റിമോട്ട് ബട്ടൺ മാപ്പിംഗ് കൈകാര്യം ചെയ്യുന്നു. തുടരാൻ ഇത് ഇൻസ്റ്റാൾ ചെയ്യുക.</string>
+    <string name="fire_companion_access_help">പ്രവേശനക്ഷമതയിൽ Couchy remote buttons പ്രവർത്തനക്ഷമമാക്കുക. ക്രമീകരണം ലഭ്യമല്ലെങ്കിൽ, ഫോൺ ഗൈഡ് ഉപയോഗിക്കുക.</string>
+    <string name="fire_companion_enable_failed">Fire TV ഹോം ക്രമീകരണം മാറ്റാൻ കഴിഞ്ഞില്ല. സഹകാരിയും അതിൻ്റെ പ്രവേശനക്ഷമത അനുമതിയും പരിശോധിക്കുക.</string>
+    <string name="fire_companion_previous_service">Home on Fire ഇപ്പോഴും പ്രവർത്തനക്ഷമമാണ്. Couchy കമ്പാനിയൻ പരീക്ഷിക്കുന്നതിന് മുമ്പ് അതിൻ്റെ ഹോം റീഡയറക്‌ട് ഓഫാക്കുക.</string>
+    <string name="fire_companion_phone_qr">Couchy കമ്പാനിയൻ ഫോൺ ഗൈഡിനായുള്ള QR കോഡ്</string>
+    <string name="fire_companion_guide_title">Couchy കമ്പാനിയൻ സജ്ജീകരണം · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy കമ്പാനിയൻ സജ്ജീകരിക്കുക</string>
+    <string name="fire_companion_guide_intro">നിങ്ങളുടെ ഫോണും Fire TV-ഉം ഒരേ നെറ്റ്‌വർക്കിൽ സൂക്ഷിക്കുക. Couchy വിസാർഡ് തുറന്നിടുക. കമാൻഡ് പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് Couchy കമ്പാനിയൻ ഇൻസ്റ്റാൾ ചെയ്ത് ADB ഡീബഗ്ഗിംഗ് പ്രവർത്തനക്ഷമമാക്കുക ഓണാക്കുക.</string>
+    <string name="fire_companion_guide_finish">ടിവിയിൽ, ചെയ്തു തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, ഹോം സ്‌ക്രീൻ ആപ്പായി Couchy ഉപയോഗിക്കുക തിരഞ്ഞെടുക്കുക.</string>
 </resources>

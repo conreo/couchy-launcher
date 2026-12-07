@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">返回电视原来的启动器</string>
     <string name="wizard_fire_confirm_home">当您按下遥控器上的“主页”按钮时会打开哪个启动器？</string>
     <string name="wizard_fire_return_stock_help">打开Home on Fire并禁用Replace Home以使用电视的原始启动器。</string>
+    <string name="fire_companion_home_intro">当您在此 Fire TV 上按 Home 时，使用 Couchy 伴侣打开 Couchy。</string>
+    <string name="fire_companion_required">Couchy 伴侣可处理主页和远程按钮映射。安装它以继续。</string>
+    <string name="fire_companion_access_help">在辅助功能中启用 Couchy remote buttons。如果无法设置，请使用电话指南。</string>
+    <string name="fire_companion_enable_failed">无法更改 Fire TV 主页设置。检查同伴及其辅助功能权限。</string>
+    <string name="fire_companion_previous_service">Home on Fire 仍处于启用状态。在测试 Couchy 配套产品之前，请关闭其主页重定向。</string>
+    <string name="fire_companion_phone_qr">Couchy 配套电话指南的二维码</string>
+    <string name="fire_companion_guide_title">Couchy 配套设置 · Fire TV</string>
+    <string name="fire_companion_guide_heading">设置 Couchy 伴侣</string>
+    <string name="fire_companion_guide_intro">让您的手机和 Fire TV 在同一网络上。让 Couchy 向导保持打开状态。在运行命令之前安装 Couchy 伴侣并打开 ADB 调试。</string>
+    <string name="fire_companion_guide_finish">在电视上，选择 完成。当Couchy验证权限时，选择将 Couchy 设为主屏幕。</string>
 </resources>

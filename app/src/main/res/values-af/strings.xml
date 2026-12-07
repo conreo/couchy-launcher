@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
     <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
     <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
+    <string name="fire_companion_home_intro">Gebruik die Couchy-metgesel om Couchy oop te maak wanneer jy Tuis op hierdie Fire TV druk.</string>
+    <string name="fire_companion_required">Die Couchy-metgesel hanteer huis- en afstandsknoppie-kartering. Installeer dit om voort te gaan.</string>
+    <string name="fire_companion_access_help">Aktiveer Couchy remote buttons in Toeganklikheid. As die instelling nie beskikbaar is nie, gebruik die telefoongids.</string>
+    <string name="fire_companion_enable_failed">Kon nie die Fire TV Tuis-instelling verander nie. Gaan die metgesel en sy toeganklikheidtoestemming na.</string>
+    <string name="fire_companion_previous_service">Home on Fire is steeds geaktiveer. Skakel sy Tuis-aanstuur af voordat jy die Couchy-metgesel toets.</string>
+    <string name="fire_companion_phone_qr">QR-kode vir die Couchy metgeselfoongids</string>
+    <string name="fire_companion_guide_title">Couchy metgesel opstelling · Fire TV</string>
+    <string name="fire_companion_guide_heading">Stel die Couchy-metgesel op</string>
+    <string name="fire_companion_guide_intro">Hou jou foon en Fire TV op dieselfde netwerk. Laat die Couchy-towenaar oop. Installeer die Couchy-metgesel en skakel ADB-ontfouting aan voordat u die opdrag uitvoer.</string>
+    <string name="fire_companion_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Gebruik Couchy as die tuisskerm-toepassing.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">TV\'nin orijinal başlatıcısına geri dönün</string>
     <string name="wizard_fire_confirm_home">Uzaktan kumandadaki Ana Sayfa düğmesine bastığınızda hangi başlatıcı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV\'nin orijinal başlatıcısını kullanmak için Home on Fire\'ı açın ve Replace Home\'i devre dışı bırakın.</string>
+    <string name="fire_companion_home_intro">Bu Fire TV\'de Ana Sayfa\'ya bastığınızda Couchy\'yi açmak için Couchy yardımcısını kullanın.</string>
+    <string name="fire_companion_required">Couchy tamamlayıcısı, Ev ve uzak düğme eşlemesini yönetir. Devam etmek için yükleyin.</string>
+    <string name="fire_companion_access_help">Erişilebilirlik\'te Couchy remote buttons\'yi etkinleştirin. Ayar kullanılamıyorsa telefon kılavuzunu kullanın.</string>
+    <string name="fire_companion_enable_failed">Fire TV Ana sayfa ayarı değiştirilemedi. Tamamlayıcıyı ve Erişilebilirlik iznini kontrol edin.</string>
+    <string name="fire_companion_previous_service">Home on Fire hala etkin. Couchy tamamlayıcısını test etmeden önce Ana Sayfa yönlendirmesini kapatın.</string>
+    <string name="fire_companion_phone_qr">Couchy tamamlayıcı telefon rehberi için QR kodu</string>
+    <string name="fire_companion_guide_title">Couchy yardımcı kurulumu · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy tamamlayıcısını kurma</string>
+    <string name="fire_companion_guide_intro">Telefonunuzu ve Fire TV\'nizi aynı ağda tutun. Couchy sihirbazını açık bırakın. Couchy tamamlayıcısını yükleyin ve komutu çalıştırmadan önce ADB Hata Ayıklamayı açın.</string>
+    <string name="fire_companion_guide_finish">TV\'de Tamam\'yi seçin. Couchy izni doğruladığında Couchy’yi ana ekran olarak kullan\'yi seçin.</string>
 </resources>

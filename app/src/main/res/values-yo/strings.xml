@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Pada si ifilọlẹ atilẹba ti TV</string>
     <string name="wizard_fire_confirm_home">Iru ifilọlẹ wo ni o ṣii nigbati o tẹ bọtini Ile lori isakoṣo latọna jijin?</string>
     <string name="wizard_fire_return_stock_help">Ṣii Home on Fire ki o mu Replace Home ṣiṣẹ lati lo ifilọlẹ atilẹba ti TV.</string>
+    <string name="fire_companion_home_intro">Lo ẹlẹgbẹ Couchy lati ṣii Couchy nigbati o ba tẹ Ile lori Fire TV yii.</string>
+    <string name="fire_companion_required">Alabaṣepọ Couchy n ṣe itọju Ile ati ṣiṣe aworan bọtini latọna jijin. Fi sii lati tẹsiwaju.</string>
+    <string name="fire_companion_access_help">Mu Couchy remote buttons ṣiṣẹ ni Wiwọle. Ti eto ko ba si, lo itọsọna foonu.</string>
+    <string name="fire_companion_enable_failed">Ko le yi eto Ile Fire TV pada. Ṣayẹwo ẹlẹgbẹ ati igbanilaaye Wiwọle rẹ.</string>
+    <string name="fire_companion_previous_service">Home on Fire ti wa ni ṣiṣiṣẹ. Pa a àtúnjúwe Ilé rẹ ṣaaju idanwo ẹlẹgbẹ Couchy.</string>
+    <string name="fire_companion_phone_qr">Koodu QR fun itọsọna foonu ẹlẹgbẹ Couchy</string>
+    <string name="fire_companion_guide_title">Eto ẹlẹgbẹ Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Ṣeto ẹlẹgbẹ Couchy</string>
+    <string name="fire_companion_guide_intro">Tọju foonu rẹ ati Fire TV sori nẹtiwọki kanna. Fi oluṣeto Couchy silẹ ṣii. Fi ẹlẹgbẹ Couchy sori ẹrọ ati tan-an Mu ADB ṣiṣẹ n ṣatunṣe aṣiṣe ṣaaju ṣiṣe aṣẹ naa.</string>
+    <string name="fire_companion_guide_finish">Lori TV, yan Ti ṣe. Nigbati Couchy jẹrisi igbanilaaye, yan Lo Couchy bi ohun elo iboju ile.</string>
 </resources>

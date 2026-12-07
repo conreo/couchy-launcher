@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Вратете се на оригиналниот стартер на телевизорот</string>
     <string name="wizard_fire_confirm_home">Кој фрлач се отвора кога ќе го притиснете копчето Home на далечинскиот управувач?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и оневозможете го Replace Home за да го користите оригиналниот стартер на телевизорот.</string>
+    <string name="fire_companion_home_intro">Користете го придружникот Couchy за да го отворите Couchy кога ќе притиснете Home на овој Fire TV.</string>
+    <string name="fire_companion_required">Придружникот Couchy се справува со мапирање на копчињата Дома и далечински. Инсталирајте го за да продолжите.</string>
+    <string name="fire_companion_access_help">Овозможете Couchy remote buttons во Пристапност. Ако поставката е недостапна, користете го водичот за телефонот.</string>
+    <string name="fire_companion_enable_failed">Не може да се смени поставката Fire TV Home. Проверете го придружникот и неговата дозвола за пристапност.</string>
+    <string name="fire_companion_previous_service">Home on Fire сè уште е овозможено. Исклучете го неговото пренасочување Дома пред да го тестирате придружникот Couchy.</string>
+    <string name="fire_companion_phone_qr">QR код за придружниот телефонски водич Couchy</string>
+    <string name="fire_companion_guide_title">Поставување придружник на Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Поставете го придружникот Couchy</string>
+    <string name="fire_companion_guide_intro">Чувајте ги телефонот и Fire TV на иста мрежа. Оставете го волшебникот Couchy отворен. Инсталирајте го придружникот Couchy и вклучете го ADB Debugging пред да ја извршите командата.</string>
+    <string name="fire_companion_guide_finish">На ТВ, изберете Свршено. Кога Couchy ќе ја потврди дозволата, изберете Користете Couchy како дом.</string>
 </resources>

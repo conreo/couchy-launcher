@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
+    <string name="fire_companion_home_intro">Norėdami atidaryti Couchy, kai paspausite pagrindinį šio Fire TV mygtuką, naudokite papildomą Couchy.</string>
+    <string name="fire_companion_required">Couchy kompanionas tvarko namų ir nuotolinio valdymo mygtukų atvaizdavimą. Norėdami tęsti, įdiekite.</string>
+    <string name="fire_companion_access_help">Įgalinkite Couchy remote buttons pritaikymo neįgaliesiems. Jei nustatymas nepasiekiamas, naudokite telefono vadovą.</string>
+    <string name="fire_companion_enable_failed">Nepavyko pakeisti Fire TV pradžios nustatymo. Patikrinkite kompanioną ir jo pritaikymo neįgaliesiems leidimą.</string>
+    <string name="fire_companion_previous_service">Home on Fire vis dar įjungtas. Prieš išbandydami Couchy kompanioną, išjunkite jo peradresavimą į namus.</string>
+    <string name="fire_companion_phone_qr">Papildomo telefono vadovo Couchy QR kodas</string>
+    <string name="fire_companion_guide_title">Couchy kompaniono sąranka · Fire TV</string>
+    <string name="fire_companion_guide_heading">Nustatykite Couchy kompanioną</string>
+    <string name="fire_companion_guide_intro">Laikykite savo telefoną ir „Fire TV“ tame pačiame tinkle. Palikite Couchy vedlį atidarytą. Prieš paleisdami komandą įdiekite „Couchy“ kompanioną ir įjunkite ADB derinimą.</string>
+    <string name="fire_companion_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Naudokite Couchy kaip pagrindinio ekrano programą.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
+    <string name="fire_companion_home_intro">Utilizați însoțitorul Couchy pentru a deschide Couchy când apăsați Acasă pe acest Fire TV.</string>
+    <string name="fire_companion_required">Companionul Couchy se ocupă de maparea butoanelor de acasă și de la distanță. Instalați-l pentru a continua.</string>
+    <string name="fire_companion_access_help">Activați Couchy remote buttons în Accesibilitate. Dacă setarea nu este disponibilă, utilizați ghidul telefonului.</string>
+    <string name="fire_companion_enable_failed">Nu s-a putut modifica setarea Fire TV Acasă. Verificați însoțitorul și permisiunea de accesibilitate.</string>
+    <string name="fire_companion_previous_service">Home on Fire este încă activat. Dezactivați redirecționarea Home înainte de a testa însoțitorul Couchy.</string>
+    <string name="fire_companion_phone_qr">Cod QR pentru ghidul de telefon însoțitor Couchy</string>
+    <string name="fire_companion_guide_title">Configurare însoțitor Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configurați însoțitorul Couchy</string>
+    <string name="fire_companion_guide_intro">Păstrați telefonul și Fire TV pe aceeași rețea. Lăsați vrăjitorul Couchy deschis. Instalați însoțitorul Couchy și activați Depanarea ADB înainte de a rula comanda.</string>
+    <string name="fire_companion_guide_finish">Pe televizor, selectați Gata. Când Couchy verifică permisiunea, selectați Utilizați Couchy ca aplicație pentru ecranul de pornire.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Вернитесь к исходному лаунчеру телевизора</string>
     <string name="wizard_fire_confirm_home">Какой лаунчер открывается при нажатии кнопки «Домой» на пульте?</string>
     <string name="wizard_fire_return_stock_help">Откройте Home on Fire и отключите Replace Home, чтобы использовать исходную программу запуска телевизора.</string>
+    <string name="fire_companion_home_intro">Используйте компаньон Couchy, чтобы открыть Couchy, когда вы нажимаете «Домой» на этом Fire TV.</string>
+    <string name="fire_companion_required">Компаньон Couchy управляет назначением кнопок «Домой» и удаленного управления. Установите его, чтобы продолжить.</string>
+    <string name="fire_companion_access_help">Включите Couchy remote buttons в разделе «Доступность». Если настройка недоступна, воспользуйтесь руководством по телефону.</string>
+    <string name="fire_companion_enable_failed">Не удалось изменить настройку Fire TV Home. Проверьте компаньона и его разрешение на доступность.</string>
+    <string name="fire_companion_previous_service">Home on Fire все еще включен. Отключите перенаправление на главную перед тестированием компаньона Couchy.</string>
+    <string name="fire_companion_phone_qr">QR-код для руководства по телефону-компаньону Couchy</string>
+    <string name="fire_companion_guide_title">Настройка сопутствующего Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Настройте сопутствующий файл Couchy.</string>
+    <string name="fire_companion_guide_intro">Держите свой телефон и Fire TV в одной сети. Оставьте мастер Couchy открытым. Установите компаньона Couchy и включите отладку ADB перед запуском команды.</string>
+    <string name="fire_companion_guide_finish">На телевизоре выберите Готово. Когда Couchy проверит разрешение, выберите Использовать Couchy как главный экран.</string>
 </resources>

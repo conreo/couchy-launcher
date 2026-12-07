@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
     <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
+    <string name="fire_companion_home_intro">Bruk Couchy-ledsageren til å åpne Couchy når du trykker Hjem på denne Fire TV.</string>
+    <string name="fire_companion_required">Couchy-kompanjongen håndterer hjemme- og fjernknapptilordning. Installer den for å fortsette.</string>
+    <string name="fire_companion_access_help">Aktiver Couchy remote buttons i Tilgjengelighet. Hvis innstillingen ikke er tilgjengelig, bruk telefonguiden.</string>
+    <string name="fire_companion_enable_failed">Kunne ikke endre Fire TV Home-innstillingen. Sjekk ledsageren og dens tilgjengelighetstillatelse.</string>
+    <string name="fire_companion_previous_service">Home on Fire er fortsatt aktivert. Slå av Hjem-omdirigeringen før du tester Couchy-kompanjongen.</string>
+    <string name="fire_companion_phone_qr">QR-kode for Couchy ledsagertelefonguide</string>
+    <string name="fire_companion_guide_title">Couchy ledsageroppsett · Fire TV</string>
+    <string name="fire_companion_guide_heading">Sett opp Couchy-kompanjongen</string>
+    <string name="fire_companion_guide_intro">Hold telefonen og Fire TV på samme nettverk. La Couchy-veiviseren være åpen. Installer Couchy-kompanjonen og slå på ADB Debugging før du kjører kommandoen.</string>
+    <string name="fire_companion_guide_finish">Velg Ferdig på TV-en. Når Couchy bekrefter tillatelsen, velg Bruk Couchy som app for startskjermen.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">රූපවාහිනියේ මුල් දියත් කිරීම වෙත ආපසු යන්න</string>
     <string name="wizard_fire_confirm_home">ඔබ දුරස්ථ පාලකයේ මුල් පිටුව බොත්තම එබූ විට විවෘත වන්නේ කුමන දියත් කිරීමද?</string>
     <string name="wizard_fire_return_stock_help">රූපවාහිනියේ මුල් දියත් කිරීම භාවිත කිරීමට Home on Fire විවෘත කර Replace Home අබල කරන්න.</string>
+    <string name="fire_companion_home_intro">ඔබ මෙම Fire TV මත Home එබූ විට Couchy විවෘත කිරීමට Couchy සහකාරිය භාවිත කරන්න.</string>
+    <string name="fire_companion_required">Couchy සහකාරිය මුල් පිටුව සහ දුරස්ථ බොත්තම් සිතියම්ගත කිරීම හසුරුවයි. ඉදිරියට යාමට එය ස්ථාපනය කරන්න.</string>
+    <string name="fire_companion_access_help">ප්‍රවේශ්‍යතාව තුළ Couchy remote buttons සබල කරන්න. සැකසීම් නොමැති නම්, දුරකථන මාර්ගෝපදේශය භාවිතා කරන්න.</string>
+    <string name="fire_companion_enable_failed">Fire TV මුල් පිටුව සැකසීම වෙනස් කළ නොහැකි විය. සහකාරිය සහ එහි ප්‍රවේශ්‍යතා අවසරය පරීක්ෂා කරන්න.</string>
+    <string name="fire_companion_previous_service">Home on Fire තවමත් සබලයි. Couchy සහකාරිය පරීක්ෂා කිරීමට පෙර එහි මුල් පිටුව යළි-යොමුවීම අක්‍රිය කරන්න.</string>
+    <string name="fire_companion_phone_qr">Couchy සහකාර දුරකථන මාර්ගෝපදේශය සඳහා QR කේතය</string>
+    <string name="fire_companion_guide_title">Couchy සහකාර සැකසුම · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy සහකාරිය පිහිටුවන්න</string>
+    <string name="fire_companion_guide_intro">ඔබගේ දුරකථනය සහ Fire TV එකම ජාලයක තබා ගන්න. Couchy විශාරදයා විවෘතව තබන්න. විධානය ක්‍රියාත්මක කිරීමට පෙර Couchy සහකාරිය ස්ථාපනය කර ADB නිදොස්කරණය ක්‍රියාත්මක කරන්න.</string>
+    <string name="fire_companion_guide_finish">රූපවාහිනියේ, කළා තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, මුල් තිර යෙදුම ලෙස Couchy භාවිතා කරන්න තෝරන්න.</string>
 </resources>

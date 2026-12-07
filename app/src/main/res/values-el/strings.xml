@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Επιστρέψτε στον αρχικό εκκινητή της τηλεόρασης</string>
     <string name="wizard_fire_confirm_home">Ποιος εκκινητής ανοίγει όταν πατάτε το κουμπί Home στο τηλεχειριστήριο;</string>
     <string name="wizard_fire_return_stock_help">Ανοίξτε το Home on Fire και απενεργοποιήστε το Replace Home για να χρησιμοποιήσετε την αρχική εκκίνηση της τηλεόρασης.</string>
+    <string name="fire_companion_home_intro">Χρησιμοποιήστε το συνοδευτικό Couchy για να ανοίξετε το Couchy όταν πατάτε Αρχική σελίδα σε αυτό το Fire TV.</string>
+    <string name="fire_companion_required">Το συνοδευτικό Couchy χειρίζεται την αρχική και απομακρυσμένη αντιστοίχιση κουμπιών. Εγκαταστήστε το για να συνεχίσετε.</string>
+    <string name="fire_companion_access_help">Ενεργοποιήστε το Couchy remote buttons στην Προσβασιμότητα. Εάν η ρύθμιση δεν είναι διαθέσιμη, χρησιμοποιήστε τον οδηγό τηλεφώνου.</string>
+    <string name="fire_companion_enable_failed">Δεν ήταν δυνατή η αλλαγή της ρύθμισης Fire TV Home. Ελέγξτε το συνοδευτικό και την άδειά του για Προσβασιμότητα.</string>
+    <string name="fire_companion_previous_service">Το Home on Fire είναι ακόμα ενεργοποιημένο. Απενεργοποιήστε την αρχική ανακατεύθυνσή του πριν δοκιμάσετε το συνοδευτικό Couchy.</string>
+    <string name="fire_companion_phone_qr">Κωδικός QR για τον συνοδευτικό τηλεφωνικό οδηγό Couchy</string>
+    <string name="fire_companion_guide_title">Ρύθμιση συνοδευτικού Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Ρυθμίστε το συνοδευτικό Couchy</string>
+    <string name="fire_companion_guide_intro">Διατηρήστε το τηλέφωνό σας και το Fire TV στο ίδιο δίκτυο. Αφήστε ανοιχτό τον οδηγό Couchy. Εγκαταστήστε το συνοδευτικό Couchy και ενεργοποιήστε το ADB Debugging πριν εκτελέσετε την εντολή.</string>
+    <string name="fire_companion_guide_finish">Στην τηλεόραση, επιλέξτε Έγινε. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Χρησιμοποιήστε το Couchy ως την εφαρμογή αρχικής οθόνης.</string>
 </resources>

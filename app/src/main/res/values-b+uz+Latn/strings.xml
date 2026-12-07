@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Televizorning asl ishga tushirgichiga qayting</string>
     <string name="wizard_fire_confirm_home">Pultdagi “Uy” tugmasini bosganingizda qaysi ishga tushirish moslamasi ochiladi?</string>
     <string name="wizard_fire_return_stock_help">Televizorning asl ishga tushirgichidan foydalanish uchun Home on Fire ni oching va Replace Home ni oʻchiring.</string>
+    <string name="fire_companion_home_intro">Ushbu Fire TV da Bosh sahifa tugmasini bosganingizda Couchy ni ochish uchun Couchy hamrohidan foydalaning.</string>
+    <string name="fire_companion_required">Couchy hamrohi Uy va masofaviy tugmalar xaritasini boshqaradi. Davom etish uchun uni o\'rnating.</string>
+    <string name="fire_companion_access_help">Maxsus imkoniyatlarda Couchy remote buttons ni yoqing. Agar sozlama mavjud bo\'lmasa, telefon qo\'llanmasidan foydalaning.</string>
+    <string name="fire_companion_enable_failed">Fire TV Home sozlamalarini o‘zgartirib bo‘lmadi. Yordamchi va uning maxsus imkoniyatlar ruxsatini tekshiring.</string>
+    <string name="fire_companion_previous_service">Home on Fire hali ham yoqilgan. Couchy hamkorini sinab ko\'rishdan oldin uning Bosh sahifaga yo\'naltirishni o\'chiring.</string>
+    <string name="fire_companion_phone_qr">Couchy hamroh telefon qoʻllanmasi uchun QR kodi</string>
+    <string name="fire_companion_guide_title">Couchy hamrohini sozlash · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy hamkorini sozlang</string>
+    <string name="fire_companion_guide_intro">Telefoningiz va Fire TV-ni bitta tarmoqda saqlang. Couchy sehrgarini ochiq qoldiring. Buyruqni ishga tushirishdan oldin Couchy sherigini o\'rnating va ADB disk raskadrovka funksiyasini yoqing.</string>
+    <string name="fire_companion_guide_finish">Televizorda Bajarildi ni tanlang. Couchy ruxsatni tekshirganda, Asosiy ekran ilovasi sifatida Couchy dan foydalaning ni tanlang.</string>
 </resources>

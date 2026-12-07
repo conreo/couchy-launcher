@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">به لانچر اصلی تلویزیون برگردید</string>
     <string name="wizard_fire_confirm_home">با فشار دادن دکمه Home روی کنترل از راه دور، کدام لانچر باز می شود؟</string>
     <string name="wizard_fire_return_stock_help">Home on Fire را باز کنید و Replace Home را غیرفعال کنید تا از راه‌انداز اصلی تلویزیون استفاده کنید.</string>
+    <string name="fire_companion_home_intro">از همراه Couchy برای باز کردن Couchy هنگام فشار دادن صفحه اصلی در این Fire TV استفاده کنید.</string>
+    <string name="fire_companion_required">همراه Couchy نگاشت صفحه اصلی و دکمه از راه دور را کنترل می کند. برای ادامه آن را نصب کنید.</string>
+    <string name="fire_companion_access_help">Couchy remote buttons را در Accessibility فعال کنید. اگر تنظیم در دسترس نیست، از راهنمای تلفن استفاده کنید.</string>
+    <string name="fire_companion_enable_failed">نمی‌توان تنظیمات Fire TV Home را تغییر داد. همراه و مجوز دسترسی آن را بررسی کنید.</string>
+    <string name="fire_companion_previous_service">Home on Fire هنوز فعال است. قبل از آزمایش همراه Couchy آن را خاموش کنید.</string>
+    <string name="fire_companion_phone_qr">کد QR راهنمای تلفن همراه Couchy</string>
+    <string name="fire_companion_guide_title">راه اندازی همراه Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">همراه Couchy را راه اندازی کنید</string>
+    <string name="fire_companion_guide_intro">تلفن و Fire TV خود را در یک شبکه نگه دارید. جادوگر Couchy را باز بگذارید. قبل از اجرای دستور، Couchy companion را نصب کنید و ADB Debugging را روشن کنید.</string>
+    <string name="fire_companion_guide_finish">در تلویزیون، انجام شد را انتخاب کنید. وقتی Couchy مجوز را تأیید کرد، از Couchy به عنوان برنامه صفحه اصلی استفاده کنید را انتخاب کنید.</string>
 </resources>

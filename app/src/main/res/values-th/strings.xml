@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">กลับไปที่ตัวเรียกใช้งานดั้งเดิมของทีวี</string>
     <string name="wizard_fire_confirm_home">Launcher ตัวใดที่เปิดขึ้นเมื่อคุณกดปุ่มโฮมบนรีโมท</string>
     <string name="wizard_fire_return_stock_help">เปิด Home on Fire และปิดการใช้งาน Replace Home เพื่อใช้ Launcher ดั้งเดิมของทีวี</string>
+    <string name="fire_companion_home_intro">ใช้คู่หู Couchy เพื่อเปิด Couchy เมื่อคุณกด Home บน Fire TV นี้</string>
+    <string name="fire_companion_required">คู่หู Couchy จัดการการแมปปุ่ม Home และรีโมท ติดตั้งเพื่อดำเนินการต่อ</string>
+    <string name="fire_companion_access_help">เปิดใช้งาน Couchy remote buttons ในการเข้าถึง หากการตั้งค่าไม่พร้อมใช้งาน ให้ใช้คู่มือโทรศัพท์</string>
+    <string name="fire_companion_enable_failed">ไม่สามารถเปลี่ยนการตั้งค่าหน้าแรกของ Fire TV ตรวจสอบสหายและการอนุญาตการเข้าถึง</string>
+    <string name="fire_companion_previous_service">Home on Fire ยังคงเปิดใช้งานอยู่ ปิดการเปลี่ยนเส้นทางหน้าแรกก่อนที่จะทดสอบคู่หู Couchy</string>
+    <string name="fire_companion_phone_qr">รหัส QR สำหรับคู่มือโทรศัพท์ที่ใช้ร่วมกัน Couchy</string>
+    <string name="fire_companion_guide_title">การตั้งค่าสหาย Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">ตั้งค่าตัวช่วย Couchy</string>
+    <string name="fire_companion_guide_intro">ทำให้โทรศัพท์และ Fire TV ของคุณอยู่ในเครือข่ายเดียวกัน เปิดตัวช่วยสร้าง Couchy ทิ้งไว้ ติดตั้ง Couchy Companion และเปิด ADB Debugging ก่อนที่จะรันคำสั่ง</string>
+    <string name="fire_companion_guide_finish">บนทีวี ให้เลือก เสร็จ เมื่อ Couchy ตรวจสอบการอนุญาต ให้เลือก ใช้ Couchy เป็นหน้าหลัก</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
+    <string name="fire_companion_home_intro">Gunakan pasangan Couchy untuk membuka Couchy apabila anda menekan Laman Utama pada Fire TV ini.</string>
+    <string name="fire_companion_required">Rakan Couchy mengendalikan pemetaan butang Laman Utama dan jauh. Pasang untuk meneruskan.</string>
+    <string name="fire_companion_access_help">Dayakan Couchy remote buttons dalam Kebolehcapaian. Jika tetapan tidak tersedia, gunakan panduan telefon.</string>
+    <string name="fire_companion_enable_failed">Tidak dapat menukar tetapan Laman Utama Fire TV. Semak pasangan dan kebenaran Kebolehaksesannya.</string>
+    <string name="fire_companion_previous_service">Home on Fire masih didayakan. Matikan ubah hala Laman Utamanya sebelum menguji rakan Couchy.</string>
+    <string name="fire_companion_phone_qr">Kod QR untuk panduan telefon pendamping Couchy</string>
+    <string name="fire_companion_guide_title">Persediaan pasangan Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Sediakan pasangan Couchy</string>
+    <string name="fire_companion_guide_intro">Pastikan telefon dan Fire TV anda pada rangkaian yang sama. Biarkan wizard Couchy terbuka. Pasang rakan Couchy dan hidupkan Penyahpepijatan ADB sebelum menjalankan arahan.</string>
+    <string name="fire_companion_guide_finish">Pada TV, pilih Selesai. Apabila Couchy mengesahkan kebenaran, pilih Gunakan Couchy sebagai apl skrin utama.</string>
 </resources>

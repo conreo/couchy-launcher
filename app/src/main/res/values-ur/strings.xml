@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">TV کے اصل لانچر پر واپس جائیں۔</string>
     <string name="wizard_fire_confirm_home">جب آپ ریموٹ پر ہوم بٹن دباتے ہیں تو کون سا لانچر کھلتا ہے؟</string>
     <string name="wizard_fire_return_stock_help">TV کا اصل لانچر استعمال کرنے کے لیے Home on Fire کھولیں اور Replace Home کو غیر فعال کریں۔</string>
+    <string name="fire_companion_home_intro">جب آپ اس Fire TV پر ہوم دبائیں تو Couchy کھولنے کے لیے Couchy ساتھی کا استعمال کریں۔</string>
+    <string name="fire_companion_required">Couchy ساتھی ہوم اور ریموٹ بٹن میپنگ کو ہینڈل کرتا ہے۔ جاری رکھنے کے لیے اسے انسٹال کریں۔</string>
+    <string name="fire_companion_access_help">ایکسیسبیلٹی میں Couchy remote buttons کو فعال کریں۔ اگر سیٹنگ دستیاب نہیں ہے تو فون گائیڈ استعمال کریں۔</string>
+    <string name="fire_companion_enable_failed">Fire TV ہوم سیٹنگ کو تبدیل نہیں کیا جا سکا۔ ساتھی اور اس کی رسائی کی اجازت کو چیک کریں۔</string>
+    <string name="fire_companion_previous_service">Home on Fire ابھی بھی فعال ہے۔ Couchy ساتھی کی جانچ کرنے سے پہلے اس کے ہوم ری ڈائریکٹ کو بند کر دیں۔</string>
+    <string name="fire_companion_phone_qr">Couchy ساتھی فون گائیڈ کے لیے QR کوڈ</string>
+    <string name="fire_companion_guide_title">Couchy ساتھی سیٹ اپ · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy ساتھی سیٹ اپ کریں۔</string>
+    <string name="fire_companion_guide_intro">اپنے فون اور Fire TV کو ایک ہی نیٹ ورک پر رکھیں۔ Couchy وزرڈ کو کھلا چھوڑ دیں۔ Couchy ساتھی کو انسٹال کریں اور کمانڈ چلانے سے پہلے ADB ڈیبگنگ کو فعال کریں۔ کو آن کریں۔</string>
+    <string name="fire_companion_guide_finish">TV پر، ہو گیا منتخب کریں۔ جب Couchy اجازت کی تصدیق کرتا ہے، ہوم اسکرین ایپ کے بطور Couchy استعمال کریں۔ منتخب کریں۔</string>
 </resources>

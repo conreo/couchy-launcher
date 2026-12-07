@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Revenir au lanceur d\'origine du téléviseur</string>
     <string name="wizard_fire_confirm_home">Quel lanceur s\'ouvre lorsque vous appuyez sur le bouton Accueil de la télécommande ?</string>
     <string name="wizard_fire_return_stock_help">Ouvrez Home on Fire et désactivez Replace Home pour utiliser le lanceur d\'origine du téléviseur.</string>
+    <string name="fire_companion_home_intro">Utilisez le compagnon Couchy pour ouvrir Couchy lorsque vous appuyez sur Accueil sur ce Fire TV.</string>
+    <string name="fire_companion_required">Le compagnon Couchy gère le mappage des boutons Accueil et télécommande. Installez-le pour continuer.</string>
+    <string name="fire_companion_access_help">Activez Couchy remote buttons dans Accessibilité. Si le paramètre n\'est pas disponible, utilisez le guide téléphonique.</string>
+    <string name="fire_companion_enable_failed">Impossible de modifier le paramètre Accueil Fire TV. Vérifiez le compagnon et son autorisation d\'accessibilité.</string>
+    <string name="fire_companion_previous_service">Home on Fire est toujours activé. Désactivez sa redirection Home avant de tester le compagnon Couchy.</string>
+    <string name="fire_companion_phone_qr">Code QR du guide sur téléphone pour le compagnon Couchy</string>
+    <string name="fire_companion_guide_title">Configuration du compagnon Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configurer le compagnon Couchy</string>
+    <string name="fire_companion_guide_intro">Gardez votre téléphone et Fire TV sur le même réseau. Laissez l\'assistant Couchy ouvert. Installez le compagnon Couchy et activez le débogage ADB avant d\'exécuter la commande.</string>
+    <string name="fire_companion_guide_finish">Sur le téléviseur, sélectionnez Terminé. Lorsque Couchy vérifie l\'autorisation, sélectionnez Utiliser Couchy comme accueil.</string>
 </resources>

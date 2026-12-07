@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
+    <string name="fire_companion_home_intro">Használja a Couchy kiegészítőt a Couchy megnyitásához, amikor megnyomja a Kezdőlap gombot ezen a Fire TV-n.</string>
+    <string name="fire_companion_required">A Couchy társ kezeli a Kezdőlap és a távvezérlő gombok hozzárendelését. A folytatáshoz telepítse.</string>
+    <string name="fire_companion_access_help">A Couchy remote buttons engedélyezése a Kisegítő lehetőségeknél. Ha a beállítás nem érhető el, használja a telefonos útmutatót.</string>
+    <string name="fire_companion_enable_failed">Nem sikerült módosítani a Fire TV Home beállítást. Ellenőrizze a kísérőt és annak kisegítő engedélyét.</string>
+    <string name="fire_companion_previous_service">A Home on Fire továbbra is engedélyezve van. A Couchy kísérő tesztelése előtt kapcsolja ki az otthoni átirányítást.</string>
+    <string name="fire_companion_phone_qr">QR-kód a Couchy kiegészítő telefonkalauzhoz</string>
+    <string name="fire_companion_guide_title">Couchy kísérőbeállítás · Fire TV</string>
+    <string name="fire_companion_guide_heading">Állítsa be a Couchy társat</string>
+    <string name="fire_companion_guide_intro">Tartsa telefonját és Fire TV-jét ugyanazon a hálózaton. Hagyja nyitva a Couchy varázslót. Telepítse a Couchy kísérőt, és a parancs futtatása előtt kapcsolja be az ADB hibakeresést.</string>
+    <string name="fire_companion_guide_finish">A TV-készüléken válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Használja a Couchy-t kezdőképernyő-alkalmazásként lehetőséget.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Torna al launcher originale della TV</string>
     <string name="wizard_fire_confirm_home">Quale launcher si apre quando premi il pulsante Home sul telecomando?</string>
     <string name="wizard_fire_return_stock_help">Apri Home on Fire e disattiva Replace Home per utilizzare il launcher originale del televisore.</string>
+    <string name="fire_companion_home_intro">Utilizza il compagno Couchy per aprire Couchy quando premi Home su questo Fire TV.</string>
+    <string name="fire_companion_required">Il compagno Couchy gestisce la mappatura dei pulsanti Home e remoto. Installalo per continuare.</string>
+    <string name="fire_companion_access_help">Abilita Couchy remote buttons in Accessibilità. Se l\'impostazione non è disponibile, utilizzare la guida del telefono.</string>
+    <string name="fire_companion_enable_failed">Impossibile modificare l\'impostazione Home di Fire TV. Controlla il compagno e la sua autorizzazione di accessibilità.</string>
+    <string name="fire_companion_previous_service">Home on Fire è ancora abilitato. Disattiva il reindirizzamento Home prima di testare il compagno Couchy.</string>
+    <string name="fire_companion_phone_qr">Codice QR per la guida telefonica complementare Couchy</string>
+    <string name="fire_companion_guide_title">Configurazione complementare Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configura il compagno Couchy</string>
+    <string name="fire_companion_guide_intro">Mantieni il telefono e Fire TV sulla stessa rete. Lascia aperta la procedura guidata di Couchy. Installa il compagno Couchy e attiva il debug ADB prima di eseguire il comando.</string>
+    <string name="fire_companion_guide_finish">Sulla TV, selezionare Fatto. Quando Couchy verifica l\'autorizzazione, selezionare Usa Couchy come Home.</string>
 </resources>

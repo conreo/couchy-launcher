@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Torna al llançador original del televisor</string>
     <string name="wizard_fire_confirm_home">Quin llançador s\'obre quan premeu el botó d\'inici del comandament a distància?</string>
     <string name="wizard_fire_return_stock_help">Obriu Home on Fire i desactiveu Replace Home per utilitzar el llançador original del televisor.</string>
+    <string name="fire_companion_home_intro">Utilitzeu el complement Couchy per obrir Couchy quan premeu Inici en aquest Fire TV.</string>
+    <string name="fire_companion_required">El complement Couchy gestiona el mapeig de botons d\'inici i remots. Instal·leu-lo per continuar.</string>
+    <string name="fire_companion_access_help">Habiliteu Couchy remote buttons a Accessibilitat. Si la configuració no està disponible, utilitzeu la guia del telèfon.</string>
+    <string name="fire_companion_enable_failed">No s\'ha pogut canviar la configuració d\'inici de Fire TV. Comproveu l\'acompanyant i el seu permís d\'accessibilitat.</string>
+    <string name="fire_companion_previous_service">Home on Fire encara està habilitat. Desactiveu la redirecció d\'inici abans de provar el company Couchy.</string>
+    <string name="fire_companion_phone_qr">Codi QR per a la guia telefònica complementària Couchy</string>
+    <string name="fire_companion_guide_title">Configuració d\'acompanyant Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configureu el complement Couchy</string>
+    <string name="fire_companion_guide_intro">Manteniu el vostre telèfon i Fire TV a la mateixa xarxa. Deixeu l\'assistent de Couchy obert. Instal·leu l\'acompanyant Couchy i activeu la depuració ADB abans d\'executar l\'ordre.</string>
+    <string name="fire_companion_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, seleccioneu Utilitzeu Couchy com a aplicació de pantalla d\'inici.</string>
 </resources>

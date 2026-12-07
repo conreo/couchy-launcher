@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">ត្រឡប់ទៅកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍វិញ។</string>
     <string name="wizard_fire_confirm_home">តើកម្មវិធីបើកដំណើរការមួយណាដែលបើកនៅពេលអ្នកចុចប៊ូតុងដើមនៅលើឧបករណ៍បញ្ជាពីចម្ងាយ?</string>
     <string name="wizard_fire_return_stock_help">បើក Home on Fire ហើយបិទ Replace Home ដើម្បីប្រើកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍។</string>
+    <string name="fire_companion_home_intro">ប្រើដៃគូ Couchy ដើម្បីបើក Couchy នៅពេលអ្នកចុច Home នៅលើ Fire TV នេះ។</string>
+    <string name="fire_companion_required">ដៃគូ Couchy គ្រប់គ្រងការគូសផែនទីប៊ូតុងដើម និងពីចម្ងាយ។ ដំឡើងវាដើម្បីបន្ត។</string>
+    <string name="fire_companion_access_help">បើក Couchy remote buttons ក្នុងមធ្យោបាយងាយស្រួល។ ប្រសិនបើការកំណត់មិនអាចប្រើបាន សូមប្រើការណែនាំតាមទូរសព្ទ។</string>
+    <string name="fire_companion_enable_failed">មិនអាចប្តូរការកំណត់ Fire TV Home បានទេ។ ពិនិត្យមើលដៃគូ និងការអនុញ្ញាតលទ្ធភាពប្រើប្រាស់របស់វា។</string>
+    <string name="fire_companion_previous_service">Home on Fire នៅតែត្រូវបានបើក។ បិទការបញ្ជូនបន្តទំព័រដើមរបស់វា មុនពេលសាកល្បងដៃគូ Couchy ។</string>
+    <string name="fire_companion_phone_qr">លេខកូដ QR សម្រាប់មគ្គុទ្ទេសក៍ទូរស័ព្ទដៃគូ Couchy</string>
+    <string name="fire_companion_guide_title">ការរៀបចំដៃគូ Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">រៀបចំដៃគូ Couchy</string>
+    <string name="fire_companion_guide_intro">រក្សាទូរសព្ទរបស់អ្នក និងទូរទស្សន៍ Fire TV នៅលើបណ្តាញតែមួយ។ ទុកឱ្យអ្នកជំនួយការ Couchy បើក។ ដំឡើងដៃគូ Couchy ហើយបើក ADB Debugging មុនពេលដំណើរការពាក្យបញ្ជា។</string>
+    <string name="fire_companion_guide_finish">នៅលើទូរទស្សន៍ សូមជ្រើសរើស រួចរាល់ ។ នៅពេល Couchy ផ្ទៀងផ្ទាត់ការអនុញ្ញាត សូមជ្រើសរើស ប្រើ Couchy ជាកម្មវិធីអេក្រង់ដើម ។</string>
 </resources>

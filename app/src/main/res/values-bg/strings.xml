@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Върнете се към оригиналния стартер на телевизора</string>
     <string name="wizard_fire_confirm_home">Кой стартер се отваря, когато натиснете бутона Home на дистанционното?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и деактивирайте Replace Home, за да използвате оригиналния стартер на телевизора.</string>
+    <string name="fire_companion_home_intro">Използвайте придружителя Couchy, за да отворите Couchy, когато натиснете Home на този Fire TV.</string>
+    <string name="fire_companion_required">Придружителят Couchy се справя с картографирането на бутоните Home и дистанционно. Инсталирайте го, за да продължите.</string>
+    <string name="fire_companion_access_help">Активирайте Couchy remote buttons в Достъпност. Ако настройката не е налична, използвайте ръководството за телефона.</string>
+    <string name="fire_companion_enable_failed">Не може да се промени настройката Fire TV Home. Проверете придружителя и неговото разрешение за достъпност.</string>
+    <string name="fire_companion_previous_service">Home on Fire все още е активиран. Изключете неговото пренасочване към началната страница, преди да тествате придружителя Couchy.</string>
+    <string name="fire_companion_phone_qr">QR код за ръководството за придружаващ телефон Couchy</string>
+    <string name="fire_companion_guide_title">Настройка на придружител Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Настройте придружителя Couchy</string>
+    <string name="fire_companion_guide_intro">Дръжте телефона си и Fire TV в една и съща мрежа. Оставете съветника Couchy отворен. Инсталирайте придружителя Couchy и включете ADB отстраняване на грешки, преди да изпълните командата.</string>
+    <string name="fire_companion_guide_finish">На телевизора изберете Готово. Когато Couchy провери разрешението, изберете Използвайте Couchy като приложение за начален екран.</string>
 </resources>

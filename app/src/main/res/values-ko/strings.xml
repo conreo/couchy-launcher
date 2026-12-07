@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">TV의 원래 런처로 돌아가기</string>
     <string name="wizard_fire_confirm_home">리모컨의 홈 버튼을 누르면 어떤 실행기가 열리나요?</string>
     <string name="wizard_fire_return_stock_help">TV의 원래 런처를 사용하려면 Home on Fire을 열고 Replace Home을 비활성화하세요.</string>
+    <string name="fire_companion_home_intro">이 Fire TV에서 홈을 누르면 Couchy 컴패니언을 사용하여 Couchy를 열 수 있습니다.</string>
+    <string name="fire_companion_required">Couchy 컴패니언은 홈 및 원격 버튼 매핑을 처리합니다. 계속하려면 설치하세요.</string>
+    <string name="fire_companion_access_help">접근성에서 Couchy remote buttons를 활성화합니다. 설정이 불가능할 경우 전화안내를 이용하세요.</string>
+    <string name="fire_companion_enable_failed">Fire TV 홈 설정을 변경할 수 없습니다. 컴패니언과 접근성 권한을 확인하세요.</string>
+    <string name="fire_companion_previous_service">Home on Fire는 여전히 활성화되어 있습니다. Couchy 컴패니언을 테스트하기 전에 홈 리디렉션을 끄십시오.</string>
+    <string name="fire_companion_phone_qr">Couchy 동반자 전화 가이드의 QR 코드</string>
+    <string name="fire_companion_guide_title">Couchy 컴패니언 설정 · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy 컴패니언 설정</string>
+    <string name="fire_companion_guide_intro">휴대폰과 Fire TV를 동일한 네트워크에 유지하세요. Couchy 마법사를 열어 두십시오. 명령을 실행하기 전에 Couchy 컴패니언을 설치하고 ADB 디버깅을 켜십시오.</string>
+    <string name="fire_companion_guide_finish">TV에서 완료를 선택하세요. Couchy가 권한을 확인하면 Couchy를 홈으로 사용를 선택합니다.</string>
 </resources>

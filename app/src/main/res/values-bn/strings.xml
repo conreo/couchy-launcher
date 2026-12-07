@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">টিভির আসল লঞ্চারে ফিরে যান</string>
     <string name="wizard_fire_confirm_home">আপনি রিমোটে হোম বোতাম টিপলে কোন লঞ্চারটি খোলে?</string>
     <string name="wizard_fire_return_stock_help">টিভির আসল লঞ্চার ব্যবহার করতে Home on Fire খুলুন এবং Replace Home অক্ষম করুন।</string>
+    <string name="fire_companion_home_intro">আপনি যখন এই Fire TV-এ হোম টিপুন তখন Couchy খুলতে Couchy সহচর ব্যবহার করুন৷</string>
+    <string name="fire_companion_required">Couchy সহচর হোম এবং রিমোট বোতাম ম্যাপিং পরিচালনা করে। চালিয়ে যেতে এটি ইনস্টল করুন।</string>
+    <string name="fire_companion_access_help">অ্যাক্সেসযোগ্যতায় Couchy remote buttons সক্ষম করুন৷ সেটিং অনুপলব্ধ হলে, ফোন গাইড ব্যবহার করুন.</string>
+    <string name="fire_companion_enable_failed">Fire TV হোম সেটিং পরিবর্তন করা যায়নি। সহচর এবং এর অ্যাক্সেসযোগ্যতার অনুমতি পরীক্ষা করুন।</string>
+    <string name="fire_companion_previous_service">Home on Fire এখনও সক্ষম। Couchy সহচর পরীক্ষা করার আগে এর হোম রিডাইরেক্ট বন্ধ করুন।</string>
+    <string name="fire_companion_phone_qr">Couchy সহচর ফোন গাইডের জন্য QR কোড</string>
+    <string name="fire_companion_guide_title">Couchy সহচর সেটআপ · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy সহচর সেট আপ করুন</string>
+    <string name="fire_companion_guide_intro">আপনার ফোন এবং Fire TV একই নেটওয়ার্কে রাখুন। Couchy উইজার্ডটি খোলা রেখে দিন। Couchy সহচর ইনস্টল করুন এবং কমান্ড চালানোর আগে ADB ডিবাগিং সক্ষম করুন চালু করুন।</string>
+    <string name="fire_companion_guide_finish">টিভিতে, সম্পন্ন নির্বাচন করুন। যখন Couchy অনুমতি যাচাই করে, হোম স্ক্রীন অ্যাপ হিসেবে Couchy ব্যবহার করুন নির্বাচন করুন।</string>
 </resources>

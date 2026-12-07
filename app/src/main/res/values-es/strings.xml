@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Regresar al iniciador original del televisor</string>
     <string name="wizard_fire_confirm_home">¿Qué iniciador se abre cuando presionas el botón Inicio en el control remoto?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire y desactive Replace Home para usar el iniciador original del televisor.</string>
+    <string name="fire_companion_home_intro">Utilice el complemento Couchy para abrir Couchy cuando presione Inicio en este Fire TV.</string>
+    <string name="fire_companion_required">El compañero Couchy maneja la asignación de botones remotos y de inicio. Instálalo para continuar.</string>
+    <string name="fire_companion_access_help">Habilite Couchy remote buttons en Accesibilidad. Si la configuración no está disponible, utilice la guía del teléfono.</string>
+    <string name="fire_companion_enable_failed">No se pudo cambiar la configuración de inicio de Fire TV. Verifique el acompañante y su permiso de Accesibilidad.</string>
+    <string name="fire_companion_previous_service">Home on Fire todavía está habilitado. Desactive la redirección de inicio antes de probar el complemento Couchy.</string>
+    <string name="fire_companion_phone_qr">Código QR de la guía del complemento de Couchy para el móvil</string>
+    <string name="fire_companion_guide_title">Configuración del complemento de Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configurar el compañero Couchy</string>
+    <string name="fire_companion_guide_intro">Mantenga su teléfono y Fire TV en la misma red. Deje abierto el asistente de Couchy. Instale el complemento Couchy y active la depuración ADB antes de ejecutar el comando.</string>
+    <string name="fire_companion_guide_finish">En el televisor, seleccione Hecho. Cuando Couchy verifique el permiso, seleccione Usar Couchy como Inicio.</string>
 </resources>

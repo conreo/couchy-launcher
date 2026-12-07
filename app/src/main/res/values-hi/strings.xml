@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">टीवी के मूल लॉन्चर पर लौटें</string>
     <string name="wizard_fire_confirm_home">जब आप रिमोट पर होम बटन दबाते हैं तो कौन सा लॉन्चर खुलता है?</string>
     <string name="wizard_fire_return_stock_help">टीवी के मूल लॉन्चर का उपयोग करने के लिए Home on Fire खोलें और Replace Home को अक्षम करें।</string>
+    <string name="fire_companion_home_intro">जब आप इस Fire TV पर होम दबाते हैं तो Couchy खोलने के लिए Couchy साथी का उपयोग करें।</string>
+    <string name="fire_companion_required">Couchy कंपेनियन होम और रिमोट बटन मैपिंग को संभालता है। जारी रखने के लिए इसे इंस्टॉल करें.</string>
+    <string name="fire_companion_access_help">एक्सेसिबिलिटी में Couchy remote buttons सक्षम करें। यदि सेटिंग अनुपलब्ध है, तो फ़ोन गाइड का उपयोग करें।</string>
+    <string name="fire_companion_enable_failed">Fire TV होम सेटिंग नहीं बदल सका। साथी और उसकी पहुँच अनुमति की जाँच करें।</string>
+    <string name="fire_companion_previous_service">Home on Fire अभी भी सक्षम है. Couchy साथी का परीक्षण करने से पहले इसके होम रीडायरेक्ट को बंद कर दें।</string>
+    <string name="fire_companion_phone_qr">Couchy साथी फ़ोन गाइड के लिए QR कोड</string>
+    <string name="fire_companion_guide_title">Couchy साथी सेटअप · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy साथी सेट करें</string>
+    <string name="fire_companion_guide_intro">अपने फ़ोन और Fire TV को एक ही नेटवर्क पर रखें। Couchy विज़ार्ड को खुला छोड़ दें। Couchy कंपेनियन स्थापित करें और कमांड चलाने से पहले ADB डिबगिंग सक्षम करें चालू करें।</string>
+    <string name="fire_companion_guide_finish">टीवी पर, पूर्ण चुनें। जब Couchy अनुमति सत्यापित करता है, तो Couchy को होम बनाएँ चुनें।</string>
 </resources>

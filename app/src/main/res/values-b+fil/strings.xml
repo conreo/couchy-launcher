@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
     <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
     <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
+    <string name="fire_companion_home_intro">Gamitin ang Couchy na kasama upang buksan ang Couchy kapag pinindot mo ang Home sa Fire TV na ito.</string>
+    <string name="fire_companion_required">Pinangangasiwaan ng Couchy na kasama ang Home at remote na button mapping. I-install ito upang magpatuloy.</string>
+    <string name="fire_companion_access_help">Paganahin ang Couchy remote buttons sa Accessibility. Kung hindi available ang setting, gamitin ang gabay sa telepono.</string>
+    <string name="fire_companion_enable_failed">Hindi mabago ang setting ng Fire TV Home. Tingnan ang kasama at ang pahintulot nito sa Accessibility.</string>
+    <string name="fire_companion_previous_service">Naka-enable pa rin ang Home on Fire. I-off ang Home redirect nito bago subukan ang Couchy na kasama.</string>
+    <string name="fire_companion_phone_qr">QR code para sa Couchy na kasamang gabay sa telepono</string>
+    <string name="fire_companion_guide_title">Pag-set up ng Couchy companion · Fire TV</string>
+    <string name="fire_companion_guide_heading">I-set up ang Couchy na kasama</string>
+    <string name="fire_companion_guide_intro">Panatilihin ang iyong telepono at Fire TV sa parehong network. Iwanang bukas ang Couchy wizard. I-install ang Couchy companion at i-on ang ADB Debugging bago patakbuhin ang command.</string>
+    <string name="fire_companion_guide_finish">Sa TV, piliin ang Tapos na. Kapag na-verify ng Couchy ang pahintulot, piliin ang Gamitin ang Couchy bilang home screen app.</string>
 </resources>

@@ -726,4 +726,14 @@
     <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
     <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
     <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
+    <string name="fire_companion_home_intro">השתמש ביישום הנלווה של Couchy כדי לפתוח את Couchy בעת לחיצה על כפתור הבית בשלט של Fire TV.</string>
+    <string name="fire_companion_required">היישום הנלווה של Couchy מטפל בכפתור הבית ובמיפוי כפתורי השלט. התקן אותו כדי להמשיך.</string>
+    <string name="fire_companion_access_help">הפעל את Couchy remote buttons בהגדרות הנגישות. אם ההגדרה אינה זמינה, השתמש במדריך לטלפון.</string>
+    <string name="fire_companion_enable_failed">לא ניתן לשנות את הגדרת מסך הבית ב-Fire TV. בדוק את היישום הנלווה ואת הרשאת הנגישות שלו.</string>
+    <string name="fire_companion_previous_service">Home on Fire עדיין מופעל. כבה בו את ההפניה למסך הבית לפני השימוש ביישום הנלווה של Couchy.</string>
+    <string name="fire_companion_phone_qr">קוד QR למדריך ההתקנה של היישום הנלווה של Couchy בטלפון</string>
+    <string name="fire_companion_guide_title">התקנת היישום הנלווה של Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">הגדרת היישום הנלווה של Couchy</string>
+    <string name="fire_companion_guide_intro">חבר את הטלפון ואת Fire TV לאותה רשת. השאר את אשף Couchy פתוח. התקן את היישום הנלווה של Couchy והפעל ניפוי באגים באמצעות ADB לפני הפעלת הפקודה.</string>
+    <string name="fire_companion_guide_finish">בטלוויזיה, בחר ״סיום״. לאחר אימות ההרשאה על ידי Couchy, בחר ״הגדרת Couchy כמסך הבית״.</string>
 </resources>
