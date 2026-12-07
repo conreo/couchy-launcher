@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">یہ Fire TV پاور ٹائم آؤٹ سیٹنگز کے صفحے کو بے نقاب نہیں کرتا ہے۔</string>
     <string name="fire_tv_restart_path">My Fire TV میں، دوبارہ شروع کریں کو منتخب کریں۔</string>
     <string name="item_fire_tv_settings">Fire TV ترتیبات</string>
+    <string name="fire_companion_home_intro">جب آپ اس Fire TV پر ہوم دبائیں تو Couchy کھولنے کے لیے Couchy ساتھی کا استعمال کریں۔</string>
+    <string name="fire_companion_required">Couchy ساتھی ہوم اور ریموٹ بٹن میپنگ کو ہینڈل کرتا ہے۔ جاری رکھنے کے لیے اسے انسٹال کریں۔</string>
+    <string name="fire_companion_access_help">ایکسیسبیلٹی میں Couchy remote buttons کو فعال کریں۔ اگر سیٹنگ دستیاب نہیں ہے تو فون گائیڈ استعمال کریں۔</string>
+    <string name="fire_companion_enable_failed">Fire TV ہوم سیٹنگ کو تبدیل نہیں کیا جا سکا۔ ساتھی اور اس کی رسائی کی اجازت کو چیک کریں۔</string>
+    <string name="fire_companion_previous_service">Home on Fire ابھی بھی فعال ہے۔ Couchy ساتھی کی جانچ کرنے سے پہلے اس کے ہوم ری ڈائریکٹ کو بند کر دیں۔</string>
+    <string name="fire_companion_phone_qr">Couchy ساتھی فون گائیڈ کے لیے QR کوڈ</string>
+    <string name="fire_companion_guide_title">Couchy ساتھی سیٹ اپ · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy ساتھی سیٹ اپ کریں۔</string>
+    <string name="fire_companion_guide_intro">اپنے فون اور Fire TV کو ایک ہی نیٹ ورک پر رکھیں۔ Couchy وزرڈ کو کھلا چھوڑ دیں۔ Couchy ساتھی کو انسٹال کریں اور کمانڈ چلانے سے پہلے ADB ڈیبگنگ کو فعال کریں۔ کو آن کریں۔</string>
+    <string name="fire_companion_guide_finish">TV پر، ہو گیا منتخب کریں۔ جب Couchy اجازت کی تصدیق کرتا ہے، ہوم اسکرین ایپ کے بطور Couchy استعمال کریں۔ منتخب کریں۔</string>
     <string name="fire_home_developer_steps">اگر ڈیولپر کے اختیارات پوشیدہ ہیں، تو My Fire TV → About کھولیں، ڈیوائس کا نام منتخب کریں، اور سات بار OK کو دبائیں۔</string>
     <string name="fire_home_enable_adb">ADB ڈیبگنگ کو فعال کریں۔</string>
     <string name="fire_home_adb_steps">My Fire TV → ڈویلپر کے اختیارات میں، ADB ڈیبگنگ کو آن کریں، پھر واپس دبائیں۔</string>
