@@ -59,6 +59,13 @@
     <string name="remote_enable">ரிமோட் பட்டன் மேப்பிங்கை இயக்கவும்</string>
     <string name="remote_disable_confirm">ரிமோட் பட்டன் மேப்பிங்கை முடக்குவது அனைத்து ஒதுக்கப்பட்ட செயல்களையும் அழிக்கும். தொடரவா?</string>
     <string name="remote_disable_clear">மேப்பிங்கை முடக்கி அழிக்கவும்</string>
+    <string name="remote_companion_required">System-wide remote button mapping requires the Couchy remote buttons companion. Download and install it to continue.</string>
+    <string name="remote_companion_download">Download companion</string>
+    <string name="remote_companion_manual">Install the Couchy remote buttons companion signed with the same key as this build, then return here.</string>
+    <string name="remote_companion_app_info">Open companion app info</string>
+    <string name="remote_companion_restricted">If Android blocks the service, open Couchy remote buttons in App info and allow restricted settings if your TV offers it. Then enable Couchy remote buttons in Accessibility.</string>
+    <string name="remote_companion_update_available">%1$s %2$s is ready to install. Download size: %3$s.</string>
+    <string name="remote_companion_downloading">Downloading companion…</string>
     <string name="remote_access_title">Couchy ரிமோட் பொத்தான்கள்</string>
     <string name="remote_access_description">Couchy தொலைநிலை பொத்தான்களைக் கண்டறிய அணுகல்தன்மையைப் பயன்படுத்துகிறது மற்றும் நீங்கள் ஒதுக்கும் குறுக்குவழிகளை இயக்கவும், மற்றொரு பயன்பாடு திறந்திருந்தாலும் கூட. இது திரை உள்ளடக்கத்தைப் படிக்காது அல்லது விசை அழுத்தங்களை எங்கும் அனுப்பாது.</string>
     <string name="remote_open_accessibility">அணுகல்தன்மை அமைப்புகளைத் திறக்கவும்</string>
