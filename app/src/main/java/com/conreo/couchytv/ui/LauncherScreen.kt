@@ -626,12 +626,14 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     LaunchedEffect(smartHome) {
         if (smartHome == null) showSmartHome = false
     }
+    var pendingRemoteAccessibilitySetup by remember { mutableStateOf(false) }
     fun openSettings(
         screen: SettingsScreen = SettingsScreen.Main,
         photoWidgetSlot: Int? = null,
         widgetSlot: Int? = null,
     ) {
         remoteMoodSearch = null
+        pendingRemoteAccessibilitySetup = false
         settingsStartScreen = screen
         settingsPhotoWidgetSlot = photoWidgetSlot
         settingsWidgetSlot = widgetSlot
@@ -1876,6 +1878,9 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     pendingRestorePermissionReview = pendingRestorePermissionReview,
                     smartHomeWidgetCapacity = smartHomeGrid.capacity,
                     hasTvInputs = tvInputs.isNotEmpty(),
+                    onStartRemoteAccessibilitySetup = if (pendingRemoteAccessibilitySetup) ({
+                        pendingRemoteAccessibilitySetup = false
+                    }) else null,
                     apps = displayApps,
                     iconPacks = iconPacks,
                     store = store,
@@ -2005,10 +2010,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                             if (companionInstalled) R.string.remote_open_accessibility else R.string.remote_buttons,
                         ), AppIcons.Dpad) {
                             finishRemoteAccessReview()
-                            if (companionInstalled) {
-                                runCatching { context.startActivity(RemoteCompanion.settingsIntent("OPEN_ACCESSIBILITY")) }
-                                    .onFailure { openSettings(SettingsScreen.RemoteButtons) }
-                            } else openSettings(SettingsScreen.RemoteButtons)
+                            openSettings(SettingsScreen.RemoteButtons)
+                            pendingRemoteAccessibilitySetup = true
                         },
                         MenuEntry(stringResource(R.string.update_later), AppIcons.Stop, ::finishRemoteAccessReview),
                     ),

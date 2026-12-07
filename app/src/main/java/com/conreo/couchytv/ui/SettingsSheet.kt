@@ -159,6 +159,7 @@ internal fun SettingsSheet(
     pendingRestorePermissionReview: Long?,
     smartHomeWidgetCapacity: Int,
     hasTvInputs: Boolean,
+    onStartRemoteAccessibilitySetup: (() -> Unit)? = null,
     apps: List<AppEntry>,
     iconPacks: List<IconPackInfo>,
     store: ConfigStore,
@@ -578,7 +579,10 @@ internal fun SettingsSheet(
                         updateChannel = config.updateChannel.takeIf { BuildConfig.GITHUB_UPDATES },
                         onSelectChannel = { channel -> scope.launch { store.update { it.copy(updateChannel = channel) } } },
                     )
-                    SettingsScreen.RemoteButtons -> RemoteButtonSettingsScreen(config.remoteButtons, apps, store, config.moodSearchQuery, hasTvInputs)
+                    SettingsScreen.RemoteButtons -> RemoteButtonSettingsScreen(
+                        config.remoteButtons, apps, store, config.moodSearchQuery, hasTvInputs,
+                        onStartAccessibilitySetup = onStartRemoteAccessibilitySetup,
+                    )
                     SettingsScreen.Launcher -> LauncherSettingsSubscreen(
                         config = config,
                         store = store,

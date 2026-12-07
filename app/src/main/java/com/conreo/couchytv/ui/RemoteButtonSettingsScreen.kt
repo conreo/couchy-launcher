@@ -104,6 +104,7 @@ internal fun RemoteButtonSettingsScreen(
     savedMoodQuery: String,
     hasTvInputs: Boolean,
     wizardFooter: (@Composable () -> Unit)? = null,
+    onStartAccessibilitySetup: (() -> Unit)? = null,
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -165,6 +166,13 @@ internal fun RemoteButtonSettingsScreen(
         }
     }
 
+
+    LaunchedEffect(onStartAccessibilitySetup != null) {
+        onStartAccessibilitySetup?.invoke()
+        if (onStartAccessibilitySetup != null && settings.enabled && !remoteAccessibilityEnabled(context)) {
+            beginAccessibilitySetup()
+        }
+    }
 
     fun save(onSaved: () -> Unit = {}, transform: (RemoteButtonSettings) -> RemoteButtonSettings) {
         scope.launch {
