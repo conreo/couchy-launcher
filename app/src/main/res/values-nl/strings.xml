@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Deze Fire TV geeft geen instellingenpagina voor een stroomtime-out weer.</string>
     <string name="fire_tv_restart_path">In Mijn Fire TV kiest u Opnieuw opstarten.</string>
     <string name="item_fire_tv_settings">Fire TV-instellingen</string>
+    <string name="fire_companion_home_intro">Gebruik de Couchy-metgezel om Couchy te openen wanneer u op Home drukt op deze Fire TV.</string>
+    <string name="fire_companion_required">De Couchy-metgezel zorgt voor de toewijzing van Home- en afstandsbedieningsknoppen. Installeer het om door te gaan.</string>
+    <string name="fire_companion_access_help">Schakel Couchy remote buttons in Toegankelijkheid in. Als de instelling niet beschikbaar is, gebruikt u de telefoongids.</string>
+    <string name="fire_companion_enable_failed">Kan de Fire TV Home-instelling niet wijzigen. Controleer de begeleidende versie en de toegankelijkheidsrechten ervan.</string>
+    <string name="fire_companion_previous_service">Home on Fire is nog steeds ingeschakeld. Schakel de Home-omleiding uit voordat u de Couchy-metgezel test.</string>
+    <string name="fire_companion_phone_qr">QR-code voor de begeleidende telefoongids Couchy</string>
+    <string name="fire_companion_guide_title">Couchy begeleidende opstelling · Fire TV</string>
+    <string name="fire_companion_guide_heading">Stel de begeleidende Couchy in</string>
+    <string name="fire_companion_guide_intro">Houd uw telefoon en Fire TV op hetzelfde netwerk. Laat de Couchy-wizard open. Installeer de Couchy-metgezel en schakel ADB-foutopsporing in voordat u de opdracht uitvoert.</string>
+    <string name="fire_companion_guide_finish">Selecteer op de tv Klaar. Wanneer Couchy de toestemming verifieert, selecteert u Couchy als startscherm gebruiken.</string>
     <string name="fire_home_developer_steps">Als Opties voor ontwikkelaars verborgen zijn, opent u Mijn Fire TV → Info, selecteert u de apparaatnaam en drukt u zeven keer op OK.</string>
     <string name="fire_home_enable_adb">Schakel ADB-foutopsporing in</string>
     <string name="fire_home_adb_steps">Schakel in Mijn Fire TV → Opties voor ontwikkelaars de foutopsporing ADB in en druk vervolgens op Terug.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Keer terug naar het oorspronkelijke opstartprogramma van de tv</string>
     <string name="wizard_fire_confirm_home">Welk opstartprogramma wordt geopend als u op de Home-knop op de afstandsbediening drukt?</string>
     <string name="wizard_fire_return_stock_help">Open Home on Fire en schakel Replace Home uit om het originele opstartprogramma van de tv te gebruiken.</string>
-    <string name="fire_companion_home_intro">Gebruik de Couchy-metgezel om Couchy te openen wanneer u op Home drukt op deze Fire TV.</string>
-    <string name="fire_companion_required">De Couchy-metgezel zorgt voor de toewijzing van Home- en afstandsbedieningsknoppen. Installeer het om door te gaan.</string>
-    <string name="fire_companion_access_help">Schakel Couchy remote buttons in Toegankelijkheid in. Als de instelling niet beschikbaar is, gebruikt u de telefoongids.</string>
-    <string name="fire_companion_enable_failed">Kan de Fire TV Home-instelling niet wijzigen. Controleer de begeleidende versie en de toegankelijkheidsrechten ervan.</string>
-    <string name="fire_companion_previous_service">Home on Fire is nog steeds ingeschakeld. Schakel de Home-omleiding uit voordat u de Couchy-metgezel test.</string>
-    <string name="fire_companion_phone_qr">QR-code voor de begeleidende telefoongids Couchy</string>
-    <string name="fire_companion_guide_title">Couchy begeleidende opstelling · Fire TV</string>
-    <string name="fire_companion_guide_heading">Stel de begeleidende Couchy in</string>
-    <string name="fire_companion_guide_intro">Houd uw telefoon en Fire TV op hetzelfde netwerk. Laat de Couchy-wizard open. Installeer de Couchy-metgezel en schakel ADB-foutopsporing in voordat u de opdracht uitvoert.</string>
-    <string name="fire_companion_guide_finish">Selecteer op de tv Klaar. Wanneer Couchy de toestemming verifieert, selecteert u Couchy als startscherm gebruiken.</string>
 </resources>
