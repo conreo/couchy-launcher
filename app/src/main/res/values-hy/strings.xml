@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Այս Fire TV-ը չի ցուցադրում հոսանքի անջատման կարգավորումների էջը:</string>
     <string name="fire_tv_restart_path">Իմ Fire TV-ում ընտրեք Վերագործարկեք:</string>
     <string name="item_fire_tv_settings">Fire TV կարգավորումներ</string>
+    <string name="fire_companion_home_intro">Օգտագործեք Couchy ուղեկիցը՝ Couchy-ը բացելու համար, երբ սեղմում եք Home այս Fire TV-ի վրա:</string>
+    <string name="fire_companion_required">Couchy ուղեկիցը կարգավորում է Home և հեռահար կոճակի քարտեզագրումը: Շարունակելու համար տեղադրեք այն:</string>
+    <string name="fire_companion_access_help">Միացնել Couchy remote buttons-ը Մատչելիության մեջ: Եթե ​​կարգավորումն անհասանելի է, օգտագործեք հեռախոսի ուղեցույցը:</string>
+    <string name="fire_companion_enable_failed">Չհաջողվեց փոխել Fire TV Home կարգավորումը: Ստուգեք ուղեկիցը և նրա Մատչելիության թույլտվությունը:</string>
+    <string name="fire_companion_previous_service">Home on Fire-ը դեռ միացված է: Անջատեք նրա Home վերահղումը նախքան Couchy ուղեկիցը փորձարկելը:</string>
+    <string name="fire_companion_phone_qr">QR կոդը Couchy ուղեկից հեռախոսի ուղեցույցի համար</string>
+    <string name="fire_companion_guide_title">Couchy ուղեկից տեղադրում · Fire TV</string>
+    <string name="fire_companion_guide_heading">Կարգավորեք Couchy ուղեկիցը</string>
+    <string name="fire_companion_guide_intro">Պահեք ձեր հեռախոսը և Fire TV-ն նույն ցանցում: Բաց թողեք Couchy հրաշագործին: Տեղադրեք Couchy ուղեկիցը և միացրեք ADB Debugging-ը նախքան հրամանը գործարկելը:</string>
+    <string name="fire_companion_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված է: Երբ Couchy-ը հաստատում է թույլտվությունը, ընտրեք Օգտագործեք Couchy որպես հիմնական էկրանի հավելված:</string>
     <string name="fire_home_developer_steps">Եթե Developer Options-ը թաքցված է, բացեք Իմ Fire TV → About, ընտրեք սարքի անունը և սեղմեք OK յոթ անգամ:</string>
     <string name="fire_home_enable_adb">Միացնել ADB վրիպազերծումը</string>
     <string name="fire_home_adb_steps">Իմ Fire TV → Developer Options բաժնում միացրեք ADB Debugging-ը, ապա սեղմեք Հետ:</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Վերադարձեք հեռուստացույցի սկզբնական գործարկիչին</string>
     <string name="wizard_fire_confirm_home">Ո՞ր գործարկիչն է բացվում, երբ սեղմում եք հեռակառավարման վահանակի Home կոճակը:</string>
     <string name="wizard_fire_return_stock_help">Բացեք Home on Fire և անջատեք Replace Home՝ հեռուստացույցի սկզբնական գործարկիչն օգտագործելու համար:</string>
-    <string name="fire_companion_home_intro">Օգտագործեք Couchy ուղեկիցը՝ Couchy-ը բացելու համար, երբ սեղմում եք Home այս Fire TV-ի վրա:</string>
-    <string name="fire_companion_required">Couchy ուղեկիցը կարգավորում է Home և հեռահար կոճակի քարտեզագրումը: Շարունակելու համար տեղադրեք այն:</string>
-    <string name="fire_companion_access_help">Միացնել Couchy remote buttons-ը Մատչելիության մեջ: Եթե ​​կարգավորումն անհասանելի է, օգտագործեք հեռախոսի ուղեցույցը:</string>
-    <string name="fire_companion_enable_failed">Չհաջողվեց փոխել Fire TV Home կարգավորումը: Ստուգեք ուղեկիցը և նրա Մատչելիության թույլտվությունը:</string>
-    <string name="fire_companion_previous_service">Home on Fire-ը դեռ միացված է: Անջատեք նրա Home վերահղումը նախքան Couchy ուղեկիցը փորձարկելը:</string>
-    <string name="fire_companion_phone_qr">QR կոդը Couchy ուղեկից հեռախոսի ուղեցույցի համար</string>
-    <string name="fire_companion_guide_title">Couchy ուղեկից տեղադրում · Fire TV</string>
-    <string name="fire_companion_guide_heading">Կարգավորեք Couchy ուղեկիցը</string>
-    <string name="fire_companion_guide_intro">Պահեք ձեր հեռախոսը և Fire TV-ն նույն ցանցում: Բաց թողեք Couchy հրաշագործին: Տեղադրեք Couchy ուղեկիցը և միացրեք ADB Debugging-ը նախքան հրամանը գործարկելը:</string>
-    <string name="fire_companion_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված է: Երբ Couchy-ը հաստատում է թույլտվությունը, ընտրեք Օգտագործեք Couchy որպես հիմնական էկրանի հավելված:</string>
 </resources>
