@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">この Fire TV では、電源タイムアウト設定ページは公開されていません。</string>
     <string name="fire_tv_restart_path">[私の Fire TV] で、[再起動] を選択します。</string>
     <string name="item_fire_tv_settings">Fire TV設定</string>
+    <string name="fire_companion_home_intro">この Fire TV で [ホーム] を押したときに、Couchy コンパニオンを使用して Couchy を開きます。</string>
+    <string name="fire_companion_required">Couchy コンパニオンは、ホーム ボタンとリモート ボタンのマッピングを処理します。続行するにはインストールしてください。</string>
+    <string name="fire_companion_access_help">アクセシビリティで Couchy remote buttons を有効にします。設定できない場合は電話ガイドをご利用ください。</string>
+    <string name="fire_companion_enable_failed">Fire TV ホーム設定を変更できませんでした。コンパニオンとそのアクセシビリティ権限を確認してください。</string>
+    <string name="fire_companion_previous_service">Home on Fire は引き続き有効です。 Couchy コンパニオンをテストする前に、ホーム リダイレクトをオフにします。</string>
+    <string name="fire_companion_phone_qr">Couchy コンパニオン電話ガイドの QR コード</string>
+    <string name="fire_companion_guide_title">Couchyコンパニオンセットアップ・Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy コンパニオンをセットアップする</string>
+    <string name="fire_companion_guide_intro">携帯電話と Fire TV を同じネットワーク上に保ちます。 Couchy ウィザードは開いたままにしておきます。コマンドを実行する前に、Couchy コンパニオンをインストールし、ADB デバッグをオンにします。</string>
+    <string name="fire_companion_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認する場合は、Couchyをホーム画面にする を選択します。</string>
     <string name="fire_home_developer_steps">開発者向けオプションが非表示になっている場合は、「My Fire TV」→「About」を開き、デバイス名を選択してOKを7回押します。</string>
     <string name="fire_home_enable_adb">ADB デバッグを有効にする</string>
     <string name="fire_home_adb_steps">[私の Fire TV → 開発者向けオプション] で、ADB デバッグをオンにして、[戻る] を押します。</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
-    <string name="fire_companion_home_intro">この Fire TV で [ホーム] を押したときに、Couchy コンパニオンを使用して Couchy を開きます。</string>
-    <string name="fire_companion_required">Couchy コンパニオンは、ホーム ボタンとリモート ボタンのマッピングを処理します。続行するにはインストールしてください。</string>
-    <string name="fire_companion_access_help">アクセシビリティで Couchy remote buttons を有効にします。設定できない場合は電話ガイドをご利用ください。</string>
-    <string name="fire_companion_enable_failed">Fire TV ホーム設定を変更できませんでした。コンパニオンとそのアクセシビリティ権限を確認してください。</string>
-    <string name="fire_companion_previous_service">Home on Fire は引き続き有効です。 Couchy コンパニオンをテストする前に、ホーム リダイレクトをオフにします。</string>
-    <string name="fire_companion_phone_qr">Couchy コンパニオン電話ガイドの QR コード</string>
-    <string name="fire_companion_guide_title">Couchyコンパニオンセットアップ・Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy コンパニオンをセットアップする</string>
-    <string name="fire_companion_guide_intro">携帯電話と Fire TV を同じネットワーク上に保ちます。 Couchy ウィザードは開いたままにしておきます。コマンドを実行する前に、Couchy コンパニオンをインストールし、ADB デバッグをオンにします。</string>
-    <string name="fire_companion_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認する場合は、Couchyをホーム画面にする を選択します。</string>
 </resources>
