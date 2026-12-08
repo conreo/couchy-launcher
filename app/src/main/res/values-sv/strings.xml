@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Denna Fire TV visar inte en sida med inställningar för power timeout.</string>
     <string name="fire_tv_restart_path">I My Fire TV väljer du Starta om.</string>
     <string name="item_fire_tv_settings">Fire TV inställningar</string>
+    <string name="fire_companion_home_intro">Använd Couchy-kompanjonen för att öppna Couchy när du trycker på Hem på denna Fire TV.</string>
+    <string name="fire_companion_required">Couchy-kompanjonen hanterar hem- och fjärrknappsmappning. Installera den för att fortsätta.</string>
+    <string name="fire_companion_access_help">Aktivera Couchy remote buttons i tillgänglighet. Om inställningen inte är tillgänglig, använd telefonguiden.</string>
+    <string name="fire_companion_enable_failed">Det gick inte att ändra Fire TV Home-inställningen. Kontrollera medföljaren och dess tillgänglighetsbehörighet.</string>
+    <string name="fire_companion_previous_service">Home on Fire är fortfarande aktiverad. Stäng av dess hemomdirigering innan du testar Couchy-kompanjonen.</string>
+    <string name="fire_companion_phone_qr">QR-kod för Couchy medföljande telefonguide</string>
+    <string name="fire_companion_guide_title">Couchy medföljande inställning · Fire TV</string>
+    <string name="fire_companion_guide_heading">Ställ in Couchy-kompanjonen</string>
+    <string name="fire_companion_guide_intro">Håll din telefon och Fire TV på samma nätverk. Lämna Couchy-guiden öppen. Installera Couchy-kompanjonen och aktivera ADB Debugging innan du kör kommandot.</string>
+    <string name="fire_companion_guide_finish">Välj Klart på TV:n. När Couchy verifierar behörigheten, välj Använd Couchy som startskärmsapp.</string>
     <string name="fire_home_developer_steps">Om utvecklaralternativ är dolda, öppna Min Fire TV → Om, välj enhetsnamnet och tryck på OK sju gånger.</string>
     <string name="fire_home_enable_adb">Aktivera ADB felsökning</string>
     <string name="fire_home_adb_steps">I Min Fire TV → Utvecklaralternativ, aktivera ADB Debugging och tryck sedan på Tillbaka.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Återgå till TV:ns ursprungliga startprogram</string>
     <string name="wizard_fire_confirm_home">Vilken startare öppnas när du trycker på hemknappen på fjärrkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Öppna Home on Fire och inaktivera Replace Home för att använda TV:ns ursprungliga startprogram.</string>
-    <string name="fire_companion_home_intro">Använd Couchy-kompanjonen för att öppna Couchy när du trycker på Hem på denna Fire TV.</string>
-    <string name="fire_companion_required">Couchy-kompanjonen hanterar hem- och fjärrknappsmappning. Installera den för att fortsätta.</string>
-    <string name="fire_companion_access_help">Aktivera Couchy remote buttons i tillgänglighet. Om inställningen inte är tillgänglig, använd telefonguiden.</string>
-    <string name="fire_companion_enable_failed">Det gick inte att ändra Fire TV Home-inställningen. Kontrollera medföljaren och dess tillgänglighetsbehörighet.</string>
-    <string name="fire_companion_previous_service">Home on Fire är fortfarande aktiverad. Stäng av dess hemomdirigering innan du testar Couchy-kompanjonen.</string>
-    <string name="fire_companion_phone_qr">QR-kod för Couchy medföljande telefonguide</string>
-    <string name="fire_companion_guide_title">Couchy medföljande inställning · Fire TV</string>
-    <string name="fire_companion_guide_heading">Ställ in Couchy-kompanjonen</string>
-    <string name="fire_companion_guide_intro">Håll din telefon och Fire TV på samma nätverk. Lämna Couchy-guiden öppen. Installera Couchy-kompanjonen och aktivera ADB Debugging innan du kör kommandot.</string>
-    <string name="fire_companion_guide_finish">Välj Klart på TV:n. När Couchy verifierar behörigheten, välj Använd Couchy som startskärmsapp.</string>
 </resources>
