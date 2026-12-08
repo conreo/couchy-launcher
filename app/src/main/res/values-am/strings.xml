@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">ይህ Fire TV የኃይል ጊዜ ማብቂያ ቅንብሮችን ገጽ አያጋልጥም።</string>
     <string name="fire_tv_restart_path">በእኔ Fire TV ውስጥ፣ ዳግም አስጀምርን ይምረጡ።</string>
     <string name="item_fire_tv_settings">Fire TV ቅንብሮች</string>
+    <string name="fire_companion_home_intro">ቤትን በዚህ Fire TV ላይ ሲጫኑ Couchy ተጓዳኝን ይጠቀሙ።</string>
+    <string name="fire_companion_required">የCouchy ጓደኛ የቤት እና የርቀት አዝራር ካርታ ስራን ይቆጣጠራል። ለመቀጠል ይጫኑት።</string>
+    <string name="fire_companion_access_help">በተደራሽነት Couchy remote buttonsን አንቃ። ቅንብሩ የማይገኝ ከሆነ የስልክ መመሪያውን ይጠቀሙ።</string>
+    <string name="fire_companion_enable_failed">የFire TV መነሻ ቅንብርን መቀየር አልተቻለም። ተጓዳኝ እና የተደራሽነት ፈቃዱን ያረጋግጡ።</string>
+    <string name="fire_companion_previous_service">Home on Fire አሁንም ነቅቷል። የCouchy ጓደኛውን ከመሞከርዎ በፊት የመነሻ አቅጣጫውን ያጥፉት።</string>
+    <string name="fire_companion_phone_qr">የQR ኮድ ለCouchy አጃቢ የስልክ መመሪያ</string>
+    <string name="fire_companion_guide_title">Couchy አጃቢ ማዋቀር · Fire TV</string>
+    <string name="fire_companion_guide_heading">የCouchy ጓደኛን ያዋቅሩ</string>
+    <string name="fire_companion_guide_intro">ስልክዎን እና Fire TV በተመሳሳይ አውታረ መረብ ላይ ያቆዩት። የCouchy አዋቂውን ክፍት ይተውት። ትዕዛዙን ከማሄድዎ በፊት የCouchy ጓደኛን ይጫኑ እና ADB ማረምን አንቃ ን ያብሩ።</string>
+    <string name="fire_companion_guide_finish">በቴሌቪዥኑ ላይ ተከናውኗል ን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ Couchyን እንደ መነሻ ማያ መተግበሪያ ይጠቀሙ ን ይምረጡ።</string>
     <string name="fire_home_developer_steps">የገንቢ አማራጮች ከተደበቀ የእኔን Fire TV → Aboutን ይክፈቱ፣ የመሳሪያውን ስም ይምረጡ እና OKን ሰባት ጊዜ ይጫኑ።</string>
     <string name="fire_home_enable_adb">ADB ማረምን አንቃ</string>
     <string name="fire_home_adb_steps">በእኔ Fire TV → የገንቢ አማራጮች ውስጥ ADB ማረምን ያብሩ እና ተመለስን ይጫኑ።</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
-    <string name="fire_companion_home_intro">ቤትን በዚህ Fire TV ላይ ሲጫኑ Couchy ተጓዳኝን ይጠቀሙ።</string>
-    <string name="fire_companion_required">የCouchy ጓደኛ የቤት እና የርቀት አዝራር ካርታ ስራን ይቆጣጠራል። ለመቀጠል ይጫኑት።</string>
-    <string name="fire_companion_access_help">በተደራሽነት Couchy remote buttonsን አንቃ። ቅንብሩ የማይገኝ ከሆነ የስልክ መመሪያውን ይጠቀሙ።</string>
-    <string name="fire_companion_enable_failed">የFire TV መነሻ ቅንብርን መቀየር አልተቻለም። ተጓዳኝ እና የተደራሽነት ፈቃዱን ያረጋግጡ።</string>
-    <string name="fire_companion_previous_service">Home on Fire አሁንም ነቅቷል። የCouchy ጓደኛውን ከመሞከርዎ በፊት የመነሻ አቅጣጫውን ያጥፉት።</string>
-    <string name="fire_companion_phone_qr">የQR ኮድ ለCouchy አጃቢ የስልክ መመሪያ</string>
-    <string name="fire_companion_guide_title">Couchy አጃቢ ማዋቀር · Fire TV</string>
-    <string name="fire_companion_guide_heading">የCouchy ጓደኛን ያዋቅሩ</string>
-    <string name="fire_companion_guide_intro">ስልክዎን እና Fire TV በተመሳሳይ አውታረ መረብ ላይ ያቆዩት። የCouchy አዋቂውን ክፍት ይተውት። ትዕዛዙን ከማሄድዎ በፊት የCouchy ጓደኛን ይጫኑ እና ADB ማረምን አንቃ ን ያብሩ።</string>
-    <string name="fire_companion_guide_finish">በቴሌቪዥኑ ላይ ተከናውኗል ን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ Couchyን እንደ መነሻ ማያ መተግበሪያ ይጠቀሙ ን ይምረጡ።</string>
 </resources>
