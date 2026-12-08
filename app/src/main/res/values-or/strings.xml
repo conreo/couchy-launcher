@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">ଏହା Fire TV ଏକ ପାୱାର୍ ଟାଇମଆଉଟ୍ ସେଟିଙ୍ଗ୍ ପୃଷ୍ଠାକୁ ପ୍ରକାଶ କରେ ନାହିଁ |</string>
     <string name="fire_tv_restart_path">ମୋ Fire TV ରେ, ପୁନ art ଆରମ୍ଭ ବାଛନ୍ତୁ |</string>
     <string name="item_fire_tv_settings">Fire TV ସେଟିଙ୍ଗ୍ |</string>
+    <string name="fire_companion_home_intro">ଯେତେବେଳେ ଆପଣ ଏହି Fire TV ଉପରେ ହୋମ୍ ଦବାନ୍ତି Couchy ଖୋଲିବାକୁ Couchy ସାଥୀ ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="fire_companion_required">Couchy ସାଥୀ ହୋମ୍ ଏବଂ ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ପରିଚାଳନା କରେ | ଜାରି ରଖିବାକୁ ଏହାକୁ ସଂସ୍ଥାପନ କରନ୍ତୁ |</string>
+    <string name="fire_companion_access_help">ଆକ୍ସେସିବିଲିଟିରେ Couchy remote buttons ସକ୍ଷମ କରନ୍ତୁ | ଯଦି ସେଟିଂ ଉପଲବ୍ଧ ନାହିଁ, ଫୋନ୍ ଗାଇଡ୍ ବ୍ୟବହାର କରନ୍ତୁ |</string>
+    <string name="fire_companion_enable_failed">Fire TV ହୋମ୍ ସେଟିଂ ପରିବର୍ତ୍ତନ କରିପାରିବ ନାହିଁ | ସାଥୀ ଏବଂ ଏହାର ଆକ୍ସେସିବିଲିଟି ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ |</string>
+    <string name="fire_companion_previous_service">Home on Fire ଏପର୍ଯ୍ୟନ୍ତ ସକ୍ଷମ ହୋଇଛି | Couchy ସାଥୀକୁ ପରୀକ୍ଷା କରିବା ପୂର୍ବରୁ ଏହାର ହୋମ ପୁନ ir ନିର୍ଦ୍ଦେଶକୁ ବନ୍ଦ କରନ୍ତୁ |</string>
+    <string name="fire_companion_phone_qr">Couchy ସାଥୀ ଫୋନ୍ ଗାଇଡ୍ ପାଇଁ QR କୋଡ୍ |</string>
+    <string name="fire_companion_guide_title">Couchy ସାଥୀ ସେଟଅପ୍ · Fire TV |</string>
+    <string name="fire_companion_guide_heading">Couchy ସାଥୀ ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
+    <string name="fire_companion_guide_intro">ସମାନ ନେଟୱାର୍କରେ ଆପଣଙ୍କର ଫୋନ୍ ଏବଂ Fire TV ରଖନ୍ତୁ | Couchy ୱିଜାର୍ଡକୁ ଖୋଲା ରଖନ୍ତୁ | Couchy ସାଥୀ ସଂସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ନିର୍ଦ୍ଦେଶ ଚଳାଇବା ପୂର୍ବରୁ ADB ତ୍ରୁଟି ନିବାରଣକୁ ସକ୍ଷମ କରନ୍ତୁ | ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
+    <string name="fire_companion_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ହୋମ ସ୍କ୍ରିନ ଆପ୍ ଭାବରେ Couchy ବ୍ୟବହାର କରନ୍ତୁ | ଚୟନ କରନ୍ତୁ |</string>
     <string name="fire_home_developer_steps">ଯଦି ଡେଭଲପର୍ ଅପ୍ସନ୍ ଲୁକ୍କାୟିତ, ମୋର Fire TV → ବିଷୟରେ ଖୋଲନ୍ତୁ, ଡିଭାଇସ୍ ନାମ ଚୟନ କରନ୍ତୁ ଏବଂ ସାତଥର OK ଦବାନ୍ତୁ |</string>
     <string name="fire_home_enable_adb">ADB ତ୍ରୁଟି ନିବାରଣକୁ ସକ୍ଷମ କରନ୍ତୁ |</string>
     <string name="fire_home_adb_steps">ମୋର Fire TV → ବିକାଶକାରୀ ବିକଳ୍ପଗୁଡ଼ିକରେ, ADB ତ୍ରୁଟି ନିବାରଣ ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ, ତାପରେ ପଛକୁ ଦବାନ୍ତୁ |</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
     <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
     <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
-    <string name="fire_companion_home_intro">ଯେତେବେଳେ ଆପଣ ଏହି Fire TV ଉପରେ ହୋମ୍ ଦବାନ୍ତି Couchy ଖୋଲିବାକୁ Couchy ସାଥୀ ବ୍ୟବହାର କରନ୍ତୁ |</string>
-    <string name="fire_companion_required">Couchy ସାଥୀ ହୋମ୍ ଏବଂ ରିମୋଟ୍ ବଟନ୍ ମ୍ୟାପିଙ୍ଗ୍ ପରିଚାଳନା କରେ | ଜାରି ରଖିବାକୁ ଏହାକୁ ସଂସ୍ଥାପନ କରନ୍ତୁ |</string>
-    <string name="fire_companion_access_help">ଆକ୍ସେସିବିଲିଟିରେ Couchy remote buttons ସକ୍ଷମ କରନ୍ତୁ | ଯଦି ସେଟିଂ ଉପଲବ୍ଧ ନାହିଁ, ଫୋନ୍ ଗାଇଡ୍ ବ୍ୟବହାର କରନ୍ତୁ |</string>
-    <string name="fire_companion_enable_failed">Fire TV ହୋମ୍ ସେଟିଂ ପରିବର୍ତ୍ତନ କରିପାରିବ ନାହିଁ | ସାଥୀ ଏବଂ ଏହାର ଆକ୍ସେସିବିଲିଟି ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ |</string>
-    <string name="fire_companion_previous_service">Home on Fire ଏପର୍ଯ୍ୟନ୍ତ ସକ୍ଷମ ହୋଇଛି | Couchy ସାଥୀକୁ ପରୀକ୍ଷା କରିବା ପୂର୍ବରୁ ଏହାର ହୋମ ପୁନ ir ନିର୍ଦ୍ଦେଶକୁ ବନ୍ଦ କରନ୍ତୁ |</string>
-    <string name="fire_companion_phone_qr">Couchy ସାଥୀ ଫୋନ୍ ଗାଇଡ୍ ପାଇଁ QR କୋଡ୍ |</string>
-    <string name="fire_companion_guide_title">Couchy ସାଥୀ ସେଟଅପ୍ · Fire TV |</string>
-    <string name="fire_companion_guide_heading">Couchy ସାଥୀ ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
-    <string name="fire_companion_guide_intro">ସମାନ ନେଟୱାର୍କରେ ଆପଣଙ୍କର ଫୋନ୍ ଏବଂ Fire TV ରଖନ୍ତୁ | Couchy ୱିଜାର୍ଡକୁ ଖୋଲା ରଖନ୍ତୁ | Couchy ସାଥୀ ସଂସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ନିର୍ଦ୍ଦେଶ ଚଳାଇବା ପୂର୍ବରୁ ADB ତ୍ରୁଟି ନିବାରଣକୁ ସକ୍ଷମ କରନ୍ତୁ | ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
-    <string name="fire_companion_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ହୋମ ସ୍କ୍ରିନ ଆପ୍ ଭାବରେ Couchy ବ୍ୟବହାର କରନ୍ତୁ | ଚୟନ କରନ୍ତୁ |</string>
 </resources>
