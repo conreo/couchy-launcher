@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Fire TV ນີ້ບໍ່ໄດ້ເປີດເຜີຍໜ້າການຕັ້ງຄ່າການໝົດເວລາຂອງພະລັງງານ.</string>
     <string name="fire_tv_restart_path">ໃນ Fire TV ຂອງຂ້ອຍ, ເລືອກ Restart.</string>
     <string name="item_fire_tv_settings">Fire TV ການຕັ້ງຄ່າ</string>
+    <string name="fire_companion_home_intro">ໃຊ້ຄູ່ Couchy ເພື່ອເປີດ Couchy ເມື່ອທ່ານກົດ Home ໃນ Fire TV ນີ້.</string>
+    <string name="fire_companion_required">ຄູ່ Couchy ຈັດການການສ້າງແຜນທີ່ປຸ່ມ Home ແລະທາງໄກ. ຕິດຕັ້ງມັນເພື່ອສືບຕໍ່.</string>
+    <string name="fire_companion_access_help">ເປີດໃຊ້ Couchy remote buttons ໃນການເຂົ້າເຖິງ. ຖ້າການຕັ້ງຄ່າບໍ່ສາມາດໃຊ້ໄດ້, ໃຫ້ໃຊ້ຄູ່ມືໂທລະສັບ.</string>
+    <string name="fire_companion_enable_failed">ບໍ່ສາມາດປ່ຽນການຕັ້ງຄ່າ Fire TV Home ໄດ້. ກວດເບິ່ງຄູ່ຮ່ວມແລະການອະນຸຍາດການເຂົ້າເຖິງຂອງມັນ.</string>
+    <string name="fire_companion_previous_service">Home on Fire ຍັງຖືກເປີດໃຊ້ຢູ່. ປິດການປ່ຽນເສັ້ນທາງຫນ້າທໍາອິດຂອງມັນກ່ອນທີ່ຈະທົດສອບຄູ່ Couchy.</string>
+    <string name="fire_companion_phone_qr">ລະຫັດ QR ສໍາລັບຄູ່ມືໂທລະສັບຄູ່ Couchy</string>
+    <string name="fire_companion_guide_title">ການຕັ້ງຄ່າຄູ່ Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">ຕັ້ງຄ່າຄູ່ Couchy</string>
+    <string name="fire_companion_guide_intro">ຮັກສາໂທລະສັບ ແລະ Fire TV ຂອງທ່ານຢູ່ໃນເຄືອຂ່າຍດຽວກັນ. ປ່ອຍໃຫ້ຕົວຊ່ວຍສ້າງ Couchy ເປີດ. ຕິດຕັ້ງຄູ່ Couchy ແລະເປີດ ADB Debugging ກ່ອນທີ່ຈະດໍາເນີນການຄໍາສັ່ງ.</string>
+    <string name="fire_companion_guide_finish">ໃນໂທລະພາບ, ເລືອກ ສຳເລັດແລ້ວ. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກ Use Couchy as the home screen app.</string>
     <string name="fire_home_developer_steps">ຖ້າຕົວເລືອກນັກພັດທະນາຖືກເຊື່ອງໄວ້, ເປີດ My Fire TV → ກ່ຽວກັບ, ເລືອກຊື່ອຸປະກອນ, ແລະກົດ OK ເຈັດເທື່ອ.</string>
     <string name="fire_home_enable_adb">ເປີດໃຊ້ ADB Debugging</string>
     <string name="fire_home_adb_steps">ໃນ Fire TV ຂອງຂ້ອຍ → ຕົວເລືອກນັກພັດທະນາ, ເປີດ ADB Debugging, ຈາກນັ້ນກົດ Back.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
     <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
     <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
-    <string name="fire_companion_home_intro">ໃຊ້ຄູ່ Couchy ເພື່ອເປີດ Couchy ເມື່ອທ່ານກົດ Home ໃນ Fire TV ນີ້.</string>
-    <string name="fire_companion_required">ຄູ່ Couchy ຈັດການການສ້າງແຜນທີ່ປຸ່ມ Home ແລະທາງໄກ. ຕິດຕັ້ງມັນເພື່ອສືບຕໍ່.</string>
-    <string name="fire_companion_access_help">ເປີດໃຊ້ Couchy remote buttons ໃນການເຂົ້າເຖິງ. ຖ້າການຕັ້ງຄ່າບໍ່ສາມາດໃຊ້ໄດ້, ໃຫ້ໃຊ້ຄູ່ມືໂທລະສັບ.</string>
-    <string name="fire_companion_enable_failed">ບໍ່ສາມາດປ່ຽນການຕັ້ງຄ່າ Fire TV Home ໄດ້. ກວດເບິ່ງຄູ່ຮ່ວມແລະການອະນຸຍາດການເຂົ້າເຖິງຂອງມັນ.</string>
-    <string name="fire_companion_previous_service">Home on Fire ຍັງຖືກເປີດໃຊ້ຢູ່. ປິດການປ່ຽນເສັ້ນທາງຫນ້າທໍາອິດຂອງມັນກ່ອນທີ່ຈະທົດສອບຄູ່ Couchy.</string>
-    <string name="fire_companion_phone_qr">ລະຫັດ QR ສໍາລັບຄູ່ມືໂທລະສັບຄູ່ Couchy</string>
-    <string name="fire_companion_guide_title">ການຕັ້ງຄ່າຄູ່ Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">ຕັ້ງຄ່າຄູ່ Couchy</string>
-    <string name="fire_companion_guide_intro">ຮັກສາໂທລະສັບ ແລະ Fire TV ຂອງທ່ານຢູ່ໃນເຄືອຂ່າຍດຽວກັນ. ປ່ອຍໃຫ້ຕົວຊ່ວຍສ້າງ Couchy ເປີດ. ຕິດຕັ້ງຄູ່ Couchy ແລະເປີດ ADB Debugging ກ່ອນທີ່ຈະດໍາເນີນການຄໍາສັ່ງ.</string>
-    <string name="fire_companion_guide_finish">ໃນໂທລະພາບ, ເລືອກ ສຳເລັດແລ້ວ. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກ Use Couchy as the home screen app.</string>
 </resources>
