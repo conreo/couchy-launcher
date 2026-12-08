@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Hii Fire TV haifichui ukurasa wa mipangilio ya kuisha kwa umeme.</string>
     <string name="fire_tv_restart_path">Katika Fire TV Yangu, chagua Anzisha Upya.</string>
     <string name="item_fire_tv_settings">Fire TV mipangilio</string>
+    <string name="fire_companion_home_intro">Tumia mwandani wa Couchy kufungua Couchy unapobonyeza Nyumbani kwenye Fire TV hii.</string>
+    <string name="fire_companion_required">Mshirika wa Couchy hushughulikia ramani ya kitufe cha Nyumbani na cha mbali. Isakinishe ili kuendelea.</string>
+    <string name="fire_companion_access_help">Washa Couchy remote buttons katika Ufikivu. Ikiwa mpangilio haupatikani, tumia mwongozo wa simu.</string>
+    <string name="fire_companion_enable_failed">Haikuweza kubadilisha mpangilio wa Nyumbani wa Fire TV. Angalia mwandani na ruhusa yake ya Ufikivu.</string>
+    <string name="fire_companion_previous_service">Home on Fire bado imewezeshwa. Zima uelekezaji upya wake wa Nyumbani kabla ya kujaribu mwandani wa Couchy.</string>
+    <string name="fire_companion_phone_qr">Msimbo wa QR wa mwongozo wa simu wa Couchy</string>
+    <string name="fire_companion_guide_title">usanidi mwenzi wa Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Weka mwenzi wa Couchy</string>
+    <string name="fire_companion_guide_intro">Weka simu yako na Fire TV kwenye mtandao sawa. Acha mchawi wa Couchy wazi. Sakinisha mwenzi wa Couchy na uwashe Utatuzi wa ADB kabla ya kutekeleza amri.</string>
+    <string name="fire_companion_guide_finish">Kwenye TV, chagua Imekamilika. Wakati Couchy inathibitisha ruhusa, chagua Tumia Couchy kama programu ya skrini ya kwanza.</string>
     <string name="fire_home_developer_steps">Ikiwa Chaguo za Wasanidi Programu zimefichwa, fungua My Fire TV → Kuhusu, chagua jina la kifaa, na ubonyeze OK mara saba.</string>
     <string name="fire_home_enable_adb">Washa ADB Utatuzi</string>
     <string name="fire_home_adb_steps">Katika Fire TV Yangu → Chaguo za Msanidi, washa ADB Utatuzi, kisha ubonyeze Nyuma.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
     <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
     <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
-    <string name="fire_companion_home_intro">Tumia mwandani wa Couchy kufungua Couchy unapobonyeza Nyumbani kwenye Fire TV hii.</string>
-    <string name="fire_companion_required">Mshirika wa Couchy hushughulikia ramani ya kitufe cha Nyumbani na cha mbali. Isakinishe ili kuendelea.</string>
-    <string name="fire_companion_access_help">Washa Couchy remote buttons katika Ufikivu. Ikiwa mpangilio haupatikani, tumia mwongozo wa simu.</string>
-    <string name="fire_companion_enable_failed">Haikuweza kubadilisha mpangilio wa Nyumbani wa Fire TV. Angalia mwandani na ruhusa yake ya Ufikivu.</string>
-    <string name="fire_companion_previous_service">Home on Fire bado imewezeshwa. Zima uelekezaji upya wake wa Nyumbani kabla ya kujaribu mwandani wa Couchy.</string>
-    <string name="fire_companion_phone_qr">Msimbo wa QR wa mwongozo wa simu wa Couchy</string>
-    <string name="fire_companion_guide_title">usanidi mwenzi wa Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Weka mwenzi wa Couchy</string>
-    <string name="fire_companion_guide_intro">Weka simu yako na Fire TV kwenye mtandao sawa. Acha mchawi wa Couchy wazi. Sakinisha mwenzi wa Couchy na uwashe Utatuzi wa ADB kabla ya kutekeleza amri.</string>
-    <string name="fire_companion_guide_finish">Kwenye TV, chagua Imekamilika. Wakati Couchy inathibitisha ruhusa, chagua Tumia Couchy kama programu ya skrini ya kwanza.</string>
 </resources>
