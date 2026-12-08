@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Dan Fire TV ma jesponix paġna ta\' settings ta\' timeout tal-enerġija.</string>
     <string name="fire_tv_restart_path">F\' Fire TV Tiegħi, agħżel Nerġgħu.</string>
     <string name="item_fire_tv_settings">Settings ta’ Fire TV</string>
+    <string name="fire_companion_home_intro">Uża l-kumpann Couchy biex tiftaħ Couchy meta tagħfas Home fuq dan Fire TV.</string>
+    <string name="fire_companion_required">Il-kumpann Couchy jimmaniġġja l-immappjar tal-buttuni tad-dar u remoti. Installaha biex tkompli.</string>
+    <string name="fire_companion_access_help">Ippermetti Couchy remote buttons fl-Aċċessibilità. Jekk is-setting ma jkunx disponibbli, uża l-gwida tat-telefon.</string>
+    <string name="fire_companion_enable_failed">Ma setgħetx tibdel is-setting tad-dar Fire TV. Iċċekkja l-kumpann u l-permess ta \'Aċċessibilità tiegħu.</string>
+    <string name="fire_companion_previous_service">Home on Fire għadu attivat. Itfi redirect Home tagħha qabel ma tittestja l-kumpann Couchy.</string>
+    <string name="fire_companion_phone_qr">Kodiċi QR għall-gwida tat-telefon anċillari Couchy</string>
+    <string name="fire_companion_guide_title">Setup ta\' kumpann Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Waħħal il-kumpann Couchy</string>
+    <string name="fire_companion_guide_intro">Żomm it-telefon tiegħek u Fire TV fuq l-istess netwerk. Ħalli l-wizard Couchy miftuħ. Installa l-kumpann Couchy u ixgħel ADB Debugging qabel ma tmexxi l-kmand.</string>
+    <string name="fire_companion_guide_finish">Fuq it-TV, agħżel F\'dan il-każ. Meta Couchy jivverifika l-permess, agħżel Uża Couchy bħala Home.</string>
     <string name="fire_home_developer_steps">Jekk l-Għażliet tal-Iżviluppatur hija moħbija, iftaħ Tiegħi Fire TV → Dwar, agħżel l-isem tal-apparat, u agħfas OK seba\' darbiet.</string>
     <string name="fire_home_enable_adb">Ippermetti ADB Debugging</string>
     <string name="fire_home_adb_steps">F\' Fire TV Tiegħi → Għażliet tal-Iżviluppatur, ixgħel ADB Debugging, imbagħad agħfas Lura.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Irritorna għall-lanċjar oriġinali tat-TV</string>
     <string name="wizard_fire_confirm_home">Liema launcher jiftaħ meta tagħfas il-buttuna Home fuq ir-remote?</string>
     <string name="wizard_fire_return_stock_help">Iftaħ Home on Fire u iddiżattiva Replace Home biex tuża l-lanċjar oriġinali tat-TV.</string>
-    <string name="fire_companion_home_intro">Uża l-kumpann Couchy biex tiftaħ Couchy meta tagħfas Home fuq dan Fire TV.</string>
-    <string name="fire_companion_required">Il-kumpann Couchy jimmaniġġja l-immappjar tal-buttuni tad-dar u remoti. Installaha biex tkompli.</string>
-    <string name="fire_companion_access_help">Ippermetti Couchy remote buttons fl-Aċċessibilità. Jekk is-setting ma jkunx disponibbli, uża l-gwida tat-telefon.</string>
-    <string name="fire_companion_enable_failed">Ma setgħetx tibdel is-setting tad-dar Fire TV. Iċċekkja l-kumpann u l-permess ta \'Aċċessibilità tiegħu.</string>
-    <string name="fire_companion_previous_service">Home on Fire għadu attivat. Itfi redirect Home tagħha qabel ma tittestja l-kumpann Couchy.</string>
-    <string name="fire_companion_phone_qr">Kodiċi QR għall-gwida tat-telefon anċillari Couchy</string>
-    <string name="fire_companion_guide_title">Setup ta\' kumpann Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Waħħal il-kumpann Couchy</string>
-    <string name="fire_companion_guide_intro">Żomm it-telefon tiegħek u Fire TV fuq l-istess netwerk. Ħalli l-wizard Couchy miftuħ. Installa l-kumpann Couchy u ixgħel ADB Debugging qabel ma tmexxi l-kmand.</string>
-    <string name="fire_companion_guide_finish">Fuq it-TV, agħżel F\'dan il-każ. Meta Couchy jivverifika l-permess, agħżel Uża Couchy bħala Home.</string>
 </resources>
