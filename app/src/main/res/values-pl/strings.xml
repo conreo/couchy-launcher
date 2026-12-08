@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">To Fire TV nie wyświetla strony ustawień limitu czasu zasilania.</string>
     <string name="fire_tv_restart_path">W Moim Fire TV wybierz Uruchom ponownie.</string>
     <string name="item_fire_tv_settings">Ustawienia Fire TV.</string>
+    <string name="fire_companion_home_intro">Użyj towarzysza Couchy, aby otworzyć Couchy po naciśnięciu przycisku Home na tym Fire TV.</string>
+    <string name="fire_companion_required">Towarzysz Couchy obsługuje mapowanie przycisków Home i zdalnych. Zainstaluj, aby kontynuować.</string>
+    <string name="fire_companion_access_help">Włącz Couchy remote buttons w Dostępności. Jeżeli ustawienie jest niedostępne, skorzystaj z instrukcji obsługi telefonu.</string>
+    <string name="fire_companion_enable_failed">Nie można zmienić ustawienia głównego Fire TV. Sprawdź towarzysza i jego uprawnienia dostępności.</string>
+    <string name="fire_companion_previous_service">Home on Fire jest nadal włączony. Wyłącz przekierowanie strony głównej przed przetestowaniem towarzysza Couchy.</string>
+    <string name="fire_companion_phone_qr">Kod QR do przewodnika po telefonie towarzyszącym Couchy</string>
+    <string name="fire_companion_guide_title">Konfiguracja towarzysząca Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Skonfiguruj element towarzyszący Couchy</string>
+    <string name="fire_companion_guide_intro">Trzymaj telefon i Fire TV w tej samej sieci. Pozostaw kreatora Couchy otwartego. Zainstaluj dodatek Couchy i włącz debugowanie ADB przed uruchomieniem polecenia.</string>
+    <string name="fire_companion_guide_finish">W telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz Użyj Couchy jako ekranu głównego.</string>
     <string name="fire_home_developer_steps">Jeśli Opcje programisty są ukryte, otwórz Moje Fire TV → Informacje, wybierz nazwę urządzenia i naciśnij siedem razy OK.</string>
     <string name="fire_home_enable_adb">Włącz debugowanie ADB.</string>
     <string name="fire_home_adb_steps">W Moje Fire TV → Opcje programistyczne włącz ADB Debugowanie, a następnie naciśnij Wstecz.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Wróć do oryginalnego programu uruchamiającego telewizora</string>
     <string name="wizard_fire_confirm_home">Który program uruchamiający otwiera się po naciśnięciu przycisku Home na pilocie?</string>
     <string name="wizard_fire_return_stock_help">Otwórz Home on Fire i wyłącz Replace Home, aby użyć oryginalnego programu uruchamiającego telewizora.</string>
-    <string name="fire_companion_home_intro">Użyj towarzysza Couchy, aby otworzyć Couchy po naciśnięciu przycisku Home na tym Fire TV.</string>
-    <string name="fire_companion_required">Towarzysz Couchy obsługuje mapowanie przycisków Home i zdalnych. Zainstaluj, aby kontynuować.</string>
-    <string name="fire_companion_access_help">Włącz Couchy remote buttons w Dostępności. Jeżeli ustawienie jest niedostępne, skorzystaj z instrukcji obsługi telefonu.</string>
-    <string name="fire_companion_enable_failed">Nie można zmienić ustawienia głównego Fire TV. Sprawdź towarzysza i jego uprawnienia dostępności.</string>
-    <string name="fire_companion_previous_service">Home on Fire jest nadal włączony. Wyłącz przekierowanie strony głównej przed przetestowaniem towarzysza Couchy.</string>
-    <string name="fire_companion_phone_qr">Kod QR do przewodnika po telefonie towarzyszącym Couchy</string>
-    <string name="fire_companion_guide_title">Konfiguracja towarzysząca Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Skonfiguruj element towarzyszący Couchy</string>
-    <string name="fire_companion_guide_intro">Trzymaj telefon i Fire TV w tej samej sieci. Pozostaw kreatora Couchy otwartego. Zainstaluj dodatek Couchy i włącz debugowanie ADB przed uruchomieniem polecenia.</string>
-    <string name="fire_companion_guide_finish">W telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz Użyj Couchy jako ekranu głównego.</string>
 </resources>
