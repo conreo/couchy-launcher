@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Fire TV ini tidak menampilkan halaman pengaturan batas waktu daya.</string>
     <string name="fire_tv_restart_path">Di Fire TV Saya, pilih Mulai Ulang.</string>
     <string name="item_fire_tv_settings">pengaturan Fire TV.</string>
+    <string name="fire_companion_home_intro">Gunakan pendamping Couchy untuk membuka Couchy saat Anda menekan Beranda di Fire TV ini.</string>
+    <string name="fire_companion_required">Pendamping Couchy menangani pemetaan tombol Beranda dan jarak jauh. Instal untuk melanjutkan.</string>
+    <string name="fire_companion_access_help">Aktifkan Couchy remote buttons di Aksesibilitas. Jika pengaturan tidak tersedia, gunakan panduan telepon.</string>
+    <string name="fire_companion_enable_failed">Tidak dapat mengubah pengaturan Beranda Fire TV. Periksa pendamping dan izin Aksesibilitasnya.</string>
+    <string name="fire_companion_previous_service">Home on Fire masih diaktifkan. Matikan pengalihan Beranda sebelum menguji pendamping Couchy.</string>
+    <string name="fire_companion_phone_qr">Kode QR untuk panduan telepon pendamping Couchy</string>
+    <string name="fire_companion_guide_title">Pengaturan pendamping Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Siapkan pendamping Couchy</string>
+    <string name="fire_companion_guide_intro">Simpan ponsel Anda dan Fire TV di jaringan yang sama. Biarkan wizard Couchy terbuka. Instal pendamping Couchy dan aktifkan ADB Debugging sebelum menjalankan perintah.</string>
+    <string name="fire_companion_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Gunakan Couchy sebagai layar utama.</string>
     <string name="fire_home_developer_steps">Jika Opsi Pengembang disembunyikan, buka Saya Fire TV → Tentang, pilih nama perangkat, dan tekan OK tujuh kali.</string>
     <string name="fire_home_enable_adb">Aktifkan Debugging ADB.</string>
     <string name="fire_home_adb_steps">Di Fire TV Saya → Opsi Pengembang, aktifkan Debugging ADB, lalu tekan Kembali.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Kembali ke peluncur asli TV</string>
     <string name="wizard_fire_confirm_home">Peluncur mana yang terbuka saat Anda menekan tombol Beranda di remote?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan nonaktifkan Replace Home untuk menggunakan peluncur asli TV.</string>
-    <string name="fire_companion_home_intro">Gunakan pendamping Couchy untuk membuka Couchy saat Anda menekan Beranda di Fire TV ini.</string>
-    <string name="fire_companion_required">Pendamping Couchy menangani pemetaan tombol Beranda dan jarak jauh. Instal untuk melanjutkan.</string>
-    <string name="fire_companion_access_help">Aktifkan Couchy remote buttons di Aksesibilitas. Jika pengaturan tidak tersedia, gunakan panduan telepon.</string>
-    <string name="fire_companion_enable_failed">Tidak dapat mengubah pengaturan Beranda Fire TV. Periksa pendamping dan izin Aksesibilitasnya.</string>
-    <string name="fire_companion_previous_service">Home on Fire masih diaktifkan. Matikan pengalihan Beranda sebelum menguji pendamping Couchy.</string>
-    <string name="fire_companion_phone_qr">Kode QR untuk panduan telepon pendamping Couchy</string>
-    <string name="fire_companion_guide_title">Pengaturan pendamping Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Siapkan pendamping Couchy</string>
-    <string name="fire_companion_guide_intro">Simpan ponsel Anda dan Fire TV di jaringan yang sama. Biarkan wizard Couchy terbuka. Instal pendamping Couchy dan aktifkan ADB Debugging sebelum menjalankan perintah.</string>
-    <string name="fire_companion_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Gunakan Couchy sebagai layar utama.</string>
 </resources>
