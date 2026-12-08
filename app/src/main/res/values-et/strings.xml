@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">See Fire TV ei avalda toite ajalõpu sätete lehte.</string>
     <string name="fire_tv_restart_path">Minu Fire TV-s valige Taaskäivita.</string>
     <string name="item_fire_tv_settings">Fire TV seaded</string>
+    <string name="fire_companion_home_intro">Kasutage Couchy avamiseks kaaslast Couchy, kui vajutate sellel Fire TV nuppu Kodu.</string>
+    <string name="fire_companion_required">Kaaslane Couchy tegeleb kodu- ja kaugjuhtimisnuppude kaardistamisega. Jätkamiseks installige see.</string>
+    <string name="fire_companion_access_help">Lubage juurdepääsetavuses Couchy remote buttons. Kui seade pole saadaval, kasutage telefoni juhendit.</string>
+    <string name="fire_companion_enable_failed">Seadet Fire TV Home ei saanud muuta. Kontrollige kaaslast ja selle juurdepääsetavuse luba.</string>
+    <string name="fire_companion_previous_service">Home on Fire on endiselt lubatud. Enne kaaslase Couchy testimist lülitage selle kodu ümbersuunamine välja.</string>
+    <string name="fire_companion_phone_qr">QR-kood Couchy kaastelefonijuhendi jaoks</string>
+    <string name="fire_companion_guide_title">Couchy kaaslase seadistus · Fire TV</string>
+    <string name="fire_companion_guide_heading">Seadistage kaaslane Couchy</string>
+    <string name="fire_companion_guide_intro">Hoidke oma telefon ja Fire TV samas võrgus. Jätke Couchy viisard avatuks. Installige Couchy kaaslane ja lülitage enne käsu käivitamist sisse ADB silumine.</string>
+    <string name="fire_companion_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Kasutage avakuva rakendusena Couchy.</string>
     <string name="fire_home_developer_steps">Kui arendaja valikud on peidetud, avage Minu Fire TV → Teave, valige seadme nimi ja vajutage seitse korda OK.</string>
     <string name="fire_home_enable_adb">Luba ADB silumine</string>
     <string name="fire_home_adb_steps">Lülitage jaotises Minu Fire TV → Arendaja valikud sisse ADB silumine, seejärel vajutage nuppu Tagasi.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
     <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
     <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
-    <string name="fire_companion_home_intro">Kasutage Couchy avamiseks kaaslast Couchy, kui vajutate sellel Fire TV nuppu Kodu.</string>
-    <string name="fire_companion_required">Kaaslane Couchy tegeleb kodu- ja kaugjuhtimisnuppude kaardistamisega. Jätkamiseks installige see.</string>
-    <string name="fire_companion_access_help">Lubage juurdepääsetavuses Couchy remote buttons. Kui seade pole saadaval, kasutage telefoni juhendit.</string>
-    <string name="fire_companion_enable_failed">Seadet Fire TV Home ei saanud muuta. Kontrollige kaaslast ja selle juurdepääsetavuse luba.</string>
-    <string name="fire_companion_previous_service">Home on Fire on endiselt lubatud. Enne kaaslase Couchy testimist lülitage selle kodu ümbersuunamine välja.</string>
-    <string name="fire_companion_phone_qr">QR-kood Couchy kaastelefonijuhendi jaoks</string>
-    <string name="fire_companion_guide_title">Couchy kaaslase seadistus · Fire TV</string>
-    <string name="fire_companion_guide_heading">Seadistage kaaslane Couchy</string>
-    <string name="fire_companion_guide_intro">Hoidke oma telefon ja Fire TV samas võrgus. Jätke Couchy viisard avatuks. Installige Couchy kaaslane ja lülitage enne käsu käivitamist sisse ADB silumine.</string>
-    <string name="fire_companion_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Kasutage avakuva rakendusena Couchy.</string>
 </resources>
