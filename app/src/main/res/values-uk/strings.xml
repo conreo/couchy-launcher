@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Цей Fire TV не відкриває сторінку налаштувань часу очікування живлення.</string>
     <string name="fire_tv_restart_path">У My Fire TV виберіть Restart.</string>
     <string name="item_fire_tv_settings">налаштування Fire TV.</string>
+    <string name="fire_companion_home_intro">Використовуйте компаньйон Couchy, щоб відкрити Couchy, натиснувши «Додому» на цьому Fire TV.</string>
+    <string name="fire_companion_required">Супутник Couchy обробляє відображення кнопок «Додому» та віддаленого керування. Встановіть його, щоб продовжити.</string>
+    <string name="fire_companion_access_help">Увімкніть Couchy remote buttons у доступності. Якщо налаштування недоступне, скористайтеся довідником телефону.</string>
+    <string name="fire_companion_enable_failed">Не вдалося змінити налаштування Fire TV Home. Перевірте компаньйон і його дозвіл на доступність.</string>
+    <string name="fire_companion_previous_service">Home on Fire все ще ввімкнено. Вимкніть його переспрямування на домашню сторінку перед тестуванням компаньйона Couchy.</string>
+    <string name="fire_companion_phone_qr">QR-код для телефонного довідника Couchy</string>
+    <string name="fire_companion_guide_title">Налаштування компаньйона Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Налаштуйте компаньйон Couchy</string>
+    <string name="fire_companion_guide_intro">Тримайте ваш телефон і Fire TV в одній мережі. Залиште майстер Couchy відкритим. Встановіть компаньйон Couchy і ввімкніть ADB Debugging перед виконанням команди.</string>
+    <string name="fire_companion_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Використовуйте Couchy як програму для головного екрана.</string>
     <string name="fire_home_developer_steps">Якщо Параметри розробника приховані, відкрийте My Fire TV → About, виберіть назву пристрою та натисніть OK сім разів.</string>
     <string name="fire_home_enable_adb">Увімкнути налагодження ADB.</string>
     <string name="fire_home_adb_steps">У розділі «Мої Fire TV → Параметри розробника» увімкніть «Налагодження ADB», а потім натисніть «Назад».</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Поверніться до оригінальної панелі запуску телевізора</string>
     <string name="wizard_fire_confirm_home">Яка панель запуску відкривається, коли ви натискаєте кнопку «Додому» на пульті?</string>
     <string name="wizard_fire_return_stock_help">Відкрийте Home on Fire і вимкніть Replace Home, щоб використовувати оригінальну програму запуску телевізора.</string>
-    <string name="fire_companion_home_intro">Використовуйте компаньйон Couchy, щоб відкрити Couchy, натиснувши «Додому» на цьому Fire TV.</string>
-    <string name="fire_companion_required">Супутник Couchy обробляє відображення кнопок «Додому» та віддаленого керування. Встановіть його, щоб продовжити.</string>
-    <string name="fire_companion_access_help">Увімкніть Couchy remote buttons у доступності. Якщо налаштування недоступне, скористайтеся довідником телефону.</string>
-    <string name="fire_companion_enable_failed">Не вдалося змінити налаштування Fire TV Home. Перевірте компаньйон і його дозвіл на доступність.</string>
-    <string name="fire_companion_previous_service">Home on Fire все ще ввімкнено. Вимкніть його переспрямування на домашню сторінку перед тестуванням компаньйона Couchy.</string>
-    <string name="fire_companion_phone_qr">QR-код для телефонного довідника Couchy</string>
-    <string name="fire_companion_guide_title">Налаштування компаньйона Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Налаштуйте компаньйон Couchy</string>
-    <string name="fire_companion_guide_intro">Тримайте ваш телефон і Fire TV в одній мережі. Залиште майстер Couchy відкритим. Встановіть компаньйон Couchy і ввімкніть ADB Debugging перед виконанням команди.</string>
-    <string name="fire_companion_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Використовуйте Couchy як програму для головного екрана.</string>
 </resources>
