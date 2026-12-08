@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">हे Fire TV पॉवर टाइमआउट सेटिंग्ज पृष्ठ उघड करत नाही.</string>
     <string name="fire_tv_restart_path">My Fire TV मध्ये, रीस्टार्ट निवडा.</string>
     <string name="item_fire_tv_settings">Fire TV सेटिंग्ज</string>
+    <string name="fire_companion_home_intro">जेव्हा तुम्ही या Fire TV वर होम दाबाल तेव्हा Couchy उघडण्यासाठी Couchy सहचर वापरा.</string>
+    <string name="fire_companion_required">Couchy सहचर होम आणि रिमोट बटण मॅपिंग हाताळते. सुरू ठेवण्यासाठी ते स्थापित करा.</string>
+    <string name="fire_companion_access_help">प्रवेशयोग्यतेमध्ये Couchy remote buttons सक्षम करा. सेटिंग अनुपलब्ध असल्यास, फोन मार्गदर्शक वापरा.</string>
+    <string name="fire_companion_enable_failed">Fire TV होम सेटिंग बदलू शकलो नाही. सहचर आणि त्याची प्रवेशयोग्यता परवानगी तपासा.</string>
+    <string name="fire_companion_previous_service">Home on Fire अजूनही सक्षम आहे. Couchy सहचराची चाचणी करण्यापूर्वी त्याचे मुख्यपृष्ठ पुनर्निर्देशन बंद करा.</string>
+    <string name="fire_companion_phone_qr">Couchy सहचर फोन मार्गदर्शकासाठी QR कोड</string>
+    <string name="fire_companion_guide_title">Couchy सहचर सेटअप · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy सहचर सेट करा</string>
+    <string name="fire_companion_guide_intro">तुमचा फोन आणि Fire TV एकाच नेटवर्कवर ठेवा. Couchy विझार्ड उघडा सोडा. Couchy सहचर स्थापित करा आणि आदेश चालवण्यापूर्वी ADB डीबगिंग सक्षम करा चालू करा.</string>
+    <string name="fire_companion_guide_finish">टीव्हीवर, झाले निवडा. जेव्हा Couchy परवानगीची पडताळणी करते, तेव्हा होम स्क्रीन ॲप म्हणून Couchy वापरा निवडा.</string>
     <string name="fire_home_developer_steps">विकसक पर्याय लपलेले असल्यास, माझे Fire TV → About उघडा, डिव्हाइसचे नाव निवडा आणि OK सात वेळा दाबा.</string>
     <string name="fire_home_enable_adb">ADB डीबगिंग सक्षम करा</string>
     <string name="fire_home_adb_steps">माझे Fire TV → विकसक पर्यायांमध्ये, ADB डीबगिंग चालू करा, नंतर मागे दाबा.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
     <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
     <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
-    <string name="fire_companion_home_intro">जेव्हा तुम्ही या Fire TV वर होम दाबाल तेव्हा Couchy उघडण्यासाठी Couchy सहचर वापरा.</string>
-    <string name="fire_companion_required">Couchy सहचर होम आणि रिमोट बटण मॅपिंग हाताळते. सुरू ठेवण्यासाठी ते स्थापित करा.</string>
-    <string name="fire_companion_access_help">प्रवेशयोग्यतेमध्ये Couchy remote buttons सक्षम करा. सेटिंग अनुपलब्ध असल्यास, फोन मार्गदर्शक वापरा.</string>
-    <string name="fire_companion_enable_failed">Fire TV होम सेटिंग बदलू शकलो नाही. सहचर आणि त्याची प्रवेशयोग्यता परवानगी तपासा.</string>
-    <string name="fire_companion_previous_service">Home on Fire अजूनही सक्षम आहे. Couchy सहचराची चाचणी करण्यापूर्वी त्याचे मुख्यपृष्ठ पुनर्निर्देशन बंद करा.</string>
-    <string name="fire_companion_phone_qr">Couchy सहचर फोन मार्गदर्शकासाठी QR कोड</string>
-    <string name="fire_companion_guide_title">Couchy सहचर सेटअप · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy सहचर सेट करा</string>
-    <string name="fire_companion_guide_intro">तुमचा फोन आणि Fire TV एकाच नेटवर्कवर ठेवा. Couchy विझार्ड उघडा सोडा. Couchy सहचर स्थापित करा आणि आदेश चालवण्यापूर्वी ADB डीबगिंग सक्षम करा चालू करा.</string>
-    <string name="fire_companion_guide_finish">टीव्हीवर, झाले निवडा. जेव्हा Couchy परवानगीची पडताळणी करते, तेव्हा होम स्क्रीन ॲप म्हणून Couchy वापरा निवडा.</string>
 </resources>
