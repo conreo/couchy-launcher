@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">ეს Fire TV არ ასახავს დენის დროის ამოწურვის პარამეტრების გვერდს.</string>
     <string name="fire_tv_restart_path">My Fire TV-ში აირჩიეთ გადატვირთვა.</string>
     <string name="item_fire_tv_settings">Fire TV პარამეტრები</string>
+    <string name="fire_companion_home_intro">გამოიყენეთ Couchy კომპანიონი Couchy-ის გასახსნელად, როდესაც დააჭირეთ მთავარ ღილაკს ამ Fire TV-ზე.</string>
+    <string name="fire_companion_required">Couchy კომპანიონი ამუშავებს სახლისა და დისტანციური ღილაკის რუკებს. დააინსტალირეთ გასაგრძელებლად.</string>
+    <string name="fire_companion_access_help">ჩართეთ Couchy remote buttons ხელმისაწვდომობაში. თუ პარამეტრი მიუწვდომელია, გამოიყენეთ ტელეფონის სახელმძღვანელო.</string>
+    <string name="fire_companion_enable_failed">Fire TV Home პარამეტრის შეცვლა ვერ მოხერხდა. შეამოწმეთ კომპანიონი და მისი ხელმისაწვდომობის ნებართვა.</string>
+    <string name="fire_companion_previous_service">Home on Fire კვლავ ჩართულია. გამორთეთ მისი მთავარი გადამისამართება Couchy კომპანიონის ტესტირებამდე.</string>
+    <string name="fire_companion_phone_qr">QR კოდი Couchy კომპანიონი ტელეფონის სახელმძღვანელოსთვის</string>
+    <string name="fire_companion_guide_title">Couchy კომპანიონის დაყენება · Fire TV</string>
+    <string name="fire_companion_guide_heading">დააყენეთ Couchy კომპანიონი</string>
+    <string name="fire_companion_guide_intro">შეინახეთ თქვენი ტელეფონი და Fire TV ერთ ქსელში. დატოვე Couchy ოსტატი ღია. დააინსტალირეთ Couchy კომპანიონი და ჩართეთ ADB Debugging ბრძანების გაშვებამდე.</string>
+    <string name="fire_companion_guide_finish">ტელევიზორზე აირჩიეთ შესრულებულია. როდესაც Couchy ადასტურებს ნებართვას, აირჩიეთ გამოიყენეთ Couchy, როგორც საწყისი ეკრანის აპი.</string>
     <string name="fire_home_developer_steps">თუ Developer Options დამალულია, გახსენით ჩემი Fire TV → About, აირჩიეთ მოწყობილობის სახელი და დააჭირეთ OK შვიდჯერ.</string>
     <string name="fire_home_enable_adb">ჩართეთ ADB გამართვა</string>
     <string name="fire_home_adb_steps">ჩემს Fire TV → დეველოპერის ოფციებში, ჩართეთ ADB გამართვა, შემდეგ დააჭირეთ უკან.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
     <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
     <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
-    <string name="fire_companion_home_intro">გამოიყენეთ Couchy კომპანიონი Couchy-ის გასახსნელად, როდესაც დააჭირეთ მთავარ ღილაკს ამ Fire TV-ზე.</string>
-    <string name="fire_companion_required">Couchy კომპანიონი ამუშავებს სახლისა და დისტანციური ღილაკის რუკებს. დააინსტალირეთ გასაგრძელებლად.</string>
-    <string name="fire_companion_access_help">ჩართეთ Couchy remote buttons ხელმისაწვდომობაში. თუ პარამეტრი მიუწვდომელია, გამოიყენეთ ტელეფონის სახელმძღვანელო.</string>
-    <string name="fire_companion_enable_failed">Fire TV Home პარამეტრის შეცვლა ვერ მოხერხდა. შეამოწმეთ კომპანიონი და მისი ხელმისაწვდომობის ნებართვა.</string>
-    <string name="fire_companion_previous_service">Home on Fire კვლავ ჩართულია. გამორთეთ მისი მთავარი გადამისამართება Couchy კომპანიონის ტესტირებამდე.</string>
-    <string name="fire_companion_phone_qr">QR კოდი Couchy კომპანიონი ტელეფონის სახელმძღვანელოსთვის</string>
-    <string name="fire_companion_guide_title">Couchy კომპანიონის დაყენება · Fire TV</string>
-    <string name="fire_companion_guide_heading">დააყენეთ Couchy კომპანიონი</string>
-    <string name="fire_companion_guide_intro">შეინახეთ თქვენი ტელეფონი და Fire TV ერთ ქსელში. დატოვე Couchy ოსტატი ღია. დააინსტალირეთ Couchy კომპანიონი და ჩართეთ ADB Debugging ბრძანების გაშვებამდე.</string>
-    <string name="fire_companion_guide_finish">ტელევიზორზე აირჩიეთ შესრულებულია. როდესაც Couchy ადასტურებს ნებართვას, აირჩიეთ გამოიყენეთ Couchy, როგორც საწყისი ეკრანის აპი.</string>
 </resources>
