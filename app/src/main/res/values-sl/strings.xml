@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Ta Fire TV ne izpostavlja strani z nastavitvami časovne omejitve napajanja.</string>
     <string name="fire_tv_restart_path">V Mojem Fire TV izberite Ponovni zagon.</string>
     <string name="item_fire_tv_settings">nastavitve Fire TV.</string>
+    <string name="fire_companion_home_intro">Uporabite spremljevalca Couchy, da odprete Couchy, ko pritisnete Domov na tem Fire TV.</string>
+    <string name="fire_companion_required">Spremljevalec Couchy skrbi za preslikavo gumbov Home in Remote. Namestite ga za nadaljevanje.</string>
+    <string name="fire_companion_access_help">Omogoči Couchy remote buttons v Dostopnosti. Če nastavitev ni na voljo, uporabite vodnik po telefonu.</string>
+    <string name="fire_companion_enable_failed">Ni bilo mogoče spremeniti nastavitve Fire TV Home. Preverite spremljevalca in njegovo dovoljenje za dostopnost.</string>
+    <string name="fire_companion_previous_service">Home on Fire je še vedno omogočen. Izklopite njegovo preusmeritev na Domov, preden preizkusite spremljevalca Couchy.</string>
+    <string name="fire_companion_phone_qr">Koda QR za vodnik po spremljevalnem telefonu Couchy</string>
+    <string name="fire_companion_guide_title">Nastavitev spremljevalca Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Nastavite spremljevalca Couchy</string>
+    <string name="fire_companion_guide_intro">Telefon in Fire TV naj bosta v istem omrežju. Pustite čarovnika Couchy odprt. Namestite spremljevalca Couchy in vklopite odpravljanje napak ADB, preden zaženete ukaz.</string>
+    <string name="fire_companion_guide_finish">Na televizorju izberite Končano. Ko Couchy preveri dovoljenje, izberite Uporabite Couchy kot aplikacijo za začetni zaslon.</string>
     <string name="fire_home_developer_steps">Če so možnosti za razvijalce skrite, odprite Moje Fire TV → Vizitka, izberite ime naprave in sedemkrat pritisnite OK.</string>
     <string name="fire_home_enable_adb">Omogoči odpravljanje napak ADB.</string>
     <string name="fire_home_adb_steps">V Moje Fire TV → Možnosti za razvijalce vklopite ADB Debugging, nato pritisnite Nazaj.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Vrnite se na prvotni zaganjalnik televizorja</string>
     <string name="wizard_fire_confirm_home">Kateri zaganjalnik se odpre, ko na daljinskem upravljalniku pritisnete gumb Domov?</string>
     <string name="wizard_fire_return_stock_help">Odprite Home on Fire in onemogočite Replace Home, če želite uporabiti originalni zaganjalnik televizorja.</string>
-    <string name="fire_companion_home_intro">Uporabite spremljevalca Couchy, da odprete Couchy, ko pritisnete Domov na tem Fire TV.</string>
-    <string name="fire_companion_required">Spremljevalec Couchy skrbi za preslikavo gumbov Home in Remote. Namestite ga za nadaljevanje.</string>
-    <string name="fire_companion_access_help">Omogoči Couchy remote buttons v Dostopnosti. Če nastavitev ni na voljo, uporabite vodnik po telefonu.</string>
-    <string name="fire_companion_enable_failed">Ni bilo mogoče spremeniti nastavitve Fire TV Home. Preverite spremljevalca in njegovo dovoljenje za dostopnost.</string>
-    <string name="fire_companion_previous_service">Home on Fire je še vedno omogočen. Izklopite njegovo preusmeritev na Domov, preden preizkusite spremljevalca Couchy.</string>
-    <string name="fire_companion_phone_qr">Koda QR za vodnik po spremljevalnem telefonu Couchy</string>
-    <string name="fire_companion_guide_title">Nastavitev spremljevalca Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Nastavite spremljevalca Couchy</string>
-    <string name="fire_companion_guide_intro">Telefon in Fire TV naj bosta v istem omrežju. Pustite čarovnika Couchy odprt. Namestite spremljevalca Couchy in vklopite odpravljanje napak ADB, preden zaženete ukaz.</string>
-    <string name="fire_companion_guide_finish">Na televizorju izberite Končano. Ko Couchy preveri dovoljenje, izberite Uporabite Couchy kot aplikacijo za začetni zaslon.</string>
 </resources>
