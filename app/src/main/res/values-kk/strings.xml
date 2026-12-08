@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Бұл Fire TV қуат күту уақыты параметрлері бетін көрсетпейді.</string>
     <string name="fire_tv_restart_path">Менің Fire TV ішінде Қайта бастау опциясын таңдаңыз.</string>
     <string name="item_fire_tv_settings">Fire TV параметрлері</string>
+    <string name="fire_companion_home_intro">Осы Fire TV құрылғысында \"Үй\" түймесін басқан кезде Couchy ашу үшін Couchy серіктесін пайдаланыңыз.</string>
+    <string name="fire_companion_required">Couchy серіктесі үй және қашықтағы түймелерді салыстыруды өңдейді. Жалғастыру үшін оны орнатыңыз.</string>
+    <string name="fire_companion_access_help">Арнайы мүмкіндіктерде Couchy remote buttons қосыңыз. Параметр қолжетімді болмаса, телефон нұсқаулығын пайдаланыңыз.</string>
+    <string name="fire_companion_enable_failed">Fire TV Home параметрін өзгерту мүмкін болмады. Серіктесті және оның Қол жетімділік рұқсатын тексеріңіз.</string>
+    <string name="fire_companion_previous_service">Home on Fire әлі де қосулы. Couchy серіктесін сынамас бұрын оның Басты бетке бағыттауын өшіріңіз.</string>
+    <string name="fire_companion_phone_qr">Couchy серіктес телефон нұсқаулығына арналған QR коды</string>
+    <string name="fire_companion_guide_title">Couchy серіктес орнату · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy серіктесін орнатыңыз</string>
+    <string name="fire_companion_guide_intro">Телефон мен Fire TV бір желіде болсын. Couchy шеберін ашық қалдырыңыз. Couchy серіктесін орнатыңыз және пәрменді іске қоспас бұрын ADB жөндеуді қосыңыз.</string>
+    <string name="fire_companion_guide_finish">Теледидарда Дайын таңдаңыз. Couchy рұқсатты тексергенде, Негізгі экран қолданбасы ретінде Couchy пайдаланыңыз таңдаңыз.</string>
     <string name="fire_home_developer_steps">Әзірлеуші опциялары жасырылған болса, Менің Fire TV → туралы тармағын ашып, құрылғы атын таңдап, OK түймесін жеті рет басыңыз.</string>
     <string name="fire_home_enable_adb">ADB жөндеуді қосыңыз</string>
     <string name="fire_home_adb_steps">Менің Fire TV → Әзірлеуші опциялары ішінде ADB жөндеуді қосыңыз, содан кейін Артқа түймесін басыңыз.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Теледидардың бастапқы қосқышына оралыңыз</string>
     <string name="wizard_fire_confirm_home">Қашықтан басқару пультіндегі «Негізгі» түймесін басқан кезде қай қосқыш ашылады?</string>
     <string name="wizard_fire_return_stock_help">Теледидардың бастапқы қосқышын пайдалану үшін Home on Fire ашыңыз және Replace Home өшіріңіз.</string>
-    <string name="fire_companion_home_intro">Осы Fire TV құрылғысында \"Үй\" түймесін басқан кезде Couchy ашу үшін Couchy серіктесін пайдаланыңыз.</string>
-    <string name="fire_companion_required">Couchy серіктесі үй және қашықтағы түймелерді салыстыруды өңдейді. Жалғастыру үшін оны орнатыңыз.</string>
-    <string name="fire_companion_access_help">Арнайы мүмкіндіктерде Couchy remote buttons қосыңыз. Параметр қолжетімді болмаса, телефон нұсқаулығын пайдаланыңыз.</string>
-    <string name="fire_companion_enable_failed">Fire TV Home параметрін өзгерту мүмкін болмады. Серіктесті және оның Қол жетімділік рұқсатын тексеріңіз.</string>
-    <string name="fire_companion_previous_service">Home on Fire әлі де қосулы. Couchy серіктесін сынамас бұрын оның Басты бетке бағыттауын өшіріңіз.</string>
-    <string name="fire_companion_phone_qr">Couchy серіктес телефон нұсқаулығына арналған QR коды</string>
-    <string name="fire_companion_guide_title">Couchy серіктес орнату · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy серіктесін орнатыңыз</string>
-    <string name="fire_companion_guide_intro">Телефон мен Fire TV бір желіде болсын. Couchy шеберін ашық қалдырыңыз. Couchy серіктесін орнатыңыз және пәрменді іске қоспас бұрын ADB жөндеуді қосыңыз.</string>
-    <string name="fire_companion_guide_finish">Теледидарда Дайын таңдаңыз. Couchy рұқсатты тексергенде, Негізгі экран қолданбасы ретінде Couchy пайдаланыңыз таңдаңыз.</string>
 </resources>
