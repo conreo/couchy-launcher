@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">ဤ Fire TV သည် ပါဝါကုန်ဆုံးချိန်ဆက်တင်များစာမျက်နှာကို မဖော်ပြပါ။</string>
     <string name="fire_tv_restart_path">My Fire TV တွင် Restart ကိုရွေးချယ်ပါ။</string>
     <string name="item_fire_tv_settings">Fire TV ဆက်တင်များ</string>
+    <string name="fire_companion_home_intro">ဤ Fire TV ကို Home ကိုနှိပ်သောအခါ Couchy ကိုဖွင့်ရန် Couchy အဖော်ကိုသုံးပါ။</string>
+    <string name="fire_companion_required">Couchy အဖော်သည် ပင်မနှင့် အဝေးထိန်းခလုတ်ကို ပုံဖော်ပေးသည်။ ဆက်လုပ်ရန် ၎င်းကို ထည့်သွင်းပါ။</string>
+    <string name="fire_companion_access_help">Accessibility တွင် Couchy remote buttons ကို ဖွင့်ပါ။ ဆက်တင်ကို မရရှိနိုင်ပါက ဖုန်းလမ်းညွှန်ကို အသုံးပြုပါ။</string>
+    <string name="fire_companion_enable_failed">Fire TV ပင်မဆက်တင်ကို မပြောင်းနိုင်ပါ။ အဖော်နှင့် ၎င်း၏ သုံးစွဲနိုင်မှု ခွင့်ပြုချက်ကို စစ်ဆေးပါ။</string>
+    <string name="fire_companion_previous_service">Home on Fire ကို ဖွင့်ထားဆဲဖြစ်သည်။ Couchy အဖော်ကို မစမ်းသပ်မီ ၎င်း၏ ပင်မပြန်ညွှန်းခြင်းကို ပိတ်ပါ။</string>
+    <string name="fire_companion_phone_qr">Couchy အဖော်ဖုန်းလမ်းညွှန်အတွက် QR ကုဒ်</string>
+    <string name="fire_companion_guide_title">Couchy အဖော် စနစ်ထည့်သွင်းခြင်း · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy အဖော်ကို သတ်မှတ်ပါ။</string>
+    <string name="fire_companion_guide_intro">သင့်ဖုန်းနှင့် Fire TV ကို ကွန်ရက်တစ်ခုတည်းတွင် ထားပါ။ Couchy wizard ကိုဖွင့်ထားလိုက်ပါ။ Couchy တွဲဖက်ကို ထည့်သွင်းပြီး command ကိုမလုပ်ဆောင်မီ ADB Debugging ကိုဖွင့်ပါ။</string>
+    <string name="fire_companion_guide_finish">TV တွင် ပြီးပြီ။ ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသောအခါ၊ Couchy ကို ပင်မမျက်နှာပြင်အက်ပ်အဖြစ် အသုံးပြုပါ။ ကို ရွေးချယ်ပါ။</string>
     <string name="fire_home_developer_steps">Developer Options များကို ဖျောက်ထားပါက My Fire TV → About ကိုဖွင့်ပါ၊ စက်ပစ္စည်းအမည်ကို ရွေးချယ်ပြီး OK ခုနစ်ကြိမ်နှိပ်ပါ။</string>
     <string name="fire_home_enable_adb">ADB အမှားရှာပြင်ခြင်းကို ဖွင့်ပါ။</string>
     <string name="fire_home_adb_steps">ကျွန်ုပ်၏ Fire TV → Developer Options တွင်၊ ADB Debugging ကိုဖွင့်ပါ၊ ထို့နောက် Back ကိုနှိပ်ပါ။</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
     <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
     <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
-    <string name="fire_companion_home_intro">ဤ Fire TV ကို Home ကိုနှိပ်သောအခါ Couchy ကိုဖွင့်ရန် Couchy အဖော်ကိုသုံးပါ။</string>
-    <string name="fire_companion_required">Couchy အဖော်သည် ပင်မနှင့် အဝေးထိန်းခလုတ်ကို ပုံဖော်ပေးသည်။ ဆက်လုပ်ရန် ၎င်းကို ထည့်သွင်းပါ။</string>
-    <string name="fire_companion_access_help">Accessibility တွင် Couchy remote buttons ကို ဖွင့်ပါ။ ဆက်တင်ကို မရရှိနိုင်ပါက ဖုန်းလမ်းညွှန်ကို အသုံးပြုပါ။</string>
-    <string name="fire_companion_enable_failed">Fire TV ပင်မဆက်တင်ကို မပြောင်းနိုင်ပါ။ အဖော်နှင့် ၎င်း၏ သုံးစွဲနိုင်မှု ခွင့်ပြုချက်ကို စစ်ဆေးပါ။</string>
-    <string name="fire_companion_previous_service">Home on Fire ကို ဖွင့်ထားဆဲဖြစ်သည်။ Couchy အဖော်ကို မစမ်းသပ်မီ ၎င်း၏ ပင်မပြန်ညွှန်းခြင်းကို ပိတ်ပါ။</string>
-    <string name="fire_companion_phone_qr">Couchy အဖော်ဖုန်းလမ်းညွှန်အတွက် QR ကုဒ်</string>
-    <string name="fire_companion_guide_title">Couchy အဖော် စနစ်ထည့်သွင်းခြင်း · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy အဖော်ကို သတ်မှတ်ပါ။</string>
-    <string name="fire_companion_guide_intro">သင့်ဖုန်းနှင့် Fire TV ကို ကွန်ရက်တစ်ခုတည်းတွင် ထားပါ။ Couchy wizard ကိုဖွင့်ထားလိုက်ပါ။ Couchy တွဲဖက်ကို ထည့်သွင်းပြီး command ကိုမလုပ်ဆောင်မီ ADB Debugging ကိုဖွင့်ပါ။</string>
-    <string name="fire_companion_guide_finish">TV တွင် ပြီးပြီ။ ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသောအခါ၊ Couchy ကို ပင်မမျက်နှာပြင်အက်ပ်အဖြစ် အသုံးပြုပါ။ ကို ရွေးချယ်ပါ။</string>
 </resources>
