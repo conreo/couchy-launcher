@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Ovaj Fire TV ne prikazuje stranicu sa postavkama isteka napajanja.</string>
     <string name="fire_tv_restart_path">U My Fire TV, izaberite Restart.</string>
     <string name="item_fire_tv_settings">Fire TV postavke</string>
+    <string name="fire_companion_home_intro">Koristite Couchy pratilac da otvorite Couchy kada pritisnete Home na ovom Fire TV.</string>
+    <string name="fire_companion_required">Couchy pratilac upravlja mapiranjem tipki Home i daljinskog upravljača. Instalirajte ga da nastavite.</string>
+    <string name="fire_companion_access_help">Omogućite Couchy remote buttons u Pristupačnost. Ako postavka nije dostupna, koristite telefonski vodič.</string>
+    <string name="fire_companion_enable_failed">Nije moguće promijeniti postavku Fire TV Home. Provjerite pratioca i njegovu dozvolu pristupačnosti.</string>
+    <string name="fire_companion_previous_service">Home on Fire je i dalje omogućen. Isključite njegovo početno preusmjeravanje prije testiranja pratioca Couchy.</string>
+    <string name="fire_companion_phone_qr">QR kod za prateći telefonski vodič Couchy</string>
+    <string name="fire_companion_guide_title">Couchy postavka pratioca · Fire TV</string>
+    <string name="fire_companion_guide_heading">Postavite pratioca Couchy</string>
+    <string name="fire_companion_guide_intro">Držite svoj telefon i Fire TV na istoj mreži. Ostavite Couchy čarobnjaka otvorenim. Instalirajte Couchy pratilac i uključite ADB otklanjanje grešaka prije pokretanja naredbe.</string>
+    <string name="fire_companion_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dozvolu, odaberite Koristite Couchy kao aplikaciju za početni ekran.</string>
     <string name="fire_home_developer_steps">Ako su opcije za programere skrivene, otvorite My Fire TV → About, izaberite naziv uređaja i pritisnite OK sedam puta.</string>
     <string name="fire_home_enable_adb">Omogućite ADB otklanjanje grešaka</string>
     <string name="fire_home_adb_steps">U My Fire TV → Developer Options, uključite ADB Otklanjanje grešaka, a zatim pritisnite Nazad.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Vratite se na originalni pokretač TV-a</string>
     <string name="wizard_fire_confirm_home">Koji se pokretač otvara kada pritisnete tipku Home na daljinskom?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač TV-a.</string>
-    <string name="fire_companion_home_intro">Koristite Couchy pratilac da otvorite Couchy kada pritisnete Home na ovom Fire TV.</string>
-    <string name="fire_companion_required">Couchy pratilac upravlja mapiranjem tipki Home i daljinskog upravljača. Instalirajte ga da nastavite.</string>
-    <string name="fire_companion_access_help">Omogućite Couchy remote buttons u Pristupačnost. Ako postavka nije dostupna, koristite telefonski vodič.</string>
-    <string name="fire_companion_enable_failed">Nije moguće promijeniti postavku Fire TV Home. Provjerite pratioca i njegovu dozvolu pristupačnosti.</string>
-    <string name="fire_companion_previous_service">Home on Fire je i dalje omogućen. Isključite njegovo početno preusmjeravanje prije testiranja pratioca Couchy.</string>
-    <string name="fire_companion_phone_qr">QR kod za prateći telefonski vodič Couchy</string>
-    <string name="fire_companion_guide_title">Couchy postavka pratioca · Fire TV</string>
-    <string name="fire_companion_guide_heading">Postavite pratioca Couchy</string>
-    <string name="fire_companion_guide_intro">Držite svoj telefon i Fire TV na istoj mreži. Ostavite Couchy čarobnjaka otvorenim. Instalirajte Couchy pratilac i uključite ADB otklanjanje grešaka prije pokretanja naredbe.</string>
-    <string name="fire_companion_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dozvolu, odaberite Koristite Couchy kao aplikaciju za početni ekran.</string>
 </resources>
