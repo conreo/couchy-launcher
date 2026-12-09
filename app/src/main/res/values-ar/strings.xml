@@ -88,6 +88,8 @@
     <string name="remote_unassigned">غير معين</string>
     <string name="remote_mapped_to">تم تعيينه إلى %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">تعديل الزر</string>
+    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
     <string name="remote_remove_button">زر الإزالة</string>
     <string name="remote_remove_button_confirm">هل تريد إزالة %1$s وجميع تعييناته؟</string>
     <string name="remote_add_vendor">إضافة زر البائع</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">إزالة تسجيل دخول Telegram من التلفزيون</string>
     <string name="cloud_auth_title">ربط Telegram</string>
     <string name="cloud_auth_body">افتح Telegram على الهاتف ← الإعدادات ← الأجهزة ← ربط جهاز كمبيوتر، ثم امسح الرمز.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">رمز QR لتسجيل الدخول إلى Telegram</string>
     <string name="cloud_auth_waiting">بانتظار Telegram…</string>
     <string name="cloud_auth_password_title">التحقق بخطوتين</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">لا يحتوي هذا المجلد على فيديوهات مدعومة.</string>
     <string name="wallpaper_video_access_failed">تعذّر على Couchy الوصول إلى الفيديوهات المحددة.</string>
     <string name="pick_photo">اختيار صورة…</string>
+    <string name="wallpaper_browse_internet">تصفح الإنترنت</string>
+    <string name="wallpaper_online_landscapes">المناظر الطبيعية</string>
+    <string name="wallpaper_online_cityscapes">مناظر المدينة</string>
+    <string name="wallpaper_online_sunsets">غروب الشمس</string>
+    <string name="wallpaper_online_clear">مسح التحديد</string>
+    <string name="wallpaper_online_more">تحميل المزيد</string>
+    <string name="wallpaper_online_downloading">جارٍ تنزيل الصور…</string>
+    <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
     <string name="wallpaper_photo_access">السماح بالوصول إلى الصور</string>
     <string name="wallpaper_photos_empty">لم يتم العثور على صور.</string>
     <string name="wallpaper_photo_failed">تعذر على Couchy فتح الصورة المحددة.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">تيارات الغابات</string>
     <string name="mood_aurora">الأضواء الشمالية</string>
     <string name="mood_snow">تساقط الثلوج</string>
+    <string name="mood_night_views">مناظر ليلية</string>
+    <string name="mood_space">الفضاء</string>
     <string name="mood_birds">طيور الفناء الخلفي</string>
     <string name="mood_playback_unavailable">تعذّر تشغيل أي فيديو لهذه الأجواء.</string>
     <string name="show_vpn_button">إظهار زر VPN</string>
