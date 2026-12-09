@@ -1,0 +1,10 @@
+Setup wizard sample artwork
+The following Blender Foundation film stills were resized and re-encoded for Couchy Launcher.
+Creative Commons Attribution 3.0: https://creativecommons.org/licenses/by/3.0/
+
+Big Buck Bunny — © 2008 Blender Foundation / www.bigbuckbunny.org
+https://studio.blender.org/projects/big-buck-bunny/
+Sintel — © Blender Foundation / www.sintel.org
+https://studio.blender.org/projects/sintel/
+Tears of Steel — © Blender Foundation / Project Mango
+https://studio.blender.org/projects/tears-of-steel/

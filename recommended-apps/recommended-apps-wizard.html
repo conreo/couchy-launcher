@@ -1,0 +1,1852 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Recommended apps · Couchy Launcher</title>
+<style>
+.preview .screen{background:#111b25;max-height:620px;overflow:auto}
+.preview-row{display:flex;align-items:center;gap:8px;padding:7px 0;color:#edf4f8}
+.preview-name{flex:1;min-width:0;overflow-wrap:anywhere;font-size:13px;font-weight:650}
+.preview-icon{flex:0 0 32px;height:32px;border-radius:8px;background:#244047;color:#c6eeeb;display:grid;place-items:center;overflow:hidden;font-size:14px;font-weight:700}
+.preview-icon img{width:100%;height:100%;object-fit:contain}
+.preview-controls{display:flex;gap:4px;align-items:center;color:#ddedea}
+.preview-controls span{display:grid;place-items:center;width:25px;height:25px;border-radius:7px;background:#23343f;font-size:15px}
+.preview-controls span:first-child{border:1px solid #6fa79f}
+.preview-command .preview-icon{font-family:monospace}
+.editor-row select{flex:1 1 122px;width:auto}
+#apk-icon-fallback{margin-top:8px}
+
+.manager{margin-top:14px;padding:13px 15px;background:#10202b;border:1px solid #2c4450;border-radius:12px}
+.manager summary{cursor:pointer;font-weight:700}.manager .app-list:empty{display:none}
+.manager .input-action .button{flex:none}.manager .editor-row{margin-top:8px}.manager .field textarea{margin-top:0}
+
+#live-recovery{margin-top:10px}.icon-tools{margin-top:2px}
+.icon-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:9px;margin-top:8px}
+.icon-choice{display:flex;flex-direction:column;gap:6px;align-items:center;min-width:0;text-align:center;padding:10px;background:#142733;border:1px solid #3a5160;border-radius:12px;color:var(--text);font-size:12px}
+.icon-choice:hover,.icon-choice[aria-pressed=true]{border-color:var(--accent);background:#1b393e}
+.icon-choice img,.custom-icon img{width:50px;height:50px;object-fit:contain;border-radius:9px;background:#0c1821}
+.icon-choice strong,.icon-choice small{width:100%;overflow-wrap:anywhere;line-height:1.3}
+.custom-icon{display:flex;align-items:center;gap:10px;margin-top:9px;font-size:13px;color:var(--muted)}
+
+:root{color-scheme:dark;--bg:#081018;--panel:#111e29;--line:#2b3b47;--text:#eef5f8;--muted:#aabcc8;--accent:#75e1cf;--focus:#b1fff0;--ink:#09251e;--warn:#f4c97d;--danger:#ffb4ac;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);background:radial-gradient(ellipse at 90% 1%,#163c40 0%,transparent 46%),radial-gradient(ellipse at 4% 95%,#102e43 0%,transparent 46%),var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--accent);text-underline-offset:3px}h1,h2,h3,p{margin:0}p{line-height:1.55}p+p{margin-top:8px}small,.muted,.help{color:var(--muted)}[hidden]{display:none!important}
+.shell{width:min(1220px,100% - 64px);margin:auto;padding:28px 0 46px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:34px;color:var(--text);font-size:17px;font-weight:720;letter-spacing:-.02em}.brand img{width:39px;height:39px;border-radius:10px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px}h1{font-size:clamp(36px,5vw,62px);line-height:1.04;letter-spacing:-.055em}h2{font-size:30px;letter-spacing:-.04em;line-height:1.15}h3{font-size:17px}.hero p,.intro{margin-top:11px;color:var(--muted)}.layout{display:grid;grid-template-columns:190px minmax(0,1fr) 320px;gap:20px;align-items:start}.steps,.panel,.preview{border:1px solid var(--line);background:#111e29dd;border-radius:22px}.steps{padding:9px;position:sticky;top:18px}.steps button{background:transparent;color:var(--muted);text-align:left;width:100%;padding:14px 12px;border:0;border-radius:14px;font-size:14px;font-weight:680;display:flex;gap:10px;align-items:center}.steps button[aria-current=step]{background:#213a40;color:var(--text)}.steps button:disabled{cursor:default;opacity:.58}.step-count{display:grid;place-items:center;width:23px;height:23px;border:1px solid #526974;border-radius:7px;font-size:12px;flex:none}.steps [aria-current] .step-count{background:var(--accent);color:var(--ink);border-color:var(--accent)}.panel{padding:29px;min-height:394px}.preview{overflow:hidden;position:sticky;top:18px}.preview-head{padding:17px;border-bottom:1px solid var(--line);font-size:14px;font-weight:690}.screen{padding:16px;min-height:135px;background:radial-gradient(ellipse at 87% 15%,#1a4d50,transparent 87%),#111f2b}.preview-group{color:#c6dedf;font-size:12px;font-weight:675;margin:5px 0 7px}.app-icon{font-style:normal;display:grid;place-items:center;border-radius:6px;width:22px;height:22px;flex:none;background:#30565b;color:#dcfff7}
+.actions,.input-action,.choices,.buttons{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.actions{margin-top:25px;padding-top:17px;border-top:1px solid var(--line);justify-content:space-between}.buttons{margin-left:auto}.button,.file-button{min-height:42px;display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;background:#1c2d39;border:1px solid #3a4e5d;color:var(--text);font-weight:690;font-size:14px;border-radius:11px;text-decoration:none;line-height:1.3}.button:hover:not(:disabled),.file-button:hover{background:#29434c}.button.primary{background:var(--accent);color:var(--ink);border-color:var(--accent)}.button.primary:hover:not(:disabled){background:#a6f6e6;color:var(--ink)}.button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--focus);outline-offset:3px}.file-button{position:relative;overflow:hidden;cursor:pointer}.file-button:focus-within{outline:2px solid var(--focus);outline-offset:3px}.file-button input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.field{display:grid;gap:6px;margin-top:17px;min-width:0}.field label,legend{font-size:14px;font-weight:700;color:var(--text)}fieldset{padding:0;border:0;margin:19px 0 0;min-width:0}legend{padding:0;margin:0 0 8px}input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{min-width:0;width:100%;color:var(--text);background:#0b1620;border:1px solid #3a5060;border-radius:10px;padding:10px 11px;min-height:42px}input::placeholder{color:#879aa9}input[readonly]{color:#a9d7d6!important}.input-action input{flex:1 1 170px}.input-action .button{flex:none}.pairs{display:grid;grid-template-columns:1fr 1fr;gap:13px}.help{font-size:13px;line-height:1.5}.choices label,.check{display:flex;align-items:center;gap:8px;min-height:40px;padding:7px 10px;border:1px solid #3e5260;border-radius:9px;font-size:13px;color:var(--text);cursor:pointer}.choices label:has(:checked){background:#19353b;border-color:#5caba6}.choices input,.check input{accent-color:var(--accent);margin:0;width:16px;height:16px;flex:none}.check{margin-top:9px}.status,.notice{margin-top:12px;padding:10px 12px;font-size:13px;line-height:1.5;border-left:3px solid #688693;border-radius:8px;background:#192a36;color:var(--muted);overflow-wrap:anywhere}.status[data-kind=ok]{border-color:var(--accent);color:#c0f9ed}.status[data-kind=warn],.notice{border-color:#b58a49;color:var(--warn);background:#33291c}.status[data-kind=error]{border-color:var(--danger);color:var(--danger);background:#352325}.quiet{margin-top:15px;font-size:13px;color:var(--muted)}.hero .privacy{font-size:13px;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:7px}.privacy::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.app-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}.app-list li{display:flex;gap:10px;align-items:center;background:#162732;border:1px solid #2e4351;border-radius:12px;padding:9px;flex-wrap:wrap}.app-list .info{min-width:110px;flex:1;overflow-wrap:anywhere}.info small{display:block;margin-top:2px}.app-list .button{min-height:34px;font-size:12px;padding:6px 9px}.app-icon{width:33px;height:33px}.editor{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}.editor .buttons{justify-content:flex-end;margin-top:16px}textarea{display:block;resize:vertical;font:12px/1.55 ui-monospace,Menlo,monospace!important;margin-top:8px}.hosting{margin-top:21px;border-top:1px solid var(--line);padding-top:16px}.steps-instructions{padding-left:20px;font-size:13px;line-height:1.6;color:var(--muted);margin-bottom:0}.steps-instructions li+li{margin-top:5px}
+@media(max-width:1050px){.layout{grid-template-columns:170px minmax(0,1fr)}.preview{grid-column:2;position:static}.screen{min-height:90px}}@media(max-width:640px){.shell{width:calc(100% - 28px);padding-top:15px}.brand{margin-bottom:25px}.hero{display:block;margin-bottom:18px}.hero .privacy{margin-top:10px}.layout{grid-template-columns:minmax(0,1fr);gap:12px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;padding:5px;position:static}.steps button{padding:8px 5px;font-size:11px;gap:4px}.step-count{width:18px;height:18px;font-size:10px}.preview{grid-column:1}.panel{padding:19px}.pairs{grid-template-columns:1fr;gap:0}h2{font-size:25px}}@media(prefers-reduced-motion:no-preference){.button,.steps button{transition:background .16s,color .16s}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="brand"><img src="data:image/webp;base64,UklGRoYFAABXRUJQVlA4IHoFAABQHACdASpgAGAAPkUcjEOioaGWPSVEKAREsgBeUQmtD1T/Fechbv8dxo5mO4v+D9uXbp29XjRfqr74foA9AD/K+cz7Gf7K+w75cPs4/4D/k0M3aFOMcX7OknHfmK+kDSEhmniZjI+rmJIHlr7MEIXL+8MGctIBqhKN6CK+JA9qfHOh8f0O5wiQVTJIIHk4p29u7Wsz8QcjjBHSPbWTE0KAPizlTuR9LV6kxTCSAx0TsLxjmJaw86YTAb7zxEKRa268GHNfjMxK+31sTBOMj6rurFt4JxMGTBSLRpqgqeTHEWxm1UZrgdmh7pMAAP7+HuIxVw6C5SvLWXbIs9yM3tFcoATy2qoGgwVW5dGm2ffp8h/XxxkbebjqpLVqJGbOFu9Mb5q1A6VC3/5QsI6GmwG1E0ZAxBqxSZjCrAXzA4vRVzJf7s+i5c6WqI3DyJUwHaqOElm0gdyyMJ7mGP6XpQGa+gDvoCx9sk3W5xTiOK0Xuys/5oeQSYOTn38cfFojnll7Bfm8bCgm+vJ61ICq98znHx+UrVOJO2CDwdp+EIDfxoTPBWLgesTJ+0vuu8x606fgnYuhdP1k7DDZKPsxX5VfkGHldnfqsY3qligQ6A/azGDkr+bOCleFvVyh39+sYIbZd76/i6clpYnPIXBfZ6ca80P36MnoXxO2Yb8Jhhxwmm+YZic29I3oW/L0zAHDwbswsOBQ3G9nH11mbTjnv5BQRQjDjXcTzumLqKIBR2jDYfIHPGN+IX6slj8M4akeeJq7nx10o2LpA94kPAQmV2cvN0I62QmsbrA1jFOBNgfaVObzDMNEm4CvMPNS84Uznx5ELfdzR1zObBhpeIoU7yImWyUiAMZTJRfdzWPiX4K5Tn1R3CCQH2NY1spyoI9z3QCACEmQNYkdSieM6l3iMi2U6Lg+w/0rJ42IJL5C1qzzXrOw9ucLZl77MEUl8eAqczUDUef4rtgL/hQd6sH3sKA8C1q/DaMFQiU0/cX3a4Wnwj1lyzAKjwUw0mA7+hFNgzPfeomCgfrR7X/9bADz2Ai98ERxQyo6MVoNpc5UMXsnYyPkqZURoUCMyhyMJz+6w7r8P2VuOlc2P2j9oRMYZwdCnFot5lPCnJKw8u3qLKTwD4bwHls2WH7oe9WBdJFciPS1TraAmn5Ff2J4ZjtpApaFIH49k/OLa2q/UOzorZEmauw7GNS+LPprCnRqOYQ9aO3gUK/8oYbrX7ff/r/x/zafZg43Yl9n/OYMeG7xXgB/1AWuxVLbFbtgpJM+2r+icfqdg7h/fnI3PZ2H9XY6l6J/+ox6T8oYrMfxmXXZXDU6N2KXlKoJbfjzGwY4pcBU7CSKKQpwW/z/A1Tf1tXlXMZXS2bkrmOB4w734734mUSYtafl3AmN4+vFL7HuO0V086r/bPZIdGAT/p137IdVIl980aQ2cqtTeIBaXd1CbCnRYh4luXBBezYGduuhSXUpX3535WdCNueL+Dd0aiRn76McbyIBistn4NrxfyEoO5ZQmuHlgKPgLPz154nfpw4R8UmuXBBlKloJNrp6li8fXq7yJCf1igwHKRCyx5n6BSFHwVRLCSsep72Mv/Uj9ikJLg228E/gdKzDTjqmvWS3jpyTik5A6L8e2UpAZtgolTF6otSD3eTiB2CMbes2byvwACUYKSMCwyuxa641XbzGE40hSZyFcQ5FNyg7evQo471TxjkRE0ay2gOFR5EMfGtRQWXYMDzRrs2bkSNA22hECJCC97dKVlNQrFAM8AN31tGE3Z4mUoPJ3HkZ4tdmnSrY+MA+HVCjFWB2sg2nE1iWp7QFhVQOtEcsyrHVrzQfRo8KSuFssMPC5i718VruAIofBtcFQZv3T4htuAAA" alt="">Couchy Launcher</header>
+<div class="hero"><div><h1>Recommended apps</h1><p>Build a catalog of APKs for your Couchy home screen.</p></div><p class="privacy">Runs locally</p></div>
+<main class="layout">
+<nav class="steps" aria-label="Wizard steps">
+<button data-step="0" aria-current="step"><span class="step-count">1</span>Get started</button>
+<button data-step="1" disabled><span class="step-count">2</span>Edit catalog</button>
+<button data-step="2" disabled><span class="step-count">3</span>Export</button>
+</nav>
+<div class="panel">
+<section id="step0" aria-labelledby="start-title">
+<h2 id="start-title" tabindex="-1">Start your catalog</h2>
+<p class="intro">Start with an empty list or import a Couchy catalog from a file or a public link.</p>
+<div class="actions">
+<div class="input-action"><label class="file-button">Import JSON<input id="import-file" type="file" accept=".json,application/json" aria-label="Import JSON"></label><button class="button" id="live-json" type="button" aria-expanded="false" aria-controls="live-form">Live JSON</button></div>
+<button class="button primary" id="start" type="button">Start new catalog</button>
+</div>
+<form id="live-form" novalidate hidden>
+<div class="field"><label for="live-url">Public catalog URL</label>
+<div class="input-action"><input id="live-url" type="text" inputmode="url" maxlength="2048" placeholder="https://example.org/recommended-apps.json" autocomplete="off" aria-describedby="live-help"><button class="button primary" id="live-import" type="submit">Load catalog</button><button class="button" id="live-cancel" type="button">Cancel</button></div>
+<p class="help" id="live-help">Paste a public HTTPS link. GitHub file links convert to raw links automatically.</p></div>
+<div class="input-action" id="live-recovery" hidden><a class="button" id="live-open" target="_blank" rel="noopener noreferrer">Open link in browser</a><span class="help">Copy the final URL from the address bar, then paste it here.</span></div>
+</form>
+<p class="status" id="import-status" role="status" hidden></p>
+<p class="quiet">You can build and download the catalog offline. Live imports and GitHub lookups use your internet connection.</p>
+</section>
+<section id="step1" aria-labelledby="apps-title" hidden>
+<h2 id="apps-title" tabindex="-1">Edit catalog</h2>
+<p class="intro" id="catalog-summary">Add a name, category, and APK link for each app.</p>
+<div id="categories-section"><details class="manager" id="category-manager"><summary>Categories</summary>
+<ul class="app-list" id="category-list" aria-label="Catalog categories"></ul>
+<form id="category-form" class="field"><label for="category-name">Category name</label>
+<div class="input-action"><input id="category-name" maxlength="80" required><button id="category-save" class="button" type="submit">Add category</button><button id="category-cancel" class="button" type="button" hidden>Cancel</button></div>
+<p class="status" id="category-status" role="status" hidden></p></form></details></div>
+<div id="commands-section"><details class="manager" id="command-manager"><summary>ADB commands</summary>
+<p class="help">Entries can have an English name, translated names, and one or more shell commands.</p>
+<ul class="app-list" id="command-list" aria-label="Catalog ADB commands"></ul>
+<button class="button" type="button" id="add-command">＋ Add ADB command</button>
+<form class="editor" id="command-form" hidden>
+<div class="field"><label for="command-name">Command name in English</label><input id="command-name" required maxlength="80"></div>
+<div class="field"><div id="command-translations"></div><div><button class="button" id="add-command-translation" type="button">Add translated name</button></div></div>
+<div id="command-steps"></div>
+<div class="field"><div><button class="button" id="add-command-step" type="button">Add command step</button></div></div>
+<p class="status" id="command-status" role="status" hidden></p>
+<div class="buttons"><button class="button" id="cancel-command" type="button">Discard changes</button><button class="button primary" id="command-save" type="submit">Save ADB command</button></div></form></details></div>
+<div class="manager" id="apps-section"><h3>Apps</h3>
+<ul class="app-list" id="app-list" aria-label="Apps in this catalog"></ul>
+<button type="button" class="button" id="add-app" hidden>＋ Add another app</button>
+<form id="app-form" class="editor" novalidate>
+<h3 id="editor-title">New app</h3>
+<div class="pairs">
+<div class="field"><label for="app-name">App name in English</label><input id="app-name" maxlength="80" placeholder="Example TV" autocomplete="off"></div>
+<div class="field"><label for="app-category">Category</label><select id="app-category"><option value="">Select a category</option></select></div>
+</div>
+<fieldset><legend>APK source</legend><div class="choices">
+<label><input type="radio" name="source" value="direct" checked> Direct HTTPS link</label>
+<label><input type="radio" name="source" value="github"> GitHub release</label>
+</div></fieldset>
+<div id="direct-fields">
+<div class="field"><label for="apk-url">APK download URL</label><input id="apk-url" type="text" inputmode="url" maxlength="2048" placeholder="https://example.org/downloads/example-tv.apk" autocomplete="off"><p class="help">Paste the publisher’s direct download link or an HTTPS short link.</p></div>
+<p class="status" id="direct-status" role="status" hidden></p>
+<button class="button" id="use-github" type="button" hidden>Check this link with GitHub</button>
+</div>
+<div id="github-fields" hidden>
+<div class="field"><label for="repo-url">Public GitHub repository, release, or APK link</label>
+<div class="input-action"><input id="repo-url" type="text" maxlength="2048" placeholder="https://github.com/owner/project" autocomplete="off"><button type="button" class="button" id="lookup">Check releases</button></div>
+<p class="help">Looks for APKs in the current release and compares names across recent releases.</p></div>
+<p class="status" id="lookup-status" role="status" hidden></p>
+<div class="field" id="release-assets" hidden><label for="asset-choice">APK found on GitHub</label><select id="asset-choice"></select></div>
+<fieldset><legend>Link behavior</legend><div class="choices">
+<label><input type="radio" name="policy" value="latest" checked> Follow latest release</label>
+<label><input type="radio" name="policy" value="pinned"> Pin a release tag</label>
+</div></fieldset>
+<div class="pairs">
+<div class="field"><label for="asset-name">Exact APK filename</label><input id="asset-name" maxlength="255" placeholder="example-tv.apk" autocomplete="off"></div>
+<div class="field" id="tag-field" hidden><label for="release-tag">Release tag</label><input id="release-tag" maxlength="255" placeholder="v1.2.0" autocomplete="off"></div>
+</div>
+<div class="field" id="smart-link-field" hidden><label for="smart-link">Generated APK URL</label><input id="smart-link" readonly spellcheck="false"></div>
+<p class="status" id="link-status" role="status" hidden></p>
+<label class="check" id="ack-row" hidden><input type="checkbox" id="ack-link"> Use this link even if a future release requires a new URL.</label>
+</div>
+<div class="field"><label for="icon-url">App icon URL <span class="muted">(optional)</span></label><input id="icon-url" type="text" inputmode="url" maxlength="2048" placeholder="https://example.org/images/app-icon.png" autocomplete="off"><p class="help" id="icon-help">Choose a suggested icon or paste a public image URL.</p>
+<div class="input-action icon-tools"><button class="button" id="find-icons" type="button">Find icons</button><button class="button" id="preview-icon" type="button">Preview URL</button></div>
+<div class="custom-icon" id="custom-icon" hidden></div>
+<p class="status" id="icon-status" role="status" hidden></p>
+<div class="icon-options" id="icon-options" role="group" aria-label="Suggested app icons" hidden></div>
+<div class="input-action"><button class="button" id="extract-apk-icon" type="button">Extract icon from APK</button></div>
+<p class="help">Uses the APK download URL above. Save the icon, upload it to a public HTTPS location, then paste the image URL here.</p>
+<div class="input-action" id="apk-icon-fallback" hidden><a class="button" id="apk-browser-download" target="_blank" rel="noopener noreferrer">Open APK download</a><label class="file-button">Choose downloaded APK<input id="apk-icon-file" type="file" accept=".apk,application/vnd.android.package-archive" aria-label="Choose downloaded APK"></label></div>
+<div class="custom-icon" id="apk-icon-preview" hidden></div>
+<p class="status" id="apk-icon-status" role="status" hidden></p>
+
+</div>
+<p class="status" id="form-status" role="alert" hidden></p>
+<div class="buttons"><button type="button" class="button" id="cancel-app" hidden>Discard changes</button><button type="submit" class="button primary" id="save-app">Save app</button></div>
+</form>
+</div>
+<div class="actions"><button class="button" id="back-start">Back</button><button class="button primary" id="review">Review and export</button></div>
+</section>
+<section id="step2" aria-labelledby="export-title" hidden>
+<h2 id="export-title" tabindex="-1">Export your catalog</h2>
+<p class="intro" id="export-summary"></p>
+<div class="field"><label for="json-output">Catalog JSON</label><textarea id="json-output" readonly rows="10" spellcheck="false"></textarea></div>
+<div class="buttons" style="margin-top:12px"><button type="button" class="button" id="copy-json">Copy JSON</button><button type="button" class="button primary" id="download">Download JSON</button></div>
+<p class="status" id="export-status" role="status" hidden></p>
+<div class="hosting">
+<h3>Publish and connect</h3>
+<ol class="steps-instructions">
+<li>Upload <strong>recommended-apps.json</strong> to a public HTTPS location.</li>
+<li>In Couchy, open <strong>Settings → Launcher settings → Add recommended apps</strong>. Enable it and paste the catalog URL into <strong>Configuration URL</strong>.</li>
+</ol>
+<div class="field"><label for="host-url">Your hosted file URL <span class="muted">(optional)</span></label><div class="input-action"><input id="host-url" type="text" inputmode="url" maxlength="2048" placeholder="Paste a GitHub file or public HTTPS link"><button class="button" id="copy-host" type="button" disabled>Copy catalog URL</button></div><input id="host-result" aria-label="Link to enter in Couchy" readonly hidden><p class="help" id="host-help">GitHub file links convert to raw URLs. HTTPS short links can be used if they redirect to the catalog over HTTPS.</p></div>
+<p class="status" id="host-status" role="status" hidden></p>
+</div>
+<div class="actions"><button type="button" class="button" id="back-apps">Back to apps</button></div>
+</section>
+</div>
+<aside class="preview" aria-labelledby="preview-title"><h2 class="preview-head" id="preview-title">Recommended apps preview</h2><div class="screen" id="preview-items"><p class="help">Saved apps will appear here by category.</p></div></aside>
+</main>
+</div>
+<script>
+'use strict';
+
+const MAX_ITEMS = 200;
+const MAX_BYTES = 256 * 1024;
+const encoder = new TextEncoder();
+const control = /[\u0000-\u001f\u007f-\u009f]/u;
+const versionedAsset = /(?:^|[-_.])(?:v?\d+(?:[._-]\d+)+|v\d+|\d{3,})(?=$|[-_.])/i;
+const ownerPart = /^[a-z\d](?:[a-z\d-]{0,37}[a-z\d])?$/i;
+const repoPart = /^[a-z\d._-]+$/i;
+const urlError = 'Use an HTTPS link without a username, password, spaces, or a #fragment.';
+
+function httpsUrl(value) {
+  if (typeof value !== 'string' || !/^https:\/\//i.test(value) || value.length > 2048 ||
+      /[\s\\#]/u.test(value) || control.test(value)) return null;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && url.hostname && !url.username && !url.password ? url : null;
+  } catch { return null; }
+}
+
+function rawGithubFile(value) {
+  const url = httpsUrl(value);
+  if (!url || url.host !== 'github.com') return value;
+  const parts = url.pathname.split('/').slice(1);
+  if (parts.length < 5 || !['blob', 'raw'].includes(parts[2])) return value;
+  return 'https://raw.githubusercontent.com/' + [...parts.slice(0, 2), ...parts.slice(3)].join('/');
+}
+
+function parseGithub(value) {
+  const reference = value.trim();
+  const url = httpsUrl(/^https:\/\//i.test(reference) ? reference :
+    'https://github.com/' + reference.replace(/^github\.com\//i, ''));
+  if (!url || url.host !== 'github.com') return null;
+  try {
+    const [owner, project, section, part, mode, asset, extra] =
+      url.pathname.replace(/\/$/, '').split('/').slice(1).map(decodeURIComponent);
+    const repo = project?.replace(/\.git$/i, '');
+    if (!owner || !repo || !ownerPart.test(owner) || !repoPart.test(repo)) return null;
+    if (section && section !== 'releases') return null;
+    if (!part) return { owner, repo };
+    if (part === 'latest' && !mode) return { owner, repo };
+    if (part === 'latest' && mode === 'download' && asset && !extra) return { owner, repo, filename: asset };
+    if (part === 'tag' && mode && !asset) return { owner, repo, tag: mode };
+    if (part === 'download' && mode && asset && !extra) return { owner, repo, tag: mode, filename: asset };
+  } catch { /* URLs can contain invalid percent escapes. */ }
+  return null;
+}
+
+function apkName(name) {
+  return typeof name === 'string' && name.length <= 255 && name.trim() === name &&
+    /.+\.apk$/i.test(name) && !control.test(name) && !/[\\/]/.test(name);
+}
+
+function githubDownload(ref, filename, tag) {
+  const root = 'https://github.com/' + ref.owner + '/' + ref.repo + '/releases';
+  return root + (tag ? '/download/' + encodeURIComponent(tag) : '/latest/download') +
+    '/' + encodeURIComponent(filename);
+}
+
+function apkNames(release) {
+  return Array.isArray(release?.assets) ? release.assets
+    .filter(asset => asset && apkName(asset.name) && (!asset.state || asset.state === 'uploaded'))
+    .map(asset => asset.name) : [];
+}
+
+function latestAssessment(filename, result) {
+  const latest = result?.latest;
+  const hasFile = apkNames(latest).includes(filename);
+  const history = (result?.history || []).filter(r =>
+    !r.prerelease && !r.draft && r.tag_name !== latest?.tag_name && apkNames(r).length).slice(0, 5);
+  const reused = history.filter(r => apkNames(r).includes(filename)).length;
+  if (latest && !hasFile) return { severity: 'warn', ack: true,
+    message: 'The latest release (' + latest.tag_name + ') does not publish this exact filename. The link may fail today. Pin the release that contains it or keep the generated URL if you expect the publisher to add the file.' };
+  if (versionedAsset.test(filename)) return { severity: 'warn', ack: true,
+    message: 'This filename looks versioned. GitHub looks for the exact same filename in every new latest release. If the publisher renames it, the link stops working. Pin a release for a version-specific APK.' };
+  if (!latest) return { severity: 'warn', ack: true,
+    message: 'The current release could not be verified. This link works only if GitHub’s latest release contains this exact filename. You can still save it.' };
+  if (history.length && reused < history.length) return { severity: 'warn', ack: true,
+    message: 'Available in ' + latest.tag_name + ', but the same filename appeared in ' + reused + ' of ' +
+      history.length + ' recent stable releases with APKs. A future release may rename it or omit it.' };
+  return { severity: reused ? 'ok' : 'info', ack: false,
+    message: 'Available in ' + latest.tag_name + (reused ? ' and reused in ' + reused + ' recent stable releases' : '') +
+      '. The link follows newer releases while the publisher keeps the same filename.' };
+}
+
+function validText(value) {
+  return typeof value === 'string' && value.length > 0 && value.length <= 80 &&
+    value === value.trim() && !control.test(value);
+}
+
+function validateApps(apps) {
+  if (!Array.isArray(apps) || apps.length > MAX_ITEMS) throw Error('A catalog supports up to 200 apps.');
+  const names = new Set();
+  return apps.map((entry, index) => {
+    const row = 'App ' + (index + 1) + '. ';
+    if (!entry || !validText(entry.name) || !validText(entry.category))
+      throw Error(row + 'Enter a name and category with 1–80 characters each.');
+    if (!httpsUrl(entry.downloadUrl) || (entry.iconUrl != null && !httpsUrl(entry.iconUrl)))
+      throw Error(row + urlError);
+    const key = entry.name.toLowerCase();
+    if (names.has(key)) throw Error(row + 'App names must be unique. “' + entry.name + '” appears twice.');
+    names.add(key);
+    const app = { category: entry.category, name: entry.name, downloadUrl: entry.downloadUrl };
+    if (entry.iconUrl != null) app.iconUrl = entry.iconUrl;
+    return app;
+  });
+}
+
+function validateImportedCommands(entries) {
+  if (!Array.isArray(entries) || entries.length > MAX_ITEMS) throw Error('The imported ADB list is invalid.');
+  const english = new Set();
+  for (const [index, entry] of entries.entries()) {
+    const invalid = () => { throw Error('ADB entry ' + (index + 1) + ' does not match Couchy’s catalog format.'); };
+    if (!entry || !entry.name || Array.isArray(entry.name) || typeof entry.name !== 'object' ||
+        !Object.hasOwn(entry.name, 'en') || Object.keys(entry.name).length > 40) invalid();
+    const locales = new Set();
+    for (const [tag, text] of Object.entries(entry.name)) {
+      if (!/^[a-z]{2,3}(?:-[a-z\d]{1,8})*$/i.test(tag) || !validText(text)) invalid();
+      const locale = tag.toLowerCase().replace(/^(iw|in|ji)(?=-|$)/, old => ({iw:'he', in:'id', ji:'yi'})[old]);
+      if (locale === 'und' || locale.startsWith('und-') || locales.has(locale)) invalid();
+      locales.add(locale);
+    }
+    const key = entry.name.en.toLowerCase();
+    if (english.has(key)) invalid();
+    english.add(key);
+    const numbered = Object.keys(entry).filter(k => /^command\d+$/.test(k));
+    const fields = Object.hasOwn(entry, 'command') ? ['command'] :
+      Array.from({length: numbered.length}, (_, i) => 'command' + (i + 1));
+    if (!fields.length || fields.length > 32 || (fields[0] === 'command' && numbered.length)) invalid();
+    for (const field of fields) {
+      const command = entry[field];
+      if (typeof command !== 'string' || !command.trim() || encoder.encode(command).length > 8192 ||
+          /^adb(?:\s|$)/i.test(command.trimStart()) ||
+          /[\u0000-\u0008\u000b-\u001f\u007f-\u009f\p{Cf}]/u.test(command)) invalid();
+    }
+  }
+  return entries;
+}
+
+function importCatalog(source) {
+  if (encoder.encode(source).length > MAX_BYTES) throw Error('Couchy accepts catalog files up to 256 KiB.');
+  const document = JSON.parse(source.replace(/^\uFEFF/, ''));
+  if (Array.isArray(document)) return { apps: validateApps(document) };
+  if (!document || typeof document !== 'object' ||
+      !['apps', 'adbCommands'].some(key => Object.hasOwn(document, key)))
+    throw Error('Choose a Couchy catalog with an apps or adbCommands list.');
+  const out = { apps: validateApps(Object.hasOwn(document, 'apps') ? document.apps : []) };
+  if (Object.hasOwn(document, 'categories')) {
+    const categories = document.categories;
+    if (!Array.isArray(categories) || categories.length > MAX_ITEMS || !categories.every(validText))
+      throw Error('The category list must contain up to 200 valid names.');
+    out.categories = [...new Set(categories)];
+  }
+  if (Object.hasOwn(document, 'adbCommands')) out.adbCommands = validateImportedCommands(document.adbCommands);
+  return out;
+}
+
+const $ = id => document.getElementById(id);
+const radio = name => document.querySelector('input[name="' + name + '"]:checked').value;
+const selectRadio = (name, value) => { document.querySelector('input[name="' + name + '"][value="' + value + '"]').checked = true; };
+const status = (id, message, kind = 'info') => {
+  const area = $(id);
+  area.textContent = message;
+  area.dataset.kind = kind;
+  area.hidden = !message;
+};
+const make = (element, text, className) => {
+  const node = document.createElement(element);
+  if (text != null) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+};
+const plural = (n, noun) => n + ' ' + noun + (n === 1 ? '' : 's');
+
+let catalog = { apps: [] };
+let stage = 0;
+let started = false;
+let editing = null;
+let editorOpen = false;
+let dirty = false;
+let result = null;
+let lookupController = null;
+let liveController = null;
+let iconController = null;
+let iconSource = '';
+let riskKey = '';
+
+const asJson = value => JSON.stringify(value, null, 2) + '\n';
+const validExport = () =>
+  (catalog.apps.length > 0 || catalog.adbCommands?.length > 0) &&
+  encoder.encode(asJson(catalog)).length <= MAX_BYTES;
+
+function showStep(next) {
+  if (next === 2 && commandDirty) {
+    $('command-manager').open = true;
+    status('command-status', 'Save or discard this command before exporting.', 'error');
+    $('command-name').focus();
+    return;
+  }
+  if (next === 2 && (!validExport() || dirty)) {
+    status('form-status', dirty ? 'Save or discard this app before exporting.' :
+      'Add an app to the catalog, or reduce the file size to 256 KiB.', 'error');
+    if (editorOpen) $('app-name').focus();
+    return;
+  }
+  if (next !== 0) closeLiveImport();
+  stage = next;
+  document.querySelectorAll('[data-step]').forEach(button => {
+    const number = Number(button.dataset.step);
+    $('step' + number).hidden = number !== stage;
+    if (number === stage) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+    button.disabled = number === 1 && !started || number === 2 && !validExport();
+  });
+  if (next === 2) {
+    $('json-output').value = asJson(catalog);
+    const size = encoder.encode($('json-output').value).length;
+    const summary = [plural(catalog.apps.length, 'app')];
+    if (catalog.adbCommands?.length) summary.push(catalog.adbCommands.length + ' ADB ' +
+      (catalog.adbCommands.length === 1 ? 'entry' : 'entries'));
+    $('export-summary').textContent = summary.join(' · ') + ' · ' + (size / 1024).toFixed(1) + ' KiB';
+    status('export-status', '');
+  }
+  document.querySelector('#step' + stage + ' h2').focus();
+}
+
+function updateList() {
+  const list = $('app-list');
+  list.replaceChildren();
+  const categories = new Map();
+  for (const [index, app] of catalog.apps.entries()) {
+    if (!categories.has(app.category)) categories.set(app.category, []);
+    categories.get(app.category).push(app);
+    const row = make('li');
+    const info = make('div', null, 'info');
+    info.append(make('strong', app.name), make('small', app.category + ' · ' + httpsUrl(app.downloadUrl).hostname));
+    const edit = make('button', 'Edit', 'button');
+    edit.type = 'button';
+    edit.setAttribute('aria-label', 'Edit ' + app.name);
+    edit.onclick = () => { if (discardDraft()) openEditor(index); };
+    const remove = make('button', 'Remove', 'button');
+    remove.type = 'button';
+    remove.setAttribute('aria-label', 'Remove ' + app.name);
+    remove.onclick = () => {
+      if (!confirm('Remove “' + app.name + '” from the catalog?')) return;
+      catalog.apps.splice(index, 1);
+      if (editing === index) closeEditor();
+      else if (editing > index) editing--;
+      updateList();
+      (list.querySelectorAll('button')[Math.min(index, catalog.apps.length - 1) * 2] ||
+        (editorOpen ? $('app-name') : $('add-app'))).focus();
+    };
+    row.append(make('span', initial(app.name), 'app-icon'), info, edit, remove);
+    list.append(row);
+  }
+  updateCategories();
+  renderCommandList();
+  renderCatalogPreview(categories);
+  const commands = catalog.adbCommands?.length || 0;
+  $('catalog-summary').textContent = catalog.apps.length || commands ?
+    plural(catalog.apps.length, 'app') + (commands ? ' · ' + commands + ' ADB ' +
+      (commands === 1 ? 'entry' : 'entries') : '') :
+    'Add a name, category, and APK link for each app.';
+  $('add-app').hidden = editorOpen || catalog.apps.length >= MAX_ITEMS;
+  $('app-form').hidden = !editorOpen;
+  $('review').disabled = !validExport();
+  document.querySelector('[data-step="2"]').disabled = !validExport();
+}
+
+function renderCatalogPreview(categories) {
+  const preview = $('preview-items');
+  preview.replaceChildren();
+  const actionIcons = [['Download', '↓'], ['Install', '▷'], ['Delete', '×']];
+  for (const [category, apps] of categories) {
+    preview.append(make('div', category, 'preview-group'));
+    for (const app of apps) {
+      const row = make('div', null, 'preview-row');
+      const icon = make('span', initial(app.name), 'preview-icon');
+      if (app.iconUrl) {
+        const image = iconImage(app.iconUrl);
+        image.loading = 'lazy';
+        image.onload = () => icon.replaceChildren(image);
+      }
+      const controls = make('div', null, 'preview-controls');
+      controls.setAttribute('aria-hidden', 'true');
+      for (const [name, glyph] of actionIcons) {
+        const control = make('span', glyph);
+        control.title = name;
+        controls.append(control);
+      }
+      row.append(icon, make('span', app.name, 'preview-name'), controls);
+      preview.append(row);
+    }
+  }
+  if (catalog.adbCommands?.length) {
+    preview.append(make('div', 'ADB commands', 'preview-group'));
+    for (const entry of catalog.adbCommands) {
+      const row = make('div', null, 'preview-row preview-command');
+      const icon = make('span', '›_', 'preview-icon');
+      icon.setAttribute('aria-hidden', 'true');
+      row.append(icon, make('span', entry.name.en, 'preview-name'));
+      preview.append(row);
+    }
+  }
+  if (!preview.childElementCount) preview.append(make('p', 'Saved apps and commands will appear here.', 'help'));
+}
+
+function initial(name) { return Array.from(name)[0].toLocaleUpperCase('en-US'); }
+
+function cancelLookup() {
+  lookupController?.abort();
+  lookupController = null;
+  result = null;
+  $('lookup').disabled = false;
+  $('release-assets').hidden = true;
+  $('asset-choice').replaceChildren();
+  status('lookup-status', '');
+}
+
+function openEditor(index = null) {
+  if (commandDirty && !confirm('Discard the unsaved ADB command changes?')) return;
+  closeCommand();
+  if (index === null && catalog.apps.length >= MAX_ITEMS) return;
+  editing = index;
+  editorOpen = true;
+  dirty = false;
+  cancelLookup();
+  clearIconSuggestions();
+  clearApkPreview();
+  $('app-form').reset();
+  const app = index == null ? null : catalog.apps[index];
+  $('editor-title').textContent = app ? 'Edit app' : 'New app';
+  $('save-app').textContent = app ? 'Save changes' : 'Save app';
+  $('app-name').value = app?.name || '';
+  updateCategories(app?.category || '');
+  $('apk-url').value = app?.downloadUrl || '';
+  $('icon-url').value = app?.iconUrl || '';
+  $('cancel-app').hidden = false;
+  status('form-status', '');
+  updateLinkFields();
+  updateList();
+  $('app-name').focus();
+}
+
+function closeEditor() {
+  cancelLookup();
+  clearIconSuggestions();
+  clearApkPreview();
+  editorOpen = false;
+  editing = null;
+  dirty = false;
+  status('form-status', '');
+  updateList();
+}
+
+function discardDraft() {
+  return !dirty || confirm('Discard the unsaved app changes?');
+}
+
+function updateLinkFields() {
+  const github = radio('source') === 'github';
+  $('direct-fields').hidden = github;
+  $('github-fields').hidden = !github;
+  const url = $('apk-url').value.trim();
+  const directGithub = parseGithub(url);
+  const directPath = httpsUrl(url)?.pathname || '';
+  const directHost = httpsUrl(url)?.hostname || '';
+  const expires = /^release-assets\.githubusercontent\.com$/i.test(directHost) ||
+    /[?&](?:X-Amz-(?:Expires|Signature)|Expires|Signature)=/i.test(url);
+  $('use-github').hidden = !directGithub;
+  if (directGithub) {
+    const message = directGithub.tag ?
+      'This GitHub URL uses the tag “' + directGithub.tag + '”. It stays on that tag unless the publisher moves it. Check GitHub to see update-friendly alternatives.' :
+      'Use GitHub release mode to check whether the exact filename is available in the latest release.';
+    status('direct-status', message, 'warn');
+  } else if (expires) {
+    status('direct-status', 'This looks like a temporary or signed URL. Prefer the publisher’s permanent download link.', 'warn');
+  } else if (url && httpsUrl(url) && !/\.apk$/i.test(directPath)) {
+    status('direct-status', 'This URL has no .apk suffix. It may be a valid short link. Make sure it opens the APK directly.', 'warn');
+  } else status('direct-status', '');
+
+  const rawIcon = rawGithubFile($('icon-url').value.trim());
+  $('icon-help').textContent = rawIcon !== $('icon-url').value.trim() ?
+    'This GitHub file will be stored as a raw image URL.' :
+    'Choose a suggested icon or paste a public image URL.';
+  $('preview-icon').disabled = !rawIcon;
+  const link = updateGithubLink();
+  const source = github ? parseGithub($('repo-url').value) : parseGithub(url);
+  const website = github ? null : httpsUrl(url);
+  const key = source ? (source.owner + '/' + source.repo).toLowerCase() : website?.origin || '';
+  if (key !== iconSource) {
+    clearIconSuggestions();
+    iconSource = key;
+  }
+  $('find-icons').disabled = !key || iconController !== null;
+  if ($('custom-icon').dataset.url !== rawIcon) $('custom-icon').hidden = true;
+  for (const button of $('icon-options').querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button.dataset.url === rawIcon));
+  }
+  return link;
+}
+
+function updateGithubLink() {
+  const ref = parseGithub($('repo-url').value);
+  const filename = $('asset-name').value.trim();
+  const pinned = radio('policy') === 'pinned';
+  const tag = pinned ? $('release-tag').value.trim() : '';
+  $('tag-field').hidden = !pinned;
+  const validTag = !pinned || (tag && !control.test(tag) && !/[\s\\#]/u.test(tag) && !/^\.{1,2}$/.test(tag));
+  const link = ref && apkName(filename) && validTag ? githubDownload(ref, filename, tag) : '';
+  $('smart-link').value = link;
+  $('smart-link-field').hidden = !link;
+  const knownRelease = pinned && [result?.latest, result?.reference, ...(result?.history || [])].find(r => r?.tag_name === tag);
+  const assessment = link && (pinned ? {
+    severity: knownRelease && apkNames(knownRelease).includes(filename) ? 'ok' : 'warn',
+    ack: false,
+    message: knownRelease && apkNames(knownRelease).includes(filename) ?
+      'Verified in ' + tag + '. This URL stays on that tag. Update the catalog when you want a newer APK.' :
+      'This URL stays on ' + tag + '. The exact file could not be confirmed for that tag. Check the link before publishing.'
+  } : latestAssessment(filename, result));
+  status('link-status', assessment?.message || '', assessment?.severity);
+  const newKey = assessment?.ack ? link + '\n' + assessment.message : '';
+  if (newKey !== riskKey) $('ack-link').checked = false;
+  riskKey = newKey;
+  $('ack-row').hidden = !riskKey;
+  return link;
+}
+
+function applyReference(value) {
+  cancelLookup();
+  $('repo-url').value = value.trim();
+  const ref = parseGithub(value);
+  selectRadio('policy', ref?.tag ? 'pinned' : 'latest');
+  $('asset-name').value = ref?.filename || '';
+  $('release-tag').value = ref?.tag || '';
+  updateLinkFields();
+}
+
+async function readRelease(url, signal) {
+  const response = await fetch(url, {
+    signal, cache: 'no-store', credentials: 'omit', headers: { Accept: 'application/vnd.github+json' }
+  });
+  if (!response.ok) {
+    const error = Error('GitHub returned ' + response.status);
+    error.code = response.status;
+    throw error;
+  }
+  return response.json();
+}
+
+const imageName = /\.(?:png|webp|jpe?g|gif)$/i;
+const shortLinkHosts = new Set(['bit.ly', 'tinyurl.com', 't.co', 'is.gd', 'cutt.ly', 'rebrand.ly']);
+
+function clearIconSuggestions() {
+  iconController?.abort();
+  iconController = null;
+  $('icon-options').replaceChildren();
+  $('icon-options').hidden = true;
+  $('custom-icon').replaceChildren();
+  $('custom-icon').hidden = true;
+  delete $('custom-icon').dataset.url;
+  status('icon-status', '');
+}
+
+function rankArtwork(path) {
+  const lower = path.toLowerCase();
+  const filename = lower.split('/').at(-1);
+  if (!imageName.test(filename) ||
+    /(?:screenshot|wallpaper|banner|background|foreground|notification|splash|monochrome|icon[-_]?pack)/.test(filename)) return 0;
+  const stem = filename.replace(imageName, '');
+  let score = /^(?:app[-_]?icon|ic[-_]?launcher|launcher[-_]?icon)$/.test(stem) ? 70 :
+    /^(?:logo|brand[-_]?logo|icon|app[-_]?logo)$/.test(stem) ? 58 :
+    /(?:^|[-_])(?:logo|icon)(?:$|[-_])/.test(stem) ? 40 : 0;
+  if (!score) return 0;
+  if (/\/res\/(?:mipmap|drawable)/.test(lower)) score += 14;
+  if (/(?:^|\/)app\/src\/main\//.test(lower)) score += 8;
+  if (/-xxxhdpi\//.test(lower)) score += 6;
+  else if (/-xxhdpi\//.test(lower)) score += 4;
+  if (/-nodpi/.test(lower)) score += 5;
+  if (/(?:debug|test|companion)[-_/]/.test(lower)) score -= 20;
+  return score;
+}
+
+function iconLabel(path) {
+  if (/\/res\/(?:mipmap|drawable)/.test(path)) return 'Android app artwork';
+  return 'Repository artwork';
+}
+
+async function githubIcons(ref, signal) {
+  const root = 'https://api.github.com/repos/' + ref.owner + '/' + ref.repo;
+  const pinned = radio('source') === 'github' && radio('policy') === 'pinned' ? $('release-tag').value.trim() : ref.tag;
+  const checked = result?.repoKey === (ref.owner + '/' + ref.repo).toLowerCase() ? result : null;
+  const releases = [checked?.reference, checked?.latest, ...(checked?.history || [])].filter(Boolean);
+  const cachedRelease = pinned ? releases.find(item => item.tag_name === pinned) : checked?.latest;
+  const projectRequest = readRelease(root, signal);
+  const releaseRequest = cachedRelease || checked ? Promise.resolve(cachedRelease) :
+    readRelease(root + '/releases/' + (pinned ? 'tags/' + encodeURIComponent(pinned) : 'latest'), signal).catch(() => null);
+  const [projectResult, releaseResult] = await Promise.allSettled([projectRequest, releaseRequest]);
+  const release = releaseResult.value;
+  const attachments = (release?.assets || [])
+    .filter(asset => typeof asset?.name === 'string' && imageName.test(asset.name) &&
+      !/[\\/]/.test(asset.name) && (!asset.state || asset.state === 'uploaded'))
+    .map(asset => ({ url: githubDownload(ref, asset.name, release.tag_name),
+      title: asset.name, source: 'Release artwork', score: (rankArtwork(asset.name) || 20) + 24 }));
+  try {
+    if (projectResult.status === 'rejected') throw projectResult.reason;
+    const project = projectResult.value;
+    if (!project?.default_branch) return attachments;
+    const branch = project.default_branch.split('/').map(encodeURIComponent).join('/');
+    const tree = await readRelease(root + '/git/trees/' + encodeURIComponent(project.default_branch) + '?recursive=1', signal);
+    if (!Array.isArray(tree?.tree)) return attachments;
+    const base = 'https://raw.githubusercontent.com/' + ref.owner + '/' + ref.repo + '/refs/heads/' + branch + '/';
+    const paths = tree.tree.filter(entry => entry?.type === 'blob' && typeof entry.path === 'string' &&
+      (!entry.size || entry.size <= 1024 * 1024))
+      .map(entry => ({ path: entry.path, score: rankArtwork(entry.path) }))
+      .filter(entry => entry.score > 0).sort((a, b) => b.score - a.score || a.path.localeCompare(b.path));
+    const families = new Set();
+    for (const entry of paths) {
+      const family = entry.path.toLowerCase().replace(/-(?:ldpi|mdpi|hdpi|xhdpi|xxhdpi|xxxhdpi|nodpi|anydpi)(?=-|\/)/g, '');
+      if (families.has(family)) continue;
+      families.add(family);
+      attachments.push({ url: base + entry.path.split('/').map(encodeURIComponent).join('/'),
+        title: entry.path.split('/').at(-1), detail: entry.path, source: iconLabel(entry.path), score: entry.score });
+      if (families.size >= 10) break;
+    }
+  } catch (error) {
+    if (!attachments.length) throw error;
+  }
+  return attachments.sort((a, b) => b.score - a.score);
+}
+
+async function websiteIcons(site, signal) {
+  if (shortLinkHosts.has(site.hostname)) return [];
+  const icons = [];
+  try {
+    const response = await fetch(new URL('/', site.origin), { signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
+    if (response.ok && httpsUrl(response.url) && /html/i.test(response.headers.get('content-type') || '')) {
+      const page = document.createElement('template');
+      page.innerHTML = await readResponseText(response, MAX_BYTES);
+      for (const link of page.content.querySelectorAll('link[rel][href]')) {
+        const rel = link.getAttribute('rel').toLowerCase();
+        if (!/(?:^|\s)(?:apple-touch-icon|icon)(?:\s|$)/.test(rel)) continue;
+        const href = link.getAttribute('href').trim();
+        if (!href) continue;
+        if (!URL.canParse(href, response.url)) continue;
+        const icon = new URL(href, response.url);
+        if (!httpsUrl(icon.href) || !imageName.test(icon.pathname)) continue;
+        icons.push({ url: icon.href, title: rel.includes('apple-touch') ? 'Touch icon' : 'Site icon',
+          source: 'Download website' });
+        if (icons.length === 5) break;
+      }
+    }
+  } catch (error) {
+    if (signal.aborted) return icons;
+  }
+  icons.push({ url: new URL('/apple-touch-icon.png', site.origin).href, title: 'Touch icon', source: 'Download website' },
+    { url: new URL('/favicon.png', site.origin).href, title: 'Site icon', source: 'Download website' });
+  return icons;
+}
+
+function setIconUrl(value) {
+  $('icon-url').value = value;
+  $('icon-url').dispatchEvent(new Event('input', { bubbles: true }));
+}
+
+function iconImage(url) {
+  const image = make('img');
+  image.alt = '';
+  image.referrerPolicy = 'no-referrer';
+  image.decoding = 'async';
+  image.src = url;
+  return image;
+}
+
+function showIconOptions(candidates) {
+  const options = $('icon-options');
+  options.replaceChildren();
+  options.hidden = true;
+  const seen = new Set();
+  const visibleCandidates = candidates.filter(candidate => {
+    if (!httpsUrl(candidate.url) || seen.has(candidate.url)) return false;
+    seen.add(candidate.url);
+    return true;
+  }).slice(0, 8);
+  if (!visibleCandidates.length) {
+    status('icon-status', 'No app icon was found. Paste an image URL or extract it from the APK.');
+    return;
+  }
+
+  let pending = visibleCandidates.length;
+  let loaded = 0;
+  status('icon-status', 'Loading icon previews…');
+  for (const candidate of visibleCandidates) {
+    const card = make('button', null, 'icon-choice');
+    card.type = 'button';
+    card.hidden = true;
+    card.dataset.url = candidate.url;
+    card.title = candidate.detail || candidate.url;
+    card.setAttribute('aria-pressed', String(rawGithubFile($('icon-url').value.trim()) === candidate.url));
+    card.onclick = () => {
+      setIconUrl(candidate.url);
+      status('icon-status', 'Selected ' + candidate.title + '.', 'ok');
+    };
+    const image = iconImage(candidate.url);
+    const finish = success => {
+      if (!card.isConnected) return;
+      clearTimeout(timeout);
+      image.onload = null;
+      image.onerror = null;
+      pending--;
+      if (success) {
+        loaded++;
+        card.hidden = false;
+        options.hidden = false;
+      } else card.remove();
+      if (!pending && !$('icon-options').querySelector('[aria-pressed="true"]'))
+        status('icon-status', loaded ? 'Choose a preview to use its icon URL.' :
+          'The suggested images could not be loaded. Paste an image URL or extract it from the APK.');
+    };
+    const timeout = setTimeout(() => finish(false), 8000);
+    image.onload = () => finish(true);
+    image.onerror = () => finish(false);
+    card.append(image, make('strong', candidate.title), make('small', candidate.source));
+    options.append(card);
+  }
+}
+
+async function findIcons() {
+  if (iconController) return;
+  const git = radio('source') === 'github';
+  const url = git ? $('repo-url').value : $('apk-url').value;
+  const ref = parseGithub(url);
+  const site = git ? null : httpsUrl(url.trim());
+  if (!ref && !site) return;
+  $('icon-options').replaceChildren();
+  $('icon-options').hidden = true;
+  const controller = new AbortController();
+  iconController = controller;
+  $('find-icons').disabled = true;
+  const timer = setTimeout(() => controller.abort(), 8000);
+  status('icon-status', 'Looking for publisher artwork…');
+  try {
+    const candidates = ref ? await githubIcons(ref, controller.signal) : await websiteIcons(site, controller.signal);
+    if (iconController === controller) showIconOptions(candidates);
+  } catch {
+    if (iconController === controller)
+      status('icon-status', 'The publisher’s artwork could not be checked. Paste a PNG, WebP, or JPEG link, or extract it from the APK.');
+  } finally {
+    clearTimeout(timer);
+    if (iconController === controller) {
+      iconController = null;
+      $('find-icons').disabled = false;
+    }
+  }
+}
+
+$('find-icons').onclick = findIcons;
+$('preview-icon').onclick = () => {
+  const url = rawGithubFile($('icon-url').value.trim());
+  if (!httpsUrl(url)) {
+    status('icon-status', urlError, 'error');
+    $('icon-url').focus();
+    return;
+  }
+  const preview = $('custom-icon');
+  if (/\.(?:svg|ico|avif)$/i.test(new URL(url).pathname))
+    status('icon-status', 'This format may not display on your TV. Use a PNG, WebP, or JPEG icon for wider compatibility.', 'warn');
+  else status('icon-status', '');
+  const image = iconImage(url);
+  preview.dataset.url = url;
+  const finish = success => {
+    clearTimeout(timeout);
+    image.onload = null;
+    image.onerror = null;
+    if (!preview.contains(image) || preview.hidden) return;
+    if (success) preview.replaceChildren(image, make('span', 'Preview of your icon URL'));
+    else {
+      preview.hidden = true;
+      status('icon-status', 'This image could not be loaded. Try a public image URL or choose a suggested icon.', 'warn');
+    }
+  };
+  const timeout = setTimeout(() => finish(false), 8000);
+  image.hidden = true;
+  image.onload = () => { image.hidden = false; finish(true); };
+  image.onerror = () => finish(false);
+  preview.replaceChildren(image, make('span', 'Loading your icon…'));
+  preview.hidden = false;
+};
+
+$('lookup').onclick = async () => {
+  const ref = parseGithub($('repo-url').value);
+  if (!ref) {
+    status('lookup-status', 'Enter a public GitHub repository, release, or release asset URL.', 'error');
+    $('repo-url').focus();
+    return;
+  }
+  cancelLookup();
+  const controller = new AbortController();
+  lookupController = controller;
+  const timer = setTimeout(() => controller.abort(), 10000);
+  $('lookup').disabled = true;
+  status('lookup-status', 'Checking public releases…');
+  const base = 'https://api.github.com/repos/' + ref.owner + '/' + ref.repo + '/releases';
+  try {
+    const [latest, history, reference] = await Promise.allSettled([
+      readRelease(base + '/latest', controller.signal),
+      readRelease(base + '?per_page=20', controller.signal),
+      ref.tag ? readRelease(base + '/tags/' + encodeURIComponent(ref.tag), controller.signal) : Promise.resolve(null)
+    ]);
+    if (lookupController !== controller) return;
+    const value = settled => settled.status === 'fulfilled' ? settled.value : null;
+    result = { repoKey: (ref.owner + '/' + ref.repo).toLowerCase(), latest: value(latest),
+      history: Array.isArray(value(history)) ? value(history) : [], reference: value(reference) };
+    const releases = [result.latest, result.reference, ...result.history].filter(r => r?.tag_name && !r.draft);
+    const seen = new Set();
+    const available = releases.filter(r => {
+      if (seen.has(r.tag_name)) return false;
+      seen.add(r.tag_name);
+      return apkNames(r).length;
+    }).slice(0, 7);
+    const placeholder = make('option', 'Choose a release APK');
+    placeholder.value = '';
+    $('asset-choice').replaceChildren(placeholder);
+    for (const release of available) {
+      const suffix = release.tag_name === result.latest?.tag_name ? ' · latest' : (release.prerelease ? ' · prerelease' : '');
+      const group = make('optgroup');
+      group.label = release.tag_name + suffix;
+      for (const filename of apkNames(release)) {
+        const option = make('option', filename);
+        option.value = JSON.stringify([release.tag_name, filename]);
+        group.append(option);
+      }
+      $('asset-choice').append(group);
+    }
+    $('release-assets').hidden = !available.length;
+    if (!$('asset-name').value) {
+      const preferred = result.reference || result.latest;
+      if (apkNames(preferred).length === 1) {
+        $('asset-name').value = apkNames(preferred)[0];
+        $('asset-choice').value = JSON.stringify([preferred.tag_name, $('asset-name').value]);
+        if (radio('policy') === 'pinned') $('release-tag').value = preferred.tag_name;
+      }
+    }
+    if (!result.latest && !available.length) {
+      const code = latest.reason?.code;
+      const hint = code === 403 || code === 429 ? 'GitHub temporarily limited requests.' :
+        code === 404 ? 'GitHub found no public release for this repository.' : 'GitHub did not respond to the browser.';
+      status('lookup-status', hint + ' You can still enter an exact filename and tag.', 'warn');
+    } else if (!result.latest) {
+      status('lookup-status', 'GitHub returned release files, but there is no verified latest stable release. Pin a listed tag for prerelease APKs.', 'warn');
+    } else {
+      const count = apkNames(result.latest).length;
+      status('lookup-status', 'Latest release ' + result.latest.tag_name + ' · ' + plural(count, 'APK') +
+        (history.status === 'rejected' ? '. Recent release history was unavailable.' : ''), count ? 'ok' : 'warn');
+    }
+    updateGithubLink();
+    if (result.latest || result.reference || result.history.length) findIcons();
+  } finally {
+    clearTimeout(timer);
+    if (lookupController === controller) {
+      lookupController = null;
+      $('lookup').disabled = false;
+    }
+  }
+};
+
+$('asset-choice').onchange = () => {
+  if (!$('asset-choice').value) return;
+  const [tag, filename] = JSON.parse($('asset-choice').value);
+  $('asset-name').value = filename;
+  $('release-tag').value = tag;
+  if (tag !== result?.latest?.tag_name) selectRadio('policy', 'pinned');
+  dirty = true;
+  updateGithubLink();
+};
+
+$('repo-url').addEventListener('input', () => applyReference($('repo-url').value));
+$('repo-url').addEventListener('keydown', event => {
+  if (event.key === 'Enter') { event.preventDefault(); $('lookup').click(); }
+});
+$('app-form').addEventListener('input', event => {
+  dirty = true;
+  if (event.target.id === 'ack-link') return;
+  if (event.target.name === 'source' && radio('source') === 'github' && !$('repo-url').value && parseGithub($('apk-url').value)) {
+    applyReference($('apk-url').value);
+  }
+  if (event.target.name === 'policy' && radio('policy') === 'pinned' && !$('release-tag').value && result?.latest) {
+    $('release-tag').value = result.latest.tag_name;
+  }
+  updateLinkFields();
+});
+$('use-github').onclick = () => {
+  selectRadio('source', 'github');
+  applyReference($('apk-url').value);
+  dirty = true;
+  $('lookup').focus();
+};
+
+$('app-form').onsubmit = event => {
+  event.preventDefault();
+  const category = $('app-category').value.trim();
+  const name = $('app-name').value.trim();
+  const github = radio('source') === 'github';
+  const downloadUrl = github ? updateGithubLink() : $('apk-url').value.trim();
+  const iconUrl = rawGithubFile($('icon-url').value.trim());
+  const fail = (message, input) => {
+    status('form-status', message, 'error');
+    $(input).focus();
+  };
+  if (!validText(name)) return fail('Enter an English app name with 1–80 characters.', 'app-name');
+  if (!validText(category)) return fail('Enter a category with 1–80 characters.', 'app-category');
+  if (github && !parseGithub($('repo-url').value)) return fail('Enter a public GitHub repository or release URL.', 'repo-url');
+  if (github && !apkName($('asset-name').value.trim())) return fail('Enter the exact APK filename, including .apk.', 'asset-name');
+  if (!httpsUrl(downloadUrl)) return fail(github ? 'Enter a valid release tag for a pinned URL.' : urlError, github ? 'release-tag' : 'apk-url');
+  if (github && riskKey && !$('ack-link').checked) return fail('Confirm the GitHub filename warning to save this link.', 'ack-link');
+  if (!github && parseGithub(downloadUrl) && !parseGithub(downloadUrl)?.filename)
+    return fail('Use the GitHub release tool to choose an APK download URL.', 'use-github');
+  if (iconUrl && !httpsUrl(iconUrl)) return fail(urlError, 'icon-url');
+  const trial = catalog.apps.slice();
+  const app = { category, name, downloadUrl, ...(iconUrl ? {iconUrl} : {}) };
+  if (editing === null) trial.push(app);
+  else trial[editing] = app;
+  try {
+    validateApps(trial);
+    if (encoder.encode(asJson({ ...catalog, apps: trial })).length > MAX_BYTES)
+      throw Error('This change would exceed Couchy’s 256 KiB catalog limit.');
+  } catch (error) { return fail(error.message, 'app-name'); }
+  catalog.apps = trial;
+  closeEditor();
+  $('review').focus();
+};
+
+$('start').onclick = () => {
+  if ((catalog.apps.length || catalog.adbCommands?.length || catalog.categories?.length || dirty || commandDirty) &&
+      !confirm('Start a new catalog and discard the current one?')) return;
+  closeLiveImport();
+  catalog = { apps: [] };
+  resetCategory();
+  closeCommand();
+  status('import-status', '');
+  started = true;
+  showStep(1);
+  openEditor();
+};
+
+function acceptImport(source) {
+  const imported = importCatalog(source);
+  if (encoder.encode(asJson(imported)).length > MAX_BYTES)
+    throw Error('The formatted catalog would exceed Couchy’s 256 KiB limit.');
+  catalog = imported;
+  resetCategory();
+  closeCommand();
+  status('import-status', '');
+  started = true;
+  closeEditor();
+  showStep(1);
+  if (!catalog.apps.length && !catalog.adbCommands?.length) openEditor();
+}
+
+function confirmReplacement() {
+  return (!catalog.apps.length && !catalog.adbCommands?.length && !catalog.categories?.length && !dirty && !commandDirty) ||
+    confirm('Replace the current catalog with this one?');
+}
+
+function showImportError(error) {
+  status('import-status', error instanceof SyntaxError ? 'The catalog is not valid JSON.' : error.message, 'error');
+}
+
+function closeLiveImport() {
+  liveController?.abort();
+  liveController = null;
+  $('live-import').disabled = false;
+  $('live-form').hidden = true;
+  $('live-recovery').hidden = true;
+  $('live-json').setAttribute('aria-expanded', 'false');
+}
+
+$('import-file').onchange = async event => {
+  const file = event.target.files[0];
+  event.target.value = '';
+  if (!file || !confirmReplacement()) return;
+  closeLiveImport();
+  try {
+    if (file.size > MAX_BYTES) throw Error('Couchy accepts catalog files up to 256 KiB.');
+    acceptImport(await file.text());
+  } catch (error) { showImportError(error); }
+};
+
+async function readLiveJson(url, signal) {
+  const response = await fetch(url, { signal, mode: 'cors', credentials: 'omit', cache: 'no-store',
+    referrerPolicy: 'no-referrer' });
+  if (!response.ok) throw Error('The catalog host returned HTTP ' + response.status + '.');
+  if (!httpsUrl(response.url)) throw Error('The catalog link must resolve to an HTTPS URL.');
+  return readResponseText(response, MAX_BYTES);
+}
+
+async function readResponseText(response, limit) {
+  const sizeError = 'Couchy accepts catalog files up to 256 KiB.';
+  if (Number(response.headers.get('Content-Length')) > limit) throw Error(sizeError);
+  const reader = response.body?.getReader();
+  if (!reader) throw Error('The catalog response was empty.');
+  const decoder = new TextDecoder();
+  let total = 0;
+  let text = '';
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) return text + decoder.decode();
+      total += value.byteLength;
+      if (total > limit) {
+        await reader.cancel();
+        throw Error(sizeError);
+      }
+      text += decoder.decode(value, { stream: true });
+    }
+  } finally { reader.releaseLock(); }
+}
+
+$('live-json').onclick = () => {
+  if (!$('live-form').hidden) { $('live-cancel').click(); return; }
+  $('live-form').hidden = false;
+  $('live-json').setAttribute('aria-expanded', 'true');
+  status('import-status', '');
+  $('live-url').focus();
+};
+
+$('live-cancel').onclick = () => {
+  closeLiveImport();
+  status('import-status', '');
+  $('live-json').focus();
+};
+
+function canExpandShortLink(value) {
+  const url = httpsUrl(value);
+  return url && !url.port && url.pathname !== '/' && shortLinkHosts.has(url.hostname);
+}
+
+async function expandShortLink(url, signal) {
+  const endpoint = new URL('https://unshorten.umaneti.net/c');
+  endpoint.searchParams.set('url', url);
+  const response = await fetch(endpoint, { signal, mode: 'cors', credentials: 'omit', cache: 'no-store',
+    referrerPolicy: 'no-referrer' });
+  if (!response.ok) throw Error('The short-link service is unavailable.');
+  const destination = rawGithubFile((await readResponseText(response, MAX_BYTES)).trim());
+  if (!httpsUrl(destination) || new URL(destination).href === new URL(url).href)
+    throw Error('The short-link service did not return an HTTPS destination.');
+  return destination;
+}
+
+$('live-url').oninput = () => {
+  $('live-recovery').hidden = true;
+  $('live-help').textContent = canExpandShortLink($('live-url').value.trim()) ?
+    'If the redirect blocks the browser, Load catalog sends this short link to unshorten.umaneti.net to find its destination.' :
+    'Paste a public HTTPS link. GitHub file links convert to raw links automatically.';
+};
+
+$('live-form').onsubmit = async event => {
+  event.preventDefault();
+  $('live-recovery').hidden = true;
+  if (liveController) return;
+  const url = rawGithubFile($('live-url').value.trim());
+  if (!httpsUrl(url)) {
+    status('import-status', urlError, 'error');
+    $('live-url').focus();
+    return;
+  }
+  if (!confirmReplacement()) return;
+  const controller = new AbortController();
+  liveController = controller;
+  const timeout = setTimeout(() => controller.abort(), 12000);
+  $('live-import').disabled = true;
+  status('import-status', 'Loading catalog…');
+  let destination = url;
+  try {
+    let source;
+    try {
+      source = await readLiveJson(url, controller.signal);
+    } catch (error) {
+      if (!(error instanceof TypeError) || !canExpandShortLink(url) || controller.signal.aborted) throw error;
+      status('import-status', 'Resolving the short link…');
+      try {
+        destination = await expandShortLink(url, controller.signal);
+      } catch {
+        // Keep the direct-navigation fallback if the resolver cannot help.
+        throw error;
+      }
+      source = await readLiveJson(destination, controller.signal);
+    }
+    if (liveController === controller) acceptImport(source);
+  } catch (error) {
+    if (liveController !== controller) return;
+    if (controller.signal.aborted) status('import-status', 'The catalog request timed out. Try again or download the JSON and choose Import JSON.', 'error');
+    else if (error instanceof TypeError) {
+      status('import-status', 'The browser could not read this link. A redirect or the file host may block browser access (CORS). Try the final file URL, or download the JSON and choose Import JSON.', 'error');
+      $('live-open').href = destination;
+      $('live-recovery').hidden = false;
+    }
+    else showImportError(error);
+  } finally {
+    clearTimeout(timeout);
+    if (liveController === controller) {
+      liveController = null;
+      $('live-import').disabled = false;
+    }
+  }
+};
+
+$('add-app').onclick = () => openEditor();
+$('cancel-app').onclick = () => { if (discardDraft()) { closeEditor(); $('add-app').focus(); } };
+$('back-start').onclick = () => showStep(0);
+$('back-apps').onclick = () => showStep(1);
+$('review').onclick = () => showStep(2);
+document.querySelectorAll('[data-step]').forEach(button => {
+  button.onclick = () => showStep(Number(button.dataset.step));
+});
+
+async function copyValue(input, area, confirmation) {
+  try {
+    if (navigator.clipboard) await navigator.clipboard.writeText(input.value);
+    else throw Error('Clipboard unavailable');
+  } catch {
+    input.hidden = false;
+    input.focus();
+    input.select();
+    if (!document.execCommand('copy')) {
+      status(area, 'Text selected. Press Ctrl+C or Command+C to copy.');
+      return;
+    }
+  }
+  status(area, confirmation, 'ok');
+}
+
+$('copy-json').onclick = () => copyValue($('json-output'), 'export-status', 'JSON copied.');
+$('download').onclick = () => {
+  const url = URL.createObjectURL(new Blob([$('json-output').value], { type: 'application/json;charset=utf-8' }));
+  const link = make('a');
+  link.href = url;
+  link.download = 'recommended-apps.json';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 30000);
+  status('export-status', 'Catalog download started.', 'ok');
+};
+
+$('host-url').oninput = () => {
+  const value = $('host-url').value.trim();
+  const normalized = rawGithubFile(value);
+  const url = httpsUrl(normalized);
+  const github = url?.host === 'github.com';
+  $('host-result').value = url && !github ? normalized : '';
+  $('host-result').hidden = !url || github;
+  $('copy-host').disabled = !url || github;
+  status('host-status', !value ? '' : !url ? urlError :
+    github ? 'Paste the GitHub URL for the JSON file itself, rather than its repository page.' :
+    normalized !== value ? 'Raw link prepared. The GitHub file must be publicly accessible.' : '', github || !url ? 'warn' : 'ok');
+};
+
+$('copy-host').onclick = () => copyValue($('host-result'), 'host-status', 'Catalog URL copied.');
+const defaultCategories = ['Entertainment', 'Games', 'Music', 'Utilities'];
+let categoryEditing = null;
+let commandEditing = null;
+let commandDirty = false;
+
+function categoryNames() {
+  return [...new Set([...(catalog.categories ?? defaultCategories), ...catalog.apps.map(app => app.category)])];
+}
+
+function rowButton(label, subject, handler) {
+  const button = make('button', label, 'button');
+  button.type = 'button';
+  button.setAttribute('aria-label', label + ' ' + subject);
+  button.onclick = handler;
+  return button;
+}
+
+function updateCategories(selectValue = $('app-category').value) {
+  const names = categoryNames();
+  const placeholder = make('option', 'Select a category');
+  placeholder.value = '';
+  $('app-category').replaceChildren(placeholder, ...names.map(name => {
+    const option = make('option', name);
+    option.value = name;
+    return option;
+  }));
+  $('app-category').value = names.includes(selectValue) ? selectValue : '';
+  $('category-list').replaceChildren(...names.map(name => {
+    const count = catalog.apps.filter(app => app.category === name).length;
+    const row = make('li');
+    const info = make('div', null, 'info');
+    info.append(make('strong', name), make('small', plural(count, 'app')));
+    row.append(info, rowButton('Rename', name, () => {
+      categoryEditing = name;
+      $('category-name').value = name;
+      $('category-save').textContent = 'Save name';
+      $('category-cancel').hidden = false;
+      $('category-name').focus();
+    }), rowButton('Remove', name, () => {
+      if (count || $('app-category').value === name) {
+        status('category-status', 'Move apps out of this category before removing it.', 'warn');
+        return;
+      }
+      catalog.categories = names.filter(item => item !== name);
+      resetCategory();
+      updateList();
+      $('category-name').focus();
+    }));
+    return row;
+  }));
+}
+
+function resetCategory() {
+  categoryEditing = null;
+  $('category-form').reset();
+  $('category-save').textContent = 'Add category';
+  $('category-cancel').hidden = true;
+  status('category-status', '');
+}
+
+$('category-cancel').onclick = resetCategory;
+$('category-form').onsubmit = event => {
+  event.preventDefault();
+  const name = $('category-name').value.trim();
+  const names = categoryNames();
+  if (!validText(name)) return status('category-status', 'Enter a category name with 1–80 characters.', 'error');
+  if (names.some(item => item !== categoryEditing && item.toLowerCase() === name.toLowerCase()))
+    return status('category-status', 'A category with that name already exists.', 'error');
+  if (categoryEditing === null && names.length >= MAX_ITEMS)
+    return status('category-status', 'A catalog supports up to 200 categories.', 'error');
+  const selected = $('app-category').value;
+  const renamed = categoryEditing !== null;
+  const next = {
+    ...catalog,
+    categories: renamed ? names.map(item => item === categoryEditing ? name : item) : [...names, name],
+    apps: renamed ? catalog.apps.map(app => app.category === categoryEditing ? { ...app, category: name } : app) : catalog.apps,
+  };
+  if (encoder.encode(asJson(next)).length > MAX_BYTES)
+    return status('category-status', 'This change would exceed Couchy’s 256 KiB catalog limit.', 'error');
+  const selection = selected === categoryEditing || (!renamed && !selected) ? name : selected;
+  catalog = next;
+  resetCategory();
+  updateList();
+  $('app-category').value = selection;
+};
+
+function commandRows(entry) {
+  if (!entry) return [''];
+  if (Object.hasOwn(entry, 'command')) return [entry.command];
+  return Object.keys(entry).filter(key => /^command\d+$/.test(key))
+    .sort((a, b) => Number(a.slice(7)) - Number(b.slice(7))).map(key => entry[key]);
+}
+
+function renderCommandList() {
+  const entries = catalog.adbCommands || [];
+  $('command-list').replaceChildren(...entries.map((entry, index) => {
+    const row = make('li');
+    const info = make('div', null, 'info');
+    info.append(make('strong', entry.name.en), make('small', plural(commandRows(entry).length, 'step')));
+    row.append(info, rowButton('Edit', entry.name.en, () => editCommand(index)),
+      rowButton('Remove', entry.name.en, () => {
+        if (!confirm('Remove “' + entry.name.en + '” from the catalog?')) return;
+        entries.splice(index, 1);
+        if (commandEditing === index) closeCommand();
+        else if (commandEditing > index) commandEditing--;
+        updateList();
+        $('add-command').focus();
+      }));
+    return row;
+  }));
+  $('add-command').disabled = entries.length >= MAX_ITEMS;
+}
+
+const couchyLanguages = ["zh", "es", "ja", "de", "fr", "pt", "ru", "ko", "ar", "it", "tr", "pl", "nl", "hi", "th", "in", "vi", "he", "bn", "ur", "ta", "te", "fil", "ms", "fa", "uk", "mr", "el", "ro", "cs", "pa-Guru", "gu", "kn", "ml", "sv", "hu", "sw", "my", "km", "fi", "da", "nb", "or", "sk", "bg", "sr-Cyrl", "hr", "ne", "kk", "uz-Latn", "si", "am", "az-Latn", "lt", "sq", "et", "lv", "sl", "ca", "ka", "hy", "bs-Latn", "mn-Cyrl", "lo", "ha-Latn", "af", "ps", "yo", "mk", "mt", "so"];
+const englishLanguageNames = new Intl.DisplayNames(['en'], { type: 'language' });
+
+function appendTranslation(tag = '', label = '') {
+  const host = $('command-translations');
+  if (host.children.length >= 39) return;
+  const row = make('div', null, 'input-action editor-row');
+  const language = make('select');
+  language.setAttribute('aria-label', 'Language');
+  const placeholder = make('option', 'Select a language');
+  placeholder.value = '';
+  language.append(placeholder);
+  const canonical = value => {
+    try { return Intl.getCanonicalLocales(value.toLowerCase())[0] || ''; }
+    catch { return value.toLowerCase(); }
+  };
+  const options = couchyLanguages.map(code => ({
+    code: code.toLowerCase(),
+    label: englishLanguageNames.of(code) + ' (' + code + ')',
+  })).sort((a, b) => a.label.localeCompare(b.label, 'en'));
+  const selected = options.find(option => canonical(option.code) === canonical(tag))?.code || tag;
+  if (tag && !options.some(option => option.code === selected)) options.unshift({code: tag, label: tag + ' (from catalog)'});
+  for (const option of options) {
+    const item = make('option', option.label);
+    item.value = option.code;
+    language.append(item);
+  }
+  language.value = selected;
+  const name = make('input');
+  name.placeholder = 'Translated name';
+  name.setAttribute('aria-label', 'Translated name');
+  name.maxLength = 80;
+  name.value = label;
+  row.append(language, name, rowButton('Remove', 'translation', () => {
+    row.remove();
+    commandDirty = true;
+    $('add-command-translation').focus();
+  }));
+  host.append(row);
+  return language;
+}
+
+function appendCommandStep(value = '') {
+  const host = $('command-steps');
+  if (host.children.length >= 32) return;
+  const row = make('div', null, 'field');
+  const area = make('textarea');
+  area.rows = 2;
+  area.spellcheck = false;
+  area.value = value;
+  const title = make('span');
+  row.append(title, area, rowButton('Remove', 'step', () => {
+    if (host.children.length === 1) return;
+    row.remove();
+    commandDirty = true;
+    numberCommandSteps();
+    $('add-command-step').focus();
+  }));
+  host.append(row);
+  numberCommandSteps();
+  return area;
+}
+
+function numberCommandSteps() {
+  const rows = [...$('command-steps').children];
+  rows.forEach((row, index) => {
+    const label = 'Command ' + (index + 1);
+    row.firstChild.textContent = label;
+    row.querySelector('textarea').setAttribute('aria-label', label);
+    row.querySelector('button').hidden = rows.length < 2;
+  });
+  $('add-command-step').disabled = rows.length >= 32;
+}
+
+function closeCommand() {
+  $('command-form').hidden = true;
+  commandEditing = null;
+  commandDirty = false;
+  status('command-status', '');
+}
+
+function editCommand(index = null) {
+  if (commandDirty && !confirm('Discard the unsaved ADB command changes?')) return;
+  if (!discardDraft()) return;
+  closeEditor();
+  commandEditing = index;
+  commandDirty = false;
+  const entry = index === null ? null : catalog.adbCommands[index];
+  $('command-name').value = entry?.name.en || '';
+  $('command-translations').replaceChildren();
+  for (const [tag, name] of Object.entries(entry?.name || {})) {
+    if (tag !== 'en') appendTranslation(tag, name);
+  }
+  $('command-steps').replaceChildren();
+  for (const value of commandRows(entry)) appendCommandStep(value);
+  $('command-form').hidden = false;
+  $('command-save').textContent = entry ? 'Save changes' : 'Save ADB command';
+  status('command-status', '');
+  $('command-name').focus();
+}
+
+$('add-command').onclick = () => editCommand();
+$('cancel-command').onclick = () => {
+  if (!commandDirty || confirm('Discard the unsaved ADB command changes?')) {
+    closeCommand();
+    $('add-command').focus();
+  }
+};
+$('add-command-translation').onclick = () => {
+  const input = appendTranslation();
+  if (!input) return status('command-status', 'An entry can have up to 39 translated names.', 'warn');
+  commandDirty = true;
+  input.focus();
+};
+$('add-command-step').onclick = () => {
+  commandDirty = true;
+  appendCommandStep()?.focus();
+};
+$('command-form').oninput = () => { commandDirty = true; };
+$('command-form').onsubmit = event => {
+  event.preventDefault();
+  const english = $('command-name').value.trim();
+  if (!validText(english)) return status('command-status', 'Enter an English name with 1–80 characters.', 'error');
+  const names = new Map([['en', english]]);
+  for (const row of $('command-translations').children) {
+    const [tag, label] = [...row.querySelectorAll('select, input')].map(input => input.value.trim());
+    if (!tag || !validText(label)) return status('command-status', 'Select a language and enter its translated name.', 'error');
+    if (names.has(tag.toLowerCase())) return status('command-status', 'Each language can appear once.', 'error');
+    names.set(tag.toLowerCase(), label);
+  }
+  const steps = [...$('command-steps').querySelectorAll('textarea')].map(area => area.value.trim());
+  if (steps.some(value => !value || /^adb(?:\s|$)/i.test(value)))
+    return status('command-status', 'Enter each shell command without the adb or adb shell prefix.', 'error');
+  const entry = { name: Object.fromEntries(names) };
+  if (steps.length === 1) entry.command = steps[0];
+  else steps.forEach((value, index) => { entry['command' + (index + 1)] = value; });
+  const entries = [...(catalog.adbCommands || [])];
+  if (commandEditing === null) entries.push(entry);
+  else entries[commandEditing] = entry;
+  try {
+    validateImportedCommands(entries);
+    if (encoder.encode(asJson({ ...catalog, adbCommands: entries })).length > MAX_BYTES)
+      throw Error('This change would exceed Couchy’s 256 KiB catalog limit.');
+  } catch (error) { return status('command-status', error.message, 'error'); }
+  catalog.adbCommands = entries;
+  closeCommand();
+  updateList();
+  $('add-command').focus();
+};
+
+const apkRaster = /\.(png|webp|jpe?g)$/i;
+const apkMime = { png: 'image/png', webp: 'image/webp', jpg: 'image/jpeg', jpeg: 'image/jpeg' };
+let apkPreviewUrl;
+let apkExtraction;
+
+function clearApkPreview() {
+  apkExtraction?.abort();
+  apkExtraction = undefined;
+  $('apk-icon-fallback').hidden = true;
+  $('extract-apk-icon').disabled = false;
+  if (apkPreviewUrl) URL.revokeObjectURL(apkPreviewUrl);
+  apkPreviewUrl = undefined;
+  $('apk-icon-preview').replaceChildren();
+  $('apk-icon-preview').hidden = true;
+  $('apk-icon-file').value = '';
+  status('apk-icon-status', '');
+}
+
+const u16 = (data, at) => data.getUint16(at, true);
+const u32 = (data, at) => data.getUint32(at, true);
+const view = bytes => new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+const utf8 = new TextDecoder();
+
+async function apkArchive(file) {
+  const tail = view(new Uint8Array(await file.slice(-65557).arrayBuffer()));
+  let end = tail.byteLength - 22;
+  while (end >= 0 && !(u32(tail, end) === 0x06054b50 && end + 22 + u16(tail, end + 20) === tail.byteLength)) end--;
+  if (end < 0 || u16(tail, end + 4) || u16(tail, end + 6))
+    throw Error('This file is not a supported APK archive.');
+  const count = u16(tail, end + 10);
+  const length = u32(tail, end + 12);
+  const start = u32(tail, end + 16);
+  if (count === 65535 || length > 16 * 1024 * 1024 || start + length > file.size)
+    throw Error('This APK archive uses an unsupported or oversized file index.');
+  const bytes = new Uint8Array(await file.slice(start, start + length).arrayBuffer());
+  const data = view(bytes);
+  const entries = new Map();
+  for (let i = 0, at = 0; i < count; i++) {
+    if (at + 46 > length || u32(data, at) !== 0x02014b50) throw Error('The APK file index is invalid.');
+    const nameSize = u16(data, at + 28);
+    const next = at + 46 + nameSize + u16(data, at + 30) + u16(data, at + 32);
+    if (next > length) throw Error('The APK file index is incomplete.');
+    if (!(u16(data, at + 8) & 1)) {
+      const name = utf8.decode(bytes.subarray(at + 46, at + 46 + nameSize));
+      entries.set(name, { method: u16(data, at + 10), packed: u32(data, at + 20),
+        size: u32(data, at + 24), offset: u32(data, at + 42) });
+    }
+    at = next;
+  }
+  async function read(name, limit) {
+    const item = entries.get(name);
+    if (!item || item.size > limit || item.packed > limit + 65536 || item.offset + 30 > start) return null;
+    const local = view(new Uint8Array(await file.slice(item.offset, item.offset + 30).arrayBuffer()));
+    if (u32(local, 0) !== 0x04034b50) return null;
+    const at = item.offset + 30 + u16(local, 26) + u16(local, 28);
+    if (at + item.packed > start) return null;
+    const payload = file.slice(at, at + item.packed);
+    if (item.method === 0 && item.packed === item.size) return new Uint8Array(await payload.arrayBuffer());
+    if (item.method !== 8) return null;
+    const reader = payload.stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+    const result = new Uint8Array(item.size);
+    let written = 0;
+    try {
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) return written === result.length ? result : null;
+        if (written + value.length > result.length) { await reader.cancel(); return null; }
+        result.set(value, written);
+        written += value.length;
+      }
+    } finally { reader.releaseLock(); }
+  }
+  if (!entries.has('AndroidManifest.xml')) throw Error('The APK has no Android manifest.');
+  return { entries, read };
+}
+
+function* androidChunks(data, start, end) {
+  for (let at = start; at + 8 <= end;) {
+    const head = u16(data, at + 2);
+    const size = u32(data, at + 4);
+    if (head < 8 || size < head || at + size > end) break;
+    yield { type: u16(data, at), at, head, end: at + size };
+    at += size;
+  }
+}
+
+function androidStrings(bytes, chunk) {
+  const data = view(bytes);
+  const { at, head, end } = chunk;
+  const count = u32(data, at + 8);
+  const start = at + u32(data, at + 20);
+  const isUtf8 = !!(u32(data, at + 16) & 256);
+  const decoder = isUtf8 ? utf8 : new TextDecoder('utf-16le');
+  return index => {
+    const slot = at + head + index * 4;
+    if (index >= count || slot + 4 > start) return '';
+    let offset = start + u32(data, slot);
+    if (offset + 4 > end) return '';
+    let length;
+    if (isUtf8) {
+      offset += bytes[offset] & 128 ? 2 : 1;
+      length = bytes[offset++];
+      if (length & 128) length = ((length & 127) << 8) + bytes[offset++];
+    } else {
+      length = u16(data, offset);
+      offset += 2;
+      if (length & 32768) { length = ((length & 32767) * 65536) + u16(data, offset); offset += 2; }
+      length *= 2;
+    }
+    return offset + length <= end ? decoder.decode(bytes.subarray(offset, offset + length)) : '';
+  };
+}
+
+function xmlIconValues(bytes, element, attributes) {
+  if (!bytes) return [];
+  const data = view(bytes);
+  if (bytes.length < 8 || u16(data, 0) !== 3) return [];
+  let strings;
+  const values = [];
+  for (const chunk of androidChunks(data, u16(data, 2), Math.min(u32(data, 4), bytes.length))) {
+    if (chunk.type === 1) strings = androidStrings(bytes, chunk);
+    if (chunk.type !== 0x102 || !strings) continue;
+    const tag = chunk.at + chunk.head;
+    if (tag + 20 > chunk.end || strings(u32(data, tag + 4)) !== element) continue;
+    const offset = tag + u16(data, tag + 8);
+    const width = u16(data, tag + 10);
+    const count = u16(data, tag + 12);
+    if (width < 20 || offset + count * width > chunk.end) continue;
+    for (let at = offset; at < offset + count * width; at += width) {
+      const name = strings(u32(data, at + 4));
+      if (!attributes.includes(name)) continue;
+      const type = data.getUint8(at + 15);
+      const value = u32(data, at + 16);
+      if (type === 1 || type === 7) values.push(value);
+      else if (type === 3) values.push(strings(value));
+    }
+  }
+  return values;
+}
+
+function androidResourceLookup(bytes) {
+  const data = view(bytes);
+  if (bytes.length < 12 || u16(data, 0) !== 2) return () => [];
+  let strings = () => '';
+  const types = new Map();
+  for (const chunk of androidChunks(data, u16(data, 2), Math.min(u32(data, 4), bytes.length))) {
+    if (chunk.type === 1) strings = androidStrings(bytes, chunk);
+    if (chunk.type !== 0x200 || chunk.head < 284) continue;
+    const packageId = u32(data, chunk.at + 8);
+    const typeOffset = chunk.head >= 288 ? u32(data, chunk.at + 284) : 0;
+    for (const type of androidChunks(data, chunk.at + chunk.head, chunk.end)) {
+      if (type.type !== 0x201 || type.head < 24) continue;
+      const key = packageId * 256 + data.getUint8(type.at + 8) + typeOffset;
+      if (!types.has(key)) types.set(key, []);
+      types.get(key).push(type);
+    }
+  }
+  return id => {
+    const index = id & 65535;
+    const values = [];
+    for (const { at, head, end } of types.get(id >>> 16) || []) {
+      const flags = data.getUint8(at + 9);
+      const count = u32(data, at + 12);
+      const entries = at + u32(data, at + 16);
+      const offsets = at + head;
+      const width = flags & 1 ? 4 : flags & 2 ? 2 : 4;
+      if (entries < offsets || entries > end || count > (entries - offsets) / width) continue;
+      let offset = 0xffffffff;
+      if (flags & 1) {
+        let low = 0, high = count - 1;
+        while (low <= high) {
+          const mid = (low + high) >>> 1;
+          const key = u16(data, offsets + mid * 4);
+          if (key === index) { offset = u16(data, offsets + mid * 4 + 2) * 4; break; }
+          if (key < index) low = mid + 1; else high = mid - 1;
+        }
+      } else if (index < count) {
+        offset = width === 4 ? u32(data, offsets + index * width) : u16(data, offsets + index * width);
+        if (width === 2) offset = offset === 65535 ? 0xffffffff : offset * 4;
+      }
+      const entry = entries + offset;
+      if (entry + 8 > end) continue;
+      const entryFlags = u16(data, entry + 2);
+      if (entryFlags & 1) continue;
+      const compact = entryFlags & 8;
+      const valueAt = entry + (compact ? 0 : u16(data, entry));
+      if (valueAt + 8 > end) continue;
+      const type = compact ? entryFlags >>> 8 : data.getUint8(valueAt + 3);
+      const value = u32(data, valueAt + 4);
+      if ([1, 3, 7].includes(type)) values.push(type === 3 ? strings(value) : value);
+    }
+    return values;
+  };
+}
+
+async function extractApkIcon(file) {
+  const archive = await apkArchive(file);
+  const imageLimit = 2 * 1024 * 1024;
+  const paths = [];
+  const seen = new Set();
+  try {
+    const manifest = await archive.read('AndroidManifest.xml', 1024 * 1024);
+    const table = await archive.read('resources.arsc', 32 * 1024 * 1024);
+    const lookup = table ? androidResourceLookup(table) : () => [];
+    async function follow(item, depth, foreground = false) {
+      if (!item || depth > 7 || seen.has(item) || seen.size >= 150) return;
+      seen.add(item);
+      if (typeof item === 'number') {
+        for (const value of lookup(item)) await follow(value, depth + 1, foreground);
+      } else if (apkRaster.test(item)) paths.push({ path: item, foreground, score: 1000 });
+      else if (item.endsWith('.xml')) {
+        const drawable = await archive.read(item, 512 * 1024);
+        for (const icon of xmlIconValues(drawable, 'foreground', ['drawable']))
+          await follow(icon, depth + 1, true);
+      }
+    }
+    for (const icon of xmlIconValues(manifest, 'application', ['icon', 'roundIcon'])) await follow(icon, 0);
+  } catch { /* Use conventional artwork paths when the resource table is unavailable. */ }
+  for (const path of archive.entries.keys()) {
+    const score = path.startsWith('res/') && apkRaster.test(path) ? rankArtwork('/' + path) : 0;
+    if (score) paths.push({ path, foreground: false, score });
+  }
+  paths.sort((a, b) => b.score - a.score || Number(a.foreground) - Number(b.foreground) ||
+    (archive.entries.get(b.path)?.size || 0) - (archive.entries.get(a.path)?.size || 0));
+  for (const candidate of paths.slice(0, 24)) {
+    try {
+      const bytes = await archive.read(candidate.path, imageLimit);
+      if (!bytes) continue;
+      const ext = candidate.path.match(apkRaster)[1].toLowerCase();
+      const blob = new Blob([bytes], { type: apkMime[ext] });
+      const image = await createImageBitmap(blob);
+      const valid = image.width > 0 && image.height > 0 && image.width <= 4096 && image.height <= 4096;
+      image.close();
+      if (valid) return { blob, ext, foreground: candidate.foreground, matched: candidate.score === 1000 };
+    } catch { /* Try another density or an uncompressed icon. */ }
+  }
+  throw Error('No supported raster icon was found. This APK may use a vector-only icon or keep its icon in a split APK.');
+}
+
+function currentApkUrl() {
+  return radio('source') === 'github' ? $('smart-link').value : $('apk-url').value.trim();
+}
+
+async function fetchApk(url, signal) {
+  const response = await fetch(url, { signal, mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' });
+  if (!response.ok) throw Error('The APK host returned HTTP ' + response.status + '.');
+  if (!httpsUrl(response.url)) throw Error('The APK download must resolve to an HTTPS URL.');
+  const limit = 256 * 1024 * 1024;
+  const tooLarge = 'This download is too large to extract in the browser. Open the APK download and choose the file after saving it.';
+  const expected = Number(response.headers.get('Content-Length'));
+  if (expected > limit) throw Error(tooLarge);
+  const reader = response.body?.getReader();
+  if (!reader) throw Error('The APK download was empty.');
+  const chunks = [];
+  let bytes = 0;
+  let reportAt = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      bytes += value.byteLength;
+      if (bytes > limit) { await reader.cancel(); throw Error(tooLarge); }
+      chunks.push(value);
+      if (bytes >= reportAt) {
+        reportAt = bytes + 1024 * 1024;
+        const downloaded = (bytes / 1024 / 1024).toFixed(0) + ' MiB';
+        status('apk-icon-status', 'Downloading APK… ' +
+          (expected > 0 ? Math.min(100, Math.floor(bytes * 100 / expected)) + '%' : downloaded));
+      }
+    }
+  } finally { reader.releaseLock(); }
+  const name = new URL(response.url).pathname.split('/').at(-1);
+  const filename = /\.apk$/i.test(name) ? name : ($('app-name').value.trim() || 'app') + '.apk';
+  return new File(chunks, filename);
+}
+
+async function presentExtractedIcon(file, request) {
+  status('apk-icon-status', 'Reading the APK icon…');
+  const result = await extractApkIcon(file);
+  if (apkExtraction !== request) return;
+  const preview = $('apk-icon-preview');
+  apkPreviewUrl = URL.createObjectURL(result.blob);
+  const picture = iconImage(apkPreviewUrl);
+  const save = make('a', 'Download icon', 'button');
+  save.href = apkPreviewUrl;
+  save.download = file.name.replace(/\.apk$/i, '').replace(/[^a-z0-9._-]+/gi, '-') + '-icon.' + result.ext;
+  preview.append(picture, save);
+  if (typeof showSaveFilePicker === 'function') {
+    const chooseFolder = make('button', 'Save icon as…', 'button');
+    chooseFolder.type = 'button';
+    chooseFolder.onclick = async () => {
+      try {
+        const handle = await showSaveFilePicker({ suggestedName: save.download, startIn: 'downloads',
+          types: [{ description: 'App icon', accept: { [result.blob.type]: ['.' + result.ext] } }] });
+        const output = await handle.createWritable();
+        await output.write(result.blob);
+        await output.close();
+        status('apk-icon-status', 'Saved ' + handle.name + '. Upload it to your web host, then paste the image URL.', 'ok');
+      } catch (error) {
+        if (error.name !== 'AbortError')
+          status('apk-icon-status', 'The browser could not open the save dialog. Use Download icon and locate it in your browser’s downloads.', 'warn');
+      }
+    };
+    preview.append(chooseFolder);
+  }
+  save.onclick = () => status('apk-icon-status', 'Use Show in folder in your browser’s downloads to locate the image for upload.', 'ok');
+  preview.hidden = false;
+  status('apk-icon-status', result.foreground ? 'Found the raster foreground of the adaptive icon.' :
+    result.matched ? 'Found the app icon declared by the APK.' : 'Found a likely app icon. Confirm the preview before using it.', 'ok');
+}
+
+$('extract-apk-icon').onclick = async () => {
+  const url = currentApkUrl();
+  if (!httpsUrl(url) || (parseGithub(url) && !parseGithub(url).filename)) {
+    status('apk-icon-status', 'Enter a direct HTTPS APK download URL or choose a GitHub release asset first.', 'error');
+    return;
+  }
+  clearApkPreview();
+  const request = new AbortController();
+  apkExtraction = request;
+  $('extract-apk-icon').disabled = true;
+  const timeout = setTimeout(() => request.abort(), 120000);
+  status('apk-icon-status', 'Downloading APK…');
+  try {
+    const file = await fetchApk(url, request.signal);
+    if (apkExtraction === request) await presentExtractedIcon(file, request);
+  } catch (error) {
+    if (apkExtraction !== request) return;
+    if (error instanceof TypeError || request.signal.aborted || /too large/.test(error.message)) {
+      $('apk-browser-download').href = url;
+      $('apk-icon-fallback').hidden = false;
+      status('apk-icon-status', request.signal.aborted ? 'The APK download timed out. Open the APK download, then choose the saved file.' :
+        error instanceof TypeError ? 'This host blocks the wizard from reading the APK. Open the APK download, then choose the saved file.' :
+        error.message, 'warn');
+    } else status('apk-icon-status', error.message, 'error');
+  } finally {
+    clearTimeout(timeout);
+    if (apkExtraction === request) {
+      apkExtraction = undefined;
+      $('extract-apk-icon').disabled = false;
+    }
+  }
+};
+
+$('apk-icon-file').onchange = async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  clearApkPreview();
+  const request = new AbortController();
+  apkExtraction = request;
+  try {
+    await presentExtractedIcon(file, request);
+  } catch (error) {
+    if (apkExtraction === request) {
+      $('apk-browser-download').href = currentApkUrl();
+      $('apk-icon-fallback').hidden = false;
+      status('apk-icon-status', error.message, 'error');
+    }
+  } finally {
+    if (apkExtraction === request) apkExtraction = undefined;
+  }
+};
+
+updateList();
+</script>
+</body>
+</html>

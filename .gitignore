@@ -13,6 +13,7 @@ app/build/
 .idea/
 *.hprof
 .claude/
+.cursor/
 
 # OS
 .DS_Store
@@ -30,3 +31,6 @@ pi-session-*.html
 *.session.html
 .env
 .dsx/
+
+# Local Android release signing material
+/.release-signing/

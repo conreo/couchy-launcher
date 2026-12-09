@@ -1,6 +1,14 @@
 package com.conreo.couchytv.ui
 
 import android.graphics.BitmapFactory
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.ProgressBarRangeInfo
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.progressBarRangeInfo
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearOutSlowInEasing
@@ -32,19 +40,24 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -59,6 +72,8 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.key.Key
@@ -66,66 +81,124 @@ import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
+import androidx.lifecycle.repeatOnLifecycle
+import androidx.lifecycle.withResumed
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
+import com.conreo.couchytv.MainActivity
+import com.conreo.couchytv.R
+import com.conreo.couchytv.data.OnlineWallpapers
+import com.conreo.couchytv.data.UpdateWizardRequest
+import com.conreo.couchytv.data.MoodVideoSearch
+import com.conreo.couchytv.data.RemoteAction
+import com.conreo.couchytv.data.RemoteButtonSession
+import com.conreo.couchytv.data.RemoteCompanion
+import com.conreo.couchytv.data.RemoteSystemAction
+import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
+import com.conreo.couchytv.data.DIMMING_OFF
+import com.conreo.couchytv.data.appPreviewFullScreenDelayIndex
+import com.conreo.couchytv.data.reconcileInstalledApps
 import com.conreo.couchytv.data.AppEntry
+import com.conreo.couchytv.data.AppPlacement
+import com.conreo.couchytv.data.applyDockReorder
+import com.conreo.couchytv.data.applyReorder
+import com.conreo.couchytv.data.applyWidgetReorder
+import com.conreo.couchytv.data.appsInDockOrder
 import com.conreo.couchytv.data.AppRepository
+import com.conreo.couchytv.data.AerialVideoCache
+import com.conreo.couchytv.data.AerialLoadErrorPolicy
+import com.conreo.couchytv.data.BetaDiagnostics
+import com.conreo.couchytv.data.hasLocalVideoWallpaper
+import com.conreo.couchytv.data.hasWallpaperVideoAccess
+import com.conreo.couchytv.data.hasWallpaperMediaAccess
+import com.conreo.couchytv.data.needsIndexedPhotoAccess
+import com.conreo.couchytv.data.needsIndexedVideoAccess
+import com.conreo.couchytv.data.isSmbWallpaper
+import com.conreo.couchytv.data.localWallpaperPhotos
+import com.conreo.couchytv.data.withWallpaperPhotoFile
+import com.conreo.couchytv.data.WALLPAPER_PHOTO_INTERVAL_MS
+import com.conreo.couchytv.data.SmbVideoDataSource
+import com.conreo.couchytv.data.localWallpaperVideos
+import com.conreo.couchytv.data.BuiltinAerials
+import com.conreo.couchytv.data.StoredConfig
 import com.conreo.couchytv.data.ConfigStore
+import com.conreo.couchytv.data.IconPack
+import com.conreo.couchytv.data.ICON_SCALE_EXTRA_SMALL
+import com.conreo.couchytv.data.GLASS_STYLE_LIQUID
 import com.conreo.couchytv.data.LAYOUT_DOCK
+import com.conreo.couchytv.data.LAYOUT_FIXED_DOCK
+import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LAYOUT_GRID
 import com.conreo.couchytv.data.LauncherConfig
+import com.conreo.couchytv.data.WidgetKind
+import com.conreo.couchytv.data.homeAssistantUrl
+import com.conreo.couchytv.data.homeDeviceIds
+import com.conreo.couchytv.data.WidgetSpec
+import com.conreo.couchytv.data.HomeWidgetConfig
+import com.conreo.couchytv.data.vpnPackage
 import com.conreo.couchytv.data.NetStatus
+import com.conreo.couchytv.data.ParentalControls
+import com.conreo.couchytv.data.ParentalState
+import com.conreo.couchytv.data.WEATHER_CLICK_APP
+import com.conreo.couchytv.data.WEATHER_SRC_GEOIP
+import com.conreo.couchytv.data.WEATHER_CLICK_FORECAST
+import com.conreo.couchytv.data.WeatherFailure
+import com.conreo.couchytv.data.WeatherResult
+import com.conreo.couchytv.data.WeatherRepository
 import com.conreo.couchytv.data.networkStatusFlow
+import com.conreo.couchytv.data.glassTintAlpha
+import com.conreo.couchytv.data.resolveGlassStyle
+import com.conreo.couchytv.data.tvInputsFlow
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.flowOn
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
+import kotlin.coroutines.resume
 import java.io.File
+import java.io.IOException
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-/** Icon size steps (card width) — 5 levels for fine control. */
+/** Fixed card widths retained for existing settings and backups. */
 val ICON_SIZES = listOf(120.dp, 150.dp, 190.dp, 230.dp, 270.dp)
 
-/** Allocated ONCE — recomposition never rebuilds the scrim brushes. */
-// Full: darkens the whole wallpaper evenly.
-private val ScrimFull = Brush.verticalGradient(
-    listOf(
-        Color.Black.copy(alpha = 0.55f),
-        Color.Black.copy(alpha = 0.25f),
-        Color.Black.copy(alpha = 0.45f),
-    )
-)
-// Top & bottom: dark bands only where the status bar and dock/labels sit; the
-// middle of the wallpaper stays fully clear (video/aerials keep their punch).
-private val ScrimTopBottom = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0.6f),
-    0.16f to Color.Black.copy(alpha = 0f),
-    0.82f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0.5f),
-)
-// Top only — dark band under the status bar, rest clear.
-private val ScrimTop = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0.6f),
-    0.20f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0f),
-)
-// Bottom only — dark band under the dock/labels, rest clear.
-private val ScrimBottom = Brush.verticalGradient(
-    0.0f to Color.Black.copy(alpha = 0f),
-    0.80f to Color.Black.copy(alpha = 0f),
-    1.0f to Color.Black.copy(alpha = 0.5f),
-)
+internal fun dimmingBrush(mode: Int, tintPercent: Int): Brush? {
+    val alpha = glassTintAlpha(tintPercent)
+    if (alpha == 0f) return null
+    val tint = Color.Black.copy(alpha = alpha)
+    return when (mode.coerceIn(0, DIMMING_OFF)) {
+        0 -> Brush.verticalGradient(
+            0f to tint,
+            0.16f to Color.Transparent,
+            0.82f to Color.Transparent,
+            1f to tint,
+        )
+        1 -> Brush.verticalGradient(0f to tint, 0.20f to Color.Transparent)
+        2 -> Brush.verticalGradient(0.80f to Color.Transparent, 1f to tint)
+        3 -> Brush.verticalGradient(listOf(tint, tint))
+        else -> null
+    }
+}
+
 /** Spacing steps between cards — 5 levels. */
 val GAP_SIZES = listOf(4.dp, 10.dp, 16.dp, 24.dp, 32.dp)
 /** Video wallpaper playback speeds (index stored in config.videoSpeed). */
@@ -186,6 +259,26 @@ fun fitRow(available: Dp, cardWidth: Dp, gap: Dp): Pair<Int, Dp> {
     return cols to used
 }
 
+internal val GroupedAppsSideInset = 44.dp
+internal val DockAppsSideInset = 40.dp
+internal val DockPanelPadding = 18.dp
+internal const val DockBottomPeekFraction = 0.22f
+
+private fun dockRowWidth(width: Dp): Dp = width - (DockAppsSideInset + DockPanelPadding) * 2
+
+internal fun fitDockRow(width: Dp, cardWidth: Dp, gap: Dp): Pair<Int, Dp> =
+    fitRow(dockRowWidth(width), cardWidth, gap)
+
+internal fun iconCardWidth(iconScale: Int, layout: Int, screenWidth: Dp, gap: Dp): Dp {
+    if (iconScale != ICON_SCALE_EXTRA_SMALL) return ICON_SIZES[iconScale.coerceIn(ICON_SIZES.indices)]
+
+    val available = if (layout.isDockLayout()) dockRowWidth(screenWidth)
+        else screenWidth - GroupedAppsSideInset * 2
+    val columns = fitRow(available, ICON_SIZES.first(), gap).first + 1
+    // Leave a fraction of a dp for repeated tile and gap rounding at fractional UI scales.
+    return (((available - gap * (columns - 1)) / columns) - 0.5.dp).coerceAtLeast(1.dp)
+}
+
 /** Unwrap a (possibly wrapped) Context to its host Activity, or null. */
 private fun android.content.Context.findActivity(): android.app.Activity? {
     var c: android.content.Context? = this
@@ -201,25 +294,62 @@ private fun android.content.Context.findActivity(): android.app.Activity? {
     androidx.compose.ui.ExperimentalComposeUiApi::class,
 )
 @Composable
-fun LauncherApp(rescanTick: Int) {
+fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, screensaverActive: Boolean, launcherEntryTick: Int = 0) {
     val context = LocalContext.current
-    val store = remember { ConfigStore(context.applicationContext) }
+    val store = remember(context) { ConfigStore(context) }
     val scope = rememberCoroutineScope()
 
     // Wait for the persisted config before drawing anything, so the setup
     // wizard never flashes for users who already completed it.
-    val configOrNull by produceState<LauncherConfig?>(initialValue = null) {
-        store.flow.collect { value = it }
+    val parental = remember(context) { ParentalControls(context) }
+    val parentalOrNull by produceState<ParentalState?>(null) {
+        parental.state.collect { value = it }
+    }
+    val storedConfig by produceState<StoredConfig?>(initialValue = null, store) {
+        if (store.prepareFirstLaunch()) launch { store.finishInitialWeatherUnit() }
+        store.storedConfig.collect { value = it }
     }
     // Kick off the app scan on the FIRST composition — concurrent with the
     // DataStore config read, not serialized after it (scan takes no config).
     // Warm relaunches start from the in-memory cache (instant); a fresh scan
     // still runs to pick up changes. Not rendered until past the gates below.
+    val windowArtworkGeneration = remember { artworkGeneration }
+    var artworkLoaded by remember { mutableStateOf(false) }
     val appsOrNull by produceState(initialValue = AppRepository.memoryCache, rescanTick) {
-        value = withContext(Dispatchers.Default) { AppRepository.scan(context.applicationContext) }
+        // A dream exit leaves the retiring window's cache alone. Only the
+        // replacement window reloads artwork for its new render layers.
+        val reloadArtwork = windowArtworkGeneration != 0 && !artworkLoaded
+        val start = android.os.SystemClock.elapsedRealtime()
+        BetaDiagnostics.event("Artwork scan started generation=$windowArtworkGeneration fresh=$reloadArtwork")
+        val entries = withContext(Dispatchers.Default) {
+            AppRepository.scan(context.applicationContext, reloadArtwork = reloadArtwork)
+        }
+        value = entries
+        artworkLoaded = true
+        if (BetaDiagnostics.enabled) {
+            BetaDiagnostics.event("Artwork scan completed generation=$windowArtworkGeneration apps=${entries.size} " +
+                "banners=${entries.count { it.banner != null }} icons=${entries.count { it.icon != null }} " +
+                "elapsedMs=${android.os.SystemClock.elapsedRealtime() - start}")
+        }
     }
-    val config = configOrNull ?: run {
+    val parentalState = parentalOrNull ?: run {
         LoadingScreen()
+        return
+    }
+    val (config, restoreRevision, useInitialIpLocation, pendingRestorePermissionReview) = storedConfig ?: run {
+        LoadingScreen()
+        return
+    }
+
+    val startupPrefs = remember(context) { context.getSharedPreferences("startup", android.content.Context.MODE_PRIVATE) }
+    var startupIntroSeen by remember(startupPrefs) {
+        mutableStateOf(startupPrefs.getBoolean("intro_seen", false))
+    }
+    if (!config.setupDone && !startupIntroSeen) {
+        StartupIntro {
+            startupPrefs.edit().putBoolean("intro_seen", true).apply()
+            startupIntroSeen = true
+        }
         return
     }
 
@@ -238,31 +368,84 @@ fun LauncherApp(rescanTick: Int) {
             activity?.recreate()
         }
     }
-    // The SurfaceView video wallpaper needs a transparent window to show through;
-    // every other mode draws an opaque wallpaper, so keep the window opaque then
-    // (a transparent window would let whatever is behind the home leak through).
-    val videoWallpaper = config.useBuiltinAerials ||
-        (config.useVideoWallpaper && config.videoUri.isNotEmpty())
-    LaunchedEffect(activity, videoWallpaper) {
+    val view = LocalView.current
+    val windowFocused = LocalWindowInfo.current.isWindowFocused
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    val updateWizard = remember(context) { UpdateWizardRequest.isReady(context) }
+    var rerunWizard by rememberSaveable { mutableStateOf(updateWizard) }
+    val homeActivity = activity as? MainActivity
+    val rebuildWindow = homeActivity != null && config.setupDone && !rerunWizard &&
+        !screensaverActive && artworkGeneration != windowArtworkGeneration
+    LaunchedEffect(rebuildWindow, artworkGeneration, lifecycleOwner) {
+        if (rebuildWindow) {
+            lifecycleOwner.lifecycle.withResumed {
+                homeActivity?.recreateAfterScreensaver(artworkGeneration)
+            }
+        }
+    }
+    var readyForVideo by remember(artworkGeneration, screensaverActive) {
+        mutableStateOf(artworkGeneration == 0 && !screensaverActive)
+    }
+    LaunchedEffect(artworkGeneration, screensaverActive, artworkLoaded, windowFocused, lifecycleOwner, rebuildWindow) {
+        if (readyForVideo || rebuildWindow || screensaverActive || !windowFocused || !artworkLoaded) {
+            return@LaunchedEffect
+        }
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
+            if (readyForVideo) return@repeatOnLifecycle
+            val frameCommitted = awaitHomeFrame(view)
+            // Android can report a newer dream while the render callback is queued.
+            if (!view.hasWindowFocus() || homeActivity?.isCurrentWake(artworkGeneration) == false) {
+                return@repeatOnLifecycle
+            }
+            readyForVideo = true
+            BetaDiagnostics.event("Screensaver recovery enabled wallpaper media generation=$artworkGeneration frameCommitted=$frameCommitted")
+        }
+    }
+    val transparentWindow = readyForVideo && (config.useBuiltinAerials ||
+        config.hasLocalVideoWallpaper || config.appContentPreviewEnabled)
+    // SurfaceView needs a transparent window. Keep Home opaque while rebuilding its artwork.
+    LaunchedEffect(activity, transparentWindow) {
         activity?.window?.setBackgroundDrawable(
-            if (videoWallpaper) null
+            if (transparentWindow) null
             else android.graphics.drawable.ColorDrawable(android.graphics.Color.BLACK)
         )
     }
 
-    if (!config.setupDone) {
+    var savingSetup by remember { mutableStateOf(false) }
+    var pressHomeAtTick by remember { mutableStateOf<Int?>(null) }
+    val showSetupHomePrompt = pressHomeAtTick == homeIntentTick
+    LaunchedEffect(homeIntentTick) {
+        if (pressHomeAtTick != homeIntentTick) pressHomeAtTick = null
+    }
+    if (!config.setupDone || rerunWizard) {
         ScaledUi(uiScale) {
-            LiteTvTheme(accent = ACCENTS[0]) {
+            LiteTvTheme(accent = ACCENTS.first().color) {
                 SetupWizard(
-                    onDone = {
-                        scope.launch { store.update { it.copy(setupDone = true) } }
-                    },
-                    onVpnChosen = { pkg ->
-                        scope.launch {
-                            store.update {
-                                // Picked an app → VPN button opens it; skipped → hide it.
-                                if (pkg == null) it.copy(showVpnButton = false, vpnApp = "")
-                                else it.copy(showVpnButton = true, vpnApp = pkg)
+                    config = config,
+                    apps = appsOrNull.orEmpty(),
+                    store = store,
+                    saving = savingSetup,
+                    rerun = rerunWizard,
+                    languageApplied = (activity as? com.conreo.couchytv.MainActivity)?.attachedLanguage == config.language,
+                    useInitialIpLocation = useInitialIpLocation,
+                    pendingRestoreReview = pendingRestorePermissionReview,
+                    isAppLocked = parentalState::isLocked,
+                    onDone = { pressHome ->
+                        if (!savingSetup) {
+                            savingSetup = true
+                            scope.launch {
+                                try {
+                                    store.update { it.copy(setupDone = true) }
+                                    // Persist completion before the system delivers the Home intent.
+                                    if (updateWizard) UpdateWizardRequest.complete(context)
+                                    rerunWizard = false
+                                    BetaDiagnostics.event("Setup completed homeConfirmation=$pressHome")
+                                    if (pressHome) pressHomeAtTick = homeIntentTick
+                                } catch (_: IOException) {
+                                    Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                                } finally {
+                                    savingSetup = false
+                                }
                             }
                         }
                     },
@@ -285,7 +468,6 @@ fun LauncherApp(rescanTick: Int) {
 
     // Bump on every ON_RESUME so the clock/date refresh immediately after
     // sleep — they normally only tick on minute boundaries via produceState.
-    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
     var resumeTick by remember { mutableIntStateOf(0) }
     DisposableEffect(lifecycleOwner) {
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
@@ -294,7 +476,6 @@ fun LauncherApp(rescanTick: Int) {
         lifecycleOwner.lifecycle.addObserver(observer)
         onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
     }
-
     // Format with the app's current locale (reflects the language override, and
     // recomposes on change) — not Locale.getDefault(), which the framework can
     // reset, leaving the date stuck in the previous language.
@@ -319,211 +500,459 @@ fun LauncherApp(rescanTick: Int) {
         }
     }
 
+    // Clear old data immediately when units/location change, and only poll while Home is visible.
+    val weatherRequest = remember(config.weatherEnabled, config.weatherLocationSource, config.weatherGeoJsEnabled,
+        config.weatherLat, config.weatherLon, config.weatherZip, config.weatherCountry, config.weatherUnit) {
+        com.conreo.couchytv.data.WeatherRequest.from(config)
+    }
+    var weatherRetryTick by remember { mutableIntStateOf(0) }
+    var weatherResult by remember(weatherRequest, resumeTick, weatherRetryTick) {
+        mutableStateOf<WeatherResult?>(null)
+    }
+    LaunchedEffect(weatherRequest, resumeTick, weatherRetryTick, lifecycleOwner) {
+        val request = weatherRequest ?: return@LaunchedEffect
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.STARTED) {
+            while (true) {
+                weatherResult = withContext(Dispatchers.IO) { WeatherRepository.fetch(context.applicationContext, request) }
+                delay(30 * 60_000L)
+            }
+        }
+    }
+    val weather = weatherResult?.data
+    val needsGeoJs = config.weatherEnabled && config.weatherLocationSource == WEATHER_SRC_GEOIP &&
+        !config.weatherGeoJsEnabled
+    val weatherStatus = when {
+        !config.weatherEnabled || needsGeoJs -> null
+        weatherRequest == null -> R.string.weather_location_missing
+        weatherResult == null -> R.string.weather_loading
+        weatherResult?.usingSavedIpLocation == true && weather != null -> R.string.weather_using_saved_ip_city
+        else -> when (weatherResult?.failure) {
+            WeatherFailure.IpRateLimited -> R.string.weather_ip_rate_limited
+            WeatherFailure.LocationUnavailable -> R.string.weather_location_failed
+            WeatherFailure.ForecastUnavailable -> R.string.weather_forecast_failed
+            null -> null
+        }
+    }
+
+    // Per-app rename/icon/banner overrides + icon-pack icons layered on top of
+    // the raw scan — recomputed off the main thread whenever config or the
+    // scan itself changes.
+    var overrideVersion by remember { mutableIntStateOf(0) }
+    LaunchedEffect(overrideVersion) { BetaDiagnostics.event("Custom artwork revision=$overrideVersion") }
+    val displayApps by produceState(initialValue = apps, apps, config.labelOverrides, config.iconPackPkg, overrideVersion) {
+        value = AppRepository.overlay(context.applicationContext, apps, config)
+    }
+
     // New installs are auto-added to the FIRST section.
     LaunchedEffect(apps) {
         if (apps.isEmpty()) return@LaunchedEffect
         val current = apps.map { it.pkg }.toSet()
-        store.update { cfg ->
-            if (cfg.knownApps.isEmpty()) cfg.copy(knownApps = current)
-            else {
-                val added = current - cfg.knownApps
-                if (added.isEmpty() && current == cfg.knownApps) cfg
-                else {
-                    val first = cfg.categories.first().id
-                    cfg.copy(
-                        knownApps = current,
-                        sections = cfg.sections + added.associateWith { setOf(first) },
-                    )
-                }
-            }
-        }
+        store.update { it.reconcileInstalledApps(current) }
     }
 
     var menuFor by remember { mutableStateOf<AppEntry?>(null) }
-    var movePkg by remember { mutableStateOf<String?>(null) }
-    var showSettings by remember { mutableStateOf(false) }
+    var customizeFor by remember { mutableStateOf<AppEntry?>(null) }
+    var renameFor by remember { mutableStateOf<AppEntry?>(null) }
+    var widgetMenuSlot by remember { mutableStateOf<Int?>(null) }
+    var reorderFrom by remember { mutableStateOf<ReorderStart?>(null) }
+    LaunchedEffect(reorderFrom != null) { BetaDiagnostics.event("App reorder mode active=${reorderFrom != null}") }
+    var menuSectionId by remember { mutableStateOf<String?>(null) }
+    var savingReorder by remember { mutableStateOf(false) }
+    fun openAppMenu(app: AppEntry, section: String? = null) {
+        menuSectionId = section
+        menuFor = app
+    }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(showSettings) {
+        BetaDiagnostics.event("Settings visible=$showSettings generation=$artworkGeneration")
+    }
+    var settingsStartScreen by remember { mutableStateOf(SettingsScreen.Main) }
+    var settingsPhotoWidgetSlot by remember { mutableStateOf<Int?>(null) }
+    var settingsWidgetSlot by remember { mutableStateOf<Int?>(null) }
+    var smartHomeRevision by remember { mutableIntStateOf(0) }
+    val smartHome = rememberHomeAssistant(config.homeAssistant.server, smartHomeRevision)
+    var showSmartHome by remember { mutableStateOf(false) }
+    var showTvInputs by remember { mutableStateOf(false) }
+    var pickingMood by remember { mutableStateOf(false) }
+    var activeMood by remember { mutableStateOf<List<String>?>(null) }
+    var remoteMoodSearch by remember { mutableStateOf<RemoteButtonSession.Launch?>(null) }
+    val moodLifecycleState by lifecycleOwner.lifecycle.currentStateFlow.collectAsStateWithLifecycle()
+    LaunchedEffect(remoteMoodSearch, moodLifecycleState) {
+        val request = remoteMoodSearch ?: return@LaunchedEffect
+        if (lifecycleOwner.lifecycle.currentState != androidx.lifecycle.Lifecycle.State.RESUMED) {
+            remoteMoodSearch = null
+            return@LaunchedEffect
+        }
+        Actions.toast(context, context.getString(R.string.mood_search_loading))
+        try {
+            val videos = MoodVideoSearch.search(request.assignment.moodQuery)
+            if (remoteMoodSearch !== request) return@LaunchedEffect
+            if (videos.isEmpty()) Actions.toast(context, context.getString(R.string.mood_search_empty))
+            else activeMood = videos
+        } catch (_: IOException) {
+            if (remoteMoodSearch === request) Actions.toast(context, context.getString(R.string.mood_search_unavailable))
+        } finally {
+            if (remoteMoodSearch === request) remoteMoodSearch = null
+        }
+    }
+    val moodFocus = remember { FocusRequester() }
+    LaunchedEffect(homeIntentTick, config.showMoodButton, config.showStatusBar) {
+        remoteMoodSearch = null
+        pickingMood = false
+        activeMood = null
+    }
+    val moodOverlayVisible = pickingMood || activeMood != null
+    val dismissMood: () -> Unit = {
+        pickingMood = false
+        activeMood = null
+        scope.launch {
+            withFrameNanos { }
+            runCatching { moodFocus.requestFocus() }
+        }
+    }
+    val tvInputState by remember(context, resumeTick) { tvInputsFlow(context).flowOn(Dispatchers.IO) }
+        .collectAsStateWithLifecycle(initialValue = null)
+    val tvInputs = tvInputState.orEmpty()
+    val tvInputsFocus = remember { FocusRequester() }
+    LaunchedEffect(showTvInputs, tvInputState) {
+        if (showTvInputs && tvInputState?.isEmpty() == true) {
+            showTvInputs = false
+            Actions.toast(context, context.getString(R.string.remote_android_unavailable, context.getString(R.string.tv_inputs)))
+        }
+    }
+    var smartHomeWidget by remember { mutableStateOf<WidgetSpec?>(null) }
+    var homeWidgetRefresh by remember { mutableIntStateOf(0) }
+    var openedSmartHomeFromTray by remember { mutableStateOf(false) }
+    val smartHomeFocus = remember { FocusRequester() }
+    LaunchedEffect(smartHome) {
+        if (smartHome == null) showSmartHome = false
+    }
+    var pendingRemoteAccessibilitySetup by remember { mutableStateOf(false) }
+    fun openSettings(
+        screen: SettingsScreen = SettingsScreen.Main,
+        photoWidgetSlot: Int? = null,
+        widgetSlot: Int? = null,
+    ) {
+        remoteMoodSearch = null
+        pendingRemoteAccessibilitySetup = false
+        settingsStartScreen = screen
+        settingsPhotoWidgetSlot = photoWidgetSlot
+        settingsWidgetSlot = widgetSlot
+        showSettings = true
+    }
+    fun openSmartHome(fromTray: Boolean, widget: WidgetSpec? = null) {
+        when {
+            smartHome == null -> openSettings(SettingsScreen.SmartHome)
+            widget?.camera?.matches(smartHome) == false -> openSettings(SettingsScreen.Widgets)
+            widget?.kind == WidgetKind.SmartHome && widget.homeDeviceIds(smartHome.server, config.homeAssistant.favorites).isEmpty() ->
+                openSettings(SettingsScreen.Widgets)
+            else -> {
+                openedSmartHomeFromTray = fromTray
+                smartHomeWidget = widget
+                showSmartHome = true
+            }
+        }
+    }
+    // Only true when Settings was opened by a still-held long-press (the
+    // weather chip): the eventual key-up of that hold must not fall through
+    // to whatever is focused first once the sheet appears (see SettingsSheet).
+    var settingsSuppressRelease by remember { mutableStateOf(false) }
+    var showForecast by remember { mutableStateOf(false) }
     var wallpaperVersion by remember { mutableIntStateOf(0) }
+    var aerialRestart by remember { mutableIntStateOf(0) }
+
+    var pinPrompt by remember { mutableStateOf<PinPrompt?>(null) }
+    var closingApp by remember { mutableStateOf(false) }
+    var closeFailure by remember { mutableStateOf<Pair<String, Int>?>(null) }
+
+    fun protectedAction(pkg: String, action: () -> Unit) {
+        if (parentalState.isLocked(pkg)) {
+            BetaDiagnostics.event("App action requires parental authorization")
+            pinPrompt = PinPrompt(R.string.parental_open_app, verify = parental::verify, onAccepted = action)
+        } else action()
+    }
+
+    fun launchApp(pkg: String) = protectedAction(pkg) { Actions.launchApp(context, pkg) }
+    fun appInfo(pkg: String) = protectedAction(pkg) { Actions.openAppInfo(context, pkg) }
+
+    fun closeApp(pkg: String) {
+        if (closingApp) return
+        closingApp = true
+        scope.launch {
+            val result = try {
+                Actions.closeAndClearCache(context, pkg).also { BetaDiagnostics.event("Close and clear cache result=$it") }
+            } finally {
+                closingApp = false
+            }
+            val message = when (result) {
+                Actions.CloseResult.Complete -> R.string.close_cache_complete
+                Actions.CloseResult.Stopped -> R.string.close_cache_partial
+                Actions.CloseResult.AdbUnavailable -> R.string.adb_enable_required
+                Actions.CloseResult.Unavailable -> R.string.close_cache_unavailable
+            }
+            if (result == Actions.CloseResult.Complete) Actions.toast(context, context.getString(message))
+            else closeFailure = pkg to message
+        }
+    }
+
+    fun openWeatherSettings(suppressRelease: Boolean = false) {
+        settingsSuppressRelease = suppressRelease
+        openSettings(SettingsScreen.Weather)
+    }
+
+    fun openWidget(slot: Int, widget: WidgetSpec) {
+        when (widget.kind) {
+            WidgetKind.WeatherNow, WidgetKind.WeatherHourly, WidgetKind.WeatherDaily ->
+                if (weather != null) showForecast = true else openWeatherSettings()
+            WidgetKind.Network -> Actions.openNetworkSettings(context)
+            WidgetKind.Vpn -> {
+                val destination = widget.vpnPackage(config.vpnApp)
+                if (destination.isNotEmpty() && displayApps.any { it.pkg == destination }) launchApp(destination)
+                else Actions.openVpnSettings(context)
+            }
+            WidgetKind.SmartHome, WidgetKind.HomeCamera, WidgetKind.HomeScene -> openSmartHome(false, widget)
+            WidgetKind.TopShelf -> if (displayApps.any { it.pkg == widget.target }) launchApp(widget.target)
+                else openSettings(SettingsScreen.Widgets)
+            WidgetKind.Photos -> openSettings(SettingsScreen.Widgets, photoWidgetSlot = slot)
+        }
+    }
+
+    fun onWeatherClick() {
+        when (config.weatherClickAction) {
+            WEATHER_CLICK_FORECAST ->
+                if (weather != null) showForecast = true else openWeatherSettings()
+            WEATHER_CLICK_APP ->
+                if (config.weatherApp.isNotEmpty()) launchApp(config.weatherApp) else openWeatherSettings()
+            else -> openWeatherSettings()
+        }
+    }
+
+    fun openMood() {
+        remoteMoodSearch = null
+        activeMood = Mood.fromId(config.moodSelection)?.videos
+        pickingMood = activeMood == null
+    }
+
+    val remoteLaunch by RemoteButtonSession.launch.collectAsStateWithLifecycle(
+        minActiveState = androidx.lifecycle.Lifecycle.State.RESUMED,
+    )
+    LaunchedEffect(remoteLaunch) {
+        val pending = remoteLaunch ?: return@LaunchedEffect
+        if (!RemoteButtonSession.launch.compareAndSet(pending, null)) return@LaunchedEffect
+        val assignment = pending.assignment
+        if (android.os.SystemClock.elapsedRealtime() - pending.at > 10_000 ||
+            !config.remoteButtons.enabled ||
+            config.remoteButtons.mappings.firstOrNull { it.button == pending.button }?.assignment(pending.type) != assignment ||
+            pendingRestorePermissionReview != null
+        ) return@LaunchedEffect
+        showSettings = false
+        showForecast = false
+        showSmartHome = false
+        showTvInputs = false
+        remoteMoodSearch = null
+        pickingMood = false
+        activeMood = null
+        when (assignment.action) {
+            RemoteAction.App -> {
+                if (apps.any { it.pkg == assignment.app }) launchApp(assignment.app)
+                else Actions.toast(context, context.getString(R.string.remote_app_missing))
+            }
+            RemoteAction.Mood -> {
+                val preset = Mood.fromId(assignment.moodId)
+                when {
+                    preset != null -> activeMood = preset.videos
+                    assignment.moodQuery.isNotEmpty() -> remoteMoodSearch = pending
+                    else -> openMood()
+                }
+            }
+            RemoteAction.Weather -> if (weather != null) onWeatherClick() else openWeatherSettings()
+            RemoteAction.SmartHome -> openSmartHome(false)
+            RemoteAction.Settings -> openSettings()
+            RemoteAction.AndroidSettings -> Actions.openSystemSettings(context)
+            RemoteAction.AndroidActions -> { showTvInputs = assignment.systemAction == RemoteSystemAction.TvInputs }
+        }
+    }
+
+
+    // Icon picker for the per-app "Customize" menu — same OpenDocument pattern
+    // SettingsSheet uses for the wallpaper photo picker. Only one slot (banner)
+    // is written to — see the comment by IconSourceMenu's usage below.
+    var bannerTargetPkg by remember { mutableStateOf<String?>(null) }
+    // "Change icon" also offers another installed app's icon, or a pack icon,
+    // as poor substitutes for a file browser aren't reliably present on TV OSes.
+    var iconSourceFor by remember { mutableStateOf<AppEntry?>(null) }
+    var appIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
+    var packIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
+    var libraryIconPickFor by remember { mutableStateOf<AppEntry?>(null) }
+    val homeIdle = !showSetupHomePrompt && !showSettings && !showForecast && reorderFrom == null &&
+        menuFor == null && widgetMenuSlot == null && customizeFor == null && renameFor == null &&
+        pinPrompt == null && closeFailure == null && iconSourceFor == null && appIconPickFor == null &&
+        packIconPickFor == null && libraryIconPickFor == null
+    var pendingRemoteAccessCheck by remember(launcherEntryTick) { mutableStateOf(true) }
+    val remoteMappingEnabled = config.remoteButtons.enabled
+    val remoteAccessGranted = if (pendingRemoteAccessCheck && remoteMappingEnabled) {
+        rememberRemoteAccessibilityEnabled(context)
+    } else false
+    var showRemoteAccessReview by remember(launcherEntryTick) { mutableStateOf(false) }
+    fun finishRemoteAccessReview() {
+        pendingRemoteAccessCheck = false
+        showRemoteAccessReview = false
+    }
+    LaunchedEffect(pendingRemoteAccessCheck, homeIdle, windowFocused, moodLifecycleState, remoteAccessGranted,
+        remoteMappingEnabled, pendingRestorePermissionReview, screensaverActive, moodOverlayVisible, showSmartHome, showTvInputs) {
+        if (!pendingRemoteAccessCheck) return@LaunchedEffect
+        if (pendingRestorePermissionReview != null || !remoteMappingEnabled) {
+            finishRemoteAccessReview()
+        } else if (homeIdle && windowFocused && moodLifecycleState == androidx.lifecycle.Lifecycle.State.RESUMED &&
+            !screensaverActive && !moodOverlayVisible && !showSmartHome && !showTvInputs
+        ) {
+            if (remoteAccessGranted) finishRemoteAccessReview()
+            else showRemoteAccessReview = true
+        }
+    }
+    val updatePrompt = rememberAppUpdatePrompt(
+        channel = config.updateChannel,
+        homeIdle = homeIdle && !pendingRemoteAccessCheck,
+    )
+    val iconPacks by produceState(initialValue = emptyList<com.conreo.couchytv.data.IconPackInfo>(), apps, resumeTick) {
+        value = withContext(Dispatchers.IO) { IconPack.installedIconPacks(context.applicationContext) }
+        BetaDiagnostics.event("Icon pack scan count=${value.size}")
+    }
+    val bannerPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        val pkg = bannerTargetPkg; bannerTargetPkg = null
+        if (uri != null && pkg != null) {
+            scope.launch {
+                if (AppRepository.saveOverrideBanner(context.applicationContext, pkg, uri)) overrideVersion++
+                else Actions.toast(context, context.getString(R.string.icon_save_failed))
+            }
+        }
+    }
 
     // Drop empty sections: an empty row is dead space AND a focus trap that
     // stops D-pad navigation from reaching the section below it.
-    val categorized = remember(apps, config) {
-        AppRepository.categorize(apps, config).filter { it.second.isNotEmpty() }
-    }
+    val sectionRows = remember(displayApps, config) { AppRepository.categorize(displayApps, config) }
+    val categorized = remember(sectionRows) { sectionRows.filter { it.second.isNotEmpty() } }
     // The dock's flat app list (all sections concatenated, de-duped). Hoisted &
     // remembered so its identity stays stable across recompositions — otherwise a
     // fresh list on every clock tick blocks DockArea from strong-skipping.
-    val dockApps = remember(categorized) {
-        categorized.flatMap { it.second }.distinctBy { it.pkg }
+    val dockApps = remember(categorized, config.dockOrder) {
+        appsInDockOrder(categorized, config.dockOrder)
     }
-    val accent = ACCENTS[config.accent.coerceIn(0, ACCENTS.size - 1)]
+    val homeAppOrder = remember(categorized, dockApps, config.layout) {
+        if (config.layout.isDockLayout()) dockApps.map { AppFocusPosition(it.pkg) }
+        else categorized.flatMap { (section, entries) -> entries.map { AppFocusPosition(it.pkg, section.id) } }
+    }
+    val settingsAppOrder = remember(displayApps) { displayApps.map { AppFocusPosition(it.pkg) } }
+    var pendingUninstall by rememberSaveable(stateSaver = pendingUninstallSaver) {
+        mutableStateOf<PendingUninstall?>(null)
+    }
+    val uninstallLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        val pending = pendingUninstall ?: return@rememberLauncherForActivityResult
+        if (Actions.isInstalled(context, pending.removed.packageName)) pendingUninstall = null
+        else (activity as? com.conreo.couchytv.MainActivity)?.refreshInstalledApps()
+    }
+    fun uninstallApp(pkg: String, fromSettings: Boolean = false) = protectedAction(pkg) {
+        val order = if (fromSettings) settingsAppOrder else homeAppOrder
+        val sectionId = if (fromSettings || config.layout.isDockLayout()) "" else menuSectionId.orEmpty()
+        val position = order.firstOrNull {
+            it.packageName == pkg && it.sectionId == sectionId
+        } ?: order.firstOrNull { it.packageName == pkg } ?: AppFocusPosition(pkg)
+        pendingUninstall = PendingUninstall(position, order, fromSettings)
+        try {
+            uninstallLauncher.launch(Actions.uninstallIntent(pkg))
+        } catch (_: android.content.ActivityNotFoundException) {
+            pendingUninstall = null
+            Actions.toast(context, context.getString(R.string.toast_cannot_open))
+        } catch (_: SecurityException) {
+            pendingUninstall = null
+            Actions.toast(context, context.getString(R.string.toast_cannot_open))
+        }
+    }
+    val removed = pendingUninstall?.takeIf { pending ->
+        apps.none { it.pkg == pending.removed.packageName } &&
+            displayApps.none { it.pkg == pending.removed.packageName }
+    }
+    val nextUninstallPosition = removed?.nextPosition(
+        if (removed.fromSettings) settingsAppOrder else homeAppOrder,
+    )
+    val uninstallFocus = remember(removed, nextUninstallPosition) {
+        nextUninstallPosition?.let { position ->
+            UninstallFocus(position) { if (pendingUninstall == removed) pendingUninstall = null }
+        }
+    }
+    LaunchedEffect(removed, uninstallFocus) {
+        if (removed != null && uninstallFocus == null) pendingUninstall = null
+    }
+    val homeUninstallFocus = uninstallFocus.takeIf { removed?.fromSettings == false && windowFocused && !showSettings }
+
+    val accent = ACCENTS[config.accent.coerceIn(ACCENTS.indices)].color
 
     // ----- display dimensions: size + spacing drive everything, columns
     // are always derived from available width (never a fixed count) -----
-    val cardWidth: Dp = ICON_SIZES[config.iconScale.coerceIn(0, ICON_SIZES.size - 1)]
     val gap: Dp = GAP_SIZES[config.spacing.coerceIn(0, GAP_SIZES.size - 1)]
 
-    // Columns as laid out on screen (mirrors the padding used by GridSection /
-    // DockArea) — move mode needs them to shift an icon up/down by a full row.
-    val screenW: Dp = LocalConfiguration.current.screenWidthDp.dp
-    val gridCols = fitRow(screenW - 88.dp, cardWidth, gap).first
-    val dockCols = fitRow(screenW - 116.dp, cardWidth, gap).first
-
     var dockExpanded by remember { mutableStateOf(false) }
+    var fixedDockPage by remember(config.layout) { mutableIntStateOf(0) }
     LaunchedEffect(config.layout) { if (config.layout != LAYOUT_DOCK) dockExpanded = false }
 
-    // ----- move-mode helpers -----
-    fun findMoving(): Triple<Int, List<AppEntry>, Int>? {
-        val pkg = movePkg ?: return null
-        categorized.forEachIndexed { catIndex, (_, list) ->
-            val i = list.indexOfFirst { it.pkg == pkg }
-            if (i >= 0) return Triple(catIndex, list, i)
-        }
-        return null
+    // Decode one slide off the main thread. Keep the last visible slide while the next one loads.
+    val indexedPhotoAccess = remember(config.needsIndexedPhotoAccess, resumeTick) {
+        config.needsIndexedPhotoAccess && context.hasWallpaperMediaAccess(photo = true)
     }
-
-    fun moveWithinRow(delta: Int) {
-        val (catIndex, list, i) = findMoving() ?: return
-        val j = i + delta
-        if (j < 0 || j >= list.size) return
-        val catId = categorized[catIndex].first.id
-        val newOrder = list.map { it.pkg }.toMutableList().also { l ->
-            val tmp = l[i]; l[i] = l[j]; l[j] = tmp
-        }
-        scope.launch { store.update { it.copy(order = it.order + (catId to newOrder)) } }
-    }
-
-    fun moveAcrossRows(delta: Int) {
-        val (catIndex, list, i) = findMoving() ?: return
-        val target = catIndex + delta
-        if (target < 0 || target >= categorized.size) return
-        val pkg = movePkg ?: return
-        val app = apps.firstOrNull { it.pkg == pkg } ?: return
-        val sourceId = categorized[catIndex].first.id
-        val targetId = categorized[target].first.id
-        val targetList = categorized[target].second
-        if (targetList.any { it.pkg == pkg }) return // already in target section
-        val insertAt = i.coerceAtMost(targetList.size)
-        val newTargetOrder = targetList.map { it.pkg }.toMutableList().also { it.add(insertAt, pkg) }
-        val newSourceOrder = list.map { it.pkg }.filter { it != pkg }
-        scope.launch {
-            store.update { cfg ->
-                val effective = AppRepository.sectionsOf(app, cfg)
-                cfg.copy(
-                    sections = cfg.sections + (pkg to (effective - sourceId + targetId)),
-                    order = cfg.order + (sourceId to newSourceOrder) + (targetId to newTargetOrder),
-                )
-            }
-        }
-    }
-
-    // Reorder the moving app within its own section to a new index.
-    fun reorderWithin(catIndex: Int, list: List<AppEntry>, from: Int, to: Int) {
-        if (from == to) return
-        val catId = categorized[catIndex].first.id
-        val seq = list.map { it.pkg }.toMutableList()
-        val p = seq.removeAt(from)
-        seq.add(to.coerceIn(0, seq.size), p)
-        scope.launch { store.update { it.copy(order = it.order + (catId to seq)) } }
-    }
-
-    // Grid: up/down move by a full row (±cols) inside the section; past the
-    // top/bottom edge it hops to the neighbouring section.
-    fun moveGridVertical(delta: Int, cols: Int) {
-        val (catIndex, list, i) = findMoving() ?: return
-        val size = list.size
-        if (delta < 0) {
-            if (i < cols) moveAcrossRows(-1) else reorderWithin(catIndex, list, i, i - cols)
-        } else {
-            val lastRowStart = ((size - 1) / cols) * cols
-            if (i >= lastRowStart) moveAcrossRows(1)
-            else reorderWithin(catIndex, list, i, minOf(i + cols, size - 1))
-        }
-    }
-
-    // Dock: one flat sequence (all sections concatenated). Moving by [delta]
-    // positions may cross a section block, so the moved app is re-homed into
-    // its new neighbour's section and every affected order list is rebuilt from
-    // the resulting sequence.
-    // ponytail: a multi-section app (shown once in the dock) is re-homed only
-    // for its displayed section; its other memberships are left as-is.
-    fun moveDock(delta: Int) {
-        val pkg = movePkg ?: return
-        val fi = dockApps.indexOfFirst { it.pkg == pkg }
-        if (fi < 0) return
-        val target = fi + delta
-        if (target < 0 || target >= dockApps.size) return
-        val flat = dockApps.map { it.pkg }.toMutableList()
-        flat.removeAt(fi)
-        flat.add(target, pkg)
-
-        val orderCats = config.categories.map { it.id }
-        fun dockCatOf(p: String): String {
-            val app = apps.firstOrNull { it.pkg == p } ?: return orderCats.last()
-            val secs = AppRepository.sectionsOf(app, config)
-            return orderCats.firstOrNull { it in secs } ?: orderCats.last()
-        }
-        val sourceCat = dockCatOf(pkg)
-        val targetCat = flat.getOrNull(target - 1)?.let { dockCatOf(it) }
-            ?: flat.getOrNull(target + 1)?.let { dockCatOf(it) }
-            ?: sourceCat
-        val movedApp = apps.firstOrNull { it.pkg == pkg }
-
-        scope.launch {
-            store.update { cfg ->
-                val newSections = if (movedApp != null && sourceCat != targetCat) {
-                    val eff = AppRepository.sectionsOf(movedApp, cfg)
-                    cfg.sections + (pkg to (eff - sourceCat + targetCat))
-                } else cfg.sections
-                val catOf = { p: String -> if (p == pkg) targetCat else dockCatOf(p) }
-                val newOrder = cfg.order.toMutableMap()
-                for (cid in orderCats) {
-                    val seq = flat.filter { catOf(it) == cid }
-                    if (seq.isEmpty()) continue
-                    // keep any stored (e.g. hidden) packages not on screen
-                    val extras = cfg.order[cid].orEmpty().filter { it !in seq }
-                    newOrder[cid] = seq + extras
-                }
-                cfg.copy(sections = newSections, order = newOrder)
-            }
-        }
-    }
-
-    fun moveHorizontal(delta: Int) =
-        if (config.layout == LAYOUT_DOCK) moveDock(delta) else moveWithinRow(delta)
-
-    fun moveVertical(delta: Int) = when (config.layout) {
-        LAYOUT_GRID -> moveGridVertical(delta, gridCols)
-        LAYOUT_DOCK -> moveDock(if (delta < 0) -dockCols else dockCols)
-        else -> moveAcrossRows(delta)
-    }
-
-    val moveFocus = remember { FocusRequester() }
-    LaunchedEffect(categorized, movePkg) {
-        if (movePkg != null) runCatching { moveFocus.requestFocus() }
-    }
-
-    // ----- wallpaper: decoded off the main thread, downsampled, cached.
-    // A ~100px copy is decoded alongside: upscaled by the GPU it looks
-    // blurred, and crossfading it in costs one texture blend per frame
-    // instead of a full-screen RenderEffect blur (heavy on TV GPUs). -----
-    val wallpaperPair by produceState<Pair<ImageBitmap?, ImageBitmap?>>(
-        initialValue = null to null, config.useCustomWallpaper, wallpaperVersion
+    val wallpaperPair by key(config.useCustomWallpaper, config.photoFiles, config.photoFolderUri,
+        config.smbSetup, indexedPhotoAccess, wallpaperVersion, restoreRevision, lifecycleOwner,
     ) {
-        value = if (!config.useCustomWallpaper) null to null
-        else withContext(Dispatchers.IO) {
-            val f = File(context.filesDir, "wallpaper.jpg")
-            if (!f.exists()) null to null
-            else runCatching {
-                // 1280px is indistinguishable as a scrimmed background but the
-                // texture is ~2.3× smaller than 1920 — TV GPUs choke on the
-                // first upload of full-res textures. prepareToDraw() moves the
-                // upload off the first visible frame.
-                val sharp = decodeDownsampled(f, maxWidth = 1280)
-                    ?.also { it.prepareToDraw() }?.asImageBitmap()
-                val blurred = decodeDownsampled(f, maxWidth = 96)
-                    ?.also { it.prepareToDraw() }?.asImageBitmap()
-                sharp to blurred
-            }.getOrDefault(null to null)
+        produceState<Pair<ImageBitmap?, ImageBitmap?>>(null to null) {
+            if (!config.useCustomWallpaper) return@produceState
+            lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.STARTED) {
+                if (config.photoFiles.isEmpty() && config.photoFolderUri.isEmpty()) {
+                    // Existing installs may still have a single imported photo.
+                    value = withContext(Dispatchers.IO) {
+                        runCatching { decodeWallpaperPhoto(File(context.filesDir, "wallpaper.jpg")) }
+                            .getOrDefault(null to null)
+                    }
+                    return@repeatOnLifecycle
+                }
+                var last: String? = null
+                while (true) {
+                    val photos = try {
+                        withContext(Dispatchers.IO) { config.localWallpaperPhotos(context).distinct().shuffled() }
+                    } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                        throw cancelled
+                    } catch (error: Exception) {
+                        BetaDiagnostics.failure("Wallpaper photo playlist", error)
+                        emptyList()
+                    }
+                    val ordered = if (photos.size > 1 && photos.first() == last) photos.drop(1) + photos.first()
+                        else photos
+                    var displayed = false
+                    for (photo in ordered) {
+                        val next = try {
+                            withContext(Dispatchers.IO) {
+                                val maxEdge = if (OnlineWallpapers.isSource(photo)) {
+                                    context.resources.displayMetrics.widthPixels.coerceIn(1920, 3840)
+                                } else 1280
+                                context.withWallpaperPhotoFile(photo, config.smbSetup) { file ->
+                                    decodeWallpaperPhoto(file, maxEdge)
+                                }
+                            }
+                        } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                            throw cancelled
+                        } catch (error: Exception) {
+                            BetaDiagnostics.failure("Wallpaper photo", error)
+                            continue
+                        }
+                        if (next.first == null) continue
+                        value = next
+                        BetaDiagnostics.event("Photo wallpaper displayed")
+                        last = photo
+                        displayed = true
+                        if (photos.size == 1 && config.photoFolderUri.isEmpty()) return@repeatOnLifecycle
+                        delay(WALLPAPER_PHOTO_INTERVAL_MS)
+                    }
+                    if (!displayed) delay(WALLPAPER_PHOTO_INTERVAL_MS)
+                }
+            }
         }
     }
     val (wallpaperSharp, wallpaperBlurred) = wallpaperPair
@@ -531,102 +960,314 @@ fun LauncherApp(rescanTick: Int) {
         WALLPAPERS[config.wallpaper.coerceIn(0, WALLPAPERS.size - 1)].brush()
     }
 
-    // ----- Built-in aerial videos: the manifests ship with the launcher, so
-    // there's no external dependency — pick one, rotate every 10 minutes. -----
-    val aerialWallpaper by produceState<String?>(
-        initialValue = null,
-        config.useBuiltinAerials, config.builtinSource, wallpaperVersion,
+    val indexedVideoAccess = remember(config.needsIndexedVideoAccess, resumeTick) {
+        config.needsIndexedVideoAccess && context.hasWallpaperVideoAccess()
+    }
+    // Keep one shuffled queue for either source. The player preloads the next clip.
+    val videoPlaylist by key(
+        config.useBuiltinAerials, config.builtinSource, config.aerialQuality, config.useVideoWallpaper,
+        config.videoUri, config.videoUris, config.videoFolderUri, config.indexedVideoFiles, indexedVideoAccess,
+        config.smbSetup, wallpaperVersion, restoreRevision, aerialRestart,
     ) {
-        if (!config.useBuiltinAerials) {
-            value = null
-            return@produceState
+        produceState<List<String>>(initialValue = emptyList()) {
+            value = withContext(Dispatchers.IO) {
+                when {
+                    config.useBuiltinAerials -> {
+                        AerialVideoCache.warm(context.applicationContext)
+                        BuiltinAerials.load(context, config.builtinSource, config.aerialQuality).shuffled()
+                    }
+                    config.hasLocalVideoWallpaper -> try {
+                        config.localWallpaperVideos(context).shuffled()
+                    } catch (cancelled: kotlinx.coroutines.CancellationException) {
+                        throw cancelled
+                    } catch (error: Exception) {
+                        BetaDiagnostics.failure("Local wallpaper playlist", error)
+                        emptyList()
+                    }
+                    else -> emptyList()
+                }
+            }
+            BetaDiagnostics.event("Video wallpaper queue size=${value.size} aerial=${config.useBuiltinAerials}")
         }
-        // NOTE: value is intentionally NOT reset here — when the collection
-        // changes, the previous video keeps playing until the new one is
-        // picked, instead of flashing back to the preset background.
-        val aerials = withContext(Dispatchers.IO) {
-            com.conreo.couchytv.data.BuiltinAerials.load(context, config.builtinSource)
+    }
+    val videoAvailable = !config.useBuiltinAerials || net.connected
+    var videoPosition by remember(videoPlaylist) { mutableIntStateOf(0) }
+    val wallpaperVideo = videoPlaylist.takeIf { it.isNotEmpty() }?.let { it[videoPosition.mod(it.size)] }
+    val nextWallpaperVideo = videoPlaylist.takeIf { it.size > 1 }?.let { it[(videoPosition + 1).mod(it.size)] }
+    var videoError by remember(videoPlaylist, videoAvailable, wallpaperVersion, restoreRevision, aerialRestart) {
+        mutableStateOf(false)
+    }
+    var failureStreak by remember(videoPlaylist, videoAvailable, wallpaperVersion, restoreRevision, aerialRestart) {
+        mutableIntStateOf(0)
+    }
+    var coolingDown by remember(videoPlaylist, videoAvailable, wallpaperVersion, restoreRevision, aerialRestart) {
+        mutableStateOf(false)
+    }
+    fun advanceWallpaperVideo() {
+        videoPosition = (videoPosition + 1).mod(videoPlaylist.size.coerceAtLeast(1))
+    }
+    fun recordVideoFailure() {
+        if (videoError || coolingDown) return
+        failureStreak++
+        BetaDiagnostics.event("Video wallpaper recovery triggered failures=$failureStreak aerial=${config.useBuiltinAerials}")
+        val retryLimit = if (config.useBuiltinAerials) 6 else videoPlaylist.size
+        if (failureStreak >= retryLimit || videoPlaylist.size < 2) {
+            coolingDown = true
+        } else {
+            videoError = true
         }
-        if (aerials.isEmpty()) return@produceState
-        // Pick one, different from the current so the uri always changes (which
-        // drives the fade out→in). The next is chosen when this clip ENDS
-        // (onEnded bumps wallpaperVersion, re-running this) — a continuous
-        // shuffle. A 10-min safety timer also advances very long clips.
-        val current = value
-        var next = aerials.random()
-        if (aerials.size > 1) while (next == current) next = aerials.random()
-        value = next
-        delay(10 * 60_000L)
-        wallpaperVersion++
+    }
+    LaunchedEffect(coolingDown, videoPlaylist, videoAvailable, restoreRevision) {
+        if (!coolingDown || !videoAvailable) return@LaunchedEffect
+        delay(30_000L)
+        advanceWallpaperVideo()
+        failureStreak = 0
+        coolingDown = false
+    }
+    LaunchedEffect(videoError, videoPlaylist, videoAvailable, restoreRevision) {
+        if (!videoError || !videoAvailable || videoPlaylist.isEmpty()) return@LaunchedEffect
+        delay(200L)
+        advanceWallpaperVideo()
+        videoError = false
     }
 
-    // Aerials stream from a CDN. Right after the TV powers on, the network/DNS
-    // isn't up yet, so the first clip fails to load — show the gradient instead
-    // of a black screen, and retry: quickly once the network reconnects,
-    // otherwise backing off, until a clip streams.
-    var aerialError by remember { mutableStateOf(false) }
-    LaunchedEffect(aerialError, net.connected) {
-        if (!aerialError) return@LaunchedEffect
-        delay(if (net.connected) 2500L else 6000L)
-        aerialError = false
-        wallpaperVersion++
+    var previewFocus by remember { mutableStateOf<AppPreviewFocus?>(null) }
+    val reportPreviewFocus = remember {
+        { target: AppPreviewFocus, focused: Boolean ->
+            if (focused) previewFocus = target
+            else if (previewFocus === target) previewFocus = null
+        }
+    }
+    val autoSwitchSeconds = APP_PREVIEW_FULL_SCREEN_DELAYS[
+        appPreviewFullScreenDelayIndex(config.appContentPreviewFullScreenDelaySeconds)
+    ]
+    val previewActivity = remember { MutableStateFlow(0) }
+    val previewAllowed = readyForVideo && config.appContentPreviewEnabled && !showSettings && !showSmartHome &&
+        !showTvInputs && !moodOverlayVisible && reorderFrom == null && windowFocused
+    var immersiveApp by remember { mutableStateOf<AppPreviewFocus?>(null) }
+    var focusAfterPreview by remember { mutableStateOf<AppPreviewFocus?>(null) }
+    var immersiveTray by remember { mutableStateOf(false) }
+    var dockHasFocus by remember { mutableStateOf(false) }
+    val trayFocus = remember { FocusRequester() }
+    val dockGroup = remember { FocusRequester() }
+    val layoutDirection = LocalLayoutDirection.current
+    val immersivePreview = immersiveApp != null && previewAllowed
+    val previewPackage = if (previewAllowed) {
+        (immersiveApp ?: focusAfterPreview ?: previewFocus)?.packageName?.takeUnless(parentalState::isLocked)
+    } else null
+    LaunchedEffect(immersivePreview) {
+        if (!immersivePreview) {
+            immersiveApp = null
+            immersiveTray = false
+        }
+    }
+    LaunchedEffect(immersivePreview, immersiveTray) {
+        if (immersivePreview && immersiveTray) {
+            withFrameNanos { }
+            trayFocus.requestFocus()
+        }
+    }
+    val playsWallpaperVideo = readyForVideo && !moodOverlayVisible && wallpaperVideo != null && videoAvailable && !coolingDown
+    val tmdbCredential = config.appContentPreviewTmdbCredential.takeIf(String::isNotEmpty)
+    val deck = rememberAppContentPreview(
+        previewPackage, config.appContentPreviewTrailers, tmdbCredential, config.appContentPreviewFallback,
+    )
+    val autoSwitchTarget = previewFocus?.takeIf {
+        !immersivePreview && focusAfterPreview == null && it.packageName == previewPackage &&
+            !showForecast && menuFor == null && widgetMenuSlot == null && customizeFor == null &&
+            renameFor == null && pinPrompt == null
+    }
+    LaunchedEffect(autoSwitchTarget, autoSwitchSeconds, deck, homeIntentTick) {
+        if (autoSwitchSeconds == 0 || autoSwitchTarget == null || deck == null) return@LaunchedEffect
+        previewActivity.collectLatest {
+            delay(autoSwitchSeconds * 1_000L)
+            // A focused app qualifies only once it has artwork to show.
+            snapshotFlow { deck.slide != null }.first { it }
+            immersiveApp = autoSwitchTarget
+        }
+    }
+    fun exitFullScreenPreview() {
+        deck?.stopManualTrailer()
+        focusAfterPreview = immersiveApp
+        immersiveTray = false
+        immersiveApp = null
+    }
+    LaunchedEffect(focusAfterPreview) {
+        val target = focusAfterPreview ?: return@LaunchedEffect
+        try {
+            repeat(6) {
+                withFrameNanos {}
+                if (previewFocus === target) return@LaunchedEffect
+                runCatching { target.requester.requestFocus() }
+            }
+        } finally {
+            focusAfterPreview = null
+        }
+    }
+    val currentPreview = deck?.slide
+    val preview = if (immersivePreview && immersiveTray) {
+        currentPreview?.let { AppPreviewSlide(it.artwork) }
+    } else currentPreview
+    val previewArtwork = preview?.artwork
+    var trailerReady by remember(preview?.finished) { mutableStateOf(false) }
+    val trailerVisible = trailerReady
+    val showPreviewDots = immersivePreview && !immersiveTray && !trailerVisible
+    val subtitleLanguage = if (config.appContentPreviewSubtitles) {
+        val selected = config.appContentPreviewSubtitleLanguage.ifEmpty {
+            android.content.res.Resources.getSystem().configuration.locales[0].toLanguageTag()
+        }
+        java.util.Locale.forLanguageTag(selected).toLanguageTag()
+    } else null
+    val dockSlide by animateFloatAsState(
+        targetValue = if (immersivePreview) 1f else 0f,
+        animationSpec = tween(320, easing = FastOutSlowInEasing),
+        label = "previewDockSlide",
+    )
+    val videoBackdropVisible = previewArtwork == null && playsWallpaperVideo
+    val wallpaperScrim = remember(config.scrimMode, config.glassTintPercent) {
+        dimmingBrush(config.scrimMode, config.glassTintPercent)
+    }
+    val overlayAlpha = animateFloatAsState(
+        targetValue = if (dockExpanded || reorderFrom != null) 1f else 0f,
+        animationSpec = tween(1000),
+        label = "dockOverlay",
+    )
+    val backdropPhoto = previewArtwork ?: wallpaperSharp.takeUnless { videoBackdropVisible }
+    val liquidGlass = resolveGlassStyle(config.glassStyle) == GLASS_STYLE_LIQUID
+    val glassBackdrop = remember(
+        backdropPhoto, presetBrush, wallpaperScrim, videoBackdropVisible, trailerVisible,
+        liquidGlass, config.glassTintPercent, previewArtwork != null,
+    ) {
+        LauncherBackdrop(
+            backdropPhoto, presetBrush, wallpaperScrim, videoBackdropVisible || trailerVisible,
+            liquidGlass, config.glassTintPercent, overlayAlpha, fitPhoto = previewArtwork != null,
+        )
+    }
+    val widgetLiquidGlass = config.widgets.background.usesLiquidGlass(liquidGlass)
+    val hasWidgetLens = widgetLiquidGlass && config.widgets.hasWidgets
+    val hasStatusLens = liquidGlass && config.statusBarGlass
+    val hasDockLens = liquidGlass && config.layout.isDockLayout()
+    val videoGlassActive = videoBackdropVisible && reorderFrom == null && windowFocused &&
+        (hasStatusLens || (hasDockLens && !dockExpanded) || (hasWidgetLens && !immersivePreview))
+
+    if (BetaDiagnostics.enabled) {
+        val wallpaperKind = when {
+            trailerVisible -> "trailer"
+            previewArtwork != null -> "preview"
+            videoBackdropVisible -> if (config.useBuiltinAerials) "aerial" else "local-video"
+            wallpaperSharp != null -> "photo"
+            else -> "gradient"
+        }
+        LaunchedEffect(artworkGeneration, wallpaperKind, dockExpanded, liquidGlass, videoGlassActive) {
+            BetaDiagnostics.event("Home render generation=$artworkGeneration wallpaper=$wallpaperKind " +
+                "dockExpanded=$dockExpanded liquidGlass=$liquidGlass videoGlass=$videoGlassActive")
+        }
     }
 
     val corner: Dp = CORNER_RADII[config.cornerRadius.coerceIn(0, CORNER_RADII.size - 1)]
     Box(Modifier.fillMaxSize()) {
     ScaledUi(uiScale) {
-    androidx.compose.runtime.CompositionLocalProvider(LocalCornerRadius provides corner) {
+    androidx.compose.runtime.CompositionLocalProvider(
+        LocalHomeArtworkGeneration provides artworkGeneration,
+        LocalCornerRadius provides corner,
+        LocalLauncherBackdrop provides glassBackdrop,
+        LocalAppContentPreviewFocus provides reportPreviewFocus,
+    ) {
     LiteTvTheme(accent = accent) {
-        Box(
+        BoxWithConstraints(
             Modifier
                 .fillMaxSize()
-                .onPreviewKeyEvent { event ->
-                    // MENU always opens launcher settings — the only entry point
-                    // when the user hides the status bar.
-                    if (event.type == KeyEventType.KeyDown && event.key == Key.Menu) {
-                        showSettings = true
-                        return@onPreviewKeyEvent true
-                    }
-                    if (movePkg == null) return@onPreviewKeyEvent false
-                    // Move mode owns EVERY key event. Ending it must happen on
-                    // the KEY-UP: ending on key-down let the release fall
-                    // through to the card underneath as a click → app launch.
-                    if (event.type == KeyEventType.KeyUp) {
-                        when (event.key) {
-                            Key.DirectionCenter, Key.Enter, Key.NumPadEnter,
-                            Key.Back, Key.Escape,
-                            -> movePkg = null // drop (or cancel) on release
-                            else -> {}
+                .pointerInput(autoSwitchSeconds) {
+                    if (autoSwitchSeconds == 0) return@pointerInput
+                    awaitPointerEventScope {
+                        while (true) {
+                            awaitPointerEvent(PointerEventPass.Initial)
+                            previewActivity.value++
                         }
-                        return@onPreviewKeyEvent true
-                    }
-                    when (event.key) {
-                        Key.DirectionLeft -> { moveHorizontal(-1); true }
-                        Key.DirectionRight -> { moveHorizontal(1); true }
-                        Key.DirectionUp -> { moveVertical(-1); true }
-                        Key.DirectionDown -> { moveVertical(1); true }
-                        else -> true // swallow select/cancel key-downs too
                     }
                 }
+                .onPreviewKeyEvent { event ->
+                    if (autoSwitchSeconds > 0) previewActivity.value++
+                    if (reorderFrom == null && event.type == KeyEventType.KeyDown && event.key == Key.Menu) {
+                        settingsSuppressRelease = false
+                        openSettings()
+                        return@onPreviewKeyEvent true
+                    }
+                    if (immersivePreview) {
+                        if (immersiveTray && event.key != Key.DirectionDown) return@onPreviewKeyEvent false
+                        if (event.type == KeyEventType.KeyDown) {
+                            when (event.key) {
+                                Key.DirectionUp -> if (event.nativeKeyEvent.repeatCount == 0) {
+                                    deck?.stopManualTrailer()
+                                    immersiveTray = true
+                                }
+                                Key.DirectionDown -> if (event.nativeKeyEvent.repeatCount == 0) exitFullScreenPreview()
+                                Key.DirectionLeft, Key.DirectionRight -> {
+                                    val forward = (event.key == Key.DirectionRight) == (layoutDirection == LayoutDirection.Ltr)
+                                    deck?.move(if (forward) 1 else -1)
+                                }
+                                Key.DirectionCenter, Key.Enter, Key.NumPadEnter -> if (event.nativeKeyEvent.repeatCount == 0) {
+                                    deck?.playCurrentTrailer()
+                                }
+                                else -> return@onPreviewKeyEvent false
+                            }
+                        }
+                        return@onPreviewKeyEvent event.key in listOf(
+                            Key.DirectionUp, Key.DirectionDown, Key.DirectionLeft, Key.DirectionRight,
+                            Key.DirectionCenter, Key.Enter, Key.NumPadEnter,
+                        )
+                    }
+                    if (event.type == KeyEventType.KeyDown && event.key == Key.DirectionUp &&
+                        event.nativeKeyEvent.repeatCount == 0 && config.layout.isDockLayout() &&
+                        fixedDockPage == 0 && dockHasFocus && !dockExpanded && preview != null
+                    ) {
+                        immersiveApp = previewFocus
+                        return@onPreviewKeyEvent true
+                    }
+                    false
+                }
         ) {
+            val widgetHeight = maxHeight * .42f
+            val smartHomeGrid = config.widgets.smartHomeWidgetGrid(maxWidth)
+            val cardWidth = iconCardWidth(config.iconScale, config.layout, maxWidth, gap)
             // Wallpaper + readability scrim.
-            // Priority: built-in aerials > local video > photo > preset.
             val videoSpeed = VIDEO_SPEEDS[config.videoSpeed.coerceIn(0, VIDEO_SPEEDS.size - 1)]
-            val aerial = aerialWallpaper
-            if (aerial != null && net.connected && !aerialError) {
+            if (preview != null) {
+                key(previewPackage) {
+                    AppContentPreviewWallpaper(
+                        slide = preview,
+                        muteAutoplay = config.appContentPreviewMuted,
+                        coverBrush = presetBrush,
+                        subtitleLanguage = subtitleLanguage,
+                    ) {
+                        trailerReady = true
+                    }
+                }
+            } else if (wallpaperVideo != null && playsWallpaperVideo) {
                 VideoWallpaper(
-                    uri = aerial,
+                    uri = wallpaperVideo,
+                    nextUri = nextWallpaperVideo,
                     speed = videoSpeed,
-                    loop = false, // play once, then shuffle to the next aerial
+                    loop = nextWallpaperVideo == null && !config.useBuiltinAerials,
                     coverBrush = presetBrush,
-                    // Stream failed — a dead clip, or (at power-on) the network
-                    // isn't ready yet. Fall back to the gradient and retry via
-                    // aerialError, instead of sitting on the gradient cover.
-                    onEnded = { wallpaperVersion++ },
-                    onError = { aerialError = true },
+                    glassActive = videoGlassActive,
+                    useGpuGlass = config.useBuiltinAerials && (hasStatusLens || hasDockLens || hasWidgetLens),
+                    remoteCache = config.useBuiltinAerials,
+                    canStartPlayback = { homeActivity?.isCurrentWake(windowArtworkGeneration) != false },
+                    onAdvanced = ::advanceWallpaperVideo,
+                    onEnded = {
+                        if (videoPlaylist.size > 1) advanceWallpaperVideo()
+                        else if (config.useBuiltinAerials) wallpaperVersion++
+                    },
+                    onReady = { firstFrameMs ->
+                        failureStreak = 0
+                        BetaDiagnostics.event("Video wallpaper first frame elapsedMs=$firstFrameMs aerial=${config.useBuiltinAerials}")
+                        if (config.useBuiltinAerials) {
+                            android.util.Log.d("Couchy", "Aerial ready in ${firstFrameMs}ms; cache=${AerialVideoCache.bytesUsed()}")
+                        }
+                    },
+                    onError = ::recordVideoFailure,
                 )
-            } else if (config.useVideoWallpaper && config.videoUri.isNotEmpty()) {
-                VideoWallpaper(uri = config.videoUri, speed = videoSpeed, loop = true, coverBrush = presetBrush)
             } else if (wallpaperSharp != null) {
                 Image(
                     bitmap = wallpaperSharp,
@@ -639,61 +1280,160 @@ fun LauncherApp(rescanTick: Int) {
             }
             // Dock-expanded overlay: cheap pseudo-blur (tiny bitmap upscaled)
             // + dim, crossfaded. Works identically on every Android version.
-            val overlayAlpha by animateFloatAsState(
-                targetValue = if (dockExpanded) 1f else 0f,
-                animationSpec = tween(1000),
-                label = "dockOverlay",
-            )
-            if (overlayAlpha > 0.01f) {
-                if (wallpaperBlurred != null) {
+            val dim = overlayAlpha.value
+            if (dim > 0.01f && !trailerVisible) {
+                if (wallpaperBlurred != null && previewArtwork == null) {
                     Image(
                         bitmap = wallpaperBlurred,
                         contentDescription = null,
                         contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize().graphicsLayer { alpha = overlayAlpha },
+                        modifier = Modifier.fillMaxSize().graphicsLayer { alpha = dim },
                     )
                 }
                 Box(
                     Modifier
                         .fillMaxSize()
-                        .graphicsLayer { alpha = overlayAlpha }
+                        .graphicsLayer { alpha = dim }
                         .background(Color.Black.copy(alpha = 0.45f))
                 )
             }
-            when (config.scrimMode) {
-                4 -> {} // off
-                3 -> Box(Modifier.fillMaxSize().background(ScrimFull))
-                2 -> Box(Modifier.fillMaxSize().background(ScrimBottom))
-                1 -> Box(Modifier.fillMaxSize().background(ScrimTop))
-                else -> Box(Modifier.fillMaxSize().background(ScrimTopBottom))
-            }
+            if (!trailerVisible) wallpaperScrim?.let { Box(Modifier.fillMaxSize().background(it)) }
 
             // Launch entrance: after the boot logo, wait a beat, then the glass
             // panels slide in (status bar from the top, dock from the bottom) and
             // the icons fade in after.
-            var introShown by remember { mutableStateOf(false) }
-            LaunchedEffect(Unit) { delay(450); introShown = true }
+            var introShown by remember { mutableStateOf(windowArtworkGeneration != 0) }
+            LaunchedEffect(Unit) {
+                if (!introShown) {
+                    delay(450)
+                    introShown = true
+                }
+            }
             val introTop by animateFloatAsState(
                 targetValue = if (introShown) 1f else 0f,
                 animationSpec = tween(340, easing = FastOutSlowInEasing),
                 label = "introTop",
             )
 
-            Column(Modifier.fillMaxSize()) {
+            val renderWidgets: @Composable (HomeWidgetConfig, WidgetReorderDisplay?, (Int, WidgetSpec) -> Unit) -> Unit =
+                { widgets, reorder, onSelect ->
+                    HomeWidgets(
+                        widgets, widgetHeight, smartHomeGrid, net, weather,
+                        config.weatherCityLabel.ifBlank { weatherResult?.ipLocationLabel.orEmpty() },
+                        config.h24, displayApps, smartHome, config.homeAssistant.favorites,
+                        config.homeAssistant.includeRoomName, homeWidgetRefresh, parentalState::isLocked,
+                        liquidGlass = widgetLiquidGlass,
+                        smbSetup = config.smbSetup,
+                        tmdbCredential = tmdbCredential,
+                        reorder = reorder,
+                        onLongSelect = if (reorder == null) ({ slot -> widgetMenuSlot = slot }) else null,
+                        onSelect = onSelect,
+                    )
+                }
+            val reorderStart = reorderFrom
+            if (reorderStart != null) {
+                val dockMode = config.layout.isDockLayout()
+                AppReorderScreen(
+                    initialRows = sectionRows,
+                    dockApps = dockApps.takeIf { dockMode },
+                    start = reorderStart,
+                    config = config,
+                    accent = accent,
+                    cardWidth = cardWidth,
+                    gap = gap,
+                    saving = savingReorder,
+                    widgetContent = { widgets, reorder, pick ->
+                        renderWidgets(widgets, reorder) { slot, _ -> pick(slot) }
+                    },
+                ) { original, reordered, originalWidgets, reorderedWidgets ->
+                    when {
+                        original == reordered && originalWidgets == reorderedWidgets -> reorderFrom = null
+                        !savingReorder -> {
+                            savingReorder = true
+                            scope.launch {
+                                try {
+                                    store.update {
+                                        val appsReordered = when {
+                                            original == reordered -> it
+                                            dockMode -> it.applyDockReorder(original.single().second, reordered.single().second)
+                                            else -> it.applyReorder(original, reordered)
+                                        }
+                                        appsReordered.copy(
+                                            widgets = appsReordered.widgets.applyWidgetReorder(originalWidgets, reorderedWidgets),
+                                        )
+                                    }
+                                    reorderFrom = null
+                                } catch (_: java.io.IOException) {
+                                    Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                                } finally {
+                                    savingReorder = false
+                                }
+                            }
+                        }
+                    }
+                }
+            } else Column(Modifier.fillMaxSize()) {
                 // The status bar sits ABOVE the content, so Up from the top row
                 // reaches it — and its height IS the content's top inset (the top
                 // padding is a function of the bar's height, nothing hardcoded).
                 // When hidden it collapses to an invisible 4dp strip that is still
                 // focusable: Up from the top row slides it back into view.
                 var statusBarFocused by remember { mutableStateOf(false) }
+                val firstAppFocus = remember { FocusRequester() }
+                var firstAppFocused by remember { mutableStateOf(false) }
+                val firstAppModifier = Modifier.focusRequester(firstAppFocus)
+                    .onFocusChanged { firstAppFocused = it.isFocused }
+                val sectionsList = rememberLazyListState()
+                val firstCarousel = key(categorized.firstOrNull()?.first?.id) { rememberLazyListState() }
+                var resetHomeFocus by remember { mutableStateOf(false) }
+                val isDock = config.layout.isDockLayout()
+                LaunchedEffect(homeUninstallFocus, isDock) {
+                    val target = homeUninstallFocus ?: return@LaunchedEffect
+                    if (!isDock) {
+                        val section = categorized.indexOfFirst { it.first.id == target.position.sectionId }
+                        if (section >= 0 && sectionsList.layoutInfo.visibleItemsInfo.none { it.index == section }) {
+                            sectionsList.scrollToItem(section)
+                        }
+                    }
+                }
+                BackHandler(enabled = immersivePreview || trailerVisible || (isDock && dockExpanded) ||
+                    (!firstAppFocused && categorized.isNotEmpty())) {
+                    if (trailerVisible || immersivePreview) currentPreview?.finished?.complete(true)
+                    if (immersivePreview) {
+                        exitFullScreenPreview()
+                        return@BackHandler
+                    }
+                    if (isDock && dockExpanded) dockExpanded = false
+                    else if (!firstAppFocused) {
+                        fixedDockPage = 0
+                        resetHomeFocus = true
+                    }
+                }
+                LaunchedEffect(resetHomeFocus) {
+                    if (!resetHomeFocus) return@LaunchedEffect
+                    try {
+                        if (!isDock) {
+                            sectionsList.scrollToItem(0)
+                            if (config.layout != LAYOUT_GRID) firstCarousel.scrollToItem(0)
+                        }
+                        // Let the first tile attach before focusing it.
+                        repeat(4) {
+                            withFrameNanos {}
+                            if (runCatching { firstAppFocus.requestFocus() }.isSuccess) return@LaunchedEffect
+                        }
+                    } finally {
+                        resetHomeFocus = false
+                    }
+                }
                 val statusBarHeight by animateDpAsState(
-                    targetValue = if (config.showStatusBar || statusBarFocused) 80.dp else 4.dp,
+                    targetValue = if (immersivePreview || trailerVisible || config.showStatusBar || statusBarFocused || updatePrompt?.available != null) 80.dp else 4.dp,
                     label = "statusBarHeight",
                 )
                 Box(
                     Modifier
                         .fillMaxWidth()
                         .height(statusBarHeight)
+                        .drawWithContent { if (!trailerVisible) drawContent() }
                         .clipToBounds()
                         .onFocusChanged { statusBarFocused = it.hasFocus }
                         .focusGroup()
@@ -709,29 +1449,81 @@ fun LauncherApp(rescanTick: Int) {
                         date = date,
                         showVpn = config.showVpnButton,
                         glass = config.statusBarGlass,
+                        weather = weather,
+                        weatherPlaceholder = if (needsGeoJs) R.string.weather_ip_enable
+                        else if (weatherStatus == null) null
+                        else if (weatherResult == null && weatherRequest != null) R.string.weather_loading_short
+                        else R.string.weather_unavailable_short,
+                        weatherDisplay = config.weatherDisplay,
                         onVpnClick = {
-                            if (config.vpnApp.isNotEmpty()) Actions.launchApp(context, config.vpnApp)
+                            if (config.vpnApp.isNotEmpty()) launchApp(config.vpnApp)
                             else Actions.openVpnSettings(context)
                         },
                         onNetworkClick = { Actions.openNetworkSettings(context) },
-                        onSettingsClick = { showSettings = true },
+                        onSettingsClick = { settingsSuppressRelease = false; openSettings() },
+                        onWeatherClick = { if (weather != null) onWeatherClick() else openWeatherSettings() },
+                        onWeatherLongClick = { openWeatherSettings(suppressRelease = true) },
+                        onUpdateClick = updatePrompt?.takeIf { it.available != null }?.let { it::checkFromBell },
+                        settingsFocus = trayFocus,
+                        smartHomeFocus = smartHomeFocus,
+                        tvInputsFocus = tvInputsFocus,
+                        onTvInputsClick = if (config.showTvInputs && tvInputs.isNotEmpty()) ({ showTvInputs = true }) else null,
+                        onSmartHomeClick = if (config.homeAssistant.enabled && smartHome != null) ({ openSmartHome(true) }) else null,
+                        moodFocus = moodFocus,
+                        onMoodClick = if (config.showMoodButton) ::openMood else null,
                     )
                 }
+                val showWidgets = config.widgets.hasWidgets && introShown && !immersivePreview && !trailerVisible
+                val widgetContent: @Composable () -> Unit = {
+                    renderWidgets(config.widgets, null) { slot, widget ->
+                        openWidget(slot, widget)
+                    }
+                }
+                if (showWidgets && (!isDock || dockExpanded || config.widgets.belowTray)) widgetContent()
+                val dockModifier = Modifier.weight(1f).fillMaxWidth()
+                    .focusRequester(dockGroup)
+                    // A later Fixed dock page has no first app tile to fall back to.
+                    .then(
+                        if (config.layout == LAYOUT_FIXED_DOCK) Modifier.focusRestorer()
+                        else Modifier.focusRestorer { firstAppFocus }
+                    )
+                    .onFocusChanged { dockHasFocus = it.hasFocus }
+                    .focusGroup()
+                    .graphicsLayer { translationY = dockSlide * size.height }
+                    .drawWithContent { if (!trailerVisible) drawContent() }
                 when (config.layout) {
-                    LAYOUT_DOCK -> DockArea(
-                        modifier = Modifier.weight(1f).fillMaxWidth(),
+                    LAYOUT_FIXED_DOCK -> FixedDockArea(
+                        modifier = dockModifier,
                         apps = dockApps,
                         config = config,
                         accent = accent,
-                        movePkg = movePkg,
-                        moveFocus = moveFocus,
+                        cardWidth = cardWidth,
+                        gap = gap,
+                        intro = introShown,
+                        page = fixedDockPage,
+                        onPage = { fixedDockPage = it },
+                        firstAppModifier = firstAppModifier,
+                        uninstallFocus = homeUninstallFocus,
+                        widgets = widgetContent.takeIf { showWidgets && !config.widgets.belowTray },
+                        onLaunch = { app -> launchApp(app.pkg) },
+                        onMenu = { app -> openAppMenu(app) },
+                    )
+                    LAYOUT_DOCK -> DockArea(
+                        modifier = dockModifier,
+                        apps = dockApps,
+                        config = config,
+                        accent = accent,
                         cardWidth = cardWidth,
                         gap = gap,
                         intro = introShown,
                         expanded = dockExpanded,
+                        dockFocus = firstAppFocus,
+                        firstAppModifier = firstAppModifier,
+                        uninstallFocus = homeUninstallFocus,
+                        widgets = widgetContent.takeIf { showWidgets && !dockExpanded && !config.widgets.belowTray },
                         onExpandChange = { dockExpanded = it },
-                        onLaunch = { app -> if (movePkg == null) Actions.launchApp(context, app.pkg) },
-                        onMenu = { app -> if (movePkg == null) menuFor = app },
+                        onLaunch = { app -> launchApp(app.pkg) },
+                        onMenu = { app -> openAppMenu(app) },
                     )
                     else -> {
                         // Magnetic vertical scroll: the focused row is pinned to a
@@ -744,7 +1536,7 @@ fun LauncherApp(rescanTick: Int) {
                         val cardHeightPx = with(density) { (cardWidth * 9f / 16f).toPx() }
                         val peekPx = cardHeightPx * 0.15f
                         val labelPx = with(density) {
-                            if (config.showCategoryNames) 34.dp.toPx() else 0f
+                            if (config.showCategoryNames || categorized.any { it.first.visibleIcon != null }) 34.dp.toPx() else 0f
                         }
                         val pivotPx = peekPx + labelPx
                         val vPivot = remember(pivotPx) {
@@ -774,21 +1566,27 @@ fun LauncherApp(rescanTick: Int) {
                             androidx.compose.foundation.gestures.LocalBringIntoViewSpec provides vPivot
                         ) {
                             LazyColumn(
+                                state = sectionsList,
                                 modifier = Modifier
                                     .fillMaxSize()
                                     // Restore the last-focused card when focus returns
                                     // (e.g. coming back down from the status bar).
-                                    .focusRestorer()
-                                    .graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }
+                                    .then(if (resetHomeFocus) Modifier else Modifier.focusRestorer())
+                                    .graphicsLayer {
+                                        translationY = dockSlide * size.height
+                                        compositingStrategy = CompositingStrategy.Offscreen
+                                    }
                                     .drawWithContent {
-                                        drawContent()
-                                        drawRect(brush = fadeBrush, blendMode = BlendMode.DstIn)
+                                        if (!trailerVisible) {
+                                            drawContent()
+                                            drawRect(brush = fadeBrush, blendMode = BlendMode.DstIn)
+                                        }
                                     },
                                 contentPadding = PaddingValues(
                                     top = with(density) { pivotPx.toDp() },
                                     bottom = with(density) { peekPx.toDp() } + 16.dp,
                                 ),
-                                verticalArrangement = Arrangement.spacedBy(18.dp),
+                                verticalArrangement = Arrangement.spacedBy(gap),
                             ) {
                         items(categorized.size, key = { categorized[it].first.id }) { rowIndex ->
                             val (cat, catApps) = categorized[rowIndex]
@@ -814,35 +1612,31 @@ fun LauncherApp(rescanTick: Int) {
                                     alpha = rowEnter
                                 } else Modifier
                             ) {
-                                if (config.showCategoryNames) {
-                                    Text(
-                                        // Quiet uppercase divider, not competing with
-                                        // the icons below it.
-                                        text = cat.name.uppercase(),
-                                        style = MaterialTheme.typography.labelLarge,
-                                        color = Color.White.copy(alpha = 0.6f),
-                                        letterSpacing = 1.5.sp,
-                                        // Both grid and carousel start their content at
-                                        // the 44dp margin, so the label sits above the
-                                        // first icon.
-                                        modifier = Modifier
-                                            .graphicsLayer { alpha = labelAlpha }
+                                if (config.showCategoryNames || cat.visibleIcon != null) {
+                                    SectionHeading(
+                                        cat, config.showCategoryNames,
+                                        Modifier.graphicsLayer { alpha = labelAlpha }
                                             .padding(start = 44.dp, bottom = 10.dp),
                                     )
                                 }
                                 if (isGrid) {
                                     GridSection(
-                                        catApps, config, accent, movePkg, moveFocus,
+                                        catApps, config, accent,
                                         cardWidth, gap, introShown,
-                                        onLaunch = { app -> if (movePkg == null) Actions.launchApp(context, app.pkg) },
-                                        onMenu = { app -> if (movePkg == null) menuFor = app },
+                                        firstAppModifier = if (rowIndex == 0) firstAppModifier else Modifier,
+                                        uninstallFocus = homeUninstallFocus.takeIf { it?.position?.sectionId == cat.id },
+                                        onLaunch = { app -> launchApp(app.pkg) },
+                                        onMenu = { app -> openAppMenu(app, cat.id) },
                                     )
                                 } else {
                                     CarouselSection(
-                                        catApps, config, accent, movePkg, moveFocus,
+                                        catApps, config, accent,
                                         cardWidth, gap,
-                                        onLaunch = { app -> if (movePkg == null) Actions.launchApp(context, app.pkg) },
-                                        onMenu = { app -> if (movePkg == null) menuFor = app },
+                                        state = if (rowIndex == 0) firstCarousel else rememberLazyListState(),
+                                        firstAppModifier = if (rowIndex == 0) firstAppModifier else Modifier,
+                                        uninstallFocus = homeUninstallFocus.takeIf { it?.position?.sectionId == cat.id },
+                                        onLaunch = { app -> launchApp(app.pkg) },
+                                        onMenu = { app -> openAppMenu(app, cat.id) },
                                     )
                                 }
                             }
@@ -853,14 +1647,95 @@ fun LauncherApp(rescanTick: Int) {
                 }
             }
 
+            if (immersivePreview && !immersiveTray && !trailerVisible && deck != null &&
+                (preview?.manualTrailerAvailable == true || deck.manualTrailerStatus != ManualTrailerStatus.Idle)
+            ) {
+                Box(
+                    modifier = Modifier.align(Alignment.TopStart)
+                        .padding(start = 40.dp, top = 18.dp)
+                        .launcherGlass(LocalCornerRadius.current, GlassPanel.PreviewHint)
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    if (deck.manualTrailerStatus == ManualTrailerStatus.Loading) {
+                        val loading = stringResource(R.string.trailer_loading)
+                        ProgressRing(
+                            progress = null,
+                            modifier = Modifier.semantics {
+                                contentDescription = loading
+                                progressBarRangeInfo = ProgressBarRangeInfo.Indeterminate
+                            },
+                            color = Color.White,
+                        )
+                    } else {
+                        Text(
+                            text = stringResource(
+                                if (deck.manualTrailerStatus == ManualTrailerStatus.Unavailable) R.string.trailer_not_found
+                                else R.string.trailer_press_ok,
+                            ),
+                            color = Color.White,
+                            style = MaterialTheme.typography.titleMedium.copy(shadow = Shadow(Color.Black, blurRadius = 5f)),
+                        )
+                    }
+                }
+            }
+
+            if (showPreviewDots && deck != null && deck.count > 0) {
+                PreviewPageDots(deck.index, deck.count, Modifier.align(Alignment.BottomCenter))
+            }
+
             // ----- dialogs -----
+            widgetMenuSlot?.let { slot ->
+                config.widgets.slots[slot]?.let { widget ->
+                    fun closeMenu() { widgetMenuSlot = null }
+                    MenuDialog(
+                        title = widget.camera?.name ?: stringResource(widget.kind.label),
+                        entries = listOf(
+                            MenuEntry(stringResource(R.string.menu_open), AppIcons.Play) {
+                                closeMenu()
+                                openWidget(slot, widget)
+                            },
+                            MenuEntry(stringResource(R.string.menu_reorder), AppIcons.Move) {
+                                closeMenu()
+                                reorderFrom = ReorderStart.Widget(slot)
+                            },
+                            MenuEntry(stringResource(R.string.menu_customize), AppIcons.Pencil) {
+                                closeMenu()
+                                openSettings(SettingsScreen.Widgets, widgetSlot = slot)
+                            },
+                            MenuEntry(stringResource(R.string.widget_remove), AppIcons.Delete) {
+                                closeMenu()
+                                scope.launch {
+                                    try {
+                                        store.update { current ->
+                                            val widgets = current.widgets
+                                            if (widgets.slots[slot] != widget) current
+                                            else current.copy(widgets = widgets.copy(slots = widgets.slots - slot))
+                                        }
+                                    } catch (_: java.io.IOException) {
+                                        Actions.toast(context, context.getString(R.string.toast_config_save_failed))
+                                    }
+                                }
+                            },
+                        ),
+                        onDismiss = ::closeMenu,
+                        openedByHold = true,
+                    )
+                }
+            }
             menuFor?.let { app ->
                 AppContextMenu(
                     app = app,
                     isHidden = app.pkg in config.hidden,
                     onDismiss = { menuFor = null },
-                    onOpen = { menuFor = null; Actions.launchApp(context, app.pkg) },
-                    onMove = { menuFor = null; movePkg = app.pkg },
+                    onOpen = { menuFor = null; launchApp(app.pkg) },
+                    onMove = {
+                        menuFor = null
+                        val section = menuSectionId ?: categorized.firstOrNull { (_, apps) ->
+                            apps.any { it.pkg == app.pkg }
+                        }?.first?.id
+                        if (section != null) reorderFrom = ReorderStart.App(AppPlacement(section, app.pkg))
+                    },
                     onToggleHide = {
                         menuFor = null
                         scope.launch {
@@ -872,26 +1747,320 @@ fun LauncherApp(rescanTick: Int) {
                             }
                         }
                     },
-                    onAppInfo = { menuFor = null; Actions.openAppInfo(context, app.pkg) },
-                    onClose = { menuFor = null; Actions.close(context, app.pkg) },
-                    onUninstall = { menuFor = null; Actions.uninstall(context, app.pkg) },
+                    onCustomize = { menuFor = null; customizeFor = app },
+                    onAppInfo = { menuFor = null; appInfo(app.pkg) },
+                    onClose = { menuFor = null; closeApp(app.pkg) },
+                    onUninstall = { menuFor = null; uninstallApp(app.pkg) },
+                )
+            }
+
+            customizeFor?.let { app ->
+                AppCustomizeMenu(
+                    app = app,
+                    onRename = { customizeFor = null; renameFor = app },
+                    onPickIcon = {
+                        customizeFor = null
+                        iconSourceFor = app
+                    },
+                    onReset = {
+                        customizeFor = null
+                        scope.launch {
+                            withContext(Dispatchers.IO) { AppRepository.clearOverrideImages(context.applicationContext, app.pkg) }
+                            store.update { it.copy(labelOverrides = it.labelOverrides - app.pkg) }
+                            overrideVersion++
+                        }
+                    },
+                    lockAction = if (parentalState.enabled) {
+                        {
+                            customizeFor = null
+                            val lock = !parentalState.isLocked(app.pkg)
+                            val title = if (lock) R.string.parental_lock_app else R.string.parental_unlock_app
+                            pinPrompt = PinPrompt(title, verify = { parental.lock(it, app.pkg, lock) })
+                        }
+                    } else null,
+                    isLocked = parentalState.isLocked(app.pkg),
+                    onDismiss = { customizeFor = null },
+                )
+            }
+
+            // All icon sources land on the BANNER slot — this is a TV launcher,
+            // banners are the primary tile art, and a bare app icon stretched
+            // into a 16:9 tile looks wrong, so it's always the banner (an app's
+            // own banner verbatim, or an icon composited onto the same card
+            // IconPack.compositeOnCard uses for pack logos) that gets saved.
+            iconSourceFor?.let { app ->
+                IconSourceMenu(
+                    app = app,
+                    hasPacks = iconPacks.isNotEmpty(),
+                    onPhoto = {
+                        iconSourceFor = null
+                        bannerTargetPkg = app.pkg
+                        runCatching { bannerPicker.launch(arrayOf("image/*")) }
+                            .onFailure { Actions.toast(context, context.getString(R.string.toast_no_picker)) }
+                    },
+                    onFromApp = { iconSourceFor = null; appIconPickFor = app },
+                    onFromPack = { iconSourceFor = null; packIconPickFor = app },
+                    onFromLibrary = { iconSourceFor = null; libraryIconPickFor = app },
+                    onDismiss = { iconSourceFor = null },
+                )
+            }
+
+            appIconPickFor?.let { app ->
+                AppIconPickDialog(
+                    apps = apps.filter { it.pkg != app.pkg },
+                    onPick = { picked ->
+                        appIconPickFor = null
+                        val bitmap = picked.banner?.asAndroidBitmap()
+                            ?: picked.icon?.asAndroidBitmap()?.let { IconPack.compositeOnCard(it) }
+                        if (bitmap != null) {
+                            scope.launch {
+                                if (AppRepository.saveOverrideBannerBitmap(context.applicationContext, app.pkg, bitmap)) overrideVersion++
+                                else Actions.toast(context, context.getString(R.string.icon_save_failed))
+                            }
+                        }
+                    },
+                    onDismiss = { appIconPickFor = null },
+                )
+            }
+
+            packIconPickFor?.let { app ->
+                PackIconPickDialog(
+                    packs = iconPacks,
+                    apps = apps,
+                    onPick = { packPkg, drawableName ->
+                        packIconPickFor = null
+                        scope.launch {
+                            val bitmap = withContext(Dispatchers.IO) {
+                                IconPack.loadPackBanner(context.applicationContext, packPkg, drawableName)
+                            }
+                            if (bitmap != null && AppRepository.saveOverrideBannerBitmap(context.applicationContext, app.pkg, bitmap)) overrideVersion++
+                            else Actions.toast(context, context.getString(R.string.icon_save_failed))
+                        }
+                    },
+                    onDismiss = { packIconPickFor = null },
+                )
+            }
+
+            libraryIconPickFor?.let { app ->
+                LibraryIconPickDialog(
+                    onPick = { icon ->
+                        libraryIconPickFor = null
+                        scope.launch {
+                            val bitmap = withContext(Dispatchers.Default) {
+                                val glyph = icon.render(192)
+                                try { IconPack.compositeOnCard(glyph) }
+                                finally { glyph.recycle() }
+                            }
+                            try {
+                                if (AppRepository.saveOverrideBannerBitmap(context.applicationContext, app.pkg, bitmap)) overrideVersion++
+                                else Actions.toast(context, context.getString(R.string.icon_save_failed))
+                            } finally {
+                                bitmap.recycle()
+                            }
+                        }
+                    },
+                    onDismiss = { libraryIconPickFor = null },
+                )
+            }
+
+            renameFor?.let { app ->
+                TextEntryDialog(
+                    title = stringResource(R.string.menu_rename),
+                    initial = app.label,
+                    onSave = { newLabel ->
+                        scope.launch {
+                            store.update { it.copy(labelOverrides = it.labelOverrides + (app.pkg to newLabel.take(256))) }
+                        }
+                        renameFor = null
+                    },
+                    onDismiss = { renameFor = null },
                 )
             }
 
             if (showSettings) {
                 SettingsSheet(
                     config = config,
-                    apps = apps,
+                    restoreRevision = restoreRevision,
+                    pendingRestorePermissionReview = pendingRestorePermissionReview,
+                    smartHomeWidgetCapacity = smartHomeGrid.capacity,
+                    hasTvInputs = tvInputs.isNotEmpty(),
+                    onStartRemoteAccessibilitySetup = if (pendingRemoteAccessibilitySetup) ({
+                        pendingRemoteAccessibilitySetup = false
+                    }) else null,
+                    apps = displayApps,
+                    iconPacks = iconPacks,
                     store = store,
-                    onDismiss = { showSettings = false },
+                    parental = parental,
+                    parentalState = parentalState,
+                    onLaunchApp = ::launchApp,
+                    onAppInfo = ::appInfo,
+                    onUninstallApp = { uninstallApp(it, fromSettings = true) },
+                    uninstallFocus = uninstallFocus.takeIf { removed?.fromSettings == true },
+                    onDismiss = {
+                        showSettings = false
+                        settingsSuppressRelease = false
+                    },
+                    onPlaySearchedMood = { videos ->
+                        showSettings = false
+                        settingsSuppressRelease = false
+                        activeMood = videos
+                    },
                     onWallpaperChanged = { wallpaperVersion++ },
-                    // Runs on LauncherApp's scope, which survives the dialog
-                    // teardown — otherwise the setupDone write gets cancelled.
+                    onRestartAerials = {
+                        aerialHttpClient.connectionPool.evictAll()
+                        aerialRestart++
+                    },
                     onRerunWizard = {
                         showSettings = false
-                        scope.launch { store.update { it.copy(setupDone = false) } }
+                        rerunWizard = true
                     },
+                    onHomeSetupComplete = {
+                        showSettings = false
+                        pressHomeAtTick = homeIntentTick
+                    },
+                    updatePrompt = updatePrompt,
+                    initialScreen = settingsStartScreen,
+                    initialPhotoWidgetSlot = settingsPhotoWidgetSlot,
+                    initialWidgetSlot = settingsWidgetSlot,
+                    homeAssistant = smartHome,
+                    onHomeCredentialsChanged = { smartHomeRevision++ },
+                    weatherStatus = weatherStatus,
+                    weatherLocationName = weatherResult?.ipLocationLabel,
+                    canRetryWeather = weatherRequest != null && weatherResult != null &&
+                        (weatherRequest.source != WEATHER_SRC_GEOIP ||
+                            weatherResult?.failure == WeatherFailure.ForecastUnavailable),
+                    onRetryWeather = { weatherRetryTick++ },
+                    suppressInitialRelease = settingsSuppressRelease,
                 )
+            }
+
+            HomeCameraWorkflowMonitor(smartHome, config.homeAssistant.cameraWorkflow, config.homeAssistant.favorites)
+
+            BackHandler(enabled = remoteMoodSearch != null) { remoteMoodSearch = null }
+            if (pickingMood) MoodPicker(
+                initialQuery = config.moodSearchQuery,
+                onSelect = { mood ->
+                    pickingMood = false
+                    activeMood = mood.videos
+                },
+                onSearchResults = { videos ->
+                    pickingMood = false
+                    activeMood = videos
+                },
+                onDismiss = dismissMood,
+            )
+            activeMood?.let { MoodPlayback(it, config.moodMuted, dismissMood) }
+
+            if (showTvInputs && tvInputs.isNotEmpty()) {
+                TvInputsDialog(tvInputs) {
+                    showTvInputs = false
+                    if (config.showTvInputs && config.showStatusBar) scope.launch {
+                        withFrameNanos { }
+                        runCatching { tvInputsFocus.requestFocus() }
+                    }
+                }
+            }
+
+            if (showSmartHome && smartHome != null) {
+                val dismiss: () -> Unit = {
+                    showSmartHome = false
+                    if (openedSmartHomeFromTray) scope.launch {
+                        withFrameNanos { }
+                        runCatching { smartHomeFocus.requestFocus() }
+                    }
+                }
+                val camera = smartHomeWidget?.camera
+                if (camera != null) {
+                    HomeCameraWidgetPlayback(smartHome, camera.entityId, camera.name, dismiss)
+                } else {
+                    val favorites = config.homeAssistant.favorites
+                    val devices = smartHomeWidget?.homeDeviceIds(smartHome.server, favorites, smartHomeGrid.capacity)
+                        ?: favorites
+                    HomeDevicesDialog(
+                        smartHome, devices, commandScope = scope, includeRoomName = config.homeAssistant.includeRoomName,
+                        groupByRoom = config.homeAssistant.groupOverlayByRoom,
+                        onDeviceChanged = { homeWidgetRefresh++ }, onDismiss = dismiss,
+                    )
+                }
+            }
+
+            closeFailure?.let { (pkg, message) ->
+                MenuDialog(
+                    title = stringResource(message),
+                    entries = buildList {
+                        if (message == R.string.adb_enable_required) {
+                            add(MenuEntry(stringResource(R.string.home_open_debugging), AppIcons.Gear) {
+                                closeFailure = null
+                                Actions.openDebuggingSettings(context)
+                            })
+                        }
+                        add(MenuEntry(stringResource(R.string.menu_app_info), AppIcons.Info) {
+                            closeFailure = null
+                            appInfo(pkg)
+                        })
+                        add(MenuEntry(stringResource(R.string.cancel), AppIcons.Stop) { closeFailure = null })
+                    },
+                    onDismiss = { closeFailure = null },
+                )
+            }
+            pinPrompt?.let { PinDialog(it) { pinPrompt = null } }
+            if (showRemoteAccessReview) {
+                val companionInstalled = remember(context, resumeTick) { RemoteCompanion.isInstalled(context) }
+                MenuDialog(
+                    title = stringResource(R.string.remote_access_title),
+                    description = stringResource(
+                        if (companionInstalled) R.string.remote_access_required else R.string.remote_companion_required,
+                    ),
+                    entries = listOf(
+                        MenuEntry(stringResource(
+                            if (companionInstalled) R.string.remote_open_accessibility else R.string.remote_buttons,
+                        ), AppIcons.Dpad) {
+                            finishRemoteAccessReview()
+                            openSettings(SettingsScreen.RemoteButtons)
+                            pendingRemoteAccessibilitySetup = true
+                        },
+                        MenuEntry(stringResource(R.string.update_later), AppIcons.Stop, ::finishRemoteAccessReview),
+                    ),
+                    onDismiss = ::finishRemoteAccessReview,
+                )
+            }
+            if (!showRemoteAccessReview) updatePrompt?.let {
+                AppUpdateDialog(it, onCompanionUpdated = { pendingRemoteAccessCheck = true })
+            }
+            if (showSetupHomePrompt) PressHomeDialog(waitForHome = true) {}
+            if (pendingRestorePermissionReview != null &&
+                (activity as? com.conreo.couchytv.MainActivity)?.attachedLanguage == config.language
+            ) {
+                key(pendingRestorePermissionReview) {
+                    RestorePermissionReview(
+                        config = config,
+                        onSmbChanged = { profile ->
+                            store.update { it.copy(smbSetup = profile?.setup) }
+                            if (profile == null || profile.verified) wallpaperVersion++
+                        },
+                        onHomeAssistantPaired = { server ->
+                            store.update { current ->
+                                if (homeAssistantUrl(current.homeAssistant.server) != server) current
+                                else current.copy(homeAssistant = current.homeAssistant.copy(wasPaired = true))
+                            }
+                            smartHomeRevision++
+                        },
+                        onFinished = { store.finishRestorePermissionReview(pendingRestorePermissionReview) },
+                    )
+                }
+            }
+
+            if (showForecast) {
+                weather?.let {
+                    WeatherForecastDialog(
+                        weather = it,
+                        view = config.weatherForecastView,
+                        iconStyle = config.weatherForecastIconStyle,
+                        h24 = config.h24,
+                        stale = weatherResult?.failure == WeatherFailure.ForecastUnavailable,
+                        onDismiss = { showForecast = false },
+                    )
+                }
             }
         }
     }
@@ -901,8 +2070,13 @@ fun LauncherApp(rescanTick: Int) {
     // Wait for a real drawn frame (not just first composition) so the fade
     // begins once the heavy first frame is actually on screen — the breathing
     // logo covers that hitch instead of fading out through it.
-    var booted by remember { mutableStateOf(false) }
-    LaunchedEffect(Unit) { withFrameNanos {}; withFrameNanos {}; booted = true }
+    var booted by remember { mutableStateOf(windowArtworkGeneration != 0) }
+    LaunchedEffect(Unit) {
+        if (!booted) {
+            repeat(2) { withFrameNanos {} }
+            booted = true
+        }
+    }
     androidx.compose.animation.AnimatedVisibility(
         visible = !booted,
         enter = androidx.compose.animation.EnterTransition.None,
@@ -910,6 +2084,27 @@ fun LauncherApp(rescanTick: Int) {
         modifier = Modifier.fillMaxSize(),
     ) { LoadingScreen() }
     }
+}
+
+/** Wait until hardware rendering has submitted an actual Home frame before attaching video. */
+private suspend fun awaitHomeFrame(view: android.view.View): Boolean {
+    val observer = view.viewTreeObserver
+    if (android.os.Build.VERSION.SDK_INT >= 29 && view.isAttachedToWindow &&
+        view.isHardwareAccelerated && observer.isAlive
+    ) {
+        suspendCancellableCoroutine<Unit> { continuation ->
+            val committed = Runnable { continuation.resume(Unit) }
+            observer.registerFrameCommitCallback(committed)
+            continuation.invokeOnCancellation {
+                view.post { if (observer.isAlive) observer.unregisterFrameCommitCallback(committed) }
+            }
+            view.postInvalidateOnAnimation()
+        }
+        return true
+    }
+    // Android 9 and software rendering cannot report a hardware frame commit.
+    repeat(2) { withFrameNanos {} }
+    return false
 }
 
 /* --------------------- carousel: fixed selection --------------------- */
@@ -920,20 +2115,29 @@ private fun CarouselSection(
     catApps: List<AppEntry>,
     config: LauncherConfig,
     accent: Color,
-    movePkg: String?,
-    moveFocus: FocusRequester,
     cardWidth: Dp,
     gap: Dp,
+    state: LazyListState,
+    firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
-    val state = rememberLazyListState()
+    LaunchedEffect(uninstallFocus, catApps) {
+        val target = uninstallFocus ?: return@LaunchedEffect
+        val index = catApps.indexOfFirst { it.pkg == target.position.packageName }
+        if (index >= 0) {
+            state.scrollToItem(index)
+            target.request()
+        }
+    }
+
     // Pivot scrolling done RIGHT: instead of letting the default
     // bring-into-view scroll minimally and then re-pinning by hand (two
     // fighting animations = the janky feel), we replace the scroll spec so
     // the ONLY scroll that ever happens places the focused card at the
     // fixed pivot (the 44dp start padding) in one smooth motion.
-    val padPx = with(androidx.compose.ui.platform.LocalDensity.current) { 44.dp.toPx() }
+    val padPx = with(androidx.compose.ui.platform.LocalDensity.current) { GroupedAppsSideInset.toPx() }
     val pivotSpec = remember(padPx) {
         object : androidx.compose.foundation.gestures.BringIntoViewSpec {
             override fun calculateScrollDistance(
@@ -948,20 +2152,21 @@ private fun CarouselSection(
     ) {
         LazyRow(
             state = state,
-            contentPadding = PaddingValues(horizontal = 44.dp, vertical = 8.dp),
+            contentPadding = PaddingValues(horizontal = GroupedAppsSideInset),
             horizontalArrangement = Arrangement.spacedBy(gap),
         ) {
             items(catApps.size, key = { catApps[it].pkg }) { i ->
                 val app = catApps[i]
-                val moving = app.pkg == movePkg
                 AppCard(
                     app = app,
-                    isMoving = moving,
+                    isMoving = false,
                     isHidden = app.pkg in config.hidden,
                     accent = accent,
+                    focusRingWidth = config.focusRingWidth,
                     cardWidth = cardWidth,
                     showLabel = config.showAppLabels,
-                    modifier = if (moving) Modifier.focusRequester(moveFocus) else Modifier,
+                    modifier = (if (i == 0) firstAppModifier else Modifier)
+                        .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier),
                     onLaunch = { onLaunch(app) },
                     onLongPress = { onMenu(app) },
                 )
@@ -979,23 +2184,23 @@ private fun GridSection(
     catApps: List<AppEntry>,
     config: LauncherConfig,
     accent: Color,
-    movePkg: String?,
-    moveFocus: FocusRequester,
     cardWidth: Dp,
     gap: Dp,
     intro: Boolean,
+    firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
+    LaunchedEffect(uninstallFocus, intro) {
+        if (intro) uninstallFocus?.request()
+    }
+
     BoxWithConstraints(
-        Modifier.fillMaxWidth().padding(horizontal = 44.dp, vertical = 8.dp),
+        Modifier.fillMaxWidth().padding(horizontal = GroupedAppsSideInset),
         contentAlignment = Alignment.TopStart,
     ) {
-        // fitRow only decides how MANY columns fit; the gap is then expanded so the
-        // row fills the width exactly — left margin == right margin (both 44dp) for
-        // any icon size / spacing, and every section lines up column-for-column.
-        val (cols, _) = fitRow(maxWidth, cardWidth, gap)
-        val gapUsed = if (cols > 1) (maxWidth - cardWidth * cols) / (cols - 1) else 0.dp
+        val (cols, gapUsed) = fitRow(maxWidth, cardWidth, gap)
         val blockWidth = cardWidth * cols + gapUsed * (cols - 1)
         val rows = catApps.chunked(cols)
         // Launch entrance: icons bloom out from the section's centre — the middle
@@ -1012,7 +2217,6 @@ private fun GridSection(
             rows.forEachIndexed { r, rowApps ->
                 Row(horizontalArrangement = Arrangement.spacedBy(gapUsed)) {
                     rowApps.forEachIndexed { c, app ->
-                        val moving = app.pkg == movePkg
                         val dist = kotlin.math.hypot((c - centerC).toDouble(), (r - centerR).toDouble()).toFloat()
                         val bloom by animateFloatAsState(
                             targetValue = if (intro) 1f else 0f,
@@ -1025,12 +2229,14 @@ private fun GridSection(
                         )
                         AppCard(
                             app = app,
-                            isMoving = moving,
+                            isMoving = false,
                             isHidden = app.pkg in config.hidden,
                             accent = accent,
+                            focusRingWidth = config.focusRingWidth,
                             cardWidth = cardWidth,
                             showLabel = config.showAppLabels,
-                            modifier = (if (moving) Modifier.focusRequester(moveFocus) else Modifier)
+                            modifier = (if (r == 0 && c == 0) firstAppModifier else Modifier)
+                                .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier)
                                 .graphicsLayer {
                                     alpha = bloom
                                     val s = 0.8f + 0.2f * bloom
@@ -1047,6 +2253,27 @@ private fun GridSection(
     }
 }
 
+@Composable
+internal fun PreviewPageDots(
+    index: Int,
+    count: Int,
+    modifier: Modifier = Modifier,
+    sampleBackdrop: Boolean = true,
+) {
+    Row(
+        modifier.padding(bottom = 24.dp).launcherGlass(14.dp, GlassPanel.PreviewDots, sampleBackdrop = sampleBackdrop)
+            .padding(horizontal = 12.dp, vertical = 8.dp),
+        horizontalArrangement = Arrangement.spacedBy(7.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        repeat(count) { position ->
+            val selected = position == index
+            Box(Modifier.size(if (selected) 8.dp else 6.dp)
+                .background(Color.White.copy(alpha = if (selected) 1f else 0.55f), CircleShape))
+        }
+    }
+}
+
 /* ----- dock: floating glass panel with one row; Down = full grid over blurred bg ----- */
 
 @Composable
@@ -1055,26 +2282,24 @@ private fun DockArea(
     apps: List<AppEntry>,
     config: LauncherConfig,
     accent: Color,
-    movePkg: String?,
-    moveFocus: FocusRequester,
     cardWidth: Dp,
     gap: Dp,
     intro: Boolean,
     expanded: Boolean,
+    dockFocus: FocusRequester,
+    firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
+    widgets: (@Composable () -> Unit)?,
     onExpandChange: (Boolean) -> Unit,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
-    val dockFocus = remember { FocusRequester() }
     val gridFocus = remember { FocusRequester() }
-    // Back closes the open grid (returns to the dock); when closed it falls
-    // through to the activity's no-op, so Back never exits the home screen.
-    androidx.activity.compose.BackHandler(enabled = expanded) { onExpandChange(false) }
     // Which dock column the user pressed Down from, so the grid opens focused on
     // that column of the 2nd row — pressing Down moves down, not back to icon #1.
     var expandFromCol by remember { mutableIntStateOf(0) }
     LaunchedEffect(expanded, intro) {
-        if (!intro) return@LaunchedEffect // wait for the launch entrance
+        if (!intro || uninstallFocus != null) return@LaunchedEffect // wait for the launch entrance
         // Claim focus over the first few frames (not after a delay): otherwise the
         // focus, briefly orphaned when the old row's node leaves, snaps to the first
         // focusable — the status-bar VPN icon — and flashes selected before we grab it.
@@ -1089,11 +2314,27 @@ private fun DockArea(
     // becomes the grid's columns when unfolded, and both states are centered
     // with the same column math — so icons never shift horizontally.
     BoxWithConstraints(modifier) {
-        val panelInnerPadding = 18.dp
-        val available = maxWidth - 80.dp - panelInnerPadding * 2
-        val (cols, gapUsed) = fitRow(available, cardWidth, gap)
+        val (cols, gapUsed) = fitDockRow(maxWidth, cardWidth, gap)
         val cardHeight = cardWidth * 9f / 16f
         val rows = apps.chunked(cols)
+        val hasOverflow = rows.size > 1
+        LaunchedEffect(hasOverflow, expanded) {
+            if (!hasOverflow && expanded) onExpandChange(false)
+        }
+        val gridList = rememberLazyListState()
+        LaunchedEffect(uninstallFocus, apps, cols, expanded, intro) {
+            val target = uninstallFocus ?: return@LaunchedEffect
+            if (!intro) return@LaunchedEffect
+            val index = apps.indexOfFirst { it.pkg == target.position.packageName }
+            if (index < 0) return@LaunchedEffect
+            if (!expanded && index >= cols) {
+                onExpandChange(true)
+                return@LaunchedEffect
+            }
+            if (expanded && !hasOverflow) return@LaunchedEffect
+            if (expanded) gridList.scrollToItem(index / cols)
+            target.request()
+        }
         // The grid opens focused on row 0, same column as the dock icon we came
         // from (row 0 is those same icons) — focus stays put, it doesn't jump down.
         val targetRow = 0
@@ -1101,12 +2342,12 @@ private fun DockArea(
         // Fixed block width shared by every row: complete rows are centered,
         // and a partial LAST row stays left-aligned with the columns above.
         val blockWidth = cardWidth * cols + gapUsed * (cols - 1)
-        val peekH = cardHeight * 0.22f
+        val peekH = cardHeight * DockBottomPeekFraction
         // Distance between the grid's row-0 spot (top, 24dp pad) and the dock's
         // row-0 spot (bottom): the grid slides straight out of / back into the
         // dock icons, so the same icons read as one set rising and sinking.
         val dockRisePx = with(androidx.compose.ui.platform.LocalDensity.current) {
-            (maxHeight - peekH - cardHeight - 52.dp).toPx()
+            (maxHeight - peekH - cardHeight - 42.dp - gap).toPx()
         }.toInt().coerceAtLeast(0)
         // Row spacing morphs from a wide "dock" gap down to the tight grid gap as
         // it opens (rows start far apart, like the dock, then draw together), and
@@ -1116,14 +2357,14 @@ private fun DockArea(
             animationSpec = tween(340, easing = FastOutSlowInEasing),
             label = "rowGap",
         )
-
         Column(Modifier.fillMaxSize()) {
-            Spacer(Modifier.weight(1f))
+            if (widgets == null) Spacer(Modifier.weight(1f))
+            else Box(Modifier.fillMaxWidth().weight(1f), contentAlignment = Alignment.Center) { widgets() }
             // Glass panel + row-0 icons, DISSOCIATED so they animate apart: the
             // frosted panel slides DOWN and fades out; the icons fade and drift
             // UP (toward the grid), while the grid rises them into position.
             Box(
-                Modifier.fillMaxWidth().padding(bottom = 10.dp),
+                Modifier.fillMaxWidth().padding(bottom = gap),
                 contentAlignment = Alignment.Center,
             ) {
                 DockGlassPanel(
@@ -1131,13 +2372,17 @@ private fun DockArea(
                     rowApps = rows.firstOrNull().orEmpty(),
                     config = config,
                     accent = accent,
-                    movePkg = movePkg,
-                    moveFocus = moveFocus,
-                    dockFocus = dockFocus,
+                    firstAppModifier = firstAppModifier,
+                    uninstallFocus = uninstallFocus.takeUnless { expanded },
                     cardWidth = cardWidth,
                     gapUsed = gapUsed,
-                    innerPadding = panelInnerPadding,
-                    onExpandFrom = { i -> expandFromCol = i; onExpandChange(true) },
+                    innerPadding = DockPanelPadding,
+                    onExpandFrom = { column ->
+                        if (hasOverflow) {
+                            expandFromCol = column
+                            onExpandChange(true)
+                        }
+                    },
                     onLaunch = onLaunch,
                     onMenu = onMenu,
                 )
@@ -1146,7 +2391,7 @@ private fun DockArea(
             // Fades in in SYNC with the dock icons (same delay), so the peek never
             // appears before row 0 on collapse.
             AnimatedVisibility(
-                visible = intro && !expanded && rows.size > 1,
+                visible = intro && !expanded && hasOverflow,
                 enter = fadeIn(tween(200, delayMillis = 220)),
                 exit = fadeOut(tween(200)),
             ) {
@@ -1174,9 +2419,8 @@ private fun DockArea(
                 slideOutVertically(tween(340, easing = FastOutSlowInEasing)) { dockRisePx },
             modifier = Modifier.fillMaxSize(),
         ) {
-            // Panel is gone; ALL icons over the blurred wallpaper, same column
-            // count and same centering as the dock. Up from row 0 returns.
             LazyColumn(
+                state = gridList,
                 modifier = Modifier.fillMaxSize(),
                 contentPadding = PaddingValues(vertical = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(rowGap),
@@ -1186,20 +2430,33 @@ private fun DockArea(
                         Box(Modifier.width(blockWidth)) {
                             Row(horizontalArrangement = Arrangement.spacedBy(gapUsed)) {
                                 rows[r].forEachIndexed { c, app ->
-                                    val moving = app.pkg == movePkg
                                     AppCard(
                                         app = app,
-                                        isMoving = moving,
+                                        isMoving = false,
                                         isHidden = app.pkg in config.hidden,
                                         accent = accent,
+                                        focusRingWidth = config.focusRingWidth,
                                         cardWidth = cardWidth,
                                         showLabel = config.showAppLabels,
-                                        // No Up handler: Up from row 0 falls through to
-                                        // the status bar. The grid closes with Back.
-                                        modifier = when {
-                                            moving -> Modifier.focusRequester(moveFocus)
+                                        // At the top boundary, Up mirrors Back: the
+                                        // full library sinks into the dock instead of
+                                        // leaving focus stranded in the open grid.
+                                        modifier = (when {
                                             r == targetRow && c == targetCol -> Modifier.focusRequester(gridFocus)
                                             else -> Modifier
+                                        }).then(
+                                            uninstallFocus.takeIf { expanded }?.modifierFor(app.pkg) ?: Modifier,
+                                        ).onPreviewKeyEvent { event ->
+                                            if (
+                                                r == 0 &&
+                                                event.type == KeyEventType.KeyDown &&
+                                                event.key == Key.DirectionUp
+                                            ) {
+                                                onExpandChange(false)
+                                                true
+                                            } else {
+                                                false
+                                            }
                                         },
                                         onLaunch = { onLaunch(app) },
                                         onLongPress = { onMenu(app) },
@@ -1215,8 +2472,8 @@ private fun DockArea(
 }
 
 /**
- * The dock's frosted-glass panel with its row-0 icons — DISSOCIATED so they
- * animate independently on expand: the frosted background slides DOWN and fades
+ * The dock's glass panel with its row-0 icons — DISSOCIATED so they
+ * animate independently on expand: the glass background slides DOWN and fades
  * out fast, while the icons fade and drift UP as the grid rises them into place.
  * Kept in its own (non-Column) composable so AnimatedVisibility resolves to the
  * plain overload, and so LocalCornerRadius updates the corners live.
@@ -1227,9 +2484,8 @@ private fun DockGlassPanel(
     rowApps: List<AppEntry>,
     config: LauncherConfig,
     accent: Color,
-    movePkg: String?,
-    moveFocus: FocusRequester,
-    dockFocus: FocusRequester,
+    firstAppModifier: Modifier,
+    uninstallFocus: UninstallFocus?,
     cardWidth: Dp,
     gapUsed: Dp,
     innerPadding: Dp,
@@ -1238,7 +2494,7 @@ private fun DockGlassPanel(
     onMenu: (AppEntry) -> Unit,
 ) {
     Box(contentAlignment = Alignment.Center) {
-        // Frosted background — its exit is the exact mirror of its enter: rises
+        // Glass background — its exit is the exact mirror of its enter: rises
         // up + fades in on close, sinks down + fades out on open (same 300ms fade
         // / 500ms S-curve slide, just reversed).
         AnimatedVisibility(
@@ -1252,9 +2508,7 @@ private fun DockGlassPanel(
             Box(
                 Modifier
                     .fillMaxSize()
-                    .clip(SmoothCornerShape(LocalCornerRadius.current + 14.dp))
-                    .background(Color(0xB3121418))
-                    .background(Color.White.copy(alpha = 0.06f))
+                    .launcherGlass(LocalCornerRadius.current + 14.dp, GlassPanel.Dock)
             )
         }
         // Icons — on OPEN they vanish almost instantly (the rising grid takes
@@ -1269,20 +2523,18 @@ private fun DockGlassPanel(
                 horizontalArrangement = Arrangement.spacedBy(gapUsed),
             ) {
                 rowApps.forEachIndexed { i, app ->
-                    val moving = app.pkg == movePkg
                     AppCard(
                         app = app,
-                        isMoving = moving,
+                        isMoving = false,
                         isHidden = app.pkg in config.hidden,
                         accent = accent,
+                        focusRingWidth = config.focusRingWidth,
                         cardWidth = cardWidth,
                         showLabel = config.showAppLabels,
-                        modifier = (when {
-                            moving -> Modifier.focusRequester(moveFocus)
-                            i == 0 -> Modifier.focusRequester(dockFocus)
-                            else -> Modifier
-                        }).onPreviewKeyEvent { e ->
-                            if (movePkg == null &&
+                        modifier = (if (i == 0) firstAppModifier else Modifier)
+                            .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier)
+                            .onPreviewKeyEvent { e ->
+                            if (
                                 e.type == KeyEventType.KeyDown &&
                                 e.key == Key.DirectionDown
                             ) { onExpandFrom(i); true } else false
@@ -1311,38 +2563,24 @@ private fun PeekStrip(app: AppEntry, cardWidth: Dp, cardHeight: Dp, peekH: Dp) {
             .clip(RoundedCornerShape(topStart = corner, topEnd = corner))
             .background(app.tile),
     ) {
-        if (app.banner != null) {
-            Image(
-                bitmap = app.banner,
-                contentDescription = null,
-                contentScale = ContentScale.Crop,
-                alignment = Alignment.TopCenter,
-                // full card height, parent clips to peekH → only the top slice shows.
-                modifier = Modifier.width(cardWidth).height(cardHeight),
-            )
+        key(LocalHomeArtworkGeneration.current) {
+            if (app.banner != null) {
+                Image(
+                    bitmap = app.banner,
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    alignment = Alignment.TopCenter,
+                    // full card height, parent clips to peekH → only the top slice shows.
+                    modifier = Modifier.width(cardWidth).height(cardHeight),
+                )
+            }
         }
     }
 }
 
-/**
- * Shared OkHttp client (built once, lazily) that accepts any TLS cert — used
- * ONLY to stream decorative aerial video. Apple's sylvan.apple.com serves a
- * chain many Android-TV trust stores reject, so normal validation kills the
- * wallpaper. No credentials or private data ever go over this client, so
- * skipping validation is acceptable. One instance for the whole app lifetime —
- * OkHttpDataSource never closes it, so sharing is safe.
- */
-private val trustAllHttpClient: okhttp3.OkHttpClient by lazy {
-    val trustAll = object : javax.net.ssl.X509TrustManager {
-        override fun checkClientTrusted(c: Array<java.security.cert.X509Certificate>?, a: String?) {}
-        override fun checkServerTrusted(c: Array<java.security.cert.X509Certificate>?, a: String?) {}
-        override fun getAcceptedIssuers() = arrayOf<java.security.cert.X509Certificate>()
-    }
-    val ctx = javax.net.ssl.SSLContext.getInstance("TLS")
-    ctx.init(null, arrayOf<javax.net.ssl.TrustManager>(trustAll), java.security.SecureRandom())
+/** Process-wide, certificate- and hostname-validating client for public aerial video. */
+private val aerialHttpClient: okhttp3.OkHttpClient by lazy {
     okhttp3.OkHttpClient.Builder()
-        .sslSocketFactory(ctx.socketFactory, trustAll)
-        .hostnameVerifier { _, _ -> true }
         .connectTimeout(20, java.util.concurrent.TimeUnit.SECONDS)
         .readTimeout(20, java.util.concurrent.TimeUnit.SECONDS)
         .build()
@@ -1356,44 +2594,66 @@ private val trustAllHttpClient: okhttp3.OkHttpClient by lazy {
  */
 @androidx.annotation.OptIn(androidx.media3.common.util.UnstableApi::class)
 @Composable
-private fun VideoWallpaper(
+internal fun VideoWallpaper(
     uri: String,
+    nextUri: String? = null,
     speed: Float = 1f,
     loop: Boolean = true,
     coverBrush: Brush,
+    glassActive: Boolean,
+    coverArtwork: ImageBitmap? = null,
+    playOnce: Boolean = false,
+    muted: Boolean = true,
+    subtitleLanguage: String? = null,
+    useGpuGlass: Boolean = false,
+    remoteCache: Boolean = false,
+    useTextureSurface: Boolean = false,
+    canStartPlayback: () -> Boolean = { true },
     onEnded: () -> Unit = {},
+    onAdvanced: () -> Unit = {},
+    onReady: (Long) -> Unit = {},
     onError: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
-
-    // Slow fondu: a clip is hidden until its FIRST FRAME is actually rendered
-    // (i.e. buffered enough to show), then fades up. On a source change the old
-    // clip fades out first, so rotations are a symmetric fade out → in instead
-    // of a hard cut or a half-buffered pop.
-    val alpha = remember { androidx.compose.animation.core.Animatable(0f) }
+    val playerScope = rememberCoroutineScope()
     var firstFrameGen by remember { mutableIntStateOf(0) }
+    var captions by remember(uri, subtitleLanguage) {
+        mutableStateOf<List<androidx.media3.common.text.Cue>>(emptyList())
+    }
 
     // The ExoPlayer — and its hardware video decoder, surface and buffers — is
-    // built when the launcher is visible (ON_START) and RELEASED the moment it's
-    // hidden (ON_STOP). Holding a scarce hardware codec for a wallpaper nobody's
-    // watching while another app is foreground is the launcher's biggest
-    // background cost and a needless kill risk; the grid stays warm from cache and
-    // the clip re-prepares in a few hundred ms on return. A released decoder also
-    // can't churn into a false stall while the SurfaceView has no surface.
+    // kept while Home is still visible (STARTED), including system overlays that
+    // only PAUSE it, and released once a full-screen app genuinely
+    // hides Home (STOPPED).
     var player by remember { mutableStateOf<androidx.media3.exoplayer.ExoPlayer?>(null) }
-    DisposableEffect(lifecycleOwner) {
+    var prepareStartedAt by remember(player) { mutableStateOf(0L) }
+    var awaitingFrameAt by remember(player) { mutableStateOf<Int?>(null) }
+    var trailerRebuffering by remember(player) { mutableStateOf(false) }
+    var useHlsTrailer by remember(uri, playOnce) {
+        mutableStateOf(playOnce && android.net.Uri.parse(uri).lastPathSegment?.endsWith(".m3u8", ignoreCase = true) == true)
+    }
+    val latestCanStartPlayback by androidx.compose.runtime.rememberUpdatedState(canStartPlayback)
+    val latestOnReady by androidx.compose.runtime.rememberUpdatedState(onReady)
+    val latestOnError by androidx.compose.runtime.rememberUpdatedState(onError)
+    val latestOnEnded by androidx.compose.runtime.rememberUpdatedState(onEnded)
+    val latestOnAdvanced by androidx.compose.runtime.rememberUpdatedState(onAdvanced)
+    val latestNextUri by androidx.compose.runtime.rememberUpdatedState(nextUri)
+    val smbSource = !playOnce && isSmbWallpaper(uri)
+    DisposableEffect(lifecycleOwner, loop, remoteCache, playOnce, muted, subtitleLanguage, smbSource) {
         fun build(): androidx.media3.exoplayer.ExoPlayer {
             val renderers = androidx.media3.exoplayer.DefaultRenderersFactory(context)
                 .setEnableDecoderFallback(true) // fall back to SW decoder on odd clips
-            // Stream through a trust-all OkHttp client: Apple's sylvan.apple.com
-            // serves a cert chain many TV trust stores can't validate ("Trust
-            // anchor not found"), which fails the TLS handshake → the aerial never
-            // loads (black). Scoped to the wallpaper player only; it fetches
-            // nothing but decorative public video, so there's no data to protect.
-            val http = androidx.media3.datasource.okhttp.OkHttpDataSource.Factory(trustAllHttpClient)
-            val dataSource = androidx.media3.datasource.DefaultDataSource.Factory(context, http)
+            // A failed certificate check falls back to the gradient; never bypass TLS validation.
+            val http = androidx.media3.datasource.okhttp.OkHttpDataSource.Factory(aerialHttpClient)
+            val dataSource: androidx.media3.datasource.DataSource.Factory =
+                when {
+                    smbSource -> SmbVideoDataSource.factory(context)
+                    remoteCache -> AerialVideoCache.dataSourceFactory(http)
+                    else -> androidx.media3.datasource.DefaultDataSource.Factory(context, http)
+                }
             val sourceFactory = androidx.media3.exoplayer.source.DefaultMediaSourceFactory(dataSource)
+            if (remoteCache) sourceFactory.setLoadErrorHandlingPolicy(AerialLoadErrorPolicy)
             return androidx.media3.exoplayer.ExoPlayer.Builder(context)
                 .setRenderersFactory(renderers)
                 .setMediaSourceFactory(sourceFactory)
@@ -1409,7 +2669,15 @@ private fun VideoWallpaper(
                 .build().apply {
                     repeatMode = if (loop) androidx.media3.common.Player.REPEAT_MODE_ONE
                         else androidx.media3.common.Player.REPEAT_MODE_OFF
-                    volume = 0f
+                    if (playOnce) {
+                        setAudioAttributes(androidx.media3.common.AudioAttributes.DEFAULT, !muted)
+                        trackSelectionParameters = trackSelectionParameters.buildUpon()
+                            .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_AUDIO, muted)
+                            .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_TEXT, subtitleLanguage == null)
+                            .setPreferredTextLanguage(subtitleLanguage)
+                            .build()
+                    }
+                    volume = if (muted) 0f else 1f
                     videoScalingMode =
                         androidx.media3.common.C.VIDEO_SCALING_MODE_SCALE_TO_FIT_WITH_CROPPING
                     playWhenReady = true
@@ -1419,7 +2687,8 @@ private fun VideoWallpaper(
         val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
             when (event) {
                 androidx.lifecycle.Lifecycle.Event.ON_START ->
-                    if (player == null) player = build()
+                    // ON_START can arrive before Compose processes the dream exit.
+                    if (player == null && latestCanStartPlayback()) player = build()
                 androidx.lifecycle.Lifecycle.Event.ON_STOP -> {
                     player?.let { runCatching { it.release() } }
                     player = null
@@ -1427,9 +2696,9 @@ private fun VideoWallpaper(
                 else -> {}
             }
         }
-        // Already visible when we enter composition (first launch, config change) →
-        // build now instead of waiting for the next ON_START.
-        if (player == null &&
+        // Already visible when we enter composition (first launch, config
+        // change) → build now instead of waiting for the next ON_START.
+        if (player == null && latestCanStartPlayback() &&
             lifecycleOwner.lifecycle.currentState
                 .isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)
         ) {
@@ -1443,22 +2712,90 @@ private fun VideoWallpaper(
         }
     }
 
-    // On release the cover is snapped back opaque so the NEXT visible state shows
-    // the gradient (not a black hole) until the rebuilt player renders its frame.
-    LaunchedEffect(player == null) { if (player == null) alpha.snapTo(0f) }
-    LaunchedEffect(player, speed) { player?.setPlaybackSpeed(speed) }
+    val activePlayer = player
+    val alpha = remember(activePlayer) { androidx.compose.animation.core.Animatable(0f) }
+    val transitionVeil = remember(activePlayer) { androidx.compose.animation.core.Animatable(0f) }
 
-    DisposableEffect(player) {
-        val p = player ?: return@DisposableEffect onDispose { }
+    fun playbackFailed() {
+        // Stop the watchdog for this attempt and uncover the gradient before the next clip.
+        awaitingFrameAt = null
+        trailerRebuffering = false
+        playerScope.launch {
+            transitionVeil.snapTo(0f)
+            alpha.snapTo(0f)
+        }
+        latestOnError()
+    }
+
+    LaunchedEffect(activePlayer, speed) { activePlayer?.setPlaybackSpeed(speed) }
+
+    DisposableEffect(activePlayer) {
+        val p = activePlayer ?: return@DisposableEffect onDispose { }
         val listener = object : androidx.media3.common.Player.Listener {
-            override fun onRenderedFirstFrame() { firstFrameGen++ }
+            override fun onCues(cueGroup: androidx.media3.common.text.CueGroup) {
+                if (subtitleLanguage != null) captions = cueGroup.cues
+            }
+            override fun onRenderedFirstFrame() {
+                firstFrameGen++
+                awaitingFrameAt = null
+                latestOnReady(
+                    if (prepareStartedAt == 0L) 0L
+                    else (android.os.SystemClock.elapsedRealtime() - prepareStartedAt).coerceAtLeast(0L)
+                )
+                playerScope.launch {
+                    transitionVeil.animateTo(0f, tween(650, easing = FastOutSlowInEasing))
+                }
+            }
             override fun onPlaybackStateChanged(state: Int) {
-                // Clip finished (loop off) → advance to the next aerial.
-                if (state == androidx.media3.common.Player.STATE_ENDED) onEnded()
+                if (BetaDiagnostics.enabled) {
+                    val name = when (state) {
+                        androidx.media3.common.Player.STATE_IDLE -> "idle"
+                        androidx.media3.common.Player.STATE_BUFFERING -> "buffering"
+                        androidx.media3.common.Player.STATE_READY -> "ready"
+                        androidx.media3.common.Player.STATE_ENDED -> "ended"
+                        else -> state.toString()
+                    }
+                    BetaDiagnostics.event("Video state=$name trailer=$playOnce streamingWallpaper=$remoteCache")
+                }
+                trailerRebuffering = playOnce && firstFrameGen > 0 &&
+                    state == androidx.media3.common.Player.STATE_BUFFERING
+                // Fallback for a one-item queue or an exhausted source list.
+                if (state == androidx.media3.common.Player.STATE_ENDED) {
+                    latestOnEnded()
+                    if (!playOnce && latestNextUri == null) {
+                        p.seekToDefaultPosition()
+                        p.prepare()
+                        p.playWhenReady = true
+                    }
+                }
+            }
+            override fun onMediaItemTransition(
+                mediaItem: androidx.media3.common.MediaItem?,
+                reason: Int,
+            ) {
+                if (reason != androidx.media3.common.Player.MEDIA_ITEM_TRANSITION_REASON_AUTO) return
+                prepareStartedAt = android.os.SystemClock.elapsedRealtime()
+                awaitingFrameAt = firstFrameGen
+                latestOnAdvanced()
             }
             override fun onPlayerError(error: androidx.media3.common.PlaybackException) {
-                android.util.Log.w("LiteTV", "wallpaper play error ${error.errorCodeName}: $uri")
-                onError()
+                BetaDiagnostics.event("Video error=${error.errorCodeName} cause=${error.cause?.javaClass?.simpleName} " +
+                    "trailer=$playOnce streamingWallpaper=$remoteCache")
+                if (playOnce && !useHlsTrailer && firstFrameGen == 0 &&
+                    error.cause is androidx.media3.exoplayer.source.UnrecognizedInputFormatException
+                ) {
+                    // A publisher can use an opaque URI for an HLS playlist.
+                    // Retry it natively once when the progressive extractor rejects it.
+                    useHlsTrailer = true
+                    return
+                }
+                if (playOnce) {
+                    android.util.Log.w("CouchyPreview", "Trailer playback failed: ${error.errorCodeName}")
+                } else {
+                    val activeUri = p.currentMediaItem?.localConfiguration?.uri ?: uri
+                    android.util.Log.w("LiteTV", "wallpaper play error ${error.errorCodeName}: $activeUri")
+                }
+                playbackFailed()
             }
         }
         p.addListener(listener)
@@ -1466,67 +2803,116 @@ private fun VideoWallpaper(
     }
     // Load (or reload, after a rebuild on return) the current clip. Keyed on the
     // player too, so coming back from the background re-prepares on the fresh one.
-    LaunchedEffect(player, uri) {
-        val p = player ?: return@LaunchedEffect
-        // Fade the current clip out before swapping (skipped on the first load, or
-        // right after a rebuild, when the cover is already up).
-        if (alpha.value > 0f) alpha.animateTo(0f, tween(450))
-        val genBefore = firstFrameGen
+    LaunchedEffect(activePlayer, uri, nextUri, useHlsTrailer) {
+        val p = activePlayer ?: return@LaunchedEffect
+        val mimeType = if (useHlsTrailer) androidx.media3.common.MimeTypes.APPLICATION_M3U8 else null
+        val currentItem = p.currentMediaItem?.localConfiguration
+        if (currentItem?.uri?.toString() == uri && currentItem.mimeType == mimeType &&
+            p.mediaItemCount > 0 && p.playerError == null
+        ) {
+            // The queued item is already playing. Keep its decoded frame, discard
+            // playlist history, and append exactly one fresh successor.
+            val currentIndex = p.currentMediaItemIndex
+            if (currentIndex > 0) p.removeMediaItems(0, currentIndex)
+            if (p.mediaItemCount > 1) p.removeMediaItems(1, p.mediaItemCount)
+            nextUri?.let { p.addMediaItem(androidx.media3.common.MediaItem.fromUri(it)) }
+            return@LaunchedEffect
+        }
+        // First load or a genuine source change: cover until a frame is decoded.
+        if (!remoteCache && alpha.value > 0f) alpha.animateTo(0f, tween(450))
+        awaitingFrameAt = firstFrameGen
         runCatching {
-            p.setMediaItem(androidx.media3.common.MediaItem.fromUri(uri))
+            val queue = buildList {
+                add(androidx.media3.common.MediaItem.Builder().setUri(uri).setMimeType(mimeType).build())
+                nextUri?.let { add(androidx.media3.common.MediaItem.fromUri(it)) }
+            }
+            p.setMediaItems(queue)
+            prepareStartedAt = android.os.SystemClock.elapsedRealtime()
             p.prepare()
         }
-        // Stall watchdog: if no frame has rendered in 2.5s (a dead/unreachable
-        // stream), skip to the next clip instead of sitting on the cover. Cancelled
-        // automatically when the uri (or player) changes.
-        delay(2_500L)
-        // Only a real stall counts. While the app isn't RESUMED the SurfaceView may
-        // have no surface, so NO clip can render — tripping here would falsely flag
-        // an error and drop to the gradient. Skip unless resumed.
-        val resumed = lifecycleOwner.lifecycle.currentState
-            .isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)
-        if (firstFrameGen == genBefore && resumed) {
-            android.util.Log.w("LiteTV", "wallpaper stalled (no frame in 2.5s), skipping: $uri")
-            onError()
+    }
+    LaunchedEffect(activePlayer, uri, awaitingFrameAt) {
+        val expected = awaitingFrameAt ?: return@LaunchedEffect
+        val p = activePlayer ?: return@LaunchedEffect
+        // A restore may prepare while Home is behind the document picker. Start
+        // the first-frame timeout only once Home can render, and rearm on resume.
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
+            if (firstFrameGen != expected) return@repeatOnLifecycle
+            delay(20_000L)
+            if (firstFrameGen == expected && awaitingFrameAt == expected) {
+                if (playOnce) {
+                    android.util.Log.w("CouchyPreview", "Trailer stalled before the first frame")
+                } else {
+                    android.util.Log.w("LiteTV", "wallpaper stalled (no frame in 20s), skipping: $uri")
+                }
+                playbackFailed()
+            }
+        }
+    }
+    LaunchedEffect(activePlayer, trailerRebuffering) {
+        val p = activePlayer ?: return@LaunchedEffect
+        if (!trailerRebuffering) return@LaunchedEffect
+        lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) {
+            delay(20_000L)
+            if (p.playbackState == androidx.media3.common.Player.STATE_BUFFERING) {
+                android.util.Log.w("CouchyPreview", "Trailer stalled during playback")
+                playbackFailed()
+            }
+        }
+    }
+    // The successor is already queued. Near the cut, pass through a shallow
+    // black veil and reveal the next decoded frame; the static preset never
+    // appears between two playable aerials.
+    LaunchedEffect(activePlayer, nextUri, loop) {
+        val p = activePlayer ?: return@LaunchedEffect
+        if (loop || nextUri == null) return@LaunchedEffect
+        while (true) {
+            val duration = p.duration
+            val remaining = ((duration - p.currentPosition) / p.playbackParameters.speed).toLong()
+            if (p.isPlaying && duration > 0L && remaining in 1L..1_150L && transitionVeil.value < 0.05f) {
+                transitionVeil.animateTo(0.82f, tween(850, easing = FastOutSlowInEasing))
+            }
+            delay(180L)
         }
     }
     // The new clip's first frame is on screen → fade it in slowly.
     LaunchedEffect(firstFrameGen) {
-        if (firstFrameGen > 0) alpha.animateTo(1f, tween(1100))
+        if (firstFrameGen > 0) {
+            if (playOnce) alpha.snapTo(1f) else alpha.animateTo(1f, tween(1100))
+        }
     }
-    // SurfaceView, NOT TextureView: it's composited by the system (SurfaceFlinger)
-    // on its own thread, so the video never stutters when the UI thread is busy
-    // (grid scroll, focus animations) — a TextureView composites on the UI thread
-    // and freezes under load. It shows through the transparent window (see
-    // MainActivity.setBackgroundDrawable(null)). A SurfaceView can't alpha-blend,
-    // so the clip fade is a black cover on top instead: opaque when nothing is
-    // shown yet, clear once the frame is up.
     Box(Modifier.fillMaxSize()) {
-        androidx.compose.ui.viewinterop.AndroidView(
-            modifier = Modifier.fillMaxSize(),
-            factory = { ctx -> android.view.SurfaceView(ctx) },
-            // Bind the surface to whichever player is current. Re-runs when the
-            // player is rebuilt on return (the old, released one needs no cleanup);
-            // a no-op when it's null after release.
-            update = { view -> player?.setVideoSurfaceView(view) },
+        VideoGlassSurface(
+            player = activePlayer,
+            useFilter = useGpuGlass,
+            filterActive = glassActive && firstFrameGen > 0,
+            texture = useTextureSurface,
         )
+        if (firstFrameGen > 0 && captions.isNotEmpty()) {
+            TrailerCaptions(captions)
+        }
+        val cover = Modifier.fillMaxSize().graphicsLayer { this.alpha = 1f - alpha.value }
+        if (coverArtwork == null) {
+            Box(cover.background(coverBrush))
+        } else {
+            AppPreviewArtwork(coverArtwork, coverBrush, cover)
+        }
         Box(
             Modifier
                 .fillMaxSize()
-                .graphicsLayer { this.alpha = 1f - alpha.value }
-                .background(coverBrush)
+                .graphicsLayer { this.alpha = transitionVeil.value }
+                .background(Color.Black)
         )
     }
 }
 
-/** Sober startup screen: dark backdrop + a minimal spinning arc, nothing else. */
+/** Sober startup screen: dark backdrop + the launcher mark, nothing else. */
 @Composable
 private fun LoadingScreen() {
     Box(
         Modifier.fillMaxSize().background(Color(0xFF101216)),
         contentAlignment = Alignment.Center,
     ) {
-        // The couch logo, gently breathing, instead of a generic spinner.
         val transition = rememberInfiniteTransition(label = "load")
         val scale by transition.animateFloat(
             initialValue = 0.9f,
@@ -1538,22 +2924,31 @@ private fun LoadingScreen() {
             label = "pulse",
         )
         Image(
-            painter = androidx.compose.ui.res.painterResource(com.conreo.couchytv.R.drawable.ic_couch),
+            painter = androidx.compose.ui.res.painterResource(com.conreo.couchytv.R.drawable.brand_loading),
             contentDescription = null,
             modifier = Modifier
-                .size(88.dp)
+                .size(200.dp)
                 .graphicsLayer { scaleX = scale; scaleY = scale },
         )
     }
 }
 
-/** Decodes a bitmap with an inSampleSize so its width stays near [maxWidth]. */
-private fun decodeDownsampled(file: File, maxWidth: Int): android.graphics.Bitmap? {
+private fun decodeWallpaperPhoto(file: File, maxEdge: Int = 1280): Pair<ImageBitmap?, ImageBitmap?> {
+    if (!file.isFile) return null to null
+    val sharp = decodeDownsampled(file, maxEdge = maxEdge)?.also { it.prepareToDraw() }?.asImageBitmap()
+    val blurred = if (sharp != null) decodeDownsampled(file, maxEdge = 96)
+        ?.also { it.prepareToDraw() }?.asImageBitmap() else null
+    return sharp to blurred
+}
+
+/** Downsamples a wallpaper according to its longest edge. */
+private fun decodeDownsampled(file: File, maxEdge: Int): android.graphics.Bitmap? {
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
     BitmapFactory.decodeFile(file.absolutePath, bounds)
-    if (bounds.outWidth <= 0) return null
+    if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+    val longest = maxOf(bounds.outWidth, bounds.outHeight)
     var sample = 1
-    while (bounds.outWidth / (sample * 2) >= maxWidth) sample *= 2
+    while (longest / sample / 2 >= maxEdge) sample *= 2
     val opts = BitmapFactory.Options().apply {
         inSampleSize = sample
         inPreferredConfig = android.graphics.Bitmap.Config.RGB_565

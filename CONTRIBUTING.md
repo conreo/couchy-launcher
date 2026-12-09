@@ -8,6 +8,8 @@ Thanks for helping out! Couchy is GPLv3 — by contributing you agree your chang
 
 ## Build
 
+This repository is an independent GPLv3 fork of [conreo/Couchy Launcher](https://github.com/conreo/couchy-launcher). See the README for contributor credits and fork changes.
+
 Requirements: **JDK 17**, the **Android SDK** (API 34), and either Android Studio (Ladybug+) or the command line. There's no `local.properties` in the repo — point Gradle at your SDK:
 
 ```
@@ -30,6 +32,12 @@ adb shell monkey -p com.conreo.couchytv -c android.intent.category.LAUNCHER 1
 ```
 
 (Without `-PlocalSign` the release is **unsigned**, which is what F-Droid builds and signs itself.)
+
+Build the GitHub distribution with `./gradlew assembleRelease -PgithubUpdates` and the release signing environment. That option includes the installation permission and the updater. Ordinary Gradle builds omit both. A Google Play distribution uses Google Play’s own update mechanism.
+
+For public GitHub releases, add `-PrequireTelegramCloud` and use the same Android release signing key across versions and upload the APK as `Couchy-Launcher.apk`. This stable name keeps the README’s latest-download URL working. The tag workflow publishes when the signing secrets are configured. Otherwise, build a signed release locally and upload the APK and its SHA-256 checksum to the tagged release.
+
+**Telegram Cloud backup** is optional and, like the rest of this version, requires Android 9/API 28 or newer. `api_id` / `api_hash` from [my.telegram.org](https://my.telegram.org) identify *this app* to Telegram (not a user's login). TV users only scan the QR. Set them in gitignored `local.properties` (`telegram.api.id` / `telegram.api.hash`) or env `TELEGRAM_API_ID` / `TELEGRAM_API_HASH`. The public release build requires those values in the local build environment or the GitHub release secrets. Builds without them still support local backup.
 
 ## Project layout
 
@@ -55,6 +63,7 @@ app/src/main/res/          strings (values + 17 locales), drawables, themes
 - **Remote-first:** every control must be reachable with the D-pad alone. Text input only ever happens inside a dedicated dialog (see `RenameDialog`).
 - **No hardcoded user-facing text** — put it in `res/values/strings.xml` and reference it with `stringResource(...)`. Default category and wallpaper names are localized too.
 - **Match the surrounding style** — the codebase favors small, commented, self-explanatory composables. Comments explain *why*, not *what*.
+- **Settings UI** uses the shared components in `ui/SettingsControls.kt`. Use `SettingsPage` and `SettingsItem` for menus, `CheckMark` for toggle state, and `SettingsButton` or `SettingsIconButton` for actions. Custom controls can use `SettingsControl`, and editors can use `settingsFieldFrame`. Let the shared control supply the focus foreground to text and monochrome icons. Use `SettingsRowGap` for custom lists and check initial focus, scrolling, and focus after Back in both LTR and RTL.
 - **State** lives in `LauncherConfig` and persists via `ConfigStore`. New config fields need a sensible default (deserialization ignores unknown keys, so old installs stay compatible).
 - Keep dependencies minimal and FOSS (this ships on F-Droid — no Google Play Services, no trackers).
 
@@ -114,6 +123,8 @@ adb shell monkey -p com.conreo.couchytv -c android.intent.category.LAUNCHER 1
 
 （不加 `-PlocalSign` 时 release 是**未签名**的，这正是 F-Droid 自行构建并签名的方式。）
 
+**Telegram 云备份**是可选的。`api_id` / `api_hash`（来自 [my.telegram.org](https://my.telegram.org)）用来向 Telegram **标识本应用**，不是用户登录。电视用户只需扫码。写在 gitignore 的 `local.properties`（`telegram.api.id` / `telegram.api.hash`）或环境变量 `TELEGRAM_API_ID` / `TELEGRAM_API_HASH`。GitHub 发布构建需要把同样的值设为仓库 secrets，否则云端选项会提示“未配置”。
+
 ## 项目结构
 
 全部为 Kotlin + Jetpack Compose for TV（`androidx.tv:tv-material`），最低 SDK 21。
@@ -159,3 +170,10 @@ app/src/main/res/          字符串（values + 17 种语言）、图形、主�
 ## 发布与 F-Droid
 
 发布在默认分支上打 `vX.Y` 标签。F-Droid 构建配方位于 [`fdroid/com.conreo.couchytv.yml`](fdroid/com.conreo.couchytv.yml)。提交步骤见该文件头部说明。
+
+
+## Fork validation and dependency updates
+
+Run `./gradlew testDebugUnitTest assembleDebug assembleRelease lintRelease` before proposing a change. An Android TV emulator can run `./gradlew connectedDebugAndroidTest`; account-free tests cover the native Telegram bridge, backup safety and image downsampling. Physical-TV playback, real icon packs and authenticated Telegram backup still need device/account testing.
+
+Run `./gradlew dependencyInventory -I scripts/dependency-inventory.init.gradle` and `python3 scripts/audit-dependencies.py` to scan the exact resolved Maven graph. Review version changes before regenerating locks and SHA-256 metadata with `--write-locks --write-verification-metadata sha256`. Finish with a normal strict-verification build. Keep the native-only TDLib pin and its JNI bridge in sync; read `docs/DEPENDENCY-REVIEW.md` before replacing the native artifact.

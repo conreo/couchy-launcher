@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "CouchyLauncher"
 include(":app")
+include(":remote-companion")

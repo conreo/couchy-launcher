@@ -1,0 +1,4 @@
+<resources>
+    <string name="remote_app_name" translatable="false">Couchy remote buttons</string>
+    <string name="remote_access_description">Detects configured remote buttons for Couchy Launcher. Does not read screen content or access the internet.</string>
+</resources>

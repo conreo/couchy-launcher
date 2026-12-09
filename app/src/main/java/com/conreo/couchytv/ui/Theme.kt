@@ -1,18 +1,35 @@
 package com.conreo.couchytv.ui
 
+import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.darkColorScheme
+import com.conreo.couchytv.R
 
-val ACCENTS = listOf(
-    Color(0xFF8AB4F8),
-    Color(0xFF81C995),
-    Color(0xFFFDD663),
-    Color(0xFFF28B82),
-    Color(0xFFD7AEFB),
-    Color(0xFF78D9EC),
+internal data class AccentPreset(@StringRes val label: Int, val color: Color)
+
+// Keep the order stable: stored settings and backups use these indices.
+internal val ACCENTS = listOf(
+    AccentPreset(R.string.accent_blue, Color(0xFF8AB4F8)),
+    AccentPreset(R.string.accent_indigo, Color(0xFF9290FF)),
+    AccentPreset(R.string.accent_lavender, Color(0xFFB6B3F3)),
+    AccentPreset(R.string.accent_purple, Color(0xFFD7AEFB)),
+    AccentPreset(R.string.accent_magenta, Color(0xFFF461E3)),
+    AccentPreset(R.string.accent_rose, Color(0xFFF879AB)),
+    AccentPreset(R.string.accent_red, Color(0xFFF28B82)),
+    AccentPreset(R.string.accent_orange, Color(0xFFFF9E59)),
+    AccentPreset(R.string.accent_peach, Color(0xFFFFC8AF)),
+    AccentPreset(R.string.accent_yellow, Color(0xFFFDD663)),
+    AccentPreset(R.string.accent_lime, Color(0xFFC6EB74)),
+    AccentPreset(R.string.accent_green, Color(0xFF81C995)),
+    AccentPreset(R.string.accent_mint, Color(0xFFA1F5CC)),
+    AccentPreset(R.string.accent_teal, Color(0xFF42C9BC)),
+    AccentPreset(R.string.accent_cyan, Color(0xFF78D9EC)),
+    AccentPreset(R.string.accent_white, Color(0xFFFFFFFF)),
+    AccentPreset(R.string.accent_silver, Color(0xFFBCC1CB)),
+    AccentPreset(R.string.accent_slate, Color(0xFF7791AD)),
 )
 
 data class WallpaperPreset(val name: String, val colors: List<Color>)

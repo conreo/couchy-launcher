@@ -1,0 +1,36 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
+    <!-- Optional development permission granted explicitly over ADB on Fire TV. -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+    <queries><package android:name="com.conreo.couchytv" /></queries>
+
+    <application
+        android:allowBackup="false"
+        android:banner="@drawable/remote_app_banner"
+        android:icon="@drawable/remote_app_icon"
+        android:label="@string/remote_app_name">
+        <provider
+            android:name=".FireHomeProvider"
+            android:authorities="${applicationId}.fire-home"
+            android:exported="true"
+            android:permission="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
+        <service
+            android:name=".RemoteAccessibilityService"
+            android:label="@string/remote_app_name"
+            android:exported="true"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/remote_accessibility" />
+        </service>
+        <activity
+            android:name=".RemoteApiActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:permission="com.conreo.couchytv.permission.REMOTE_BRIDGE"
+            android:theme="@android:style/Theme.NoDisplay" />
+    </application>
+</manifest>
