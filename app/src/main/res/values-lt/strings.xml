@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
+    <string name="remote_edit_button">Redaguoti mygtuką</string>
+    <string name="remote_button_already_mapped">Šis mygtukas jau priskirtas.</string>
+    <string name="cloud_auth_use_phone">Naudoti telefono numerį</string>
+    <string name="cloud_auth_phone_body">Įveskite „Telegram“ telefono numerį su šalies kodu, pradėdami ženklu +.</string>
+    <string name="cloud_auth_code_body">Įveskite „Telegram“ atsiųstą prisijungimo kodą. Patikrinkite „Telegram“ žinutes telefone.</string>
+    <string name="cloud_auth_email_body">Šiam prisijungimui patvirtinti „Telegram“ reikia el. pašto adreso.</string>
+    <string name="cloud_auth_email_code_body">Įveskite patvirtinimo kodą, kurį „Telegram“ atsiuntė jūsų el. pašto adresu.</string>
+    <string name="cloud_auth_entry_failed">„Telegram“ nepavyko patvirtinti įvestų duomenų. Patikrinkite juos ir bandykite dar kartą.</string>
+    <string name="wallpaper_browse_internet">Naršyti internete</string>
+    <string name="wallpaper_online_landscapes">Peizažai</string>
+    <string name="wallpaper_online_cityscapes">Miesto vaizdai</string>
+    <string name="wallpaper_online_sunsets">Saulėlydžiai</string>
+    <string name="wallpaper_online_clear">Išvalyti pasirinkimą</string>
+    <string name="wallpaper_online_more">Įkelti daugiau</string>
+    <string name="wallpaper_online_downloading">Atsisiunčiamos nuotraukos…</string>
+    <string name="wallpaper_online_limit">Galite pasirinkti iki %1$d nuotraukų.</string>
+    <string name="mood_night_views">Naktiniai vaizdai</string>
+    <string name="mood_space">Erdvė</string>
 </resources>

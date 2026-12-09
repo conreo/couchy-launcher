@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
     <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
     <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
+    <string name="remote_edit_button">Hariri kitufe</string>
+    <string name="remote_button_already_mapped">Kitufe hiki tayari kimepewa kitendo.</string>
+    <string name="cloud_auth_use_phone">Tumia nambari ya simu</string>
+    <string name="cloud_auth_phone_body">Weka nambari yako ya simu ya Telegram pamoja na msimbo wa nchi, ukianza na +.</string>
+    <string name="cloud_auth_code_body">Weka msimbo wa kuingia uliotumwa na Telegram. Angalia jumbe zako za Telegram kwenye simu yako.</string>
+    <string name="cloud_auth_email_body">Telegram inahitaji anwani ya barua pepe ili kuthibitisha kuingia huku.</string>
+    <string name="cloud_auth_email_code_body">Weka msimbo wa uthibitishaji ambao Telegram ilituma kwa anwani yako ya barua pepe.</string>
+    <string name="cloud_auth_entry_failed">Telegram haikuweza kuthibitisha ulichoweka. Kikague kisha ujaribu tena.</string>
+    <string name="wallpaper_browse_internet">Vinjari mtandao</string>
+    <string name="wallpaper_online_landscapes">Mandhari</string>
+    <string name="wallpaper_online_cityscapes">Mandhari ya jiji</string>
+    <string name="wallpaper_online_sunsets">Machweo ya jua</string>
+    <string name="wallpaper_online_clear">Futa uteuzi</string>
+    <string name="wallpaper_online_more">Pakia zaidi</string>
+    <string name="wallpaper_online_downloading">Inapakua picha...</string>
+    <string name="wallpaper_online_limit">Unaweza kuchagua hadi picha za %1$d.</string>
+    <string name="mood_night_views">Maoni ya usiku</string>
+    <string name="mood_space">Nafasi</string>
 </resources>

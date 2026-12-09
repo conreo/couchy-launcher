@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
     <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
     <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
+    <string name="remote_edit_button">Muokkaa painiketta</string>
+    <string name="remote_button_already_mapped">Tämä painike on jo määritetty.</string>
+    <string name="cloud_auth_use_phone">Käytä puhelinnumeroa</string>
+    <string name="cloud_auth_phone_body">Anna Telegram-puhelinnumerosi maakoodin kanssa. Aloita merkillä +.</string>
+    <string name="cloud_auth_code_body">Anna Telegramin lähettämä kirjautumiskoodi. Tarkista Telegram-viestit puhelimestasi.</string>
+    <string name="cloud_auth_email_body">Telegram tarvitsee sähköpostiosoitteen tämän kirjautumisen vahvistamiseen.</string>
+    <string name="cloud_auth_email_code_body">Anna vahvistuskoodi, jonka Telegram lähetti sähköpostiosoitteeseesi.</string>
+    <string name="cloud_auth_entry_failed">Telegram ei voinut vahvistaa antamaasi tietoa. Tarkista se ja yritä uudelleen.</string>
+    <string name="wallpaper_browse_internet">Selaa Internetiä</string>
+    <string name="wallpaper_online_landscapes">Maisemat</string>
+    <string name="wallpaper_online_cityscapes">Kaupunkikuvat</string>
+    <string name="wallpaper_online_sunsets">Auringonlaskut</string>
+    <string name="wallpaper_online_clear">Tyhjennä valinta</string>
+    <string name="wallpaper_online_more">Lataa lisää</string>
+    <string name="wallpaper_online_downloading">Ladataan kuvia…</string>
+    <string name="wallpaper_online_limit">Voit valita enintään %1$d-valokuvaa.</string>
+    <string name="mood_night_views">Yönäkymät</string>
+    <string name="mood_space">Avaruus</string>
 </resources>

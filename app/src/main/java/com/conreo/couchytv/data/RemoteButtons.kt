@@ -158,6 +158,15 @@ data class RemoteButtonSettings(
         }
     })
 
+    /** Replace only the physical input, preserving the name, actions, and position. */
+    internal fun withReplacementButton(original: RemoteButton, replacement: RemoteButton): RemoteButtonSettings? {
+        if (original == replacement || !replacement.valid() || mappings.none { it.button == original }) return this
+        if (mappings.any { it.button == replacement }) return null
+        return copy(mappings = mappings.map { mapping ->
+            if (mapping.button == original) mapping.copy(button = replacement) else mapping
+        })
+    }
+
     internal fun disableAndClearAssignments() = copy(
         enabled = false,
         mappings = mappings.map { mapping ->

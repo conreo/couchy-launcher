@@ -126,6 +126,13 @@ internal enum class Mood(val id: String, val label: Int, val videos: List<String
     Birds("birds", R.string.mood_birds, listOf(
         "GWYlRk637LI", "sJrxD77pEgM", "XnmgbZdcRl4", "2Oy4Fy8vIgw", "Z9TQUfPSqks",
         "UHy2DidjiBE", "sNSUAHO49Q8", "o5qImpBxzrI", "58EV6JdIPPE", "yBZRuh8Ywj8",
+    )),
+    NightViews("night-views", R.string.mood_night_views, listOf(
+        "oBtQFjyMiMY", "s8ctjBfWHBk", "vvScBX9Tf78", "9Wn09iEROHY", "1O_JmwcxG-0",
+    )),
+    Space("space", R.string.mood_space, listOf(
+        "1wuyI5LSo-s", "2qo_rsle3JA", "gosjiD288Jk", "2bburzrOK2k", "nwU2InyRi4w",
+        "xzkncFYx8C4", "wnhvanMdx4s",
     ));
 
     companion object {
@@ -328,6 +335,8 @@ private fun MoodTile(mood: Mood, modifier: Modifier, onClick: () -> Unit) {
         Mood.Aurora -> AppIcons.MoodAurora to Color(0xFF79E7AC)
         Mood.Snow -> AppIcons.WeatherSnow to Color(0xFFB9E5FF)
         Mood.Birds -> AppIcons.MoodBirds to Color(0xFFF7CF65)
+        Mood.NightViews -> AppIcons.WeatherMoon to Color(0xFFB6BBFF)
+        Mood.Space -> AppIcons.Mood to Color(0xFFD8A6FF)
     }
     SettingsPickerTile(stringResource(mood.label), icon, onClick, modifier, iconTint = accent)
 }

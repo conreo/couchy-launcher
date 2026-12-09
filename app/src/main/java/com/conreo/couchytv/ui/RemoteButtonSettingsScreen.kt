@@ -96,6 +96,11 @@ internal fun rememberRemoteAccessibilityEnabled(context: Context): Boolean {
 
 private enum class RemoteSetupStep { Preparing, Debugging, Retry, Accessibility }
 
+private data class ButtonCapture(
+    val request: RemoteButtonSession.Capture,
+    val replacing: RemoteButton?,
+)
+
 @Composable
 internal fun RemoteButtonSettingsScreen(
     settings: RemoteButtonSettings,
@@ -114,7 +119,7 @@ internal fun RemoteButtonSettingsScreen(
     val adbAvailable by produceState(false, settings.vendorAdb, lifecycleState) {
         value = settings.vendorAdb && LocalAdb.isNetworkDebuggingAvailable()
     }
-    var capture by remember { mutableStateOf<RemoteButtonSession.Capture?>(null) }
+    var capture by remember { mutableStateOf<ButtonCapture?>(null) }
     var naming by remember { mutableStateOf<RemoteButton?>(null) }
     var deleting by remember { mutableStateOf<RemoteButton?>(null) }
     var confirmDisable by rememberSaveable { mutableStateOf(false) }
@@ -122,7 +127,7 @@ internal fun RemoteButtonSettingsScreen(
     var captureFailed by remember { mutableStateOf(false) }
     // Setup can open system settings, so require a fresh user action after process death.
     var setupStep by remember { mutableStateOf<RemoteSetupStep?>(null) }
-    var addAfterGrant by remember { mutableStateOf<RemoteButtonSession.Capture?>(null) }
+    var addAfterGrant by remember { mutableStateOf<ButtonCapture?>(null) }
     var companionInstall by rememberSaveable { mutableStateOf(false) }
     var companionInstalled by remember(context, lifecycleState) { mutableStateOf(RemoteCompanion.isInstalled(context)) }
     LaunchedEffect(accessibilityGranted, settings.enabled, lifecycleState) {
@@ -193,8 +198,8 @@ internal fun RemoteButtonSettingsScreen(
         }
     }
 
-    fun addButton(vendor: Boolean) {
-        val request = RemoteButtonSession.Capture(vendor)
+    fun captureButton(vendor: Boolean, replacing: RemoteButton? = null) {
+        val request = ButtonCapture(RemoteButtonSession.Capture(vendor), replacing)
         captureFailed = false
         if (remoteAccessibilityEnabled(context)) {
             capture = request
@@ -262,7 +267,7 @@ internal fun RemoteButtonSettingsScreen(
         val canAdd = settings.enabled && settings.mappings.size < MAX_REMOTE_MAPPINGS
         SettingsItem(
             enabled = canAdd,
-            onClick = { addButton(vendor = false) },
+            onClick = { captureButton(vendor = false) },
             supportingContent = if (canAdd && !accessibilityGranted) {
                 { Text(stringResource(R.string.remote_access_required)) }
             } else null,
@@ -272,7 +277,7 @@ internal fun RemoteButtonSettingsScreen(
         if (settings.vendorAdb) {
             SettingsItem(
                 enabled = canAdd && adbAvailable,
-                onClick = { addButton(vendor = true) },
+                onClick = { captureButton(vendor = true) },
                 headlineContent = { Text(stringResource(R.string.remote_add_vendor)) },
                 leadingContent = { Icon(AppIcons.Shortcut, null) },
             )
@@ -298,6 +303,13 @@ internal fun RemoteButtonSettingsScreen(
                         iconAlpha = if (assignment == null) .55f else 1f,
                         outlined = assignment != null,
                     ) { editing = mapping.button to type }
+                }
+                SettingsIconButton(
+                    icon = AppIcons.Pencil,
+                    label = stringResource(R.string.remote_edit_button),
+                    enabled = settings.enabled,
+                ) {
+                    captureButton(vendor = mapping.button.vendor && settings.vendorAdb && adbAvailable, replacing = mapping.button)
                 }
                 SettingsIconButton(AppIcons.Delete, stringResource(R.string.remote_remove_button)) {
                     deleting = mapping.button
@@ -397,12 +409,32 @@ internal fun RemoteButtonSettingsScreen(
         }
     }
 
-    capture?.let { request ->
-        RemoteButtonCapture(
-            request,
-            onCaptured = { button -> capture = null; naming = button },
-            onCancel = { timedOut -> capture = null; captureFailed = timedOut },
-        )
+    capture?.let { pending ->
+        key(pending.request) {
+            RemoteButtonCapture(
+                request = pending.request,
+                replacing = pending.replacing != null,
+                onSwitchCapture = if (pending.replacing != null && settings.vendorAdb && adbAvailable) {
+                    { captureButton(vendor = !pending.request.vendor, replacing = pending.replacing) }
+                } else null,
+                onCaptured = { button ->
+                    capture = null
+                    val original = pending.replacing
+                    if (original == null) naming = button
+                    else {
+                        var duplicate = false
+                        save(onSaved = {
+                            if (duplicate) Actions.toast(context, context.getString(R.string.remote_button_already_mapped))
+                        }) { current ->
+                            val updated = current.withReplacementButton(original, button)
+                            duplicate = updated == null
+                            updated ?: current
+                        }
+                    }
+                },
+                onCancel = { timedOut -> capture = null; captureFailed = timedOut },
+            )
+        }
     }
     if (confirmDisable) {
         MenuDialog(
@@ -491,6 +523,8 @@ private fun remoteButtonTitle(button: RemoteButton): String =
 @Composable
 private fun RemoteButtonCapture(
     request: RemoteButtonSession.Capture,
+    replacing: Boolean,
+    onSwitchCapture: (() -> Unit)?,
     onCaptured: (RemoteButton) -> Unit,
     onCancel: (Boolean) -> Unit,
 ) {
@@ -515,8 +549,14 @@ private fun RemoteButtonCapture(
     Dialog(onDismissRequest = { onCancel(false) }) {
         Surface(shape = RoundedCornerShape(20.dp)) {
             Column(Modifier.widthIn(max = 480.dp).padding(20.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (replacing) SettingsTitle(stringResource(R.string.remote_edit_button))
                 Text(stringResource(if (request.vendor && !adbConnected) R.string.remote_connecting else R.string.remote_press))
                 val focus = initialFocus()
+                if (onSwitchCapture != null) {
+                    SettingsButton(onSwitchCapture) {
+                        Text(stringResource(if (request.vendor) R.string.remote_add else R.string.remote_add_vendor))
+                    }
+                }
                 SettingsButton({ onCancel(false) }, Modifier.focusRequester(focus)) {
                     Text(stringResource(R.string.cancel))
                 }

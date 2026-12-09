@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Vrnite se na prvotni zaganjalnik televizorja</string>
     <string name="wizard_fire_confirm_home">Kateri zaganjalnik se odpre, ko na daljinskem upravljalniku pritisnete gumb Domov?</string>
     <string name="wizard_fire_return_stock_help">Odprite Home on Fire in onemogočite Replace Home, če želite uporabiti originalni zaganjalnik televizorja.</string>
+    <string name="remote_edit_button">Uredi gumb</string>
+    <string name="remote_button_already_mapped">Ta gumb je že dodeljen.</string>
+    <string name="cloud_auth_use_phone">Uporabi telefonsko številko</string>
+    <string name="cloud_auth_phone_body">Vnesite telefonsko številko za Telegram s klicno številko države, ki se začne z znakom +.</string>
+    <string name="cloud_auth_code_body">Vnesite prijavno kodo, ki vam jo je poslal Telegram. Preverite sporočila v Telegramu na telefonu.</string>
+    <string name="cloud_auth_email_body">Telegram za potrditev te prijave zahteva e-poštni naslov.</string>
+    <string name="cloud_auth_email_code_body">Vnesite potrditveno kodo, ki jo je Telegram poslal na vaš e-poštni naslov.</string>
+    <string name="cloud_auth_entry_failed">Telegram ni mogel potrditi vnosa. Preverite ga in poskusite znova.</string>
+    <string name="wallpaper_browse_internet">Pobrskajte po internetu</string>
+    <string name="wallpaper_online_landscapes">Pokrajine</string>
+    <string name="wallpaper_online_cityscapes">Mestne pokrajine</string>
+    <string name="wallpaper_online_sunsets">Sončni zahodi</string>
+    <string name="wallpaper_online_clear">Počisti izbiro</string>
+    <string name="wallpaper_online_more">Naloži več</string>
+    <string name="wallpaper_online_downloading">Prenašanje fotografij …</string>
+    <string name="wallpaper_online_limit">Izberete lahko največ %1$d fotografij.</string>
+    <string name="mood_night_views">Nočni pogledi</string>
+    <string name="mood_space">Vesolje</string>
 </resources>

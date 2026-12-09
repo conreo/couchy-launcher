@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Regresar al iniciador original del televisor</string>
     <string name="wizard_fire_confirm_home">¿Qué iniciador se abre cuando presionas el botón Inicio en el control remoto?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire y desactive Replace Home para usar el iniciador original del televisor.</string>
+    <string name="remote_edit_button">Editar botón</string>
+    <string name="remote_button_already_mapped">Este botón ya está asignado.</string>
+    <string name="cloud_auth_use_phone">Usar número de teléfono</string>
+    <string name="cloud_auth_phone_body">Introduce tu número de teléfono de Telegram con el prefijo del país, empezando por +.</string>
+    <string name="cloud_auth_code_body">Introduce el código de inicio de sesión que te envió Telegram. Revisa tus mensajes de Telegram en el teléfono.</string>
+    <string name="cloud_auth_email_body">Telegram necesita una dirección de correo electrónico para verificar este inicio de sesión.</string>
+    <string name="cloud_auth_email_code_body">Introduce el código de verificación que Telegram envió a tu correo electrónico.</string>
+    <string name="cloud_auth_entry_failed">Telegram no ha podido verificar este dato. Revísalo e inténtalo de nuevo.</string>
+    <string name="wallpaper_browse_internet">Navegar por internet</string>
+    <string name="wallpaper_online_landscapes">Paisajes</string>
+    <string name="wallpaper_online_cityscapes">Paisajes urbanos</string>
+    <string name="wallpaper_online_sunsets">Atardeceres</string>
+    <string name="wallpaper_online_clear">Borrar selección</string>
+    <string name="wallpaper_online_more">Cargar más</string>
+    <string name="wallpaper_online_downloading">Descargando fotos…</string>
+    <string name="wallpaper_online_limit">Puede seleccionar hasta fotos %1$d.</string>
+    <string name="mood_night_views">Vistas nocturnas</string>
+    <string name="mood_space">Espacio</string>
 </resources>

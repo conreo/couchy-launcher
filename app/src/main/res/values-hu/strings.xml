@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
+    <string name="remote_edit_button">Gomb szerkesztése</string>
+    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
+    <string name="cloud_auth_use_phone">Telefonszám használata</string>
+    <string name="cloud_auth_phone_body">Add meg a Telegram-telefonszámodat az országkóddal együtt, + jellel kezdve.</string>
+    <string name="cloud_auth_code_body">Add meg a Telegramtól kapott bejelentkezési kódot. Nézd meg a Telegram-üzeneteket a telefonodon.</string>
+    <string name="cloud_auth_email_body">A Telegram e-mail-címet kér a bejelentkezés ellenőrzéséhez.</string>
+    <string name="cloud_auth_email_code_body">Add meg a Telegram által az e-mail-címedre küldött ellenőrzőkódot.</string>
+    <string name="cloud_auth_entry_failed">A Telegram nem tudta ellenőrizni a megadott adatot. Ellenőrizd, és próbáld újra.</string>
+    <string name="wallpaper_browse_internet">Böngésszen az interneten</string>
+    <string name="wallpaper_online_landscapes">Tájképek</string>
+    <string name="wallpaper_online_cityscapes">Városképek</string>
+    <string name="wallpaper_online_sunsets">Naplementék</string>
+    <string name="wallpaper_online_clear">Kiválasztás törlése</string>
+    <string name="wallpaper_online_more">Töltsön be többet</string>
+    <string name="wallpaper_online_downloading">Fényképek letöltése…</string>
+    <string name="wallpaper_online_limit">Legfeljebb %1$d fényképet választhat ki.</string>
+    <string name="mood_night_views">Éjszakai kilátás</string>
+    <string name="mood_space">Tér</string>
 </resources>

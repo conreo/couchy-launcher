@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
+    <string name="remote_edit_button">አዝራር አርትዕ</string>
+    <string name="remote_button_already_mapped">ይህ አዝራር አስቀድሞ ተመድቧል።</string>
+    <string name="cloud_auth_use_phone">ስልክ ቁጥር ይጠቀሙ</string>
+    <string name="cloud_auth_phone_body">የTelegram ስልክ ቁጥርዎን በ+ ምልክት ጀምረው ከአገር ኮድ ጋር ያስገቡ።</string>
+    <string name="cloud_auth_code_body">Telegram የላከውን የመግቢያ ኮድ ያስገቡ። በስልክዎ ላይ የTelegram መልእክቶችዎን ይመልከቱ።</string>
+    <string name="cloud_auth_email_body">Telegram ይህን መግቢያ ለማረጋገጥ የኢሜይል አድራሻ ይፈልጋል።</string>
+    <string name="cloud_auth_email_code_body">Telegram ወደ ኢሜይል አድራሻዎ የላከውን የማረጋገጫ ኮድ ያስገቡ።</string>
+    <string name="cloud_auth_entry_failed">Telegram ያስገቡትን መረጃ ማረጋገጥ አልቻለም። ይፈትሹና ዳግም ይሞክሩ።</string>
+    <string name="wallpaper_browse_internet">በይነመረቡን ያስሱ</string>
+    <string name="wallpaper_online_landscapes">የመሬት ገጽታዎች</string>
+    <string name="wallpaper_online_cityscapes">የከተማ ገጽታ</string>
+    <string name="wallpaper_online_sunsets">የፀሐይ መጥለቅ</string>
+    <string name="wallpaper_online_clear">ምርጫን አጽዳ</string>
+    <string name="wallpaper_online_more">ተጨማሪ ጫን</string>
+    <string name="wallpaper_online_downloading">ፎቶዎችን በማውረድ ላይ…</string>
+    <string name="wallpaper_online_limit">እስከ %1$d ፎቶዎችን መምረጥ ትችላለህ።</string>
+    <string name="mood_night_views">የምሽት እይታዎች</string>
+    <string name="mood_space">ክፍተት</string>
 </resources>

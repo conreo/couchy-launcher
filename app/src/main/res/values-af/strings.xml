@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
     <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
     <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
+    <string name="remote_edit_button">Redigeer knoppie</string>
+    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
+    <string name="cloud_auth_use_phone">Gebruik telefoonnommer</string>
+    <string name="cloud_auth_phone_body">Voer jou Telegram-telefoonnommer met die landkode in, beginnend met +.</string>
+    <string name="cloud_auth_code_body">Voer die aanmeldkode in wat Telegram gestuur het. Kyk na jou Telegram-boodskappe op jou foon.</string>
+    <string name="cloud_auth_email_body">Telegram vereis ’n e-posadres om dié aanmelding te verifieer.</string>
+    <string name="cloud_auth_email_code_body">Voer die verifikasiekode in wat Telegram na jou e-posadres gestuur het.</string>
+    <string name="cloud_auth_entry_failed">Telegram kon nie dié inskrywing verifieer nie. Gaan dit na en probeer weer.</string>
+    <string name="wallpaper_browse_internet">Blaai deur die internet</string>
+    <string name="wallpaper_online_landscapes">Landskappe</string>
+    <string name="wallpaper_online_cityscapes">Stadsgesigte</string>
+    <string name="wallpaper_online_sunsets">Sonsondergange</string>
+    <string name="wallpaper_online_clear">Vee keuse uit</string>
+    <string name="wallpaper_online_more">Laai meer</string>
+    <string name="wallpaper_online_downloading">Laai tans foto\'s af …</string>
+    <string name="wallpaper_online_limit">Jy kan tot %1$d foto\'s kies.</string>
+    <string name="mood_night_views">Nag uitsigte</string>
+    <string name="mood_space">Ruimte</string>
 </resources>

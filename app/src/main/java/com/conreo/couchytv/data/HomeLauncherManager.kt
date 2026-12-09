@@ -135,6 +135,11 @@ internal class HomeLauncherManager(
             val originalJournal = readJournal()
             if (previous?.packageName == app.packageName) rememberConfiguredCouchy(originalJournal.keys)
             val targetWasDisabled = !installed.enabled
+            BetaDiagnostics.event(
+                "Home switch preflight targetCouchy=$ownHome previousHome=${previous != null} " +
+                    "targetEnabled=${!targetWasDisabled} pauseStock=$pauseStock " +
+                    "approvedPausesOnly=$previouslyApprovedOnly pendingRecovery=${originalJournal.size}",
+            )
             try {
                 // A previous interrupted operation is always recoverable before another switch.
                 if (!ownHome || !pauseStock) restoreJournal(user)
@@ -150,6 +155,10 @@ internal class HomeLauncherManager(
                 if (!pauseStock) {
                     check(setHome.exitCode == 0) { setHome.output.take(300).ifBlank { app.getString(R.string.home_error_rejected) } }
                     val resolved = resolveHome(user)
+                    BetaDiagnostics.event(
+                        "Home resolved targetMatches=${resolved == target} " +
+                            "stockActive=${resolved?.packageName?.let { it in stockLaunchers } == true}",
+                    )
                     if (ownHome && resolved != null && resolved.packageName in stockLaunchers &&
                         isSystemPackage(resolved.packageName)
                     ) throw StockHomeStillActive(resolved)
@@ -182,10 +191,14 @@ internal class HomeLauncherManager(
                 // Skip rollback only when nothing was paused and the same Home is still active.
                 if (failure is StockHomeStillActive && originalJournal.isEmpty() &&
                     previous == failure.activeHome
-                ) throw failure
+                ) {
+                    BetaDiagnostics.event("Home recovery skipped: previous stock Home still active")
+                    throw failure
+                }
                 // Repair is bounded by the ADB client's timeouts, even when the UI was closed.
                 withContext(NonCancellable) {
                     HomeDiagnostics.record(app, "Home change failed; attempting recovery", failure)
+                    BetaDiagnostics.failure("Home change, starting recovery", failure)
                     val recovery = runCatching {
                         restoreJournal(user)
                         previous?.takeIf { it != target }?.let {
@@ -196,8 +209,10 @@ internal class HomeLauncherManager(
                     if (recovery.isFailure) {
                         // Keep the durable journal rather than claiming the stock apps were restored.
                         HomeDiagnostics.record(app, "Home recovery requires retry", recovery.exceptionOrNull())
+                        recovery.exceptionOrNull()?.let { BetaDiagnostics.failure("Home recovery", it) }
                     } else {
                         HomeDiagnostics.record(app, "Home recovery completed")
+                        BetaDiagnostics.event("Home recovery completed")
                         if (originalJournal.isEmpty()) writeJournal(emptyMap(), user)
                     }
                 }
@@ -230,7 +245,9 @@ internal class HomeLauncherManager(
         check(uid == app.applicationInfo.uid) { app.getString(R.string.home_error_user) }
     }
     private suspend fun verifyHome(target: ComponentName, user: Int) {
-        check(resolveHome(user) == target) { app.getString(R.string.home_error_rejected) }
+        val matches = resolveHome(user) == target
+        BetaDiagnostics.event("Home verification targetMatches=$matches")
+        check(matches) { app.getString(R.string.home_error_rejected) }
     }
     private suspend fun resolveHome(user: Int): ComponentName? =
         HomeCommands.resolvedComponent(checked(HomeCommands.resolveHome(user)).output)
@@ -242,10 +259,21 @@ internal class HomeLauncherManager(
     }
     private suspend fun shell(command: String): AdbShellResult {
         HomeDiagnostics.record(app, "ADB command: $command")
+        val step = when {
+            command.startsWith("cmd package set-home-activity ") -> "set-home"
+            command.startsWith("cmd package resolve-activity ") -> "resolve-home"
+            command.startsWith("am get-current-user") -> "read-current-user"
+            command.startsWith("pm list packages ") -> "verify-user"
+            command.startsWith("pm disable-user ") -> "pause-package"
+            command.startsWith("pm enable ") || command.startsWith("pm default-state ") -> "enable-package"
+            else -> "other"
+        }
+        BetaDiagnostics.event("Home ADB step=$step requested")
         val started = android.os.SystemClock.elapsedRealtime()
         val result = execute(command)
         val elapsed = android.os.SystemClock.elapsedRealtime() - started
         HomeDiagnostics.record(app, "ADB exit ${result.exitCode} after ${elapsed} ms: ${result.output}")
+        BetaDiagnostics.event("Home ADB step=$step exit=${result.exitCode} elapsedMs=$elapsed")
         return result
     }
 

@@ -30,7 +30,7 @@ internal suspend fun LauncherConfig.localWallpaperPhotos(context: Context): List
         photoFiles.filter { isSmbWallpaper(it) && Uri.parse(it).authority == profile?.id }.distinct()
     }
     else -> context.indexedWallpaperFileUris(photoFiles, photo = true) +
-        photoFiles.filter { it.startsWith("content://") }.distinct()
+        photoFiles.filter { it.startsWith("content://") || OnlineWallpapers.isSource(it) }.distinct()
 }
 
 internal suspend fun Context.wallpaperPhotoFolderSources(folder: String, profile: SmbProfile?): List<String> = when {
@@ -52,6 +52,7 @@ internal suspend fun <T> Context.withWallpaperPhotoFile(
     maxBytes: Long = MAX_PHOTO_BYTES,
     read: (File) -> T,
 ): T {
+    if (OnlineWallpapers.isSource(source)) return read(OnlineWallpapers.file(this, source))
     val staging = File.createTempFile("wallpaper", ".image", cacheDir)
     try {
         suspend fun copyPhoto(input: InputStream) {

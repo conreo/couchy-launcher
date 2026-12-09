@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
+    <string name="remote_edit_button">Rediģēt pogu</string>
+    <string name="remote_button_already_mapped">Šī poga jau ir piešķirta.</string>
+    <string name="cloud_auth_use_phone">Izmantot tālruņa numuru</string>
+    <string name="cloud_auth_phone_body">Ievadiet savu Telegram tālruņa numuru ar valsts kodu, sākot ar +.</string>
+    <string name="cloud_auth_code_body">Ievadiet Telegram nosūtīto pierakstīšanās kodu. Pārbaudiet Telegram ziņas savā tālrunī.</string>
+    <string name="cloud_auth_email_body">Lai apstiprinātu šo pierakstīšanos, Telegram ir nepieciešama e-pasta adrese.</string>
+    <string name="cloud_auth_email_code_body">Ievadiet apstiprinājuma kodu, ko Telegram nosūtīja uz jūsu e-pasta adresi.</string>
+    <string name="cloud_auth_entry_failed">Telegram nevarēja apstiprināt ievadītos datus. Pārbaudiet tos un mēģiniet vēlreiz.</string>
+    <string name="wallpaper_browse_internet">Pārlūkojiet internetu</string>
+    <string name="wallpaper_online_landscapes">Ainavas</string>
+    <string name="wallpaper_online_cityscapes">Pilsētas ainavas</string>
+    <string name="wallpaper_online_sunsets">Saulrieti</string>
+    <string name="wallpaper_online_clear">Notīrīt atlasi</string>
+    <string name="wallpaper_online_more">Ielādēt vairāk</string>
+    <string name="wallpaper_online_downloading">Notiek fotoattēlu lejupielāde…</string>
+    <string name="wallpaper_online_limit">Varat atlasīt līdz pat %1$d fotoattēliem.</string>
+    <string name="mood_night_views">Nakts skati</string>
+    <string name="mood_space">Kosmoss</string>
 </resources>

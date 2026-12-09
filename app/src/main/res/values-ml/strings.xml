@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
     <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
     <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
+    <string name="remote_edit_button">ബട്ടൺ എഡിറ്റ് ചെയ്യുക</string>
+    <string name="remote_button_already_mapped">ഈ ബട്ടൺ ഇതിനകം നിയോഗിച്ചിട്ടുണ്ട്.</string>
+    <string name="cloud_auth_use_phone">ഫോൺ നമ്പർ ഉപയോഗിക്കുക</string>
+    <string name="cloud_auth_phone_body">+ ചിഹ്നത്തിൽ തുടങ്ങി രാജ്യ കോഡ് ഉൾപ്പെടെ നിങ്ങളുടെ Telegram ഫോൺ നമ്പർ നൽകുക.</string>
+    <string name="cloud_auth_code_body">Telegram അയച്ച സൈൻ-ഇൻ കോഡ് നൽകുക. ഫോണിലെ Telegram സന്ദേശങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="cloud_auth_email_body">ഈ സൈൻ-ഇൻ സ്ഥിരീകരിക്കാൻ Telegram-ന് ഒരു ഇമെയിൽ വിലാസം ആവശ്യമാണ്.</string>
+    <string name="cloud_auth_email_code_body">നിങ്ങളുടെ ഇമെയിൽ വിലാസത്തിലേക്ക് Telegram അയച്ച സ്ഥിരീകരണ കോഡ് നൽകുക.</string>
+    <string name="cloud_auth_entry_failed">നൽകിയ വിവരം Telegram-ന് സ്ഥിരീകരിക്കാനായില്ല. അത് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="wallpaper_browse_internet">ഇൻ്റർനെറ്റ് ബ്രൗസ് ചെയ്യുക</string>
+    <string name="wallpaper_online_landscapes">ലാൻഡ്സ്കേപ്പുകൾ</string>
+    <string name="wallpaper_online_cityscapes">നഗരദൃശ്യങ്ങൾ</string>
+    <string name="wallpaper_online_sunsets">സൂര്യാസ്തമയം</string>
+    <string name="wallpaper_online_clear">തിരഞ്ഞെടുപ്പ് മായ്‌ക്കുക</string>
+    <string name="wallpaper_online_more">കൂടുതൽ ലോഡ് ചെയ്യുക</string>
+    <string name="wallpaper_online_downloading">ഫോട്ടോകൾ ഡൗൺലോഡ് ചെയ്യുന്നു...</string>
+    <string name="wallpaper_online_limit">നിങ്ങൾക്ക് %1$d ഫോട്ടോകൾ വരെ തിരഞ്ഞെടുക്കാം.</string>
+    <string name="mood_night_views">രാത്രി കാഴ്ചകൾ</string>
+    <string name="mood_space">സ്ഥലം</string>
 </resources>

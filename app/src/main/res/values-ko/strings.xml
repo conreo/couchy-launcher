@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">TV의 원래 런처로 돌아가기</string>
     <string name="wizard_fire_confirm_home">리모컨의 홈 버튼을 누르면 어떤 실행기가 열리나요?</string>
     <string name="wizard_fire_return_stock_help">TV의 원래 런처를 사용하려면 Home on Fire을 열고 Replace Home을 비활성화하세요.</string>
+    <string name="remote_edit_button">버튼 편집</string>
+    <string name="remote_button_already_mapped">이 버튼은 이미 할당되어 있습니다.</string>
+    <string name="cloud_auth_use_phone">전화번호 사용</string>
+    <string name="cloud_auth_phone_body">+ 기호와 국가 코드를 포함한 Telegram 전화번호를 입력하세요.</string>
+    <string name="cloud_auth_code_body">Telegram에서 보낸 로그인 코드를 입력하세요. 휴대전화의 Telegram 메시지를 확인하세요.</string>
+    <string name="cloud_auth_email_body">이 로그인을 확인하려면 Telegram에 이메일 주소가 필요합니다.</string>
+    <string name="cloud_auth_email_code_body">Telegram에서 이메일 주소로 보낸 인증 코드를 입력하세요.</string>
+    <string name="cloud_auth_entry_failed">Telegram에서 입력 내용을 확인하지 못했습니다. 내용을 확인하고 다시 시도하세요.</string>
+    <string name="wallpaper_browse_internet">인터넷 검색</string>
+    <string name="wallpaper_online_landscapes">풍경</string>
+    <string name="wallpaper_online_cityscapes">도시 풍경</string>
+    <string name="wallpaper_online_sunsets">일몰</string>
+    <string name="wallpaper_online_clear">선택 취소</string>
+    <string name="wallpaper_online_more">더 로드하기</string>
+    <string name="wallpaper_online_downloading">사진 다운로드 중…</string>
+    <string name="wallpaper_online_limit">최대 %1$d 사진까지 선택할 수 있습니다.</string>
+    <string name="mood_night_views">야경</string>
+    <string name="mood_space">공간</string>
 </resources>

@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Върнете се към оригиналния стартер на телевизора</string>
     <string name="wizard_fire_confirm_home">Кой стартер се отваря, когато натиснете бутона Home на дистанционното?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и деактивирайте Replace Home, за да използвате оригиналния стартер на телевизора.</string>
+    <string name="remote_edit_button">Редактиране на бутон</string>
+    <string name="remote_button_already_mapped">Този бутон вече е присвоен.</string>
+    <string name="cloud_auth_use_phone">Използване на телефонен номер</string>
+    <string name="cloud_auth_phone_body">Въведете телефонния си номер в Telegram с кода на държавата, започвайки с +.</string>
+    <string name="cloud_auth_code_body">Въведете кода за вход, изпратен от Telegram. Проверете съобщенията си в Telegram на телефона.</string>
+    <string name="cloud_auth_email_body">Telegram изисква имейл адрес, за да потвърди това влизане.</string>
+    <string name="cloud_auth_email_code_body">Въведете кода за потвърждение, изпратен от Telegram на имейл адреса ви.</string>
+    <string name="cloud_auth_entry_failed">Telegram не можа да потвърди въведеното. Проверете го и опитайте отново.</string>
+    <string name="wallpaper_browse_internet">Разгледайте интернет</string>
+    <string name="wallpaper_online_landscapes">Пейзажи</string>
+    <string name="wallpaper_online_cityscapes">Градски пейзажи</string>
+    <string name="wallpaper_online_sunsets">залези</string>
+    <string name="wallpaper_online_clear">Изчистване на селекцията</string>
+    <string name="wallpaper_online_more">Заредете повече</string>
+    <string name="wallpaper_online_downloading">Снимките се изтеглят...</string>
+    <string name="wallpaper_online_limit">Можете да изберете до %1$d снимки.</string>
+    <string name="mood_night_views">Нощни гледки</string>
+    <string name="mood_space">пространство</string>
 </resources>

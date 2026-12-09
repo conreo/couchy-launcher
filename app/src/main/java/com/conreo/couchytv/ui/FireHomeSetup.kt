@@ -70,6 +70,15 @@ internal fun FireHomeSetup(
     var busy by remember { mutableStateOf(false) }
     var message by rememberSaveable { mutableStateOf<Int?>(null) }
 
+    val collectDiagnostics = BetaDiagnostics.enabled
+    LaunchedEffect(collectDiagnostics, installed, accessible, granted, active, oldService) {
+        if (collectDiagnostics) {
+            BetaDiagnostics.event(
+                "Fire Home readiness companionInstalled=$installed accessibilityEnabled=$accessible " +
+                    "permissionGranted=$granted couchyHomeActive=$active previousService=$oldService",
+            )
+        }
+    }
     LaunchedEffect(context, lifecycle) {
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             while (true) {
@@ -87,7 +96,10 @@ internal fun FireHomeSetup(
         message = null
         scope.launch {
             try {
-                if (withContext(Dispatchers.IO) { FireHome.setActive(context, true) }) onDone()
+                BetaDiagnostics.event("Fire Home activation requested")
+                val activated = withContext(Dispatchers.IO) { FireHome.setActive(context, true) }
+                BetaDiagnostics.event("Fire Home activation accepted=$activated")
+                if (activated) onDone()
                 else message = R.string.fire_companion_enable_failed
             } finally { busy = false }
         }
@@ -112,8 +124,11 @@ internal fun FireHomeSetup(
             granting = busy,
             message = message,
             onConfirm = {
-                if (FireHome.hasGrant(context) || remoteAccessibilityEnabled(context)) {
-                    granted = FireHome.hasGrant(context)
+                val hasGrant = FireHome.hasGrant(context)
+                val ready = hasGrant || remoteAccessibilityEnabled(context)
+                BetaDiagnostics.event("Fire Home phone step confirmed permissionGranted=$hasGrant ready=$ready")
+                if (ready) {
+                    granted = hasGrant
                     phoneStep = false
                     adbSetup = false
                     message = null

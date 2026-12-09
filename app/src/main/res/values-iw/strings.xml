@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
     <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
     <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
+    <string name="remote_edit_button">עריכת כפתור</string>
+    <string name="remote_button_already_mapped">הכפתור הזה כבר ממופה.</string>
+    <string name="cloud_auth_use_phone">שימוש במספר טלפון</string>
+    <string name="cloud_auth_phone_body">יש להזין את מספר הטלפון של חשבון Telegram עם קידומת המדינה, שמתחילה בסימן +.</string>
+    <string name="cloud_auth_code_body">יש להזין את קוד הכניסה שהתקבל מ-Telegram. אפשר למצוא אותו בהודעות Telegram בטלפון.</string>
+    <string name="cloud_auth_email_body">כדי לאמת את הכניסה, Telegram דורש כתובת דוא״ל.</string>
+    <string name="cloud_auth_email_code_body">יש להזין את קוד האימות ש-Telegram שלח לכתובת הדוא״ל שלך.</string>
+    <string name="cloud_auth_entry_failed">Telegram לא הצליח לאמת את הפרט שהוזן. יש לבדוק אותו ולנסות שוב.</string>
+    <string name="wallpaper_browse_internet">עיון באינטרנט</string>
+    <string name="wallpaper_online_landscapes">נופים</string>
+    <string name="wallpaper_online_cityscapes">נופים עירוניים</string>
+    <string name="wallpaper_online_sunsets">שקיעות</string>
+    <string name="wallpaper_online_clear">ניקוי הבחירה</string>
+    <string name="wallpaper_online_more">טעינת תמונות נוספות</string>
+    <string name="wallpaper_online_downloading">מוריד תמונות…</string>
+    <string name="wallpaper_online_limit">אפשר לבחור עד %1$d תמונות.</string>
+    <string name="mood_night_views">נופי לילה</string>
+    <string name="mood_space">חלל</string>
 </resources>

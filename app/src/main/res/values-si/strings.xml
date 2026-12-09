@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">රූපවාහිනියේ මුල් දියත් කිරීම වෙත ආපසු යන්න</string>
     <string name="wizard_fire_confirm_home">ඔබ දුරස්ථ පාලකයේ මුල් පිටුව බොත්තම එබූ විට විවෘත වන්නේ කුමන දියත් කිරීමද?</string>
     <string name="wizard_fire_return_stock_help">රූපවාහිනියේ මුල් දියත් කිරීම භාවිත කිරීමට Home on Fire විවෘත කර Replace Home අබල කරන්න.</string>
+    <string name="remote_edit_button">බොත්තම සංස්කරණය කරන්න</string>
+    <string name="remote_button_already_mapped">මෙම බොත්තම දැනටමත් පවරා ඇත.</string>
+    <string name="cloud_auth_use_phone">දුරකථන අංකය භාවිත කරන්න</string>
+    <string name="cloud_auth_phone_body">+ ලකුණෙන් ආරම්භ කර රටේ කේතය සමඟ ඔබේ Telegram දුරකථන අංකය ඇතුළත් කරන්න.</string>
+    <string name="cloud_auth_code_body">Telegram එවූ පිවිසුම් කේතය ඇතුළත් කරන්න. ඔබේ දුරකථනයේ Telegram පණිවිඩ බලන්න.</string>
+    <string name="cloud_auth_email_body">මෙම පිවිසුම තහවුරු කිරීමට Telegram වෙත ඊමේල් ලිපිනයක් අවශ්‍යයි.</string>
+    <string name="cloud_auth_email_code_body">Telegram ඔබේ ඊමේල් ලිපිනයට එවූ තහවුරු කිරීමේ කේතය ඇතුළත් කරන්න.</string>
+    <string name="cloud_auth_entry_failed">ඇතුළත් කළ තොරතුර Telegram හට තහවුරු කළ නොහැකි විය. එය පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="wallpaper_browse_internet">අන්තර්ජාලය පිරික්සන්න</string>
+    <string name="wallpaper_online_landscapes">භූ දර්ශන</string>
+    <string name="wallpaper_online_cityscapes">නගර දර්ශන</string>
+    <string name="wallpaper_online_sunsets">හිරු බැස යෑම</string>
+    <string name="wallpaper_online_clear">පැහැදිලි තේරීම</string>
+    <string name="wallpaper_online_more">වැඩිපුර පටවන්න</string>
+    <string name="wallpaper_online_downloading">ඡායාරූප බාගත කරමින්...</string>
+    <string name="wallpaper_online_limit">ඔබට %1$d ඡායාරූප දක්වා තේරිය හැක.</string>
+    <string name="mood_night_views">රාත්රී දසුන්</string>
+    <string name="mood_space">අවකාශය</string>
 </resources>

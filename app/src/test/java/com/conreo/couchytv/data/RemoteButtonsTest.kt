@@ -70,6 +70,27 @@ class RemoteButtonsTest {
     }
 
     @Test
+    fun restoredMappingCanMoveToAnotherRemoteWithoutChangingItsActions() {
+        val oldButton = RemoteButton(vendor = true, device = "old remote", code = 398)
+        val newButton = RemoteButton(device = "new remote", code = KeyEvent.KEYCODE_PROG_RED)
+        val otherButton = RemoteButton(device = "new remote", code = KeyEvent.KEYCODE_PROG_BLUE)
+        val mapping = RemoteMapping(button = oldButton, name = "Favorites")
+            .withAssignment(RemotePressType.Single, RemoteAssignment(RemoteAction.Mood, moodQuery = "ocean waves"))
+            .withAssignment(RemotePressType.Double, RemoteAssignment(RemoteAction.App, app = "com.example.tv"))
+            .withAssignment(RemotePressType.Long, RemoteAssignment(RemoteAction.AndroidActions, systemAction = RemoteSystemAction.TvInputs))
+        val other = RemoteMapping(button = otherButton, name = "Blue")
+        val settings = RemoteButtonSettings(enabled = true, vendorAdb = true, mappings = listOf(other, mapping))
+        val config = ConfigBackup.decode("""{"categories":[{"id":"apps","name":"Apps"}]}""")
+        val restored = ConfigBackup.decode(ConfigBackup.encode(config.copy(remoteButtons = settings))).remoteButtons
+
+        assertNull(restored.withReplacementButton(oldButton, otherButton))
+        assertEquals(restored, restored.withReplacementButton(oldButton, oldButton))
+        val edited = requireNotNull(restored.withReplacementButton(oldButton, newButton))
+        assertEquals(restored.copy(mappings = listOf(other, mapping.copy(button = newButton))), edited)
+        assertEquals(edited, ConfigBackup.decode(ConfigBackup.encode(config.copy(remoteButtons = edited))).remoteButtons)
+    }
+
+    @Test
     fun singleClickWaitsOnlyWhenDoubleClickIsAssignedAndLongPressTakesPrecedence() {
         val existing = RemoteMapping(RemoteButton(true, "raw remote", 398), RemoteAction.Mood)
         assertEquals(RemotePressType.Single, existing.releaseType(100, 500, secondClick = false))

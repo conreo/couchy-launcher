@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
     <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
+    <string name="remote_edit_button">Rediger knapp</string>
+    <string name="remote_button_already_mapped">Denne knappen er allerede tilordnet.</string>
+    <string name="cloud_auth_use_phone">Bruk telefonnummer</string>
+    <string name="cloud_auth_phone_body">Skriv inn Telegram-telefonnummeret ditt med landskode, med + først.</string>
+    <string name="cloud_auth_code_body">Skriv inn innloggingskoden Telegram sendte deg. Sjekk Telegram-meldingene på telefonen.</string>
+    <string name="cloud_auth_email_body">Telegram krever en e-postadresse for å bekrefte denne innloggingen.</string>
+    <string name="cloud_auth_email_code_body">Skriv inn bekreftelseskoden Telegram sendte til e-postadressen din.</string>
+    <string name="cloud_auth_entry_failed">Telegram kunne ikke bekrefte det du skrev inn. Sjekk det og prøv igjen.</string>
+    <string name="wallpaper_browse_internet">Surf på internett</string>
+    <string name="wallpaper_online_landscapes">Landskap</string>
+    <string name="wallpaper_online_cityscapes">Bylandskap</string>
+    <string name="wallpaper_online_sunsets">Solnedganger</string>
+    <string name="wallpaper_online_clear">Fjern valg</string>
+    <string name="wallpaper_online_more">Last inn mer</string>
+    <string name="wallpaper_online_downloading">Laster ned bilder …</string>
+    <string name="wallpaper_online_limit">Du kan velge opptil %1$d-bilder.</string>
+    <string name="mood_night_views">Utsikt om natten</string>
+    <string name="mood_space">Plass</string>
 </resources>

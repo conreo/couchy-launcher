@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Поверніться до оригінальної панелі запуску телевізора</string>
     <string name="wizard_fire_confirm_home">Яка панель запуску відкривається, коли ви натискаєте кнопку «Додому» на пульті?</string>
     <string name="wizard_fire_return_stock_help">Відкрийте Home on Fire і вимкніть Replace Home, щоб використовувати оригінальну програму запуску телевізора.</string>
+    <string name="remote_edit_button">Редагувати кнопку</string>
+    <string name="remote_button_already_mapped">Цю кнопку вже призначено.</string>
+    <string name="cloud_auth_use_phone">Використати номер телефону</string>
+    <string name="cloud_auth_phone_body">Введіть номер телефону для Telegram із кодом країни, починаючи зі знака +.</string>
+    <string name="cloud_auth_code_body">Введіть код входу, який надіслав Telegram. Перевірте повідомлення в Telegram на телефоні.</string>
+    <string name="cloud_auth_email_body">Для підтвердження цього входу Telegram потрібна адреса електронної пошти.</string>
+    <string name="cloud_auth_email_code_body">Введіть код підтвердження, який Telegram надіслав на вашу електронну адресу.</string>
+    <string name="cloud_auth_entry_failed">Telegram не вдалося перевірити введені дані. Перевірте їх і спробуйте ще раз.</string>
+    <string name="wallpaper_browse_internet">Перегляньте Інтернет</string>
+    <string name="wallpaper_online_landscapes">Пейзажі</string>
+    <string name="wallpaper_online_cityscapes">Міські пейзажі</string>
+    <string name="wallpaper_online_sunsets">Захід сонця</string>
+    <string name="wallpaper_online_clear">Очистити вибір</string>
+    <string name="wallpaper_online_more">Завантажте більше</string>
+    <string name="wallpaper_online_downloading">Завантаження фотографій…</string>
+    <string name="wallpaper_online_limit">Ви можете вибрати до %1$d фотографій.</string>
+    <string name="mood_night_views">Нічні види</string>
+    <string name="mood_space">Простір</string>
 </resources>

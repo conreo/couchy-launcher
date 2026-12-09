@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
     <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
+    <string name="remote_edit_button">Düyməni redaktə et</string>
+    <string name="remote_button_already_mapped">Bu düymə artıq təyin edilib.</string>
+    <string name="cloud_auth_use_phone">Telefon nömrəsindən istifadə et</string>
+    <string name="cloud_auth_phone_body">Telegram telefon nömrənizi ölkə kodu ilə birlikdə, + işarəsi ilə başlayaraq daxil edin.</string>
+    <string name="cloud_auth_code_body">Telegram-ın göndərdiyi giriş kodunu daxil edin. Telefonunuzdakı Telegram mesajlarını yoxlayın.</string>
+    <string name="cloud_auth_email_body">Telegram bu girişi təsdiqləmək üçün e-poçt ünvanı tələb edir.</string>
+    <string name="cloud_auth_email_code_body">Telegram-ın e-poçt ünvanınıza göndərdiyi təsdiq kodunu daxil edin.</string>
+    <string name="cloud_auth_entry_failed">Telegram daxil etdiyiniz məlumatı təsdiqləyə bilmədi. Onu yoxlayıb yenidən cəhd edin.</string>
+    <string name="wallpaper_browse_internet">İnternetə göz atın</string>
+    <string name="wallpaper_online_landscapes">Mənzərələr</string>
+    <string name="wallpaper_online_cityscapes">Şəhər mənzərələri</string>
+    <string name="wallpaper_online_sunsets">Gün batımları</string>
+    <string name="wallpaper_online_clear">Seçimi təmizləyin</string>
+    <string name="wallpaper_online_more">Daha çox yükləyin</string>
+    <string name="wallpaper_online_downloading">Fotolar endirilir...</string>
+    <string name="wallpaper_online_limit">Siz %1$d-ə qədər fotoşəkil seçə bilərsiniz.</string>
+    <string name="mood_night_views">Gecə mənzərələri</string>
+    <string name="mood_space">Kosmos</string>
 </resources>

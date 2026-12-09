@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
+    <string name="remote_edit_button">Gyara maɓalli</string>
+    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
+    <string name="cloud_auth_use_phone">Yi amfani da lambar waya</string>
+    <string name="cloud_auth_phone_body">Shigar da lambar wayarka ta Telegram tare da lambar ƙasa, daga alamar +.</string>
+    <string name="cloud_auth_code_body">Shigar da lambar shiga da Telegram ya aiko. Duba saƙonnin Telegram a wayarka.</string>
+    <string name="cloud_auth_email_body">Telegram na buƙatar adireshin imel don tabbatar da wannan shiga.</string>
+    <string name="cloud_auth_email_code_body">Shigar da lambar tabbatarwa da Telegram ya aika zuwa adireshin imel ɗinka.</string>
+    <string name="cloud_auth_entry_failed">Telegram ya kasa tabbatar da bayanan da ka shigar. Duba su ka sake gwadawa.</string>
+    <string name="wallpaper_browse_internet">Shiga intanet</string>
+    <string name="wallpaper_online_landscapes">shimfidar wuri</string>
+    <string name="wallpaper_online_cityscapes">Yanayin birni</string>
+    <string name="wallpaper_online_sunsets">Faɗuwar rana</string>
+    <string name="wallpaper_online_clear">Share zaɓi</string>
+    <string name="wallpaper_online_more">Ƙara ƙarin</string>
+    <string name="wallpaper_online_downloading">Ana sauke hotuna…</string>
+    <string name="wallpaper_online_limit">Kuna iya zaɓar hotuna har zuwa %1$d.</string>
+    <string name="mood_night_views">Ra\'ayin dare</string>
+    <string name="mood_space">sarari</string>
 </resources>

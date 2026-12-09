@@ -100,6 +100,7 @@ import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
 import com.conreo.couchytv.MainActivity
 import com.conreo.couchytv.R
+import com.conreo.couchytv.data.OnlineWallpapers
 import com.conreo.couchytv.data.UpdateWizardRequest
 import com.conreo.couchytv.data.MoodVideoSearch
 import com.conreo.couchytv.data.RemoteAction
@@ -928,7 +929,12 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     for (photo in ordered) {
                         val next = try {
                             withContext(Dispatchers.IO) {
-                                context.withWallpaperPhotoFile(photo, config.smbSetup, read = ::decodeWallpaperPhoto)
+                                val maxEdge = if (OnlineWallpapers.isSource(photo)) {
+                                    context.resources.displayMetrics.widthPixels.coerceIn(1920, 3840)
+                                } else 1280
+                                context.withWallpaperPhotoFile(photo, config.smbSetup) { file ->
+                                    decodeWallpaperPhoto(file, maxEdge)
+                                }
                             }
                         } catch (cancelled: kotlinx.coroutines.CancellationException) {
                             throw cancelled
@@ -2927,9 +2933,9 @@ private fun LoadingScreen() {
     }
 }
 
-private fun decodeWallpaperPhoto(file: File): Pair<ImageBitmap?, ImageBitmap?> {
+private fun decodeWallpaperPhoto(file: File, maxEdge: Int = 1280): Pair<ImageBitmap?, ImageBitmap?> {
     if (!file.isFile) return null to null
-    val sharp = decodeDownsampled(file, maxEdge = 1280)?.also { it.prepareToDraw() }?.asImageBitmap()
+    val sharp = decodeDownsampled(file, maxEdge = maxEdge)?.also { it.prepareToDraw() }?.asImageBitmap()
     val blurred = if (sharp != null) decodeDownsampled(file, maxEdge = 96)
         ?.also { it.prepareToDraw() }?.asImageBitmap() else null
     return sharp to blurred

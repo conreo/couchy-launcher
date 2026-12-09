@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
     <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
     <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
+    <string name="remote_edit_button">Товчлуур засах</string>
+    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
+    <string name="cloud_auth_use_phone">Утасны дугаар ашиглах</string>
+    <string name="cloud_auth_phone_body">Telegram-ын утасны дугаараа улсын кодтой нь + тэмдгээр эхлүүлэн оруулна уу.</string>
+    <string name="cloud_auth_code_body">Telegram-аас илгээсэн нэвтрэх кодыг оруулна уу. Утасныхаа Telegram зурвасыг шалгана уу.</string>
+    <string name="cloud_auth_email_body">Энэ нэвтрэлтийг баталгаажуулахын тулд Telegram-д цахим шуудангийн хаяг шаардлагатай.</string>
+    <string name="cloud_auth_email_code_body">Telegram-аас таны цахим шуудангийн хаяг руу илгээсэн баталгаажуулах кодыг оруулна уу.</string>
+    <string name="cloud_auth_entry_failed">Telegram оруулсан мэдээллийг баталгаажуулж чадсангүй. Шалгаад дахин оролдоно уу.</string>
+    <string name="wallpaper_browse_internet">Интернет үзэх</string>
+    <string name="wallpaper_online_landscapes">Ландшафтууд</string>
+    <string name="wallpaper_online_cityscapes">Хотын үзэмж</string>
+    <string name="wallpaper_online_sunsets">Нар жаргах</string>
+    <string name="wallpaper_online_clear">Сонголтыг арилгах</string>
+    <string name="wallpaper_online_more">Илүү их ачаална уу</string>
+    <string name="wallpaper_online_downloading">Зураг татаж байна...</string>
+    <string name="wallpaper_online_limit">Та %1$d хүртэлх зургийг сонгох боломжтой.</string>
+    <string name="mood_night_views">Шөнийн үзэл бодол</string>
+    <string name="mood_space">Орон зай</string>
 </resources>

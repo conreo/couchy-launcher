@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
+    <string name="remote_edit_button">Edit butang</string>
+    <string name="remote_button_already_mapped">Butang ini sudah diperuntukkan.</string>
+    <string name="cloud_auth_use_phone">Guna nombor telefon</string>
+    <string name="cloud_auth_phone_body">Masukkan nombor telefon Telegram anda bersama kod negara, bermula dengan +.</string>
+    <string name="cloud_auth_code_body">Masukkan kod log masuk yang dihantar oleh Telegram. Semak mesej Telegram pada telefon anda.</string>
+    <string name="cloud_auth_email_body">Telegram memerlukan alamat e-mel untuk mengesahkan log masuk ini.</string>
+    <string name="cloud_auth_email_code_body">Masukkan kod pengesahan yang dihantar oleh Telegram ke alamat e-mel anda.</string>
+    <string name="cloud_auth_entry_failed">Telegram tidak dapat mengesahkan maklumat yang dimasukkan. Semak dan cuba lagi.</string>
+    <string name="wallpaper_browse_internet">Layari internet</string>
+    <string name="wallpaper_online_landscapes">Landskap</string>
+    <string name="wallpaper_online_cityscapes">Pemandangan bandar</string>
+    <string name="wallpaper_online_sunsets">Matahari terbenam</string>
+    <string name="wallpaper_online_clear">Kosongkan pilihan</string>
+    <string name="wallpaper_online_more">Muatkan lagi</string>
+    <string name="wallpaper_online_downloading">Memuat turun foto…</string>
+    <string name="wallpaper_online_limit">Anda boleh memilih sehingga %1$d foto.</string>
+    <string name="mood_night_views">Pemandangan malam</string>
+    <string name="mood_space">Angkasa</string>
 </resources>

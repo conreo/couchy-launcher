@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
+    <string name="remote_edit_button">ボタンを編集</string>
+    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
+    <string name="cloud_auth_use_phone">電話番号を使う</string>
+    <string name="cloud_auth_phone_body">Telegram に登録した電話番号を、+ で始まる国番号付きで入力してください。</string>
+    <string name="cloud_auth_code_body">Telegram から届いたログインコードを入力してください。スマートフォンで Telegram のメッセージを確認してください。</string>
+    <string name="cloud_auth_email_body">このログインを確認するには、Telegram にメールアドレスを入力する必要があります。</string>
+    <string name="cloud_auth_email_code_body">Telegram からメールで届いた確認コードを入力してください。</string>
+    <string name="cloud_auth_entry_failed">Telegram で入力内容を確認できませんでした。入力内容を確認して、もう一度お試しください。</string>
+    <string name="wallpaper_browse_internet">インターネットを閲覧する</string>
+    <string name="wallpaper_online_landscapes">風景</string>
+    <string name="wallpaper_online_cityscapes">都市景観</string>
+    <string name="wallpaper_online_sunsets">夕日</string>
+    <string name="wallpaper_online_clear">選択をクリア</string>
+    <string name="wallpaper_online_more">さらにロードする</string>
+    <string name="wallpaper_online_downloading">写真をダウンロード中…</string>
+    <string name="wallpaper_online_limit">最大 %1$d 枚の写真を選択できます。</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">宇宙</string>
 </resources>

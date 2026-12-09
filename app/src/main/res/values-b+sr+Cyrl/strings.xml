@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Вратите се на оригинални покретач телевизора</string>
     <string name="wizard_fire_confirm_home">Који покретач се отвара када притиснете дугме Хоме на даљинском?</string>
     <string name="wizard_fire_return_stock_help">Отворите Home on Fire и онемогућите Replace Home да бисте користили оригинални покретач телевизора.</string>
+    <string name="remote_edit_button">Уреди дугме</string>
+    <string name="remote_button_already_mapped">Ово дугме је већ додељено.</string>
+    <string name="cloud_auth_use_phone">Користи број телефона</string>
+    <string name="cloud_auth_phone_body">Унесите број телефона за Telegram са позивним бројем државе, почевши од знака +.</string>
+    <string name="cloud_auth_code_body">Унесите код за пријаву који вам је послао Telegram. Проверите поруке у Telegram-у на телефону.</string>
+    <string name="cloud_auth_email_body">Telegram захтева адресу е-поште за потврду ове пријаве.</string>
+    <string name="cloud_auth_email_code_body">Унесите код за потврду који је Telegram послао на вашу адресу е-поште.</string>
+    <string name="cloud_auth_entry_failed">Telegram није могао да провери унете податке. Проверите их и покушајте поново.</string>
+    <string name="wallpaper_browse_internet">Претражујте интернет</string>
+    <string name="wallpaper_online_landscapes">Пејзажи</string>
+    <string name="wallpaper_online_cityscapes">Цитисцапес</string>
+    <string name="wallpaper_online_sunsets">Заласци сунца</string>
+    <string name="wallpaper_online_clear">Обриши избор</string>
+    <string name="wallpaper_online_more">Учитај више</string>
+    <string name="wallpaper_online_downloading">Преузимање фотографија…</string>
+    <string name="wallpaper_online_limit">Можете одабрати највише %1$d фотографија.</string>
+    <string name="mood_night_views">Ноћни погледи</string>
+    <string name="mood_space">Спаце</string>
 </resources>

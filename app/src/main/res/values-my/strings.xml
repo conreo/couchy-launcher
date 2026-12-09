@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
     <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
     <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
+    <string name="remote_edit_button">ခလုတ်ကို တည်းဖြတ်ရန်</string>
+    <string name="remote_button_already_mapped">ဤခလုတ်ကို သတ်မှတ်ထားပြီးဖြစ်သည်။</string>
+    <string name="cloud_auth_use_phone">ဖုန်းနံပါတ် အသုံးပြုရန်</string>
+    <string name="cloud_auth_phone_body">+ သင်္ကေတဖြင့် စတင်ပြီး နိုင်ငံကုဒ်နှင့်အတူ သင့် Telegram ဖုန်းနံပါတ်ကို ထည့်ပါ။</string>
+    <string name="cloud_auth_code_body">Telegram ပေးပို့သော အကောင့်ဝင်ကုဒ်ကို ထည့်ပါ။ သင့်ဖုန်းရှိ Telegram မက်ဆေ့ချ်များကို စစ်ဆေးပါ။</string>
+    <string name="cloud_auth_email_body">ဤအကောင့်ဝင်မှုကို အတည်ပြုရန် Telegram က အီးမေးလ်လိပ်စာ လိုအပ်သည်။</string>
+    <string name="cloud_auth_email_code_body">သင့်အီးမေးလ်လိပ်စာသို့ Telegram ပေးပို့သည့် အတည်ပြုကုဒ်ကို ထည့်ပါ။</string>
+    <string name="cloud_auth_entry_failed">ထည့်သွင်းထားသည့် အချက်အလက်ကို Telegram က အတည်မပြုနိုင်ပါ။ စစ်ဆေးပြီး ထပ်ကြိုးစားပါ။</string>
+    <string name="wallpaper_browse_internet">အင်တာနက်ကိုရှာဖွေပါ။</string>
+    <string name="wallpaper_online_landscapes">ရှုခင်းများ</string>
+    <string name="wallpaper_online_cityscapes">မြို့ရှုခင်းများ</string>
+    <string name="wallpaper_online_sunsets">နေဝင်ချိန်</string>
+    <string name="wallpaper_online_clear">ရွေးချယ်မှုကို ရှင်းလင်းပါ။</string>
+    <string name="wallpaper_online_more">ပိုတင်ပါ။</string>
+    <string name="wallpaper_online_downloading">ဓာတ်ပုံများကို ဒေါင်းလုဒ်လုပ်နေသည်…</string>
+    <string name="wallpaper_online_limit">သင်သည် %1$d ဓာတ်ပုံများအထိ ရွေးချယ်နိုင်သည်။</string>
+    <string name="mood_night_views">ညမြင်ကွင်းများ</string>
+    <string name="mood_space">အာကာသ</string>
 </resources>

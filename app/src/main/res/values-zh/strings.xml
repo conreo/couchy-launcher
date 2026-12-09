@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">返回电视原来的启动器</string>
     <string name="wizard_fire_confirm_home">当您按下遥控器上的“主页”按钮时会打开哪个启动器？</string>
     <string name="wizard_fire_return_stock_help">打开Home on Fire并禁用Replace Home以使用电视的原始启动器。</string>
+    <string name="remote_edit_button">编辑按键</string>
+    <string name="remote_button_already_mapped">此按键已分配。</string>
+    <string name="cloud_auth_use_phone">使用手机号码</string>
+    <string name="cloud_auth_phone_body">输入 Telegram 的手机号码和国家或地区代码，以 + 开头。</string>
+    <string name="cloud_auth_code_body">输入 Telegram 发送的登录验证码。请在手机上的 Telegram 中查看消息。</string>
+    <string name="cloud_auth_email_body">Telegram 需要电子邮箱地址来验证本次登录。</string>
+    <string name="cloud_auth_email_code_body">输入 Telegram 发送到你邮箱的验证码。</string>
+    <string name="cloud_auth_entry_failed">Telegram 无法验证此输入。请检查后重试。</string>
+    <string name="wallpaper_browse_internet">浏览互联网</string>
+    <string name="wallpaper_online_landscapes">风景</string>
+    <string name="wallpaper_online_cityscapes">城市风光</string>
+    <string name="wallpaper_online_sunsets">日落</string>
+    <string name="wallpaper_online_clear">清除选择</string>
+    <string name="wallpaper_online_more">加载更多</string>
+    <string name="wallpaper_online_downloading">正在下载照片...</string>
+    <string name="wallpaper_online_limit">您最多可以选择 %1$d 张照片。</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">太空</string>
 </resources>

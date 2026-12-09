@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
     <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
     <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
+    <string name="remote_edit_button">تڼۍ سمول</string>
+    <string name="remote_button_already_mapped">دا تڼۍ لا دمخه ټاکل شوې ده.</string>
+    <string name="cloud_auth_use_phone">د تلیفون شمېره وکاروئ</string>
+    <string name="cloud_auth_phone_body">د خپل Telegram تلیفون شمېره د هېواد له کوډ سره ولیکئ او له + نښې یې پیل کړئ.</string>
+    <string name="cloud_auth_code_body">هغه د ننوتلو کوډ ولیکئ چې Telegram درلېږلی دی. په خپل تلیفون کې د Telegram پیغامونه وګورئ.</string>
+    <string name="cloud_auth_email_body">Telegram د دې ننوتلو د تایید لپاره برېښنالیک پتې ته اړتیا لري.</string>
+    <string name="cloud_auth_email_code_body">هغه د تایید کوډ ولیکئ چې Telegram ستاسو برېښنالیک پتې ته لېږلی دی.</string>
+    <string name="cloud_auth_entry_failed">Telegram داخل شوي معلومات تایید نه کړای شول. ویې ګورئ او بیا هڅه وکړئ.</string>
+    <string name="wallpaper_browse_internet">انټرنیټ وپلټئ</string>
+    <string name="wallpaper_online_landscapes">منظرې</string>
+    <string name="wallpaper_online_cityscapes">د ښار منظرې</string>
+    <string name="wallpaper_online_sunsets">لمرونه</string>
+    <string name="wallpaper_online_clear">روښانه انتخاب</string>
+    <string name="wallpaper_online_more">نور پورته کړئ</string>
+    <string name="wallpaper_online_downloading">عکسونه کښته کول…</string>
+    <string name="wallpaper_online_limit">تاسو کولی شئ تر %1$d عکسونه وټاکئ.</string>
+    <string name="mood_night_views">د شپې لیدونه</string>
+    <string name="mood_space">فضا</string>
 </resources>

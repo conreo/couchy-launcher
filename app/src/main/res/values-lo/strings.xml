@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
     <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
     <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
+    <string name="remote_edit_button">ແກ້ໄຂປຸ່ມ</string>
+    <string name="remote_button_already_mapped">ປຸ່ມນີ້ຖືກກຳນົດແລ້ວ.</string>
+    <string name="cloud_auth_use_phone">ໃຊ້ເບີໂທລະສັບ</string>
+    <string name="cloud_auth_phone_body">ປ້ອນເບີໂທລະສັບ Telegram ພ້ອມລະຫັດປະເທດ ໂດຍເລີ່ມດ້ວຍ +.</string>
+    <string name="cloud_auth_code_body">ປ້ອນລະຫັດເຂົ້າລະບົບທີ່ Telegram ສົ່ງມາ. ກວດເບິ່ງຂໍ້ຄວາມ Telegram ໃນໂທລະສັບຂອງທ່ານ.</string>
+    <string name="cloud_auth_email_body">Telegram ຕ້ອງການອີເມວເພື່ອຢືນຢັນການເຂົ້າລະບົບນີ້.</string>
+    <string name="cloud_auth_email_code_body">ປ້ອນລະຫັດຢືນຢັນທີ່ Telegram ສົ່ງໄປຫາອີເມວຂອງທ່ານ.</string>
+    <string name="cloud_auth_entry_failed">Telegram ຢືນຢັນຂໍ້ມູນທີ່ປ້ອນບໍ່ໄດ້. ກວດເບິ່ງແລ້ວລອງໃໝ່.</string>
+    <string name="wallpaper_browse_internet">ຄົ້ນຫາອິນເຕີເນັດ</string>
+    <string name="wallpaper_online_landscapes">ພູມສັນຖານ</string>
+    <string name="wallpaper_online_cityscapes">ທັດສະນີຍະພາບຂອງເມືອງ</string>
+    <string name="wallpaper_online_sunsets">ຕາເວັນຕົກ</string>
+    <string name="wallpaper_online_clear">ລຶບການເລືອກ</string>
+    <string name="wallpaper_online_more">ໂຫຼດເພີ່ມເຕີມ</string>
+    <string name="wallpaper_online_downloading">ກຳລັງດາວໂຫຼດຮູບ…</string>
+    <string name="wallpaper_online_limit">ທ່ານສາມາດເລືອກໄດ້ເຖິງຮູບ %1$d.</string>
+    <string name="mood_night_views">ທັດສະນະກາງຄືນ</string>
+    <string name="mood_space">ຊ່ອງ</string>
 </resources>

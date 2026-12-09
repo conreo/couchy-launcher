@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Vend tilbage til tv\'ets originale launcher</string>
     <string name="wizard_fire_confirm_home">Hvilken launcher åbner, når du trykker på Hjem-knappen på fjernbetjeningen?</string>
     <string name="wizard_fire_return_stock_help">Åbn Home on Fire og deaktiver Replace Home for at bruge tv\'ets originale launcher.</string>
+    <string name="remote_edit_button">Rediger knap</string>
+    <string name="remote_button_already_mapped">Denne knap er allerede tildelt.</string>
+    <string name="cloud_auth_use_phone">Brug telefonnummer</string>
+    <string name="cloud_auth_phone_body">Indtast dit Telegram-telefonnummer med landekode, startende med +.</string>
+    <string name="cloud_auth_code_body">Indtast den loginkode, Telegram har sendt dig. Tjek dine Telegram-beskeder på telefonen.</string>
+    <string name="cloud_auth_email_body">Telegram kræver en mailadresse for at bekræfte dette login.</string>
+    <string name="cloud_auth_email_code_body">Indtast den bekræftelseskode, Telegram har sendt til din mailadresse.</string>
+    <string name="cloud_auth_entry_failed">Telegram kunne ikke bekræfte det indtastede. Tjek det, og prøv igen.</string>
+    <string name="wallpaper_browse_internet">Gennemse internettet</string>
+    <string name="wallpaper_online_landscapes">Landskaber</string>
+    <string name="wallpaper_online_cityscapes">Bybilleder</string>
+    <string name="wallpaper_online_sunsets">Solnedgange</string>
+    <string name="wallpaper_online_clear">Ryd markering</string>
+    <string name="wallpaper_online_more">Indlæs mere</string>
+    <string name="wallpaper_online_downloading">Downloader billeder...</string>
+    <string name="wallpaper_online_limit">Du kan vælge op til %1$d fotos.</string>
+    <string name="mood_night_views">Natteudsigt</string>
+    <string name="mood_space">Plads</string>
 </resources>

@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
+    <string name="remote_edit_button">Editează butonul</string>
+    <string name="remote_button_already_mapped">Acest buton este deja alocat.</string>
+    <string name="cloud_auth_use_phone">Folosește numărul de telefon</string>
+    <string name="cloud_auth_phone_body">Introdu numărul de telefon Telegram cu prefixul țării, începând cu +.</string>
+    <string name="cloud_auth_code_body">Introdu codul de autentificare trimis de Telegram. Verifică mesajele din Telegram pe telefon.</string>
+    <string name="cloud_auth_email_body">Telegram solicită o adresă de e-mail pentru a verifica această autentificare.</string>
+    <string name="cloud_auth_email_code_body">Introdu codul de verificare trimis de Telegram la adresa ta de e-mail.</string>
+    <string name="cloud_auth_entry_failed">Telegram nu a putut verifica datele introduse. Verifică-le și încearcă din nou.</string>
+    <string name="wallpaper_browse_internet">Navigați pe internet</string>
+    <string name="wallpaper_online_landscapes">Peisaje</string>
+    <string name="wallpaper_online_cityscapes">Peisaje urbane</string>
+    <string name="wallpaper_online_sunsets">Apusuri de soare</string>
+    <string name="wallpaper_online_clear">Ștergeți selecția</string>
+    <string name="wallpaper_online_more">Încărcați mai multe</string>
+    <string name="wallpaper_online_downloading">Se descarcă fotografii...</string>
+    <string name="wallpaper_online_limit">Puteți selecta până la fotografii %1$d.</string>
+    <string name="mood_night_views">Vederi de noapte</string>
+    <string name="mood_space">Spațiu</string>
 </resources>

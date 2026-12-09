@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Вернитесь к исходному лаунчеру телевизора</string>
     <string name="wizard_fire_confirm_home">Какой лаунчер открывается при нажатии кнопки «Домой» на пульте?</string>
     <string name="wizard_fire_return_stock_help">Откройте Home on Fire и отключите Replace Home, чтобы использовать исходную программу запуска телевизора.</string>
+    <string name="remote_edit_button">Изменить кнопку</string>
+    <string name="remote_button_already_mapped">Эта кнопка уже назначена.</string>
+    <string name="cloud_auth_use_phone">Использовать номер телефона</string>
+    <string name="cloud_auth_phone_body">Введите номер телефона для Telegram с кодом страны, начиная со знака +.</string>
+    <string name="cloud_auth_code_body">Введите код входа, который отправил Telegram. Проверьте сообщения в Telegram на телефоне.</string>
+    <string name="cloud_auth_email_body">Для подтверждения входа Telegram требуется адрес электронной почты.</string>
+    <string name="cloud_auth_email_code_body">Введите код подтверждения, который Telegram отправил на вашу электронную почту.</string>
+    <string name="cloud_auth_entry_failed">Telegram не удалось проверить введённые данные. Проверьте их и повторите попытку.</string>
+    <string name="wallpaper_browse_internet">Просмотрите Интернет</string>
+    <string name="wallpaper_online_landscapes">Пейзажи</string>
+    <string name="wallpaper_online_cityscapes">Городские пейзажи</string>
+    <string name="wallpaper_online_sunsets">Закаты</string>
+    <string name="wallpaper_online_clear">Очистить выбор</string>
+    <string name="wallpaper_online_more">Загрузить больше</string>
+    <string name="wallpaper_online_downloading">Загрузка фотографий…</string>
+    <string name="wallpaper_online_limit">Вы можете выбрать до %1$d фотографий.</string>
+    <string name="mood_night_views">Ночные виды</string>
+    <string name="mood_space">Космос</string>
 </resources>

@@ -19,6 +19,7 @@ import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import java.io.IOException
+import java.nio.ByteBuffer
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
 import kotlin.math.roundToInt
@@ -41,7 +42,13 @@ internal class WallpaperThumbnails {
         return try {
             decoding.withPermit {
                 cache.get(key) ?: withContext(Dispatchers.IO) {
-                    val image = if (uri != null) {
+                    val image = if (photo && uri?.scheme == "https") {
+                        if (OnlineWallpapers.isSource(uri.toString())) {
+                            decodeThumbnail(ImageDecoder.createSource(OnlineWallpapers.file(context, uri.toString())))
+                        } else OnlineWallpapers.thumbnail(uri.toString())?.let {
+                            decodeThumbnail(ImageDecoder.createSource(ByteBuffer.wrap(it)))
+                        }
+                    } else if (uri != null) {
                         context.localThumbnail(uri, photo)
                     } else if (profile != null && isSmbWallpaper(source)) {
                         smbDecoding.withPermit {

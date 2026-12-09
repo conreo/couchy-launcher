@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Televizorning asl ishga tushirgichiga qayting</string>
     <string name="wizard_fire_confirm_home">Pultdagi “Uy” tugmasini bosganingizda qaysi ishga tushirish moslamasi ochiladi?</string>
     <string name="wizard_fire_return_stock_help">Televizorning asl ishga tushirgichidan foydalanish uchun Home on Fire ni oching va Replace Home ni oʻchiring.</string>
+    <string name="remote_edit_button">Tugmani tahrirlash</string>
+    <string name="remote_button_already_mapped">Bu tugma allaqachon tayinlangan.</string>
+    <string name="cloud_auth_use_phone">Telefon raqamidan foydalanish</string>
+    <string name="cloud_auth_phone_body">Telegram telefon raqamingizni mamlakat kodi bilan, + belgisidan boshlab kiriting.</string>
+    <string name="cloud_auth_code_body">Telegram yuborgan kirish kodini kiriting. Telefoningizdagi Telegram xabarlarini tekshiring.</string>
+    <string name="cloud_auth_email_body">Bu kirishni tasdiqlash uchun Telegram’ga elektron pochta manzili kerak.</string>
+    <string name="cloud_auth_email_code_body">Telegram elektron pochta manzilingizga yuborgan tasdiqlash kodini kiriting.</string>
+    <string name="cloud_auth_entry_failed">Telegram kiritilgan maʼlumotni tasdiqlay olmadi. Uni tekshirib, qayta urinib koʻring.</string>
+    <string name="wallpaper_browse_internet">Internetni ko\'rib chiqing</string>
+    <string name="wallpaper_online_landscapes">Manzaralar</string>
+    <string name="wallpaper_online_cityscapes">Shahar manzaralari</string>
+    <string name="wallpaper_online_sunsets">Quyosh botishi</string>
+    <string name="wallpaper_online_clear">Tanlovni tozalash</string>
+    <string name="wallpaper_online_more">Ko\'proq yuklash</string>
+    <string name="wallpaper_online_downloading">Suratlar yuklab olinmoqda…</string>
+    <string name="wallpaper_online_limit">Siz %1$d gacha fotosuratlarni tanlashingiz mumkin.</string>
+    <string name="mood_night_views">Tungi ko\'rinishlar</string>
+    <string name="mood_space">Kosmos</string>
 </resources>

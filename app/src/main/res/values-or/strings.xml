@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
     <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
     <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
+    <string name="remote_edit_button">ବଟନ୍ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="remote_button_already_mapped">ଏହି ବଟନ୍ ପୂର୍ବରୁ ନ୍ୟସ୍ତ ହୋଇଛି।</string>
+    <string name="cloud_auth_use_phone">ଫୋନ୍ ନମ୍ବର ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="cloud_auth_phone_body">+ ଚିହ୍ନରୁ ଆରମ୍ଭ କରି ଦେଶ କୋଡ୍ ସହ ଆପଣଙ୍କ Telegram ଫୋନ୍ ନମ୍ବର ଲେଖନ୍ତୁ।</string>
+    <string name="cloud_auth_code_body">Telegram ପଠାଇଥିବା ସାଇନ୍‌-ଇନ୍ କୋଡ୍ ଲେଖନ୍ତୁ। ଫୋନ୍‌ରେ Telegram ବାର୍ତ୍ତା ଦେଖନ୍ତୁ।</string>
+    <string name="cloud_auth_email_body">ଏହି ସାଇନ୍‌-ଇନ୍ ଯାଞ୍ଚ ପାଇଁ Telegram ଏକ ଇମେଲ୍ ଠିକଣା ଆବଶ୍ୟକ କରେ।</string>
+    <string name="cloud_auth_email_code_body">Telegram ଆପଣଙ୍କ ଇମେଲ୍ ଠିକଣାକୁ ପଠାଇଥିବା ଯାଞ୍ଚ କୋଡ୍ ଲେଖନ୍ତୁ।</string>
+    <string name="cloud_auth_entry_failed">ଆପଣ ଲେଖିଥିବା ତଥ୍ୟ Telegram ଯାଞ୍ଚ କରିପାରିଲା ନାହିଁ। ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="wallpaper_browse_internet">ଇଣ୍ଟରନେଟ୍ ବ୍ରାଉଜ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_landscapes">ଲ୍ୟାଣ୍ଡସ୍କେପ୍</string>
+    <string name="wallpaper_online_cityscapes">ସିଟିସ୍କେପ୍ |</string>
+    <string name="wallpaper_online_sunsets">ସୂର୍ଯ୍ୟାସ୍ତ |</string>
+    <string name="wallpaper_online_clear">ଚୟନ ସଫା କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_more">ଅଧିକ ଲୋଡ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_downloading">ଫଟୋ ଡାଉନଲୋଡ୍…</string>
+    <string name="wallpaper_online_limit">ଆପଣ %1$d ଫଟୋ ଚୟନ କରିପାରିବେ |</string>
+    <string name="mood_night_views">ରାତିର ଦୃଶ୍ୟ |</string>
+    <string name="mood_space">ସ୍ଥାନ</string>
 </resources>

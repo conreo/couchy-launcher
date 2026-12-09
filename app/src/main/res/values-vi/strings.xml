@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
     <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
     <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
+    <string name="remote_edit_button">Chỉnh sửa nút</string>
+    <string name="remote_button_already_mapped">Nút này đã được gán.</string>
+    <string name="cloud_auth_use_phone">Dùng số điện thoại</string>
+    <string name="cloud_auth_phone_body">Nhập số điện thoại Telegram cùng mã quốc gia, bắt đầu bằng dấu +.</string>
+    <string name="cloud_auth_code_body">Nhập mã đăng nhập Telegram đã gửi. Kiểm tra tin nhắn Telegram trên điện thoại.</string>
+    <string name="cloud_auth_email_body">Telegram cần địa chỉ email để xác minh lần đăng nhập này.</string>
+    <string name="cloud_auth_email_code_body">Nhập mã xác minh Telegram đã gửi đến địa chỉ email của bạn.</string>
+    <string name="cloud_auth_entry_failed">Telegram không xác minh được thông tin đã nhập. Hãy kiểm tra và thử lại.</string>
+    <string name="wallpaper_browse_internet">Duyệt internet</string>
+    <string name="wallpaper_online_landscapes">phong cảnh</string>
+    <string name="wallpaper_online_cityscapes">Cảnh quan thành phố</string>
+    <string name="wallpaper_online_sunsets">Hoàng hôn</string>
+    <string name="wallpaper_online_clear">Xóa lựa chọn</string>
+    <string name="wallpaper_online_more">Tải thêm</string>
+    <string name="wallpaper_online_downloading">Đang tải ảnh xuống…</string>
+    <string name="wallpaper_online_limit">Bạn có thể chọn tối đa ảnh %1$d.</string>
+    <string name="mood_night_views">Cảnh đêm</string>
+    <string name="mood_space">không gian</string>
 </resources>

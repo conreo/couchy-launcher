@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">TV کے اصل لانچر پر واپس جائیں۔</string>
     <string name="wizard_fire_confirm_home">جب آپ ریموٹ پر ہوم بٹن دباتے ہیں تو کون سا لانچر کھلتا ہے؟</string>
     <string name="wizard_fire_return_stock_help">TV کا اصل لانچر استعمال کرنے کے لیے Home on Fire کھولیں اور Replace Home کو غیر فعال کریں۔</string>
+    <string name="remote_edit_button">بٹن میں ترمیم کریں</string>
+    <string name="remote_button_already_mapped">یہ بٹن پہلے سے تفویض ہے۔</string>
+    <string name="cloud_auth_use_phone">فون نمبر استعمال کریں</string>
+    <string name="cloud_auth_phone_body">+ سے شروع کرتے ہوئے ملک کے کوڈ کے ساتھ اپنا Telegram فون نمبر درج کریں۔</string>
+    <string name="cloud_auth_code_body">Telegram کا بھیجا ہوا سائن اِن کوڈ درج کریں۔ اپنے فون پر Telegram کے پیغامات دیکھیں۔</string>
+    <string name="cloud_auth_email_body">اس سائن اِن کی تصدیق کے لیے Telegram کو ای میل پتہ درکار ہے۔</string>
+    <string name="cloud_auth_email_code_body">وہ تصدیقی کوڈ درج کریں جو Telegram نے آپ کے ای میل پتے پر بھیجا ہے۔</string>
+    <string name="cloud_auth_entry_failed">Telegram درج کردہ معلومات کی تصدیق نہیں کر سکا۔ معلومات چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="wallpaper_browse_internet">انٹرنیٹ براؤز کریں۔</string>
+    <string name="wallpaper_online_landscapes">مناظر</string>
+    <string name="wallpaper_online_cityscapes">شہر کے مناظر</string>
+    <string name="wallpaper_online_sunsets">غروب آفتاب</string>
+    <string name="wallpaper_online_clear">انتخاب صاف کریں۔</string>
+    <string name="wallpaper_online_more">مزید لوڈ کریں۔</string>
+    <string name="wallpaper_online_downloading">تصاویر ڈاؤن لوڈ ہو رہی ہیں…</string>
+    <string name="wallpaper_online_limit">آپ %1$d تک تصاویر منتخب کر سکتے ہیں۔</string>
+    <string name="mood_night_views">رات کے نظارے۔</string>
+    <string name="mood_space">خلا</string>
 </resources>

@@ -141,8 +141,16 @@ internal class AppUpdatePrompt(
 internal fun rememberAppUpdatePrompt(
     channel: UpdateChannel,
     homeIdle: Boolean,
-): AppUpdatePrompt? = key(channel) {
-    if (!BuildConfig.GITHUB_UPDATES) return@key null
+): AppUpdatePrompt? {
+    if (!BuildConfig.GITHUB_UPDATES) return null
+    return key(channel) { rememberChannelUpdatePrompt(channel, homeIdle) }
+}
+
+@Composable
+private fun rememberChannelUpdatePrompt(
+    channel: UpdateChannel,
+    homeIdle: Boolean,
+): AppUpdatePrompt? {
     val context = LocalContext.current
     val focused = LocalWindowInfo.current.isWindowFocused
     val repository = remember(context) { AppUpdates(context) }
@@ -157,7 +165,7 @@ internal fun rememberAppUpdatePrompt(
     LaunchedEffect(prompt.shouldOffer, focused, homeIdle) {
         if (focused && homeIdle && prompt.shouldOffer) prompt.open()
     }
-    prompt.takeIf { supported }
+    return prompt.takeIf { supported }
 }
 
 @Composable

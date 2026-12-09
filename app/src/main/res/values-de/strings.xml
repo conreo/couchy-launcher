@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
     <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
     <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
+    <string name="remote_edit_button">Taste bearbeiten</string>
+    <string name="remote_button_already_mapped">Diese Taste ist bereits belegt.</string>
+    <string name="cloud_auth_use_phone">Telefonnummer verwenden</string>
+    <string name="cloud_auth_phone_body">Gib deine Telegram-Telefonnummer mit Ländervorwahl ein. Beginne mit +.</string>
+    <string name="cloud_auth_code_body">Gib den Anmeldecode ein, den Telegram dir gesendet hat. Prüfe deine Telegram-Nachrichten auf dem Handy.</string>
+    <string name="cloud_auth_email_body">Telegram benötigt eine E-Mail-Adresse, um diese Anmeldung zu bestätigen.</string>
+    <string name="cloud_auth_email_code_body">Gib den Bestätigungscode ein, den Telegram an deine E-Mail-Adresse gesendet hat.</string>
+    <string name="cloud_auth_entry_failed">Telegram konnte diese Eingabe nicht bestätigen. Prüfe sie und versuche es erneut.</string>
+    <string name="wallpaper_browse_internet">Stöbern Sie im Internet</string>
+    <string name="wallpaper_online_landscapes">Landschaften</string>
+    <string name="wallpaper_online_cityscapes">Stadtansichten</string>
+    <string name="wallpaper_online_sunsets">Sonnenuntergänge</string>
+    <string name="wallpaper_online_clear">Klare Auswahl</string>
+    <string name="wallpaper_online_more">Mehr laden</string>
+    <string name="wallpaper_online_downloading">Fotos werden heruntergeladen…</string>
+    <string name="wallpaper_online_limit">Sie können bis zu %1$d Fotos auswählen.</string>
+    <string name="mood_night_views">Nachtansichten</string>
+    <string name="mood_space">Weltraum</string>
 </resources>

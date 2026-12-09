@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Теледидардың бастапқы қосқышына оралыңыз</string>
     <string name="wizard_fire_confirm_home">Қашықтан басқару пультіндегі «Негізгі» түймесін басқан кезде қай қосқыш ашылады?</string>
     <string name="wizard_fire_return_stock_help">Теледидардың бастапқы қосқышын пайдалану үшін Home on Fire ашыңыз және Replace Home өшіріңіз.</string>
+    <string name="remote_edit_button">Түймені өңдеу</string>
+    <string name="remote_button_already_mapped">Бұл түйме бұрыннан тағайындалған.</string>
+    <string name="cloud_auth_use_phone">Телефон нөмірін пайдалану</string>
+    <string name="cloud_auth_phone_body">Telegram телефон нөміріңізді ел кодымен бірге, + белгісінен бастап енгізіңіз.</string>
+    <string name="cloud_auth_code_body">Telegram жіберген кіру кодын енгізіңіз. Телефоныңыздағы Telegram хабарларын тексеріңіз.</string>
+    <string name="cloud_auth_email_body">Бұл кіруді растау үшін Telegram-ға электрондық пошта мекенжайы қажет.</string>
+    <string name="cloud_auth_email_code_body">Telegram электрондық пошта мекенжайыңызға жіберген растау кодын енгізіңіз.</string>
+    <string name="cloud_auth_entry_failed">Telegram енгізілген деректі растай алмады. Оны тексеріп, қайта көріңіз.</string>
+    <string name="wallpaper_browse_internet">Интернетті шолыңыз</string>
+    <string name="wallpaper_online_landscapes">Пейзаждар</string>
+    <string name="wallpaper_online_cityscapes">Қала көріністері</string>
+    <string name="wallpaper_online_sunsets">Күннің батуы</string>
+    <string name="wallpaper_online_clear">Таңдауды тазалау</string>
+    <string name="wallpaper_online_more">Көбірек жүктеңіз</string>
+    <string name="wallpaper_online_downloading">Фотосуреттер жүктелуде…</string>
+    <string name="wallpaper_online_limit">%1$d фотосуретке дейін таңдауға болады.</string>
+    <string name="mood_night_views">Түнгі көріністер</string>
+    <string name="mood_space">Ғарыш</string>
 </resources>

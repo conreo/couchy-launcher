@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Irritorna għall-lanċjar oriġinali tat-TV</string>
     <string name="wizard_fire_confirm_home">Liema launcher jiftaħ meta tagħfas il-buttuna Home fuq ir-remote?</string>
     <string name="wizard_fire_return_stock_help">Iftaħ Home on Fire u iddiżattiva Replace Home biex tuża l-lanċjar oriġinali tat-TV.</string>
+    <string name="remote_edit_button">Editja l-buttuna</string>
+    <string name="remote_button_already_mapped">Din il-buttuna diġà hija assenjata.</string>
+    <string name="cloud_auth_use_phone">Uża n-numru tat-telefon</string>
+    <string name="cloud_auth_phone_body">Daħħal in-numru tat-telefon ta’ Telegram bil-kodiċi tal-pajjiż, billi tibda b’+.</string>
+    <string name="cloud_auth_code_body">Daħħal il-kodiċi tad-dħul li bagħatlek Telegram. Iċċekkja l-messaġġi ta’ Telegram fuq it-telefon tiegħek.</string>
+    <string name="cloud_auth_email_body">Telegram jeħtieġ indirizz elettroniku biex jivverifika dan id-dħul.</string>
+    <string name="cloud_auth_email_code_body">Daħħal il-kodiċi ta’ verifika li Telegram bagħat fl-indirizz elettroniku tiegħek.</string>
+    <string name="cloud_auth_entry_failed">Telegram ma setax jivverifika dak li ddaħħal. Iċċekkjah u erġa’ pprova.</string>
+    <string name="wallpaper_browse_internet">Fittex l-internet</string>
+    <string name="wallpaper_online_landscapes">Pajsaġġi</string>
+    <string name="wallpaper_online_cityscapes">Veduti tal-bliet</string>
+    <string name="wallpaper_online_sunsets">Inżul ix-xemx</string>
+    <string name="wallpaper_online_clear">Għażla ċara</string>
+    <string name="wallpaper_online_more">Tagħbija aktar</string>
+    <string name="wallpaper_online_downloading">Niżżel ir-ritratti...</string>
+    <string name="wallpaper_online_limit">Tista\' tagħżel sa ritratti %1$d.</string>
+    <string name="mood_night_views">Veduti bil-lejl</string>
+    <string name="mood_space">L-ispazju</string>
 </resources>

@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Wróć do oryginalnego programu uruchamiającego telewizora</string>
     <string name="wizard_fire_confirm_home">Który program uruchamiający otwiera się po naciśnięciu przycisku Home na pilocie?</string>
     <string name="wizard_fire_return_stock_help">Otwórz Home on Fire i wyłącz Replace Home, aby użyć oryginalnego programu uruchamiającego telewizora.</string>
+    <string name="remote_edit_button">Edytuj przycisk</string>
+    <string name="remote_button_already_mapped">Ten przycisk jest już przypisany.</string>
+    <string name="cloud_auth_use_phone">Użyj numeru telefonu</string>
+    <string name="cloud_auth_phone_body">Wpisz numer telefonu powiązany z kontem Telegram wraz z kodem kraju, zaczynając od znaku +.</string>
+    <string name="cloud_auth_code_body">Wpisz kod logowania wysłany przez Telegram. Sprawdź wiadomości w Telegramie na telefonie.</string>
+    <string name="cloud_auth_email_body">Telegram wymaga adresu e-mail, aby zweryfikować to logowanie.</string>
+    <string name="cloud_auth_email_code_body">Wpisz kod weryfikacyjny, który Telegram wysłał na Twój adres e-mail.</string>
+    <string name="cloud_auth_entry_failed">Telegram nie mógł zweryfikować wpisanych danych. Sprawdź je i spróbuj ponownie.</string>
+    <string name="wallpaper_browse_internet">Przeglądaj Internet</string>
+    <string name="wallpaper_online_landscapes">Krajobrazy</string>
+    <string name="wallpaper_online_cityscapes">Krajobrazy miejskie</string>
+    <string name="wallpaper_online_sunsets">Zachody słońca</string>
+    <string name="wallpaper_online_clear">Wyczyść wybór</string>
+    <string name="wallpaper_online_more">Załaduj więcej</string>
+    <string name="wallpaper_online_downloading">Pobieram zdjęcia…</string>
+    <string name="wallpaper_online_limit">Możesz wybrać maksymalnie zdjęcia %1$d.</string>
+    <string name="mood_night_views">Nocne widoki</string>
+    <string name="mood_space">Przestrzeń</string>
 </resources>

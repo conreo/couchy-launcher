@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
     <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
     <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
+    <string name="remote_edit_button">Muuda nuppu</string>
+    <string name="remote_button_already_mapped">See nupp on juba määratud.</string>
+    <string name="cloud_auth_use_phone">Kasuta telefoninumbrit</string>
+    <string name="cloud_auth_phone_body">Sisesta oma Telegrami telefoninumber koos riigikoodiga, alustades märgiga +.</string>
+    <string name="cloud_auth_code_body">Sisesta Telegrami saadetud sisselogimiskood. Vaata oma telefonist Telegrami sõnumeid.</string>
+    <string name="cloud_auth_email_body">Telegram vajab selle sisselogimise kinnitamiseks e-posti aadressi.</string>
+    <string name="cloud_auth_email_code_body">Sisesta kinnituskood, mille Telegram saatis sinu e-posti aadressile.</string>
+    <string name="cloud_auth_entry_failed">Telegram ei saanud sisestatud andmeid kinnitada. Kontrolli neid ja proovi uuesti.</string>
+    <string name="wallpaper_browse_internet">Sirvige Internetti</string>
+    <string name="wallpaper_online_landscapes">Maastikud</string>
+    <string name="wallpaper_online_cityscapes">Linnapildid</string>
+    <string name="wallpaper_online_sunsets">Päikeseloojangud</string>
+    <string name="wallpaper_online_clear">Tühjenda valik</string>
+    <string name="wallpaper_online_more">Laadige rohkem</string>
+    <string name="wallpaper_online_downloading">Fotode allalaadimine…</string>
+    <string name="wallpaper_online_limit">Saate valida kuni %1$d fotot.</string>
+    <string name="mood_night_views">Öised vaated</string>
+    <string name="mood_space">Kosmos</string>
 </resources>

@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Torna al launcher originale della TV</string>
     <string name="wizard_fire_confirm_home">Quale launcher si apre quando premi il pulsante Home sul telecomando?</string>
     <string name="wizard_fire_return_stock_help">Apri Home on Fire e disattiva Replace Home per utilizzare il launcher originale del televisore.</string>
+    <string name="remote_edit_button">Modifica pulsante</string>
+    <string name="remote_button_already_mapped">Questo pulsante è già assegnato.</string>
+    <string name="cloud_auth_use_phone">Usa numero di telefono</string>
+    <string name="cloud_auth_phone_body">Inserisci il tuo numero di telefono di Telegram con il prefisso internazionale, iniziando con +.</string>
+    <string name="cloud_auth_code_body">Inserisci il codice di accesso inviato da Telegram. Controlla i messaggi di Telegram sul telefono.</string>
+    <string name="cloud_auth_email_body">Telegram richiede un indirizzo email per verificare questo accesso.</string>
+    <string name="cloud_auth_email_code_body">Inserisci il codice di verifica inviato da Telegram al tuo indirizzo email.</string>
+    <string name="cloud_auth_entry_failed">Telegram non ha potuto verificare il dato inserito. Controllalo e riprova.</string>
+    <string name="wallpaper_browse_internet">Naviga in Internet</string>
+    <string name="wallpaper_online_landscapes">Paesaggi</string>
+    <string name="wallpaper_online_cityscapes">Paesaggi urbani</string>
+    <string name="wallpaper_online_sunsets">Tramonti</string>
+    <string name="wallpaper_online_clear">Cancella selezione</string>
+    <string name="wallpaper_online_more">Carica di più</string>
+    <string name="wallpaper_online_downloading">Download delle foto…</string>
+    <string name="wallpaper_online_limit">Puoi selezionare fino a %1$d foto.</string>
+    <string name="mood_night_views">Viste notturne</string>
+    <string name="mood_space">Spazio</string>
 </resources>

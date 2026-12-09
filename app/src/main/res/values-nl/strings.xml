@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Keer terug naar het oorspronkelijke opstartprogramma van de tv</string>
     <string name="wizard_fire_confirm_home">Welk opstartprogramma wordt geopend als u op de Home-knop op de afstandsbediening drukt?</string>
     <string name="wizard_fire_return_stock_help">Open Home on Fire en schakel Replace Home uit om het originele opstartprogramma van de tv te gebruiken.</string>
+    <string name="remote_edit_button">Knop bewerken</string>
+    <string name="remote_button_already_mapped">Deze knop is al toegewezen.</string>
+    <string name="cloud_auth_use_phone">Telefoonnummer gebruiken</string>
+    <string name="cloud_auth_phone_body">Voer je Telegram-telefoonnummer met landcode in, beginnend met +.</string>
+    <string name="cloud_auth_code_body">Voer de aanmeldcode in die Telegram je heeft gestuurd. Controleer de Telegram-berichten op je telefoon.</string>
+    <string name="cloud_auth_email_body">Telegram heeft een e-mailadres nodig om deze aanmelding te verifiëren.</string>
+    <string name="cloud_auth_email_code_body">Voer de verificatiecode in die Telegram naar je e-mailadres heeft gestuurd.</string>
+    <string name="cloud_auth_entry_failed">Telegram kon je invoer niet verifiëren. Controleer de invoer en probeer het opnieuw.</string>
+    <string name="wallpaper_browse_internet">Surf op internet</string>
+    <string name="wallpaper_online_landscapes">Landschappen</string>
+    <string name="wallpaper_online_cityscapes">Stadsgezichten</string>
+    <string name="wallpaper_online_sunsets">Zonsondergangen</string>
+    <string name="wallpaper_online_clear">Duidelijke selectie</string>
+    <string name="wallpaper_online_more">Laad meer</string>
+    <string name="wallpaper_online_downloading">Foto\'s downloaden…</string>
+    <string name="wallpaper_online_limit">U kunt maximaal %1$d-foto\'s selecteren.</string>
+    <string name="mood_night_views">Nacht uitzicht</string>
+    <string name="mood_space">Ruimte</string>
 </resources>

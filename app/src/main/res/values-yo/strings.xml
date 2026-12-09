@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Pada si ifilọlẹ atilẹba ti TV</string>
     <string name="wizard_fire_confirm_home">Iru ifilọlẹ wo ni o ṣii nigbati o tẹ bọtini Ile lori isakoṣo latọna jijin?</string>
     <string name="wizard_fire_return_stock_help">Ṣii Home on Fire ki o mu Replace Home ṣiṣẹ lati lo ifilọlẹ atilẹba ti TV.</string>
+    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
+    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
+    <string name="cloud_auth_use_phone">Lo nọ́ńbà fóònù</string>
+    <string name="cloud_auth_phone_body">Tẹ nọ́ńbà fóònù Telegram rẹ pẹ̀lú kóòdù orílẹ̀-èdè, níbẹ̀rẹ̀ pẹ̀lú +.</string>
+    <string name="cloud_auth_code_body">Tẹ kóòdù ìwọlé tí Telegram rán sí ọ. Wo àwọn ìfiránṣẹ́ Telegram lórí fóònù rẹ.</string>
+    <string name="cloud_auth_email_body">Telegram nílò àdírẹ́sì ímeèlì láti jẹ́rìí sí ìwọlé yìí.</string>
+    <string name="cloud_auth_email_code_body">Tẹ kóòdù ìmúdájú tí Telegram rán sí àdírẹ́sì ímeèlì rẹ.</string>
+    <string name="cloud_auth_entry_failed">Telegram kò lè jẹ́rìí sí ohun tí o tẹ̀. Ṣàyẹ̀wò rẹ kí o sì tún gbìyànjú.</string>
+    <string name="wallpaper_browse_internet">Ṣawakiri intanẹẹti</string>
+    <string name="wallpaper_online_landscapes">Awọn oju ilẹ</string>
+    <string name="wallpaper_online_cityscapes">Awọn iwo ilu</string>
+    <string name="wallpaper_online_sunsets">Iwọoorun</string>
+    <string name="wallpaper_online_clear">Ko yiyan</string>
+    <string name="wallpaper_online_more">Kojọpọ diẹ sii</string>
+    <string name="wallpaper_online_downloading">Ngba awọn fọto silẹ…</string>
+    <string name="wallpaper_online_limit">O le yan to awọn fọto %1$d.</string>
+    <string name="mood_night_views">Awọn iwo alẹ</string>
+    <string name="mood_space">Aaye</string>
 </resources>

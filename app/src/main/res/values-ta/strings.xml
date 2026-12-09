@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">டிவியின் அசல் துவக்கிக்குத் திரும்பு</string>
     <string name="wizard_fire_confirm_home">ரிமோட்டில் உள்ள ஹோம் பட்டனை அழுத்தினால் எந்த லாஞ்சர் திறக்கும்?</string>
     <string name="wizard_fire_return_stock_help">டிவியின் அசல் துவக்கியைப் பயன்படுத்த Home on Fire ஐத் திறந்து Replace Home ஐ முடக்கவும்.</string>
+    <string name="remote_edit_button">பொத்தானைத் திருத்து</string>
+    <string name="remote_button_already_mapped">இந்தப் பொத்தான் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.</string>
+    <string name="cloud_auth_use_phone">தொலைபேசி எண்ணைப் பயன்படுத்தவும்</string>
+    <string name="cloud_auth_phone_body">+ குறியுடன் தொடங்கி, நாட்டுக் குறியீட்டுடன் உங்கள் Telegram தொலைபேசி எண்ணை உள்ளிடவும்.</string>
+    <string name="cloud_auth_code_body">Telegram அனுப்பிய உள்நுழைவுக் குறியீட்டை உள்ளிடவும். உங்கள் தொலைபேசியில் Telegram செய்திகளைப் பார்க்கவும்.</string>
+    <string name="cloud_auth_email_body">இந்த உள்நுழைவைச் சரிபார்க்க Telegram-க்கு மின்னஞ்சல் முகவரி தேவை.</string>
+    <string name="cloud_auth_email_code_body">உங்கள் மின்னஞ்சல் முகவரிக்கு Telegram அனுப்பிய சரிபார்ப்புக் குறியீட்டை உள்ளிடவும்.</string>
+    <string name="cloud_auth_entry_failed">உள்ளிட்ட தகவலை Telegram-ஆல் சரிபார்க்க முடியவில்லை. அதைச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="wallpaper_browse_internet">இணையத்தில் உலாவவும்</string>
+    <string name="wallpaper_online_landscapes">இயற்கைக்காட்சிகள்</string>
+    <string name="wallpaper_online_cityscapes">நகரக் காட்சிகள்</string>
+    <string name="wallpaper_online_sunsets">சூரிய அஸ்தமனம்</string>
+    <string name="wallpaper_online_clear">தெளிவான தேர்வு</string>
+    <string name="wallpaper_online_more">மேலும் ஏற்றவும்</string>
+    <string name="wallpaper_online_downloading">புகைப்படங்களைப் பதிவிறக்குகிறது…</string>
+    <string name="wallpaper_online_limit">நீங்கள் %1$d புகைப்படங்கள் வரை தேர்ந்தெடுக்கலாம்.</string>
+    <string name="mood_night_views">இரவு காட்சிகள்</string>
+    <string name="mood_space">விண்வெளி</string>
 </resources>

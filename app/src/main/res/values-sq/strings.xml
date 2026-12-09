@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Kthehuni te lëshuesi origjinal i televizorit</string>
     <string name="wizard_fire_confirm_home">Cili lëshues hapet kur shtypni butonin Home në telekomandë?</string>
     <string name="wizard_fire_return_stock_help">Hapni Home on Fire dhe çaktivizoni Replace Home për të përdorur lëshuesin origjinal të televizorit.</string>
+    <string name="remote_edit_button">Redakto butonin</string>
+    <string name="remote_button_already_mapped">Ky buton është caktuar tashmë.</string>
+    <string name="cloud_auth_use_phone">Përdor numrin e telefonit</string>
+    <string name="cloud_auth_phone_body">Vendos numrin e telefonit të Telegram me kodin e shtetit, duke filluar me +.</string>
+    <string name="cloud_auth_code_body">Vendos kodin e hyrjes që të dërgoi Telegram. Kontrollo mesazhet e Telegram në telefon.</string>
+    <string name="cloud_auth_email_body">Telegram kërkon një adresë emaili për të verifikuar këtë hyrje.</string>
+    <string name="cloud_auth_email_code_body">Vendos kodin e verifikimit që Telegram dërgoi në adresën tënde të emailit.</string>
+    <string name="cloud_auth_entry_failed">Telegram nuk mundi ta verifikonte këtë të dhënë. Kontrolloje dhe provo përsëri.</string>
+    <string name="wallpaper_browse_internet">Shfletoni internetin</string>
+    <string name="wallpaper_online_landscapes">Peisazhet</string>
+    <string name="wallpaper_online_cityscapes">Peisazhet e qytetit</string>
+    <string name="wallpaper_online_sunsets">perëndimet e diellit</string>
+    <string name="wallpaper_online_clear">Pastro përzgjedhjen</string>
+    <string name="wallpaper_online_more">Ngarko më shumë</string>
+    <string name="wallpaper_online_downloading">Po shkarkon fotot…</string>
+    <string name="wallpaper_online_limit">Mund të zgjidhni deri në foto %1$d.</string>
+    <string name="mood_night_views">Pamje të natës</string>
+    <string name="mood_space">Hapësirë</string>
 </resources>

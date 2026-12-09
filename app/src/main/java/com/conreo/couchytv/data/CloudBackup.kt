@@ -43,8 +43,8 @@ import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
 
 /**
- * Opt-in Telegram backup: the TV logs in as the user (QR on the TV, scan with
- * the phone Telegram app; optional two-step password) and sends/reads a
+ * Opt-in Telegram backup: the TV signs in using a QR code or phone number
+ * and any required verification, then sends or reads a
  * `.couchybak` file in Saved Messages. Nothing is uploaded until the user
  * picks Save in the Cloud.
  *
@@ -57,6 +57,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val startMutex = Mutex()
     private val uploadMutex = Mutex()
+    private val authMutex = Mutex()
     @Volatile private var uploadUpdates: Channel<JsonObject>? = null
     private val pending = ConcurrentHashMap<String, CompletableDeferred<JsonObject>>()
     private val started = AtomicBoolean(false)
@@ -64,8 +65,9 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     @Volatile private var clientId: Int = 0
     private var receiveJob: Job? = null
     @Volatile private var lastAuthType: String = ""
-    private var lastQrLink: String = ""
-    private var lastPasswordHint: String = ""
+    @Volatile private var phoneLogin = false
+    @Volatile private var lastQrLink: String = ""
+    @Volatile private var lastPasswordHint: String = ""
     @Volatile private var userId: Long = 0L
     @Volatile private var loginRequested: Boolean = false
 
@@ -73,7 +75,7 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     val session: StateFlow<CloudSession> = _session.asStateFlow()
 
     private val _authUi = MutableStateFlow<TelegramAuthUi>(TelegramAuthUi.Idle)
-    val authUi: StateFlow<TelegramAuthUi> = _authUi.asStateFlow()
+    internal val authUi: StateFlow<TelegramAuthUi> = _authUi.asStateFlow()
 
     fun isConfigured(): Boolean =
         BuildConfig.TELEGRAM_API_ID != 0 && BuildConfig.TELEGRAM_API_HASH.isNotBlank()
@@ -88,24 +90,18 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     fun beginLogin() {
         BetaDiagnostics.event("Telegram sign-in requested")
         loginRequested = true
+        phoneLogin = false
         _authUi.value = TelegramAuthUi.Working
-        when (lastAuthType) {
-            "authorizationStateReady" -> _authUi.value = TelegramAuthUi.Success
-            "authorizationStateWaitPassword" ->
-                _authUi.value = TelegramAuthUi.Password(lastPasswordHint)
-            "authorizationStateWaitOtherDeviceConfirmation" ->
-                if (lastQrLink.isNotBlank()) _authUi.value = TelegramAuthUi.Qr(lastQrLink)
-            "authorizationStateWaitPhoneNumber" -> requestQr()
-        }
+        showAuthState()
         scope.launch {
             try {
                 ensureStarted()
             } catch (cancelled: CancellationException) {
                 throw cancelled
-            } catch (_: Exception) {
-                if (loginRequested) _authUi.value = TelegramAuthUi.Failed("")
-            } catch (_: LinkageError) {
-                if (loginRequested) _authUi.value = TelegramAuthUi.Failed("")
+            } catch (error: Exception) {
+                authStartupFailed(error)
+            } catch (error: LinkageError) {
+                authStartupFailed(error)
             }
         }
     }
@@ -115,25 +111,91 @@ class TelegramCloudBackup private constructor(private val app: Context) {
     }
 
     suspend fun awaitLoggedIn() {
-        val ui = _authUi.first { it is TelegramAuthUi.Success || it is TelegramAuthUi.Failed }
-        if (ui is TelegramAuthUi.Failed) error(ui.message)
+        _authUi.first { it is TelegramAuthUi.Success }
     }
 
-    suspend fun submitPassword(password: String) = withContext(Dispatchers.IO) {
-        val result = runCatching {
-            sendAwait(
-                buildJsonObject {
-                    put("@type", JsonPrimitive("checkAuthenticationPassword"))
-                    put("password", JsonPrimitive(password))
-                },
-            )
+    fun usePhoneNumber() {
+        if (_authUi.value == TelegramAuthUi.Success) return
+        phoneLogin = true
+        _authUi.value = TelegramAuthUi.Input(TelegramLoginField.Phone)
+        BetaDiagnostics.event("Telegram phone sign-in selected")
+    }
+
+    internal suspend fun submitLogin(field: TelegramLoginField, value: String) = withContext(Dispatchers.IO) {
+        val current = _authUi.value as? TelegramAuthUi.Input ?: return@withContext
+        if (!loginRequested || current.field != field || current.submitting) return@withContext
+        authMutex.lock()
+        try {
+            if (!loginRequested || _authUi.value !== current) return@withContext
+            val submitting = current.copy(submitting = true, rejected = false)
+            if (!_authUi.compareAndSet(current, submitting)) return@withContext
+            try {
+                if (field == TelegramLoginField.Phone) preparePhoneLogin()
+                if (lastAuthType == "authorizationStateReady" || _authUi.value == TelegramAuthUi.Success) {
+                    showAuthState()
+                    return@withContext
+                }
+                sendAwait(telegramLoginRequest(field, value), timeoutMs = 30_000)
+                val advanced = withTimeoutOrNull(10_000) { _authUi.first { it != submitting } }
+                if (advanced == null && loginRequested) {
+                    _authUi.compareAndSet(submitting, current.copy(rejected = true))
+                }
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                recordAuthFailure("Telegram sign-in field=$field", error)
+                if (loginRequested) _authUi.compareAndSet(submitting, current.copy(rejected = true))
+            }
+        } finally {
+            authMutex.unlock()
         }
-        val err = result.exceptionOrNull()?.message.orEmpty()
-        if (result.isFailure || result.getOrNull()?.str("@type") == "error") {
-            _authUi.value = TelegramAuthUi.Password(
-                hint = lastPasswordHint,
-                error = err.ifBlank { "PASSWORD_HASH_INVALID" },
-            )
+    }
+
+    private suspend fun preparePhoneLogin() {
+        suspend fun waitForInputState() {
+            check(withTimeoutOrNull(20_000) {
+                val starting = setOf("", "authorizationStateWaitTdlibParameters",
+                    "authorizationStateClosed", "authorizationStateClosing", "authorizationStateLoggingOut")
+                while (lastAuthType in starting) {
+                    delay(50)
+                }
+                true
+            } == true) { "Telegram was not ready for sign-in" }
+        }
+
+        ensureStarted()
+        waitForInputState()
+        // TDLib persists pending QR login across close/reopen and won't accept a
+        // phone number in that state. Discard the pending attempt first.
+        val state = sendAwait(buildJsonObject {
+            put("@type", JsonPrimitive("getAuthorizationState"))
+        }, timeoutMs = 10_000).str("@type")
+        if (state == "authorizationStateReady") {
+            _authUi.value = TelegramAuthUi.Success
+            return
+        }
+        if (state != "authorizationStateWaitOtherDeviceConfirmation") return
+        BetaDiagnostics.event("Telegram discarding pending QR sign-in for phone sign-in")
+        sendAwait(buildJsonObject { put("@type", JsonPrimitive("logOut")) }, timeoutMs = 15_000)
+        check(withTimeoutOrNull(15_000) {
+            while (started.get()) delay(50)
+            true
+        } == true) { "Telegram QR session did not close" }
+        ensureStarted()
+        waitForInputState()
+    }
+
+    private fun authStartupFailed(error: Throwable) {
+        recordAuthFailure("Telegram sign-in initialization", error)
+        if (loginRequested) _authUi.value = TelegramAuthUi.Failed(unsupported = false)
+    }
+
+    private fun recordAuthFailure(operation: String, error: Throwable) {
+        // Auth responses can contain account data. Record only the numeric error code.
+        if (error is TelegramRequestFailure) {
+            BetaDiagnostics.event("$operation failed method=${error.method} code=${error.code ?: "timeout"}")
+        } else {
+            BetaDiagnostics.failure(operation, error)
         }
     }
 
@@ -273,6 +335,11 @@ class TelegramCloudBackup private constructor(private val app: Context) {
                     "authorizationStateWaitPhoneNumber",
                     "authorizationStateWaitOtherDeviceConfirmation",
                     "authorizationStateWaitPassword",
+                    "authorizationStateWaitCode",
+                    "authorizationStateWaitEmailAddress",
+                    "authorizationStateWaitEmailCode",
+                    "authorizationStateWaitRegistration",
+                    "authorizationStateWaitPremiumPurchase",
                     -> throw NeedTelegramLogin()
                 }
                 delay(50)
@@ -323,15 +390,21 @@ class TelegramCloudBackup private constructor(private val app: Context) {
 
     private fun requestQr() {
         scope.launch {
-            runCatching {
-                sendAwait(
-                    buildJsonObject {
+            authMutex.withLock {
+                if (!loginRequested || phoneLogin || lastAuthType != "authorizationStateWaitPhoneNumber") return@withLock
+                try {
+                    sendAwait(buildJsonObject {
                         put("@type", JsonPrimitive("requestQrCodeAuthentication"))
                         put("other_user_ids", buildJsonArray {})
-                    },
-                )
-            }.onFailure { e ->
-                _authUi.value = TelegramAuthUi.Failed(e.message ?: "QR login failed")
+                    }, timeoutMs = 25_000)
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    recordAuthFailure("Telegram QR request", error)
+                    if (loginRequested && !phoneLogin && lastAuthType == "authorizationStateWaitPhoneNumber") {
+                        _authUi.value = TelegramAuthUi.Failed(unsupported = false)
+                    }
+                }
             }
         }
     }
@@ -362,47 +435,46 @@ class TelegramCloudBackup private constructor(private val app: Context) {
         }
         when (type) {
             "authorizationStateWaitTdlibParameters" -> scope.launch {
-                runCatching { sendAwait(tdlibParameters()) }.onFailure { e ->
-                    _authUi.value = TelegramAuthUi.Failed(e.message ?: "TDLib init failed")
+                try {
+                    sendAwait(tdlibParameters())
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    authStartupFailed(error)
                 }
             }
-            "authorizationStateWaitPhoneNumber" -> {
+            "authorizationStateWaitOtherDeviceConfirmation" -> lastQrLink = state.str("link")
+            "authorizationStateWaitPassword" -> lastPasswordHint = state.str("password_hint")
+            "authorizationStateReady" -> scope.launch { runCatching { refreshMe() } }
+            "authorizationStateWaitPhoneNumber", "authorizationStateLoggingOut", "authorizationStateClosing" ->
                 _session.value = CloudSession.Empty
-                if (loginRequested) requestQr()
-            }
-            "authorizationStateWaitOtherDeviceConfirmation" -> {
-                lastQrLink = state.str("link")
-                if (loginRequested && lastQrLink.isNotBlank()) {
-                    _authUi.value = TelegramAuthUi.Qr(lastQrLink)
-                }
-            }
-            "authorizationStateWaitPassword" -> {
-                lastPasswordHint = state.str("password_hint")
-                if (loginRequested) {
-                    _authUi.value = TelegramAuthUi.Password(lastPasswordHint)
-                }
-            }
-            "authorizationStateWaitCode",
-            "authorizationStateWaitEmailAddress",
-            "authorizationStateWaitEmailCode",
-            "authorizationStateWaitRegistration",
-            "authorizationStateWaitPremiumPurchase",
-            -> if (loginRequested) {
-                _authUi.value = TelegramAuthUi.Failed(type)
-            }
-            "authorizationStateReady" -> {
-                scope.launch { runCatching { refreshMe() } }
-                if (loginRequested) _authUi.value = TelegramAuthUi.Success
-            }
-            "authorizationStateLoggingOut",
-            "authorizationStateClosing",
-            -> {
-                _session.value = CloudSession.Empty
-            }
             "authorizationStateClosed" -> {
-                started.set(false)
+                lastQrLink = ""
                 _session.value = CloudSession.Empty
+                started.set(false)
             }
+        }
+        showAuthState()
+    }
+
+    private fun showAuthState() {
+        if (!loginRequested) return
+        fun showInput(field: TelegramLoginField, hint: String = "") {
+            val current = _authUi.value as? TelegramAuthUi.Input
+            if (current?.field != field) _authUi.value = TelegramAuthUi.Input(field, hint)
+        }
+        when (lastAuthType) {
+            "authorizationStateWaitPhoneNumber" ->
+                if (phoneLogin) showInput(TelegramLoginField.Phone) else requestQr()
+            "authorizationStateWaitOtherDeviceConfirmation" ->
+                if (!phoneLogin && lastQrLink.isNotBlank()) _authUi.value = TelegramAuthUi.Qr(lastQrLink)
+            "authorizationStateWaitPassword" -> showInput(TelegramLoginField.Password, lastPasswordHint)
+            "authorizationStateWaitCode" -> showInput(TelegramLoginField.Code)
+            "authorizationStateWaitEmailAddress" -> showInput(TelegramLoginField.Email)
+            "authorizationStateWaitEmailCode" -> showInput(TelegramLoginField.EmailCode)
+            "authorizationStateWaitRegistration", "authorizationStateWaitPremiumPurchase" ->
+                _authUi.value = TelegramAuthUi.Failed(unsupported = true)
+            "authorizationStateReady" -> _authUi.value = TelegramAuthUi.Success
         }
     }
 
@@ -491,13 +563,18 @@ data class CloudSession(
     }
 }
 
-sealed class TelegramAuthUi {
+internal sealed class TelegramAuthUi {
     data object Idle : TelegramAuthUi()
     data object Working : TelegramAuthUi()
     data class Qr(val link: String) : TelegramAuthUi()
-    data class Password(val hint: String, val error: String? = null) : TelegramAuthUi()
+    data class Input(
+        val field: TelegramLoginField,
+        val hint: String = "",
+        val submitting: Boolean = false,
+        val rejected: Boolean = false,
+    ) : TelegramAuthUi()
     data object Success : TelegramAuthUi()
-    data class Failed(val message: String) : TelegramAuthUi()
+    data class Failed(val unsupported: Boolean) : TelegramAuthUi()
 }
 
 class NeedTelegramLogin : Exception()

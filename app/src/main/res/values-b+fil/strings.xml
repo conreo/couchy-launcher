@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
     <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
     <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
+    <string name="remote_edit_button">I-edit ang button</string>
+    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
+    <string name="cloud_auth_use_phone">Gamitin ang numero ng telepono</string>
+    <string name="cloud_auth_phone_body">Ilagay ang numero ng telepono mo sa Telegram kasama ang country code, na nagsisimula sa +.</string>
+    <string name="cloud_auth_code_body">Ilagay ang sign-in code na ipinadala ng Telegram. Tingnan ang mga mensahe mo sa Telegram sa iyong telepono.</string>
+    <string name="cloud_auth_email_body">Kailangan ng Telegram ng email address para beripikahin ang pag-sign in na ito.</string>
+    <string name="cloud_auth_email_code_body">Ilagay ang verification code na ipinadala ng Telegram sa email address mo.</string>
+    <string name="cloud_auth_entry_failed">Hindi napatunayan ng Telegram ang inilagay mo. Suriin ito at subukan muli.</string>
+    <string name="wallpaper_browse_internet">Mag-browse sa internet</string>
+    <string name="wallpaper_online_landscapes">Mga Landscape</string>
+    <string name="wallpaper_online_cityscapes">Mga tanawin ng lungsod</string>
+    <string name="wallpaper_online_sunsets">Paglubog ng araw</string>
+    <string name="wallpaper_online_clear">I-clear ang pagpili</string>
+    <string name="wallpaper_online_more">Mag-load pa</string>
+    <string name="wallpaper_online_downloading">Dina-download ang mga larawan...</string>
+    <string name="wallpaper_online_limit">Maaari kang pumili ng hanggang %1$d na mga larawan.</string>
+    <string name="mood_night_views">Mga tanawin sa gabi</string>
+    <string name="mood_space">kalawakan</string>
 </resources>

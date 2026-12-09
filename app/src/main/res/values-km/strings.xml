@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ត្រឡប់ទៅកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍វិញ។</string>
     <string name="wizard_fire_confirm_home">តើកម្មវិធីបើកដំណើរការមួយណាដែលបើកនៅពេលអ្នកចុចប៊ូតុងដើមនៅលើឧបករណ៍បញ្ជាពីចម្ងាយ?</string>
     <string name="wizard_fire_return_stock_help">បើក Home on Fire ហើយបិទ Replace Home ដើម្បីប្រើកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍។</string>
+    <string name="remote_edit_button">កែសម្រួលប៊ូតុង</string>
+    <string name="remote_button_already_mapped">ប៊ូតុងនេះត្រូវបានកំណត់រួចហើយ។</string>
+    <string name="cloud_auth_use_phone">ប្រើលេខទូរសព្ទ</string>
+    <string name="cloud_auth_phone_body">បញ្ចូលលេខទូរសព្ទ Telegram របស់អ្នកជាមួយលេខកូដប្រទេស ដោយចាប់ផ្ដើមដោយសញ្ញា +។</string>
+    <string name="cloud_auth_code_body">បញ្ចូលលេខកូដចូលដែល Telegram បានផ្ញើ។ ពិនិត្យសារ Telegram នៅលើទូរសព្ទរបស់អ្នក។</string>
+    <string name="cloud_auth_email_body">Telegram ត្រូវការអាសយដ្ឋានអ៊ីមែលដើម្បីផ្ទៀងផ្ទាត់ការចូលនេះ។</string>
+    <string name="cloud_auth_email_code_body">បញ្ចូលលេខកូដផ្ទៀងផ្ទាត់ដែល Telegram បានផ្ញើទៅអាសយដ្ឋានអ៊ីមែលរបស់អ្នក។</string>
+    <string name="cloud_auth_entry_failed">Telegram មិនអាចផ្ទៀងផ្ទាត់ព័ត៌មានដែលបានបញ្ចូលទេ។ សូមពិនិត្យ ហើយព្យាយាមម្ដងទៀត។</string>
+    <string name="wallpaper_browse_internet">រុករកអ៊ីនធឺណិត</string>
+    <string name="wallpaper_online_landscapes">ទេសភាព</string>
+    <string name="wallpaper_online_cityscapes">ទេសភាពទីក្រុង</string>
+    <string name="wallpaper_online_sunsets">ថ្ងៃលិច</string>
+    <string name="wallpaper_online_clear">ជម្រះការជ្រើសរើស</string>
+    <string name="wallpaper_online_more">ផ្ទុកច្រើនទៀត</string>
+    <string name="wallpaper_online_downloading">កំពុងទាញយករូបថត...</string>
+    <string name="wallpaper_online_limit">អ្នកអាចជ្រើសរើសរូបថតរហូតដល់ %1$d ។</string>
+    <string name="mood_night_views">ទិដ្ឋភាពពេលយប់</string>
+    <string name="mood_space">លំហ</string>
 </resources>

@@ -98,6 +98,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edit button</string>
+    <string name="remote_button_already_mapped">This button is already mapped.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Remove %1$s and all its mappings?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -155,6 +157,12 @@
     <string name="cloud_disconnect_sub">Forget the Telegram login on this TV</string>
     <string name="cloud_auth_title">Connect Telegram</string>
     <string name="cloud_auth_body">On your phone open Telegram → Settings → Devices → Link Desktop Device, then scan this code.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram login QR code</string>
     <string name="cloud_auth_waiting">Waiting for Telegram…</string>
     <string name="cloud_auth_password_title">Two-step verification</string>
@@ -299,6 +307,14 @@
     <string name="wallpaper_folder_no_videos">This folder has no supported videos.</string>
     <string name="wallpaper_video_access_failed">Couchy could not access the selected videos.</string>
     <string name="pick_photo">Pick a photo…</string>
+    <string name="wallpaper_browse_internet">Browse the internet</string>
+    <string name="wallpaper_online_landscapes">Landscapes</string>
+    <string name="wallpaper_online_cityscapes">Cityscapes</string>
+    <string name="wallpaper_online_sunsets">Sunsets</string>
+    <string name="wallpaper_online_clear">Clear selection</string>
+    <string name="wallpaper_online_more">Load more</string>
+    <string name="wallpaper_online_downloading">Downloading photos…</string>
+    <string name="wallpaper_online_limit">You can select up to %1$d photos.</string>
     <string name="wallpaper_photo_access">Allow photo access</string>
     <string name="wallpaper_photos_empty">No photos found.</string>
     <string name="wallpaper_photo_failed">Couchy could not open the selected photo.</string>
@@ -345,6 +361,8 @@
     <string name="mood_forest">Forest streams</string>
     <string name="mood_aurora">Northern lights</string>
     <string name="mood_snow">Snowfall</string>
+    <string name="mood_night_views">Night views</string>
+    <string name="mood_space">Space</string>
     <string name="mood_birds">Backyard birds</string>
     <string name="mood_playback_unavailable">No videos for this mood could be played.</string>
     <string name="show_vpn_button">Show VPN button</string>

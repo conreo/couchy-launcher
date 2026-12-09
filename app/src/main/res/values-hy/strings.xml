@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Վերադարձեք հեռուստացույցի սկզբնական գործարկիչին</string>
     <string name="wizard_fire_confirm_home">Ո՞ր գործարկիչն է բացվում, երբ սեղմում եք հեռակառավարման վահանակի Home կոճակը:</string>
     <string name="wizard_fire_return_stock_help">Բացեք Home on Fire և անջատեք Replace Home՝ հեռուստացույցի սկզբնական գործարկիչն օգտագործելու համար:</string>
+    <string name="remote_edit_button">Խմբագրել կոճակը</string>
+    <string name="remote_button_already_mapped">Այս կոճակն արդեն նշանակված է։</string>
+    <string name="cloud_auth_use_phone">Օգտագործել հեռախոսահամարը</string>
+    <string name="cloud_auth_phone_body">Մուտքագրեք ձեր Telegram-ի հեռախոսահամարը՝ սկսելով + նշանով և երկրի կոդով։</string>
+    <string name="cloud_auth_code_body">Մուտքագրեք Telegram-ից ստացած մուտքի կոդը։ Ստուգեք Telegram-ի հաղորդագրությունները ձեր հեռախոսում։</string>
+    <string name="cloud_auth_email_body">Այս մուտքը հաստատելու համար Telegram-ին անհրաժեշտ է էլփոստի հասցե։</string>
+    <string name="cloud_auth_email_code_body">Մուտքագրեք Telegram-ի կողմից ձեր էլփոստի հասցեին ուղարկված հաստատման կոդը։</string>
+    <string name="cloud_auth_entry_failed">Telegram-ը չկարողացավ ստուգել մուտքագրված տվյալը։ Ստուգեք այն և փորձեք կրկին։</string>
+    <string name="wallpaper_browse_internet">Զննեք ինտերնետը</string>
+    <string name="wallpaper_online_landscapes">Լանդշաֆտներ</string>
+    <string name="wallpaper_online_cityscapes">Քաղաքային տեսարաններ</string>
+    <string name="wallpaper_online_sunsets">Մայրամուտներ</string>
+    <string name="wallpaper_online_clear">Մաքրել ընտրությունը</string>
+    <string name="wallpaper_online_more">Բեռնել ավելին</string>
+    <string name="wallpaper_online_downloading">Լուսանկարների ներբեռնում…</string>
+    <string name="wallpaper_online_limit">Դուք կարող եք ընտրել մինչև %1$d լուսանկարներ:</string>
+    <string name="mood_night_views">Գիշերային տեսարաններ</string>
+    <string name="mood_space">Տիեզերք</string>
 </resources>

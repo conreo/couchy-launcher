@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
+    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
+    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
+    <string name="cloud_auth_use_phone">ఫోన్ నంబర్ ఉపయోగించండి</string>
+    <string name="cloud_auth_phone_body">+ గుర్తుతో ప్రారంభించి, దేశ కోడ్‌తో పాటు మీ Telegram ఫోన్ నంబర్‌ను నమోదు చేయండి.</string>
+    <string name="cloud_auth_code_body">Telegram పంపిన సైన్-ఇన్ కోడ్‌ను నమోదు చేయండి. మీ ఫోన్‌లో Telegram సందేశాలను చూడండి.</string>
+    <string name="cloud_auth_email_body">ఈ సైన్-ఇన్‌ను ధృవీకరించడానికి Telegram‌కు ఇమెయిల్ చిరునామా అవసరం.</string>
+    <string name="cloud_auth_email_code_body">మీ ఇమెయిల్ చిరునామాకు Telegram పంపిన ధృవీకరణ కోడ్‌ను నమోదు చేయండి.</string>
+    <string name="cloud_auth_entry_failed">నమోదు చేసిన సమాచారాన్ని Telegram ధృవీకరించలేకపోయింది. దాన్ని సరిచూసి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="wallpaper_browse_internet">ఇంటర్నెట్ బ్రౌజ్ చేయండి</string>
+    <string name="wallpaper_online_landscapes">ప్రకృతి దృశ్యాలు</string>
+    <string name="wallpaper_online_cityscapes">నగర దృశ్యాలు</string>
+    <string name="wallpaper_online_sunsets">సూర్యాస్తమయాలు</string>
+    <string name="wallpaper_online_clear">ఎంపికను క్లియర్ చేయండి</string>
+    <string name="wallpaper_online_more">మరింత లోడ్ చేయండి</string>
+    <string name="wallpaper_online_downloading">ఫోటోలను డౌన్‌లోడ్ చేస్తోంది…</string>
+    <string name="wallpaper_online_limit">మీరు గరిష్టంగా %1$d ఫోటోలను ఎంచుకోవచ్చు.</string>
+    <string name="mood_night_views">రాత్రి వీక్షణలు</string>
+    <string name="mood_space">స్పేస్</string>
 </resources>

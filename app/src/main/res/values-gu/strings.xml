@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ટીવીના મૂળ લોન્ચર પર પાછા ફરો</string>
     <string name="wizard_fire_confirm_home">જ્યારે તમે રિમોટ પર હોમ બટન દબાવો છો ત્યારે કયું લોન્ચર ખુલે છે?</string>
     <string name="wizard_fire_return_stock_help">ટીવીના મૂળ લોન્ચરનો ઉપયોગ કરવા માટે Home on Fire ખોલો અને Replace Home ને અક્ષમ કરો.</string>
+    <string name="remote_edit_button">બટન સંપાદિત કરો</string>
+    <string name="remote_button_already_mapped">આ બટન પહેલેથી સોંપાયેલું છે.</string>
+    <string name="cloud_auth_use_phone">ફોન નંબર વાપરો</string>
+    <string name="cloud_auth_phone_body">+ થી શરૂ કરીને દેશના કોડ સાથે તમારો Telegram ફોન નંબર દાખલ કરો.</string>
+    <string name="cloud_auth_code_body">Telegram એ મોકલેલો સાઇન-ઇન કોડ દાખલ કરો. તમારા ફોનમાં Telegram સંદેશા તપાસો.</string>
+    <string name="cloud_auth_email_body">આ સાઇન-ઇનની ચકાસણી માટે Telegram ને ઇમેઇલ સરનામું જોઈએ છે.</string>
+    <string name="cloud_auth_email_code_body">Telegram એ તમારા ઇમેઇલ સરનામે મોકલેલો ચકાસણી કોડ દાખલ કરો.</string>
+    <string name="cloud_auth_entry_failed">Telegram આ માહિતી ચકાસી શક્યું નથી. તે તપાસીને ફરી પ્રયાસ કરો.</string>
+    <string name="wallpaper_browse_internet">ઇન્ટરનેટ બ્રાઉઝ કરો</string>
+    <string name="wallpaper_online_landscapes">લેન્ડસ્કેપ્સ</string>
+    <string name="wallpaper_online_cityscapes">સિટીસ્કેપ્સ</string>
+    <string name="wallpaper_online_sunsets">સૂર્યાસ્ત</string>
+    <string name="wallpaper_online_clear">પસંદગી સાફ કરો</string>
+    <string name="wallpaper_online_more">વધુ લોડ કરો</string>
+    <string name="wallpaper_online_downloading">ફોટા ડાઉનલોડ કરી રહ્યાં છીએ…</string>
+    <string name="wallpaper_online_limit">તમે %1$d જેટલા ફોટા પસંદ કરી શકો છો.</string>
+    <string name="mood_night_views">રાત્રિના દૃશ્યો</string>
+    <string name="mood_space">અવકાશ</string>
 </resources>

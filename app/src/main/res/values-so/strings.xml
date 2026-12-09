@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Ku noqo soo-saarehii asalka ahaa ee TV-ga</string>
     <string name="wizard_fire_confirm_home">Furaha furma marka aad riixdo badhanka guriga ee fogaanta?</string>
     <string name="wizard_fire_return_stock_help">Fur Home on Fire oo dami Replace Home si aad u isticmaasho soo-saarehii asalka ahaa ee TV-ga.</string>
+    <string name="remote_edit_button">Wax ka beddel badhanka</string>
+    <string name="remote_button_already_mapped">Badhankan hore ayaa loo qoondeeyay.</string>
+    <string name="cloud_auth_use_phone">Adeegso lambarka taleefanka</string>
+    <string name="cloud_auth_phone_body">Geli lambarka taleefankaaga ee Telegram oo leh furaha waddanka, adigoo ku bilaabaya +.</string>
+    <string name="cloud_auth_code_body">Geli koodhka gelitaanka ee Telegram kuu soo diray. Ka eeg farriimaha Telegram ee taleefankaaga.</string>
+    <string name="cloud_auth_email_body">Telegram wuxuu u baahan yahay cinwaan iimayl si uu u xaqiijiyo gelitaankan.</string>
+    <string name="cloud_auth_email_code_body">Geli koodhka xaqiijinta ee Telegram u diray cinwaankaaga iimaylka.</string>
+    <string name="cloud_auth_entry_failed">Telegram ma xaqiijin karin xogta aad gelisay. Hubi oo mar kale isku day.</string>
+    <string name="wallpaper_browse_internet">Ka baadho internetka</string>
+    <string name="wallpaper_online_landscapes">Muuqaalo muuqaal ah</string>
+    <string name="wallpaper_online_cityscapes">Muuqaallada magaalada</string>
+    <string name="wallpaper_online_sunsets">Qorrax dhaca</string>
+    <string name="wallpaper_online_clear">Nadiifi xulashada</string>
+    <string name="wallpaper_online_more">Wax badan soo rar</string>
+    <string name="wallpaper_online_downloading">Soo dejinaya sawirada…</string>
+    <string name="wallpaper_online_limit">Waxaad dooran kartaa ilaa %1$d sawiro.</string>
+    <string name="mood_night_views">Muuqaallada habeenkii</string>
+    <string name="mood_space">Meel bannaan</string>
 </resources>

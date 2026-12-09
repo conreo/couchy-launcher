@@ -42,7 +42,7 @@ See the [Couchy Launcher wiki](docs/wiki/Home.md) for step-by-step instructions 
 - **Four layouts** - Carousel, Grid, Dock, and Fixed dock. In Dock, press **Down** to expand to the full grid. In Fixed dock, press **Up** or **Down** to scroll app rows through the dock. Adjust how much of the neighboring rows you see in **Settings → Display → Fixed dock overflow**. New installs use Fixed dock with 20% overflow. To return to the default display settings, run the setup wizard again from **Launcher settings** and choose **Use defaults**.
 - **App order:** Hold OK on an app and choose **Move**. Couchy opens a grid from the top in every layout, including Dock. Press OK to pick up an app, move it with the D-pad, and press OK again to drop it. You can move apps within or between sections, then press Back to save and exit.
 - **Sections** you rename, reorder and fill. An app can appear in several. In **Settings → Sections**, select a section to rename it or choose an icon from the built-in library. For **All apps**, use the pencil next to the toggle. To move apps between sections, use **Apps reorder mode**. New installs go to the first section.
-- **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades.
+- **Wallpapers** - gradients, your own photo, a looping video, or optional built-in aerial videos (Apple / Amazon / community, streamed only when enabled), with speed control and cross-fades. [Browse online wallpapers](#online-wallpapers).
 - **App Content Preview** shows artwork and full-length trailers from compatible apps as you highlight them. Cinemeta looks up higher-quality artwork and missing trailers without an API key or access token. TMDB is an optional fallback. Play MP4 and live HLS directly and choose a subtitle language. [Set up App Content Preview](#app-content-preview).
 - **Smart home** - control favorite Home Assistant devices and scenes from the tray, pin a camera, or open an event-triggered camera preview. [Set up Smart home](#smart-home).
 - **Remote button mapping** assigns different actions to a single click, double click, and press and hold. Map named buttons to apps, Mood presets or searches, launcher features, and Android actions. [Set up remote buttons](#remote-buttons).
@@ -239,10 +239,10 @@ The log records Couchy's Home-switch commands, results, timing, and recovery ste
 Both TVs need internet access and a Couchy build with Telegram enabled. The GitHub release includes Telegram support starting with v1.1.1. For custom builds, see the Telegram app configuration in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 1. On the **source TV**, open **Settings → Launcher settings → Save configuration → Save in the Cloud**.
-2. When Couchy displays a QR code, open Telegram on your phone and go to **Settings → Devices → Link Desktop Device**. Scan the TV code with the Telegram app, then enter your Telegram two-step verification password on the TV if prompted. Couchy resumes the selected action after linking.
+2. In **Connect Telegram**, scan the TV code from **Telegram → Settings → Devices → Link Desktop Device** on your phone. You can also choose **Use phone number**, enter your number with its international country code, and enter the code Telegram sends you. Complete any additional verification in the same popup. Couchy resumes the selected action after linking.
 3. Wait for **Configuration saved to Telegram Saved Messages**. You can confirm that a new `.couchybak` file appears in **Saved Messages** on your phone.
 4. On the **destination TV**, install Couchy and finish its first-run wizard. To keep a copy of its current settings, use **Save configuration → Save locally** before restoring. Saving to Telegram on the destination first would make that backup the newest one.
-5. Open **Settings → Launcher settings → Load configuration → Restore from the Cloud**. Scan the destination TV's QR code with Telegram signed into the **same account**. Couchy loads the newest Couchy backup in that account's Saved Messages and replaces the destination's launcher settings.
+5. Open **Settings → Launcher settings → Load configuration → Restore from the Cloud**. Connect the destination TV to the **same Telegram account** using the QR code or your phone number. Couchy loads the newest Couchy backup in that account's Saved Messages and replaces the destination's launcher settings.
 6. After **Configuration loaded**, check the layout and sections. Install the same apps and icon packs, reselect any local photos, video, or custom app artwork, and set Couchy as Home separately if desired.
 
 The backup carries section names, order, and icons, app placement and order, hidden apps, custom app names, the selected icon pack, layout and appearance, language, clock and status options, weather settings, and wallpaper and playback preferences. App assignments are kept even if an app is installed after the restore. Device-local files and access permissions, installed apps, downloaded caches, Telegram sign-in, and Android's default Home choice stay with each TV.
@@ -288,6 +288,10 @@ When weather is enabled, Open-Meteo is the primary forecast provider. If the for
 
 Local and Telegram backups include the SMB setup, saved password, and wallpaper selection. Treat backup files as sensitive. Couchy checks the connection after restore and offers to reconnect if the saved credentials no longer work or an older backup did not include the password. Couchy connects to SMB 2.0.2 or 2.1 shares.
 
+### Online wallpapers
+
+Open **Settings → Wallpaper → Pick a photo → Browse the internet**. Choose a Wikimedia Commons category and select one or more 1080p or 4K photos. Couchy downloads the selected images to the TV. The progress overlay lets you cancel the download.
+
 ## Remote buttons
 
 Open **Settings → Remote buttons** or use the final setup wizard step. Turn on **Enable remote button mapping**, accept **Download companion**, and install **Couchy remote buttons** when Android opens the installer. The companion stays hidden from the app grid, dock, and app picker. Manage every mapping from Couchy.
@@ -298,6 +302,8 @@ Couchy checks for companion updates alongside launcher updates. Both appear thro
 
 Choose **Add button**, press and release the remote button, and keep or edit its name before choosing **Add**. Select the circled **1**, circled **2**, or timer on its row to assign a single click, double click, or press and hold. Choose an app, a Mood preset or saved search, Weather, Smart home, Launcher settings, Android settings, or an item in **Android actions**. Restart and Turn off require authorized ADB. Some buttons depend on firmware support and can be captured through **Vendor buttons via ADB**, which may also let the TV perform the button’s original action.
 
+On a different remote, choose the pencil on a saved mapping and press the replacement button. Couchy keeps the mapping’s name and all three actions.
+
 On supported TVs, **Android actions → TV Inputs** opens the input picker even when its status bar icon is hidden. Button names and assignments are included in Couchy backups. On a restored TV, install the companion and approve Accessibility there when Couchy prompts. [Remote buttons user guide](docs/wiki/Remote-Buttons.md)
 
 ## TV inputs
@@ -306,7 +312,7 @@ On compatible Android TV and Google TV sets, turn on **Settings → Status bar �
 
 ### Mood mode
 
-Turn on **Settings → Status bar → Show mood button** to add Mood mode to the tray. Set **Mood selector** to a preset for one-press playback, or choose **Choose on launch** to open the Mood picker. Use Left and Right to switch videos and Back to return Home. **Play mood muted** is on by default.
+Turn on **Settings → Status bar → Show mood button** to add Mood mode to the tray. Set **Mood selector** to a preset for one-press playback, or choose **Choose on launch** to open the Mood picker. Presets include **Night views** and **Space**. Use Left and Right to switch videos and Back to return Home. **Play mood muted** is on by default.
 
 Use **Search mood videos** to create a temporary queue of up to five YouTube videos. The phrase you save or submit in **Status bar** settings is included in backups and fills the search field each time you open the tray picker. You can replace it for one search in the picker. To remove the saved phrase, clear the field in settings and select **Save**.
 

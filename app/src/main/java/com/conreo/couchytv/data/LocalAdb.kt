@@ -112,6 +112,7 @@ internal class LocalAdb private constructor(
                     socket.soTimeout = READ_POLL_MS
                     socket.tcpNoDelay = true
                     socket.connect(InetSocketAddress(LOOPBACK, port), CONNECT_TIMEOUT_MS)
+                    BetaDiagnostics.event("Local ADB listener connected, starting authentication")
                     val session = AdbSession(socket.getInputStream(), socket.getOutputStream(), continuation.context)
                     val remoteMax = session.connect({ key }, authTimeoutMs)
                     BetaDiagnostics.event("Local ADB authenticated")
@@ -245,7 +246,10 @@ private class AdbSession(
                     val key = keyProvider()
                     when (authResponses++) {
                         0 -> send(AdbWire.AUTH, 2, 0, key.signToken(packet.payload))
-                        1 -> send(AdbWire.AUTH, 3, 0, key.publicKeyPacket())
+                        1 -> {
+                            BetaDiagnostics.event("Local ADB requesting authorization")
+                            send(AdbWire.AUTH, 3, 0, key.publicKeyPacket())
+                        }
                         else -> throw IOException("Local ADB authorization was not accepted")
                     }
                 }

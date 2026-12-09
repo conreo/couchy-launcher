@@ -249,10 +249,11 @@ internal fun SettingsIconButton(
     label: String,
     iconAlpha: Float = 1f,
     outlined: Boolean = false,
+    enabled: Boolean = true,
     onClick: () -> Unit,
 ) {
     val outline = if (outlined) Modifier.border(1.dp, Color.White, ControlShape) else Modifier
-    SettingsControl(onClick = onClick, modifier = Modifier.size(42.dp).then(outline), filled = true) {
+    SettingsControl(onClick = onClick, modifier = Modifier.size(42.dp).then(outline), filled = true, enabled = enabled) {
         Icon(
             icon,
             contentDescription = label,

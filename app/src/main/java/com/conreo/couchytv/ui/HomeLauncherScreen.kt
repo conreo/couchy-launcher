@@ -1,6 +1,7 @@
 package com.conreo.couchytv.ui
 
 import android.provider.Settings
+import android.content.ContentResolver
 import java.io.IOException
 import java.net.ConnectException
 import androidx.activity.compose.BackHandler
@@ -47,6 +48,17 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.launch
+
+private fun readDebuggingToggle(resolver: ContentResolver, key: String): String =
+    try {
+        when (Settings.Global.getInt(resolver, key, -1)) {
+            1 -> "on"
+            0 -> "off"
+            else -> "unavailable"
+        }
+    } catch (_: SecurityException) {
+        "unavailable"
+    }
 
 @Composable
 internal fun HomeLauncherScreen(onHomeSetupComplete: () -> Unit) {
@@ -156,14 +168,37 @@ internal fun HomeLauncherControls(
         adbAvailable = LocalAdb.isNetworkDebuggingAvailable()
     }
     val inWizard = onWizardDone != null
-    LaunchedEffect(manager, lifecycle, inWizard) {
+    val collectDiagnostics = BetaDiagnostics.enabled
+    LaunchedEffect(manager, lifecycle, inWizard, collectDiagnostics) {
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             refreshStatus()
-            while (inWizard) {
+            var lastDiagnostic: String? = null
+            do {
+                if (collectDiagnostics) {
+                    val settings = context.contentResolver
+                    val developer = readDebuggingToggle(settings, Settings.Global.DEVELOPMENT_SETTINGS_ENABLED)
+                    val usb = readDebuggingToggle(settings, Settings.Global.ADB_ENABLED)
+                    val wireless = readDebuggingToggle(settings, "adb_wifi_enabled")
+                    val current = status
+                    val message = "Home readiness wizard=$inWizard rerun=$wizardRerun " +
+                        "developerOptions=$developer usbDebugging=$usb wirelessDebugging=$wireless " +
+                        "localAdb5555=$adbAvailable couchyIsHome=${current?.currentPackage == context.packageName} " +
+                        "couchyCandidate=${current?.choices?.any { it.component.packageName == context.packageName }} " +
+                        "stockCandidate=${current?.stockHome != null}"
+                    if (message != lastDiagnostic) {
+                        BetaDiagnostics.event(message)
+                        lastDiagnostic = message
+                    }
+                }
+                if (!inWizard) break
                 delay(1_500)
                 adbAvailable = LocalAdb.isNetworkDebuggingAvailable()
-            }
+            } while (true)
         }
+    }
+    fun openWizardSettings(action: String) {
+        BetaDiagnostics.event("Home wizard opening system settings action=$action")
+        onWizardSettings?.invoke(action)
     }
     fun change(choice: HomeChoice? = null, action: suspend () -> Unit) {
         if (busy) return
@@ -241,7 +276,7 @@ internal fun HomeLauncherControls(
             if (stock != null) WizardOption(R.string.wizard_return_stock, !stay) { stay = false }
             if (!stay && adbAvailable != true) {
                 SettingsItem(
-                    onClick = { onWizardSettings?.invoke(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
+                    onClick = { openWizardSettings(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
                     headlineContent = { Text(stringResource(R.string.wizard_enable_adb)) },
                     supportingContent = { Text(stringResource(R.string.wizard_adb_steps)) },
                 )
@@ -257,14 +292,14 @@ internal fun HomeLauncherControls(
             val focus = key(needsDebugSetup, canUseCouchy) { initialFocus() }
             if (needsDebugSetup) {
                 SettingsItem(
-                    onClick = { onWizardSettings?.invoke(Settings.ACTION_DEVICE_INFO_SETTINGS) },
+                    onClick = { openWizardSettings(Settings.ACTION_DEVICE_INFO_SETTINGS) },
                     modifier = Modifier.focusRequester(focus),
                     headlineContent = { Text(stringResource(R.string.wizard_developer_options)) },
                     supportingContent = { Text(stringResource(R.string.wizard_developer_steps)) },
                     leadingContent = { Icon(AppIcons.Info, contentDescription = null) },
                 )
                 SettingsItem(
-                    onClick = { onWizardSettings?.invoke(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
+                    onClick = { openWizardSettings(Settings.ACTION_APPLICATION_DEVELOPMENT_SETTINGS) },
                     headlineContent = { Text(stringResource(R.string.wizard_enable_adb)) },
                     supportingContent = { Text(stringResource(R.string.wizard_adb_steps)) },
                     leadingContent = { Icon(AppIcons.Gear, contentDescription = null) },

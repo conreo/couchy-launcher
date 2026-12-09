@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
     <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
     <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
+    <string name="remote_edit_button">ღილაკის რედაქტირება</string>
+    <string name="remote_button_already_mapped">ეს ღილაკი უკვე მინიჭებულია.</string>
+    <string name="cloud_auth_use_phone">ტელეფონის ნომრის გამოყენება</string>
+    <string name="cloud_auth_phone_body">შეიყვანეთ თქვენი Telegram-ის ტელეფონის ნომერი ქვეყნის კოდით, + ნიშნით დაწყებული.</string>
+    <string name="cloud_auth_code_body">შეიყვანეთ Telegram-ის მიერ გამოგზავნილი შესვლის კოდი. შეამოწმეთ Telegram-ის შეტყობინებები ტელეფონში.</string>
+    <string name="cloud_auth_email_body">ამ შესვლის დასადასტურებლად Telegram-ს სჭირდება ელფოსტის მისამართი.</string>
+    <string name="cloud_auth_email_code_body">შეიყვანეთ დადასტურების კოდი, რომელიც Telegram-მა თქვენს ელფოსტაზე გამოგზავნა.</string>
+    <string name="cloud_auth_entry_failed">Telegram-მა შეყვანილი მონაცემი ვერ დაადასტურა. შეამოწმეთ და სცადეთ ხელახლა.</string>
+    <string name="wallpaper_browse_internet">დაათვალიერეთ ინტერნეტი</string>
+    <string name="wallpaper_online_landscapes">პეიზაჟები</string>
+    <string name="wallpaper_online_cityscapes">ქალაქის პეიზაჟები</string>
+    <string name="wallpaper_online_sunsets">მზის ჩასვლა</string>
+    <string name="wallpaper_online_clear">არჩევანის გასუფთავება</string>
+    <string name="wallpaper_online_more">მეტი ჩატვირთვა</string>
+    <string name="wallpaper_online_downloading">მიმდინარეობს ფოტოების ჩამოტვირთვა…</string>
+    <string name="wallpaper_online_limit">შეგიძლიათ აირჩიოთ მაქსიმუმ %1$d ფოტოები.</string>
+    <string name="mood_night_views">ღამის ხედები</string>
+    <string name="mood_space">სივრცე</string>
 </resources>

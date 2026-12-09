@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">Vraťte se k původnímu spouštěči televizoru</string>
     <string name="wizard_fire_confirm_home">Který spouštěč se otevře, když stisknete tlačítko Domů na dálkovém ovládání?</string>
     <string name="wizard_fire_return_stock_help">Chcete-li použít původní spouštěč televizoru, otevřete Home on Fire a deaktivujte Replace Home.</string>
+    <string name="remote_edit_button">Upravit tlačítko</string>
+    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
+    <string name="cloud_auth_use_phone">Použít telefonní číslo</string>
+    <string name="cloud_auth_phone_body">Zadejte své telefonní číslo pro Telegram s předvolbou země začínající znakem +.</string>
+    <string name="cloud_auth_code_body">Zadejte přihlašovací kód, který vám poslal Telegram. Zkontrolujte zprávy v Telegramu na telefonu.</string>
+    <string name="cloud_auth_email_body">Telegram k ověření tohoto přihlášení vyžaduje e-mailovou adresu.</string>
+    <string name="cloud_auth_email_code_body">Zadejte ověřovací kód, který Telegram odeslal na vaši e-mailovou adresu.</string>
+    <string name="cloud_auth_entry_failed">Telegram nemohl zadaný údaj ověřit. Zkontrolujte ho a zkuste to znovu.</string>
+    <string name="wallpaper_browse_internet">Prohlížejte si internet</string>
+    <string name="wallpaper_online_landscapes">Krajiny</string>
+    <string name="wallpaper_online_cityscapes">Panoráma města</string>
+    <string name="wallpaper_online_sunsets">Západy slunce</string>
+    <string name="wallpaper_online_clear">Jasný výběr</string>
+    <string name="wallpaper_online_more">Načíst více</string>
+    <string name="wallpaper_online_downloading">Stahování fotek…</string>
+    <string name="wallpaper_online_limit">Můžete vybrat až %1$d fotografií.</string>
+    <string name="mood_night_views">Noční výhledy</string>
+    <string name="mood_space">Prostor</string>
 </resources>

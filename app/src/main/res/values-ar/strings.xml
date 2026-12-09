@@ -736,4 +736,22 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
+    <string name="remote_edit_button">تعديل الزر</string>
+    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
+    <string name="cloud_auth_use_phone">استخدام رقم الهاتف</string>
+    <string name="cloud_auth_phone_body">أدخل رقم هاتفك على Telegram مع رمز البلد، بدءًا بعلامة +.</string>
+    <string name="cloud_auth_code_body">أدخل رمز تسجيل الدخول الذي أرسله Telegram. راجع رسائل Telegram على هاتفك.</string>
+    <string name="cloud_auth_email_body">يتطلب Telegram عنوان بريد إلكتروني للتحقق من تسجيل الدخول هذا.</string>
+    <string name="cloud_auth_email_code_body">أدخل رمز التحقق الذي أرسله Telegram إلى عنوان بريدك الإلكتروني.</string>
+    <string name="cloud_auth_entry_failed">تعذّر على Telegram التحقق مما أدخلته. راجعه وحاول مجددًا.</string>
+    <string name="wallpaper_browse_internet">تصفح الإنترنت</string>
+    <string name="wallpaper_online_landscapes">المناظر الطبيعية</string>
+    <string name="wallpaper_online_cityscapes">مناظر المدينة</string>
+    <string name="wallpaper_online_sunsets">غروب الشمس</string>
+    <string name="wallpaper_online_clear">مسح التحديد</string>
+    <string name="wallpaper_online_more">تحميل المزيد</string>
+    <string name="wallpaper_online_downloading">جارٍ تنزيل الصور…</string>
+    <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
+    <string name="mood_night_views">مناظر ليلية</string>
+    <string name="mood_space">الفضاء</string>
 </resources>
