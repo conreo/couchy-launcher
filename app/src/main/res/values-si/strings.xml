@@ -88,6 +88,8 @@
     <string name="remote_unassigned">සිතියම්ගත නොකළ</string>
     <string name="remote_mapped_to">%1$s වෙත සිතියම්ගත කර ඇත</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">බොත්තම සංස්කරණය කරන්න</string>
+    <string name="remote_button_already_mapped">මෙම බොත්තම දැනටමත් පවරා ඇත.</string>
     <string name="remote_remove_button">බොත්තම ඉවත් කරන්න</string>
     <string name="remote_remove_button_confirm">%1$s සහ එහි සියලුම සිතියම් ඉවත් කරන්නද?</string>
     <string name="remote_add_vendor">විකුණුම්කරු බොත්තම එක් කරන්න</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Forget the Telegram login on this TV</string>
     <string name="cloud_auth_title">සම්බන්ධ කරන්න Telegram</string>
     <string name="cloud_auth_body">ඔබගේ දුරකථනයේ Telegram → සැකසීම් → උපාංග → Link Desktop Device විවෘත කර, පසුව මෙම කේතය ස්කෑන් කරන්න.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram ලොගින් QR කේතය</string>
     <string name="cloud_auth_waiting">Telegram සඳහා රැඳී සිටිමින්…</string>
     <string name="cloud_auth_password_title">දෙපියවර සත්‍යාපනය</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">මෙම ෆෝල්ඩරයට සහාය දක්වන වීඩියෝ නොමැත.</string>
     <string name="wallpaper_video_access_failed">Couchy තෝරාගත් වීඩියෝ වෙත ප්‍රවේශ විය නොහැක.</string>
     <string name="pick_photo">ඡායාරූපයක් තෝරන්න...</string>
+    <string name="wallpaper_browse_internet">අන්තර්ජාලය පිරික්සන්න</string>
+    <string name="wallpaper_online_landscapes">භූ දර්ශන</string>
+    <string name="wallpaper_online_cityscapes">නගර දර්ශන</string>
+    <string name="wallpaper_online_sunsets">හිරු බැස යෑම</string>
+    <string name="wallpaper_online_clear">පැහැදිලි තේරීම</string>
+    <string name="wallpaper_online_more">වැඩිපුර පටවන්න</string>
+    <string name="wallpaper_online_downloading">ඡායාරූප බාගත කරමින්...</string>
+    <string name="wallpaper_online_limit">ඔබට %1$d ඡායාරූප දක්වා තේරිය හැක.</string>
     <string name="wallpaper_photo_access">ඡායාරූප ප්‍රවේශයට ඉඩ දෙන්න</string>
     <string name="wallpaper_photos_empty">ඡායාරූප හමු නොවිණි.</string>
     <string name="wallpaper_photo_failed">Couchy තෝරාගත් ඡායාරූපය විවෘත කිරීමට නොහැකි විය.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">වන ධාරා</string>
     <string name="mood_aurora">උතුරු විදුලි පහන්</string>
     <string name="mood_snow">හිම පතනය</string>
+    <string name="mood_night_views">රාත්රී දසුන්</string>
+    <string name="mood_space">අවකාශය</string>
     <string name="mood_birds">පිටිපස්සේ කුරුල්ලෝ</string>
     <string name="mood_playback_unavailable">මෙම මනෝභාවය සඳහා වීඩියෝ වාදනය කළ නොහැක.</string>
     <string name="show_vpn_button">VPN බොත්තම පෙන්වන්න</string>
