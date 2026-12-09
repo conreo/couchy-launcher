@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Μη χαρτογραφημένο</string>
     <string name="remote_mapped_to">Αντιστοιχίστηκε σε %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Επεξεργασία κουμπιού</string>
+    <string name="remote_button_already_mapped">Αυτό το κουμπί έχει ήδη αντιστοιχιστεί.</string>
     <string name="remote_remove_button">Κουμπί αφαίρεσης</string>
     <string name="remote_remove_button_confirm">Να καταργηθεί το %1$s και όλες οι αντιστοιχίσεις του;</string>
     <string name="remote_add_vendor">Κουμπί προσθήκης προμηθευτή</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Ξεχάστε τη σύνδεση Telegram σε αυτήν την τηλεόραση</string>
     <string name="cloud_auth_title">Σύνδεση Telegram</string>
     <string name="cloud_auth_body">Στο τηλέφωνό σας ανοίξτε το Telegram → Ρυθμίσεις → Συσκευές → Σύνδεση συσκευής επιφάνειας εργασίας και, στη συνέχεια, σαρώστε αυτόν τον κωδικό.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram κωδικός σύνδεσης QR</string>
     <string name="cloud_auth_waiting">Αναμονή για Telegram…</string>
     <string name="cloud_auth_password_title">Επαλήθευση σε δύο βήματα</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Αυτός ο φάκελος δεν έχει υποστηριζόμενα βίντεο.</string>
     <string name="wallpaper_video_access_failed">Το Couchy δεν μπόρεσε να αποκτήσει πρόσβαση στα επιλεγμένα βίντεο.</string>
     <string name="pick_photo">Επιλέξτε μια φωτογραφία…</string>
+    <string name="wallpaper_browse_internet">Περιηγηθείτε στο διαδίκτυο</string>
+    <string name="wallpaper_online_landscapes">Τοπία</string>
+    <string name="wallpaper_online_cityscapes">Αστικά τοπία</string>
+    <string name="wallpaper_online_sunsets">Ηλιοβασιλέματα</string>
+    <string name="wallpaper_online_clear">Εκκαθάριση επιλογής</string>
+    <string name="wallpaper_online_more">Φορτώστε περισσότερα</string>
+    <string name="wallpaper_online_downloading">Λήψη φωτογραφιών…</string>
+    <string name="wallpaper_online_limit">Μπορείτε να επιλέξετε έως και %1$d φωτογραφίες.</string>
     <string name="wallpaper_photo_access">Επιτρέψτε την πρόσβαση στις φωτογραφίες</string>
     <string name="wallpaper_photos_empty">Δεν βρέθηκαν φωτογραφίες.</string>
     <string name="wallpaper_photo_failed">Το Couchy δεν μπόρεσε να ανοίξει την επιλεγμένη φωτογραφία.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Δασικά ρυάκια</string>
     <string name="mood_aurora">Βόρειο σέλας</string>
     <string name="mood_snow">Χιονόπτωση</string>
+    <string name="mood_night_views">Νυχτερινή θέα</string>
+    <string name="mood_space">Διάστημα</string>
     <string name="mood_birds">Πουλιά πίσω αυλής</string>
     <string name="mood_playback_unavailable">Δεν ήταν δυνατή η αναπαραγωγή βίντεο για αυτήν τη διάθεση.</string>
     <string name="show_vpn_button">Εμφάνιση κουμπιού VPN</string>
