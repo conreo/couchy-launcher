@@ -88,6 +88,8 @@
     <string name="remote_unassigned">マッピングされていない</string>
     <string name="remote_mapped_to">%1$sにマッピング</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ボタンを編集</string>
+    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
     <string name="remote_remove_button">削除ボタン</string>
     <string name="remote_remove_button_confirm">%1$s とそのすべてのマッピングを削除しますか?</string>
     <string name="remote_add_vendor">ベンダーの追加ボタン</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">このテレビのTelegramログインを削除します</string>
     <string name="cloud_auth_title">Telegramを接続</string>
     <string name="cloud_auth_body">スマートフォンでTelegram → 設定 → デバイス → デスクトップデバイスをリンクを開き、コードをスキャンします。</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegramログイン用QRコード</string>
     <string name="cloud_auth_waiting">Telegramを待っています…</string>
     <string name="cloud_auth_password_title">2段階認証</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">このフォルダに対応する動画がありません。</string>
     <string name="wallpaper_video_access_failed">選択した動画に Couchy がアクセスできませんでした。</string>
     <string name="pick_photo">写真を選択…</string>
+    <string name="wallpaper_browse_internet">インターネットを閲覧する</string>
+    <string name="wallpaper_online_landscapes">風景</string>
+    <string name="wallpaper_online_cityscapes">都市景観</string>
+    <string name="wallpaper_online_sunsets">夕日</string>
+    <string name="wallpaper_online_clear">選択をクリア</string>
+    <string name="wallpaper_online_more">さらにロードする</string>
+    <string name="wallpaper_online_downloading">写真をダウンロード中…</string>
+    <string name="wallpaper_online_limit">最大 %1$d 枚の写真を選択できます。</string>
     <string name="wallpaper_photo_access">写真へのアクセスを許可</string>
     <string name="wallpaper_photos_empty">写真が見つかりませんでした。</string>
     <string name="wallpaper_photo_failed">選択した写真を Couchy で開けませんでした。</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">森の小川</string>
     <string name="mood_aurora">オーロラ</string>
     <string name="mood_snow">降雪</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">宇宙</string>
     <string name="mood_birds">裏庭の鳥</string>
     <string name="mood_playback_unavailable">この雰囲気に合うビデオは再生できませんでした。</string>
     <string name="show_vpn_button">VPNボタンを表示</string>
