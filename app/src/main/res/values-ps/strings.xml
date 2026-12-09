@@ -88,6 +88,8 @@
     <string name="remote_unassigned">بې نقشه</string>
     <string name="remote_mapped_to">%1$s ته نقشه شوې</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">تڼۍ سمول</string>
+    <string name="remote_button_already_mapped">دا تڼۍ لا دمخه ټاکل شوې ده.</string>
     <string name="remote_remove_button">د لرې کولو تڼۍ</string>
     <string name="remote_remove_button_confirm">%1$s او د هغې ټولې نقشې لرې کړئ؟</string>
     <string name="remote_add_vendor">د پلورونکي تڼۍ اضافه کړئ</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">په دې تلویزیون کې Telegram ننوتل هیر کړئ</string>
     <string name="cloud_auth_title">نښلول Telegram</string>
     <string name="cloud_auth_body">په خپل تلیفون کې خلاص کړئ Telegram → ترتیبات → وسایل → د ډیسټاپ وسیله لینک کړئ، بیا دا کوډ سکین کړئ.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram ننوت QR کوډ</string>
     <string name="cloud_auth_waiting">د Telegram په انتظار...</string>
     <string name="cloud_auth_password_title">دوه مرحلې تایید</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">دا فولډر هیڅ ملاتړ شوي ویډیو نلري.</string>
     <string name="wallpaper_video_access_failed">Couchy نشي کولی ټاکل شوي ویډیوګانو ته لاسرسی ومومي.</string>
     <string name="pick_photo">عکس غوره کړئ…</string>
+    <string name="wallpaper_browse_internet">انټرنیټ وپلټئ</string>
+    <string name="wallpaper_online_landscapes">منظرې</string>
+    <string name="wallpaper_online_cityscapes">د ښار منظرې</string>
+    <string name="wallpaper_online_sunsets">لمرونه</string>
+    <string name="wallpaper_online_clear">روښانه انتخاب</string>
+    <string name="wallpaper_online_more">نور پورته کړئ</string>
+    <string name="wallpaper_online_downloading">عکسونه کښته کول…</string>
+    <string name="wallpaper_online_limit">تاسو کولی شئ تر %1$d عکسونه وټاکئ.</string>
     <string name="wallpaper_photo_access">عکس ته د لاسرسي اجازه ورکړئ</string>
     <string name="wallpaper_photos_empty">هیڅ عکسونه ونه موندل شول.</string>
     <string name="wallpaper_photo_failed">Couchy نشي کولی ټاکل شوی عکس خلاص کړي.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">د ځنګل سیندونه</string>
     <string name="mood_aurora">شمالي څراغونه</string>
     <string name="mood_snow">واوره</string>
+    <string name="mood_night_views">د شپې لیدونه</string>
+    <string name="mood_space">فضا</string>
     <string name="mood_birds">شاته مرغان</string>
     <string name="mood_playback_unavailable">د دې مزاج لپاره هیڅ ویډیو نشي چلولی.</string>
     <string name="show_vpn_button">د VPN تڼۍ ښکاره کړئ</string>
