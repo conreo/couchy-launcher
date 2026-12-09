@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Pa hartë</string>
     <string name="remote_mapped_to">Hartuar në %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redakto butonin</string>
+    <string name="remote_button_already_mapped">Ky buton është caktuar tashmë.</string>
     <string name="remote_remove_button">Butoni i heqjes</string>
     <string name="remote_remove_button_confirm">Të hiqen %1$s dhe të gjitha paraqitjet e tij?</string>
     <string name="remote_add_vendor">Shto butonin e shitësit</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Harrojeni hyrjen në Telegram në këtë televizor</string>
     <string name="cloud_auth_title">Lidhe Telegram</string>
     <string name="cloud_auth_body">Në telefonin tuaj hapni Telegram → Cilësimet → Pajisjet → Lidhni pajisjen e desktopit, më pas skanoni këtë kod.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Kodi i hyrjes Telegram QR</string>
     <string name="cloud_auth_waiting">Në pritje të Telegram…</string>
     <string name="cloud_auth_password_title">Verifikimi me dy hapa</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Kjo dosje nuk ka video të mbështetura.</string>
     <string name="wallpaper_video_access_failed">Couchy nuk mund të hynte në videot e zgjedhura.</string>
     <string name="pick_photo">Zgjidh një foto…</string>
+    <string name="wallpaper_browse_internet">Shfletoni internetin</string>
+    <string name="wallpaper_online_landscapes">Peisazhet</string>
+    <string name="wallpaper_online_cityscapes">Peisazhet e qytetit</string>
+    <string name="wallpaper_online_sunsets">perëndimet e diellit</string>
+    <string name="wallpaper_online_clear">Pastro përzgjedhjen</string>
+    <string name="wallpaper_online_more">Ngarko më shumë</string>
+    <string name="wallpaper_online_downloading">Po shkarkon fotot…</string>
+    <string name="wallpaper_online_limit">Mund të zgjidhni deri në foto %1$d.</string>
     <string name="wallpaper_photo_access">Lejo qasjen në foto</string>
     <string name="wallpaper_photos_empty">Nuk u gjet asnjë foto.</string>
     <string name="wallpaper_photo_failed">Couchy nuk mund ta hapte foton e zgjedhur.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Përrenj pyjorë</string>
     <string name="mood_aurora">Dritat veriore</string>
     <string name="mood_snow">Reshjet e borës</string>
+    <string name="mood_night_views">Pamje të natës</string>
+    <string name="mood_space">Hapësirë</string>
     <string name="mood_birds">Zogjtë e oborrit të shtëpisë</string>
     <string name="mood_playback_unavailable">Nuk mund të luhej asnjë video për këtë gjendje.</string>
     <string name="show_vpn_button">Shfaq butonin VPN</string>
