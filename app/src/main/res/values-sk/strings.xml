@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nezmapované</string>
     <string name="remote_mapped_to">Mapované na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Upraviť tlačidlo</string>
+    <string name="remote_button_already_mapped">Toto tlačidlo je už priradené.</string>
     <string name="remote_remove_button">Tlačidlo Odstrániť</string>
     <string name="remote_remove_button_confirm">Odstrániť %1$s a všetky jeho priradenia?</string>
     <string name="remote_add_vendor">Tlačidlo Pridať dodávateľa</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Zabudnite na prihlásenie Telegram na tomto televízore</string>
     <string name="cloud_auth_title">Pripojiť Telegram</string>
     <string name="cloud_auth_body">V telefóne otvorte Telegram → Nastavenia → Zariadenia → Prepojiť stolové zariadenie a potom naskenujte tento kód.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram prihlasovací kód QR</string>
     <string name="cloud_auth_waiting">Čaká sa na Telegram…</string>
     <string name="cloud_auth_password_title">Dvojstupňové overenie</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Tento priečinok neobsahuje žiadne podporované videá.</string>
     <string name="wallpaper_video_access_failed">Couchy nemohol získať prístup k vybratým videám.</string>
     <string name="pick_photo">Vyberte fotku…</string>
+    <string name="wallpaper_browse_internet">Prehľadávajte internet</string>
+    <string name="wallpaper_online_landscapes">Krajinky</string>
+    <string name="wallpaper_online_cityscapes">Panorámy miest</string>
+    <string name="wallpaper_online_sunsets">Západy slnka</string>
+    <string name="wallpaper_online_clear">Vymazať výber</string>
+    <string name="wallpaper_online_more">Načítať viac</string>
+    <string name="wallpaper_online_downloading">Sťahujú sa fotky…</string>
+    <string name="wallpaper_online_limit">Môžete vybrať až %1$d fotografií.</string>
     <string name="wallpaper_photo_access">Povoliť prístup k fotkám</string>
     <string name="wallpaper_photos_empty">Nenašli sa žiadne fotografie.</string>
     <string name="wallpaper_photo_failed">Couchy sa nepodarilo otvoriť vybratú fotografiu.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Lesné potoky</string>
     <string name="mood_aurora">Polárna žiara</string>
     <string name="mood_snow">Sneženie</string>
+    <string name="mood_night_views">Nočné výhľady</string>
+    <string name="mood_space">Priestor</string>
     <string name="mood_birds">Záhradné vtáky</string>
     <string name="mood_playback_unavailable">Pre túto náladu nebolo možné prehrať žiadne videá.</string>
     <string name="show_vpn_button">Zobraziť tlačidlo VPN</string>
