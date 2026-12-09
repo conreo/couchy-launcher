@@ -88,6 +88,8 @@
     <string name="remote_unassigned">வரைபடமாக்கப்படவில்லை</string>
     <string name="remote_mapped_to">%1$s க்கு வரைபடம்</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">பொத்தானைத் திருத்து</string>
+    <string name="remote_button_already_mapped">இந்தப் பொத்தான் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.</string>
     <string name="remote_remove_button">நீக்கு பொத்தான்</string>
     <string name="remote_remove_button_confirm">%1$s மற்றும் அதன் அனைத்து மேப்பிங்குகளையும் அகற்றவா?</string>
     <string name="remote_add_vendor">விற்பனையாளர் பொத்தானைச் சேர்க்கவும்</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">இந்த டிவியில் Telegram உள்நுழைவை மறந்து விடுங்கள்</string>
     <string name="cloud_auth_title">இணைக்கவும் Telegram</string>
     <string name="cloud_auth_body">உங்கள் மொபைலில் Telegram → அமைப்புகள் → சாதனங்கள் → இணைப்பு டெஸ்க்டாப் சாதனத்தைத் திறந்து, இந்தக் குறியீட்டை ஸ்கேன் செய்யவும்.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram உள்நுழைவு QR குறியீடு</string>
     <string name="cloud_auth_waiting">Telegramக்காகக் காத்திருக்கிறது…</string>
     <string name="cloud_auth_password_title">இரண்டு-படி சரிபார்ப்பு</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">இந்தக் கோப்புறையில் ஆதரிக்கப்படும் வீடியோக்கள் இல்லை.</string>
     <string name="wallpaper_video_access_failed">Couchy தேர்ந்தெடுத்த வீடியோக்களை அணுக முடியவில்லை.</string>
     <string name="pick_photo">புகைப்படத்தைத் தேர்ந்தெடு…</string>
+    <string name="wallpaper_browse_internet">இணையத்தில் உலாவவும்</string>
+    <string name="wallpaper_online_landscapes">இயற்கைக்காட்சிகள்</string>
+    <string name="wallpaper_online_cityscapes">நகரக் காட்சிகள்</string>
+    <string name="wallpaper_online_sunsets">சூரிய அஸ்தமனம்</string>
+    <string name="wallpaper_online_clear">தெளிவான தேர்வு</string>
+    <string name="wallpaper_online_more">மேலும் ஏற்றவும்</string>
+    <string name="wallpaper_online_downloading">புகைப்படங்களைப் பதிவிறக்குகிறது…</string>
+    <string name="wallpaper_online_limit">நீங்கள் %1$d புகைப்படங்கள் வரை தேர்ந்தெடுக்கலாம்.</string>
     <string name="wallpaper_photo_access">புகைப்பட அணுகலை அனுமதிக்கவும்</string>
     <string name="wallpaper_photos_empty">புகைப்படங்கள் எதுவும் கிடைக்கவில்லை.</string>
     <string name="wallpaper_photo_failed">Couchy தேர்ந்தெடுத்த புகைப்படத்தைத் திறக்க முடியவில்லை.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">வன நீரோடைகள்</string>
     <string name="mood_aurora">வடக்கு விளக்குகள்</string>
     <string name="mood_snow">பனிப்பொழிவு</string>
+    <string name="mood_night_views">இரவு காட்சிகள்</string>
+    <string name="mood_space">விண்வெளி</string>
     <string name="mood_birds">கொல்லைப்புற பறவைகள்</string>
     <string name="mood_playback_unavailable">இந்த மனநிலைக்கான எந்த வீடியோக்களையும் இயக்க முடியாது.</string>
     <string name="show_vpn_button">VPN பொத்தானைக் காட்டு</string>
