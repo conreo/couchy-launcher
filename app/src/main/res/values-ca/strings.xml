@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Sense cartografiar</string>
     <string name="remote_mapped_to">S\'ha assignat a %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edita el botó</string>
+    <string name="remote_button_already_mapped">Aquest botó ja està assignat.</string>
     <string name="remote_remove_button">Botó Eliminar</string>
     <string name="remote_remove_button_confirm">Vols suprimir %1$s i tots els seus mapes?</string>
     <string name="remote_add_vendor">Botó Afegeix un proveïdor</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Oblideu l\'inici de sessió Telegram en aquest televisor</string>
     <string name="cloud_auth_title">Connecta Telegram</string>
     <string name="cloud_auth_body">Al telèfon, obriu Telegram → Configuració → Dispositius → Enllaça el dispositiu d\'escriptori i, a continuació, escaneja aquest codi.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram codi d\'inici de sessió QR.</string>
     <string name="cloud_auth_waiting">S\'està esperant Telegram...</string>
     <string name="cloud_auth_password_title">Verificació en dos passos</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Aquesta carpeta no té vídeos admesos.</string>
     <string name="wallpaper_video_access_failed">Couchy no ha pogut accedir als vídeos seleccionats.</string>
     <string name="pick_photo">Tria una foto...</string>
+    <string name="wallpaper_browse_internet">Navegar per internet</string>
+    <string name="wallpaper_online_landscapes">Paisatges</string>
+    <string name="wallpaper_online_cityscapes">Paisatges urbans</string>
+    <string name="wallpaper_online_sunsets">Postes de sol</string>
+    <string name="wallpaper_online_clear">Esborra la selecció</string>
+    <string name="wallpaper_online_more">Carregueu més</string>
+    <string name="wallpaper_online_downloading">S\'estan baixant fotos...</string>
+    <string name="wallpaper_online_limit">Podeu seleccionar fins a fotografies %1$d.</string>
     <string name="wallpaper_photo_access">Permet l\'accés a les fotos</string>
     <string name="wallpaper_photos_empty">No s\'han trobat fotos.</string>
     <string name="wallpaper_photo_failed">Couchy no ha pogut obrir la foto seleccionada.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Rierols forestals</string>
     <string name="mood_aurora">Aurores boreals</string>
     <string name="mood_snow">Nevada</string>
+    <string name="mood_night_views">Vistes nocturnes</string>
+    <string name="mood_space">Espai</string>
     <string name="mood_birds">Ocells del pati del darrere</string>
     <string name="mood_playback_unavailable">No s\'ha pogut reproduir cap vídeo d\'aquest estat d\'ànim.</string>
     <string name="show_vpn_button">Mostra el botó VPN.</string>
