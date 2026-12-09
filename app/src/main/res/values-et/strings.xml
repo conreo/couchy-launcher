@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muuda nuppu</string>
+    <string name="remote_button_already_mapped">See nupp on juba määratud.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Kas eemaldada %1$s ja kõik selle kaardid?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Unustage selle teleri Telegram sisselogimine</string>
     <string name="cloud_auth_title">Ühendage Telegram</string>
     <string name="cloud_auth_body">Avage oma telefonis Telegram → Seaded → Seadmed → Linkige töölauaseade, seejärel skannige see kood.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram sisselogimiskood QR</string>
     <string name="cloud_auth_waiting">Telegram ootel…</string>
     <string name="cloud_auth_password_title">Kaheastmeline kinnitamine</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Sellel kaustal pole toetatud videoid.</string>
     <string name="wallpaper_video_access_failed">Couchy ei pääsenud valitud videotele juurde.</string>
     <string name="pick_photo">Valige foto…</string>
+    <string name="wallpaper_browse_internet">Sirvige Internetti</string>
+    <string name="wallpaper_online_landscapes">Maastikud</string>
+    <string name="wallpaper_online_cityscapes">Linnapildid</string>
+    <string name="wallpaper_online_sunsets">Päikeseloojangud</string>
+    <string name="wallpaper_online_clear">Tühjenda valik</string>
+    <string name="wallpaper_online_more">Laadige rohkem</string>
+    <string name="wallpaper_online_downloading">Fotode allalaadimine…</string>
+    <string name="wallpaper_online_limit">Saate valida kuni %1$d fotot.</string>
     <string name="wallpaper_photo_access">Luba juurdepääs fotodele</string>
     <string name="wallpaper_photos_empty">Fotosid ei leitud.</string>
     <string name="wallpaper_photo_failed">Couchy ei saanud valitud fotot avada.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Metsaojad</string>
     <string name="mood_aurora">Virmalised</string>
     <string name="mood_snow">Lumesadu</string>
+    <string name="mood_night_views">Öised vaated</string>
+    <string name="mood_space">Kosmos</string>
     <string name="mood_birds">Koduaia linnud</string>
     <string name="mood_playback_unavailable">Selle meeleolu jaoks ei saa esitada ühtegi videot.</string>
     <string name="show_vpn_button">Näita nuppu VPN</string>
