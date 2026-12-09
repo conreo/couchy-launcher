@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ti ko ṣe yaworan</string>
     <string name="remote_mapped_to">Ya aworan si %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
+    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
     <string name="remote_remove_button">Yọ bọtini kuro</string>
     <string name="remote_remove_button_confirm">Yọ %1$s kuro ati gbogbo awọn maapu rẹ bi?</string>
     <string name="remote_add_vendor">Fi bọtini ataja kun</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Gbagbe iwọle Telegram lori TV yii</string>
     <string name="cloud_auth_title">Sopọ Telegram</string>
     <string name="cloud_auth_body">Lori foonu rẹ ṣii Telegram → Eto → Awọn ẹrọ → Ẹrọ Ojú-iṣẹ Ọna asopọ, lẹhinna ṣayẹwo koodu yii.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram wiwọle QR koodu</string>
     <string name="cloud_auth_waiting">Nduro de Telegram…</string>
     <string name="cloud_auth_password_title">Meji-igbese ijerisi</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">folda yii ko ni awọn fidio ti o ni atilẹyin.</string>
     <string name="wallpaper_video_access_failed">Couchy ko le wọle si awọn fidio ti o yan.</string>
     <string name="pick_photo">Yan fọto kan…</string>
+    <string name="wallpaper_browse_internet">Ṣawakiri intanẹẹti</string>
+    <string name="wallpaper_online_landscapes">Awọn oju ilẹ</string>
+    <string name="wallpaper_online_cityscapes">Awọn iwo ilu</string>
+    <string name="wallpaper_online_sunsets">Iwọoorun</string>
+    <string name="wallpaper_online_clear">Ko yiyan</string>
+    <string name="wallpaper_online_more">Kojọpọ diẹ sii</string>
+    <string name="wallpaper_online_downloading">Ngba awọn fọto silẹ…</string>
+    <string name="wallpaper_online_limit">O le yan to awọn fọto %1$d.</string>
     <string name="wallpaper_photo_access">Gba aaye wọle si fọto</string>
     <string name="wallpaper_photos_empty">Ko si awọn fọto ti a rii.</string>
     <string name="wallpaper_photo_failed">Couchy ko le ṣii fọto ti o yan.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Awọn ṣiṣan igbo</string>
     <string name="mood_aurora">Northern imọlẹ</string>
     <string name="mood_snow">Òjò dídì</string>
+    <string name="mood_night_views">Awọn iwo alẹ</string>
+    <string name="mood_space">Aaye</string>
     <string name="mood_birds">Awọn ẹyẹ ehinkunle</string>
     <string name="mood_playback_unavailable">Ko si awọn fidio fun iṣesi yii ti o le dun.</string>
     <string name="show_vpn_button">Fi bọtini VPN han</string>
