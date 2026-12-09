@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ongekarteer</string>
     <string name="remote_mapped_to">Gekarteer na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigeer knoppie</string>
+    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
     <string name="remote_remove_button">Verwyder knoppie</string>
     <string name="remote_remove_button_confirm">Verwyder %1$s en al sy kartering?</string>
     <string name="remote_add_vendor">Voeg verkoper by knoppie</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Vergeet die Telegram-aanmelding op hierdie TV</string>
     <string name="cloud_auth_title">Koppel Telegram</string>
     <string name="cloud_auth_body">Maak op jou foon oop Telegram → Instellings → Toestelle → Koppel lessenaartoestel, skandeer dan hierdie kode.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram aanmeld QR kode</string>
     <string name="cloud_auth_waiting">Wag tans vir Telegram …</string>
     <string name="cloud_auth_password_title">Twee-stap verifikasie</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Hierdie vouer het geen ondersteunde video\'s nie.</string>
     <string name="wallpaper_video_access_failed">Couchy kon nie toegang tot die geselekteerde video\'s kry nie.</string>
     <string name="pick_photo">Kies \'n foto...</string>
+    <string name="wallpaper_browse_internet">Blaai deur die internet</string>
+    <string name="wallpaper_online_landscapes">Landskappe</string>
+    <string name="wallpaper_online_cityscapes">Stadsgesigte</string>
+    <string name="wallpaper_online_sunsets">Sonsondergange</string>
+    <string name="wallpaper_online_clear">Vee keuse uit</string>
+    <string name="wallpaper_online_more">Laai meer</string>
+    <string name="wallpaper_online_downloading">Laai tans foto\'s af …</string>
+    <string name="wallpaper_online_limit">Jy kan tot %1$d foto\'s kies.</string>
     <string name="wallpaper_photo_access">Laat fototoegang toe</string>
     <string name="wallpaper_photos_empty">Geen foto\'s gevind nie.</string>
     <string name="wallpaper_photo_failed">Couchy kon nie die geselekteerde foto oopmaak nie.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Bosstrome</string>
     <string name="mood_aurora">Noordelike ligte</string>
     <string name="mood_snow">Sneeuval</string>
+    <string name="mood_night_views">Nag uitsigte</string>
+    <string name="mood_space">Ruimte</string>
     <string name="mood_birds">Agterplaas voëls</string>
     <string name="mood_playback_unavailable">Geen video\'s vir hierdie bui kon gespeel word nie.</string>
     <string name="show_vpn_button">Wys VPN-knoppie</string>
