@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Eşlenmemiş</string>
     <string name="remote_mapped_to">%1$s ile eşlendi</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Düğmeyi düzenle</string>
+    <string name="remote_button_already_mapped">Bu düğme zaten atanmış.</string>
     <string name="remote_remove_button">Düğmeyi kaldır</string>
     <string name="remote_remove_button_confirm">%1$s ve tüm eşlemeleri kaldırılsın mı?</string>
     <string name="remote_add_vendor">Satıcı ekle düğmesi</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Bu TV’de Telegram oturumunu kaldır</string>
     <string name="cloud_auth_title">Telegram’ı bağla</string>
     <string name="cloud_auth_body">Telefonunuzda Telegram → Ayarlar → Cihazlar → Masaüstü cihazı bağla’yı açın ve kodu tarayın.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram giriş QR kodu</string>
     <string name="cloud_auth_waiting">Telegram bekleniyor…</string>
     <string name="cloud_auth_password_title">İki adımlı doğrulama</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Bu klasörde desteklenen video yok.</string>
     <string name="wallpaper_video_access_failed">Couchy seçilen videolara erişemedi.</string>
     <string name="pick_photo">Fotoğraf seç…</string>
+    <string name="wallpaper_browse_internet">İnternete göz atın</string>
+    <string name="wallpaper_online_landscapes">Manzaralar</string>
+    <string name="wallpaper_online_cityscapes">Şehir manzaraları</string>
+    <string name="wallpaper_online_sunsets">Gün batımı</string>
+    <string name="wallpaper_online_clear">Seçimi temizle</string>
+    <string name="wallpaper_online_more">Daha fazlasını yükle</string>
+    <string name="wallpaper_online_downloading">Fotoğraflar indiriliyor…</string>
+    <string name="wallpaper_online_limit">En fazla %1$d fotoğraf seçebilirsiniz.</string>
     <string name="wallpaper_photo_access">Fotoğraf erişimine izin ver</string>
     <string name="wallpaper_photos_empty">Fotoğraf bulunamadı.</string>
     <string name="wallpaper_photo_failed">Couchy seçili fotoğrafı açamadı.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Orman akarsuları</string>
     <string name="mood_aurora">Kuzey ışıkları</string>
     <string name="mood_snow">Kar yağışı</string>
+    <string name="mood_night_views">Gece manzarası</string>
+    <string name="mood_space">Uzay</string>
     <string name="mood_birds">Arka bahçedeki kuşlar</string>
     <string name="mood_playback_unavailable">Bu ruh haline uygun hiçbir video oynatılamadı.</string>
     <string name="show_vpn_button">VPN düğmesini göster</string>
