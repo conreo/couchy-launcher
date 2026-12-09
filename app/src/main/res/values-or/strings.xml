@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ଅନ୍-ମ୍ୟାପ୍ |</string>
     <string name="remote_mapped_to">%1$s ସହିତ ମ୍ୟାପ୍ ହୋଇଛି |</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ବଟନ୍ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="remote_button_already_mapped">ଏହି ବଟନ୍ ପୂର୍ବରୁ ନ୍ୟସ୍ତ ହୋଇଛି।</string>
     <string name="remote_remove_button">ବଟନ୍ ଅପସାରଣ କରନ୍ତୁ |</string>
     <string name="remote_remove_button_confirm">%1$s ଏବଂ ଏହାର ସମସ୍ତ ମ୍ୟାପିଂ ଅପସାରଣ କରନ୍ତୁ?</string>
     <string name="remote_add_vendor">ବିକ୍ରେତା ବଟନ୍ ଯୋଡନ୍ତୁ |</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">ଏହି ଟିଭିରେ Telegram ଲଗଇନ୍ ଭୁଲିଯାଅ |</string>
     <string name="cloud_auth_title">ସଂଯୋଗ କରନ୍ତୁ Telegram</string>
     <string name="cloud_auth_body">ଆପଣଙ୍କ ଫୋନରେ ଖୋଲନ୍ତୁ Telegram → ସେଟିଙ୍ଗ୍ → ଡିଭାଇସ୍ → ଡେସ୍କଟପ୍ ଡିଭାଇସ୍ ଲିଙ୍କ୍ କରନ୍ତୁ, ତାପରେ ଏହି କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ |</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram ଲଗଇନ୍ QR କୋଡ୍ |</string>
     <string name="cloud_auth_waiting">Telegram ପାଇଁ ଅପେକ୍ଷା…</string>
     <string name="cloud_auth_password_title">ଦୁଇ ସୋପାନ ଯାଞ୍ଚ |</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">ଏହି ଫୋଲ୍ଡରର କ supported ଣସି ସମର୍ଥିତ ଭିଡିଓ ନାହିଁ |</string>
     <string name="wallpaper_video_access_failed">Couchy ମନୋନୀତ ଭିଡିଓଗୁଡିକୁ ପ୍ରବେଶ କରିପାରିଲା ନାହିଁ |</string>
     <string name="pick_photo">ଏକ ଫଟୋ ବାଛ…</string>
+    <string name="wallpaper_browse_internet">ଇଣ୍ଟରନେଟ୍ ବ୍ରାଉଜ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_landscapes">ଲ୍ୟାଣ୍ଡସ୍କେପ୍</string>
+    <string name="wallpaper_online_cityscapes">ସିଟିସ୍କେପ୍ |</string>
+    <string name="wallpaper_online_sunsets">ସୂର୍ଯ୍ୟାସ୍ତ |</string>
+    <string name="wallpaper_online_clear">ଚୟନ ସଫା କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_more">ଅଧିକ ଲୋଡ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_downloading">ଫଟୋ ଡାଉନଲୋଡ୍…</string>
+    <string name="wallpaper_online_limit">ଆପଣ %1$d ଫଟୋ ଚୟନ କରିପାରିବେ |</string>
     <string name="wallpaper_photo_access">ଫଟୋ ପ୍ରବେଶକୁ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
     <string name="wallpaper_photos_empty">କ photos ଣସି ଫଟୋ ମିଳିଲା ନାହିଁ |</string>
     <string name="wallpaper_photo_failed">Couchy ମନୋନୀତ ଫଟୋ ଖୋଲିପାରିଲା ନାହିଁ |</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">ଜଙ୍ଗଲ ସ୍ରୋତ |</string>
     <string name="mood_aurora">ଉତ୍ତର ଆଲୋକ</string>
     <string name="mood_snow">ତୁଷାରପାତ</string>
+    <string name="mood_night_views">ରାତିର ଦୃଶ୍ୟ |</string>
+    <string name="mood_space">ସ୍ଥାନ</string>
     <string name="mood_birds">ପଛପଟ ପକ୍ଷୀ |</string>
     <string name="mood_playback_unavailable">ଏହି ମନୋବଳ ପାଇଁ କ videos ଣସି ଭିଡିଓ ଖେଳାଯାଇପାରିବ ନାହିଁ |</string>
     <string name="show_vpn_button">VPN ବଟନ୍ ଦେଖାନ୍ତୁ |</string>
