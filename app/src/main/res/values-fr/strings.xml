@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Non mappé</string>
     <string name="remote_mapped_to">Action attribuée : %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Modifier le bouton</string>
+    <string name="remote_button_already_mapped">Ce bouton est déjà attribué.</string>
     <string name="remote_remove_button">Supprimer le bouton</string>
     <string name="remote_remove_button_confirm">Supprimer %1$s et tous ses mappages ?</string>
     <string name="remote_add_vendor">Bouton Ajouter un fournisseur</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Oublier la connexion Telegram sur ce téléviseur</string>
     <string name="cloud_auth_title">Connecter Telegram</string>
     <string name="cloud_auth_body">Sur le téléphone : Telegram → Paramètres → Appareils → Relier un appareil, puis scannez ce code.</string>
+    <string name="cloud_auth_use_phone">Utiliser le numéro de téléphone</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">QR code de connexion Telegram</string>
     <string name="cloud_auth_waiting">En attente de Telegram…</string>
     <string name="cloud_auth_password_title">Validation en deux étapes</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Ce dossier ne contient aucune vidéo compatible.</string>
     <string name="wallpaper_video_access_failed">Couchy n’a pas pu accéder aux vidéos sélectionnées.</string>
     <string name="pick_photo">Choisir une photo…</string>
+    <string name="wallpaper_browse_internet">Naviguer sur Internet</string>
+    <string name="wallpaper_online_landscapes">Paysages</string>
+    <string name="wallpaper_online_cityscapes">Paysages urbains</string>
+    <string name="wallpaper_online_sunsets">Couchers de soleil</string>
+    <string name="wallpaper_online_clear">Effacer la sélection</string>
+    <string name="wallpaper_online_more">Charger plus</string>
+    <string name="wallpaper_online_downloading">Téléchargement de photos…</string>
+    <string name="wallpaper_online_limit">Vous pouvez sélectionner jusqu\'à des photos %1$d.</string>
     <string name="wallpaper_photo_access">Autoriser l’accès aux photos</string>
     <string name="wallpaper_photos_empty">Aucune photo trouvée.</string>
     <string name="wallpaper_photo_failed">Couchy n’a pas pu ouvrir la photo sélectionnée.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Ruisseaux forestiers</string>
     <string name="mood_aurora">Aurores boréales</string>
     <string name="mood_snow">Chutes de neige</string>
+    <string name="mood_night_views">Paysages nocturnes</string>
+    <string name="mood_space">Espace</string>
     <string name="mood_birds">Oiseaux de basse-cour</string>
     <string name="mood_playback_unavailable">Aucune vidéo de cette ambiance ne peut être lue.</string>
     <string name="show_vpn_button">Afficher le bouton VPN</string>
