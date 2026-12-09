@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Зураглаагүй</string>
     <string name="remote_mapped_to">%1$s дээр зурагдсан</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Товчлуур засах</string>
+    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
     <string name="remote_remove_button">Устгах товч</string>
     <string name="remote_remove_button_confirm">%1$s болон түүний бүх зураглалыг устгах уу?</string>
     <string name="remote_add_vendor">Борлуулагч нэмэх товч</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Энэ зурагт дээр Telegram нэвтрэхээ март</string>
     <string name="cloud_auth_title">Telegram холбох</string>
     <string name="cloud_auth_body">Утсандаа Telegram → Тохиргоо → Төхөөрөмжүүд → Ширээний төхөөрөмжийг холбоно уу, дараа нь энэ кодыг скан хийнэ үү.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram нэвтрэх QR код</string>
     <string name="cloud_auth_waiting">Telegram-г хүлээж байна...</string>
     <string name="cloud_auth_password_title">Хоёр шатлалт баталгаажуулалт</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Энэ фолдерт дэмжигдсэн видео байхгүй байна.</string>
     <string name="wallpaper_video_access_failed">Couchy сонгосон видеонуудад хандаж чадсангүй.</string>
     <string name="pick_photo">Зураг сонгох...</string>
+    <string name="wallpaper_browse_internet">Интернет үзэх</string>
+    <string name="wallpaper_online_landscapes">Ландшафтууд</string>
+    <string name="wallpaper_online_cityscapes">Хотын үзэмж</string>
+    <string name="wallpaper_online_sunsets">Нар жаргах</string>
+    <string name="wallpaper_online_clear">Сонголтыг арилгах</string>
+    <string name="wallpaper_online_more">Илүү их ачаална уу</string>
+    <string name="wallpaper_online_downloading">Зураг татаж байна...</string>
+    <string name="wallpaper_online_limit">Та %1$d хүртэлх зургийг сонгох боломжтой.</string>
     <string name="wallpaper_photo_access">Зураг авахыг зөвшөөрөх</string>
     <string name="wallpaper_photos_empty">Зураг олдсонгүй.</string>
     <string name="wallpaper_photo_failed">Couchy сонгосон зургийг нээж чадсангүй.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Ойн горхи</string>
     <string name="mood_aurora">Хойд гэрэл</string>
     <string name="mood_snow">Цас орох</string>
+    <string name="mood_night_views">Шөнийн үзэл бодол</string>
+    <string name="mood_space">Орон зай</string>
     <string name="mood_birds">Арын хашааны шувууд</string>
     <string name="mood_playback_unavailable">Энэ сэтгэлийн байдалд зориулсан видеог тоглуулах боломжгүй.</string>
     <string name="show_vpn_button">VPN товчийг харуулах</string>
