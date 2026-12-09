@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Унмаппед</string>
     <string name="remote_mapped_to">Мапирано на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Уреди дугме</string>
+    <string name="remote_button_already_mapped">Ово дугме је већ додељено.</string>
     <string name="remote_remove_button">Уклони дугме</string>
     <string name="remote_remove_button_confirm">Уклонити %1$s и сва његова пресликавања?</string>
     <string name="remote_add_vendor">Дугме за додавање добављача</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Заборавите Telegram пријаву на овом ТВ-у</string>
     <string name="cloud_auth_title">Повежи Telegram</string>
     <string name="cloud_auth_body">На телефону отворите Telegram → Подешавања → Уређаји → Повежи Десктоп уређај, а затим скенирајте овај код.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram код за пријаву QR</string>
     <string name="cloud_auth_waiting">Чека се Telegram…</string>
     <string name="cloud_auth_password_title">Верификација у два корака</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Овај фолдер нема подржане видео снимке.</string>
     <string name="wallpaper_video_access_failed">Couchy није могао да приступи изабраним видео записима.</string>
     <string name="pick_photo">Изаберите фотографију…</string>
+    <string name="wallpaper_browse_internet">Претражујте интернет</string>
+    <string name="wallpaper_online_landscapes">Пејзажи</string>
+    <string name="wallpaper_online_cityscapes">Цитисцапес</string>
+    <string name="wallpaper_online_sunsets">Заласци сунца</string>
+    <string name="wallpaper_online_clear">Обриши избор</string>
+    <string name="wallpaper_online_more">Учитај више</string>
+    <string name="wallpaper_online_downloading">Преузимање фотографија…</string>
+    <string name="wallpaper_online_limit">Можете одабрати највише %1$d фотографија.</string>
     <string name="wallpaper_photo_access">Дозволите приступ фотографији</string>
     <string name="wallpaper_photos_empty">Фотографије нису пронађене.</string>
     <string name="wallpaper_photo_failed">Couchy није могао да отвори изабрану фотографију.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Шумски потоци</string>
     <string name="mood_aurora">Нортхерн лигхтс</string>
     <string name="mood_snow">Снежне падавине</string>
+    <string name="mood_night_views">Ноћни погледи</string>
+    <string name="mood_space">Спаце</string>
     <string name="mood_birds">Дворишне птице</string>
     <string name="mood_playback_unavailable">Ниједан видео за ово расположење није могао да се пусти.</string>
     <string name="show_vpn_button">Прикажи дугме VPN</string>
