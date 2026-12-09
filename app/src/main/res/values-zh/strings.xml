@@ -88,6 +88,8 @@
     <string name="remote_unassigned">未映射</string>
     <string name="remote_mapped_to">映射到 %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">编辑按键</string>
+    <string name="remote_button_already_mapped">此按键已分配。</string>
     <string name="remote_remove_button">删除按钮</string>
     <string name="remote_remove_button_confirm">删除 %1$s 及其所有映射？</string>
     <string name="remote_add_vendor">添加供应商按钮</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">清除此电视上保存的 Telegram 登录</string>
     <string name="cloud_auth_title">连接 Telegram</string>
     <string name="cloud_auth_body">在手机上打开 Telegram → 设置 → 设备 → 关联桌面设备，然后扫描此二维码。</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram 登录二维码</string>
     <string name="cloud_auth_waiting">正在等待 Telegram…</string>
     <string name="cloud_auth_password_title">两步验证</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">此文件夹没有受支持的视频。</string>
     <string name="wallpaper_video_access_failed">Couchy 无法访问所选视频。</string>
     <string name="pick_photo">选择照片…</string>
+    <string name="wallpaper_browse_internet">浏览互联网</string>
+    <string name="wallpaper_online_landscapes">风景</string>
+    <string name="wallpaper_online_cityscapes">城市风光</string>
+    <string name="wallpaper_online_sunsets">日落</string>
+    <string name="wallpaper_online_clear">清除选择</string>
+    <string name="wallpaper_online_more">加载更多</string>
+    <string name="wallpaper_online_downloading">正在下载照片...</string>
+    <string name="wallpaper_online_limit">您最多可以选择 %1$d 张照片。</string>
     <string name="wallpaper_photo_access">允许访问照片</string>
     <string name="wallpaper_photos_empty">未找到照片。</string>
     <string name="wallpaper_photo_failed">Couchy 无法打开所选照片。</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">森林溪流</string>
     <string name="mood_aurora">北极光</string>
     <string name="mood_snow">降雪</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">太空</string>
     <string name="mood_birds">后院的鸟</string>
     <string name="mood_playback_unavailable">无法播放这种心情的视频。</string>
     <string name="show_vpn_button">显示 VPN 按钮</string>
