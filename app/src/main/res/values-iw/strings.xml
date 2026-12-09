@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ללא מיפוי</string>
     <string name="remote_mapped_to">ממופה אל %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">עריכת כפתור</string>
+    <string name="remote_button_already_mapped">הכפתור הזה כבר ממופה.</string>
     <string name="remote_remove_button">הסרת כפתור</string>
     <string name="remote_remove_button_confirm">להסיר את %1$s ואת כל המיפויים שלו?</string>
     <string name="remote_add_vendor">הוספת כפתור יצרן</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">יציאה מחשבון Telegram בטלוויזיה זו</string>
     <string name="cloud_auth_title">חיבור ל־Telegram</string>
     <string name="cloud_auth_body">באפליקציית Telegram בטלפון, פתחו את ההגדרות, בחרו ״מכשירים״ ואז ״קישור מכשיר שולחני״, וסרקו את הקוד.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">קוד QR להתחברות ל־Telegram</string>
     <string name="cloud_auth_waiting">ממתינים ל־Telegram…</string>
     <string name="cloud_auth_password_title">אימות דו־שלבי</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">אין בתיקייה הזו סרטונים נתמכים.</string>
     <string name="wallpaper_video_access_failed">ל-Couchy לא הייתה גישה לסרטונים שנבחרו.</string>
     <string name="pick_photo">בחירת תמונה…</string>
+    <string name="wallpaper_browse_internet">עיון באינטרנט</string>
+    <string name="wallpaper_online_landscapes">נופים</string>
+    <string name="wallpaper_online_cityscapes">נופים עירוניים</string>
+    <string name="wallpaper_online_sunsets">שקיעות</string>
+    <string name="wallpaper_online_clear">ניקוי הבחירה</string>
+    <string name="wallpaper_online_more">טעינת תמונות נוספות</string>
+    <string name="wallpaper_online_downloading">מוריד תמונות…</string>
+    <string name="wallpaper_online_limit">אפשר לבחור עד %1$d תמונות.</string>
     <string name="wallpaper_photo_access">מתן גישה לתמונות</string>
     <string name="wallpaper_photos_empty">לא נמצאו תמונות.</string>
     <string name="wallpaper_photo_failed">לא ניתן לפתוח את התמונה שנבחרה.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">נחלי יער</string>
     <string name="mood_aurora">הזוהר הצפוני</string>
     <string name="mood_snow">שלג</string>
+    <string name="mood_night_views">נופי לילה</string>
+    <string name="mood_space">חלל</string>
     <string name="mood_birds">ציפורים בחצר האחורית</string>
     <string name="mood_playback_unavailable">לא ניתן להפעיל סרטונים עבור האווירה הזו.</string>
     <string name="show_vpn_button">הצגת כפתור VPN</string>
