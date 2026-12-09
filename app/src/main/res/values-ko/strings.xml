@@ -88,6 +88,8 @@
     <string name="remote_unassigned">매핑되지 않음</string>
     <string name="remote_mapped_to">%1$s에 매핑됨</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">버튼 편집</string>
+    <string name="remote_button_already_mapped">이 버튼은 이미 할당되어 있습니다.</string>
     <string name="remote_remove_button">버튼 제거</string>
     <string name="remote_remove_button_confirm">%1$s 및 모든 해당 매핑을 제거하시겠습니까?</string>
     <string name="remote_add_vendor">공급업체 추가 버튼</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">이 TV에서 Telegram 로그인 정보를 삭제합니다.</string>
     <string name="cloud_auth_title">Telegram 연결</string>
     <string name="cloud_auth_body">휴대전화에서 Telegram → 설정 → 기기 → 데스크톱 기기 연결을 열고 코드를 스캔하세요.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram 로그인 QR 코드</string>
     <string name="cloud_auth_waiting">Telegram 대기 중…</string>
     <string name="cloud_auth_password_title">2단계 인증</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">이 폴더에 지원되는 동영상이 없습니다.</string>
     <string name="wallpaper_video_access_failed">Couchy가 선택한 동영상에 접근할 수 없습니다.</string>
     <string name="pick_photo">사진 선택…</string>
+    <string name="wallpaper_browse_internet">인터넷 검색</string>
+    <string name="wallpaper_online_landscapes">풍경</string>
+    <string name="wallpaper_online_cityscapes">도시 풍경</string>
+    <string name="wallpaper_online_sunsets">일몰</string>
+    <string name="wallpaper_online_clear">선택 취소</string>
+    <string name="wallpaper_online_more">더 로드하기</string>
+    <string name="wallpaper_online_downloading">사진 다운로드 중…</string>
+    <string name="wallpaper_online_limit">최대 %1$d 사진까지 선택할 수 있습니다.</string>
     <string name="wallpaper_photo_access">사진 접근 허용</string>
     <string name="wallpaper_photos_empty">사진이 없습니다.</string>
     <string name="wallpaper_photo_failed">Couchy에서 선택한 사진을 열 수 없습니다.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">산림 하천</string>
     <string name="mood_aurora">북극광</string>
     <string name="mood_snow">강설량</string>
+    <string name="mood_night_views">야경</string>
+    <string name="mood_space">공간</string>
     <string name="mood_birds">뒷마당 새</string>
     <string name="mood_playback_unavailable">이 분위기에 해당하는 동영상을 재생할 수 없습니다.</string>
     <string name="show_vpn_button">VPN 버튼 표시</string>

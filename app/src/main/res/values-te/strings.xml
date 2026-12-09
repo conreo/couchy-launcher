@@ -88,6 +88,8 @@
     <string name="remote_unassigned">మ్యాప్ చేయబడలేదు</string>
     <string name="remote_mapped_to">%1$sకి మ్యాప్ చేయబడింది</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
+    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
     <string name="remote_remove_button">తీసివేయి బటన్</string>
     <string name="remote_remove_button_confirm">%1$s మరియు దాని అన్ని మ్యాపింగ్‌లను తీసివేయాలా?</string>
     <string name="remote_add_vendor">విక్రేత బటన్‌ను జోడించండి</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">ఈ టీవీలో Telegram లాగిన్‌ని మర్చిపో</string>
     <string name="cloud_auth_title">కనెక్ట్ చేయండి Telegram</string>
     <string name="cloud_auth_body">మీ ఫోన్‌లో Telegram → సెట్టింగ్‌లు → పరికరాలు → లింక్ డెస్క్‌టాప్ పరికరాన్ని తెరిచి, ఆపై ఈ కోడ్‌ని స్కాన్ చేయండి.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram లాగిన్ QR కోడ్</string>
     <string name="cloud_auth_waiting">Telegram కోసం వేచి ఉంది…</string>
     <string name="cloud_auth_password_title">రెండు-దశల ధృవీకరణ</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">ఈ ఫోల్డర్‌కు మద్దతు ఉన్న వీడియోలు లేవు.</string>
     <string name="wallpaper_video_access_failed">Couchy ఎంచుకున్న వీడియోలను యాక్సెస్ చేయలేకపోయింది.</string>
     <string name="pick_photo">ఫోటోను ఎంచుకోండి...</string>
+    <string name="wallpaper_browse_internet">ఇంటర్నెట్ బ్రౌజ్ చేయండి</string>
+    <string name="wallpaper_online_landscapes">ప్రకృతి దృశ్యాలు</string>
+    <string name="wallpaper_online_cityscapes">నగర దృశ్యాలు</string>
+    <string name="wallpaper_online_sunsets">సూర్యాస్తమయాలు</string>
+    <string name="wallpaper_online_clear">ఎంపికను క్లియర్ చేయండి</string>
+    <string name="wallpaper_online_more">మరింత లోడ్ చేయండి</string>
+    <string name="wallpaper_online_downloading">ఫోటోలను డౌన్‌లోడ్ చేస్తోంది…</string>
+    <string name="wallpaper_online_limit">మీరు గరిష్టంగా %1$d ఫోటోలను ఎంచుకోవచ్చు.</string>
     <string name="wallpaper_photo_access">ఫోటో యాక్సెస్‌ను అనుమతించండి</string>
     <string name="wallpaper_photos_empty">ఫోటోలు ఏవీ కనుగొనబడలేదు.</string>
     <string name="wallpaper_photo_failed">Couchy ఎంచుకున్న ఫోటోను తెరవలేకపోయింది.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">అటవీ ప్రవాహాలు</string>
     <string name="mood_aurora">ఉత్తర దీపాలు</string>
     <string name="mood_snow">హిమపాతం</string>
+    <string name="mood_night_views">రాత్రి వీక్షణలు</string>
+    <string name="mood_space">స్పేస్</string>
     <string name="mood_birds">పెరటి పక్షులు</string>
     <string name="mood_playback_unavailable">ఈ మానసిక స్థితికి సంబంధించిన వీడియోలు ఏవీ ప్లే చేయబడవు.</string>
     <string name="show_vpn_button">VPN బటన్‌ను చూపు</string>

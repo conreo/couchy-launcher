@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Khariidad la\'aan</string>
     <string name="remote_mapped_to">Loo sameeyay %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Wax ka beddel badhanka</string>
+    <string name="remote_button_already_mapped">Badhankan hore ayaa loo qoondeeyay.</string>
     <string name="remote_remove_button">Ka saar badhanka</string>
     <string name="remote_remove_button_confirm">Ka saar %1$s iyo dhammaan khariidadaha?</string>
     <string name="remote_add_vendor">Ku dar badhanka iibiyaha</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Illoow lambarka Telegram ee TV-ga</string>
     <string name="cloud_auth_title">Isku xirka Telegram</string>
     <string name="cloud_auth_body">Taleefankaaga ka fur Telegram → Settings → Devices → Link Desktop Device, ka dibna baar koodhkan.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram code-ga gelitaanka QR</string>
     <string name="cloud_auth_waiting">Waxaan sugeynaa Telegram...</string>
     <string name="cloud_auth_password_title">Xaqiijinta laba tallaabo</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Faylkani ma laha fiidiyowyo la taageeray.</string>
     <string name="wallpaper_video_access_failed">Couchy ma heli karin fiidiyowyada la doortay.</string>
     <string name="pick_photo">Soo qaado sawir...</string>
+    <string name="wallpaper_browse_internet">Ka baadho internetka</string>
+    <string name="wallpaper_online_landscapes">Muuqaalo muuqaal ah</string>
+    <string name="wallpaper_online_cityscapes">Muuqaallada magaalada</string>
+    <string name="wallpaper_online_sunsets">Qorrax dhaca</string>
+    <string name="wallpaper_online_clear">Nadiifi xulashada</string>
+    <string name="wallpaper_online_more">Wax badan soo rar</string>
+    <string name="wallpaper_online_downloading">Soo dejinaya sawirada…</string>
+    <string name="wallpaper_online_limit">Waxaad dooran kartaa ilaa %1$d sawiro.</string>
     <string name="wallpaper_photo_access">U oggolow inaad hesho sawirro</string>
     <string name="wallpaper_photos_empty">Sawirro lama helin.</string>
     <string name="wallpaper_photo_failed">Couchy lama furi karin sawirka la doortay.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">durdurrada kaynta</string>
     <string name="mood_aurora">Nalalka waqooyi</string>
     <string name="mood_snow">Barafka da\'a</string>
+    <string name="mood_night_views">Muuqaallada habeenkii</string>
+    <string name="mood_space">Meel bannaan</string>
     <string name="mood_birds">Shimbiraha dhabarka dambe</string>
     <string name="mood_playback_unavailable">Wax muuqaal ah oo niyaddan ah lama daabici karo</string>
     <string name="show_vpn_button">Muuji badhanka VPN</string>

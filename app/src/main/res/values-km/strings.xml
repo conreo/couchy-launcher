@@ -88,6 +88,8 @@
     <string name="remote_unassigned">មិនបានគូសផែនទី</string>
     <string name="remote_mapped_to">ផែនទីទៅ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">កែសម្រួលប៊ូតុង</string>
+    <string name="remote_button_already_mapped">ប៊ូតុងនេះត្រូវបានកំណត់រួចហើយ។</string>
     <string name="remote_remove_button">លុបប៊ូតុង</string>
     <string name="remote_remove_button_confirm">លុប %1$s និងការគូសវាសទាំងអស់មែនទេ?</string>
     <string name="remote_add_vendor">បន្ថែមប៊ូតុងអ្នកលក់</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">បំភ្លេចការចូល Telegram នៅលើទូរទស្សន៍នេះ។</string>
     <string name="cloud_auth_title">ភ្ជាប់ Telegram</string>
     <string name="cloud_auth_body">នៅលើទូរសព្ទរបស់អ្នកបើក Telegram → Settings → Devices → Link Desktop Device បន្ទាប់មកស្កេនលេខកូដនេះ។</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram ចូល QR កូដ</string>
     <string name="cloud_auth_waiting">កំពុងរង់ចាំ Telegram…</string>
     <string name="cloud_auth_password_title">ការផ្ទៀងផ្ទាត់ពីរជំហាន</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">ថតនេះមិនមានវីដេអូដែលគាំទ្រទេ។</string>
     <string name="wallpaper_video_access_failed">Couchy មិនអាចចូលប្រើវីដេអូដែលបានជ្រើសរើសទេ។</string>
     <string name="pick_photo">ជ្រើសរើសរូបថត…</string>
+    <string name="wallpaper_browse_internet">រុករកអ៊ីនធឺណិត</string>
+    <string name="wallpaper_online_landscapes">ទេសភាព</string>
+    <string name="wallpaper_online_cityscapes">ទេសភាពទីក្រុង</string>
+    <string name="wallpaper_online_sunsets">ថ្ងៃលិច</string>
+    <string name="wallpaper_online_clear">ជម្រះការជ្រើសរើស</string>
+    <string name="wallpaper_online_more">ផ្ទុកច្រើនទៀត</string>
+    <string name="wallpaper_online_downloading">កំពុងទាញយករូបថត...</string>
+    <string name="wallpaper_online_limit">អ្នកអាចជ្រើសរើសរូបថតរហូតដល់ %1$d ។</string>
     <string name="wallpaper_photo_access">អនុញ្ញាតឱ្យចូលប្រើរូបថត</string>
     <string name="wallpaper_photos_empty">រកមិនឃើញរូបថតទេ។</string>
     <string name="wallpaper_photo_failed">Couchy មិនអាចបើករូបថតដែលបានជ្រើសរើសទេ។</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">ស្ទ្រីមព្រៃឈើ</string>
     <string name="mood_aurora">ពន្លឺខាងជើង</string>
     <string name="mood_snow">ព្រិលធ្លាក់</string>
+    <string name="mood_night_views">ទិដ្ឋភាពពេលយប់</string>
+    <string name="mood_space">លំហ</string>
     <string name="mood_birds">បក្សីខាងក្រោយផ្ទះ</string>
     <string name="mood_playback_unavailable">គ្មានវីដេអូសម្រាប់អារម្មណ៍នេះអាចត្រូវបានចាក់។</string>
     <string name="show_vpn_button">បង្ហាញប៊ូតុង VPN</string>

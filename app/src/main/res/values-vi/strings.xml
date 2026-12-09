@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Chưa được lập bản đồ</string>
     <string name="remote_mapped_to">Ánh xạ tới %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Chỉnh sửa nút</string>
+    <string name="remote_button_already_mapped">Nút này đã được gán.</string>
     <string name="remote_remove_button">Nút xóa</string>
     <string name="remote_remove_button_confirm">Xóa %1$s và tất cả ánh xạ của nó?</string>
     <string name="remote_add_vendor">Thêm nút nhà cung cấp</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Xoá thông tin đăng nhập Telegram trên TV này</string>
     <string name="cloud_auth_title">Kết nối Telegram</string>
     <string name="cloud_auth_body">Trên điện thoại, mở Telegram → Cài đặt → Thiết bị → Liên kết thiết bị máy tính, rồi quét mã.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Mã QR đăng nhập Telegram</string>
     <string name="cloud_auth_waiting">Đang chờ Telegram…</string>
     <string name="cloud_auth_password_title">Xác minh hai bước</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Thư mục này không có video được hỗ trợ.</string>
     <string name="wallpaper_video_access_failed">Couchy không thể truy cập các video đã chọn.</string>
     <string name="pick_photo">Chọn ảnh…</string>
+    <string name="wallpaper_browse_internet">Duyệt internet</string>
+    <string name="wallpaper_online_landscapes">phong cảnh</string>
+    <string name="wallpaper_online_cityscapes">Cảnh quan thành phố</string>
+    <string name="wallpaper_online_sunsets">Hoàng hôn</string>
+    <string name="wallpaper_online_clear">Xóa lựa chọn</string>
+    <string name="wallpaper_online_more">Tải thêm</string>
+    <string name="wallpaper_online_downloading">Đang tải ảnh xuống…</string>
+    <string name="wallpaper_online_limit">Bạn có thể chọn tối đa ảnh %1$d.</string>
     <string name="wallpaper_photo_access">Cho phép truy cập ảnh</string>
     <string name="wallpaper_photos_empty">Không tìm thấy ảnh.</string>
     <string name="wallpaper_photo_failed">Couchy không thể mở ảnh đã chọn.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Suối rừng</string>
     <string name="mood_aurora">đèn phía bắc</string>
     <string name="mood_snow">Tuyết rơi</string>
+    <string name="mood_night_views">Cảnh đêm</string>
+    <string name="mood_space">không gian</string>
     <string name="mood_birds">Chim sân sau</string>
     <string name="mood_playback_unavailable">Không thể phát video nào có tâm trạng này.</string>
     <string name="show_vpn_button">Hiện nút VPN</string>

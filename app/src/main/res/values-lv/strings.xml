@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Rediģēt pogu</string>
+    <string name="remote_button_already_mapped">Šī poga jau ir piešķirta.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Vai noņemt %1$s un visus tā kartējumus?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Aizmirstiet Telegram pieteikšanos šajā televizorā</string>
     <string name="cloud_auth_title">Pievienojiet Telegram</string>
     <string name="cloud_auth_body">Tālrunī atveriet Telegram → Iestatījumi → Ierīces → Saistīt darbvirsmas ierīci, pēc tam skenējiet šo kodu.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram pieteikšanās QR kods</string>
     <string name="cloud_auth_waiting">Gaida Telegram…</string>
     <string name="cloud_auth_password_title">Divpakāpju verifikācija</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Šajā mapē nav atbalstītu videoklipu.</string>
     <string name="wallpaper_video_access_failed">Couchy nevarēja piekļūt atlasītajiem videoklipiem.</string>
     <string name="pick_photo">Izvēlieties fotoattēlu…</string>
+    <string name="wallpaper_browse_internet">Pārlūkojiet internetu</string>
+    <string name="wallpaper_online_landscapes">Ainavas</string>
+    <string name="wallpaper_online_cityscapes">Pilsētas ainavas</string>
+    <string name="wallpaper_online_sunsets">Saulrieti</string>
+    <string name="wallpaper_online_clear">Notīrīt atlasi</string>
+    <string name="wallpaper_online_more">Ielādēt vairāk</string>
+    <string name="wallpaper_online_downloading">Notiek fotoattēlu lejupielāde…</string>
+    <string name="wallpaper_online_limit">Varat atlasīt līdz pat %1$d fotoattēliem.</string>
     <string name="wallpaper_photo_access">Atļaut piekļuvi fotoattēlam</string>
     <string name="wallpaper_photos_empty">Netika atrasts neviens fotoattēls.</string>
     <string name="wallpaper_photo_failed">Couchy nevarēja atvērt atlasīto fotoattēlu.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Meža straumes</string>
     <string name="mood_aurora">Ziemeļblāzma</string>
     <string name="mood_snow">Snigšana</string>
+    <string name="mood_night_views">Nakts skati</string>
+    <string name="mood_space">Kosmoss</string>
     <string name="mood_birds">Piemājas putni</string>
     <string name="mood_playback_unavailable">Nevarēja atskaņot nevienu videoklipu šim noskaņojumam.</string>
     <string name="show_vpn_button">Parādiet pogu VPN</string>

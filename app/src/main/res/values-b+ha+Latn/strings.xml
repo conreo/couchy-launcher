@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ba a tsara taswira ba</string>
     <string name="remote_mapped_to">An tsara shi zuwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gyara maɓalli</string>
+    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
     <string name="remote_remove_button">Cire maɓallin</string>
     <string name="remote_remove_button_confirm">Cire %1$s da duk taswirar sa?</string>
     <string name="remote_add_vendor">Ƙara maɓallin mai siyarwa</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Manta Telegram shiga kan wannan TV</string>
     <string name="cloud_auth_title">Haɗa Telegram</string>
     <string name="cloud_auth_body">A wayar ka bude Telegram → Settings → Devices → Link Desktop Device, sannan ka duba wannan lambar.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram shiga QR code</string>
     <string name="cloud_auth_waiting">Ana jira Telegram…</string>
     <string name="cloud_auth_password_title">Tabbatar da matakai biyu</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Wannan babban fayil ɗin bashi da tallafin bidiyo.</string>
     <string name="wallpaper_video_access_failed">Couchy ya kasa samun dama ga zaɓaɓɓun bidiyon.</string>
     <string name="pick_photo">Zaɓi hoto…</string>
+    <string name="wallpaper_browse_internet">Shiga intanet</string>
+    <string name="wallpaper_online_landscapes">shimfidar wuri</string>
+    <string name="wallpaper_online_cityscapes">Yanayin birni</string>
+    <string name="wallpaper_online_sunsets">Faɗuwar rana</string>
+    <string name="wallpaper_online_clear">Share zaɓi</string>
+    <string name="wallpaper_online_more">Ƙara ƙarin</string>
+    <string name="wallpaper_online_downloading">Ana sauke hotuna…</string>
+    <string name="wallpaper_online_limit">Kuna iya zaɓar hotuna har zuwa %1$d.</string>
     <string name="wallpaper_photo_access">Bada damar hoto</string>
     <string name="wallpaper_photos_empty">Babu hotuna da aka samu.</string>
     <string name="wallpaper_photo_failed">Couchy ya kasa buɗe hoton da aka zaɓa.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Rafukan daji</string>
     <string name="mood_aurora">Hasken Arewa</string>
     <string name="mood_snow">Dusar kankara</string>
+    <string name="mood_night_views">Ra\'ayin dare</string>
+    <string name="mood_space">sarari</string>
     <string name="mood_birds">Tsuntsayen bayan gida</string>
     <string name="mood_playback_unavailable">Ba za a iya kunna bidiyo don wannan yanayin ba.</string>
     <string name="show_vpn_button">Nuna maɓallin VPN.</string>

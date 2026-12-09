@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ไม่ได้แมป</string>
     <string name="remote_mapped_to">แมปกับ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">แก้ไขปุ่ม</string>
+    <string name="remote_button_already_mapped">ปุ่มนี้ถูกกำหนดไว้แล้ว</string>
     <string name="remote_remove_button">ปุ่มลบ</string>
     <string name="remote_remove_button_confirm">ลบ %1$s และการแมปทั้งหมดออกหรือไม่</string>
     <string name="remote_add_vendor">เพิ่มปุ่มผู้ขาย</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">ลบข้อมูลเข้าสู่ระบบ Telegram บนทีวีนี้</string>
     <string name="cloud_auth_title">เชื่อมต่อ Telegram</string>
     <string name="cloud_auth_body">บนโทรศัพท์ เปิด Telegram → การตั้งค่า → อุปกรณ์ → เชื่อมโยงอุปกรณ์เดสก์ท็อป แล้วสแกนรหัส</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">คิวอาร์โค้ดเข้าสู่ระบบ Telegram</string>
     <string name="cloud_auth_waiting">กำลังรอ Telegram…</string>
     <string name="cloud_auth_password_title">การยืนยันสองขั้นตอน</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">โฟลเดอร์นี้ไม่มีวิดีโอที่รองรับ</string>
     <string name="wallpaper_video_access_failed">Couchy ไม่สามารถเข้าถึงวิดีโอที่เลือกได้</string>
     <string name="pick_photo">เลือกรูปภาพ…</string>
+    <string name="wallpaper_browse_internet">ท่องอินเทอร์เน็ต</string>
+    <string name="wallpaper_online_landscapes">ทิวทัศน์</string>
+    <string name="wallpaper_online_cityscapes">ทิวทัศน์ของเมือง</string>
+    <string name="wallpaper_online_sunsets">พระอาทิตย์ตก</string>
+    <string name="wallpaper_online_clear">ล้างการเลือก</string>
+    <string name="wallpaper_online_more">โหลดเพิ่ม</string>
+    <string name="wallpaper_online_downloading">กำลังดาวน์โหลดรูปภาพ...</string>
+    <string name="wallpaper_online_limit">คุณสามารถเลือกภาพถ่ายได้สูงสุด %1$d</string>
     <string name="wallpaper_photo_access">อนุญาตให้เข้าถึงรูปภาพ</string>
     <string name="wallpaper_photos_empty">ไม่พบรูปภาพ</string>
     <string name="wallpaper_photo_failed">Couchy ไม่สามารถเปิดรูปภาพที่เลือกได้</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">ลำธารในป่า</string>
     <string name="mood_aurora">แสงเหนือ</string>
     <string name="mood_snow">หิมะตก</string>
+    <string name="mood_night_views">ทิวทัศน์ยามค่ำคืน</string>
+    <string name="mood_space">อวกาศ</string>
     <string name="mood_birds">นกหลังบ้าน</string>
     <string name="mood_playback_unavailable">ไม่สามารถเล่นวิดีโอสำหรับอารมณ์นี้ได้</string>
     <string name="show_vpn_button">แสดงปุ่ม VPN</string>

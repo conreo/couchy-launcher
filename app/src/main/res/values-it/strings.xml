@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Non mappato</string>
     <string name="remote_mapped_to">Mappato su %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Modifica pulsante</string>
+    <string name="remote_button_already_mapped">Questo pulsante è già assegnato.</string>
     <string name="remote_remove_button">Pulsante Rimuovi</string>
     <string name="remote_remove_button_confirm">Rimuovere %1$s e tutte le sue mappature?</string>
     <string name="remote_add_vendor">Pulsante Aggiungi fornitore</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Rimuovi l’accesso a Telegram da questa TV</string>
     <string name="cloud_auth_title">Collega Telegram</string>
     <string name="cloud_auth_body">Sul telefono apri Telegram → Impostazioni → Dispositivi → Collega dispositivo desktop, poi scansiona il codice.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Codice QR di accesso a Telegram</string>
     <string name="cloud_auth_waiting">In attesa di Telegram…</string>
     <string name="cloud_auth_password_title">Verifica in due passaggi</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Questa cartella non contiene video supportati.</string>
     <string name="wallpaper_video_access_failed">Couchy non ha potuto accedere ai video selezionati.</string>
     <string name="pick_photo">Scegli una foto…</string>
+    <string name="wallpaper_browse_internet">Naviga in Internet</string>
+    <string name="wallpaper_online_landscapes">Paesaggi</string>
+    <string name="wallpaper_online_cityscapes">Paesaggi urbani</string>
+    <string name="wallpaper_online_sunsets">Tramonti</string>
+    <string name="wallpaper_online_clear">Cancella selezione</string>
+    <string name="wallpaper_online_more">Carica di più</string>
+    <string name="wallpaper_online_downloading">Download delle foto…</string>
+    <string name="wallpaper_online_limit">Puoi selezionare fino a %1$d foto.</string>
     <string name="wallpaper_photo_access">Consenti accesso alle foto</string>
     <string name="wallpaper_photos_empty">Nessuna foto trovata.</string>
     <string name="wallpaper_photo_failed">Couchy non ha potuto aprire la foto selezionata.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Ruscelli della foresta</string>
     <string name="mood_aurora">Aurora boreale</string>
     <string name="mood_snow">Nevicata</string>
+    <string name="mood_night_views">Viste notturne</string>
+    <string name="mood_space">Spazio</string>
     <string name="mood_birds">Uccelli del cortile</string>
     <string name="mood_playback_unavailable">Non è stato possibile riprodurre video per questo stato d\'animo.</string>
     <string name="show_vpn_button">Mostra pulsante VPN</string>

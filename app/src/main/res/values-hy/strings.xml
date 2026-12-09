@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Չքարտեզագրված</string>
     <string name="remote_mapped_to">Քարտեզագրված է %1$s-ին</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Խմբագրել կոճակը</string>
+    <string name="remote_button_already_mapped">Այս կոճակն արդեն նշանակված է։</string>
     <string name="remote_remove_button">Հեռացնել կոճակը</string>
     <string name="remote_remove_button_confirm">Հեռացնե՞լ %1$s-ն ու դրա բոլոր քարտեզագրումները:</string>
     <string name="remote_add_vendor">Ավելացնել վաճառող կոճակ</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Մոռացեք Telegram մուտքն այս հեռուստացույցով</string>
     <string name="cloud_auth_title">Միացնել Telegram</string>
     <string name="cloud_auth_body">Ձեր հեռախոսում բացեք Telegram → Կարգավորումներ → Սարքեր → Կապեք աշխատասեղանի սարքը, ապա սկանավորեք այս կոդը:</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram մուտքի QR կոդը</string>
     <string name="cloud_auth_waiting">Սպասում է Telegram…</string>
     <string name="cloud_auth_password_title">Երկու քայլ ստուգում</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Այս պանակում աջակցվող տեսանյութեր չկան:</string>
     <string name="wallpaper_video_access_failed">Couchy-ը չկարողացավ մուտք գործել ընտրված տեսանյութեր:</string>
     <string name="pick_photo">Ընտրեք լուսանկար…</string>
+    <string name="wallpaper_browse_internet">Զննեք ինտերնետը</string>
+    <string name="wallpaper_online_landscapes">Լանդշաֆտներ</string>
+    <string name="wallpaper_online_cityscapes">Քաղաքային տեսարաններ</string>
+    <string name="wallpaper_online_sunsets">Մայրամուտներ</string>
+    <string name="wallpaper_online_clear">Մաքրել ընտրությունը</string>
+    <string name="wallpaper_online_more">Բեռնել ավելին</string>
+    <string name="wallpaper_online_downloading">Լուսանկարների ներբեռնում…</string>
+    <string name="wallpaper_online_limit">Դուք կարող եք ընտրել մինչև %1$d լուսանկարներ:</string>
     <string name="wallpaper_photo_access">Թույլատրել լուսանկարների հասանելիությունը</string>
     <string name="wallpaper_photos_empty">Լուսանկարներ չեն գտնվել:</string>
     <string name="wallpaper_photo_failed">Couchy-ը չկարողացավ բացել ընտրված լուսանկարը:</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Անտառային հոսքեր</string>
     <string name="mood_aurora">Հյուսիսային լույսեր</string>
     <string name="mood_snow">Ձյան տեղումներ</string>
+    <string name="mood_night_views">Գիշերային տեսարաններ</string>
+    <string name="mood_space">Տիեզերք</string>
     <string name="mood_birds">Բակի թռչուններ</string>
     <string name="mood_playback_unavailable">Այս տրամադրության համար տեսանյութեր չեն կարող նվագարկվել:</string>
     <string name="show_vpn_button">Ցույց տալ VPN կոճակը</string>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Tidak dipetakan</string>
     <string name="remote_mapped_to">Dipetakan kepada %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edit butang</string>
+    <string name="remote_button_already_mapped">Butang ini sudah diperuntukkan.</string>
     <string name="remote_remove_button">Alih keluar butang</string>
     <string name="remote_remove_button_confirm">Alih keluar %1$s dan semua pemetaannya?</string>
     <string name="remote_add_vendor">Butang tambah vendor</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Lupakan log masuk Telegram pada TV ini</string>
     <string name="cloud_auth_title">Sambung Telegram</string>
     <string name="cloud_auth_body">Pada telefon anda buka Telegram → Tetapan → Peranti → Pautkan Peranti Desktop, kemudian imbas kod ini.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram log masuk kod QR.</string>
     <string name="cloud_auth_waiting">Menunggu Telegram…</string>
     <string name="cloud_auth_password_title">Pengesahan dua langkah</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Folder ini tidak mempunyai video yang disokong.</string>
     <string name="wallpaper_video_access_failed">Couchy tidak dapat mengakses video yang dipilih.</string>
     <string name="pick_photo">Pilih foto…</string>
+    <string name="wallpaper_browse_internet">Layari internet</string>
+    <string name="wallpaper_online_landscapes">Landskap</string>
+    <string name="wallpaper_online_cityscapes">Pemandangan bandar</string>
+    <string name="wallpaper_online_sunsets">Matahari terbenam</string>
+    <string name="wallpaper_online_clear">Kosongkan pilihan</string>
+    <string name="wallpaper_online_more">Muatkan lagi</string>
+    <string name="wallpaper_online_downloading">Memuat turun foto…</string>
+    <string name="wallpaper_online_limit">Anda boleh memilih sehingga %1$d foto.</string>
     <string name="wallpaper_photo_access">Benarkan akses foto</string>
     <string name="wallpaper_photos_empty">Tiada foto ditemui.</string>
     <string name="wallpaper_photo_failed">Couchy tidak dapat membuka foto yang dipilih.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Aliran hutan</string>
     <string name="mood_aurora">Lampu utara</string>
     <string name="mood_snow">Salji turun</string>
+    <string name="mood_night_views">Pemandangan malam</string>
+    <string name="mood_space">Angkasa</string>
     <string name="mood_birds">Burung belakang rumah</string>
     <string name="mood_playback_unavailable">Tiada video untuk mood ini boleh dimainkan.</string>
     <string name="show_vpn_button">Tunjukkan butang VPN.</string>

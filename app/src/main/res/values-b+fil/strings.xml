@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Hindi na-map</string>
     <string name="remote_mapped_to">Naka-map sa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">I-edit ang button</string>
+    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
     <string name="remote_remove_button">Alisin ang pindutan</string>
     <string name="remote_remove_button_confirm">Alisin ang %1$s at lahat ng pagmamapa nito?</string>
     <string name="remote_add_vendor">Magdagdag ng pindutan ng vendor</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Kalimutan ang Telegram login sa TV na ito</string>
     <string name="cloud_auth_title">Ikonekta ang Telegram</string>
     <string name="cloud_auth_body">Sa iyong telepono buksan ang Telegram → Mga Setting → Mga Device → I-link ang Desktop Device, pagkatapos ay i-scan ang code na ito.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram login QR code</string>
     <string name="cloud_auth_waiting">Naghihintay para sa Telegram…</string>
     <string name="cloud_auth_password_title">Dalawang hakbang na pag-verify</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Walang sinusuportahang video ang folder na ito.</string>
     <string name="wallpaper_video_access_failed">Hindi ma-access ng Couchy ang mga napiling video.</string>
     <string name="pick_photo">Pumili ng larawan…</string>
+    <string name="wallpaper_browse_internet">Mag-browse sa internet</string>
+    <string name="wallpaper_online_landscapes">Mga Landscape</string>
+    <string name="wallpaper_online_cityscapes">Mga tanawin ng lungsod</string>
+    <string name="wallpaper_online_sunsets">Paglubog ng araw</string>
+    <string name="wallpaper_online_clear">I-clear ang pagpili</string>
+    <string name="wallpaper_online_more">Mag-load pa</string>
+    <string name="wallpaper_online_downloading">Dina-download ang mga larawan...</string>
+    <string name="wallpaper_online_limit">Maaari kang pumili ng hanggang %1$d na mga larawan.</string>
     <string name="wallpaper_photo_access">Payagan ang pag-access sa larawan</string>
     <string name="wallpaper_photos_empty">Walang nakitang mga larawan.</string>
     <string name="wallpaper_photo_failed">Hindi mabuksan ng Couchy ang napiling larawan.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Mga batis sa kagubatan</string>
     <string name="mood_aurora">Mga ilaw sa hilaga</string>
     <string name="mood_snow">ulan ng niyebe</string>
+    <string name="mood_night_views">Mga tanawin sa gabi</string>
+    <string name="mood_space">kalawakan</string>
     <string name="mood_birds">Mga ibon sa likod-bahay</string>
     <string name="mood_playback_unavailable">Walang mga video para sa mood na ito ang maaaring i-play.</string>
     <string name="show_vpn_button">Ipakita ang button na VPN.</string>

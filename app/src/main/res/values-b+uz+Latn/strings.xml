@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Xaritasiz</string>
     <string name="remote_mapped_to">%1$s uchun xaritada</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Tugmani tahrirlash</string>
+    <string name="remote_button_already_mapped">Bu tugma allaqachon tayinlangan.</string>
     <string name="remote_remove_button">O\'chirish tugmasi</string>
     <string name="remote_remove_button_confirm">%1$s va uning barcha xaritalari olib tashlansinmi?</string>
     <string name="remote_add_vendor">Sotuvchini qo\'shish tugmasi</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Bu televizorda Telegram loginni unuting</string>
     <string name="cloud_auth_title">Ulanish Telegram</string>
     <string name="cloud_auth_body">Telefoningizda Telegram → Sozlamalar → Qurilmalar → Ish stoli qurilmasini bog‘lashni oching, so‘ngra ushbu kodni skanerlang.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram kirish QR kodi</string>
     <string name="cloud_auth_waiting">Telegram kutilmoqda…</string>
     <string name="cloud_auth_password_title">Ikki bosqichli tekshirish</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Bu jildda qoʻllab-quvvatlanadigan videolar yoʻq.</string>
     <string name="wallpaper_video_access_failed">Couchy tanlangan videolarga kira olmadi.</string>
     <string name="pick_photo">Surat tanlang…</string>
+    <string name="wallpaper_browse_internet">Internetni ko\'rib chiqing</string>
+    <string name="wallpaper_online_landscapes">Manzaralar</string>
+    <string name="wallpaper_online_cityscapes">Shahar manzaralari</string>
+    <string name="wallpaper_online_sunsets">Quyosh botishi</string>
+    <string name="wallpaper_online_clear">Tanlovni tozalash</string>
+    <string name="wallpaper_online_more">Ko\'proq yuklash</string>
+    <string name="wallpaper_online_downloading">Suratlar yuklab olinmoqda…</string>
+    <string name="wallpaper_online_limit">Siz %1$d gacha fotosuratlarni tanlashingiz mumkin.</string>
     <string name="wallpaper_photo_access">Suratga kirishga ruxsat bering</string>
     <string name="wallpaper_photos_empty">Hech qanday surat topilmadi.</string>
     <string name="wallpaper_photo_failed">Couchy tanlangan rasmni ocha olmadi.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">O\'rmon oqimlari</string>
     <string name="mood_aurora">Shimoliy chiroqlar</string>
     <string name="mood_snow">Qor yog\'ishi</string>
+    <string name="mood_night_views">Tungi ko\'rinishlar</string>
+    <string name="mood_space">Kosmos</string>
     <string name="mood_birds">Orqa hovli qushlari</string>
     <string name="mood_playback_unavailable">Bu kayfiyat uchun hech qanday video o‘ynatib bo‘lmadi.</string>
     <string name="show_vpn_button">VPN tugmasini ko\'rsatish</string>

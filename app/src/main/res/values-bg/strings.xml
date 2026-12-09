@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Некартографиран</string>
     <string name="remote_mapped_to">Съпоставен на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Редактиране на бутон</string>
+    <string name="remote_button_already_mapped">Този бутон вече е присвоен.</string>
     <string name="remote_remove_button">Бутон за премахване</string>
     <string name="remote_remove_button_confirm">Премахване на %1$s и всички негови съпоставяния?</string>
     <string name="remote_add_vendor">Бутон за добавяне на доставчик</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Забравете влизането Telegram на този телевизор</string>
     <string name="cloud_auth_title">Свързване Telegram</string>
     <string name="cloud_auth_body">На вашия телефон отворете Telegram → Настройки → Устройства → Свържете настолно устройство, след което сканирайте този код.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram вход QR код</string>
     <string name="cloud_auth_waiting">В очакване на Telegram...</string>
     <string name="cloud_auth_password_title">Проверка в две стъпки</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Тази папка няма поддържани видеоклипове.</string>
     <string name="wallpaper_video_access_failed">Couchy не можа да получи достъп до избраните видеоклипове.</string>
     <string name="pick_photo">Изберете снимка...</string>
+    <string name="wallpaper_browse_internet">Разгледайте интернет</string>
+    <string name="wallpaper_online_landscapes">Пейзажи</string>
+    <string name="wallpaper_online_cityscapes">Градски пейзажи</string>
+    <string name="wallpaper_online_sunsets">залези</string>
+    <string name="wallpaper_online_clear">Изчистване на селекцията</string>
+    <string name="wallpaper_online_more">Заредете повече</string>
+    <string name="wallpaper_online_downloading">Снимките се изтеглят...</string>
+    <string name="wallpaper_online_limit">Можете да изберете до %1$d снимки.</string>
     <string name="wallpaper_photo_access">Разрешете достъп до снимки</string>
     <string name="wallpaper_photos_empty">Няма намерени снимки.</string>
     <string name="wallpaper_photo_failed">Couchy не можа да отвори избраната снимка.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Горски потоци</string>
     <string name="mood_aurora">северно сияние</string>
     <string name="mood_snow">Снеговалеж</string>
+    <string name="mood_night_views">Нощни гледки</string>
+    <string name="mood_space">пространство</string>
     <string name="mood_birds">Птици в задния двор</string>
     <string name="mood_playback_unavailable">Не могат да бъдат възпроизведени видеоклипове за това настроение.</string>
     <string name="show_vpn_button">Показване на бутона VPN.</string>

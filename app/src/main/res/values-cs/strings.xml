@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nemapováno</string>
     <string name="remote_mapped_to">Mapováno na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Upravit tlačítko</string>
+    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
     <string name="remote_remove_button">Tlačítko Odebrat</string>
     <string name="remote_remove_button_confirm">Odstranit %1$s a všechna jeho mapování?</string>
     <string name="remote_add_vendor">Tlačítko Přidat dodavatele</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Zapomeňte na přihlášení Telegram na tomto televizoru</string>
     <string name="cloud_auth_title">Připojit Telegram</string>
     <string name="cloud_auth_body">V telefonu otevřete Telegram → Nastavení → Zařízení → Propojit stolní zařízení a naskenujte tento kód.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram přihlašovací QR kód</string>
     <string name="cloud_auth_waiting">Čekání na Telegram…</string>
     <string name="cloud_auth_password_title">Dvoufázové ověření</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Tato složka neobsahuje žádná podporovaná videa.</string>
     <string name="wallpaper_video_access_failed">Couchy nemá přístup k vybraným videím.</string>
     <string name="pick_photo">Vyberte fotku…</string>
+    <string name="wallpaper_browse_internet">Prohlížejte si internet</string>
+    <string name="wallpaper_online_landscapes">Krajiny</string>
+    <string name="wallpaper_online_cityscapes">Panoráma města</string>
+    <string name="wallpaper_online_sunsets">Západy slunce</string>
+    <string name="wallpaper_online_clear">Jasný výběr</string>
+    <string name="wallpaper_online_more">Načíst více</string>
+    <string name="wallpaper_online_downloading">Stahování fotek…</string>
+    <string name="wallpaper_online_limit">Můžete vybrat až %1$d fotografií.</string>
     <string name="wallpaper_photo_access">Povolit přístup k fotografiím</string>
     <string name="wallpaper_photos_empty">Nebyly nalezeny žádné fotografie.</string>
     <string name="wallpaper_photo_failed">Couchy nemohl otevřít vybranou fotografii.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Lesní potoky</string>
     <string name="mood_aurora">Polární záře</string>
     <string name="mood_snow">Sněžení</string>
+    <string name="mood_night_views">Noční výhledy</string>
+    <string name="mood_space">Prostor</string>
     <string name="mood_birds">Ptáci na dvorku</string>
     <string name="mood_playback_unavailable">Žádná videa pro tuto náladu nelze přehrát.</string>
     <string name="show_vpn_button">Zobrazit tlačítko VPN</string>

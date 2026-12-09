@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ikke kortlagt</string>
     <string name="remote_mapped_to">Kortlagt til %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Rediger knap</string>
+    <string name="remote_button_already_mapped">Denne knap er allerede tildelt.</string>
     <string name="remote_remove_button">Fjern knap</string>
     <string name="remote_remove_button_confirm">Vil du fjerne %1$s og alle dens tilknytninger?</string>
     <string name="remote_add_vendor">Tilføj leverandør-knap</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Glem Telegram-login på dette tv</string>
     <string name="cloud_auth_title">Tilslut Telegram</string>
     <string name="cloud_auth_body">Åbn Telegram → Indstillinger → Enheder → Link desktop-enhed på din telefon, og scan derefter denne kode.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram login QR kode</string>
     <string name="cloud_auth_waiting">Venter på Telegram...</string>
     <string name="cloud_auth_password_title">To-trins verifikation</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Denne mappe har ingen understøttede videoer.</string>
     <string name="wallpaper_video_access_failed">Couchy kunne ikke få adgang til de valgte videoer.</string>
     <string name="pick_photo">Vælg et billede...</string>
+    <string name="wallpaper_browse_internet">Gennemse internettet</string>
+    <string name="wallpaper_online_landscapes">Landskaber</string>
+    <string name="wallpaper_online_cityscapes">Bybilleder</string>
+    <string name="wallpaper_online_sunsets">Solnedgange</string>
+    <string name="wallpaper_online_clear">Ryd markering</string>
+    <string name="wallpaper_online_more">Indlæs mere</string>
+    <string name="wallpaper_online_downloading">Downloader billeder...</string>
+    <string name="wallpaper_online_limit">Du kan vælge op til %1$d fotos.</string>
     <string name="wallpaper_photo_access">Tillad fotoadgang</string>
     <string name="wallpaper_photos_empty">Ingen billeder fundet.</string>
     <string name="wallpaper_photo_failed">Couchy kunne ikke åbne det valgte billede.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Skovvandløb</string>
     <string name="mood_aurora">Nordlys</string>
     <string name="mood_snow">Snefald</string>
+    <string name="mood_night_views">Natteudsigt</string>
+    <string name="mood_space">Plads</string>
     <string name="mood_birds">Baggårds fugle</string>
     <string name="mood_playback_unavailable">Ingen videoer til denne stemning kunne afspilles.</string>
     <string name="show_vpn_button">Vis knappen VPN</string>

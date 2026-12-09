@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ບໍ່ມີແຜນທີ່</string>
     <string name="remote_mapped_to">ແຜນທີ່ກັບ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ແກ້ໄຂປຸ່ມ</string>
+    <string name="remote_button_already_mapped">ປຸ່ມນີ້ຖືກກຳນົດແລ້ວ.</string>
     <string name="remote_remove_button">ປຸ່ມລົບອອກ</string>
     <string name="remote_remove_button_confirm">ເອົາ %1$s ແລະແຜນທີ່ທັງຫມົດຂອງມັນອອກບໍ?</string>
     <string name="remote_add_vendor">ເພີ່ມປຸ່ມຜູ້ຂາຍ</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">ລືມການເຂົ້າສູ່ລະບົບ Telegram ໃນໂທລະພາບນີ້</string>
     <string name="cloud_auth_title">ເຊື່ອມຕໍ່ Telegram</string>
     <string name="cloud_auth_body">ໃນໂທລະສັບຂອງທ່ານເປີດ Telegram → ການຕັ້ງຄ່າ → ອຸປະກອນ → ເຊື່ອມຕໍ່ອຸປະກອນ Desktop, ຈາກນັ້ນສະແກນລະຫັດນີ້.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram ເຂົ້າສູ່ລະບົບ QR ລະຫັດ</string>
     <string name="cloud_auth_waiting">ກຳລັງລໍຖ້າ Telegram…</string>
     <string name="cloud_auth_password_title">ການຢັ້ງຢືນສອງຂັ້ນຕອນ</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">ໂຟນເດີນີ້ບໍ່ມີວິດີໂອທີ່ຮອງຮັບ.</string>
     <string name="wallpaper_video_access_failed">Couchy ບໍ່ສາມາດເຂົ້າເຖິງວິດີໂອທີ່ເລືອກໄດ້.</string>
     <string name="pick_photo">ເລືອກຮູບ...</string>
+    <string name="wallpaper_browse_internet">ຄົ້ນຫາອິນເຕີເນັດ</string>
+    <string name="wallpaper_online_landscapes">ພູມສັນຖານ</string>
+    <string name="wallpaper_online_cityscapes">ທັດສະນີຍະພາບຂອງເມືອງ</string>
+    <string name="wallpaper_online_sunsets">ຕາເວັນຕົກ</string>
+    <string name="wallpaper_online_clear">ລຶບການເລືອກ</string>
+    <string name="wallpaper_online_more">ໂຫຼດເພີ່ມເຕີມ</string>
+    <string name="wallpaper_online_downloading">ກຳລັງດາວໂຫຼດຮູບ…</string>
+    <string name="wallpaper_online_limit">ທ່ານສາມາດເລືອກໄດ້ເຖິງຮູບ %1$d.</string>
     <string name="wallpaper_photo_access">ອະນຸຍາດໃຫ້ເຂົ້າເຖິງຮູບພາບ</string>
     <string name="wallpaper_photos_empty">ບໍ່ພົບຮູບ.</string>
     <string name="wallpaper_photo_failed">Couchy ບໍ່ສາມາດເປີດຮູບທີ່ເລືອກໄດ້.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">ຫ້ວຍນ້ຳປ່າ</string>
     <string name="mood_aurora">ແສງພາກເຫນືອ</string>
     <string name="mood_snow">ຫິມະຕົກ</string>
+    <string name="mood_night_views">ທັດສະນະກາງຄືນ</string>
+    <string name="mood_space">ຊ່ອງ</string>
     <string name="mood_birds">ນົກໃນບ້ານ</string>
     <string name="mood_playback_unavailable">ບໍ່ມີວິດີໂອສຳລັບອາລົມນີ້ທີ່ສາມາດຫຼິ້ນໄດ້.</string>
     <string name="show_vpn_button">ສະແດງປຸ່ມ VPN</string>

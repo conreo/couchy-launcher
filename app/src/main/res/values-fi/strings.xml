@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Karttaamaton</string>
     <string name="remote_mapped_to">Kartoitettu muotoon %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muokkaa painiketta</string>
+    <string name="remote_button_already_mapped">Tämä painike on jo määritetty.</string>
     <string name="remote_remove_button">Poista-painike</string>
     <string name="remote_remove_button_confirm">Poistetaanko %1$s ja kaikki sen kartoitukset?</string>
     <string name="remote_add_vendor">Lisää toimittaja -painike</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Unohda Telegram-kirjautuminen tähän televisioon</string>
     <string name="cloud_auth_title">Yhdistä Telegram</string>
     <string name="cloud_auth_body">Avaa puhelimessasi Telegram → Asetukset → Laitteet → Linkitä työpöytälaite ja skannaa tämä koodi.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram kirjautumiskoodi QR</string>
     <string name="cloud_auth_waiting">Odotetaan Telegram…</string>
     <string name="cloud_auth_password_title">Kaksivaiheinen vahvistus</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Tässä kansiossa ei ole tuettuja videoita.</string>
     <string name="wallpaper_video_access_failed">Couchy ei voinut käyttää valittuja videoita.</string>
     <string name="pick_photo">Valitse valokuva…</string>
+    <string name="wallpaper_browse_internet">Selaa Internetiä</string>
+    <string name="wallpaper_online_landscapes">Maisemat</string>
+    <string name="wallpaper_online_cityscapes">Kaupunkikuvat</string>
+    <string name="wallpaper_online_sunsets">Auringonlaskut</string>
+    <string name="wallpaper_online_clear">Tyhjennä valinta</string>
+    <string name="wallpaper_online_more">Lataa lisää</string>
+    <string name="wallpaper_online_downloading">Ladataan kuvia…</string>
+    <string name="wallpaper_online_limit">Voit valita enintään %1$d-valokuvaa.</string>
     <string name="wallpaper_photo_access">Salli kuvien käyttö</string>
     <string name="wallpaper_photos_empty">Kuvia ei löytynyt.</string>
     <string name="wallpaper_photo_failed">Couchy ei voinut avata valittua valokuvaa.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Metsän purot</string>
     <string name="mood_aurora">Revontulet</string>
     <string name="mood_snow">Lumisade</string>
+    <string name="mood_night_views">Yönäkymät</string>
+    <string name="mood_space">Avaruus</string>
     <string name="mood_birds">Takapihan linnut</string>
     <string name="mood_playback_unavailable">Tämän tunnelman videoita ei voitu toistaa.</string>
     <string name="show_vpn_button">Näytä VPN-painike</string>

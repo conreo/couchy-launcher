@@ -88,6 +88,8 @@
     <string name="remote_unassigned">بغیر نقشہ کے</string>
     <string name="remote_mapped_to">%1$s پر میپ کیا گیا۔</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">بٹن میں ترمیم کریں</string>
+    <string name="remote_button_already_mapped">یہ بٹن پہلے سے تفویض ہے۔</string>
     <string name="remote_remove_button">ہٹائیں بٹن</string>
     <string name="remote_remove_button_confirm">%1$s اور اس کی تمام میپنگز کو ہٹائیں؟</string>
     <string name="remote_add_vendor">وینڈر بٹن شامل کریں۔</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">اس TV پر لاگ ان Telegram بھول جائیں۔</string>
     <string name="cloud_auth_title">جڑیں Telegram</string>
     <string name="cloud_auth_body">اپنے فون پر کھولیں Telegram → سیٹنگز → ڈیوائسز → ڈیسک ٹاپ ڈیوائس کو لنک کریں، پھر اس کوڈ کو اسکین کریں۔</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram لاگ ان QR کوڈ</string>
     <string name="cloud_auth_waiting">Telegram کا انتظار کر رہا ہے…</string>
     <string name="cloud_auth_password_title">دو قدمی تصدیق</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">اس فولڈر میں کوئی تعاون یافتہ ویڈیوز نہیں ہیں۔</string>
     <string name="wallpaper_video_access_failed">Couchy منتخب ویڈیوز تک رسائی حاصل نہیں کر سکا۔</string>
     <string name="pick_photo">ایک تصویر چنیں…</string>
+    <string name="wallpaper_browse_internet">انٹرنیٹ براؤز کریں۔</string>
+    <string name="wallpaper_online_landscapes">مناظر</string>
+    <string name="wallpaper_online_cityscapes">شہر کے مناظر</string>
+    <string name="wallpaper_online_sunsets">غروب آفتاب</string>
+    <string name="wallpaper_online_clear">انتخاب صاف کریں۔</string>
+    <string name="wallpaper_online_more">مزید لوڈ کریں۔</string>
+    <string name="wallpaper_online_downloading">تصاویر ڈاؤن لوڈ ہو رہی ہیں…</string>
+    <string name="wallpaper_online_limit">آپ %1$d تک تصاویر منتخب کر سکتے ہیں۔</string>
     <string name="wallpaper_photo_access">تصویر تک رسائی کی اجازت دیں۔</string>
     <string name="wallpaper_photos_empty">کوئی تصویر نہیں ملی۔</string>
     <string name="wallpaper_photo_failed">Couchy منتخب تصویر نہیں کھول سکا۔</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">جنگل کی ندیاں</string>
     <string name="mood_aurora">شمالی لائٹس</string>
     <string name="mood_snow">برف باری</string>
+    <string name="mood_night_views">رات کے نظارے۔</string>
+    <string name="mood_space">خلا</string>
     <string name="mood_birds">پچھواڑے کے پرندے</string>
     <string name="mood_playback_unavailable">اس موڈ کے لیے کوئی ویڈیو نہیں چلائی جا سکی۔</string>
     <string name="show_vpn_button">VPN بٹن دکھائیں۔</string>

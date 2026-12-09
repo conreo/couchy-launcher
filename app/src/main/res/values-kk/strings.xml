@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Карталанбаған</string>
     <string name="remote_mapped_to">%1$s картасымен салыстырылды</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Түймені өңдеу</string>
+    <string name="remote_button_already_mapped">Бұл түйме бұрыннан тағайындалған.</string>
     <string name="remote_remove_button">Жою түймесі</string>
     <string name="remote_remove_button_confirm">%1$s және оның барлық салыстырулары жойылсын ба?</string>
     <string name="remote_add_vendor">Жеткізуші қосу түймесі</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Осы теледидардағы Telegram логинін ұмытыңыз</string>
     <string name="cloud_auth_title">Telegram қосу</string>
     <string name="cloud_auth_body">Телефонда Telegram → Параметрлер → Құрылғылар → Жұмыс үстелі құрылғысын байланыстырыңыз, содан кейін осы кодты сканерлеңіз.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram кіру QR коды</string>
     <string name="cloud_auth_waiting">Telegram күтілуде…</string>
     <string name="cloud_auth_password_title">Екі сатылы растау</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Бұл қалтада қолдау көрсетілетін бейнелер жоқ.</string>
     <string name="wallpaper_video_access_failed">Couchy таңдалған бейнелерге қол жеткізе алмады.</string>
     <string name="pick_photo">Фотосуретті таңдаңыз…</string>
+    <string name="wallpaper_browse_internet">Интернетті шолыңыз</string>
+    <string name="wallpaper_online_landscapes">Пейзаждар</string>
+    <string name="wallpaper_online_cityscapes">Қала көріністері</string>
+    <string name="wallpaper_online_sunsets">Күннің батуы</string>
+    <string name="wallpaper_online_clear">Таңдауды тазалау</string>
+    <string name="wallpaper_online_more">Көбірек жүктеңіз</string>
+    <string name="wallpaper_online_downloading">Фотосуреттер жүктелуде…</string>
+    <string name="wallpaper_online_limit">%1$d фотосуретке дейін таңдауға болады.</string>
     <string name="wallpaper_photo_access">Фотосуретке кіруге рұқсат беріңіз</string>
     <string name="wallpaper_photos_empty">Фотосуреттер табылмады.</string>
     <string name="wallpaper_photo_failed">Couchy таңдалған фотосуретті аша алмады.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Орман ағындары</string>
     <string name="mood_aurora">Солтүстік шамдар</string>
     <string name="mood_snow">Қар жауады</string>
+    <string name="mood_night_views">Түнгі көріністер</string>
+    <string name="mood_space">Ғарыш</string>
     <string name="mood_birds">Аула құстары</string>
     <string name="mood_playback_unavailable">Бұл көңіл-күйге арналған бейнелерді ойнату мүмкін емес.</string>
     <string name="show_vpn_button">VPN түймешігін көрсету</string>

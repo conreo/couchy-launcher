@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Haijawekwa kwenye ramani</string>
     <string name="remote_mapped_to">Imechorwa kwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Hariri kitufe</string>
+    <string name="remote_button_already_mapped">Kitufe hiki tayari kimepewa kitendo.</string>
     <string name="remote_remove_button">Ondoa kitufe</string>
     <string name="remote_remove_button_confirm">Ungependa kuondoa %1$s na michoro zake zote?</string>
     <string name="remote_add_vendor">Ongeza kitufe cha muuzaji</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Sahau Telegram kuingia kwenye TV hii</string>
     <string name="cloud_auth_title">Unganisha Telegram</string>
     <string name="cloud_auth_body">Kwenye simu yako fungua Telegram → Mipangilio → Vifaa → Unganisha Kifaa cha Eneo-kazi, kisha uchanganue msimbo huu.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram msimbo wa kuingia QR</string>
     <string name="cloud_auth_waiting">Inasubiri Telegram…</string>
     <string name="cloud_auth_password_title">Uthibitishaji wa hatua mbili</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Folda hii haina video zinazotumika.</string>
     <string name="wallpaper_video_access_failed">Couchy haikuweza kufikia video zilizochaguliwa.</string>
     <string name="pick_photo">Chagua picha...</string>
+    <string name="wallpaper_browse_internet">Vinjari mtandao</string>
+    <string name="wallpaper_online_landscapes">Mandhari</string>
+    <string name="wallpaper_online_cityscapes">Mandhari ya jiji</string>
+    <string name="wallpaper_online_sunsets">Machweo ya jua</string>
+    <string name="wallpaper_online_clear">Futa uteuzi</string>
+    <string name="wallpaper_online_more">Pakia zaidi</string>
+    <string name="wallpaper_online_downloading">Inapakua picha...</string>
+    <string name="wallpaper_online_limit">Unaweza kuchagua hadi picha za %1$d.</string>
     <string name="wallpaper_photo_access">Ruhusu ufikiaji wa picha</string>
     <string name="wallpaper_photos_empty">Hakuna picha zilizopatikana.</string>
     <string name="wallpaper_photo_failed">Couchy haikuweza kufungua picha iliyochaguliwa.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Mito ya misitu</string>
     <string name="mood_aurora">Taa za kaskazini</string>
     <string name="mood_snow">Maporomoko ya theluji</string>
+    <string name="mood_night_views">Maoni ya usiku</string>
+    <string name="mood_space">Nafasi</string>
     <string name="mood_birds">Ndege wa nyuma</string>
     <string name="mood_playback_unavailable">Hakuna video za hali hii zinazoweza kuchezwa.</string>
     <string name="show_vpn_button">Onyesha kitufe cha VPN</string>
