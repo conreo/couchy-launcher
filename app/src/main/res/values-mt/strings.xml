@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Mhux immappjat</string>
     <string name="remote_mapped_to">Immappjat għal %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editja l-buttuna</string>
+    <string name="remote_button_already_mapped">Din il-buttuna diġà hija assenjata.</string>
     <string name="remote_remove_button">Neħħi buttuna</string>
     <string name="remote_remove_button_confirm">Neħħi %1$s u l-mappings kollha tiegħu?</string>
     <string name="remote_add_vendor">Żid il-buttuna tal-bejjiegħ</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Forgess il-login Telegram fuq dan it-TV</string>
     <string name="cloud_auth_title">Ikkonnettja Telegram</string>
     <string name="cloud_auth_body">Fuq it-telefon tiegħek tiftaħ Telegram → Settings → Devices → Link Desktop Device, imbagħad skana dan il-kodiċi.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram login QR kodiċi</string>
     <string name="cloud_auth_waiting">Nistennew għal Telegram...</string>
     <string name="cloud_auth_password_title">Verifikazzjoni f\'żewġ stadji</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Din il- folda m\'għandhiex vidjos appoġġjati.</string>
     <string name="wallpaper_video_access_failed">Couchy ma setax jaċċessa l- vidjos magħżula.</string>
     <string name="pick_photo">Agħżel ritratt...</string>
+    <string name="wallpaper_browse_internet">Fittex l-internet</string>
+    <string name="wallpaper_online_landscapes">Pajsaġġi</string>
+    <string name="wallpaper_online_cityscapes">Veduti tal-bliet</string>
+    <string name="wallpaper_online_sunsets">Inżul ix-xemx</string>
+    <string name="wallpaper_online_clear">Għażla ċara</string>
+    <string name="wallpaper_online_more">Tagħbija aktar</string>
+    <string name="wallpaper_online_downloading">Niżżel ir-ritratti...</string>
+    <string name="wallpaper_online_limit">Tista\' tagħżel sa ritratti %1$d.</string>
     <string name="wallpaper_photo_access">Agħmel aċċess għall- ritratti</string>
     <string name="wallpaper_photos_empty">Ma nstabu l- ebda ritratti.</string>
     <string name="wallpaper_photo_failed">Couchy ma setgħetx tiftaħ il- ritratt magħżul.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Nixxigħat tal-foresti</string>
     <string name="mood_aurora">Dwal tat-Tramuntana</string>
     <string name="mood_snow">Silġ nieżel</string>
+    <string name="mood_night_views">Veduti bil-lejl</string>
+    <string name="mood_space">L-ispazju</string>
     <string name="mood_birds">Għasafar tal-bitħa</string>
     <string name="mood_playback_unavailable">L-ebda vidjows għal din il-burdata ma setgħu jintlagħbu.</string>
     <string name="show_vpn_button">Ippreżenta l- buttuna VPN</string>
