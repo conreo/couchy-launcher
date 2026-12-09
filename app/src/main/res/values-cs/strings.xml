@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Toto Fire TV nezobrazuje stránku nastavení časového limitu napájení.</string>
     <string name="fire_tv_restart_path">V My Fire TV vyberte Restart.</string>
     <string name="item_fire_tv_settings">nastavení Fire TV</string>
+    <string name="fire_companion_home_intro">Pomocí doprovodného nástroje Couchy otevřete Couchy, když na tomto Fire TV stisknete tlačítko Home.</string>
+    <string name="fire_companion_required">Společník Couchy zvládá mapování tlačítek Home a Remote. Chcete-li pokračovat, nainstalujte jej.</string>
+    <string name="fire_companion_access_help">Povolte Couchy remote buttons v Usnadnění. Pokud nastavení není k dispozici, použijte průvodce telefonem.</string>
+    <string name="fire_companion_enable_failed">Nelze změnit nastavení Fire TV Home. Zkontrolujte doprovod a jeho oprávnění k usnadnění.</string>
+    <string name="fire_companion_previous_service">Home on Fire je stále povoleno. Před testováním společníka Couchy vypněte jeho domovské přesměrování.</string>
+    <string name="fire_companion_phone_qr">QR kód pro průvodce doprovodným telefonem Couchy</string>
+    <string name="fire_companion_guide_title">Nastavení doprovodu Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Nastavte společníka Couchy</string>
+    <string name="fire_companion_guide_intro">Udržujte svůj telefon a Fire TV ve stejné síti. Nechte průvodce Couchy otevřený. Před spuštěním příkazu nainstalujte společníka Couchy a zapněte ladění ADB.</string>
+    <string name="fire_companion_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, vyberte Použijte Couchy jako aplikaci na domovské obrazovce.</string>
     <string name="fire_home_developer_steps">Pokud jsou možnosti vývojáře skryté, otevřete Můj Fire TV → O aplikaci, vyberte název zařízení a sedmkrát stiskněte OK.</string>
     <string name="fire_home_enable_adb">Povolit ladění ADB</string>
     <string name="fire_home_adb_steps">V Moje Fire TV → Možnosti vývojáře zapněte ADB Ladění a stiskněte Zpět.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Vraťte se k původnímu spouštěči televizoru</string>
     <string name="wizard_fire_confirm_home">Který spouštěč se otevře, když stisknete tlačítko Domů na dálkovém ovládání?</string>
     <string name="wizard_fire_return_stock_help">Chcete-li použít původní spouštěč televizoru, otevřete Home on Fire a deaktivujte Replace Home.</string>
-    <string name="fire_companion_home_intro">Pomocí doprovodného nástroje Couchy otevřete Couchy, když na tomto Fire TV stisknete tlačítko Home.</string>
-    <string name="fire_companion_required">Společník Couchy zvládá mapování tlačítek Home a Remote. Chcete-li pokračovat, nainstalujte jej.</string>
-    <string name="fire_companion_access_help">Povolte Couchy remote buttons v Usnadnění. Pokud nastavení není k dispozici, použijte průvodce telefonem.</string>
-    <string name="fire_companion_enable_failed">Nelze změnit nastavení Fire TV Home. Zkontrolujte doprovod a jeho oprávnění k usnadnění.</string>
-    <string name="fire_companion_previous_service">Home on Fire je stále povoleno. Před testováním společníka Couchy vypněte jeho domovské přesměrování.</string>
-    <string name="fire_companion_phone_qr">QR kód pro průvodce doprovodným telefonem Couchy</string>
-    <string name="fire_companion_guide_title">Nastavení doprovodu Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Nastavte společníka Couchy</string>
-    <string name="fire_companion_guide_intro">Udržujte svůj telefon a Fire TV ve stejné síti. Nechte průvodce Couchy otevřený. Před spuštěním příkazu nainstalujte společníka Couchy a zapněte ladění ADB.</string>
-    <string name="fire_companion_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, vyberte Použijte Couchy jako aplikaci na domovské obrazovce.</string>
 </resources>

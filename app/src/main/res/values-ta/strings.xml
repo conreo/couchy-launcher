@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">இது Fire TV பவர் டைம்அவுட் அமைப்புகளின் பக்கத்தை வெளிப்படுத்தாது.</string>
     <string name="fire_tv_restart_path">எனது Fire TV இல், மறுதொடக்கம் என்பதைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="item_fire_tv_settings">Fire TV அமைப்புகள்</string>
+    <string name="fire_companion_home_intro">இந்த Fire TV இல் Homeஐ அழுத்தும்போது Couchyஐத் திறக்க Couchy துணையைப் பயன்படுத்தவும்.</string>
+    <string name="fire_companion_required">Couchy துணையானது ஹோம் மற்றும் ரிமோட் பட்டன் மேப்பிங்கைக் கையாளுகிறது. தொடர அதை நிறுவவும்.</string>
+    <string name="fire_companion_access_help">அணுகல்தன்மையில் Couchy remote buttons ஐ இயக்கவும். அமைப்பு கிடைக்கவில்லை என்றால், தொலைபேசி வழிகாட்டியைப் பயன்படுத்தவும்.</string>
+    <string name="fire_companion_enable_failed">Fire TV முகப்பு அமைப்பை மாற்ற முடியவில்லை. துணை மற்றும் அதன் அணுகல் அனுமதியை சரிபார்க்கவும்.</string>
+    <string name="fire_companion_previous_service">Home on Fire இன்னும் இயக்கத்தில் உள்ளது. Couchy துணையைச் சோதிப்பதற்கு முன் அதன் முகப்புத் திருப்பிவிடுதலை முடக்கவும்.</string>
+    <string name="fire_companion_phone_qr">Couchy துணை தொலைபேசி வழிகாட்டிக்கான QR குறியீடு</string>
+    <string name="fire_companion_guide_title">Couchy துணை அமைப்பு · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy துணையை அமைக்கவும்</string>
+    <string name="fire_companion_guide_intro">உங்கள் தொலைபேசி மற்றும் Fire TV ஆகியவற்றை ஒரே நெட்வொர்க்கில் வைத்திருங்கள். Couchy வழிகாட்டியைத் திறந்து விடவும். Couchy துணையை நிறுவி, கட்டளையை இயக்கும் முன் ADB பிழைத்திருத்தத்தை இயக்கு ஐ இயக்கவும்.</string>
+    <string name="fire_companion_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​முகப்புத் திரை பயன்பாடாக Couchy ஐப் பயன்படுத்தவும்ஐத் தேர்ந்தெடுக்கவும்.</string>
     <string name="fire_home_developer_steps">டெவலப்பர் விருப்பங்கள் மறைக்கப்பட்டிருந்தால், My Fire TV → About என்பதைத் திறந்து, சாதனத்தின் பெயரைத் தேர்ந்தெடுத்து, OK ஏழு முறை அழுத்தவும்.</string>
     <string name="fire_home_enable_adb">ADB பிழைத்திருத்தத்தை இயக்கு</string>
     <string name="fire_home_adb_steps">எனது Fire TV → டெவலப்பர் விருப்பங்களில், ADB பிழைத்திருத்தத்தை இயக்கி, பின் என்பதை அழுத்தவும்.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">டிவியின் அசல் துவக்கிக்குத் திரும்பு</string>
     <string name="wizard_fire_confirm_home">ரிமோட்டில் உள்ள ஹோம் பட்டனை அழுத்தினால் எந்த லாஞ்சர் திறக்கும்?</string>
     <string name="wizard_fire_return_stock_help">டிவியின் அசல் துவக்கியைப் பயன்படுத்த Home on Fire ஐத் திறந்து Replace Home ஐ முடக்கவும்.</string>
-    <string name="fire_companion_home_intro">இந்த Fire TV இல் Homeஐ அழுத்தும்போது Couchyஐத் திறக்க Couchy துணையைப் பயன்படுத்தவும்.</string>
-    <string name="fire_companion_required">Couchy துணையானது ஹோம் மற்றும் ரிமோட் பட்டன் மேப்பிங்கைக் கையாளுகிறது. தொடர அதை நிறுவவும்.</string>
-    <string name="fire_companion_access_help">அணுகல்தன்மையில் Couchy remote buttons ஐ இயக்கவும். அமைப்பு கிடைக்கவில்லை என்றால், தொலைபேசி வழிகாட்டியைப் பயன்படுத்தவும்.</string>
-    <string name="fire_companion_enable_failed">Fire TV முகப்பு அமைப்பை மாற்ற முடியவில்லை. துணை மற்றும் அதன் அணுகல் அனுமதியை சரிபார்க்கவும்.</string>
-    <string name="fire_companion_previous_service">Home on Fire இன்னும் இயக்கத்தில் உள்ளது. Couchy துணையைச் சோதிப்பதற்கு முன் அதன் முகப்புத் திருப்பிவிடுதலை முடக்கவும்.</string>
-    <string name="fire_companion_phone_qr">Couchy துணை தொலைபேசி வழிகாட்டிக்கான QR குறியீடு</string>
-    <string name="fire_companion_guide_title">Couchy துணை அமைப்பு · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy துணையை அமைக்கவும்</string>
-    <string name="fire_companion_guide_intro">உங்கள் தொலைபேசி மற்றும் Fire TV ஆகியவற்றை ஒரே நெட்வொர்க்கில் வைத்திருங்கள். Couchy வழிகாட்டியைத் திறந்து விடவும். Couchy துணையை நிறுவி, கட்டளையை இயக்கும் முன் ADB பிழைத்திருத்தத்தை இயக்கு ஐ இயக்கவும்.</string>
-    <string name="fire_companion_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​முகப்புத் திரை பயன்பாடாக Couchy ஐப் பயன்படுத்தவும்ஐத் தேர்ந்தெடுக்கவும்.</string>
 </resources>

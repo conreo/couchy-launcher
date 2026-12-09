@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">لا يعرض Fire TV هذا صفحة إعدادات مهلة الطاقة.</string>
     <string name="fire_tv_restart_path">في جهازي Fire TV، اختر إعادة التشغيل.</string>
     <string name="item_fire_tv_settings">إعدادات Fire TV.</string>
+    <string name="fire_companion_home_intro">استخدم رفيق Couchy لفتح Couchy عندما تضغط على الصفحة الرئيسية على Fire TV.</string>
+    <string name="fire_companion_required">يتعامل الرفيق Couchy مع تعيين زر الصفحة الرئيسية والبعيد. قم بتثبيته للمتابعة.</string>
+    <string name="fire_companion_access_help">تمكين Couchy remote buttons في إمكانية الوصول. إذا كان الإعداد غير متاح، فاستخدم دليل الهاتف.</string>
+    <string name="fire_companion_enable_failed">لا يمكن تغيير إعداد Fire TV Home. تحقق من الرفيق وإذن الوصول الخاص به.</string>
+    <string name="fire_companion_previous_service">لا يزال Home on Fire ممكنًا. قم بإيقاف تشغيل إعادة التوجيه إلى الصفحة الرئيسية قبل اختبار رفيق Couchy.</string>
+    <string name="fire_companion_phone_qr">رمز الاستجابة السريعة لدليل الهاتف المرافق Couchy</string>
+    <string name="fire_companion_guide_title">إعداد رفيق Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">قم بإعداد رفيق Couchy</string>
+    <string name="fire_companion_guide_intro">احتفظ بهاتفك وFire TV على نفس الشبكة. اترك معالج Couchy مفتوحًا. قم بتثبيت رفيق Couchy وقم بتشغيل ADB Debugging قبل تشغيل الأمر.</string>
+    <string name="fire_companion_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، حدد استخدام Couchy للشاشة الرئيسية.</string>
     <string name="fire_home_developer_steps">إذا كانت خيارات المطور مخفية، افتح My Fire TV → حول، وحدد اسم الجهاز، واضغط على OK سبع مرات.</string>
     <string name="fire_home_enable_adb">تمكين تصحيح الأخطاء ADB.</string>
     <string name="fire_home_adb_steps">في Fire TV → خيارات المطور، قم بتشغيل تصحيح الأخطاء ADB، ثم اضغط على \"رجوع\".</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="fire_companion_home_intro">استخدم رفيق Couchy لفتح Couchy عندما تضغط على الصفحة الرئيسية على Fire TV.</string>
-    <string name="fire_companion_required">يتعامل الرفيق Couchy مع تعيين زر الصفحة الرئيسية والبعيد. قم بتثبيته للمتابعة.</string>
-    <string name="fire_companion_access_help">تمكين Couchy remote buttons في إمكانية الوصول. إذا كان الإعداد غير متاح، فاستخدم دليل الهاتف.</string>
-    <string name="fire_companion_enable_failed">لا يمكن تغيير إعداد Fire TV Home. تحقق من الرفيق وإذن الوصول الخاص به.</string>
-    <string name="fire_companion_previous_service">لا يزال Home on Fire ممكنًا. قم بإيقاف تشغيل إعادة التوجيه إلى الصفحة الرئيسية قبل اختبار رفيق Couchy.</string>
-    <string name="fire_companion_phone_qr">رمز الاستجابة السريعة لدليل الهاتف المرافق Couchy</string>
-    <string name="fire_companion_guide_title">إعداد رفيق Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">قم بإعداد رفيق Couchy</string>
-    <string name="fire_companion_guide_intro">احتفظ بهاتفك وFire TV على نفس الشبكة. اترك معالج Couchy مفتوحًا. قم بتثبيت رفيق Couchy وقم بتشغيل ADB Debugging قبل تشغيل الأمر.</string>
-    <string name="fire_companion_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، حدد استخدام Couchy للشاشة الرئيسية.</string>
 </resources>

@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">دا Fire TV د بریښنا وخت پای ته رسیدو ترتیباتو مخ نه افشا کوي.</string>
     <string name="fire_tv_restart_path">زما Fire TV کې، بیا پیل کول غوره کړئ.</string>
     <string name="item_fire_tv_settings">Fire TV ترتیبات</string>
+    <string name="fire_companion_home_intro">د Couchy ملګری د Couchy خلاصولو لپاره وکاروئ کله چې تاسو په دې Fire TV باندې کور فشار ورکړئ.</string>
+    <string name="fire_companion_required">د Couchy ملګری د کور او ریموټ تڼۍ نقشه سمبالوي. د دوام لپاره یې نصب کړئ.</string>
+    <string name="fire_companion_access_help">په لاسرسي کې Couchy remote buttons فعال کړئ. که ترتیب شتون نلري، د تلیفون لارښود وکاروئ.</string>
+    <string name="fire_companion_enable_failed">د Fire TV کور ترتیب نشي بدلولی. ملګری او د هغې د لاسرسي اجازه چیک کړئ.</string>
+    <string name="fire_companion_previous_service">Home on Fire لاهم فعال دی. د Couchy ملګري ازموینې دمخه د کور ریډیریټ بند کړئ.</string>
+    <string name="fire_companion_phone_qr">د Couchy ملګري تلیفون لارښود لپاره QR کوډ</string>
+    <string name="fire_companion_guide_title">Couchy ملګري تنظیمات · Fire TV</string>
+    <string name="fire_companion_guide_heading">د Couchy ملګری تنظیم کړئ</string>
+    <string name="fire_companion_guide_intro">خپل تلیفون او Fire TV په ورته شبکه کې وساتئ. د Couchy وزرډ خلاص پریږدئ. د Couchy ملګری نصب کړئ او د کمانډ چلولو دمخه ADB Debugging فعال کړئ چالان کړئ.</string>
+    <string name="fire_companion_guide_finish">په تلویزیون کې، ترسره شو غوره کړئ. کله چې Couchy اجازه تایید کړي، د کور سکرین ایپ په توګه Couchy وکاروئ غوره کړئ.</string>
     <string name="fire_home_developer_steps">که د پراختیا کونکي اختیارونه پټ وي، زما Fire TV → About خلاص کړئ، د وسیلې نوم غوره کړئ، او اوه ځله OK فشار ورکړئ.</string>
     <string name="fire_home_enable_adb">ADB Debugging فعال کړئ</string>
     <string name="fire_home_adb_steps">زما Fire TV → د پراختیا کونکي اختیارونو کې، ADB ډیبګ کول فعال کړئ، بیا بیرته فشار ورکړئ.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
     <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
     <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
-    <string name="fire_companion_home_intro">د Couchy ملګری د Couchy خلاصولو لپاره وکاروئ کله چې تاسو په دې Fire TV باندې کور فشار ورکړئ.</string>
-    <string name="fire_companion_required">د Couchy ملګری د کور او ریموټ تڼۍ نقشه سمبالوي. د دوام لپاره یې نصب کړئ.</string>
-    <string name="fire_companion_access_help">په لاسرسي کې Couchy remote buttons فعال کړئ. که ترتیب شتون نلري، د تلیفون لارښود وکاروئ.</string>
-    <string name="fire_companion_enable_failed">د Fire TV کور ترتیب نشي بدلولی. ملګری او د هغې د لاسرسي اجازه چیک کړئ.</string>
-    <string name="fire_companion_previous_service">Home on Fire لاهم فعال دی. د Couchy ملګري ازموینې دمخه د کور ریډیریټ بند کړئ.</string>
-    <string name="fire_companion_phone_qr">د Couchy ملګري تلیفون لارښود لپاره QR کوډ</string>
-    <string name="fire_companion_guide_title">Couchy ملګري تنظیمات · Fire TV</string>
-    <string name="fire_companion_guide_heading">د Couchy ملګری تنظیم کړئ</string>
-    <string name="fire_companion_guide_intro">خپل تلیفون او Fire TV په ورته شبکه کې وساتئ. د Couchy وزرډ خلاص پریږدئ. د Couchy ملګری نصب کړئ او د کمانډ چلولو دمخه ADB Debugging فعال کړئ چالان کړئ.</string>
-    <string name="fire_companion_guide_finish">په تلویزیون کې، ترسره شو غوره کړئ. کله چې Couchy اجازه تایید کړي، د کور سکرین ایپ په توګه Couchy وکاروئ غوره کړئ.</string>
 </resources>

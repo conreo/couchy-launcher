@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Este Fire TV não expõe uma página de definições de tempo limite de energia.</string>
     <string name="fire_tv_restart_path">Em O meu Fire TV, escolha Reiniciar.</string>
     <string name="item_fire_tv_settings">Definições Fire TV</string>
+    <string name="fire_companion_home_intro">Utilize o companheiro Couchy para abrir Couchy ao premir Home neste Fire TV.</string>
+    <string name="fire_companion_required">O companheiro Couchy trata do mapeamento dos botões iniciais e remotos. Instale-o para continuar.</string>
+    <string name="fire_companion_access_help">Active Couchy remote buttons em Acessibilidade. Se a configuração não estiver disponível, utilize o guia do telefone.</string>
+    <string name="fire_companion_enable_failed">Não foi possível alterar a configuração inicial do Fire TV. Verifique o companheiro e a sua permissão de acessibilidade.</string>
+    <string name="fire_companion_previous_service">Home on Fire ainda está ativado. Desative o redireccionamento inicial antes de testar o companheiro Couchy.</string>
+    <string name="fire_companion_phone_qr">Código QR para o guia telefónico complementar Couchy</string>
+    <string name="fire_companion_guide_title">Configuração complementar Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Configure o companheiro Couchy</string>
+    <string name="fire_companion_guide_intro">Mantenha o seu telefone e a Fire TV na mesma rede. Deixe o assistente do Couchy aberto. Instale o Couchy companheiro e ative a depuração ADB antes de executar o comando.</string>
+    <string name="fire_companion_guide_finish">No televisor, selecione Concluído. Quando Couchy verificar a permissão, seleccione Usar Couchy como tela inicial.</string>
     <string name="fire_home_developer_steps">Se as Opções do programador estiverem ocultas, abra o Meu Fire TV → Acerca de, selecione o nome do dispositivo e prima OK sete vezes.</string>
     <string name="fire_home_enable_adb">Ativar depuração ADB</string>
     <string name="fire_home_adb_steps">Em O meu Fire TV → Opções do programador, ative ADB Depuração e prima Voltar.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Voltar ao inicializador original da TV</string>
     <string name="wizard_fire_confirm_home">Qual o iniciador que abre quando pressiona o botão Home no comando?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire e desative Replace Home para utilizar o inicializador original do televisor.</string>
-    <string name="fire_companion_home_intro">Utilize o companheiro Couchy para abrir Couchy ao premir Home neste Fire TV.</string>
-    <string name="fire_companion_required">O companheiro Couchy trata do mapeamento dos botões iniciais e remotos. Instale-o para continuar.</string>
-    <string name="fire_companion_access_help">Active Couchy remote buttons em Acessibilidade. Se a configuração não estiver disponível, utilize o guia do telefone.</string>
-    <string name="fire_companion_enable_failed">Não foi possível alterar a configuração inicial do Fire TV. Verifique o companheiro e a sua permissão de acessibilidade.</string>
-    <string name="fire_companion_previous_service">Home on Fire ainda está ativado. Desative o redireccionamento inicial antes de testar o companheiro Couchy.</string>
-    <string name="fire_companion_phone_qr">Código QR para o guia telefónico complementar Couchy</string>
-    <string name="fire_companion_guide_title">Configuração complementar Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Configure o companheiro Couchy</string>
-    <string name="fire_companion_guide_intro">Mantenha o seu telefone e a Fire TV na mesma rede. Deixe o assistente do Couchy aberto. Instale o Couchy companheiro e ative a depuração ADB antes de executar o comando.</string>
-    <string name="fire_companion_guide_finish">No televisor, selecione Concluído. Quando Couchy verificar a permissão, seleccione Usar Couchy como tela inicial.</string>
 </resources>

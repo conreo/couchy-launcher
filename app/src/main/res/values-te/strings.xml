@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">ఇది Fire TV పవర్ టైమ్ అవుట్ సెట్టింగ్‌ల పేజీని బహిర్గతం చేయదు.</string>
     <string name="fire_tv_restart_path">నా Fire TVలో, పునఃప్రారంభించు ఎంచుకోండి.</string>
     <string name="item_fire_tv_settings">Fire TV సెట్టింగ్‌లు</string>
+    <string name="fire_companion_home_intro">మీరు ఈ Fire TVలో హోమ్‌ని నొక్కినప్పుడు Couchyని తెరవడానికి Couchy సహచరుడిని ఉపయోగించండి.</string>
+    <string name="fire_companion_required">Couchy కంపానియన్ హోమ్ మరియు రిమోట్ బటన్ మ్యాపింగ్‌ను నిర్వహిస్తుంది. కొనసాగించడానికి దీన్ని ఇన్‌స్టాల్ చేయండి.</string>
+    <string name="fire_companion_access_help">ప్రాప్యతలో Couchy remote buttonsని ప్రారంభించండి. సెట్టింగ్ అందుబాటులో లేకుంటే, ఫోన్ గైడ్‌ని ఉపయోగించండి.</string>
+    <string name="fire_companion_enable_failed">Fire TV హోమ్ సెట్టింగ్‌ని మార్చడం సాధ్యపడలేదు. సహచరుడిని మరియు దాని యాక్సెసిబిలిటీ అనుమతిని తనిఖీ చేయండి.</string>
+    <string name="fire_companion_previous_service">Home on Fire ఇప్పటికీ ప్రారంభించబడింది. Couchy సహచరుడిని పరీక్షించే ముందు దాని హోమ్ దారి మళ్లింపును ఆఫ్ చేయండి.</string>
+    <string name="fire_companion_phone_qr">Couchy సహచర ఫోన్ గైడ్ కోసం QR కోడ్</string>
+    <string name="fire_companion_guide_title">Couchy సహచర సెటప్ · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy సహచరుడిని సెటప్ చేయండి</string>
+    <string name="fire_companion_guide_intro">మీ ఫోన్ మరియు Fire TVని ఒకే నెట్‌వర్క్‌లో ఉంచండి. Couchy విజార్డ్‌ని తెరిచి ఉంచండి. Couchy కంపానియన్‌ని ఇన్‌స్టాల్ చేయండి మరియు ఆదేశాన్ని అమలు చేయడానికి ముందు ADB డీబగ్గింగ్‌ని ప్రారంభించండిని ఆన్ చేయండి.</string>
+    <string name="fire_companion_guide_finish">టీవీలో, పూర్తయిందిని ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, Couchyని హోమ్ స్క్రీన్ యాప్‌గా ఉపయోగించండిని ఎంచుకోండి.</string>
     <string name="fire_home_developer_steps">డెవలపర్ ఎంపికలు దాచబడి ఉంటే, నా Fire TV → గురించి తెరిచి, పరికరం పేరును ఎంచుకుని, OKను ఏడుసార్లు నొక్కండి.</string>
     <string name="fire_home_enable_adb">ADB డీబగ్గింగ్‌ని ప్రారంభించండి</string>
     <string name="fire_home_adb_steps">నా Fire TV → డెవలపర్ ఎంపికలలో, ADB డీబగ్గింగ్‌ని ఆన్ చేసి, ఆపై వెనుకకు నొక్కండి.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
-    <string name="fire_companion_home_intro">మీరు ఈ Fire TVలో హోమ్‌ని నొక్కినప్పుడు Couchyని తెరవడానికి Couchy సహచరుడిని ఉపయోగించండి.</string>
-    <string name="fire_companion_required">Couchy కంపానియన్ హోమ్ మరియు రిమోట్ బటన్ మ్యాపింగ్‌ను నిర్వహిస్తుంది. కొనసాగించడానికి దీన్ని ఇన్‌స్టాల్ చేయండి.</string>
-    <string name="fire_companion_access_help">ప్రాప్యతలో Couchy remote buttonsని ప్రారంభించండి. సెట్టింగ్ అందుబాటులో లేకుంటే, ఫోన్ గైడ్‌ని ఉపయోగించండి.</string>
-    <string name="fire_companion_enable_failed">Fire TV హోమ్ సెట్టింగ్‌ని మార్చడం సాధ్యపడలేదు. సహచరుడిని మరియు దాని యాక్సెసిబిలిటీ అనుమతిని తనిఖీ చేయండి.</string>
-    <string name="fire_companion_previous_service">Home on Fire ఇప్పటికీ ప్రారంభించబడింది. Couchy సహచరుడిని పరీక్షించే ముందు దాని హోమ్ దారి మళ్లింపును ఆఫ్ చేయండి.</string>
-    <string name="fire_companion_phone_qr">Couchy సహచర ఫోన్ గైడ్ కోసం QR కోడ్</string>
-    <string name="fire_companion_guide_title">Couchy సహచర సెటప్ · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy సహచరుడిని సెటప్ చేయండి</string>
-    <string name="fire_companion_guide_intro">మీ ఫోన్ మరియు Fire TVని ఒకే నెట్‌వర్క్‌లో ఉంచండి. Couchy విజార్డ్‌ని తెరిచి ఉంచండి. Couchy కంపానియన్‌ని ఇన్‌స్టాల్ చేయండి మరియు ఆదేశాన్ని అమలు చేయడానికి ముందు ADB డీబగ్గింగ్‌ని ప్రారంభించండిని ఆన్ చేయండి.</string>
-    <string name="fire_companion_guide_finish">టీవీలో, పూర్తయిందిని ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, Couchyని హోమ్ స్క్రీన్ యాప్‌గా ఉపయోగించండిని ఎంచుకోండి.</string>
 </resources>

@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Šis Fire TV neatver barošanas taimauta iestatījumu lapu.</string>
     <string name="fire_tv_restart_path">Sadaļā Mans Fire TV izvēlieties Restartēt.</string>
     <string name="item_fire_tv_settings">Fire TV iestatījumi</string>
+    <string name="fire_companion_home_intro">Izmantojiet Couchy pavadoni, lai atvērtu Couchy, kad nospiežat sākuma taustiņu uz šī Fire TV.</string>
+    <string name="fire_companion_required">Couchy pavadonis apstrādā sākuma un tālvadības pogu kartēšanu. Instalējiet to, lai turpinātu.</string>
+    <string name="fire_companion_access_help">Pieejamībā iespējojiet Couchy remote buttons. Ja iestatījums nav pieejams, izmantojiet tālruņa rokasgrāmatu.</string>
+    <string name="fire_companion_enable_failed">Nevarēja mainīt iestatījumu Fire TV Home. Pārbaudiet pavadoni un tā pieejamības atļauju.</string>
+    <string name="fire_companion_previous_service">Home on Fire joprojām ir iespējots. Pirms Couchy pavadoņa testēšanas izslēdziet tā mājas novirzīšanu.</string>
+    <string name="fire_companion_phone_qr">QR kods pavadošajam tālruņa ceļvedim Couchy</string>
+    <string name="fire_companion_guide_title">Couchy pavadoņa iestatīšana · Fire TV</string>
+    <string name="fire_companion_guide_heading">Iestatiet Couchy pavadoni</string>
+    <string name="fire_companion_guide_intro">Saglabājiet tālruni un Fire TV vienā tīklā. Atstājiet Couchy vedni atvērtu. Pirms komandas palaišanas instalējiet Couchy pavadoni un ieslēdziet ADB atkļūdošanu.</string>
+    <string name="fire_companion_guide_finish">Televizorā atlasiet Gatavs. Kad Couchy pārbauda atļauju, atlasiet Izmantojiet Couchy kā sākuma ekrāna lietotni.</string>
     <string name="fire_home_developer_steps">Ja Izstrādātāja opcijas ir paslēptas, atveriet Mans Fire TV → Par, atlasiet ierīces nosaukumu un nospiediet OK septiņas reizes.</string>
     <string name="fire_home_enable_adb">Iespējot ADB atkļūdošanu</string>
     <string name="fire_home_adb_steps">Sadaļā Mans Fire TV → Izstrādātāja opcijas ieslēdziet ADB atkļūdošanu, pēc tam nospiediet Atpakaļ.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
-    <string name="fire_companion_home_intro">Izmantojiet Couchy pavadoni, lai atvērtu Couchy, kad nospiežat sākuma taustiņu uz šī Fire TV.</string>
-    <string name="fire_companion_required">Couchy pavadonis apstrādā sākuma un tālvadības pogu kartēšanu. Instalējiet to, lai turpinātu.</string>
-    <string name="fire_companion_access_help">Pieejamībā iespējojiet Couchy remote buttons. Ja iestatījums nav pieejams, izmantojiet tālruņa rokasgrāmatu.</string>
-    <string name="fire_companion_enable_failed">Nevarēja mainīt iestatījumu Fire TV Home. Pārbaudiet pavadoni un tā pieejamības atļauju.</string>
-    <string name="fire_companion_previous_service">Home on Fire joprojām ir iespējots. Pirms Couchy pavadoņa testēšanas izslēdziet tā mājas novirzīšanu.</string>
-    <string name="fire_companion_phone_qr">QR kods pavadošajam tālruņa ceļvedim Couchy</string>
-    <string name="fire_companion_guide_title">Couchy pavadoņa iestatīšana · Fire TV</string>
-    <string name="fire_companion_guide_heading">Iestatiet Couchy pavadoni</string>
-    <string name="fire_companion_guide_intro">Saglabājiet tālruni un Fire TV vienā tīklā. Atstājiet Couchy vedni atvērtu. Pirms komandas palaišanas instalējiet Couchy pavadoni un ieslēdziet ADB atkļūdošanu.</string>
-    <string name="fire_companion_guide_finish">Televizorā atlasiet Gatavs. Kad Couchy pārbauda atļauju, atlasiet Izmantojiet Couchy kā sākuma ekrāna lietotni.</string>
 </resources>

@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Dieses Fire TV stellt keine Einstellungsseite für das Strom-Timeout zur Verfügung.</string>
     <string name="fire_tv_restart_path">Wählen Sie in „Mein Fire TV“ die Option „Neu starten“.</string>
     <string name="item_fire_tv_settings">Fire TV-Einstellungen</string>
+    <string name="fire_companion_home_intro">Verwenden Sie den Begleiter Couchy, um Couchy zu öffnen, wenn Sie auf diesem Fire TV die Home-Taste drücken.</string>
+    <string name="fire_companion_required">Der Couchy-Begleiter übernimmt die Zuordnung von Home- und Remote-Tasten. Installieren Sie es, um fortzufahren.</string>
+    <string name="fire_companion_access_help">Aktivieren Sie Couchy remote buttons in Barrierefreiheit. Wenn die Einstellung nicht verfügbar ist, verwenden Sie die Telefonanleitung.</string>
+    <string name="fire_companion_enable_failed">Die Fire TV Home-Einstellung konnte nicht geändert werden. Überprüfen Sie den Begleiter und seine Barrierefreiheitsberechtigung.</string>
+    <string name="fire_companion_previous_service">Home on Fire ist weiterhin aktiviert. Deaktivieren Sie die Home-Umleitung, bevor Sie den Couchy-Begleiter testen.</string>
+    <string name="fire_companion_phone_qr">QR-Code zur Anleitung für den Couchy-Begleiter auf dem Smartphone</string>
+    <string name="fire_companion_guide_title">Couchy-Begleiter einrichten · Fire TV</string>
+    <string name="fire_companion_guide_heading">Richten Sie den Couchy-Begleiter ein</string>
+    <string name="fire_companion_guide_intro">Halten Sie Ihr Telefon und Fire TV im selben Netzwerk. Lassen Sie den Couchy-Assistenten geöffnet. Installieren Sie den Couchy-Begleiter und aktivieren Sie das ADB-Debugging, bevor Sie den Befehl ausführen.</string>
+    <string name="fire_companion_guide_finish">Wählen Sie auf dem Fernseher Fertig. Wenn Couchy die Berechtigung überprüft, wählen Sie Couchy als Startbildschirm verwenden aus.</string>
     <string name="fire_home_developer_steps">Wenn die Entwickleroptionen ausgeblendet sind, öffnen Sie Mein Fire TV → Info, wählen Sie den Gerätenamen aus und drücken Sie sieben Mal OK.</string>
     <string name="fire_home_enable_adb">Aktivieren Sie ADB Debugging</string>
     <string name="fire_home_adb_steps">Aktivieren Sie unter „Mein Fire TV → Entwickleroptionen“ das Debuggen von ADB und klicken Sie dann auf „Zurück“.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
     <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
     <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
-    <string name="fire_companion_home_intro">Verwenden Sie den Begleiter Couchy, um Couchy zu öffnen, wenn Sie auf diesem Fire TV die Home-Taste drücken.</string>
-    <string name="fire_companion_required">Der Couchy-Begleiter übernimmt die Zuordnung von Home- und Remote-Tasten. Installieren Sie es, um fortzufahren.</string>
-    <string name="fire_companion_access_help">Aktivieren Sie Couchy remote buttons in Barrierefreiheit. Wenn die Einstellung nicht verfügbar ist, verwenden Sie die Telefonanleitung.</string>
-    <string name="fire_companion_enable_failed">Die Fire TV Home-Einstellung konnte nicht geändert werden. Überprüfen Sie den Begleiter und seine Barrierefreiheitsberechtigung.</string>
-    <string name="fire_companion_previous_service">Home on Fire ist weiterhin aktiviert. Deaktivieren Sie die Home-Umleitung, bevor Sie den Couchy-Begleiter testen.</string>
-    <string name="fire_companion_phone_qr">QR-Code zur Anleitung für den Couchy-Begleiter auf dem Smartphone</string>
-    <string name="fire_companion_guide_title">Couchy-Begleiter einrichten · Fire TV</string>
-    <string name="fire_companion_guide_heading">Richten Sie den Couchy-Begleiter ein</string>
-    <string name="fire_companion_guide_intro">Halten Sie Ihr Telefon und Fire TV im selben Netzwerk. Lassen Sie den Couchy-Assistenten geöffnet. Installieren Sie den Couchy-Begleiter und aktivieren Sie das ADB-Debugging, bevor Sie den Befehl ausführen.</string>
-    <string name="fire_companion_guide_finish">Wählen Sie auf dem Fernseher Fertig. Wenn Couchy die Berechtigung überprüft, wählen Sie Couchy als Startbildschirm verwenden aus.</string>
 </resources>

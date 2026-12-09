@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Wannan Fire TV baya fallasa shafin saitin lokacin ƙarewar wuta.</string>
     <string name="fire_tv_restart_path">A cikin Fire TV nawa, zaɓi Sake kunnawa.</string>
     <string name="item_fire_tv_settings">Fire TV saituna</string>
+    <string name="fire_companion_home_intro">Yi amfani da abokin Couchy don buɗe Couchy lokacin da kake danna Gida akan wannan Fire TV.</string>
+    <string name="fire_companion_required">Abokin Couchy yana sarrafa taswirar gida da maɓallin nesa. Shigar da shi don ci gaba.</string>
+    <string name="fire_companion_access_help">Kunna Couchy remote buttons a cikin Dama. Idan babu saitin, yi amfani da jagorar wayar.</string>
+    <string name="fire_companion_enable_failed">Ba za a iya canza saitin Gida na Fire TV ba. Bincika abokin tarayya da izinin Samun damar sa.</string>
+    <string name="fire_companion_previous_service">Har yanzu ana kunna Home on Fire. Kashe turawa ta Gida kafin gwada abokin Couchy.</string>
+    <string name="fire_companion_phone_qr">Lambar QR don jagorar wayar abokin abokiyar Couchy</string>
+    <string name="fire_companion_guide_title">Saitin abokin Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Kafa abokin Couchy</string>
+    <string name="fire_companion_guide_intro">Ajiye wayarka da Fire TV akan hanyar sadarwa iri ɗaya. Bar mayen Couchy a buɗe. Shigar abokin Couchy kuma kunna Kunna ADB Gyara kuskure kafin gudanar da umarni.</string>
+    <string name="fire_companion_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Yi amfani da Couchy azaman aikace-aikacen allo na gida.</string>
     <string name="fire_home_developer_steps">Idan Zaɓuɓɓukan Haɓakawa suna ɓoye, buɗe My Fire TV → Game da, zaɓi sunan na\'urar, sannan danna OK sau bakwai.</string>
     <string name="fire_home_enable_adb">Kunna ADB Gyara kuskure</string>
     <string name="fire_home_adb_steps">A cikin Nawa Fire TV → Zaɓuɓɓukan Masu Haɓakawa, kunna ADB Debugging, sannan danna Baya.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
-    <string name="fire_companion_home_intro">Yi amfani da abokin Couchy don buɗe Couchy lokacin da kake danna Gida akan wannan Fire TV.</string>
-    <string name="fire_companion_required">Abokin Couchy yana sarrafa taswirar gida da maɓallin nesa. Shigar da shi don ci gaba.</string>
-    <string name="fire_companion_access_help">Kunna Couchy remote buttons a cikin Dama. Idan babu saitin, yi amfani da jagorar wayar.</string>
-    <string name="fire_companion_enable_failed">Ba za a iya canza saitin Gida na Fire TV ba. Bincika abokin tarayya da izinin Samun damar sa.</string>
-    <string name="fire_companion_previous_service">Har yanzu ana kunna Home on Fire. Kashe turawa ta Gida kafin gwada abokin Couchy.</string>
-    <string name="fire_companion_phone_qr">Lambar QR don jagorar wayar abokin abokiyar Couchy</string>
-    <string name="fire_companion_guide_title">Saitin abokin Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Kafa abokin Couchy</string>
-    <string name="fire_companion_guide_intro">Ajiye wayarka da Fire TV akan hanyar sadarwa iri ɗaya. Bar mayen Couchy a buɗe. Shigar abokin Couchy kuma kunna Kunna ADB Gyara kuskure kafin gudanar da umarni.</string>
-    <string name="fire_companion_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Yi amfani da Couchy azaman aikace-aikacen allo na gida.</string>
 </resources>

@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Kjo Fire TV nuk ekspozon një faqe të cilësimeve të ndërprerjes së energjisë.</string>
     <string name="fire_tv_restart_path">Në My Fire TV, zgjidhni Rinis.</string>
     <string name="item_fire_tv_settings">Cilësimet e Fire TV</string>
+    <string name="fire_companion_home_intro">Përdorni shoqëruesin Couchy për të hapur Couchy kur shtypni Home në këtë Fire TV.</string>
+    <string name="fire_companion_required">Shoqëruesi Couchy trajton hartën e butonave Home dhe në distancë. Instaloni për të vazhduar.</string>
+    <string name="fire_companion_access_help">Aktivizo Couchy remote buttons në Qasshmëri. Nëse cilësimi nuk është i disponueshëm, përdorni udhëzuesin e telefonit.</string>
+    <string name="fire_companion_enable_failed">Nuk mund të ndryshonte cilësimin Fire TV Home. Kontrollo shoqëruesin dhe lejen e tij të aksesueshmërisë.</string>
+    <string name="fire_companion_previous_service">Home on Fire është ende i aktivizuar. Çaktivizo ridrejtimin e tij në Home përpara se të testosh shoqëruesin Couchy.</string>
+    <string name="fire_companion_phone_qr">Kodi QR për udhëzuesin e telefonit shoqërues Couchy</string>
+    <string name="fire_companion_guide_title">Konfigurimi i shoqëruesit Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Konfiguro shoqëruesin Couchy</string>
+    <string name="fire_companion_guide_intro">Mbajeni telefonin dhe Fire TV në të njëjtin rrjet. Lëreni të hapur magjistarin Couchy. Instaloni shoqëruesin Couchy dhe aktivizoni korrigjimin e ADB përpara se të ekzekutoni komandën.</string>
+    <string name="fire_companion_guide_finish">Në televizor, zgjidhni U krye. Kur Couchy verifikon lejen, zgjidhni Përdorni Couchy si aplikacionin e ekranit bazë.</string>
     <string name="fire_home_developer_steps">Nëse Opsionet e Zhvilluesit janë të fshehura, hapni Fire TV → Rreth, zgjidhni emrin e pajisjes dhe shtypni OK shtatë herë.</string>
     <string name="fire_home_enable_adb">Aktivizo korrigjimin e ADB</string>
     <string name="fire_home_adb_steps">Në My Fire TV → Developer Options, aktivizoni ADB Debugging, më pas shtypni Prapa.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Kthehuni te lëshuesi origjinal i televizorit</string>
     <string name="wizard_fire_confirm_home">Cili lëshues hapet kur shtypni butonin Home në telekomandë?</string>
     <string name="wizard_fire_return_stock_help">Hapni Home on Fire dhe çaktivizoni Replace Home për të përdorur lëshuesin origjinal të televizorit.</string>
-    <string name="fire_companion_home_intro">Përdorni shoqëruesin Couchy për të hapur Couchy kur shtypni Home në këtë Fire TV.</string>
-    <string name="fire_companion_required">Shoqëruesi Couchy trajton hartën e butonave Home dhe në distancë. Instaloni për të vazhduar.</string>
-    <string name="fire_companion_access_help">Aktivizo Couchy remote buttons në Qasshmëri. Nëse cilësimi nuk është i disponueshëm, përdorni udhëzuesin e telefonit.</string>
-    <string name="fire_companion_enable_failed">Nuk mund të ndryshonte cilësimin Fire TV Home. Kontrollo shoqëruesin dhe lejen e tij të aksesueshmërisë.</string>
-    <string name="fire_companion_previous_service">Home on Fire është ende i aktivizuar. Çaktivizo ridrejtimin e tij në Home përpara se të testosh shoqëruesin Couchy.</string>
-    <string name="fire_companion_phone_qr">Kodi QR për udhëzuesin e telefonit shoqërues Couchy</string>
-    <string name="fire_companion_guide_title">Konfigurimi i shoqëruesit Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Konfiguro shoqëruesin Couchy</string>
-    <string name="fire_companion_guide_intro">Mbajeni telefonin dhe Fire TV në të njëjtin rrjet. Lëreni të hapur magjistarin Couchy. Instaloni shoqëruesin Couchy dhe aktivizoni korrigjimin e ADB përpara se të ekzekutoni komandën.</string>
-    <string name="fire_companion_guide_finish">Në televizor, zgjidhni U krye. Kur Couchy verifikon lejen, zgjidhni Përdorni Couchy si aplikacionin e ekranit bazë.</string>
 </resources>

@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Fire TV này không hiển thị trang cài đặt thời gian chờ nguồn.</string>
     <string name="fire_tv_restart_path">Trong Fire TV của tôi, chọn Khởi động lại.</string>
     <string name="item_fire_tv_settings">cài đặt Fire TV</string>
+    <string name="fire_companion_home_intro">Sử dụng đồng hành Couchy để mở Couchy khi bạn nhấn Home trên Fire TV này.</string>
+    <string name="fire_companion_required">Người bạn đồng hành Couchy xử lý ánh xạ nút Home và nút từ xa. Cài đặt nó để tiếp tục.</string>
+    <string name="fire_companion_access_help">Kích hoạt Couchy remote buttons trong Trợ năng. Nếu không có cài đặt này, hãy sử dụng hướng dẫn trên điện thoại.</string>
+    <string name="fire_companion_enable_failed">Không thể thay đổi cài đặt Trang chủ Fire TV. Kiểm tra đồng hành và quyền truy cập của nó.</string>
+    <string name="fire_companion_previous_service">Home on Fire vẫn được kích hoạt. Tắt chuyển hướng Trang chủ của nó trước khi thử nghiệm đồng hành Couchy.</string>
+    <string name="fire_companion_phone_qr">Mã QR cho hướng dẫn điện thoại đồng hành Couchy</string>
+    <string name="fire_companion_guide_title">Thiết lập đồng hành Couchy · Fire TV</string>
+    <string name="fire_companion_guide_heading">Thiết lập đồng hành Couchy</string>
+    <string name="fire_companion_guide_intro">Giữ điện thoại và Fire TV của bạn trên cùng một mạng. Để trình hướng dẫn Couchy mở. Cài đặt Couchy đồng hành và bật Gỡ lỗi ADB trước khi chạy lệnh.</string>
+    <string name="fire_companion_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Dùng Couchy làm màn hình chính.</string>
     <string name="fire_home_developer_steps">Nếu Tùy chọn nhà phát triển bị ẩn, hãy mở Fire TV của tôi → Giới thiệu, chọn tên thiết bị và nhấn OK bảy lần.</string>
     <string name="fire_home_enable_adb">Bật gỡ lỗi ADB</string>
     <string name="fire_home_adb_steps">Trong Fire TV của tôi → Tùy chọn nhà phát triển, bật ADB Debugging, sau đó nhấn Quay lại.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
     <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
     <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
-    <string name="fire_companion_home_intro">Sử dụng đồng hành Couchy để mở Couchy khi bạn nhấn Home trên Fire TV này.</string>
-    <string name="fire_companion_required">Người bạn đồng hành Couchy xử lý ánh xạ nút Home và nút từ xa. Cài đặt nó để tiếp tục.</string>
-    <string name="fire_companion_access_help">Kích hoạt Couchy remote buttons trong Trợ năng. Nếu không có cài đặt này, hãy sử dụng hướng dẫn trên điện thoại.</string>
-    <string name="fire_companion_enable_failed">Không thể thay đổi cài đặt Trang chủ Fire TV. Kiểm tra đồng hành và quyền truy cập của nó.</string>
-    <string name="fire_companion_previous_service">Home on Fire vẫn được kích hoạt. Tắt chuyển hướng Trang chủ của nó trước khi thử nghiệm đồng hành Couchy.</string>
-    <string name="fire_companion_phone_qr">Mã QR cho hướng dẫn điện thoại đồng hành Couchy</string>
-    <string name="fire_companion_guide_title">Thiết lập đồng hành Couchy · Fire TV</string>
-    <string name="fire_companion_guide_heading">Thiết lập đồng hành Couchy</string>
-    <string name="fire_companion_guide_intro">Giữ điện thoại và Fire TV của bạn trên cùng một mạng. Để trình hướng dẫn Couchy mở. Cài đặt Couchy đồng hành và bật Gỡ lỗi ADB trước khi chạy lệnh.</string>
-    <string name="fire_companion_guide_finish">Trên TV, chọn Xong. Khi Couchy xác minh quyền, hãy chọn Dùng Couchy làm màn hình chính.</string>
 </resources>

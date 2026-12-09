@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Tämä Fire TV ei paljasta virrankatkaisuasetussivua.</string>
     <string name="fire_tv_restart_path">Valitse My Fire TV -kohdassa Käynnistä uudelleen.</string>
     <string name="item_fire_tv_settings">Fire TV asetukset</string>
+    <string name="fire_companion_home_intro">Käytä Couchy-paria avataksesi Couchy:n, kun painat tämän Fire TV:n Koti-painiketta.</string>
+    <string name="fire_companion_required">Couchy-kumppani käsittelee Koti- ja kaukosäätimen painikkeiden yhdistämisen. Asenna se jatkaaksesi.</string>
+    <string name="fire_companion_access_help">Ota Couchy remote buttons käyttöön Esteettömyys-kohdassa. Jos asetus ei ole käytettävissä, käytä puhelinopasta.</string>
+    <string name="fire_companion_enable_failed">Fire TV Home -asetusta ei voitu muuttaa. Tarkista kumppani ja sen esteettömyyslupa.</string>
+    <string name="fire_companion_previous_service">Home on Fire on edelleen käytössä. Poista sen Koti-uudelleenohjaus käytöstä ennen Couchy-kumppanin testaamista.</string>
+    <string name="fire_companion_phone_qr">QR-koodi Couchy-kumppanipuhelinoppaaseen</string>
+    <string name="fire_companion_guide_title">Couchy kumppanin asetukset · Fire TV</string>
+    <string name="fire_companion_guide_heading">Asenna Couchy-kumppani</string>
+    <string name="fire_companion_guide_intro">Pidä puhelimesi ja Fire TV samassa verkossa. Jätä Couchy-velho auki. Asenna Couchy-kumppani ja ota ADB-virheenkorjaus käyttöön ennen komennon suorittamista.</string>
+    <string name="fire_companion_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Käytä Couchy aloitusnäytön sovelluksena.</string>
     <string name="fire_home_developer_steps">Jos Kehittäjäasetukset on piilotettu, avaa Oma Fire TV → Tietoja, valitse laitteen nimi ja paina OK seitsemän kertaa.</string>
     <string name="fire_home_enable_adb">Ota ADB -virheenkorjaus käyttöön</string>
     <string name="fire_home_adb_steps">Ota ADB-virheenkorjaus käyttöön kohdassa Oma Fire TV → Kehittäjäasetukset ja paina sitten Takaisin.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
     <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
     <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
-    <string name="fire_companion_home_intro">Käytä Couchy-paria avataksesi Couchy:n, kun painat tämän Fire TV:n Koti-painiketta.</string>
-    <string name="fire_companion_required">Couchy-kumppani käsittelee Koti- ja kaukosäätimen painikkeiden yhdistämisen. Asenna se jatkaaksesi.</string>
-    <string name="fire_companion_access_help">Ota Couchy remote buttons käyttöön Esteettömyys-kohdassa. Jos asetus ei ole käytettävissä, käytä puhelinopasta.</string>
-    <string name="fire_companion_enable_failed">Fire TV Home -asetusta ei voitu muuttaa. Tarkista kumppani ja sen esteettömyyslupa.</string>
-    <string name="fire_companion_previous_service">Home on Fire on edelleen käytössä. Poista sen Koti-uudelleenohjaus käytöstä ennen Couchy-kumppanin testaamista.</string>
-    <string name="fire_companion_phone_qr">QR-koodi Couchy-kumppanipuhelinoppaaseen</string>
-    <string name="fire_companion_guide_title">Couchy kumppanin asetukset · Fire TV</string>
-    <string name="fire_companion_guide_heading">Asenna Couchy-kumppani</string>
-    <string name="fire_companion_guide_intro">Pidä puhelimesi ja Fire TV samassa verkossa. Jätä Couchy-velho auki. Asenna Couchy-kumppani ja ota ADB-virheenkorjaus käyttöön ennen komennon suorittamista.</string>
-    <string name="fire_companion_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Käytä Couchy aloitusnäytön sovelluksena.</string>
 </resources>

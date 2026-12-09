@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Энэ Fire TV нь тэжээлийн завсарлагааны тохиргооны хуудсыг харуулахгүй.</string>
     <string name="fire_tv_restart_path">Миний Fire TV дотроос Дахин эхлүүлэхийг сонгоно уу.</string>
     <string name="item_fire_tv_settings">Fire TV тохиргоо</string>
+    <string name="fire_companion_home_intro">Энэ Fire TV дээр Нүүр товчийг дарахдаа Couchy-г нээхийн тулд Couchy хамтрагчийг ашиглана уу.</string>
+    <string name="fire_companion_required">Couchy хамтрагч нь Нүүр хуудас болон алсын товчлуурын зураглалыг зохицуулдаг. Үргэлжлүүлэхийн тулд суулгана уу.</string>
+    <string name="fire_companion_access_help">\"Хандалт\" хэсэгт Couchy remote buttons-г идэвхжүүлнэ үү. Хэрэв тохиргоо боломжгүй бол утасны гарын авлагыг ашиглана уу.</string>
+    <string name="fire_companion_enable_failed">Fire TV Нүүр хуудасны тохиргоог өөрчилж чадсангүй. Хамтрагч болон түүний Хандалтын зөвшөөрлийг шалгана уу.</string>
+    <string name="fire_companion_previous_service">Home on Fire идэвхжсэн хэвээр байна. Couchy хамтрагчийг туршихын өмнө Нүүр хуудасны чиглүүлэлтээ унтраа.</string>
+    <string name="fire_companion_phone_qr">Couchy хамтрагч утасны гарын авлагын QR код</string>
+    <string name="fire_companion_guide_title">Couchy хамтрагч тохиргоо · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy хамтрагчийг тохируулна уу</string>
+    <string name="fire_companion_guide_intro">Утас болон Fire TV-ээ нэг сүлжээнд байлга. Couchy шидтэнг нээлттэй орхи. Командыг ажиллуулахын өмнө Couchy хамтрагчийг суулгаад ADB дибаг хийхийг асаана уу.</string>
+    <string name="fire_companion_guide_finish">ТВ дээр Дууслаа-г сонгоно уу. Couchy зөвшөөрлийг баталгаажуулах үед Couchy-г үндсэн дэлгэцийн програм болгон ашиглаарай-г сонгоно уу.</string>
     <string name="fire_home_developer_steps">Хэрэв Хөгжүүлэгчийн сонголтуудыг нуусан бол Миний Fire TV → Тухай хэсгийг нээгээд төхөөрөмжийн нэрийг сонгоод OK долоон удаа дар.</string>
     <string name="fire_home_enable_adb">ADB дибаг хийхийг идэвхжүүлнэ үү</string>
     <string name="fire_home_adb_steps">Миний Fire TV → Хөгжүүлэгчийн сонголтууд дотроос ADB дибаг хийхийг асаагаад Буцах товчийг дарна уу.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
     <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
     <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
-    <string name="fire_companion_home_intro">Энэ Fire TV дээр Нүүр товчийг дарахдаа Couchy-г нээхийн тулд Couchy хамтрагчийг ашиглана уу.</string>
-    <string name="fire_companion_required">Couchy хамтрагч нь Нүүр хуудас болон алсын товчлуурын зураглалыг зохицуулдаг. Үргэлжлүүлэхийн тулд суулгана уу.</string>
-    <string name="fire_companion_access_help">\"Хандалт\" хэсэгт Couchy remote buttons-г идэвхжүүлнэ үү. Хэрэв тохиргоо боломжгүй бол утасны гарын авлагыг ашиглана уу.</string>
-    <string name="fire_companion_enable_failed">Fire TV Нүүр хуудасны тохиргоог өөрчилж чадсангүй. Хамтрагч болон түүний Хандалтын зөвшөөрлийг шалгана уу.</string>
-    <string name="fire_companion_previous_service">Home on Fire идэвхжсэн хэвээр байна. Couchy хамтрагчийг туршихын өмнө Нүүр хуудасны чиглүүлэлтээ унтраа.</string>
-    <string name="fire_companion_phone_qr">Couchy хамтрагч утасны гарын авлагын QR код</string>
-    <string name="fire_companion_guide_title">Couchy хамтрагч тохиргоо · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy хамтрагчийг тохируулна уу</string>
-    <string name="fire_companion_guide_intro">Утас болон Fire TV-ээ нэг сүлжээнд байлга. Couchy шидтэнг нээлттэй орхи. Командыг ажиллуулахын өмнө Couchy хамтрагчийг суулгаад ADB дибаг хийхийг асаана уу.</string>
-    <string name="fire_companion_guide_finish">ТВ дээр Дууслаа-г сонгоно уу. Couchy зөвшөөрлийг баталгаажуулах үед Couchy-г үндсэн дэлгэцийн програм болгон ашиглаарай-г сонгоно уу.</string>
 </resources>

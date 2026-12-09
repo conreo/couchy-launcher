@@ -671,6 +671,16 @@
     <string name="fire_tv_timeout_unavailable">Bu Fire TV enerji fasiləsi parametrləri səhifəsini ifşa etmir.</string>
     <string name="fire_tv_restart_path">Mənim Fire TV-da Yenidən Başla seçin.</string>
     <string name="item_fire_tv_settings">Fire TV parametrləri</string>
+    <string name="fire_companion_home_intro">Bu Fire TV-də Əsas səhifə düyməsini sıxdığınız zaman Couchy-i açmaq üçün Couchy yoldaşından istifadə edin.</string>
+    <string name="fire_companion_required">Couchy yoldaşı Ev və uzaqdan düymələrin xəritələşdirilməsini idarə edir. Davam etmək üçün onu quraşdırın.</string>
+    <string name="fire_companion_access_help">Əlçatanlıqda Couchy remote buttons-ni aktivləşdirin. Parametr mövcud deyilsə, telefon bələdçisindən istifadə edin.</string>
+    <string name="fire_companion_enable_failed">Fire TV Əsas parametrini dəyişmək mümkün olmadı. Yoldaşlığı və onun Əlçatımlılıq icazəsini yoxlayın.</string>
+    <string name="fire_companion_previous_service">Home on Fire hələ də aktivdir. Couchy yoldaşını sınaqdan keçirməzdən əvvəl onun Əsas səhifə yönləndirməsini söndürün.</string>
+    <string name="fire_companion_phone_qr">Couchy yoldaş telefon bələdçisi üçün QR kodu</string>
+    <string name="fire_companion_guide_title">Couchy yoldaş quraşdırması · Fire TV</string>
+    <string name="fire_companion_guide_heading">Couchy yoldaşını quraşdırın</string>
+    <string name="fire_companion_guide_intro">Telefonunuzu və Fire TV-ni eyni şəbəkədə saxlayın. Couchy sehrbazını açıq buraxın. Couchy yoldaşını quraşdırın və əmri yerinə yetirməzdən əvvəl ADB Debugging-i yandırın.</string>
+    <string name="fire_companion_guide_finish">Televiziyada Bitdi seçin. Couchy icazəni təsdiqlədikdə, Əsas ekran proqramı kimi Couchy istifadə edin seçin.</string>
     <string name="fire_home_developer_steps">Tərtibatçı Seçimləri gizlidirsə, Mənim Fire TV → Haqqında açın, cihazın adını seçin və yeddi dəfə OK düyməsini basın.</string>
     <string name="fire_home_enable_adb">ADB Sazlamanı aktivləşdirin</string>
     <string name="fire_home_adb_steps">Mənim Fire TV → Tərtibatçı Seçimlərimdə ADB Debugging-i yandırın, sonra Geri düyməsini basın.</string>
@@ -726,14 +736,4 @@
     <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
     <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
-    <string name="fire_companion_home_intro">Bu Fire TV-də Əsas səhifə düyməsini sıxdığınız zaman Couchy-i açmaq üçün Couchy yoldaşından istifadə edin.</string>
-    <string name="fire_companion_required">Couchy yoldaşı Ev və uzaqdan düymələrin xəritələşdirilməsini idarə edir. Davam etmək üçün onu quraşdırın.</string>
-    <string name="fire_companion_access_help">Əlçatanlıqda Couchy remote buttons-ni aktivləşdirin. Parametr mövcud deyilsə, telefon bələdçisindən istifadə edin.</string>
-    <string name="fire_companion_enable_failed">Fire TV Əsas parametrini dəyişmək mümkün olmadı. Yoldaşlığı və onun Əlçatımlılıq icazəsini yoxlayın.</string>
-    <string name="fire_companion_previous_service">Home on Fire hələ də aktivdir. Couchy yoldaşını sınaqdan keçirməzdən əvvəl onun Əsas səhifə yönləndirməsini söndürün.</string>
-    <string name="fire_companion_phone_qr">Couchy yoldaş telefon bələdçisi üçün QR kodu</string>
-    <string name="fire_companion_guide_title">Couchy yoldaş quraşdırması · Fire TV</string>
-    <string name="fire_companion_guide_heading">Couchy yoldaşını quraşdırın</string>
-    <string name="fire_companion_guide_intro">Telefonunuzu və Fire TV-ni eyni şəbəkədə saxlayın. Couchy sehrbazını açıq buraxın. Couchy yoldaşını quraşdırın və əmri yerinə yetirməzdən əvvəl ADB Debugging-i yandırın.</string>
-    <string name="fire_companion_guide_finish">Televiziyada Bitdi seçin. Couchy icazəni təsdiqlədikdə, Əsas ekran proqramı kimi Couchy istifadə edin seçin.</string>
 </resources>
