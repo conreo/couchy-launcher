@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Okartad</string>
     <string name="remote_mapped_to">Mappad till %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigera knapp</string>
+    <string name="remote_button_already_mapped">Den här knappen är redan tilldelad.</string>
     <string name="remote_remove_button">Ta bort-knapp</string>
     <string name="remote_remove_button_confirm">Ta bort %1$s och alla dess mappningar?</string>
     <string name="remote_add_vendor">Knappen Lägg till leverantör</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Glöm Telegram-inloggningen på den här TV:n</string>
     <string name="cloud_auth_title">Anslut Telegram</string>
     <string name="cloud_auth_body">Öppna Telegram → Inställningar → Enheter → Länka skrivbordsenhet på din telefon och skanna sedan den här koden.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram inloggningskod QR</string>
     <string name="cloud_auth_waiting">Väntar på Telegram...</string>
     <string name="cloud_auth_password_title">Tvåstegsverifiering</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Den här mappen har inga videor som stöds.</string>
     <string name="wallpaper_video_access_failed">Couchy kunde inte komma åt de valda videorna.</string>
     <string name="pick_photo">Välj ett foto...</string>
+    <string name="wallpaper_browse_internet">Surfa på internet</string>
+    <string name="wallpaper_online_landscapes">Landskap</string>
+    <string name="wallpaper_online_cityscapes">Stadsbilder</string>
+    <string name="wallpaper_online_sunsets">Solnedgångar</string>
+    <string name="wallpaper_online_clear">Rensa val</string>
+    <string name="wallpaper_online_more">Ladda mer</string>
+    <string name="wallpaper_online_downloading">Laddar ner foton...</string>
+    <string name="wallpaper_online_limit">Du kan välja upp till %1$d-foton.</string>
     <string name="wallpaper_photo_access">Tillåt fotoåtkomst</string>
     <string name="wallpaper_photos_empty">Inga foton hittades.</string>
     <string name="wallpaper_photo_failed">Couchy kunde inte öppna det valda fotot.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Skogsbäckar</string>
     <string name="mood_aurora">Norrsken</string>
     <string name="mood_snow">Snöfall</string>
+    <string name="mood_night_views">Nattutsikt</string>
+    <string name="mood_space">Utrymme</string>
     <string name="mood_birds">Bakgårdsfåglar</string>
     <string name="mood_playback_unavailable">Inga videor för denna stämning kunde spelas upp.</string>
     <string name="show_vpn_button">Visa VPN-knappen</string>
