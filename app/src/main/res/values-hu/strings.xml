@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Feltérképezetlen</string>
     <string name="remote_mapped_to">%1$s-hez leképezve</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gomb szerkesztése</string>
+    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
     <string name="remote_remove_button">Eltávolítás gomb</string>
     <string name="remote_remove_button_confirm">Eltávolítja a %1$s-t és az összes hozzárendelését?</string>
     <string name="remote_add_vendor">Szállító hozzáadása gomb</string>
@@ -145,6 +147,12 @@
     <string name="cloud_disconnect_sub">Felejtsd el a Telegram bejelentkezést ezen a tévén</string>
     <string name="cloud_auth_title">Csatlakozás Telegram</string>
     <string name="cloud_auth_body">Telefonján nyissa meg a Telegram → Beállítások → Eszközök → Asztali eszköz összekapcsolása lehetőséget, majd olvassa be ezt a kódot.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram bejelentkezési QR kód</string>
     <string name="cloud_auth_waiting">Várakozás a Telegram-ra…</string>
     <string name="cloud_auth_password_title">Kétlépcsős ellenőrzés</string>
@@ -284,6 +292,14 @@
     <string name="wallpaper_folder_no_videos">Ebben a mappában nincsenek támogatott videók.</string>
     <string name="wallpaper_video_access_failed">A Couchy nem tudta elérni a kiválasztott videókat.</string>
     <string name="pick_photo">Válassz egy fotót…</string>
+    <string name="wallpaper_browse_internet">Böngésszen az interneten</string>
+    <string name="wallpaper_online_landscapes">Tájképek</string>
+    <string name="wallpaper_online_cityscapes">Városképek</string>
+    <string name="wallpaper_online_sunsets">Naplementék</string>
+    <string name="wallpaper_online_clear">Kiválasztás törlése</string>
+    <string name="wallpaper_online_more">Töltsön be többet</string>
+    <string name="wallpaper_online_downloading">Fényképek letöltése…</string>
+    <string name="wallpaper_online_limit">Legfeljebb %1$d fényképet választhat ki.</string>
     <string name="wallpaper_photo_access">Fotóhoz való hozzáférés engedélyezése</string>
     <string name="wallpaper_photos_empty">Nem találhatók fényképek.</string>
     <string name="wallpaper_photo_failed">A Couchy nem tudta megnyitni a kiválasztott fényképet.</string>
@@ -328,6 +344,8 @@
     <string name="mood_forest">Erdei patakok</string>
     <string name="mood_aurora">Északi fény</string>
     <string name="mood_snow">Havazás</string>
+    <string name="mood_night_views">Éjszakai kilátás</string>
+    <string name="mood_space">Tér</string>
     <string name="mood_birds">Háztáji madarak</string>
     <string name="mood_playback_unavailable">Ehhez a hangulathoz nem lehetett videót lejátszani.</string>
     <string name="show_vpn_button">A VPN gomb megjelenítése</string>
