@@ -38,6 +38,7 @@ These keep their own licenses, all compatible with GPLv3:
 | AndroidX / Jetpack Compose, `androidx.tv`, DataStore | framework / UI | Apache-2.0 |
 | AndroidX Media3 (ExoPlayer) + OkHttp data source | video wallpaper | Apache-2.0 |
 | kotlinx.serialization | config persistence | Apache-2.0 |
+| Fire OS HOME takeover — ported from `Guard.java` in dumbtv ([source](https://github.com/humblemuzzu/dumbtv)) | `HomeGuardService.java` | **MIT** |
 
 ## Content that is *not* distributed
 

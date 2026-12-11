@@ -160,6 +160,11 @@
     <string name="about_thirdparty">Illustration du canapé : Twemoji (MIT). Vidéos aériennes : collections Apple, Amazon et communautaires, diffusées depuis leurs propriétaires.</string>
     <string name="rerun_wizard">Relancer l\'assistant de configuration</string>
     <string name="rerun_wizard_sub">Définition du launcher par défaut et conseils de démarrage</string>
+    <string name="home_guard_service_label">Correctif du bouton Accueil de Couchy</string>
+    <string name="item_home_guard">Bouton Accueil Fire TV</string>
+    <string name="item_home_guard_off">Désactivé. Activez-le pour que Accueil ouvre Couchy au lieu de l\'écran d\'accueil d\'Amazon.</string>
+    <string name="item_home_guard_setup">Activé, pas encore en service. Terminez la configuration ADB décrite dans le README, puis redémarrez le téléviseur.</string>
+    <string name="item_home_guard_running">En service. Utilise un service d\'accessibilité qui surveille l\'écran d\'accueil d\'Amazon.</string>
 
     <!-- Assistant -->
     <string name="wizard_welcome_title">Bienvenue dans Couchy Launcher</string>

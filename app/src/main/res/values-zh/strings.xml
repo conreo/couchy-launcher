@@ -154,6 +154,11 @@
     <string name="about_thirdparty">沙发图标：Twemoji（MIT）。航拍视频：Apple、Amazon 和社区合集，从其所有者处串流。</string>
     <string name="rerun_wizard">重新运行设置向导</string>
     <string name="rerun_wizard_sub">默认启动器设置和首次使用提示</string>
+    <string name="home_guard_service_label">Couchy 主页键修复</string>
+    <string name="item_home_guard">Fire TV 主页键</string>
+    <string name="item_home_guard_off">已关闭。开启后，按主页键将打开 Couchy，而不是亚马逊主屏幕。</string>
+    <string name="item_home_guard_setup">已开启，尚未运行。请按 README 完成一次性 ADB 设置，然后重启电视。</string>
+    <string name="item_home_guard_running">运行中。使用无障碍服务监测亚马逊主屏幕。</string>
 
     <!-- 设置向导 -->
     <string name="wizard_welcome_title">欢迎使用 Couchy 启动器</string>

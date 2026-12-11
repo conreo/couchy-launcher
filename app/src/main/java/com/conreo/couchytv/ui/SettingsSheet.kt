@@ -69,6 +69,7 @@ import androidx.tv.material3.Surface
 import androidx.tv.material3.SurfaceDefaults
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
+import com.conreo.couchytv.HomeGuardService
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppRepository
@@ -874,6 +875,31 @@ private fun LauncherSettingsSubscreen(
             supportingContent = { Text(stringResource(R.string.rerun_wizard_sub)) },
             leadingContent = { Icon(AppIcons.Play, contentDescription = null) },
         )
+        // Fire OS only: opt in to the service that brings HOME back to Couchy.
+        if (remember { HomeGuardService.available(context) }) {
+            var guardOn by remember { mutableStateOf(HomeGuardService.enabled(context)) }
+            SettingsItem(
+                selected = false,
+                onClick = {
+                    guardOn = !guardOn
+                    HomeGuardService.setEnabled(context, guardOn)
+                },
+                headlineContent = { Text(stringResource(R.string.item_home_guard)) },
+                supportingContent = {
+                    Text(
+                        stringResource(
+                            when {
+                                !guardOn -> R.string.item_home_guard_off
+                                HomeGuardService.guarding() -> R.string.item_home_guard_running
+                                else -> R.string.item_home_guard_setup
+                            }
+                        )
+                    )
+                },
+                leadingContent = { Icon(AppIcons.Bolt, contentDescription = null) },
+                trailingContent = { CheckMark(checked = guardOn) },
+            )
+        }
     }
 }
 
