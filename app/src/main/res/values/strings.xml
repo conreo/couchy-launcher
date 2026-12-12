@@ -164,6 +164,11 @@
     <string name="about_thirdparty">Couch artwork: Twemoji (MIT). Aerial videos: Apple, Amazon and community collections.</string>
     <string name="rerun_wizard">Run setup wizard again</string>
     <string name="rerun_wizard_sub">Default-launcher setup and first-run tips</string>
+    <string name="home_guard_service_label">Couchy Home Button Fix</string>
+    <string name="item_home_guard">Fire TV home button</string>
+    <string name="item_home_guard_off">Off. Turn on to have Home open Couchy instead of Amazon\'s home screen.</string>
+    <string name="item_home_guard_setup">On, not running yet. Finish the one-time ADB setup in the README, then restart the TV.</string>
+    <string name="item_home_guard_running">Running. Uses an accessibility service that watches for Amazon\'s home screen.</string>
 
     <!-- Setup wizard -->
     <string name="wizard_welcome_title">Welcome to Couchy Launcher</string>

@@ -76,6 +76,22 @@ class MainActivity : ComponentActivity() {
         super.onDestroy()
     }
 
+    // Fire OS HOME takeover: HomeGuardService needs to know when this is on screen.
+    override fun onResume() {
+        super.onResume()
+        HomeGuardService.launcherInFront = true
+    }
+
+    override fun onPause() {
+        HomeGuardService.launcherInFront = false
+        super.onPause()
+    }
+
+    override fun onWindowFocusChanged(hasFocus: Boolean) {
+        super.onWindowFocusChanged(hasFocus)
+        if (hasFocus) HomeGuardService.shown(this)
+    }
+
     companion object {
         private const val LOCALE_PREFS = "locale"
         private const val LOCALE_KEY = "lang"

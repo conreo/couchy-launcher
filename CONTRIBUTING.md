@@ -38,6 +38,7 @@ Everything is Kotlin + Jetpack Compose for TV (`androidx.tv:tv-material`), min S
 ```
 app/src/main/java/com/conreo/couchytv/
   MainActivity.kt          entry point, HOME intent-filter, package-change rescan
+  HomeGuardService.java    opt-in Fire OS accessibility service that brings HOME back to Couchy
   Actions.kt               launch / app-info / uninstall / force-stop / settings intents
   data/Config.kt           LauncherConfig (@Serializable) + DataStore persistence
   data/AppRepository.kt     app scan, auto-categorization, section grouping, icon cache
@@ -121,6 +122,7 @@ adb shell monkey -p com.conreo.couchytv -c android.intent.category.LAUNCHER 1
 ```
 app/src/main/java/com/conreo/couchytv/
   MainActivity.kt          入口、HOME intent-filter、包变化后重新扫描
+  HomeGuardService.java    可选的 Fire OS 无障碍服务，让主页键回到 Couchy
   Actions.kt               启动 / 应用信息 / 卸载 / 强制停止 / 设置 意图
   data/Config.kt           LauncherConfig（@Serializable）+ DataStore 持久化
   data/AppRepository.kt      应用扫描、自动归类、分区分组、图标缓存

@@ -116,13 +116,44 @@ Re-check; if another launcher takes over, disable that one too, until **Home** l
 
 </details>
 
+<details>
+<summary><b>Fire TV (Fire OS)</b></summary>
+
+<br>
+
+Fire OS sends **Home** to Amazon's launcher, which can't be replaced or disabled. Couchy can take the screen back with an optional accessibility service that watches for Amazon's home screen and opens Couchy over it. The service is off by default and only offered on Fire OS.
+
+1. In Couchy, open **Settings → Launcher settings** and turn on **Fire TV home button**.
+2. Fire OS has no screen for enabling third-party accessibility services, so finish over ADB:
+
+```sh
+adb shell settings put secure enabled_accessibility_services com.conreo.couchytv/com.conreo.couchytv.HomeGuardService
+adb shell settings put secure accessibility_enabled 1
+adb shell settings put global alarm_manager_constants min_futurity=0
+adb shell appops set com.conreo.couchytv GET_USAGE_STATS allow
+adb shell dumpsys deviceidle whitelist +com.conreo.couchytv
+```
+
+3. Restart the TV from its own menu. Android only notices a newly switched-on service after a restart or an app update. The setting then reads **Running**. (`adb reboot` within a few seconds of flipping the setting can lose it.)
+
+- The first command replaces the list of enabled accessibility services. If you use another one, add Couchy's to the list (colon-separated) instead.
+- `min_futurity=0` lets the launch fire at once; without it **Home** shows Amazon's screen for about five seconds first.
+- `GET_USAGE_STATS` lets the service read which activity was last in front. It is only read when the screen goes off and when the TV wakes, to catch Amazon's home screen coming forward during standby.
+- After updating Couchy, clear `enabled_accessibility_services` and set it again, or Fire OS keeps the old service definition. The setting itself survives updates.
+
+While it runs, the service receives window and focus events from every app. It keeps none of them; it writes its own decisions to `Android/data/com.conreo.couchytv/files/home-guard.log` (capped at 64 KB). To undo, turn the setting off: the service stops at once and removes itself from the enabled list. Turning it back on means repeating steps 2 and 3.
+
+Tested on a Fire TV 4-Series (Fire OS 7.7.1.8).
+
+</details>
+
 The built-in setup wizard walks through this with your TV's IP pre-filled. No computer? It also offers a button-remap method (map **Home** to Couchy with an app like Button Mapper).
 
 ---
 
 ## Privacy
 
-No ads, analytics, accounts or background services. The only network use is optional aerial-video streaming, off by default. Sections, ordering, hidden apps and wallpaper stay in one local file.
+No ads, analytics, accounts or background services (the one exception is the opt-in Fire TV home-button service described above, off unless you turn it on). The only network use is optional aerial-video streaming, off by default. Sections, ordering, hidden apps and wallpaper stay in one local file.
 
 ## Changelog
 
