@@ -138,7 +138,7 @@ adb shell dumpsys deviceidle whitelist +com.conreo.couchytv
 
 - The first command replaces the list of enabled accessibility services. If you use another one, add Couchy's to the list (colon-separated) instead.
 - `min_futurity=0` lets the launch fire at once; without it **Home** shows Amazon's screen for about five seconds first.
-- `GET_USAGE_STATS` lets the service read which activity was last in front. It is only read when the TV wakes, to catch Amazon's home screen coming forward during standby.
+- `GET_USAGE_STATS` lets the service read which activity was last in front. It is only read when the screen goes off and when the TV wakes, to catch Amazon's home screen coming forward during standby.
 - After updating Couchy, clear `enabled_accessibility_services` and set it again, or Fire OS keeps the old service definition. The setting itself survives updates.
 
 While it runs, the service receives window and focus events from every app. It keeps none of them; it writes its own decisions to `Android/data/com.conreo.couchytv/files/home-guard.log` (capped at 64 KB). To undo, turn the setting off: the service stops at once and removes itself from the enabled list. Turning it back on means repeating steps 2 and 3.

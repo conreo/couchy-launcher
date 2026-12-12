@@ -41,9 +41,10 @@ import java.util.Locale;
  *
  * Amazon's home can also be on screen with no window event to react to: Fire OS brings it to
  * the front on the way into standby, and a wake resumes it as it was; pressing HOME while it is
- * already on top changes no window either. So a wake asks the system which window has focus,
- * and the usage log when that has no answer ({@link #checkAfterWake}), and a focus move inside
- * Amazon's home counts as seeing it ({@link #amazonHomeHasFocus}).
+ * already on top changes no window either. So the usage log is read once the screen is off
+ * ({@link #checkAfterScreenOff}), a wake asks the system which window has focus, and the usage
+ * log when that has no answer ({@link #checkAfterWake}), and a focus move inside Amazon's home
+ * counts as seeing it ({@link #amazonHomeHasFocus}).
  *
  * Opt-in: the service is disabled in the manifest and switched on from the launcher's settings
  * ({@link #setEnabled}), which only offer it on Fire OS ({@link #available}). Anywhere else it
@@ -63,9 +64,14 @@ public class HomeGuardService extends AccessibilityService {
     private static final long REPEAT_MS = 1000;
     private static final int MAX_ATTEMPTS = 5;
     private static final long SHOWN_DELAY_MS = Build.VERSION.SDK_INT >= 34 ? 300 : 0;
-    /** A wake can beat the window manager: look again this often, this many times. */
+    /** A wake can beat the window manager and the usage log: look again this often, this many times. */
     private static final long WAKE_CHECK_MS = 1000;
-    private static final int WAKE_CHECKS = 4;
+    private static final int WAKE_CHECKS = 20;
+    /** Wake checks the usage log gets to name the resumed activity before its older entries decide. */
+    private static final int WAKE_ASSUME_AFTER = 2;
+    /** Fire OS brings Amazon's home to the front a second or two after the screen goes off. */
+    private static final long SLEEP_CHECK_MS = 1500;
+    private static final int SLEEP_CHECKS = 3;
     /** A focus move may start a new round of attempts once the last round is over. */
     private static final long ROUND_MS = REPEAT_MS * (MAX_ATTEMPTS + 1);
     /** Rounds started by focus moves with the launcher never arriving, before giving up. */
@@ -82,6 +88,7 @@ public class HomeGuardService extends AccessibilityService {
     private final Runnable launch = () -> home(this, 0);
     private final Runnable retry = this::attempt;
     private final Runnable wakeCheck = this::checkAfterWake;
+    private final Runnable sleepCheck = this::checkAfterScreenOff;
     private View cover;
     /** Amazon's home was the last window seen in front. */
     private boolean onAmazonHome;
@@ -89,6 +96,13 @@ public class HomeGuardService extends AccessibilityService {
     private boolean amazonScreenIsHome = true;
     private int attempts;
     private int wakeChecks;
+    private int sleepChecks;
+    /** What the last wake check logged, so a run of identical checks is one line in the log. */
+    private String lastWakeState;
+    /** The launcher got the screen after the last screen-off. */
+    private boolean shownSinceScreenOff;
+    /** Another app opened a window after the last wake. */
+    private boolean otherWindowSinceWake;
     private int focusRounds;
     private long lastRoundAt;
     /** Wall-clock time of the last screen-off, 0 when none was seen. */
@@ -100,10 +114,16 @@ public class HomeGuardService extends AccessibilityService {
             if (Intent.ACTION_SCREEN_OFF.equals(i.getAction())) {
                 handler.removeCallbacks(wakeCheck);
                 screenOffAt = System.currentTimeMillis();
+                shownSinceScreenOff = false;
+                sleepChecks = 0;
                 log("screen off: onAmazonHome=" + onAmazonHome + " launcherInFront=" + launcherInFront);
+                handler.postDelayed(sleepCheck, SLEEP_CHECK_MS);
                 return;
             }
+            handler.removeCallbacks(sleepCheck);
             wakeChecks = 0;
+            lastWakeState = null;
+            otherWindowSinceWake = false;
             checkAfterWake();
         }
     };
@@ -157,7 +177,9 @@ public class HomeGuardService extends AccessibilityService {
         arrived(c);
         s.handler.removeCallbacks(s.retry);
         s.handler.removeCallbacks(s.wakeCheck);
+        s.handler.removeCallbacks(s.sleepCheck);
         s.handler.removeCallbacks(s.uncover);
+        s.shownSinceScreenOff = true;
         // The launcher's own window event is ignored when it arrives after the screen went
         // off, so this is the one place that reliably knows Amazon's home is gone.
         s.onAmazonHome = false;
@@ -259,7 +281,10 @@ public class HomeGuardService extends AccessibilityService {
             handler.removeCallbacks(retry);
             onAmazonHome = false;
             focusRounds = 0;
-            if (!own) arrived(this);
+            if (!own) {
+                otherWindowSinceWake = true;
+                arrived(this);
+            }
             return;
         }
         boolean home = cls != null && AMAZON_HOME.contentEquals(cls);
@@ -296,27 +321,60 @@ public class HomeGuardService extends AccessibilityService {
     }
 
     /**
+     * Fire OS brings Amazon's home to the front once the screen is off, usually with no window
+     * event. The usage log records the move, so take the screen back now and the wake shows the
+     * launcher straight away. Anything this misses is left to {@link #checkAfterWake}.
+     */
+    private void checkAfterScreenOff() {
+        handler.removeCallbacks(sleepCheck);
+        // onAmazonHome: a round is already running, or gave up and the wake check tries again.
+        if (running != this || launcherInFront || shownSinceScreenOff || onAmazonHome) return;
+        Front log = readUsageLog();
+        if (log != null && log.amazonHomeLast) {
+            startRound("screen off");
+            return;
+        }
+        if (++sleepChecks < SLEEP_CHECKS) handler.postDelayed(sleepCheck, SLEEP_CHECK_MS);
+    }
+
+    /**
      * Waking resumes what was on screen with no new window event, so ask which window has
      * focus. Anything but Amazon's home is left alone: the TV may have woken to an HDMI input.
+     *
+     * Amazon's home gives no accessibility root to ask, so the usage log decides for it. After a
+     * long standby the log can take longer than these checks used to run to record the resume,
+     * and other apps come and go in it while the screen is off. So the checks go on for longer,
+     * and when the log still names nothing as resumed after the first few, Amazon's home being
+     * the last home screen it saw come forward is enough.
      */
     private void checkAfterWake() {
         handler.removeCallbacks(wakeCheck);
         if (running != this) return;
         CharSequence front = frontPackage();
-        String last = front == null ? lastActivity() : null;
-        log("wake check " + wakeChecks + ": front=" + front + " last=" + last
-                + " onAmazonHome=" + onAmazonHome + " amazonScreenIsHome=" + amazonScreenIsHome
-                + " launcherInFront=" + launcherInFront);
+        Front log = front == null ? readUsageLog() : null;
+        String state = "front=" + front + " log=" + log + " onAmazonHome=" + onAmazonHome
+                + " amazonScreenIsHome=" + amazonScreenIsHome + " otherWindow=" + otherWindowSinceWake
+                + " launcherInFront=" + launcherInFront;
+        if (!state.equals(lastWakeState)) log("wake check " + wakeChecks + ": " + state);
+        lastWakeState = state;
         if (launcherInFront) return;
         boolean amazonHome;
-        if (front != null) amazonHome = AMAZON.contentEquals(front) && amazonScreenIsHome;
-        else if (last != null) amazonHome = AMAZON_HOME.equals(last);
-        else amazonHome = onAmazonHome;
+        String why = "wake";
+        if (front != null) {
+            amazonHome = AMAZON.contentEquals(front) && amazonScreenIsHome;
+        } else if (log != null && log.resumed != null) {
+            amazonHome = AMAZON_HOME.equals(log.resumed);
+        } else if (onAmazonHome) {
+            amazonHome = true;
+        } else {
+            amazonHome = log != null && log.amazonHomeLast && amazonScreenIsHome
+                    && !otherWindowSinceWake && wakeChecks >= WAKE_ASSUME_AFTER;
+            why = "wake, nothing resumed in the usage log";
+        }
         if (amazonHome) {
-            startRound("wake");
+            startRound(why);
             return;
         }
-        // Fire OS can take a second or two after the screen comes on to settle the windows.
         if (++wakeChecks < WAKE_CHECKS) handler.postDelayed(wakeCheck, WAKE_CHECK_MS);
     }
 
@@ -334,14 +392,11 @@ public class HomeGuardService extends AccessibilityService {
     }
 
     /**
-     * Class of the activity the usage log last saw come to the front or leave it, or null when
-     * the log cannot be read. Amazon's home gives no accessibility root to ask, and Fire OS
-     * brings it to the front after the screen is already off, with no window event; the usage
-     * log records that move. An activity that only left the front still counts, because nothing
-     * else can come forward while the screen is off. Needs the GET_USAGE_STATS app-op, set over
-     * adb: appops set <package> GET_USAGE_STATS allow
+     * The usage log since shortly before the last screen-off, or null when it cannot be read.
+     * Needs the GET_USAGE_STATS app-op, set over adb:
+     * appops set <package> GET_USAGE_STATS allow. Without it the log reads as empty.
      */
-    private String lastActivity() {
+    private Front readUsageLog() {
         try {
             UsageStatsManager usage = (UsageStatsManager) getSystemService("usagestats");
             if (usage == null) return null;
@@ -349,17 +404,51 @@ public class HomeGuardService extends AccessibilityService {
             long from = screenOffAt > 0 ? screenOffAt - 60_000 : now - 24 * 3600_000L;
             UsageEvents events = usage.queryEvents(from, now + 1000);
             if (events == null) return null;
+            Front front = new Front(MainActivity.class.getName());
             UsageEvents.Event event = new UsageEvents.Event();
-            String last = null;
             while (events.hasNextEvent()) {
                 events.getNextEvent(event);
-                int type = event.getEventType();
-                // MOVE_TO_FOREGROUND and MOVE_TO_BACKGROUND
-                if (type == 1 || type == 2) last = event.getClassName();
+                front.add(event.getEventType(), event.getClassName());
             }
-            return last;
+            return front;
         } catch (RuntimeException e) {
             return null;
+        }
+    }
+
+    /**
+     * What a run of usage events, oldest first, says about the screen. An activity that comes
+     * to the front while the screen is off leaves it again in the same moment, so only one that
+     * came forward and has not left since is on screen now.
+     */
+    static final class Front {
+        private final String launcher;
+        private int events;
+        /** The activity that came to the front and has not left it since, or null. */
+        String resumed;
+        /** Amazon's home came to the front after this launcher last did. */
+        boolean amazonHomeLast;
+
+        Front(String launcher) {
+            this.launcher = launcher;
+        }
+
+        void add(int type, String cls) {
+            if (cls == null) return;
+            if (type == 1) { // MOVE_TO_FOREGROUND
+                events++;
+                resumed = cls;
+                if (AMAZON_HOME.equals(cls)) amazonHomeLast = true;
+                else if (launcher.equals(cls)) amazonHomeLast = false;
+            } else if (type == 2) { // MOVE_TO_BACKGROUND
+                events++;
+                if (cls.equals(resumed)) resumed = null;
+            }
+        }
+
+        @Override
+        public String toString() {
+            return "{events=" + events + " resumed=" + resumed + " amazonHomeLast=" + amazonHomeLast + "}";
         }
     }
 
