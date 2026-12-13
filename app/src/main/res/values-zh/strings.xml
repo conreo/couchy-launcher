@@ -193,4 +193,9 @@
     <string name="cd_move_down">下移</string>
     <string name="cd_delete_section">删除分区</string>
     <string name="about_source">源代码</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">用主页键打开 Couchy</string>
+    <string name="home_redirect_sub">适用于会忽略默认主屏幕应用的 Google TV。请在无障碍设置中开启 Couchy 启动器。</string>
+    <string name="home_redirect_service_desc">当主页键显示 Google TV 自带主屏幕时，自动打开 Couchy。仅识别打开的是哪个界面；不读取屏幕内容，也不收集任何数据。</string>
 </resources>

@@ -179,4 +179,9 @@
     <string name="cd_move_down">Mover para baixo</string>
     <string name="cd_delete_section">Excluir seção</string>
     <string name="about_source">Código-fonte</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Abrir o Couchy com Início</string>
+    <string name="home_redirect_sub">Para o Google TV, que ignora o app de início padrão. Ative o Couchy Launcher em Acessibilidade.</string>
+    <string name="home_redirect_service_desc">Abre o Couchy sempre que o botão Início mostra a tela inicial integrada do Google TV. Só detecta qual tela é aberta; não lê o conteúdo da tela nem coleta dados.</string>
 </resources>

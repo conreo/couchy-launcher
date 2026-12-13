@@ -193,4 +193,9 @@
     <string name="cd_move_down">Descendre</string>
     <string name="cd_delete_section">Supprimer la section</string>
     <string name="about_source">Code source</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Ouvrir Couchy avec Accueil</string>
+    <string name="home_redirect_sub">Pour Google TV, qui ignore l\'appli d\'accueil par défaut. Activez Couchy Launcher dans Accessibilité.</string>
+    <string name="home_redirect_service_desc">Ouvre Couchy chaque fois que le bouton Accueil affiche l\'écran d\'accueil intégré de Google TV. Détecte seulement quel écran s\'ouvre ; ne lit aucun contenu de l\'écran et ne collecte aucune donnée.</string>
 </resources>

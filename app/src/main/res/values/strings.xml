@@ -196,4 +196,9 @@
     <string name="cd_move_up">Move up</string>
     <string name="cd_move_down">Move down</string>
     <string name="cd_delete_section">Delete section</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Open Couchy with Home</string>
+    <string name="home_redirect_sub">For Google TV, which ignores the default home app. Turn on Couchy Launcher in Accessibility.</string>
+    <string name="home_redirect_service_desc">Opens Couchy whenever the Home button shows the built-in Google TV home screen. Only notices which screen opens; reads no screen content and collects no data.</string>
 </resources>

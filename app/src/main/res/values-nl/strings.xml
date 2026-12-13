@@ -179,4 +179,9 @@
     <string name="cd_move_down">Omlaag</string>
     <string name="cd_delete_section">Sectie verwijderen</string>
     <string name="about_source">Broncode</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Couchy openen met Home</string>
+    <string name="home_redirect_sub">Voor Google TV, dat de standaard startscherm-app negeert. Zet Couchy Launcher aan bij Toegankelijkheid.</string>
+    <string name="home_redirect_service_desc">Opent Couchy telkens wanneer de Home-knop het ingebouwde Google TV-startscherm toont. Merkt alleen op welk scherm wordt geopend; leest geen scherminhoud en verzamelt geen gegevens.</string>
 </resources>

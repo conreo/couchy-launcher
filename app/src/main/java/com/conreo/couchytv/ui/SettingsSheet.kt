@@ -69,6 +69,7 @@ import androidx.tv.material3.Surface
 import androidx.tv.material3.SurfaceDefaults
 import androidx.tv.material3.Text
 import com.conreo.couchytv.Actions
+import com.conreo.couchytv.HomeRedirectService
 import com.conreo.couchytv.R
 import com.conreo.couchytv.data.AppEntry
 import com.conreo.couchytv.data.AppRepository
@@ -853,6 +854,7 @@ private fun LauncherSettingsSubscreen(
             supportingContent = { Text(stringResource(R.string.item_language_sub)) },
             leadingContent = { Icon(AppIcons.Language, contentDescription = null) },
         )
+        HomeRedirectItem()
         SettingsItem(
             selected = false,
             onClick = { saveConfig() },
@@ -875,6 +877,34 @@ private fun LauncherSettingsSubscreen(
             leadingContent = { Icon(AppIcons.Play, contentDescription = null) },
         )
     }
+}
+
+/**
+ * Opens Accessibility settings so the user can switch HomeRedirectService on
+ * or off. The checkmark re-reads the real state whenever we come back.
+ */
+@Composable
+private fun HomeRedirectItem() {
+    val context = LocalContext.current
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    var enabled by remember { mutableStateOf(HomeRedirectService.isEnabled(context)) }
+    androidx.compose.runtime.DisposableEffect(lifecycleOwner) {
+        val observer = androidx.lifecycle.LifecycleEventObserver { _, event ->
+            if (event == androidx.lifecycle.Lifecycle.Event.ON_RESUME) {
+                enabled = HomeRedirectService.isEnabled(context)
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(observer)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(observer) }
+    }
+    SettingsItem(
+        selected = false,
+        onClick = { Actions.openAccessibilitySettings(context) },
+        headlineContent = { Text(stringResource(R.string.home_redirect)) },
+        supportingContent = { Text(stringResource(R.string.home_redirect_sub)) },
+        leadingContent = { Icon(AppIcons.Apps, contentDescription = null) },
+        trailingContent = { CheckMark(checked = enabled) },
+    )
 }
 
 /* ------------------------------ language ------------------------------ */

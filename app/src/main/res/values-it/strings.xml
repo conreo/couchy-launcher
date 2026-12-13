@@ -179,4 +179,9 @@
     <string name="cd_move_down">Sposta giù</string>
     <string name="cd_delete_section">Elimina sezione</string>
     <string name="about_source">Codice sorgente</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Apri Couchy con Home</string>
+    <string name="home_redirect_sub">Per Google TV, che ignora l\'app Home predefinita. Attiva Couchy Launcher in Accessibilità.</string>
+    <string name="home_redirect_service_desc">Apre Couchy ogni volta che il tasto Home mostra la schermata Home integrata di Google TV. Rileva solo quale schermata si apre; non legge il contenuto dello schermo e non raccoglie dati.</string>
 </resources>

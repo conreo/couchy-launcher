@@ -179,4 +179,9 @@
     <string name="cd_move_down">नीचे ले जाएँ</string>
     <string name="cd_delete_section">सेक्शन हटाएँ</string>
     <string name="about_source">सोर्स कोड</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">होम बटन से Couchy खोलें</string>
+    <string name="home_redirect_sub">Google TV के लिए, जो डिफ़ॉल्ट होम ऐप को अनदेखा करता है। सुलभता में Couchy Launcher चालू करें।</string>
+    <string name="home_redirect_service_desc">जब भी होम बटन Google TV की बिल्ट-इन होम स्क्रीन दिखाता है, Couchy खोलता है। केवल यह पहचानता है कि कौन-सी स्क्रीन खुली; स्क्रीन की सामग्री नहीं पढ़ता और कोई डेटा इकट्ठा नहीं करता।</string>
 </resources>
