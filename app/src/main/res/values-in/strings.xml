@@ -179,4 +179,9 @@
     <string name="cd_move_down">Turunkan</string>
     <string name="cd_delete_section">Hapus bagian</string>
     <string name="about_source">Kode sumber</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Buka Couchy dengan tombol Beranda</string>
+    <string name="home_redirect_sub">Untuk Google TV, yang mengabaikan aplikasi layar utama default. Aktifkan Couchy Launcher di Aksesibilitas.</string>
+    <string name="home_redirect_service_desc">Membuka Couchy setiap kali tombol Beranda menampilkan layar utama bawaan Google TV. Hanya mendeteksi layar mana yang terbuka; tidak membaca konten layar dan tidak mengumpulkan data.</string>
 </resources>

@@ -179,4 +179,9 @@
     <string name="cd_move_down">W dół</string>
     <string name="cd_delete_section">Usuń sekcję</string>
     <string name="about_source">Kod źródłowy</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Otwieraj Couchy przyciskiem Home</string>
+    <string name="home_redirect_sub">Dla Google TV, które ignoruje domyślną aplikację ekranu głównego. Włącz Couchy Launcher w Ułatwieniach dostępu.</string>
+    <string name="home_redirect_service_desc">Otwiera Couchy, gdy przycisk Home pokazuje wbudowany ekran główny Google TV. Rozpoznaje tylko, który ekran się otwiera; nie odczytuje zawartości ekranu i nie zbiera danych.</string>
 </resources>

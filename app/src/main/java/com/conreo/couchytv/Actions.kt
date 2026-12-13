@@ -59,6 +59,14 @@ object Actions {
             .onFailure { openSystemSettings(context) }
     }
 
+    fun openAccessibilitySettings(context: Context) {
+        runCatching {
+            context.startActivity(
+                Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            )
+        }.onFailure { openSystemSettings(context) }
+    }
+
     /** AerialViews screensaver (github.com/theothernt/AerialViews) */
     const val AERIAL_PKG = "com.neilturner.aerialviews"
 

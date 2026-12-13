@@ -179,4 +179,9 @@
     <string name="cd_move_down">Вниз</string>
     <string name="cd_delete_section">Удалить раздел</string>
     <string name="about_source">Исходный код</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Открывать Couchy кнопкой «Домой»</string>
+    <string name="home_redirect_sub">Для Google TV, который игнорирует главный экран по умолчанию. Включите Couchy Launcher в разделе «Спец. возможности».</string>
+    <string name="home_redirect_service_desc">Открывает Couchy, когда кнопка «Домой» показывает встроенный главный экран Google TV. Определяет только, какой экран открывается; не читает содержимое экрана и не собирает данные.</string>
 </resources>

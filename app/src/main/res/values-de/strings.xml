@@ -179,4 +179,9 @@
     <string name="cd_move_down">Nach unten</string>
     <string name="cd_delete_section">Sektion löschen</string>
     <string name="about_source">Quellcode</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Home-Taste öffnet Couchy</string>
+    <string name="home_redirect_sub">Für Google TV, das die Standard-Startbildschirm-App ignoriert. Couchy Launcher unter Bedienungshilfen aktivieren.</string>
+    <string name="home_redirect_service_desc">Öffnet Couchy, sobald die Home-Taste den integrierten Google-TV-Startbildschirm zeigt. Erkennt nur, welcher Bildschirm geöffnet wird; liest keine Bildschirminhalte und sammelt keine Daten.</string>
 </resources>

@@ -49,6 +49,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
@@ -520,7 +521,11 @@ fun LauncherApp(rescanTick: Int) {
                 // upload off the first visible frame.
                 val sharp = decodeDownsampled(f, maxWidth = 1280)
                     ?.also { it.prepareToDraw() }?.asImageBitmap()
+                // The dock-expanded dim is baked in here, once, so the open grid
+                // paints ONE full-screen layer instead of sharp + blur + dim.
                 val blurred = decodeDownsampled(f, maxWidth = 96)
+                    ?.let { b -> b.copy(b.config ?: android.graphics.Bitmap.Config.RGB_565, true) }
+                    ?.also { android.graphics.Canvas(it).drawColor(EXPANDED_DIM_ARGB) }
                     ?.also { it.prepareToDraw() }?.asImageBitmap()
                 sharp to blurred
             }.getOrDefault(null to null)
@@ -529,6 +534,16 @@ fun LauncherApp(rescanTick: Int) {
     val (wallpaperSharp, wallpaperBlurred) = wallpaperPair
     val presetBrush = remember(config.wallpaper) {
         WALLPAPERS[config.wallpaper.coerceIn(0, WALLPAPERS.size - 1)].brush()
+    }
+    // Same gradient with the dock-expanded dim baked in (presets are opaque, so
+    // scaling RGB equals black-at-EXPANDED_DIM painted over it).
+    val presetBrushDim = remember(config.wallpaper) {
+        val keep = 1f - EXPANDED_DIM
+        androidx.compose.ui.graphics.Brush.linearGradient(
+            WALLPAPERS[config.wallpaper.coerceIn(0, WALLPAPERS.size - 1)].colors.map {
+                Color(it.red * keep, it.green * keep, it.blue * keep, it.alpha)
+            }
+        )
     }
 
     // ----- Built-in aerial videos: the manifests ship with the launcher, so
@@ -612,8 +627,33 @@ fun LauncherApp(rescanTick: Int) {
             // Wallpaper + readability scrim.
             // Priority: built-in aerials > local video > photo > preset.
             val videoSpeed = VIDEO_SPEEDS[config.videoSpeed.coerceIn(0, VIDEO_SPEEDS.size - 1)]
+            // Dock-expanded overlay: cheap pseudo-blur (tiny bitmap upscaled)
+            // + dim, crossfaded. Fill-rate is the bottleneck on TV GPUs, so the
+            // open grid paints ONE pre-dimmed full-screen layer, not stacked
+            // ones, and alpha is applied at draw time (no offscreen layer).
+            // overlayAlpha is only read inside draw lambdas → no recomposition.
+            val overlayAlpha by animateFloatAsState(
+                targetValue = if (dockExpanded) 1f else 0f,
+                animationSpec = tween(1000),
+                label = "dockOverlay",
+            )
+            val blurredDim = wallpaperBlurred
             val aerial = aerialWallpaper
-            if (aerial != null && net.connected && !aerialError) {
+            // Starting a video wallpaper builds ExoPlayer synchronously on the main
+            // thread (~200ms cold on a Chromecast HD), which froze the launch
+            // entrance. Hold it until the entrance is over — the same gradient the
+            // player shows while buffering is drawn meanwhile, and the clip still
+            // fades in. The TLS client is warmed off the main thread in the wait.
+            var videoAllowed by remember { mutableStateOf(false) }
+            LaunchedEffect(Unit) {
+                launch(Dispatchers.IO) { trustAllHttpClient.hashCode() }
+                delay(VIDEO_START_DELAY_MS)
+                videoAllowed = true
+            }
+            val playAerial = videoAllowed && aerial != null && net.connected && !aerialError
+            val playLocalVideo = videoAllowed && !playAerial &&
+                config.useVideoWallpaper && config.videoUri.isNotEmpty()
+            if (playAerial && aerial != null) {
                 VideoWallpaper(
                     uri = aerial,
                     speed = videoSpeed,
@@ -625,39 +665,38 @@ fun LauncherApp(rescanTick: Int) {
                     onEnded = { wallpaperVersion++ },
                     onError = { aerialError = true },
                 )
-            } else if (config.useVideoWallpaper && config.videoUri.isNotEmpty()) {
+            } else if (playLocalVideo) {
                 VideoWallpaper(uri = config.videoUri, speed = videoSpeed, loop = true, coverBrush = presetBrush)
             } else if (wallpaperSharp != null) {
-                Image(
-                    bitmap = wallpaperSharp,
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier.fillMaxSize(),
+                Box(
+                    Modifier.fillMaxSize().drawBehind {
+                        val a = overlayAlpha
+                        // Fully covered by the opaque blurred copy → skip the sharp one.
+                        if (blurredDim == null || a < OVERLAY_OPAQUE) drawCropped(wallpaperSharp, 1f)
+                        if (blurredDim != null && a > OVERLAY_HIDDEN) drawCropped(blurredDim, a)
+                        else if (a > OVERLAY_HIDDEN) drawRect(Color.Black, alpha = EXPANDED_DIM * a)
+                    }
                 )
             } else {
-                Box(Modifier.fillMaxSize().background(presetBrush))
-            }
-            // Dock-expanded overlay: cheap pseudo-blur (tiny bitmap upscaled)
-            // + dim, crossfaded. Works identically on every Android version.
-            val overlayAlpha by animateFloatAsState(
-                targetValue = if (dockExpanded) 1f else 0f,
-                animationSpec = tween(1000),
-                label = "dockOverlay",
-            )
-            if (overlayAlpha > 0.01f) {
-                if (wallpaperBlurred != null) {
-                    Image(
-                        bitmap = wallpaperBlurred,
-                        contentDescription = null,
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier.fillMaxSize().graphicsLayer { alpha = overlayAlpha },
-                    )
-                }
                 Box(
-                    Modifier
-                        .fillMaxSize()
-                        .graphicsLayer { alpha = overlayAlpha }
-                        .background(Color.Black.copy(alpha = 0.45f))
+                    Modifier.fillMaxSize().drawBehind {
+                        val a = overlayAlpha
+                        if (a >= OVERLAY_OPAQUE) {
+                            drawRect(presetBrushDim) // one layer when open
+                        } else {
+                            drawRect(presetBrush)
+                            if (a > OVERLAY_HIDDEN) drawRect(Color.Black, alpha = EXPANDED_DIM * a)
+                        }
+                    }
+                )
+            }
+            // Video wallpapers can't be pre-dimmed: dim them with a draw-time alpha.
+            if (playAerial || playLocalVideo) {
+                Box(
+                    Modifier.fillMaxSize().drawBehind {
+                        val a = overlayAlpha
+                        if (a > OVERLAY_HIDDEN) drawRect(Color.Black, alpha = EXPANDED_DIM * a)
+                    }
                 )
             }
             when (config.scrimMode) {
@@ -700,7 +739,8 @@ fun LauncherApp(rescanTick: Int) {
                         // Entrance: slide down from the top + fade in.
                         .graphicsLayer {
                             translationY = (introTop - 1f) * size.height
-                            alpha = introTop
+                            alpha = introTop.coerceAtLeast(PREWARM_ALPHA)
+                            compositingStrategy = CompositingStrategy.ModulateAlpha
                         }
                 ) {
                     StatusBar(
@@ -1073,8 +1113,11 @@ private fun DockArea(
     // Which dock column the user pressed Down from, so the grid opens focused on
     // that column of the 2nd row — pressing Down moves down, not back to icon #1.
     var expandFromCol by remember { mutableIntStateOf(0) }
-    LaunchedEffect(expanded, intro) {
-        if (!intro) return@LaunchedEffect // wait for the launch entrance
+    // Not gated on `intro`: the dock is composed (near-invisible) before the
+    // entrance, so focusing it now moves the one-time cost of the first focus
+    // (tv-material scale/glow/border setup, ~170ms cold on a Chromecast HD)
+    // into the pre-intro pause instead of the first animation frame.
+    LaunchedEffect(expanded) {
         // Claim focus over the first few frames (not after a delay): otherwise the
         // focus, briefly orphaned when the old row's node leaves, snaps to the first
         // focusable — the status-bar VPN icon — and flashes selected before we grab it.
@@ -1111,6 +1154,20 @@ private fun DockArea(
         // Row spacing morphs from a wide "dock" gap down to the tight grid gap as
         // it opens (rows start far apart, like the dock, then draw together), and
         // back out on close.
+        // Launch entrance. The dock is composed — and drawn once, near-invisible
+        // (see introFade) — from the very first frame, so building the cards,
+        // uploading textures and compiling GPU shaders all happen during the
+        // pre-intro pause instead of stalling the first animation frames.
+        val panelIntro by animateFloatAsState(
+            targetValue = if (intro) 1f else 0f,
+            animationSpec = tween(340, easing = FastOutSlowInEasing),
+            label = "panelIntro",
+        )
+        val iconsIntro by animateFloatAsState(
+            targetValue = if (intro) 1f else 0f,
+            animationSpec = tween(200, delayMillis = 220),
+            label = "iconsIntro",
+        )
         val rowGap by animateDpAsState(
             targetValue = if (expanded) gap else gap + cardHeight * 0.35f,
             animationSpec = tween(340, easing = FastOutSlowInEasing),
@@ -1127,7 +1184,9 @@ private fun DockArea(
                 contentAlignment = Alignment.Center,
             ) {
                 DockGlassPanel(
-                    visible = intro && !expanded,
+                    visible = !expanded,
+                    panelIntro = { panelIntro },
+                    iconsIntro = { iconsIntro },
                     rowApps = rows.firstOrNull().orEmpty(),
                     config = config,
                     accent = accent,
@@ -1146,11 +1205,14 @@ private fun DockArea(
             // Fades in in SYNC with the dock icons (same delay), so the peek never
             // appears before row 0 on collapse.
             AnimatedVisibility(
-                visible = intro && !expanded && rows.size > 1,
+                visible = !expanded && rows.size > 1,
                 enter = fadeIn(tween(200, delayMillis = 220)),
                 exit = fadeOut(tween(200)),
             ) {
-                Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+                Box(
+                    Modifier.fillMaxWidth().introFade({ iconsIntro }),
+                    contentAlignment = Alignment.TopCenter,
+                ) {
                     Row(horizontalArrangement = Arrangement.spacedBy(gapUsed)) {
                         rows.getOrNull(1).orEmpty().forEach { app ->
                             PeekStrip(app, cardWidth, cardHeight, peekH)
@@ -1224,6 +1286,8 @@ private fun DockArea(
 @Composable
 private fun DockGlassPanel(
     visible: Boolean,
+    panelIntro: () -> Float,
+    iconsIntro: () -> Float,
     rowApps: List<AppEntry>,
     config: LauncherConfig,
     accent: Color,
@@ -1252,6 +1316,7 @@ private fun DockGlassPanel(
             Box(
                 Modifier
                     .fillMaxSize()
+                    .introFade(panelIntro, slideUp = true)
                     .clip(SmoothCornerShape(LocalCornerRadius.current + 14.dp))
                     .background(Color(0xB3121418))
                     .background(Color.White.copy(alpha = 0.06f))
@@ -1265,7 +1330,7 @@ private fun DockGlassPanel(
             exit = fadeOut(tween(90)),
         ) {
             Row(
-                Modifier.padding(innerPadding),
+                Modifier.introFade(iconsIntro).padding(innerPadding),
                 horizontalArrangement = Arrangement.spacedBy(gapUsed),
             ) {
                 rowApps.forEachIndexed { i, app ->
@@ -1545,6 +1610,51 @@ private fun LoadingScreen() {
                 .graphicsLayer { scaleX = scale; scaleY = scale },
         )
     }
+}
+
+/**
+ * Smallest visible-to-the-GPU alpha: content at this alpha is effectively
+ * invisible but still DRAWN, so its shaders and textures are ready before the
+ * entrance animation starts (alpha 0 would skip drawing entirely).
+ */
+private const val PREWARM_ALPHA = 1f / 255f
+
+/** Video wallpaper starts after the launch entrance (450ms wait + ~420ms of animation). */
+private const val VIDEO_START_DELAY_MS = 1_200L
+
+/**
+ * Entrance fade (and optional slide up from below) driven by [progress] 0..1,
+ * read only in the draw phase. ModulateAlpha applies the alpha to each draw
+ * call instead of rendering into an offscreen layer first — that layer pass
+ * ("flush layers") was the biggest single cost of the intro on weak TV GPUs.
+ */
+private fun Modifier.introFade(progress: () -> Float, slideUp: Boolean = false) = graphicsLayer {
+    val p = progress()
+    alpha = p.coerceAtLeast(PREWARM_ALPHA)
+    if (slideUp) translationY = (1f - p) * size.height
+    compositingStrategy = CompositingStrategy.ModulateAlpha
+}
+
+/** Dim applied over the wallpaper while the dock grid is open. */
+private const val EXPANDED_DIM = 0.45f
+private const val EXPANDED_DIM_ARGB = (EXPANDED_DIM * 255 + 0.5f).toInt() shl 24 // black
+/** Overlay alpha above which the pre-dimmed layer alone covers the screen. */
+private const val OVERLAY_OPAQUE = 0.999f
+private const val OVERLAY_HIDDEN = 0.01f
+
+/** Draws [img] center-cropped to fill the whole draw area (like ContentScale.Crop). */
+private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawCropped(img: ImageBitmap, alpha: Float) {
+    if (size.width <= 0f || size.height <= 0f) return
+    val scale = maxOf(size.width / img.width, size.height / img.height)
+    val srcW = (size.width / scale).toInt().coerceIn(1, img.width)
+    val srcH = (size.height / scale).toInt().coerceIn(1, img.height)
+    drawImage(
+        image = img,
+        srcOffset = androidx.compose.ui.unit.IntOffset((img.width - srcW) / 2, (img.height - srcH) / 2),
+        srcSize = androidx.compose.ui.unit.IntSize(srcW, srcH),
+        dstSize = androidx.compose.ui.unit.IntSize(size.width.toInt(), size.height.toInt()),
+        alpha = alpha,
+    )
 }
 
 /** Decodes a bitmap with an inSampleSize so its width stays near [maxWidth]. */

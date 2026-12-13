@@ -179,4 +179,9 @@
     <string name="cd_move_down">Chuyển xuống</string>
     <string name="cd_delete_section">Xóa mục</string>
     <string name="about_source">Mã nguồn</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">Mở Couchy bằng nút Home</string>
+    <string name="home_redirect_sub">Dành cho Google TV, vốn bỏ qua ứng dụng màn hình chính mặc định. Bật Couchy Launcher trong Hỗ trợ tiếp cận.</string>
+    <string name="home_redirect_service_desc">Mở Couchy mỗi khi nút Home hiển thị màn hình chính có sẵn của Google TV. Chỉ nhận biết màn hình nào được mở; không đọc nội dung màn hình và không thu thập dữ liệu.</string>
 </resources>

@@ -179,4 +179,9 @@
     <string name="cd_move_down">تحريك لأسفل</string>
     <string name="cd_delete_section">حذف القسم</string>
     <string name="about_source">الكود المصدري</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">فتح Couchy بزر الصفحة الرئيسية</string>
+    <string name="home_redirect_sub">لأجهزة Google TV التي تتجاهل تطبيق الشاشة الرئيسية الافتراضي. فعّل Couchy Launcher في إعدادات تسهيل الاستخدام.</string>
+    <string name="home_redirect_service_desc">يفتح Couchy كلما عرض زر الصفحة الرئيسية الشاشة الرئيسية المدمجة في Google TV. يكتشف فقط الشاشة التي تُفتح؛ ولا يقرأ محتوى الشاشة ولا يجمع أي بيانات.</string>
 </resources>

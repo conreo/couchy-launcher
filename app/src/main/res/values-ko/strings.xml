@@ -179,4 +179,9 @@
     <string name="cd_move_down">아래로 이동</string>
     <string name="cd_delete_section">섹션 삭제</string>
     <string name="about_source">소스 코드</string>
+
+    <!-- Home button redirect (accessibility service) -->
+    <string name="home_redirect">홈 버튼으로 Couchy 열기</string>
+    <string name="home_redirect_sub">기본 홈 앱을 무시하는 Google TV용입니다. 접근성에서 Couchy Launcher를 켜세요.</string>
+    <string name="home_redirect_service_desc">홈 버튼이 Google TV 기본 홈 화면을 표시할 때마다 Couchy를 엽니다. 어떤 화면이 열리는지만 감지하며 화면 내용을 읽거나 데이터를 수집하지 않습니다.</string>
 </resources>
