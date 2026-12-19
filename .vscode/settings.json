@@ -1,0 +1,6 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "markdownlint.config": {
+    "default": false
+  }
+}

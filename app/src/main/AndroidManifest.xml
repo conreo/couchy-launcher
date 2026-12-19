@@ -15,19 +15,29 @@
         android:name="android.permission.QUERY_ALL_PACKAGES"
         tools:ignore="QueryAllPackagesPermission" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- Only used to stream the built-in aerial videos (Apple/Amazon CDNs).
-         The launcher makes no other network requests. -->
+    <uses-permission android:name="android.permission.READ_TV_LISTINGS" />
+    <!-- Optional aerial streaming, weather (Open-Meteo; ipapi.co/zippopotam.us
+         only for the selected location source), and Telegram Saved-Messages backup. -->
     <uses-permission android:name="android.permission.INTERNET" />
-    <!-- Close app from recents (best-effort; true force-stop lives in App info) -->
-    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
     <!-- Show the system uninstall dialog -->
     <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
 
+    <permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" android:protectionLevel="signature" />
+    <uses-permission android:name="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
+    <queries>
+        <intent><action android:name="android.settings.ACCESSIBILITY_SETTINGS" /></intent>
+        <package android:name="com.conreo.couchytv.remote" />
+        <package android:name="com.amazon.tv.launcher" />
+    </queries>
+
     <application
         android:allowBackup="true"
-        android:usesCleartextTraffic="true"
-        android:banner="@drawable/app_banner"
-        android:icon="@drawable/app_icon"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:usesCleartextTraffic="false"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:banner="@mipmap/app_banner"
+        android:icon="@mipmap/app_icon"
         android:label="@string/app_name"
         android:theme="@style/Theme.LiteTV"
         android:supportsRtl="true">
@@ -54,6 +64,30 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".RemoteButtonService"
+            android:exported="true"
+            android:permission="com.conreo.couchytv.permission.REMOTE_BRIDGE" />
+
+        <!-- ADB save/restore of Downloads/CouchyBackup.json. No launcher category. -->
+        <activity
+            android:name=".BackupActivity"
+            android:permission="android.permission.DUMP"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.LiteTV.Transparent">
+            <intent-filter>
+                <action android:name="com.conreo.couchytv.action.BACKUP_SAVE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.conreo.couchytv.action.BACKUP_RESTORE" />
+                <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
     </application>

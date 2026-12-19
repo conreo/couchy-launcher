@@ -8,11 +8,13 @@ import android.net.NetworkRequest
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.distinctUntilChanged
 
 data class NetStatus(
     val wifi: Boolean = false,
     val ethernet: Boolean = false,
     val vpn: Boolean = false,
+    val internetValidated: Boolean = false,
 ) {
     val connected get() = wifi || ethernet
 }
@@ -20,32 +22,41 @@ data class NetStatus(
 /** Emits the current network status and updates on every connectivity change. */
 fun networkStatusFlow(context: Context): Flow<NetStatus> = callbackFlow {
     val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+    val networks = mutableMapOf<Network, NetworkCapabilities>()
 
-    fun compute(): NetStatus {
-        var wifi = false
-        var eth = false
-        var vpn = false
-        @Suppress("DEPRECATION")
-        val networks = runCatching { cm.allNetworks }.getOrNull().orEmpty()
-        for (network in networks) {
-            val caps = cm.getNetworkCapabilities(network) ?: continue
-            if (caps.hasTransport(NetworkCapabilities.TRANSPORT_WIFI)) wifi = true
-            if (caps.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET)) eth = true
-            if (caps.hasTransport(NetworkCapabilities.TRANSPORT_VPN)) vpn = true
-        }
-        return NetStatus(wifi, eth, vpn)
+    fun emitStatus() {
+        val capabilities = networks.values
+        trySend(NetStatus(
+            wifi = capabilities.any { it.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) },
+            ethernet = capabilities.any { it.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET) },
+            vpn = capabilities.any { it.hasTransport(NetworkCapabilities.TRANSPORT_VPN) },
+            internetValidated = capabilities.any { it.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED) },
+        ))
     }
 
-    trySend(compute())
-
+    // Android delivers these capabilities in callback order, including for existing networks.
     val callback = object : ConnectivityManager.NetworkCallback() {
-        override fun onAvailable(network: Network) { trySend(compute()) }
-        override fun onLost(network: Network) { trySend(compute()) }
-        override fun onCapabilitiesChanged(network: Network, caps: NetworkCapabilities) {
-            trySend(compute())
+        override fun onLost(network: Network) {
+            networks.remove(network)
+            emitStatus()
+        }
+        override fun onCapabilitiesChanged(network: Network, networkCapabilities: NetworkCapabilities) {
+            networks[network] = networkCapabilities
+            emitStatus()
         }
     }
-    val request = NetworkRequest.Builder().build()
+    emitStatus()
+    val request = NetworkRequest.Builder().removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN).build()
     cm.registerNetworkCallback(request, callback)
     awaitClose { cm.unregisterNetworkCallback(callback) }
-}
+}.distinctUntilChanged()
+
+internal fun networkDiagnosticSnapshot(context: Context): String = runCatching {
+    val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+    @Suppress("DEPRECATION")
+    val transports = cm.allNetworks.mapNotNull(cm::getNetworkCapabilities)
+    val active = cm.activeNetwork?.let(cm::getNetworkCapabilities)
+    "wifiConnected=${transports.any { it.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) }} " +
+        "activeWifi=${active?.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) == true} " +
+        "activeValidated=${active?.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED) == true}"
+}.getOrDefault("networkStatus=unavailable")
