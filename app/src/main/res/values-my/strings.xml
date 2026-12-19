@@ -88,6 +88,8 @@
     <string name="remote_unassigned">မြေပုံမပြပါ။</string>
     <string name="remote_mapped_to">%1$s သို့ ပုံဖော်ထားသည်။</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ခလုတ်ကို တည်းဖြတ်ရန်</string>
+    <string name="remote_button_already_mapped">ဤခလုတ်ကို သတ်မှတ်ထားပြီးဖြစ်သည်။</string>
     <string name="remote_remove_button">ခလုတ်ကို ဖြုတ်ပါ။</string>
     <string name="remote_remove_button_confirm">%1$s နှင့် ၎င်း၏မြေပုံများအားလုံးကို ဖယ်ရှားမလား။</string>
     <string name="remote_add_vendor">ရောင်းချသူ ခလုတ်ကို ထည့်ပါ။</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ဂရစ်</string>
     <string name="mode_dock">အထိုင်</string>
     <string name="mode_fixed_dock">ပုံသေအထိုင်</string>
+    <string name="fixed_dock_shows_apps">အက်ပ်များ ခလုတ်ကို ပြပါ</string>
+    <string name="option_yes">ဟုတ်ကဲ့</string>
+    <string name="option_no">မဟုတ်ပါ</string>
     <string name="fixed_dock_overflow">ပုံသေအထိုင်နှင့် ကပ်လျက်အတန်းများ အကြိုမြင်ကွင်း</string>
     <string name="mode_fixed_dock_desc">မျက်နှာပြင်အောက်ခြေရှိ အက်ပ်အတန်းများမှတစ်ဆင့် အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ပါ။</string>
     <string name="mode_carousel_desc">ရွေးချယ်မှုမှာ တည်ငြိမ်နေပါသည် — အိုင်ကွန်များသည် ၎င်းအောက်ကို လှိမ့်သွားနိုင်သည်။</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
     <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
     <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
-    <string name="remote_edit_button">ခလုတ်ကို တည်းဖြတ်ရန်</string>
-    <string name="remote_button_already_mapped">ဤခလုတ်ကို သတ်မှတ်ထားပြီးဖြစ်သည်။</string>
     <string name="cloud_auth_use_phone">ဖုန်းနံပါတ် အသုံးပြုရန်</string>
     <string name="cloud_auth_phone_body">+ သင်္ကေတဖြင့် စတင်ပြီး နိုင်ငံကုဒ်နှင့်အတူ သင့် Telegram ဖုန်းနံပါတ်ကို ထည့်ပါ။</string>
     <string name="cloud_auth_code_body">Telegram ပေးပို့သော အကောင့်ဝင်ကုဒ်ကို ထည့်ပါ။ သင့်ဖုန်းရှိ Telegram မက်ဆေ့ချ်များကို စစ်ဆေးပါ။</string>

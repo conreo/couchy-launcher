@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Некартографиран</string>
     <string name="remote_mapped_to">Съпоставен на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Редактиране на бутон</string>
+    <string name="remote_button_already_mapped">Този бутон вече е присвоен.</string>
     <string name="remote_remove_button">Бутон за премахване</string>
     <string name="remote_remove_button_confirm">Премахване на %1$s и всички негови съпоставяния?</string>
     <string name="remote_add_vendor">Бутон за добавяне на доставчик</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Решетка</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фиксиран док</string>
+    <string name="fixed_dock_shows_apps">Показване на бутона за приложения</string>
+    <string name="option_yes">Да</string>
+    <string name="option_no">Не</string>
     <string name="fixed_dock_overflow">Видимост на съседните редове на фиксирания док</string>
     <string name="mode_fixed_dock_desc">Придвижвайте се нагоре или надолу през редовете с приложения в долната част на екрана.</string>
     <string name="mode_carousel_desc">Изборът остава фиксиран — иконите се превъртат под него</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Върнете се към оригиналния стартер на телевизора</string>
     <string name="wizard_fire_confirm_home">Кой стартер се отваря, когато натиснете бутона Home на дистанционното?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и деактивирайте Replace Home, за да използвате оригиналния стартер на телевизора.</string>
-    <string name="remote_edit_button">Редактиране на бутон</string>
-    <string name="remote_button_already_mapped">Този бутон вече е присвоен.</string>
     <string name="cloud_auth_use_phone">Използване на телефонен номер</string>
     <string name="cloud_auth_phone_body">Въведете телефонния си номер в Telegram с кода на държавата, започвайки с +.</string>
     <string name="cloud_auth_code_body">Въведете кода за вход, изпратен от Telegram. Проверете съобщенията си в Telegram на телефона.</string>

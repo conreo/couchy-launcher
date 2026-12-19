@@ -88,6 +88,8 @@
     <string name="remote_unassigned">अनमैप्ड</string>
     <string name="remote_mapped_to">%1$s पर मैप किया गया</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">बटन संपादित करें</string>
+    <string name="remote_button_already_mapped">यह बटन पहले से असाइन है।</string>
     <string name="remote_remove_button">हटाएँ बटन</string>
     <string name="remote_remove_button_confirm">%1$s और इसकी सभी मैपिंग हटाएँ?</string>
     <string name="remote_add_vendor">विक्रेता बटन जोड़ें</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ग्रिड</string>
     <string name="mode_dock">डॉक</string>
     <string name="mode_fixed_dock">स्थिर डॉक</string>
+    <string name="fixed_dock_shows_apps">ऐप्स बटन दिखाएँ</string>
+    <string name="option_yes">हाँ</string>
+    <string name="option_no">नहीं</string>
     <string name="fixed_dock_overflow">स्थिर डॉक की आस-पास की पंक्तियों का पूर्वावलोकन</string>
     <string name="mode_fixed_dock_desc">स्क्रीन के नीचे ऐप पंक्तियों के माध्यम से ऊपर या नीचे जाएँ।</string>
     <string name="mode_carousel_desc">चयन स्थिर रहता है — आइकन इसके नीचे स्क्रॉल होते हैं</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">टीवी के मूल लॉन्चर पर लौटें</string>
     <string name="wizard_fire_confirm_home">जब आप रिमोट पर होम बटन दबाते हैं तो कौन सा लॉन्चर खुलता है?</string>
     <string name="wizard_fire_return_stock_help">टीवी के मूल लॉन्चर का उपयोग करने के लिए Home on Fire खोलें और Replace Home को अक्षम करें।</string>
-    <string name="remote_edit_button">बटन संपादित करें</string>
-    <string name="remote_button_already_mapped">यह बटन पहले से असाइन है।</string>
     <string name="cloud_auth_use_phone">फ़ोन नंबर का इस्तेमाल करें</string>
     <string name="cloud_auth_phone_body">+ से शुरू करके देश के कोड के साथ अपना Telegram फ़ोन नंबर डालें।</string>
     <string name="cloud_auth_code_body">Telegram का भेजा साइन-इन कोड डालें। अपने फ़ोन पर Telegram के संदेश देखें।</string>

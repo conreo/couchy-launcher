@@ -48,6 +48,7 @@ import kotlin.math.roundToInt
 @Composable
 internal fun WeatherForecastDialog(
     weather: WeatherData,
+    location: String?,
     view: Int,
     iconStyle: Int,
     h24: Boolean,
@@ -108,7 +109,7 @@ internal fun WeatherForecastDialog(
                                 stringResource(R.string.minutes_short, minutes)
                             } else null
                             Text(
-                                listOfNotNull(weather.provider.credit, observed, cachedAge).joinToString(" · "),
+                                listOfNotNull(location, observed, cachedAge).joinToString(" · "),
                                 style = MaterialTheme.typography.bodySmall,
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                             )

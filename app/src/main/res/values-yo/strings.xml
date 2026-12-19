@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ti ko ṣe yaworan</string>
     <string name="remote_mapped_to">Ya aworan si %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
+    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
     <string name="remote_remove_button">Yọ bọtini kuro</string>
     <string name="remote_remove_button_confirm">Yọ %1$s kuro ati gbogbo awọn maapu rẹ bi?</string>
     <string name="remote_add_vendor">Fi bọtini ataja kun</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Akoj</string>
     <string name="mode_dock">Ibi iduro</string>
     <string name="mode_fixed_dock">Ọ̀pá àwọn ohun èlò tó dúró</string>
+    <string name="fixed_dock_shows_apps">Fi bọ́tìnì àwọn ohun èlò hàn</string>
+    <string name="option_yes">Bẹ́ẹ̀ni</string>
+    <string name="option_no">Rárá</string>
     <string name="fixed_dock_overflow">Àwòte àwọn ìlà tó tẹ̀ lé ọ̀pá àwọn ohun èlò tó dúró</string>
     <string name="mode_fixed_dock_desc">Gbe soke tabi isalẹ nipasẹ awọn ori ila app ni isalẹ iboju naa.</string>
     <string name="mode_carousel_desc">Aṣayan duro titi - awọn aami yi lọ labẹ rẹ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Pada si ifilọlẹ atilẹba ti TV</string>
     <string name="wizard_fire_confirm_home">Iru ifilọlẹ wo ni o ṣii nigbati o tẹ bọtini Ile lori isakoṣo latọna jijin?</string>
     <string name="wizard_fire_return_stock_help">Ṣii Home on Fire ki o mu Replace Home ṣiṣẹ lati lo ifilọlẹ atilẹba ti TV.</string>
-    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
-    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
     <string name="cloud_auth_use_phone">Lo nọ́ńbà fóònù</string>
     <string name="cloud_auth_phone_body">Tẹ nọ́ńbà fóònù Telegram rẹ pẹ̀lú kóòdù orílẹ̀-èdè, níbẹ̀rẹ̀ pẹ̀lú +.</string>
     <string name="cloud_auth_code_body">Tẹ kóòdù ìwọlé tí Telegram rán sí ọ. Wo àwọn ìfiránṣẹ́ Telegram lórí fóònù rẹ.</string>

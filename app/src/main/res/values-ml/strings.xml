@@ -88,6 +88,8 @@
     <string name="remote_unassigned">മാപ്പ് ചെയ്യാത്തത്</string>
     <string name="remote_mapped_to">%1$s-ലേക്ക് മാപ്പ് ചെയ്‌തു</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ബട്ടൺ എഡിറ്റ് ചെയ്യുക</string>
+    <string name="remote_button_already_mapped">ഈ ബട്ടൺ ഇതിനകം നിയോഗിച്ചിട്ടുണ്ട്.</string>
     <string name="remote_remove_button">നീക്കം ബട്ടൺ</string>
     <string name="remote_remove_button_confirm">%1$s ഉം അതിൻ്റെ എല്ലാ മാപ്പിംഗുകളും നീക്കം ചെയ്യണോ?</string>
     <string name="remote_add_vendor">വെണ്ടർ ബട്ടൺ ചേർക്കുക</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ഗ്രിഡ്</string>
     <string name="mode_dock">ഡോക്ക്</string>
     <string name="mode_fixed_dock">ഫിക്സഡ് ഡോക്ക്</string>
+    <string name="fixed_dock_shows_apps">ആപ്പുകളുടെ ബട്ടൺ കാണിക്കുക</string>
+    <string name="option_yes">അതെ</string>
+    <string name="option_no">ഇല്ല</string>
     <string name="fixed_dock_overflow">ഫിക്സഡ് ഡോക്കിന് തൊട്ടടുത്ത വരികളുടെ പ്രിവ്യൂ</string>
     <string name="mode_fixed_dock_desc">സ്ക്രീനിൻ്റെ താഴെയുള്ള ആപ്പ് വരികളിലൂടെ മുകളിലേക്കോ താഴേക്കോ നീക്കുക.</string>
     <string name="mode_carousel_desc">തിരഞ്ഞെടുക്കൽ സ്ഥിരമായി തുടരുന്നു - ഐക്കണുകൾ അതിനടിയിൽ സ്ക്രോൾ ചെയ്യുന്നു</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചറിലേക്ക് മടങ്ങുക</string>
     <string name="wizard_fire_confirm_home">റിമോട്ടിലെ ഹോം ബട്ടൺ അമർത്തുമ്പോൾ ഏത് ലോഞ്ചർ തുറക്കും?</string>
     <string name="wizard_fire_return_stock_help">ടിവിയുടെ യഥാർത്ഥ ലോഞ്ചർ ഉപയോഗിക്കുന്നതിന് Home on Fire തുറന്ന് Replace Home പ്രവർത്തനരഹിതമാക്കുക.</string>
-    <string name="remote_edit_button">ബട്ടൺ എഡിറ്റ് ചെയ്യുക</string>
-    <string name="remote_button_already_mapped">ഈ ബട്ടൺ ഇതിനകം നിയോഗിച്ചിട്ടുണ്ട്.</string>
     <string name="cloud_auth_use_phone">ഫോൺ നമ്പർ ഉപയോഗിക്കുക</string>
     <string name="cloud_auth_phone_body">+ ചിഹ്നത്തിൽ തുടങ്ങി രാജ്യ കോഡ് ഉൾപ്പെടെ നിങ്ങളുടെ Telegram ഫോൺ നമ്പർ നൽകുക.</string>
     <string name="cloud_auth_code_body">Telegram അയച്ച സൈൻ-ഇൻ കോഡ് നൽകുക. ഫോണിലെ Telegram സന്ദേശങ്ങൾ പരിശോധിക്കുക.</string>

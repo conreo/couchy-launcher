@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nepažymėta</string>
     <string name="remote_mapped_to">Susieta su %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redaguoti mygtuką</string>
+    <string name="remote_button_already_mapped">Šis mygtukas jau priskirtas.</string>
     <string name="remote_remove_button">Pašalinimo mygtukas</string>
     <string name="remote_remove_button_confirm">Pašalinti %1$s ir visus jo atvaizdus?</string>
     <string name="remote_add_vendor">Pridėti pardavėją mygtukas</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Tinklelis</string>
     <string name="mode_dock">Dokas</string>
     <string name="mode_fixed_dock">Fiksuotas dokas</string>
+    <string name="fixed_dock_shows_apps">Rodyti programų mygtuką</string>
+    <string name="option_yes">Taip</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Fiksuoto doko gretimų eilučių peržiūra</string>
     <string name="mode_fixed_dock_desc">Eikite aukštyn arba žemyn per programų eilutes ekrano apačioje.</string>
     <string name="mode_carousel_desc">Pasirinkimas išlieka fiksuotas – piktogramos slenka po juo</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
-    <string name="remote_edit_button">Redaguoti mygtuką</string>
-    <string name="remote_button_already_mapped">Šis mygtukas jau priskirtas.</string>
     <string name="cloud_auth_use_phone">Naudoti telefono numerį</string>
     <string name="cloud_auth_phone_body">Įveskite „Telegram“ telefono numerį su šalies kodu, pradėdami ženklu +.</string>
     <string name="cloud_auth_code_body">Įveskite „Telegram“ atsiųstą prisijungimo kodą. Patikrinkite „Telegram“ žinutes telefone.</string>

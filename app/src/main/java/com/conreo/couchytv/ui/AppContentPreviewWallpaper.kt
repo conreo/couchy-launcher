@@ -70,6 +70,7 @@ internal enum class ManualTrailerStatus { Idle, Loading, Unavailable }
 
 internal class AppPreviewDeck {
     private var requestId = 0
+    internal var artworkRound = 0
     internal data class Selection(val index: Int, val requestId: Int, val playTrailer: Boolean = false)
 
     internal val selection = MutableStateFlow(Selection(0, requestId))
@@ -84,7 +85,9 @@ internal class AppPreviewDeck {
 
     fun move(delta: Int) {
         if (count < 2) return
-        index = (index + delta).mod(count)
+        val next = (index + delta).mod(count)
+        if (delta > 0 && next < index) artworkRound++
+        index = next
         manualTrailerStatus = ManualTrailerStatus.Idle
         // Dispose the active native or web player even if artwork is still loading.
         slide = slide?.let { AppPreviewSlide(it.artwork) }
@@ -110,6 +113,7 @@ internal class AppPreviewDeck {
         manualTrailerStatus = ManualTrailerStatus.Idle
         index = 0
         count = 0
+        artworkRound = 0
         selection.value = Selection(0, ++requestId)
     }
 }
@@ -145,25 +149,25 @@ internal fun rememberAppContentPreview(
                         "${slides.count { it.trailer != null }} publisher trailers, " +
                         "${slides.count { it.fallback != null }} metadata candidates")
                     coroutineScope {
-                        // Preload one upcoming image. Keep earlier images in the
-                        // bounded cache so a larger deck never pins all its bitmaps.
-                        var pending: Pair<AppPreviewProgram, Deferred<ImageBitmap?>>? = null
-                        fun loadArtwork(program: AppPreviewProgram): Deferred<ImageBitmap?> {
-                            pending?.takeIf { it.first == program }?.let { return it.second }
-                            pending?.second?.cancel()
+                        // Keep only one pending image, including the next round on wraparound.
+                        var pending: Triple<AppPreviewProgram, Int, Deferred<TopShelfArtwork.Slide?>>? = null
+                        fun loadArtwork(program: AppPreviewProgram, round: Int): Deferred<TopShelfArtwork.Slide?> {
+                            pending?.takeIf { it.first == program && it.second == round }?.let { return it.third }
+                            pending?.third?.cancel()
                             val load = async(Dispatchers.IO) {
-                                readPreview { TopShelfArtwork.load(context, packageName, program, tmdbCredential)?.asImageBitmap() }
+                                readPreview { TopShelfArtwork.loadSlide(context, packageName, program, tmdbCredential, round) }
                             }
-                            pending = program to load
+                            pending = Triple(program, round, load)
                             return load
                         }
                         deck.count = slides.size
                         deck.selection.collectLatest { selection ->
                             var manualRequested = selection.playTrailer
+                            var singleItemAutoplayAttempted = false
                             var index = selection.index.coerceAtMost((slides.size - 1).coerceAtLeast(0))
                             while (slides.isNotEmpty()) {
                                 val program = slides[index]
-                                val image = loadArtwork(program).await()
+                                val image = loadArtwork(program, deck.artworkRound).await()
                                 if (image == null) {
                                     slides.removeAt(index)
                                     deck.count = slides.size
@@ -174,10 +178,12 @@ internal fun rememberAppContentPreview(
                                 val lookup = program.fallback
                                 val hasTrailer = trailer != null || (lookup != null && findMissingTrailers)
                                 val manual = manualRequested
-                                val still = AppPreviewSlide(image, manualTrailerAvailable = !playTrailers && !manual)
+                                val still = AppPreviewSlide(image.bitmap.asImageBitmap(), manualTrailerAvailable = !playTrailers && !manual)
                                 deck.index = index
                                 deck.slide = still
-                                if (slides.size > 1) loadArtwork(slides[(index + 1) % slides.size])
+                                val next = (index + 1) % slides.size
+                                val nextRound = deck.artworkRound + if (next == 0) 1 else 0
+                                if (slides.size > 1) loadArtwork(slides[next], nextRound)
                                 suspend fun play(uri: Uri? = null, youtubeId: String? = null): Boolean {
                                     val finished = CompletableDeferred<Boolean>()
                                     deck.slide = still.copy(
@@ -189,8 +195,11 @@ internal fun rememberAppContentPreview(
                                     return completed
                                 }
                                 var played = false
-                                if (hasTrailer && (playTrailers || manual)) {
-                                    if (!manual) delay(2_500)
+                                if (hasTrailer && (manual || (playTrailers && !singleItemAutoplayAttempted))) {
+                                    if (!manual) {
+                                        singleItemAutoplayAttempted = slides.size == 1
+                                        delay(2_500)
+                                    }
                                     val publisherId = trailer?.let { publisherYouTubeId(it.toString()) }
                                     played = when {
                                         publisherId != null -> play(youtubeId = publisherId)
@@ -228,9 +237,10 @@ internal fun rememberAppContentPreview(
                                     deck.manualTrailerStatus = ManualTrailerStatus.Idle
                                     deck.slide = still.copy(manualTrailerAvailable = true)
                                 }
-                                if (slides.size == 1) break
+                                if (slides.size == 1 && !image.canRotate) break
                                 delay(posterDelay)
-                                index = (index + 1) % slides.size
+                                index = next
+                                deck.artworkRound = nextRound
                             }
                             if (manualRequested) deck.manualTrailerStatus = ManualTrailerStatus.Unavailable
                             // Hold the last slide until navigation or lifecycle changes.

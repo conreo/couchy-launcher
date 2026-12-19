@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Карталанбаған</string>
     <string name="remote_mapped_to">%1$s картасымен салыстырылды</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Түймені өңдеу</string>
+    <string name="remote_button_already_mapped">Бұл түйме бұрыннан тағайындалған.</string>
     <string name="remote_remove_button">Жою түймесі</string>
     <string name="remote_remove_button_confirm">%1$s және оның барлық салыстырулары жойылсын ба?</string>
     <string name="remote_add_vendor">Жеткізуші қосу түймесі</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Тор</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Бекітілген док</string>
+    <string name="fixed_dock_shows_apps">Қолданбалар түймесін көрсету</string>
+    <string name="option_yes">Иә</string>
+    <string name="option_no">Жоқ</string>
     <string name="fixed_dock_overflow">Бекітілген доктың көршілес қатарларын алдын ала қарау</string>
     <string name="mode_fixed_dock_desc">Экранның төменгі жағындағы қолданбалар қатарында жоғары немесе төмен жылжытыңыз.</string>
     <string name="mode_carousel_desc">Таңдау тұрақты болып қалады — белгішелер оның астында жылжиды</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Теледидардың бастапқы қосқышына оралыңыз</string>
     <string name="wizard_fire_confirm_home">Қашықтан басқару пультіндегі «Негізгі» түймесін басқан кезде қай қосқыш ашылады?</string>
     <string name="wizard_fire_return_stock_help">Теледидардың бастапқы қосқышын пайдалану үшін Home on Fire ашыңыз және Replace Home өшіріңіз.</string>
-    <string name="remote_edit_button">Түймені өңдеу</string>
-    <string name="remote_button_already_mapped">Бұл түйме бұрыннан тағайындалған.</string>
     <string name="cloud_auth_use_phone">Телефон нөмірін пайдалану</string>
     <string name="cloud_auth_phone_body">Telegram телефон нөміріңізді ел кодымен бірге, + белгісінен бастап енгізіңіз.</string>
     <string name="cloud_auth_code_body">Telegram жіберген кіру кодын енгізіңіз. Телефоныңыздағы Telegram хабарларын тексеріңіз.</string>

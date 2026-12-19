@@ -17,6 +17,16 @@ class RecommendedAppsTest {
     """.trimIndent()
 
     @Test
+    fun catalogEntryAddsHttpsForUrlsWithoutAScheme() {
+        assertEquals("https://bit.ly/dikoplusapps", normalizeRecommendedCatalogUrl(" bit.ly/dikoplusapps "))
+        assertEquals("https://example.org:8443/apps.json", normalizeRecommendedCatalogUrl("example.org:8443/apps.json"))
+        assertEquals("https://example.org/apps.json", normalizeRecommendedCatalogUrl("https://example.org/apps.json"))
+        assertNull(normalizeRecommendedCatalogUrl("http://example.org/apps.json"))
+        assertNull(normalizeRecommendedCatalogUrl("example.org/apps.json#fragment"))
+        assertNull(normalizeRecommendedCatalogUrl("/apps.json"))
+    }
+
+    @Test
     fun keepsEnglishNameAndCategoryFromCatalog() {
         val entry = parseRecommendedCatalog("[$smartTube]").apps.single()
         assertEquals("SmartTube", entry.name)

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Rediģēt pogu</string>
+    <string name="remote_button_already_mapped">Šī poga jau ir piešķirta.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Vai noņemt %1$s un visus tā kartējumus?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Režģis</string>
     <string name="mode_dock">Doks</string>
     <string name="mode_fixed_dock">Fiksēts doks</string>
+    <string name="fixed_dock_shows_apps">Rādīt lietotņu pogu</string>
+    <string name="option_yes">Jā</string>
+    <string name="option_no">Nē</string>
     <string name="fixed_dock_overflow">Fiksētā doka blakus rindu priekšskatījums</string>
     <string name="mode_fixed_dock_desc">Pārvietojieties uz augšu vai uz leju pa lietotņu rindām ekrāna apakšdaļā.</string>
     <string name="mode_carousel_desc">Atlase paliek nemainīga — ikonas ritina zem tās</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
-    <string name="remote_edit_button">Rediģēt pogu</string>
-    <string name="remote_button_already_mapped">Šī poga jau ir piešķirta.</string>
     <string name="cloud_auth_use_phone">Izmantot tālruņa numuru</string>
     <string name="cloud_auth_phone_body">Ievadiet savu Telegram tālruņa numuru ar valsts kodu, sākot ar +.</string>
     <string name="cloud_auth_code_body">Ievadiet Telegram nosūtīto pierakstīšanās kodu. Pārbaudiet Telegram ziņas savā tālrunī.</string>

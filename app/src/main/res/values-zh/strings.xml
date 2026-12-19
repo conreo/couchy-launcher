@@ -88,6 +88,8 @@
     <string name="remote_unassigned">未映射</string>
     <string name="remote_mapped_to">映射到 %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">编辑按键</string>
+    <string name="remote_button_already_mapped">此按键已分配。</string>
     <string name="remote_remove_button">删除按钮</string>
     <string name="remote_remove_button_confirm">删除 %1$s 及其所有映射？</string>
     <string name="remote_add_vendor">添加供应商按钮</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">网格</string>
     <string name="mode_dock">停靠栏</string>
     <string name="mode_fixed_dock">固定停靠栏</string>
+    <string name="fixed_dock_shows_apps">显示应用按钮</string>
+    <string name="option_yes">是</string>
+    <string name="option_no">否</string>
     <string name="fixed_dock_overflow">固定停靠栏相邻行的显示范围</string>
     <string name="mode_fixed_dock_desc">在屏幕底部的应用程序行中向上或向下移动。</string>
     <string name="mode_carousel_desc">选中项保持固定 — 图标在其下方滚动</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">返回电视原来的启动器</string>
     <string name="wizard_fire_confirm_home">当您按下遥控器上的“主页”按钮时会打开哪个启动器？</string>
     <string name="wizard_fire_return_stock_help">打开Home on Fire并禁用Replace Home以使用电视的原始启动器。</string>
-    <string name="remote_edit_button">编辑按键</string>
-    <string name="remote_button_already_mapped">此按键已分配。</string>
     <string name="cloud_auth_use_phone">使用手机号码</string>
     <string name="cloud_auth_phone_body">输入 Telegram 的手机号码和国家或地区代码，以 + 开头。</string>
     <string name="cloud_auth_code_body">输入 Telegram 发送的登录验证码。请在手机上的 Telegram 中查看消息。</string>

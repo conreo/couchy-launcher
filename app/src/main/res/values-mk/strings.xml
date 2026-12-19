@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Немапирано</string>
     <string name="remote_mapped_to">Картиран на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Уреди копче</string>
+    <string name="remote_button_already_mapped">Ова копче е веќе доделено.</string>
     <string name="remote_remove_button">Копче за отстранување</string>
     <string name="remote_remove_button_confirm">Да се отстрани %1$s и сите негови мапирања?</string>
     <string name="remote_add_vendor">Копче за додавање продавач</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Решетка</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фиксна док</string>
+    <string name="fixed_dock_shows_apps">Прикажи копче за апликации</string>
+    <string name="option_yes">Да</string>
+    <string name="option_no">Не</string>
     <string name="fixed_dock_overflow">Приказ на соседните редови во фиксната док</string>
     <string name="mode_fixed_dock_desc">Движете се нагоре или надолу низ редовите на апликациите на дното на екранот.</string>
     <string name="mode_carousel_desc">Избор останува фиксиран — иконите се прокрутуваат под него</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Вратете се на оригиналниот стартер на телевизорот</string>
     <string name="wizard_fire_confirm_home">Кој фрлач се отвора кога ќе го притиснете копчето Home на далечинскиот управувач?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и оневозможете го Replace Home за да го користите оригиналниот стартер на телевизорот.</string>
-    <string name="remote_edit_button">Уреди копче</string>
-    <string name="remote_button_already_mapped">Ова копче е веќе доделено.</string>
     <string name="cloud_auth_use_phone">Користете телефонски број</string>
     <string name="cloud_auth_phone_body">Внесете го вашиот телефонски број за Telegram со кодот на државата, почнувајќи со +.</string>
     <string name="cloud_auth_code_body">Внесете го кодот за најава што ви го испрати Telegram. Проверете ги пораките во Telegram на телефонот.</string>

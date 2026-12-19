@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ongekarteer</string>
     <string name="remote_mapped_to">Gekarteer na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigeer knoppie</string>
+    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
     <string name="remote_remove_button">Verwyder knoppie</string>
     <string name="remote_remove_button_confirm">Verwyder %1$s en al sy kartering?</string>
     <string name="remote_add_vendor">Voeg verkoper by knoppie</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Rooster</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Vaste dok</string>
+    <string name="fixed_dock_shows_apps">Wys programme-knoppie</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nee</string>
     <string name="fixed_dock_overflow">Voorskou van rye by die vaste dok</string>
     <string name="mode_fixed_dock_desc">Beweeg op of af deur toepassingsrye aan die onderkant van die skerm.</string>
     <string name="mode_carousel_desc">Seleksie bly vas - die ikone blaai daaronder</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
     <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
     <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
-    <string name="remote_edit_button">Redigeer knoppie</string>
-    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
     <string name="cloud_auth_use_phone">Gebruik telefoonnommer</string>
     <string name="cloud_auth_phone_body">Voer jou Telegram-telefoonnommer met die landkode in, beginnend met +.</string>
     <string name="cloud_auth_code_body">Voer die aanmeldkode in wat Telegram gestuur het. Kyk na jou Telegram-boodskappe op jou foon.</string>

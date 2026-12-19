@@ -216,22 +216,30 @@ internal fun WizardHomePreview(
                 }
                 val highlightApps = step == WizardStage.Layout || step == WizardStage.Apps
                 val appShape = RoundedCornerShape(9.dp)
+                val showAppsButton = config.layout == LAYOUT_FIXED_DOCK && config.fixedDockShowsApps
+                val panelPadding = DockPanelPadding * previewScale
                 Column(
-                    Modifier.fillMaxWidth()
+                    (if (showAppsButton) Modifier.align(Alignment.CenterHorizontally) else Modifier.fillMaxWidth())
                         .then(if (dock) {
                             Modifier.launcherGlass(9.dp, GlassPanel.Dock, liquidGlass, config.glassTintPercent)
                         } else Modifier)
                         .border(if (highlightApps) 2.dp else 0.dp, if (highlightApps) accent else Color.Transparent, appShape),
                     verticalArrangement = Arrangement.spacedBy(rowGap),
                 ) {
-                    val previewRows = if (dock) listOf("" to dockApps.take(count)) else rows.take(2).map { (category, members) ->
+                    val dockCapacity = if (showAppsButton) count - 1 else count
+                    val previewRows = if (dock) listOf("" to dockApps.take(dockCapacity)) else rows.take(2).map { (category, members) ->
                         category.name to members.take(count)
                     }
                     previewRows.forEach { (section, members) ->
                         if (section.isNotBlank() && config.showCategoryNames) Text(
                             section, Modifier.padding(horizontal = 4.dp), fontSize = 11.sp, maxLines = 1,
                         )
-                        Row(horizontalArrangement = Arrangement.spacedBy(smallGap)) {
+                        Row(
+                            modifier = if (showAppsButton) {
+                                Modifier.padding(panelPadding)
+                            } else Modifier,
+                            horizontalArrangement = Arrangement.spacedBy(smallGap),
+                        ) {
                             CompositionLocalProvider(LocalCornerRadius provides corner) {
                                 members.forEachIndexed { index, app ->
                                     val modifier = Modifier.focusProperties { canFocus = false }
@@ -245,11 +253,15 @@ internal fun WizardHomePreview(
                                         onLaunch = {}, onLongPress = null,
                                     )
                                 }
+                                if (showAppsButton) {
+                                    FixedDockAppsSeparator(cardWidth)
+                                    FixedDockAppsTile(cardWidth)
+                                }
                             }
                         }
                     }
                 }
-                if (config.layout == LAYOUT_FIXED_DOCK && dockApps.size > count) {
+                if (config.layout == LAYOUT_FIXED_DOCK && !config.fixedDockShowsApps && dockApps.size > count) {
                     val bottomSpace = fixedDockBottomPeekSpace(cardWidth)
                     Box(Modifier.fillMaxWidth().height(bottomSpace)) {
                         CompositionLocalProvider(LocalCornerRadius provides corner) {

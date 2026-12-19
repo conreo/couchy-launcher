@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Feltérképezetlen</string>
     <string name="remote_mapped_to">%1$s-hez leképezve</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gomb szerkesztése</string>
+    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
     <string name="remote_remove_button">Eltávolítás gomb</string>
     <string name="remote_remove_button_confirm">Eltávolítja a %1$s-t és az összes hozzárendelését?</string>
     <string name="remote_add_vendor">Szállító hozzáadása gomb</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Rács</string>
     <string name="mode_dock">Dokk</string>
     <string name="mode_fixed_dock">Fix dokkoló</string>
+    <string name="fixed_dock_shows_apps">Alkalmazások gomb megjelenítése</string>
+    <string name="option_yes">Igen</string>
+    <string name="option_no">Nem</string>
     <string name="fixed_dock_overflow">A fix dokkoló szomszédos sorainak előnézete</string>
     <string name="mode_fixed_dock_desc">Lépjen felfelé vagy lefelé a képernyő alján található alkalmazássorok között.</string>
     <string name="mode_carousel_desc">A kijelölés rögzített marad – az ikonok alatta gördülnek</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
-    <string name="remote_edit_button">Gomb szerkesztése</string>
-    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
     <string name="cloud_auth_use_phone">Telefonszám használata</string>
     <string name="cloud_auth_phone_body">Add meg a Telegram-telefonszámodat az országkóddal együtt, + jellel kezdve.</string>
     <string name="cloud_auth_code_body">Add meg a Telegramtól kapott bejelentkezési kódot. Nézd meg a Telegram-üzeneteket a telefonodon.</string>

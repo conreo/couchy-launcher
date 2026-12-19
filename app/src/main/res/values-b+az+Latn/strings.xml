@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Xəritəsiz</string>
     <string name="remote_mapped_to">%1$s-ə uyğunlaşdırılıb</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Düyməni redaktə et</string>
+    <string name="remote_button_already_mapped">Bu düymə artıq təyin edilib.</string>
     <string name="remote_remove_button">Sil düyməsi</string>
     <string name="remote_remove_button_confirm">%1$s və onun bütün xəritələri silinsin?</string>
     <string name="remote_add_vendor">Satıcı düyməsini əlavə edin</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Sabit dok</string>
+    <string name="fixed_dock_shows_apps">Tətbiqlər düyməsini göstər</string>
+    <string name="option_yes">Bəli</string>
+    <string name="option_no">Xeyr</string>
     <string name="fixed_dock_overflow">Sabit dokda qonşu sıraların görünüşü</string>
     <string name="mode_fixed_dock_desc">Ekranın altındakı tətbiq sətirləri arasında yuxarı və ya aşağı hərəkət edin.</string>
     <string name="mode_carousel_desc">Seçim sabit qalır — nişanlar onun altında fırlanır</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Televiziyanın orijinal başlatma qurğusuna qayıdın</string>
     <string name="wizard_fire_confirm_home">Pultdakı Əsas düyməni basdığınız zaman hansı işəsalma cihazı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV-nin orijinal başlatma qurğusundan istifadə etmək üçün Home on Fire-ı açın və Replace Home-i söndürün.</string>
-    <string name="remote_edit_button">Düyməni redaktə et</string>
-    <string name="remote_button_already_mapped">Bu düymə artıq təyin edilib.</string>
     <string name="cloud_auth_use_phone">Telefon nömrəsindən istifadə et</string>
     <string name="cloud_auth_phone_body">Telegram telefon nömrənizi ölkə kodu ilə birlikdə, + işarəsi ilə başlayaraq daxil edin.</string>
     <string name="cloud_auth_code_body">Telegram-ın göndərdiyi giriş kodunu daxil edin. Telefonunuzdakı Telegram mesajlarını yoxlayın.</string>

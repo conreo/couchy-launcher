@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Khariidad la\'aan</string>
     <string name="remote_mapped_to">Loo sameeyay %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Wax ka beddel badhanka</string>
+    <string name="remote_button_already_mapped">Badhankan hore ayaa loo qoondeeyay.</string>
     <string name="remote_remove_button">Ka saar badhanka</string>
     <string name="remote_remove_button_confirm">Ka saar %1$s iyo dhammaan khariidadaha?</string>
     <string name="remote_add_vendor">Ku dar badhanka iibiyaha</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Shabakadda</string>
     <string name="mode_dock">Dekedda</string>
     <string name="mode_fixed_dock">Saf barnaamij oo go’an</string>
+    <string name="fixed_dock_shows_apps">Muuji badhanka ababka</string>
+    <string name="option_yes">Haa</string>
+    <string name="option_no">Maya</string>
     <string name="fixed_dock_overflow">Muuqaalka safafka ku xiga safka barnaamijyada ee go’an</string>
     <string name="mode_fixed_dock_desc">Kor ama hoos ugu dhaqaaq safafka abka ee hoose ee shaashadda.</string>
     <string name="mode_carousel_desc">Xulashada waa la xalliyaa — calaamadaha hoos u scroll</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Ku noqo soo-saarehii asalka ahaa ee TV-ga</string>
     <string name="wizard_fire_confirm_home">Furaha furma marka aad riixdo badhanka guriga ee fogaanta?</string>
     <string name="wizard_fire_return_stock_help">Fur Home on Fire oo dami Replace Home si aad u isticmaasho soo-saarehii asalka ahaa ee TV-ga.</string>
-    <string name="remote_edit_button">Wax ka beddel badhanka</string>
-    <string name="remote_button_already_mapped">Badhankan hore ayaa loo qoondeeyay.</string>
     <string name="cloud_auth_use_phone">Adeegso lambarka taleefanka</string>
     <string name="cloud_auth_phone_body">Geli lambarka taleefankaaga ee Telegram oo leh furaha waddanka, adigoo ku bilaabaya +.</string>
     <string name="cloud_auth_code_body">Geli koodhka gelitaanka ee Telegram kuu soo diray. Ka eeg farriimaha Telegram ee taleefankaaga.</string>

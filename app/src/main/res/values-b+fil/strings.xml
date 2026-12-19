@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Hindi na-map</string>
     <string name="remote_mapped_to">Naka-map sa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">I-edit ang button</string>
+    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
     <string name="remote_remove_button">Alisin ang pindutan</string>
     <string name="remote_remove_button_confirm">Alisin ang %1$s at lahat ng pagmamapa nito?</string>
     <string name="remote_add_vendor">Magdagdag ng pindutan ng vendor</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Nakapirming dock</string>
+    <string name="fixed_dock_shows_apps">Ipakita ang button ng mga app</string>
+    <string name="option_yes">Oo</string>
+    <string name="option_no">Hindi</string>
     <string name="fixed_dock_overflow">Preview ng mga katabing row sa nakapirming dock</string>
     <string name="mode_fixed_dock_desc">Ilipat pataas o pababa sa mga row ng app sa ibaba ng screen.</string>
     <string name="mode_carousel_desc">Nananatiling maayos ang pagpili — ang mga icon ay nag-scroll sa ilalim nito</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
     <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
     <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
-    <string name="remote_edit_button">I-edit ang button</string>
-    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
     <string name="cloud_auth_use_phone">Gamitin ang numero ng telepono</string>
     <string name="cloud_auth_phone_body">Ilagay ang numero ng telepono mo sa Telegram kasama ang country code, na nagsisimula sa +.</string>
     <string name="cloud_auth_code_body">Ilagay ang sign-in code na ipinadala ng Telegram. Tingnan ang mga mensahe mo sa Telegram sa iyong telepono.</string>

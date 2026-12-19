@@ -88,6 +88,8 @@
     <string name="remote_unassigned">no mapeado</string>
     <string name="remote_mapped_to">Asignado a %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editar botón</string>
+    <string name="remote_button_already_mapped">Este botón ya está asignado.</string>
     <string name="remote_remove_button">botón quitar</string>
     <string name="remote_remove_button_confirm">¿Eliminar %1$s y todas sus asignaciones?</string>
     <string name="remote_add_vendor">Botón Agregar proveedor</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Cuadrícula</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fijo</string>
+    <string name="fixed_dock_shows_apps">Mostrar el botón de aplicaciones</string>
+    <string name="option_yes">Sí</string>
+    <string name="option_no">No</string>
     <string name="fixed_dock_overflow">Vista previa de filas del dock fijo</string>
     <string name="mode_fixed_dock_desc">Muévase hacia arriba o hacia abajo por las filas de aplicaciones en la parte inferior de la pantalla.</string>
     <string name="mode_carousel_desc">La selección permanece fija — los iconos se desplazan debajo</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Regresar al iniciador original del televisor</string>
     <string name="wizard_fire_confirm_home">¿Qué iniciador se abre cuando presionas el botón Inicio en el control remoto?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire y desactive Replace Home para usar el iniciador original del televisor.</string>
-    <string name="remote_edit_button">Editar botón</string>
-    <string name="remote_button_already_mapped">Este botón ya está asignado.</string>
     <string name="cloud_auth_use_phone">Usar número de teléfono</string>
     <string name="cloud_auth_phone_body">Introduce tu número de teléfono de Telegram con el prefijo del país, empezando por +.</string>
     <string name="cloud_auth_code_body">Introduce el código de inicio de sesión que te envió Telegram. Revisa tus mensajes de Telegram en el teléfono.</string>

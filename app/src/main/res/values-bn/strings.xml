@@ -88,6 +88,8 @@
     <string name="remote_unassigned">আনম্যাপ করা হয়েছে</string>
     <string name="remote_mapped_to">%1$s এ ম্যাপ করা হয়েছে</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">বোতাম সম্পাদনা করুন</string>
+    <string name="remote_button_already_mapped">এই বোতামটি ইতিমধ্যে নির্ধারিত হয়েছে।</string>
     <string name="remote_remove_button">বোতাম সরান</string>
     <string name="remote_remove_button_confirm">%1$s এবং এর সমস্ত ম্যাপিং সরাবেন?</string>
     <string name="remote_add_vendor">বিক্রেতা বোতাম যোগ করুন</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">গ্রিড</string>
     <string name="mode_dock">ডক</string>
     <string name="mode_fixed_dock">স্থায়ী ডক</string>
+    <string name="fixed_dock_shows_apps">অ্যাপের বোতাম দেখান</string>
+    <string name="option_yes">হ্যাঁ</string>
+    <string name="option_no">না</string>
     <string name="fixed_dock_overflow">স্থায়ী ডকের পাশের সারিগুলোর প্রিভিউ</string>
     <string name="mode_fixed_dock_desc">স্ক্রিনের নীচে অ্যাপ সারিগুলির মাধ্যমে উপরে বা নীচে সরান।</string>
     <string name="mode_carousel_desc">নির্বাচন স্থির থাকে — আইকনগুলি এর নীচে স্ক্রোল করে</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">টিভির আসল লঞ্চারে ফিরে যান</string>
     <string name="wizard_fire_confirm_home">আপনি রিমোটে হোম বোতাম টিপলে কোন লঞ্চারটি খোলে?</string>
     <string name="wizard_fire_return_stock_help">টিভির আসল লঞ্চার ব্যবহার করতে Home on Fire খুলুন এবং Replace Home অক্ষম করুন।</string>
-    <string name="remote_edit_button">বোতাম সম্পাদনা করুন</string>
-    <string name="remote_button_already_mapped">এই বোতামটি ইতিমধ্যে নির্ধারিত হয়েছে।</string>
     <string name="cloud_auth_use_phone">ফোন নম্বর ব্যবহার করুন</string>
     <string name="cloud_auth_phone_body">+ দিয়ে শুরু করে দেশের কোডসহ আপনার Telegram ফোন নম্বর লিখুন।</string>
     <string name="cloud_auth_code_body">Telegram যে সাইন-ইন কোড পাঠিয়েছে তা লিখুন। আপনার ফোনে Telegram-এর বার্তাগুলো দেখুন।</string>

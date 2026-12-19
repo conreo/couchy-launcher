@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Չքարտեզագրված</string>
     <string name="remote_mapped_to">Քարտեզագրված է %1$s-ին</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Խմբագրել կոճակը</string>
+    <string name="remote_button_already_mapped">Այս կոճակն արդեն նշանակված է։</string>
     <string name="remote_remove_button">Հեռացնել կոճակը</string>
     <string name="remote_remove_button_confirm">Հեռացնե՞լ %1$s-ն ու դրա բոլոր քարտեզագրումները:</string>
     <string name="remote_add_vendor">Ավելացնել վաճառող կոճակ</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Ցանց</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Անշարժ Dock</string>
+    <string name="fixed_dock_shows_apps">Ցուցադրել հավելվածների կոճակը</string>
+    <string name="option_yes">Այո</string>
+    <string name="option_no">Ոչ</string>
     <string name="fixed_dock_overflow">Անշարժ Dock-ի հարակից շարքերի նախադիտում</string>
     <string name="mode_fixed_dock_desc">Էկրանի ներքևում գտնվող հավելվածների տողերով շարժվեք վերև կամ վար:</string>
     <string name="mode_carousel_desc">Ընտրությունը մնում է ֆիքսված. պատկերակները ոլորվում են դրա տակ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Վերադարձեք հեռուստացույցի սկզբնական գործարկիչին</string>
     <string name="wizard_fire_confirm_home">Ո՞ր գործարկիչն է բացվում, երբ սեղմում եք հեռակառավարման վահանակի Home կոճակը:</string>
     <string name="wizard_fire_return_stock_help">Բացեք Home on Fire և անջատեք Replace Home՝ հեռուստացույցի սկզբնական գործարկիչն օգտագործելու համար:</string>
-    <string name="remote_edit_button">Խմբագրել կոճակը</string>
-    <string name="remote_button_already_mapped">Այս կոճակն արդեն նշանակված է։</string>
     <string name="cloud_auth_use_phone">Օգտագործել հեռախոսահամարը</string>
     <string name="cloud_auth_phone_body">Մուտքագրեք ձեր Telegram-ի հեռախոսահամարը՝ սկսելով + նշանով և երկրի կոդով։</string>
     <string name="cloud_auth_code_body">Մուտքագրեք Telegram-ից ստացած մուտքի կոդը։ Ստուգեք Telegram-ի հաղորդագրությունները ձեր հեռախոսում։</string>

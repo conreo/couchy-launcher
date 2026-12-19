@@ -88,6 +88,8 @@
     <string name="remote_unassigned">매핑되지 않음</string>
     <string name="remote_mapped_to">%1$s에 매핑됨</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">버튼 편집</string>
+    <string name="remote_button_already_mapped">이 버튼은 이미 할당되어 있습니다.</string>
     <string name="remote_remove_button">버튼 제거</string>
     <string name="remote_remove_button_confirm">%1$s 및 모든 해당 매핑을 제거하시겠습니까?</string>
     <string name="remote_add_vendor">공급업체 추가 버튼</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">그리드</string>
     <string name="mode_dock">독</string>
     <string name="mode_fixed_dock">고정 도크</string>
+    <string name="fixed_dock_shows_apps">앱 버튼 표시</string>
+    <string name="option_yes">예</string>
+    <string name="option_no">아니요</string>
     <string name="fixed_dock_overflow">고정 도크의 인접 행 표시 범위</string>
     <string name="mode_fixed_dock_desc">화면 하단의 앱 행을 위나 아래로 이동합니다.</string>
     <string name="mode_carousel_desc">선택 위치 고정 — 아이콘이 아래로 스크롤</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">TV의 원래 런처로 돌아가기</string>
     <string name="wizard_fire_confirm_home">리모컨의 홈 버튼을 누르면 어떤 실행기가 열리나요?</string>
     <string name="wizard_fire_return_stock_help">TV의 원래 런처를 사용하려면 Home on Fire을 열고 Replace Home을 비활성화하세요.</string>
-    <string name="remote_edit_button">버튼 편집</string>
-    <string name="remote_button_already_mapped">이 버튼은 이미 할당되어 있습니다.</string>
     <string name="cloud_auth_use_phone">전화번호 사용</string>
     <string name="cloud_auth_phone_body">+ 기호와 국가 코드를 포함한 Telegram 전화번호를 입력하세요.</string>
     <string name="cloud_auth_code_body">Telegram에서 보낸 로그인 코드를 입력하세요. 휴대전화의 Telegram 메시지를 확인하세요.</string>

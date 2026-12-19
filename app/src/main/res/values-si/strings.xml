@@ -88,6 +88,8 @@
     <string name="remote_unassigned">සිතියම්ගත නොකළ</string>
     <string name="remote_mapped_to">%1$s වෙත සිතියම්ගත කර ඇත</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">බොත්තම සංස්කරණය කරන්න</string>
+    <string name="remote_button_already_mapped">මෙම බොත්තම දැනටමත් පවරා ඇත.</string>
     <string name="remote_remove_button">බොත්තම ඉවත් කරන්න</string>
     <string name="remote_remove_button_confirm">%1$s සහ එහි සියලුම සිතියම් ඉවත් කරන්නද?</string>
     <string name="remote_add_vendor">විකුණුම්කරු බොත්තම එක් කරන්න</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ජාලකය</string>
     <string name="mode_dock">ඩොක් කරන්න</string>
     <string name="mode_fixed_dock">ස්ථාවර යෙදුම් තීරුව</string>
+    <string name="fixed_dock_shows_apps">යෙදුම් බොත්තම පෙන්වන්න</string>
+    <string name="option_yes">ඔව්</string>
+    <string name="option_no">නැහැ</string>
     <string name="fixed_dock_overflow">ස්ථාවර යෙදුම් තීරුවට යාබද පේළිවල පෙරදසුන</string>
     <string name="mode_fixed_dock_desc">තිරයේ පතුලේ ඇති යෙදුම් පේළි හරහා ඉහළට හෝ පහළට ගෙන යන්න.</string>
     <string name="mode_carousel_desc">තේරීම ස්ථිරව පවතී - අයිකන එය යටතේ අනුචලනය වේ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">රූපවාහිනියේ මුල් දියත් කිරීම වෙත ආපසු යන්න</string>
     <string name="wizard_fire_confirm_home">ඔබ දුරස්ථ පාලකයේ මුල් පිටුව බොත්තම එබූ විට විවෘත වන්නේ කුමන දියත් කිරීමද?</string>
     <string name="wizard_fire_return_stock_help">රූපවාහිනියේ මුල් දියත් කිරීම භාවිත කිරීමට Home on Fire විවෘත කර Replace Home අබල කරන්න.</string>
-    <string name="remote_edit_button">බොත්තම සංස්කරණය කරන්න</string>
-    <string name="remote_button_already_mapped">මෙම බොත්තම දැනටමත් පවරා ඇත.</string>
     <string name="cloud_auth_use_phone">දුරකථන අංකය භාවිත කරන්න</string>
     <string name="cloud_auth_phone_body">+ ලකුණෙන් ආරම්භ කර රටේ කේතය සමඟ ඔබේ Telegram දුරකථන අංකය ඇතුළත් කරන්න.</string>
     <string name="cloud_auth_code_body">Telegram එවූ පිවිසුම් කේතය ඇතුළත් කරන්න. ඔබේ දුරකථනයේ Telegram පණිවිඩ බලන්න.</string>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ଅନ୍-ମ୍ୟାପ୍ |</string>
     <string name="remote_mapped_to">%1$s ସହିତ ମ୍ୟାପ୍ ହୋଇଛି |</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ବଟନ୍ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="remote_button_already_mapped">ଏହି ବଟନ୍ ପୂର୍ବରୁ ନ୍ୟସ୍ତ ହୋଇଛି।</string>
     <string name="remote_remove_button">ବଟନ୍ ଅପସାରଣ କରନ୍ତୁ |</string>
     <string name="remote_remove_button_confirm">%1$s ଏବଂ ଏହାର ସମସ୍ତ ମ୍ୟାପିଂ ଅପସାରଣ କରନ୍ତୁ?</string>
     <string name="remote_add_vendor">ବିକ୍ରେତା ବଟନ୍ ଯୋଡନ୍ତୁ |</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ଗ୍ରୀଡ୍</string>
     <string name="mode_dock">ଡକ୍ |</string>
     <string name="mode_fixed_dock">ସ୍ଥିର ଡକ୍</string>
+    <string name="fixed_dock_shows_apps">ଆପ୍ ବଟନ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="option_yes">ହଁ</string>
+    <string name="option_no">ନା</string>
     <string name="fixed_dock_overflow">ସ୍ଥିର ଡକ୍‌ର ପାଖ ଧାଡ଼ିଗୁଡ଼ିକର ପୂର୍ବାବଲୋକନ</string>
     <string name="mode_fixed_dock_desc">ସ୍କ୍ରିନ୍ ତଳେ ଥିବା ଆପ୍ ଧାଡି ମାଧ୍ୟମରେ ଉପରକୁ କିମ୍ବା ତଳକୁ ଯାଆନ୍ତୁ |</string>
     <string name="mode_carousel_desc">ଚୟନ ସ୍ଥିର ରହିଥାଏ - ଆଇକନ୍ଗୁଡ଼ିକ ଏହା ତଳେ ସ୍କ୍ରୋଲ୍ କରେ |</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ କୁ ଫେରନ୍ତୁ |</string>
     <string name="wizard_fire_confirm_home">ଯେତେବେଳେ ଆପଣ ରିମୋଟରେ ହୋମ୍ ବଟନ୍ ଦବାଇଲେ କେଉଁ ଲଞ୍ଚର୍ ଖୋଲିବ?</string>
     <string name="wizard_fire_return_stock_help">Home on Fire ଖୋଲନ୍ତୁ ଏବଂ ଟିଭିର ମୂଳ ଲଞ୍ଚର୍ ବ୍ୟବହାର କରିବାକୁ Replace Home ଅକ୍ଷମ କରନ୍ତୁ |</string>
-    <string name="remote_edit_button">ବଟନ୍ ସମ୍ପାଦନ କରନ୍ତୁ</string>
-    <string name="remote_button_already_mapped">ଏହି ବଟନ୍ ପୂର୍ବରୁ ନ୍ୟସ୍ତ ହୋଇଛି।</string>
     <string name="cloud_auth_use_phone">ଫୋନ୍ ନମ୍ବର ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="cloud_auth_phone_body">+ ଚିହ୍ନରୁ ଆରମ୍ଭ କରି ଦେଶ କୋଡ୍ ସହ ଆପଣଙ୍କ Telegram ଫୋନ୍ ନମ୍ବର ଲେଖନ୍ତୁ।</string>
     <string name="cloud_auth_code_body">Telegram ପଠାଇଥିବା ସାଇନ୍‌-ଇନ୍ କୋଡ୍ ଲେଖନ୍ତୁ। ଫୋନ୍‌ରେ Telegram ବାର୍ତ୍ତା ଦେଖନ୍ତୁ।</string>

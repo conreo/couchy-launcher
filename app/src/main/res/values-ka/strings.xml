@@ -88,6 +88,8 @@
     <string name="remote_unassigned">რუქის გარეშე</string>
     <string name="remote_mapped_to">შედგენილია %1$s-ზე</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ღილაკის რედაქტირება</string>
+    <string name="remote_button_already_mapped">ეს ღილაკი უკვე მინიჭებულია.</string>
     <string name="remote_remove_button">ამოღების ღილაკი</string>
     <string name="remote_remove_button_confirm">წაშალოთ %1$s და ყველა მისი რუქა?</string>
     <string name="remote_add_vendor">გამყიდველის დამატება ღილაკი</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ბადე</string>
     <string name="mode_dock">დოკი</string>
     <string name="mode_fixed_dock">ფიქსირებული დოკი</string>
+    <string name="fixed_dock_shows_apps">აპების ღილაკის ჩვენება</string>
+    <string name="option_yes">დიახ</string>
+    <string name="option_no">არა</string>
     <string name="fixed_dock_overflow">ფიქსირებული დოკის მეზობელი რიგების გადახედვა</string>
     <string name="mode_fixed_dock_desc">გადაიტანეთ ზევით ან ქვევით აპების რიგებში ეკრანის ბოლოში.</string>
     <string name="mode_carousel_desc">შერჩევა ფიქსირებული რჩება - ხატები გადაადგილდებიან მის ქვეშ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
     <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
     <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
-    <string name="remote_edit_button">ღილაკის რედაქტირება</string>
-    <string name="remote_button_already_mapped">ეს ღილაკი უკვე მინიჭებულია.</string>
     <string name="cloud_auth_use_phone">ტელეფონის ნომრის გამოყენება</string>
     <string name="cloud_auth_phone_body">შეიყვანეთ თქვენი Telegram-ის ტელეფონის ნომერი ქვეყნის კოდით, + ნიშნით დაწყებული.</string>
     <string name="cloud_auth_code_body">შეიყვანეთ Telegram-ის მიერ გამოგზავნილი შესვლის კოდი. შეამოწმეთ Telegram-ის შეტყობინებები ტელეფონში.</string>

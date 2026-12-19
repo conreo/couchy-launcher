@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nicht zugeordnet</string>
     <string name="remote_mapped_to">Zugeordnet zu %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Taste bearbeiten</string>
+    <string name="remote_button_already_mapped">Diese Taste ist bereits belegt.</string>
     <string name="remote_remove_button">Schaltfläche „Entfernen“.</string>
     <string name="remote_remove_button_confirm">%1$s und alle seine Zuordnungen entfernen?</string>
     <string name="remote_add_vendor">Schaltfläche „Anbieter hinzufügen“.</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Raster</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Festes Dock</string>
+    <string name="fixed_dock_shows_apps">App-Schaltfläche anzeigen</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nein</string>
     <string name="fixed_dock_overflow">Zeilenvorschau am festen Dock</string>
     <string name="mode_fixed_dock_desc">Navigieren Sie durch die App-Zeilen am unteren Bildschirmrand nach oben oder unten.</string>
     <string name="mode_carousel_desc">Auswahl bleibt fix — die Symbole scrollen darunter</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
     <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
     <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
-    <string name="remote_edit_button">Taste bearbeiten</string>
-    <string name="remote_button_already_mapped">Diese Taste ist bereits belegt.</string>
     <string name="cloud_auth_use_phone">Telefonnummer verwenden</string>
     <string name="cloud_auth_phone_body">Gib deine Telegram-Telefonnummer mit Ländervorwahl ein. Beginne mit +.</string>
     <string name="cloud_auth_code_body">Gib den Anmeldecode ein, den Telegram dir gesendet hat. Prüfe deine Telegram-Nachrichten auf dem Handy.</string>

@@ -66,6 +66,7 @@ private val AppCardSheen = Brush.verticalGradient(
 )
 
 internal val APP_FOCUS_RING_WIDTHS = listOf(2.dp, 3.dp, 4.dp)
+internal const val APP_CARD_FOCUSED_SCALE = 1.06f
 
 @Composable
 fun AppCard(
@@ -98,7 +99,7 @@ fun AppCard(
         contentColor = Color.White,
         focusedContentColor = Color.White,
     )
-    val cardScale = remember { ClickableSurfaceDefaults.scale(focusedScale = 1.06f) }
+    val cardScale = remember { ClickableSurfaceDefaults.scale(focusedScale = APP_CARD_FOCUSED_SCALE) }
     val cardGlow = remember {
         ClickableSurfaceDefaults.glow(
             focusedGlow = Glow(

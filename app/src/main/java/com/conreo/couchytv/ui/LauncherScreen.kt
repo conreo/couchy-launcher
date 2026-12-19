@@ -154,6 +154,8 @@ import com.conreo.couchytv.data.ParentalControls
 import com.conreo.couchytv.data.ParentalState
 import com.conreo.couchytv.data.WEATHER_CLICK_APP
 import com.conreo.couchytv.data.WEATHER_SRC_GEOIP
+import com.conreo.couchytv.data.WEATHER_SRC_LATLONG
+import com.conreo.couchytv.data.WEATHER_SRC_ZIP
 import com.conreo.couchytv.data.WEATHER_CLICK_FORECAST
 import com.conreo.couchytv.data.WeatherFailure
 import com.conreo.couchytv.data.WeatherResult
@@ -461,8 +463,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         LoadingScreen()
         return
     }
-    // flowOn(IO): the callbackFlow's initial compute() does ConnectivityManager
-    // binder calls — keep them off the main thread on the first real frame.
+    // Register the network callback off the main thread on the first frame.
     val net by remember { networkStatusFlow(context).flowOn(Dispatchers.IO) }
         .collectAsStateWithLifecycle(initialValue = NetStatus())
 
@@ -891,9 +892,9 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
     // are always derived from available width (never a fixed count) -----
     val gap: Dp = GAP_SIZES[config.spacing.coerceIn(0, GAP_SIZES.size - 1)]
 
-    var dockExpanded by remember { mutableStateOf(false) }
-    var fixedDockPage by remember(config.layout) { mutableIntStateOf(0) }
-    LaunchedEffect(config.layout) { if (config.layout != LAYOUT_DOCK) dockExpanded = false }
+    val fixedDockAppsButton = config.layout == LAYOUT_FIXED_DOCK && config.fixedDockShowsApps
+    var dockExpanded by remember(config.layout, fixedDockAppsButton) { mutableStateOf(false) }
+    var fixedDockPage by remember(config.layout, fixedDockAppsButton) { mutableIntStateOf(0) }
 
     // Decode one slide off the main thread. Keep the last visible slide while the next one loads.
     val indexedPhotoAccess = remember(config.needsIndexedPhotoAccess, resumeTick) {
@@ -1484,15 +1485,15 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     .focusRequester(dockGroup)
                     // A later Fixed dock page has no first app tile to fall back to.
                     .then(
-                        if (config.layout == LAYOUT_FIXED_DOCK) Modifier.focusRestorer()
+                        if (config.layout == LAYOUT_FIXED_DOCK && !fixedDockAppsButton) Modifier.focusRestorer()
                         else Modifier.focusRestorer { firstAppFocus }
                     )
                     .onFocusChanged { dockHasFocus = it.hasFocus }
                     .focusGroup()
                     .graphicsLayer { translationY = dockSlide * size.height }
                     .drawWithContent { if (!trailerVisible) drawContent() }
-                when (config.layout) {
-                    LAYOUT_FIXED_DOCK -> FixedDockArea(
+                when {
+                    config.layout == LAYOUT_FIXED_DOCK && !fixedDockAppsButton -> FixedDockArea(
                         modifier = dockModifier,
                         apps = dockApps,
                         config = config,
@@ -1508,7 +1509,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         onLaunch = { app -> launchApp(app.pkg) },
                         onMenu = { app -> openAppMenu(app) },
                     )
-                    LAYOUT_DOCK -> DockArea(
+                    isDock -> DockArea(
                         modifier = dockModifier,
                         apps = dockApps,
                         config = config,
@@ -1517,6 +1518,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                         gap = gap,
                         intro = introShown,
                         expanded = dockExpanded,
+                        showAppsButton = fixedDockAppsButton,
                         dockFocus = firstAppFocus,
                         firstAppModifier = firstAppModifier,
                         uninstallFocus = homeUninstallFocus,
@@ -2052,8 +2054,25 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
 
             if (showForecast) {
                 weather?.let {
+                    val forecastLocation = weatherResult?.forecastLocation
+                    val coordinateFormat = java.text.NumberFormat.getNumberInstance(context.resources.configuration.locales[0]).apply {
+                        maximumFractionDigits = 3
+                        isGroupingUsed = false
+                    }
+                    val location = config.weatherCityLabel.takeIf {
+                        config.weatherLocationSource == WEATHER_SRC_LATLONG && it.isNotBlank()
+                    } ?: forecastLocation?.let { point ->
+                        point.label.ifBlank {
+                            if (config.weatherLocationSource == WEATHER_SRC_ZIP) {
+                                "${config.weatherZip}, ${config.weatherCountry.ifBlank { "US" }}"
+                            } else {
+                                "${coordinateFormat.format(point.latitude)}°, ${coordinateFormat.format(point.longitude)}°"
+                            }
+                        }
+                    }
                     WeatherForecastDialog(
                         weather = it,
+                        location = location,
                         view = config.weatherForecastView,
                         iconStyle = config.weatherForecastIconStyle,
                         h24 = config.h24,
@@ -2286,6 +2305,7 @@ private fun DockArea(
     gap: Dp,
     intro: Boolean,
     expanded: Boolean,
+    showAppsButton: Boolean,
     dockFocus: FocusRequester,
     firstAppModifier: Modifier,
     uninstallFocus: UninstallFocus?,
@@ -2295,6 +2315,8 @@ private fun DockArea(
     onMenu: (AppEntry) -> Unit,
 ) {
     val gridFocus = remember { FocusRequester() }
+    val appsButtonFocus = remember { FocusRequester() }
+    var openedWithAppsButton by remember { mutableStateOf(false) }
     // Which dock column the user pressed Down from, so the grid opens focused on
     // that column of the 2nd row — pressing Down moves down, not back to icon #1.
     var expandFromCol by remember { mutableIntStateOf(0) }
@@ -2303,7 +2325,11 @@ private fun DockArea(
         // Claim focus over the first few frames (not after a delay): otherwise the
         // focus, briefly orphaned when the old row's node leaves, snaps to the first
         // focusable — the status-bar VPN icon — and flashes selected before we grab it.
-        val target = if (expanded) gridFocus else dockFocus
+        val target = when {
+            expanded -> gridFocus
+            showAppsButton && openedWithAppsButton -> appsButtonFocus
+            else -> dockFocus
+        }
         repeat(4) {
             withFrameNanos {}
             runCatching { target.requestFocus() }
@@ -2318,8 +2344,10 @@ private fun DockArea(
         val cardHeight = cardWidth * 9f / 16f
         val rows = apps.chunked(cols)
         val hasOverflow = rows.size > 1
-        LaunchedEffect(hasOverflow, expanded) {
-            if (!hasOverflow && expanded) onExpandChange(false)
+        val canExpand = if (showAppsButton) apps.isNotEmpty() else hasOverflow
+        val dockCapacity = if (showAppsButton) cols - 1 else cols
+        LaunchedEffect(canExpand, expanded) {
+            if (!canExpand && expanded) onExpandChange(false)
         }
         val gridList = rememberLazyListState()
         LaunchedEffect(uninstallFocus, apps, cols, expanded, intro) {
@@ -2327,11 +2355,11 @@ private fun DockArea(
             if (!intro) return@LaunchedEffect
             val index = apps.indexOfFirst { it.pkg == target.position.packageName }
             if (index < 0) return@LaunchedEffect
-            if (!expanded && index >= cols) {
+            if (!expanded && index >= dockCapacity) {
                 onExpandChange(true)
                 return@LaunchedEffect
             }
-            if (expanded && !hasOverflow) return@LaunchedEffect
+            if (expanded && !canExpand) return@LaunchedEffect
             if (expanded) gridList.scrollToItem(index / cols)
             target.request()
         }
@@ -2369,7 +2397,7 @@ private fun DockArea(
             ) {
                 DockGlassPanel(
                     visible = intro && !expanded,
-                    rowApps = rows.firstOrNull().orEmpty(),
+                    rowApps = apps.take(dockCapacity),
                     config = config,
                     accent = accent,
                     firstAppModifier = firstAppModifier,
@@ -2377,12 +2405,24 @@ private fun DockArea(
                     cardWidth = cardWidth,
                     gapUsed = gapUsed,
                     innerPadding = DockPanelPadding,
-                    onExpandFrom = { column ->
+                    onExpandFrom = if (showAppsButton) null else ({ column ->
                         if (hasOverflow) {
                             expandFromCol = column
                             onExpandChange(true)
                         }
-                    },
+                    }),
+                    appsButtonModifier = if (showAppsButton) {
+                        val first = if (dockCapacity == 0 || apps.isEmpty()) firstAppModifier else Modifier
+                        first.focusRequester(appsButtonFocus)
+                    } else Modifier,
+                    onAppsClick = if (showAppsButton) ({
+                        if (canExpand) {
+                            openedWithAppsButton = true
+                            expandFromCol = dockCapacity
+                            gridList.requestScrollToItem(0)
+                            onExpandChange(true)
+                        }
+                    }) else null,
                     onLaunch = onLaunch,
                     onMenu = onMenu,
                 )
@@ -2390,8 +2430,9 @@ private fun DockArea(
             // Teaser: the tops of the 2nd row's cards peeking at the bottom edge.
             // Fades in in SYNC with the dock icons (same delay), so the peek never
             // appears before row 0 on collapse.
+            if (showAppsButton && !expanded) Spacer(Modifier.height(fixedDockBottomPeekSpace(cardWidth)))
             AnimatedVisibility(
-                visible = intro && !expanded && hasOverflow,
+                visible = intro && !expanded && hasOverflow && !showAppsButton,
                 enter = fadeIn(tween(200, delayMillis = 220)),
                 exit = fadeOut(tween(200)),
             ) {
@@ -2489,7 +2530,9 @@ private fun DockGlassPanel(
     cardWidth: Dp,
     gapUsed: Dp,
     innerPadding: Dp,
-    onExpandFrom: (Int) -> Unit,
+    onExpandFrom: ((Int) -> Unit)?,
+    appsButtonModifier: Modifier,
+    onAppsClick: (() -> Unit)?,
     onLaunch: (AppEntry) -> Unit,
     onMenu: (AppEntry) -> Unit,
 ) {
@@ -2535,13 +2578,17 @@ private fun DockGlassPanel(
                             .then(uninstallFocus?.modifierFor(app.pkg) ?: Modifier)
                             .onPreviewKeyEvent { e ->
                             if (
-                                e.type == KeyEventType.KeyDown &&
+                                onExpandFrom != null && e.type == KeyEventType.KeyDown &&
                                 e.key == Key.DirectionDown
                             ) { onExpandFrom(i); true } else false
                         },
                         onLaunch = { onLaunch(app) },
                         onLongPress = { onMenu(app) },
                     )
+                }
+                if (onAppsClick != null) {
+                    FixedDockAppsSeparator(cardWidth)
+                    FixedDockAppsTile(cardWidth, appsButtonModifier, onClick = onAppsClick)
                 }
             }
         }

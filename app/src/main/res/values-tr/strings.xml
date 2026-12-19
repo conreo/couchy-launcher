@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Eşlenmemiş</string>
     <string name="remote_mapped_to">%1$s ile eşlendi</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Düğmeyi düzenle</string>
+    <string name="remote_button_already_mapped">Bu düğme zaten atanmış.</string>
     <string name="remote_remove_button">Düğmeyi kaldır</string>
     <string name="remote_remove_button_confirm">%1$s ve tüm eşlemeleri kaldırılsın mı?</string>
     <string name="remote_add_vendor">Satıcı ekle düğmesi</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Izgara</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Sabit Dock</string>
+    <string name="fixed_dock_shows_apps">Uygulamalar düğmesini göster</string>
+    <string name="option_yes">Evet</string>
+    <string name="option_no">Hayır</string>
     <string name="fixed_dock_overflow">Sabit Dock yanındaki satırların önizlemesi</string>
     <string name="mode_fixed_dock_desc">Ekranın altındaki uygulama satırlarında yukarı veya aşağı hareket edin.</string>
     <string name="mode_carousel_desc">Seçim sabit kalır — simgeler altında kayar</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">TV\'nin orijinal başlatıcısına geri dönün</string>
     <string name="wizard_fire_confirm_home">Uzaktan kumandadaki Ana Sayfa düğmesine bastığınızda hangi başlatıcı açılır?</string>
     <string name="wizard_fire_return_stock_help">TV\'nin orijinal başlatıcısını kullanmak için Home on Fire\'ı açın ve Replace Home\'i devre dışı bırakın.</string>
-    <string name="remote_edit_button">Düğmeyi düzenle</string>
-    <string name="remote_button_already_mapped">Bu düğme zaten atanmış.</string>
     <string name="cloud_auth_use_phone">Telefon numarası kullan</string>
     <string name="cloud_auth_phone_body">Telegram telefon numaranızı + işareti ve ülke koduyla birlikte girin.</string>
     <string name="cloud_auth_code_body">Telegram’ın gönderdiği giriş kodunu girin. Telefonunuzdaki Telegram mesajlarını kontrol edin.</string>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">មិនបានគូសផែនទី</string>
     <string name="remote_mapped_to">ផែនទីទៅ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">កែសម្រួលប៊ូតុង</string>
+    <string name="remote_button_already_mapped">ប៊ូតុងនេះត្រូវបានកំណត់រួចហើយ។</string>
     <string name="remote_remove_button">លុបប៊ូតុង</string>
     <string name="remote_remove_button_confirm">លុប %1$s និងការគូសវាសទាំងអស់មែនទេ?</string>
     <string name="remote_add_vendor">បន្ថែមប៊ូតុងអ្នកលក់</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ក្រឡាចត្រង្គ</string>
     <string name="mode_dock">ចត</string>
     <string name="mode_fixed_dock">របារកម្មវិធីថេរ</string>
+    <string name="fixed_dock_shows_apps">បង្ហាញប៊ូតុងកម្មវិធី</string>
+    <string name="option_yes">បាទ/ចាស</string>
+    <string name="option_no">ទេ</string>
     <string name="fixed_dock_overflow">មើលជាមុនជួរដែលនៅជាប់របារកម្មវិធីថេរ</string>
     <string name="mode_fixed_dock_desc">ផ្លាស់ទីឡើងលើ ឬចុះក្រោមតាមជួរកម្មវិធីនៅខាងក្រោមអេក្រង់។</string>
     <string name="mode_carousel_desc">ការជ្រើសរើសនៅតែថេរ — រូបតំណាងរមូរនៅក្រោមវា។</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ត្រឡប់ទៅកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍វិញ។</string>
     <string name="wizard_fire_confirm_home">តើកម្មវិធីបើកដំណើរការមួយណាដែលបើកនៅពេលអ្នកចុចប៊ូតុងដើមនៅលើឧបករណ៍បញ្ជាពីចម្ងាយ?</string>
     <string name="wizard_fire_return_stock_help">បើក Home on Fire ហើយបិទ Replace Home ដើម្បីប្រើកម្មវិធីបើកដំណើរការដើមរបស់ទូរទស្សន៍។</string>
-    <string name="remote_edit_button">កែសម្រួលប៊ូតុង</string>
-    <string name="remote_button_already_mapped">ប៊ូតុងនេះត្រូវបានកំណត់រួចហើយ។</string>
     <string name="cloud_auth_use_phone">ប្រើលេខទូរសព្ទ</string>
     <string name="cloud_auth_phone_body">បញ្ចូលលេខទូរសព្ទ Telegram របស់អ្នកជាមួយលេខកូដប្រទេស ដោយចាប់ផ្ដើមដោយសញ្ញា +។</string>
     <string name="cloud_auth_code_body">បញ្ចូលលេខកូដចូលដែល Telegram បានផ្ញើ។ ពិនិត្យសារ Telegram នៅលើទូរសព្ទរបស់អ្នក។</string>

@@ -121,6 +121,7 @@ data class LauncherConfig(
     val updateChannel: UpdateChannel = UpdateChannel.Stable,
     /** 0 = carousel (fixed selection), 1 = grid, 2 = dock */
     val layout: Int = 2, // Dock
+    val fixedDockShowsApps: Boolean = false,
     val fixedDockOverflowPercent: Int = DEFAULT_FIXED_DOCK_OVERFLOW_PERCENT,
     val glassStyle: Int = GLASS_STYLE_AUTOMATIC,
     val glassTintPercent: Int = DEFAULT_GLASS_TINT_PERCENT,
@@ -195,6 +196,7 @@ internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
     return copy(
         categories = defaults.categories, sections = defaults.sections, order = defaults.order,
         dockOrder = defaults.dockOrder, layout = defaults.layout, iconScale = defaults.iconScale,
+        fixedDockShowsApps = defaults.fixedDockShowsApps,
         fixedDockOverflowPercent = defaults.fixedDockOverflowPercent,
         showAppLabels = defaults.showAppLabels, wallpaper = defaults.wallpaper,
         useBuiltinAerials = defaults.useBuiltinAerials, useCustomWallpaper = false,

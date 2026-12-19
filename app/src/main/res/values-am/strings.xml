@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ካርታ ያልተሰራ</string>
     <string name="remote_mapped_to">ወደ %1$s ተቀርጿል።</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">አዝራር አርትዕ</string>
+    <string name="remote_button_already_mapped">ይህ አዝራር አስቀድሞ ተመድቧል።</string>
     <string name="remote_remove_button">አስወግድ አዝራር</string>
     <string name="remote_remove_button_confirm">%1$s እና ሁሉም ካርታዎቹ ይወገዱ?</string>
     <string name="remote_add_vendor">የአቅራቢ ቁልፍ ያክሉ</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ፍርግርግ</string>
     <string name="mode_dock">መትከያ</string>
     <string name="mode_fixed_dock">ቋሚ መትከያ</string>
+    <string name="fixed_dock_shows_apps">የመተግበሪያዎች አዝራርን አሳይ</string>
+    <string name="option_yes">አዎ</string>
+    <string name="option_no">አይ</string>
     <string name="fixed_dock_overflow">የቋሚ መትከያ አጎራባች ረድፎች ቅድመ ዕይታ</string>
     <string name="mode_fixed_dock_desc">በማያ ገጹ ግርጌ ላይ ባሉ የመተግበሪያ ረድፎች በኩል ወደ ላይ ወይም ወደ ታች ይውሰዱ።</string>
     <string name="mode_carousel_desc">ምርጫው ተስተካክሎ ይቆያል - አዶዎቹ ከሱ ስር ይሸብልሉ።</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
-    <string name="remote_edit_button">አዝራር አርትዕ</string>
-    <string name="remote_button_already_mapped">ይህ አዝራር አስቀድሞ ተመድቧል።</string>
     <string name="cloud_auth_use_phone">ስልክ ቁጥር ይጠቀሙ</string>
     <string name="cloud_auth_phone_body">የTelegram ስልክ ቁጥርዎን በ+ ምልክት ጀምረው ከአገር ኮድ ጋር ያስገቡ።</string>
     <string name="cloud_auth_code_body">Telegram የላከውን የመግቢያ ኮድ ያስገቡ። በስልክዎ ላይ የTelegram መልእክቶችዎን ይመልከቱ።</string>

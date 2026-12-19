@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Niet in kaart gebracht</string>
     <string name="remote_mapped_to">Toegewezen aan %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Knop bewerken</string>
+    <string name="remote_button_already_mapped">Deze knop is al toegewezen.</string>
     <string name="remote_remove_button">Knop verwijderen</string>
     <string name="remote_remove_button_confirm">%1$s en alle bijbehorende toewijzingen verwijderen?</string>
     <string name="remote_add_vendor">Knop Leverancier toevoegen</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Raster</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Vast dok</string>
+    <string name="fixed_dock_shows_apps">Knop voor apps tonen</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nee</string>
     <string name="fixed_dock_overflow">Voorbeeld van rijen naast het vaste dok</string>
     <string name="mode_fixed_dock_desc">Beweeg omhoog of omlaag door app-rijen onder aan het scherm.</string>
     <string name="mode_carousel_desc">Selectie blijft vast — de pictogrammen scrollen eronder</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Keer terug naar het oorspronkelijke opstartprogramma van de tv</string>
     <string name="wizard_fire_confirm_home">Welk opstartprogramma wordt geopend als u op de Home-knop op de afstandsbediening drukt?</string>
     <string name="wizard_fire_return_stock_help">Open Home on Fire en schakel Replace Home uit om het originele opstartprogramma van de tv te gebruiken.</string>
-    <string name="remote_edit_button">Knop bewerken</string>
-    <string name="remote_button_already_mapped">Deze knop is al toegewezen.</string>
     <string name="cloud_auth_use_phone">Telefoonnummer gebruiken</string>
     <string name="cloud_auth_phone_body">Voer je Telegram-telefoonnummer met landcode in, beginnend met +.</string>
     <string name="cloud_auth_code_body">Voer de aanmeldcode in die Telegram je heeft gestuurd. Controleer de Telegram-berichten op je telefoon.</string>

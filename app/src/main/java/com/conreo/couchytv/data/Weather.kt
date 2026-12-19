@@ -143,6 +143,8 @@ private data class ZippopotamResponse(val places: List<ZippopotamPlace> = emptyL
 private data class ZippopotamPlace(
     @SerialName("latitude") val lat: String = "",
     @SerialName("longitude") val lon: String = "",
+    @SerialName("place name") val name: String = "",
+    val state: String = "",
 )
 
 /** Only request-affecting settings participate in refresh and fallback identity. */
@@ -184,6 +186,7 @@ internal data class WeatherResult(
     val failure: WeatherFailure? = null,
     val ipLocationLabel: String? = null,
     val usingSavedIpLocation: Boolean = false,
+    val forecastLocation: WeatherLocation? = null,
 )
 internal data class WeatherHttpResponse(val body: String? = null, val status: Int? = null)
 
@@ -223,10 +226,11 @@ internal class WeatherClient(
 ) {
     private var lastForecastZone: Pair<String, ZoneId>? = null
     private var cachedLocationKey: String? = null
-    private var cachedLocation: Pair<Double, Double>? = null
+    private var cachedLocation: WeatherLocation? = null
     private var locationFetchedAt = 0L
     private var lastRequest: WeatherRequest? = null
     private var lastGood: WeatherData? = null
+    private var lastGoodLocation: WeatherLocation? = null
     private var ipAttempt: IpLocationAttempt? = null
 
     private data class IpLocationAttempt(
@@ -276,21 +280,24 @@ internal class WeatherClient(
         } else attempt.copy(location = runCatching(load).getOrNull()?.takeIf(WeatherLocation::isValid))
     }.also { ipAttempt = it }
 
-    private fun resolveLocation(request: WeatherRequest): Pair<Double, Double>? {
+    private fun resolveLocation(request: WeatherRequest): WeatherLocation? {
         cachedLocation?.let {
             if (cachedLocationKey == request.locationKey && now() - locationFetchedAt in 0..3_600_000L) return it
         }
         val resolved = when (request.source) {
-            WEATHER_SRC_LATLONG -> request.lat to request.lon
+            WEATHER_SRC_LATLONG -> WeatherLocation(request.lat, request.lon)
             WEATHER_SRC_ZIP -> get("https://api.zippopotam.us/${request.country}/${URLEncoder.encode(request.zip, "UTF-8")}").body
                 ?.let { runCatching { json.decodeFromString(ZippopotamResponse.serializer(), it) }.getOrNull() }
                 ?.places?.firstOrNull()?.let { p ->
                     val lat = p.lat.toDoubleOrNull()
                     val lon = p.lon.toDoubleOrNull()
-                    if (lat != null && lon != null) lat to lon else null
+                    if (lat != null && lon != null) {
+                        val label = listOf(p.name, p.state).filter(String::isNotBlank).distinct().joinToString(", ")
+                        WeatherLocation(lat, lon, label)
+                    } else null
                 }
             else -> null
-        }?.takeIf { (lat, lon) -> lat.isFinite() && lon.isFinite() && lat in -90.0..90.0 && lon in -180.0..180.0 }
+        }?.takeIf(WeatherLocation::isValid)
         if (resolved != null) {
             cachedLocationKey = request.locationKey
             cachedLocation = resolved
@@ -314,17 +321,19 @@ internal class WeatherClient(
             reason,
             ipLabel,
             usedSavedIp,
+            lastGoodLocation.takeIf { lastRequest == request },
         )
-        val coordinates = if (ip != null) ip.location?.let { it.latitude to it.longitude }
-        else resolveLocation(request)
-        val (lat, lon) = coordinates ?: return fallback(ip?.failure ?: WeatherFailure.LocationUnavailable)
+        val location = (if (ip != null) ip.location else resolveLocation(request))
+            ?: return fallback(ip?.failure ?: WeatherFailure.LocationUnavailable)
+        val (lat, lon) = location
         val forecast = openMeteo(lat, lon, request)
             ?: metForecast?.invoke(lat, lon, request.unit, now(),
                 lastForecastZone?.takeIf { it.first == request.locationKey }?.second ?: ZoneId.systemDefault())
             ?: return fallback(WeatherFailure.ForecastUnavailable)
         lastGood = forecast
+        lastGoodLocation = location
         lastRequest = request
-        return WeatherResult(forecast, ip?.failure, ipLabel, usedSavedIp)
+        return WeatherResult(forecast, ip?.failure, ipLabel, usedSavedIp, location)
     }
 
     private fun openMeteo(lat: Double, lon: Double, request: WeatherRequest): WeatherData? {

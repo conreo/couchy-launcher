@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ba a tsara taswira ba</string>
     <string name="remote_mapped_to">An tsara shi zuwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gyara maɓalli</string>
+    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
     <string name="remote_remove_button">Cire maɓallin</string>
     <string name="remote_remove_button_confirm">Cire %1$s da duk taswirar sa?</string>
     <string name="remote_add_vendor">Ƙara maɓallin mai siyarwa</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Tsayayyen layin manhajoji</string>
+    <string name="fixed_dock_shows_apps">Nuna maɓallin manhajoji</string>
+    <string name="option_yes">Eh</string>
+    <string name="option_no">A’a</string>
     <string name="fixed_dock_overflow">Ganin layukan da ke kusa da tsayayyen layin manhajoji</string>
     <string name="mode_fixed_dock_desc">Matsar da sama ko ƙasa ta cikin layuka na app a kasan allon.</string>
     <string name="mode_carousel_desc">Zaɓi yana tsayawa - gumakan gungura ƙarƙashinsa</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
-    <string name="remote_edit_button">Gyara maɓalli</string>
-    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
     <string name="cloud_auth_use_phone">Yi amfani da lambar waya</string>
     <string name="cloud_auth_phone_body">Shigar da lambar wayarka ta Telegram tare da lambar ƙasa, daga alamar +.</string>
     <string name="cloud_auth_code_body">Shigar da lambar shiga da Telegram ya aiko. Duba saƙonnin Telegram a wayarka.</string>

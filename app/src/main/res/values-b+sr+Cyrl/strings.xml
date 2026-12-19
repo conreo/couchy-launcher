@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Унмаппед</string>
     <string name="remote_mapped_to">Мапирано на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Уреди дугме</string>
+    <string name="remote_button_already_mapped">Ово дугме је већ додељено.</string>
     <string name="remote_remove_button">Уклони дугме</string>
     <string name="remote_remove_button_confirm">Уклонити %1$s и сва његова пресликавања?</string>
     <string name="remote_add_vendor">Дугме за додавање добављача</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Грид</string>
     <string name="mode_dock">Доцк</string>
     <string name="mode_fixed_dock">Фиксни док</string>
+    <string name="fixed_dock_shows_apps">Прикажи дугме за апликације</string>
+    <string name="option_yes">Да</string>
+    <string name="option_no">Не</string>
     <string name="fixed_dock_overflow">Приказ суседних редова фиксног дока</string>
     <string name="mode_fixed_dock_desc">Крећите се горе или доле кроз редове апликација на дну екрана.</string>
     <string name="mode_carousel_desc">Избор остаје фиксан — иконе се померају испод њега</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Вратите се на оригинални покретач телевизора</string>
     <string name="wizard_fire_confirm_home">Који покретач се отвара када притиснете дугме Хоме на даљинском?</string>
     <string name="wizard_fire_return_stock_help">Отворите Home on Fire и онемогућите Replace Home да бисте користили оригинални покретач телевизора.</string>
-    <string name="remote_edit_button">Уреди дугме</string>
-    <string name="remote_button_already_mapped">Ово дугме је већ додељено.</string>
     <string name="cloud_auth_use_phone">Користи број телефона</string>
     <string name="cloud_auth_phone_body">Унесите број телефона за Telegram са позивним бројем државе, почевши од знака +.</string>
     <string name="cloud_auth_code_body">Унесите код за пријаву који вам је послао Telegram. Проверите поруке у Telegram-у на телефону.</string>

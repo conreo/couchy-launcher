@@ -140,12 +140,12 @@ class WeatherTest {
             fallbackCalls++
             met
         })
-        assertEquals(WeatherResult(met), fetch())
+        assertEquals(WeatherResult(met, forecastLocation = WeatherLocation(request.lat, request.lon)), fetch())
         primary = WeatherHttpResponse(response, 200)
         assertEquals(WeatherProvider.OpenMeteo, fetch().data?.provider)
         assertEquals(1, fallbackCalls)
         primary = WeatherHttpResponse("invalid", 200)
-        assertEquals(WeatherResult(met), fetch())
+        assertEquals(WeatherResult(met, forecastLocation = WeatherLocation(request.lat, request.lon)), fetch())
         assertEquals(2, fallbackCalls)
     }
 

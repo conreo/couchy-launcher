@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ਅਣਮੈਪ ਕੀਤਾ</string>
     <string name="remote_mapped_to">%1$s ਨਾਲ ਮੈਪ ਕੀਤਾ ਗਿਆ</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ਬਟਨ ਸੋਧੋ</string>
+    <string name="remote_button_already_mapped">ਇਹ ਬਟਨ ਪਹਿਲਾਂ ਹੀ ਨਿਰਧਾਰਤ ਹੈ।</string>
     <string name="remote_remove_button">ਬਟਨ ਨੂੰ ਹਟਾਓ</string>
     <string name="remote_remove_button_confirm">%1$s ਅਤੇ ਇਸ ਦੀਆਂ ਸਾਰੀਆਂ ਮੈਪਿੰਗਾਂ ਨੂੰ ਹਟਾਉਣਾ ਹੈ?</string>
     <string name="remote_add_vendor">ਵਿਕਰੇਤਾ ਬਟਨ ਸ਼ਾਮਲ ਕਰੋ</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ਗਰਿੱਡ</string>
     <string name="mode_dock">ਡੌਕ</string>
     <string name="mode_fixed_dock">ਸਥਿਰ ਡੌਕ</string>
+    <string name="fixed_dock_shows_apps">ਐਪਾਂ ਦਾ ਬਟਨ ਦਿਖਾਓ</string>
+    <string name="option_yes">ਹਾਂ</string>
+    <string name="option_no">ਨਹੀਂ</string>
     <string name="fixed_dock_overflow">ਸਥਿਰ ਡੌਕ ਦੀਆਂ ਨਾਲ ਲੱਗਦੀਆਂ ਕਤਾਰਾਂ ਦੀ ਝਲਕ</string>
     <string name="mode_fixed_dock_desc">ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਐਪ ਕਤਾਰਾਂ ਰਾਹੀਂ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਜਾਓ।</string>
     <string name="mode_carousel_desc">ਚੋਣ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ — ਆਈਕਾਨ ਇਸਦੇ ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰਦੇ ਹਨ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ \'ਤੇ ਵਾਪਸ ਜਾਓ</string>
     <string name="wizard_fire_confirm_home">ਜਦੋਂ ਤੁਸੀਂ ਰਿਮੋਟ \'ਤੇ ਹੋਮ ਬਟਨ ਦਬਾਉਂਦੇ ਹੋ ਤਾਂ ਕਿਹੜਾ ਲਾਂਚਰ ਖੁੱਲ੍ਹਦਾ ਹੈ?</string>
     <string name="wizard_fire_return_stock_help">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ Home on Fire ਖੋਲ੍ਹੋ ਅਤੇ Replace Home ਨੂੰ ਅਯੋਗ ਕਰੋ।</string>
-    <string name="remote_edit_button">ਬਟਨ ਸੋਧੋ</string>
-    <string name="remote_button_already_mapped">ਇਹ ਬਟਨ ਪਹਿਲਾਂ ਹੀ ਨਿਰਧਾਰਤ ਹੈ।</string>
     <string name="cloud_auth_use_phone">ਫ਼ੋਨ ਨੰਬਰ ਵਰਤੋ</string>
     <string name="cloud_auth_phone_body">+ ਨਾਲ ਸ਼ੁਰੂ ਕਰਕੇ ਦੇਸ਼ ਦੇ ਕੋਡ ਸਮੇਤ ਆਪਣਾ Telegram ਫ਼ੋਨ ਨੰਬਰ ਦਾਖ਼ਲ ਕਰੋ।</string>
     <string name="cloud_auth_code_body">Telegram ਵੱਲੋਂ ਭੇਜਿਆ ਸਾਈਨ-ਇਨ ਕੋਡ ਦਾਖ਼ਲ ਕਰੋ। ਆਪਣੇ ਫ਼ੋਨ ’ਤੇ Telegram ਸੁਨੇਹੇ ਦੇਖੋ।</string>

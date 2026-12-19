@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Okartad</string>
     <string name="remote_mapped_to">Mappad till %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigera knapp</string>
+    <string name="remote_button_already_mapped">Den här knappen är redan tilldelad.</string>
     <string name="remote_remove_button">Ta bort-knapp</string>
     <string name="remote_remove_button_confirm">Ta bort %1$s och alla dess mappningar?</string>
     <string name="remote_add_vendor">Knappen Lägg till leverantör</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Docka</string>
     <string name="mode_fixed_dock">Fast docka</string>
+    <string name="fixed_dock_shows_apps">Visa appknappen</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nej</string>
     <string name="fixed_dock_overflow">Förhandsvisning av rader intill den fasta dockan</string>
     <string name="mode_fixed_dock_desc">Flytta uppåt eller nedåt genom appraderna längst ned på skärmen.</string>
     <string name="mode_carousel_desc">Valet förblir fast – ikonerna rullar under det</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Återgå till TV:ns ursprungliga startprogram</string>
     <string name="wizard_fire_confirm_home">Vilken startare öppnas när du trycker på hemknappen på fjärrkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Öppna Home on Fire och inaktivera Replace Home för att använda TV:ns ursprungliga startprogram.</string>
-    <string name="remote_edit_button">Redigera knapp</string>
-    <string name="remote_button_already_mapped">Den här knappen är redan tilldelad.</string>
     <string name="cloud_auth_use_phone">Använd telefonnummer</string>
     <string name="cloud_auth_phone_body">Ange ditt Telegram-telefonnummer med landskod. Börja med +.</string>
     <string name="cloud_auth_code_body">Ange inloggningskoden som Telegram skickade. Kontrollera dina Telegram-meddelanden i telefonen.</string>

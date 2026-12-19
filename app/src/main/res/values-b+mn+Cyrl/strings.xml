@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Зураглаагүй</string>
     <string name="remote_mapped_to">%1$s дээр зурагдсан</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Товчлуур засах</string>
+    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
     <string name="remote_remove_button">Устгах товч</string>
     <string name="remote_remove_button_confirm">%1$s болон түүний бүх зураглалыг устгах уу?</string>
     <string name="remote_add_vendor">Борлуулагч нэмэх товч</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Сүлжээ</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Суурин док</string>
+    <string name="fixed_dock_shows_apps">Аппын товчийг харуулах</string>
+    <string name="option_yes">Тийм</string>
+    <string name="option_no">Үгүй</string>
     <string name="fixed_dock_overflow">Суурин докийн зэргэлдээ мөрийн харагдац</string>
     <string name="mode_fixed_dock_desc">Дэлгэцийн доод хэсэгт байрлах програмын мөрүүдээр дээш эсвэл доош хөдөлнө үү.</string>
     <string name="mode_carousel_desc">Сонголт тогтмол хэвээр байна - дүрсүүд нь доор нь гүйлгэдэг</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
     <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
     <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
-    <string name="remote_edit_button">Товчлуур засах</string>
-    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
     <string name="cloud_auth_use_phone">Утасны дугаар ашиглах</string>
     <string name="cloud_auth_phone_body">Telegram-ын утасны дугаараа улсын кодтой нь + тэмдгээр эхлүүлэн оруулна уу.</string>
     <string name="cloud_auth_code_body">Telegram-аас илгээсэн нэвтрэх кодыг оруулна уу. Утасныхаа Telegram зурвасыг шалгана уу.</string>

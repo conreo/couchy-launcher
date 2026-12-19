@@ -88,6 +88,8 @@
     <string name="remote_unassigned">வரைபடமாக்கப்படவில்லை</string>
     <string name="remote_mapped_to">%1$s க்கு வரைபடம்</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">பொத்தானைத் திருத்து</string>
+    <string name="remote_button_already_mapped">இந்தப் பொத்தான் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.</string>
     <string name="remote_remove_button">நீக்கு பொத்தான்</string>
     <string name="remote_remove_button_confirm">%1$s மற்றும் அதன் அனைத்து மேப்பிங்குகளையும் அகற்றவா?</string>
     <string name="remote_add_vendor">விற்பனையாளர் பொத்தானைச் சேர்க்கவும்</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">கட்டம்</string>
     <string name="mode_dock">கப்பல்துறை</string>
     <string name="mode_fixed_dock">நிலையான பயன்பாட்டுப் பட்டை</string>
+    <string name="fixed_dock_shows_apps">ஆப்ஸ் பொத்தானைக் காட்டு</string>
+    <string name="option_yes">ஆம்</string>
+    <string name="option_no">இல்லை</string>
     <string name="fixed_dock_overflow">நிலையான பயன்பாட்டுப் பட்டையின் அருகிலுள்ள வரிசைகளின் முன்னோட்டம்</string>
     <string name="mode_fixed_dock_desc">திரையின் அடிப்பகுதியில் உள்ள பயன்பாட்டு வரிசைகள் வழியாக மேலே அல்லது கீழ் நோக்கி நகர்த்தவும்.</string>
     <string name="mode_carousel_desc">தேர்வு நிலையாக இருக்கும் - ஐகான்கள் அதன் கீழ் உருளும்</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">டிவியின் அசல் துவக்கிக்குத் திரும்பு</string>
     <string name="wizard_fire_confirm_home">ரிமோட்டில் உள்ள ஹோம் பட்டனை அழுத்தினால் எந்த லாஞ்சர் திறக்கும்?</string>
     <string name="wizard_fire_return_stock_help">டிவியின் அசல் துவக்கியைப் பயன்படுத்த Home on Fire ஐத் திறந்து Replace Home ஐ முடக்கவும்.</string>
-    <string name="remote_edit_button">பொத்தானைத் திருத்து</string>
-    <string name="remote_button_already_mapped">இந்தப் பொத்தான் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.</string>
     <string name="cloud_auth_use_phone">தொலைபேசி எண்ணைப் பயன்படுத்தவும்</string>
     <string name="cloud_auth_phone_body">+ குறியுடன் தொடங்கி, நாட்டுக் குறியீட்டுடன் உங்கள் Telegram தொலைபேசி எண்ணை உள்ளிடவும்.</string>
     <string name="cloud_auth_code_body">Telegram அனுப்பிய உள்நுழைவுக் குறியீட்டை உள்ளிடவும். உங்கள் தொலைபேசியில் Telegram செய்திகளைப் பார்க்கவும்.</string>

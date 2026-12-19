@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Non mappé</string>
     <string name="remote_mapped_to">Action attribuée : %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Modifier le bouton</string>
+    <string name="remote_button_already_mapped">Ce bouton est déjà attribué.</string>
     <string name="remote_remove_button">Supprimer le bouton</string>
     <string name="remote_remove_button_confirm">Supprimer %1$s et tous ses mappages ?</string>
     <string name="remote_add_vendor">Bouton Ajouter un fournisseur</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grille</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixe</string>
+    <string name="fixed_dock_shows_apps">Afficher le bouton des applications</string>
+    <string name="option_yes">Oui</string>
+    <string name="option_no">Non</string>
     <string name="fixed_dock_overflow">Aperçu des rangées autour du dock fixe</string>
     <string name="mode_fixed_dock_desc">Déplacez-vous vers le haut ou vers le bas dans les lignes d’applications en bas de l’écran.</string>
     <string name="mode_carousel_desc">La sélection reste fixe — les icônes défilent dessous</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Revenir au lanceur d\'origine du téléviseur</string>
     <string name="wizard_fire_confirm_home">Quel lanceur s\'ouvre lorsque vous appuyez sur le bouton Accueil de la télécommande ?</string>
     <string name="wizard_fire_return_stock_help">Ouvrez Home on Fire et désactivez Replace Home pour utiliser le lanceur d\'origine du téléviseur.</string>
-    <string name="remote_edit_button">Modifier le bouton</string>
-    <string name="remote_button_already_mapped">Ce bouton est déjà attribué.</string>
     <string name="cloud_auth_use_phone">Utiliser le numéro de téléphone</string>
     <string name="cloud_auth_phone_body">Saisissez votre numéro de téléphone Telegram avec l’indicatif du pays, en commençant par +.</string>
     <string name="cloud_auth_code_body">Saisissez le code de connexion envoyé par Telegram. Consultez vos messages Telegram sur votre téléphone.</string>

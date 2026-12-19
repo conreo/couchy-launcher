@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Karttaamaton</string>
     <string name="remote_mapped_to">Kartoitettu muotoon %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muokkaa painiketta</string>
+    <string name="remote_button_already_mapped">Tämä painike on jo määritetty.</string>
     <string name="remote_remove_button">Poista-painike</string>
     <string name="remote_remove_button_confirm">Poistetaanko %1$s ja kaikki sen kartoitukset?</string>
     <string name="remote_add_vendor">Lisää toimittaja -painike</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Ruudukko</string>
     <string name="mode_dock">Telakka</string>
     <string name="mode_fixed_dock">Kiinteä telakka</string>
+    <string name="fixed_dock_shows_apps">Näytä sovelluspainike</string>
+    <string name="option_yes">Kyllä</string>
+    <string name="option_no">Ei</string>
     <string name="fixed_dock_overflow">Kiinteän telakan viereisten rivien esikatselu</string>
     <string name="mode_fixed_dock_desc">Siirry ylös- tai alaspäin sovellusriveillä näytön alareunassa.</string>
     <string name="mode_carousel_desc">Valinta pysyy kiinteänä - kuvakkeet vierivät sen alla</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Palaa television alkuperäiseen käynnistysohjelmaan</string>
     <string name="wizard_fire_confirm_home">Mikä käynnistysohjelma avautuu, kun painat kaukosäätimen Koti-painiketta?</string>
     <string name="wizard_fire_return_stock_help">Avaa Home on Fire ja poista Replace Home käytöstä, jos haluat käyttää television alkuperäistä käynnistysohjelmaa.</string>
-    <string name="remote_edit_button">Muokkaa painiketta</string>
-    <string name="remote_button_already_mapped">Tämä painike on jo määritetty.</string>
     <string name="cloud_auth_use_phone">Käytä puhelinnumeroa</string>
     <string name="cloud_auth_phone_body">Anna Telegram-puhelinnumerosi maakoodin kanssa. Aloita merkillä +.</string>
     <string name="cloud_auth_code_body">Anna Telegramin lähettämä kirjautumiskoodi. Tarkista Telegram-viestit puhelimestasi.</string>

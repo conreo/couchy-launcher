@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Xaritasiz</string>
     <string name="remote_mapped_to">%1$s uchun xaritada</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Tugmani tahrirlash</string>
+    <string name="remote_button_already_mapped">Bu tugma allaqachon tayinlangan.</string>
     <string name="remote_remove_button">O\'chirish tugmasi</string>
     <string name="remote_remove_button_confirm">%1$s va uning barcha xaritalari olib tashlansinmi?</string>
     <string name="remote_add_vendor">Sotuvchini qo\'shish tugmasi</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">To‘r</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Mahkamlangan dok</string>
+    <string name="fixed_dock_shows_apps">Ilovalar tugmasini ko‘rsatish</string>
+    <string name="option_yes">Ha</string>
+    <string name="option_no">Yo‘q</string>
     <string name="fixed_dock_overflow">Mahkamlangan dok yonidagi qatorlar ko‘rinishi</string>
     <string name="mode_fixed_dock_desc">Ekranning pastki qismidagi ilovalar qatorlari boʻylab yuqoriga yoki pastga siljiting.</string>
     <string name="mode_carousel_desc">Tanlov sobit bo\'lib qoladi - piktogrammalar uning ostida aylanadi</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Televizorning asl ishga tushirgichiga qayting</string>
     <string name="wizard_fire_confirm_home">Pultdagi “Uy” tugmasini bosganingizda qaysi ishga tushirish moslamasi ochiladi?</string>
     <string name="wizard_fire_return_stock_help">Televizorning asl ishga tushirgichidan foydalanish uchun Home on Fire ni oching va Replace Home ni oʻchiring.</string>
-    <string name="remote_edit_button">Tugmani tahrirlash</string>
-    <string name="remote_button_already_mapped">Bu tugma allaqachon tayinlangan.</string>
     <string name="cloud_auth_use_phone">Telefon raqamidan foydalanish</string>
     <string name="cloud_auth_phone_body">Telegram telefon raqamingizni mamlakat kodi bilan, + belgisidan boshlab kiriting.</string>
     <string name="cloud_auth_code_body">Telegram yuborgan kirish kodini kiriting. Telefoningizdagi Telegram xabarlarini tekshiring.</string>

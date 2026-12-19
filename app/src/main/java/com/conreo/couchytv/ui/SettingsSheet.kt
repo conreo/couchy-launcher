@@ -119,6 +119,7 @@ import com.conreo.couchytv.data.APP_PREVIEW_FULL_SCREEN_DELAYS
 import com.conreo.couchytv.data.FIXED_DOCK_OVERFLOW_LEVELS
 import com.conreo.couchytv.data.appPreviewFullScreenDelayIndex
 import com.conreo.couchytv.data.LAYOUT_FIXED_DOCK
+import com.conreo.couchytv.data.normalizeRecommendedCatalogUrl
 import com.conreo.couchytv.data.fixedDockOverflowIndex
 import com.conreo.couchytv.data.isDockLayout
 import com.conreo.couchytv.data.LAYOUT_GRID
@@ -964,6 +965,15 @@ internal fun DisplayControls(
         onSelect = { v -> update { it.copy(layout = v) } },
     )
     if (config.layout == LAYOUT_FIXED_DOCK) {
+        SelectorRow(
+            label = stringResource(R.string.fixed_dock_shows_apps),
+            value = stringResource(if (config.fixedDockShowsApps) R.string.option_yes else R.string.option_no),
+            steps = 2,
+            current = if (config.fixedDockShowsApps) 1 else 0,
+            onSelect = { index -> update { it.copy(fixedDockShowsApps = index == 1) } },
+        )
+    }
+    if (config.layout == LAYOUT_FIXED_DOCK && !config.fixedDockShowsApps) {
         val current = fixedDockOverflowIndex(config.fixedDockOverflowPercent)
         val locale = LocalConfiguration.current.locales[0]
         val formatter = remember(locale) { java.text.NumberFormat.getPercentInstance(locale) }
@@ -2355,8 +2365,9 @@ private fun RecommendedAppsSettings(config: LauncherConfig, store: ConfigStore) 
                     error = null
                     scope.launch {
                         try {
-                            RecommendedApps(context, url).refresh()
-                            store.update { it.copy(recommendedAppsEnabled = true, recommendedAppsUrl = url) }
+                            val catalogUrl = requireNotNull(normalizeRecommendedCatalogUrl(url))
+                            RecommendedApps(context, catalogUrl).refresh()
+                            store.update { it.copy(recommendedAppsEnabled = true, recommendedAppsUrl = catalogUrl) }
                             editUrl = false
                         } catch (cancelled: kotlinx.coroutines.CancellationException) {
                             throw cancelled
@@ -2372,6 +2383,7 @@ private fun RecommendedAppsSettings(config: LauncherConfig, store: ConfigStore) 
             busy = checking,
             status = if (checking) R.string.recommended_loading else error,
             urlInput = true,
+            showUrlPlaceholder = false,
             positionAboveKeyboard = true,
         )
     }
@@ -2389,6 +2401,7 @@ internal fun TextEntryDialog(
     busy: Boolean = false,
     status: Int? = null,
     urlInput: Boolean = false,
+    showUrlPlaceholder: Boolean = true,
     positionAboveKeyboard: Boolean = false,
     secretInput: Boolean = false,
     trimInput: Boolean = true,
@@ -2449,7 +2462,7 @@ internal fun TextEntryDialog(
                         ),
                         decorationBox = { editor ->
                             Box {
-                                if (urlInput && name.isEmpty()) {
+                                if (urlInput && showUrlPlaceholder && name.isEmpty()) {
                                     Text(
                                     "https://",
                                     color = Color(0xFFC3CBD8),

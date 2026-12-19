@@ -88,6 +88,8 @@
     <string name="remote_unassigned">بدون نقشه</string>
     <string name="remote_mapped_to">به %1$s نگاشت شده است</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ویرایش دکمه</string>
+    <string name="remote_button_already_mapped">این دکمه از قبل اختصاص داده شده است.</string>
     <string name="remote_remove_button">دکمه حذف</string>
     <string name="remote_remove_button_confirm">%1$s و همه نگاشتهای آن حذف شود؟</string>
     <string name="remote_add_vendor">دکمه افزودن فروشنده</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">شبکه</string>
     <string name="mode_dock">بارانداز</string>
     <string name="mode_fixed_dock">داک ثابت</string>
+    <string name="fixed_dock_shows_apps">نمایش دکمه برنامه‌ها</string>
+    <string name="option_yes">بله</string>
+    <string name="option_no">خیر</string>
     <string name="fixed_dock_overflow">پیش‌نمایش ردیف‌های مجاور داک ثابت</string>
     <string name="mode_fixed_dock_desc">در ردیف های برنامه در پایین صفحه به بالا یا پایین حرکت کنید.</string>
     <string name="mode_carousel_desc">انتخاب ثابت می ماند - نمادها در زیر آن حرکت می کنند</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">به لانچر اصلی تلویزیون برگردید</string>
     <string name="wizard_fire_confirm_home">با فشار دادن دکمه Home روی کنترل از راه دور، کدام لانچر باز می شود؟</string>
     <string name="wizard_fire_return_stock_help">Home on Fire را باز کنید و Replace Home را غیرفعال کنید تا از راه‌انداز اصلی تلویزیون استفاده کنید.</string>
-    <string name="remote_edit_button">ویرایش دکمه</string>
-    <string name="remote_button_already_mapped">این دکمه از قبل اختصاص داده شده است.</string>
     <string name="cloud_auth_use_phone">استفاده از شماره تلفن</string>
     <string name="cloud_auth_phone_body">شماره تلفن Telegram خود را با کد کشور وارد کنید و آن را با + شروع کنید.</string>
     <string name="cloud_auth_code_body">کد ورود ارسال‌شده از Telegram را وارد کنید. پیام‌های Telegram را روی گوشی بررسی کنید.</string>

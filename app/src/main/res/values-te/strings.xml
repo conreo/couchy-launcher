@@ -88,6 +88,8 @@
     <string name="remote_unassigned">మ్యాప్ చేయబడలేదు</string>
     <string name="remote_mapped_to">%1$sకి మ్యాప్ చేయబడింది</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
+    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
     <string name="remote_remove_button">తీసివేయి బటన్</string>
     <string name="remote_remove_button_confirm">%1$s మరియు దాని అన్ని మ్యాపింగ్‌లను తీసివేయాలా?</string>
     <string name="remote_add_vendor">విక్రేత బటన్‌ను జోడించండి</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">గ్రిడ్</string>
     <string name="mode_dock">డాక్</string>
     <string name="mode_fixed_dock">స్థిర డాక్</string>
+    <string name="fixed_dock_shows_apps">యాప్‌ల బటన్‌ను చూపించు</string>
+    <string name="option_yes">అవును</string>
+    <string name="option_no">కాదు</string>
     <string name="fixed_dock_overflow">స్థిర డాక్‌కు పక్కన ఉన్న వరుసల ప్రివ్యూ</string>
     <string name="mode_fixed_dock_desc">స్క్రీన్ దిగువన ఉన్న యాప్ అడ్డు వరుసల ద్వారా పైకి లేదా క్రిందికి తరలించండి.</string>
     <string name="mode_carousel_desc">ఎంపిక స్థిరంగా ఉంటుంది - చిహ్నాలు దాని కింద స్క్రోల్ అవుతాయి</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
-    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
-    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
     <string name="cloud_auth_use_phone">ఫోన్ నంబర్ ఉపయోగించండి</string>
     <string name="cloud_auth_phone_body">+ గుర్తుతో ప్రారంభించి, దేశ కోడ్‌తో పాటు మీ Telegram ఫోన్ నంబర్‌ను నమోదు చేయండి.</string>
     <string name="cloud_auth_code_body">Telegram పంపిన సైన్-ఇన్ కోడ్‌ను నమోదు చేయండి. మీ ఫోన్‌లో Telegram సందేశాలను చూడండి.</string>

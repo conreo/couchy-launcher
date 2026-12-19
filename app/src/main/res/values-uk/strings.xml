@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Не зіставлений</string>
     <string name="remote_mapped_to">Зіставлено на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Редагувати кнопку</string>
+    <string name="remote_button_already_mapped">Цю кнопку вже призначено.</string>
     <string name="remote_remove_button">Видалити кнопку</string>
     <string name="remote_remove_button_confirm">Видалити %1$s і всі його зіставлення?</string>
     <string name="remote_add_vendor">Кнопка «Додати постачальника».</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Сітка</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фіксований док</string>
+    <string name="fixed_dock_shows_apps">Показати кнопку застосунків</string>
+    <string name="option_yes">Так</string>
+    <string name="option_no">Ні</string>
     <string name="fixed_dock_overflow">Попередній перегляд сусідніх рядків фіксованого дока</string>
     <string name="mode_fixed_dock_desc">Переміщення вгору або вниз по рядках програм у нижній частині екрана.</string>
     <string name="mode_carousel_desc">Виділення залишається фіксованим — іконки прокручуються під ним</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Поверніться до оригінальної панелі запуску телевізора</string>
     <string name="wizard_fire_confirm_home">Яка панель запуску відкривається, коли ви натискаєте кнопку «Додому» на пульті?</string>
     <string name="wizard_fire_return_stock_help">Відкрийте Home on Fire і вимкніть Replace Home, щоб використовувати оригінальну програму запуску телевізора.</string>
-    <string name="remote_edit_button">Редагувати кнопку</string>
-    <string name="remote_button_already_mapped">Цю кнопку вже призначено.</string>
     <string name="cloud_auth_use_phone">Використати номер телефону</string>
     <string name="cloud_auth_phone_body">Введіть номер телефону для Telegram із кодом країни, починаючи зі знака +.</string>
     <string name="cloud_auth_code_body">Введіть код входу, який надіслав Telegram. Перевірте повідомлення в Telegram на телефоні.</string>

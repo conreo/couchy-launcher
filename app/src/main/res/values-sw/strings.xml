@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Haijawekwa kwenye ramani</string>
     <string name="remote_mapped_to">Imechorwa kwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Hariri kitufe</string>
+    <string name="remote_button_already_mapped">Kitufe hiki tayari kimepewa kitendo.</string>
     <string name="remote_remove_button">Ondoa kitufe</string>
     <string name="remote_remove_button_confirm">Ungependa kuondoa %1$s na michoro zake zote?</string>
     <string name="remote_add_vendor">Ongeza kitufe cha muuzaji</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Gridi</string>
     <string name="mode_dock">Gati</string>
     <string name="mode_fixed_dock">Upau wa programu usiobadilika</string>
+    <string name="fixed_dock_shows_apps">Onyesha kitufe cha programu</string>
+    <string name="option_yes">Ndiyo</string>
+    <string name="option_no">Hapana</string>
     <string name="fixed_dock_overflow">Mwonekano wa safu zilizo karibu na upau wa programu usiobadilika</string>
     <string name="mode_fixed_dock_desc">Sogeza juu au chini kupitia safu mlalo za programu chini ya skrini.</string>
     <string name="mode_carousel_desc">Uteuzi hukaa sawa - ikoni husogea chini yake</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Rudi kwenye kizindua asili cha TV</string>
     <string name="wizard_fire_confirm_home">Ni kizindua kipi hufungua unapobonyeza kitufe cha Mwanzo kwenye kidhibiti cha mbali?</string>
     <string name="wizard_fire_return_stock_help">Fungua Home on Fire na uzime Replace Home ili kutumia kizindua asili cha TV.</string>
-    <string name="remote_edit_button">Hariri kitufe</string>
-    <string name="remote_button_already_mapped">Kitufe hiki tayari kimepewa kitendo.</string>
     <string name="cloud_auth_use_phone">Tumia nambari ya simu</string>
     <string name="cloud_auth_phone_body">Weka nambari yako ya simu ya Telegram pamoja na msimbo wa nchi, ukianza na +.</string>
     <string name="cloud_auth_code_body">Weka msimbo wa kuingia uliotumwa na Telegram. Angalia jumbe zako za Telegram kwenye simu yako.</string>

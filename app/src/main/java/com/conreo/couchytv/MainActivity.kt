@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.res.Configuration
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
@@ -19,11 +20,17 @@ import com.conreo.couchytv.data.AppUpdateChecks
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.ConfigStore
 import com.conreo.couchytv.data.HomeDiagnostics
+import com.conreo.couchytv.data.networkDiagnosticSnapshot
+import com.conreo.couchytv.data.networkStatusFlow
 import com.conreo.couchytv.ui.LauncherApp
 import java.util.Locale
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 
@@ -100,6 +107,7 @@ class MainActivity : ComponentActivity() {
             }
         }
         HomeDiagnostics.beginLaunch(this, restoringActivity = savedInstanceState != null)
+        traceFirstSetupNetwork()
 
         // A home screen never exits on Back
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
@@ -133,6 +141,36 @@ class MainActivity : ComponentActivity() {
         window.decorView.layoutDirection = resources.configuration.layoutDirection
         setContent {
             LauncherApp(rescanTick, homeIntentTick, artworkGeneration, screensaverActive, launcherEntryTick)
+        }
+    }
+
+    private fun traceFirstSetupNetwork() {
+        lifecycleScope.launch(Dispatchers.IO) {
+            val config = ConfigStore(applicationContext).flow
+            if (config.first().setupDone) return@launch
+
+            suspend fun record(phase: String) {
+                val event = "First setup network $phase ${networkDiagnosticSnapshot(applicationContext)}"
+                HomeDiagnostics.record(applicationContext, event)
+                BetaDiagnostics.event(event)
+            }
+
+            record("started manufacturer=${Build.MANUFACTURER} model=${Build.MODEL} api=${Build.VERSION.SDK_INT}")
+            val observer = launch {
+                // The start record already captures the initial state.
+                networkStatusFlow(applicationContext).drop(1).collect { status ->
+                    record("changed wifi=${status.wifi} ethernet=${status.ethernet} " +
+                        "vpn=${status.vpn} internetValidated=${status.internetValidated}")
+                }
+            }
+            try {
+                config.first { it.setupDone }
+                record("completed")
+                delay(90_000)
+                record("90 seconds after completion")
+            } finally {
+                observer.cancel()
+            }
         }
     }
 

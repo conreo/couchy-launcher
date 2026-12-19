@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Niezmapowane</string>
     <string name="remote_mapped_to">Zamapowane na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edytuj przycisk</string>
+    <string name="remote_button_already_mapped">Ten przycisk jest już przypisany.</string>
     <string name="remote_remove_button">Usuń przycisk</string>
     <string name="remote_remove_button_confirm">Usunąć %1$s i wszystkie jego mapowania?</string>
     <string name="remote_add_vendor">Dodaj przycisk dostawcy</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Siatka</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Stały dok</string>
+    <string name="fixed_dock_shows_apps">Pokaż przycisk aplikacji</string>
+    <string name="option_yes">Tak</string>
+    <string name="option_no">Nie</string>
     <string name="fixed_dock_overflow">Podgląd sąsiednich rzędów stałego doku</string>
     <string name="mode_fixed_dock_desc">Poruszaj się w górę lub w dół po wierszach aplikacji u dołu ekranu.</string>
     <string name="mode_carousel_desc">Wybór pozostaje stały — ikony przewijają się pod nim</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Wróć do oryginalnego programu uruchamiającego telewizora</string>
     <string name="wizard_fire_confirm_home">Który program uruchamiający otwiera się po naciśnięciu przycisku Home na pilocie?</string>
     <string name="wizard_fire_return_stock_help">Otwórz Home on Fire i wyłącz Replace Home, aby użyć oryginalnego programu uruchamiającego telewizora.</string>
-    <string name="remote_edit_button">Edytuj przycisk</string>
-    <string name="remote_button_already_mapped">Ten przycisk jest już przypisany.</string>
     <string name="cloud_auth_use_phone">Użyj numeru telefonu</string>
     <string name="cloud_auth_phone_body">Wpisz numer telefonu powiązany z kontem Telegram wraz z kodem kraju, zaczynając od znaku +.</string>
     <string name="cloud_auth_code_body">Wpisz kod logowania wysłany przez Telegram. Sprawdź wiadomości w Telegramie na telefonie.</string>

@@ -269,12 +269,24 @@ internal class HomeLauncherManager(
             else -> "other"
         }
         BetaDiagnostics.event("Home ADB step=$step requested")
+        val changesHome = step == "set-home" || step == "pause-package" || step == "enable-package"
+        if (changesHome) recordNetwork(step, "before")
         val started = android.os.SystemClock.elapsedRealtime()
-        val result = execute(command)
-        val elapsed = android.os.SystemClock.elapsedRealtime() - started
-        HomeDiagnostics.record(app, "ADB exit ${result.exitCode} after ${elapsed} ms: ${result.output}")
-        BetaDiagnostics.event("Home ADB step=$step exit=${result.exitCode} elapsedMs=$elapsed")
-        return result
+        return try {
+            val result = execute(command)
+            val elapsed = android.os.SystemClock.elapsedRealtime() - started
+            HomeDiagnostics.record(app, "ADB exit ${result.exitCode} after ${elapsed} ms: ${result.output}")
+            BetaDiagnostics.event("Home ADB step=$step exit=${result.exitCode} elapsedMs=$elapsed")
+            result
+        } finally {
+            if (changesHome) withContext(NonCancellable) { recordNetwork(step, "after") }
+        }
+    }
+
+    private suspend fun recordNetwork(step: String, phase: String) {
+        val event = "Home network $phase step=$step ${networkDiagnosticSnapshot(app)}"
+        HomeDiagnostics.record(app, event)
+        BetaDiagnostics.event(event)
     }
 
     private suspend fun restoreJournal(user: Int) {

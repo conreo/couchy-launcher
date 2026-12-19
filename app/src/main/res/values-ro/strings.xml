@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Necartografiat</string>
     <string name="remote_mapped_to">Mapat la %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editează butonul</string>
+    <string name="remote_button_already_mapped">Acest buton este deja alocat.</string>
     <string name="remote_remove_button">Butonul de eliminare</string>
     <string name="remote_remove_button_confirm">Eliminați %1$s și toate mapările sale?</string>
     <string name="remote_add_vendor">Butonul Adăugați furnizor</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grilă</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fix</string>
+    <string name="fixed_dock_shows_apps">Afișează butonul de aplicații</string>
+    <string name="option_yes">Da</string>
+    <string name="option_no">Nu</string>
     <string name="fixed_dock_overflow">Previzualizarea rândurilor de lângă dockul fix</string>
     <string name="mode_fixed_dock_desc">Deplasați-vă în sus sau în jos prin rândurile de aplicații din partea de jos a ecranului.</string>
     <string name="mode_carousel_desc">Selecția rămâne fixă - pictogramele derulează sub ea</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
-    <string name="remote_edit_button">Editează butonul</string>
-    <string name="remote_button_already_mapped">Acest buton este deja alocat.</string>
     <string name="cloud_auth_use_phone">Folosește numărul de telefon</string>
     <string name="cloud_auth_phone_body">Introdu numărul de telefon Telegram cu prefixul țării, începând cu +.</string>
     <string name="cloud_auth_code_body">Introdu codul de autentificare trimis de Telegram. Verifică mesajele din Telegram pe telefon.</string>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nepreslikan</string>
     <string name="remote_mapped_to">Preslikano u %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Uredi tipku</string>
+    <string name="remote_button_already_mapped">Ova je tipka već dodijeljena.</string>
     <string name="remote_remove_button">Gumb za uklanjanje</string>
     <string name="remote_remove_button_confirm">Ukloniti %1$s i sva njegova preslikavanja?</string>
     <string name="remote_add_vendor">Gumb Dodaj dobavljača</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Mreža</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Fiksni dok</string>
+    <string name="fixed_dock_shows_apps">Prikaži gumb za aplikacije</string>
+    <string name="option_yes">Da</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Pregled susjednih redaka fiksnog doka</string>
     <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz retke aplikacija na dnu zaslona.</string>
     <string name="mode_carousel_desc">Odabir ostaje fiksan — ikone se pomiču ispod njega</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Vratite se na izvorni pokretač televizora</string>
     <string name="wizard_fire_confirm_home">Koji pokretač se otvara kada pritisnete tipku Home na daljinskom upravljaču?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač televizora.</string>
-    <string name="remote_edit_button">Uredi tipku</string>
-    <string name="remote_button_already_mapped">Ova je tipka već dodijeljena.</string>
     <string name="cloud_auth_use_phone">Upotrijebi telefonski broj</string>
     <string name="cloud_auth_phone_body">Unesite telefonski broj za Telegram s pozivnim brojem države, počevši znakom +.</string>
     <string name="cloud_auth_code_body">Unesite kôd za prijavu koji vam je Telegram poslao. Provjerite poruke u Telegramu na telefonu.</string>

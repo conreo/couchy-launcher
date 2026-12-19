@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Não mapeado</string>
     <string name="remote_mapped_to">Mapeado para %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editar botão</string>
+    <string name="remote_button_already_mapped">Este botão já está atribuído.</string>
     <string name="remote_remove_button">Botão Remover</string>
     <string name="remote_remove_button_confirm">Remover o %1$s e todos os seus mapeamentos?</string>
     <string name="remote_add_vendor">Botão Adicionar fornecedor</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grade</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixo</string>
+    <string name="fixed_dock_shows_apps">Mostrar o botão de aplicações</string>
+    <string name="option_yes">Sim</string>
+    <string name="option_no">Não</string>
     <string name="fixed_dock_overflow">Pré-visualização das filas adjacentes à dock fixa</string>
     <string name="mode_fixed_dock_desc">Mova para cima ou para baixo nas linhas da aplicação na parte inferior do ecrã.</string>
     <string name="mode_carousel_desc">A seleção permanece fixa — os ícones deslizam por baixo</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Voltar ao inicializador original da TV</string>
     <string name="wizard_fire_confirm_home">Qual o iniciador que abre quando pressiona o botão Home no comando?</string>
     <string name="wizard_fire_return_stock_help">Abra Home on Fire e desative Replace Home para utilizar o inicializador original do televisor.</string>
-    <string name="remote_edit_button">Editar botão</string>
-    <string name="remote_button_already_mapped">Este botão já está atribuído.</string>
     <string name="cloud_auth_use_phone">Usar número de telefone</string>
     <string name="cloud_auth_phone_body">Introduza o seu número de telefone do Telegram com o indicativo do país, a começar por +.</string>
     <string name="cloud_auth_code_body">Introduza o código de início de sessão enviado pelo Telegram. Consulte as mensagens do Telegram no telemóvel.</string>

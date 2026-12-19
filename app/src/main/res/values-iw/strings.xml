@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ללא מיפוי</string>
     <string name="remote_mapped_to">ממופה אל %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">עריכת כפתור</string>
+    <string name="remote_button_already_mapped">הכפתור הזה כבר ממופה.</string>
     <string name="remote_remove_button">הסרת כפתור</string>
     <string name="remote_remove_button_confirm">להסיר את %1$s ואת כל המיפויים שלו?</string>
     <string name="remote_add_vendor">הוספת כפתור יצרן</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">רשת</string>
     <string name="mode_dock">סרגל אפליקציות</string>
     <string name="mode_fixed_dock">סרגל אפליקציות קבוע</string>
+    <string name="fixed_dock_shows_apps">הצגת לחצן האפליקציות</string>
+    <string name="option_yes">כן</string>
+    <string name="option_no">לא</string>
     <string name="fixed_dock_overflow">תצוגת השורות הסמוכות לסרגל האפליקציות הקבוע</string>
     <string name="mode_fixed_dock_desc">עברו למעלה או למטה בין שורות האפליקציה בתחתית המסך.</string>
     <string name="mode_carousel_desc">הבחירה נשארת במקום והסמלים נגללים מתחתיה</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">חזור למפעיל המקורי של הטלוויזיה</string>
     <string name="wizard_fire_confirm_home">איזה משגר נפתח כשלוחצים על כפתור הבית בשלט?</string>
     <string name="wizard_fire_return_stock_help">פתח את Home on Fire והשבת את Replace Home כדי להשתמש במפעיל המקורי של הטלוויזיה.</string>
-    <string name="remote_edit_button">עריכת כפתור</string>
-    <string name="remote_button_already_mapped">הכפתור הזה כבר ממופה.</string>
     <string name="cloud_auth_use_phone">שימוש במספר טלפון</string>
     <string name="cloud_auth_phone_body">יש להזין את מספר הטלפון של חשבון Telegram עם קידומת המדינה, שמתחילה בסימן +.</string>
     <string name="cloud_auth_code_body">יש להזין את קוד הכניסה שהתקבל מ-Telegram. אפשר למצוא אותו בהודעות Telegram בטלפון.</string>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">غير معين</string>
     <string name="remote_mapped_to">تم تعيينه إلى %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">تعديل الزر</string>
+    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
     <string name="remote_remove_button">زر الإزالة</string>
     <string name="remote_remove_button_confirm">هل تريد إزالة %1$s وجميع تعييناته؟</string>
     <string name="remote_add_vendor">إضافة زر البائع</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">شبكي</string>
     <string name="mode_dock">رصيف</string>
     <string name="mode_fixed_dock">شريط تطبيقات ثابت</string>
+    <string name="fixed_dock_shows_apps">إظهار زر التطبيقات</string>
+    <string name="option_yes">نعم</string>
+    <string name="option_no">لا</string>
     <string name="fixed_dock_overflow">معاينة الصفوف المجاورة لشريط التطبيقات الثابت</string>
     <string name="mode_fixed_dock_desc">انتقل لأعلى أو لأسفل خلال صفوف التطبيقات الموجودة أسفل الشاشة.</string>
     <string name="mode_carousel_desc">يبقى التحديد ثابتًا — تتحرك الأيقونات أسفله</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="remote_edit_button">تعديل الزر</string>
-    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
     <string name="cloud_auth_use_phone">استخدام رقم الهاتف</string>
     <string name="cloud_auth_phone_body">أدخل رقم هاتفك على Telegram مع رمز البلد، بدءًا بعلامة +.</string>
     <string name="cloud_auth_code_body">أدخل رمز تسجيل الدخول الذي أرسله Telegram. راجع رسائل Telegram على هاتفك.</string>

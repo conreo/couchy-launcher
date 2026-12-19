@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nemapováno</string>
     <string name="remote_mapped_to">Mapováno na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Upravit tlačítko</string>
+    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
     <string name="remote_remove_button">Tlačítko Odebrat</string>
     <string name="remote_remove_button_confirm">Odstranit %1$s a všechna jeho mapování?</string>
     <string name="remote_add_vendor">Tlačítko Přidat dodavatele</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Mřížka</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Pevný Dock</string>
+    <string name="fixed_dock_shows_apps">Zobrazit tlačítko aplikací</string>
+    <string name="option_yes">Ano</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Náhled sousedních řádků pevného Docku</string>
     <string name="mode_fixed_dock_desc">Pohyb nahoru nebo dolů po řádcích aplikací v dolní části obrazovky.</string>
     <string name="mode_carousel_desc">Výběr zůstane pevný – ikony se pod ním posouvají</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Vraťte se k původnímu spouštěči televizoru</string>
     <string name="wizard_fire_confirm_home">Který spouštěč se otevře, když stisknete tlačítko Domů na dálkovém ovládání?</string>
     <string name="wizard_fire_return_stock_help">Chcete-li použít původní spouštěč televizoru, otevřete Home on Fire a deaktivujte Replace Home.</string>
-    <string name="remote_edit_button">Upravit tlačítko</string>
-    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
     <string name="cloud_auth_use_phone">Použít telefonní číslo</string>
     <string name="cloud_auth_phone_body">Zadejte své telefonní číslo pro Telegram s předvolbou země začínající znakem +.</string>
     <string name="cloud_auth_code_body">Zadejte přihlašovací kód, který vám poslal Telegram. Zkontrolujte zprávy v Telegramu na telefonu.</string>

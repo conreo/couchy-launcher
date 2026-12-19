@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Chưa được lập bản đồ</string>
     <string name="remote_mapped_to">Ánh xạ tới %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Chỉnh sửa nút</string>
+    <string name="remote_button_already_mapped">Nút này đã được gán.</string>
     <string name="remote_remove_button">Nút xóa</string>
     <string name="remote_remove_button_confirm">Xóa %1$s và tất cả ánh xạ của nó?</string>
     <string name="remote_add_vendor">Thêm nút nhà cung cấp</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Lưới</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock cố định</string>
+    <string name="fixed_dock_shows_apps">Hiện nút ứng dụng</string>
+    <string name="option_yes">Có</string>
+    <string name="option_no">Không</string>
     <string name="fixed_dock_overflow">Xem trước các hàng cạnh dock cố định</string>
     <string name="mode_fixed_dock_desc">Di chuyển lên hoặc xuống qua các hàng ứng dụng ở cuối màn hình.</string>
     <string name="mode_carousel_desc">Lựa chọn cố định — biểu tượng cuộn bên dưới</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
     <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
     <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
-    <string name="remote_edit_button">Chỉnh sửa nút</string>
-    <string name="remote_button_already_mapped">Nút này đã được gán.</string>
     <string name="cloud_auth_use_phone">Dùng số điện thoại</string>
     <string name="cloud_auth_phone_body">Nhập số điện thoại Telegram cùng mã quốc gia, bắt đầu bằng dấu +.</string>
     <string name="cloud_auth_code_body">Nhập mã đăng nhập Telegram đã gửi. Kiểm tra tin nhắn Telegram trên điện thoại.</string>

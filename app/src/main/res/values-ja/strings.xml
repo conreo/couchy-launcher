@@ -88,6 +88,8 @@
     <string name="remote_unassigned">マッピングされていない</string>
     <string name="remote_mapped_to">%1$sにマッピング</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ボタンを編集</string>
+    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
     <string name="remote_remove_button">削除ボタン</string>
     <string name="remote_remove_button_confirm">%1$s とそのすべてのマッピングを削除しますか?</string>
     <string name="remote_add_vendor">ベンダーの追加ボタン</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">グリッド</string>
     <string name="mode_dock">ドック</string>
     <string name="mode_fixed_dock">固定ドック</string>
+    <string name="fixed_dock_shows_apps">アプリボタンを表示</string>
+    <string name="option_yes">はい</string>
+    <string name="option_no">いいえ</string>
     <string name="fixed_dock_overflow">固定ドックの前後の行の表示範囲</string>
     <string name="mode_fixed_dock_desc">画面下部のアプリ行を上下に移動します。</string>
     <string name="mode_carousel_desc">選択位置は固定 — アイコンがその下をスクロール</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
-    <string name="remote_edit_button">ボタンを編集</string>
-    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
     <string name="cloud_auth_use_phone">電話番号を使う</string>
     <string name="cloud_auth_phone_body">Telegram に登録した電話番号を、+ で始まる国番号付きで入力してください。</string>
     <string name="cloud_auth_code_body">Telegram から届いたログインコードを入力してください。スマートフォンで Telegram のメッセージを確認してください。</string>

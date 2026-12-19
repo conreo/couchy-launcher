@@ -125,6 +125,15 @@ internal fun isRecommendedAppsUrl(value: String): Boolean =
         it.isHttps && it.username.isEmpty() && it.password.isEmpty() && it.fragment == null
     } == true
 
+private val explicitCatalogScheme = Regex("^[A-Za-z][A-Za-z0-9+.-]*://")
+
+internal fun normalizeRecommendedCatalogUrl(input: String): String? {
+    val trimmed = input.trim()
+    if (trimmed.isEmpty() || trimmed.startsWith('/')) return null
+    val url = if (explicitCatalogScheme.containsMatchIn(trimmed)) trimmed else "https://$trimmed"
+    return url.takeIf(::isRecommendedAppsUrl)
+}
+
 internal sealed interface RecommendedDownload {
     data class Active(val progress: Float?) : RecommendedDownload
     data object Ready : RecommendedDownload

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ಮ್ಯಾಪ್ ಮಾಡಲಾಗಿಲ್ಲ</string>
     <string name="remote_mapped_to">%1$s ಗೆ ಮ್ಯಾಪ್ ಮಾಡಲಾಗಿದೆ</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ಬಟನ್ ಸಂಪಾದಿಸಿ</string>
+    <string name="remote_button_already_mapped">ಈ ಬಟನ್‌ಗೆ ಈಗಾಗಲೇ ಕ್ರಿಯೆಯನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ.</string>
     <string name="remote_remove_button">ತೆಗೆದುಹಾಕಿ ಬಟನ್</string>
     <string name="remote_remove_button_confirm">%1$s ಮತ್ತು ಅದರ ಎಲ್ಲಾ ಮ್ಯಾಪಿಂಗ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕುವುದೇ?</string>
     <string name="remote_add_vendor">ಮಾರಾಟಗಾರರ ಬಟನ್ ಸೇರಿಸಿ</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ಗ್ರಿಡ್</string>
     <string name="mode_dock">ಡಾಕ್</string>
     <string name="mode_fixed_dock">ಸ್ಥಿರ ಡಾಕ್</string>
+    <string name="fixed_dock_shows_apps">ಆ್ಯಪ್‌ಗಳ ಬಟನ್ ತೋರಿಸಿ</string>
+    <string name="option_yes">ಹೌದು</string>
+    <string name="option_no">ಇಲ್ಲ</string>
     <string name="fixed_dock_overflow">ಸ್ಥಿರ ಡಾಕ್‌ನ ಪಕ್ಕದ ಸಾಲುಗಳ ಮುನ್ನೋಟ</string>
     <string name="mode_fixed_dock_desc">ಪರದೆಯ ಕೆಳಭಾಗದಲ್ಲಿರುವ ಅಪ್ಲಿಕೇಶನ್ ಸಾಲುಗಳ ಮೂಲಕ ಮೇಲಕ್ಕೆ ಅಥವಾ ಕೆಳಕ್ಕೆ ಸರಿಸಿ.</string>
     <string name="mode_carousel_desc">ಆಯ್ಕೆಯು ಸ್ಥಿರವಾಗಿರುತ್ತದೆ - ಐಕಾನ್‌ಗಳು ಅದರ ಅಡಿಯಲ್ಲಿ ಸ್ಕ್ರಾಲ್ ಆಗುತ್ತವೆ</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">ಟಿವಿಯ ಮೂಲ ಲಾಂಚರ್‌ಗೆ ಹಿಂತಿರುಗಿ</string>
     <string name="wizard_fire_confirm_home">ನೀವು ರಿಮೋಟ್‌ನಲ್ಲಿ ಹೋಮ್ ಬಟನ್ ಅನ್ನು ಒತ್ತಿದಾಗ ಯಾವ ಲಾಂಚರ್ ತೆರೆಯುತ್ತದೆ?</string>
     <string name="wizard_fire_return_stock_help">ಟಿವಿಯ ಮೂಲ ಲಾಂಚರ್ ಅನ್ನು ಬಳಸಲು Home on Fire ತೆರೆಯಿರಿ ಮತ್ತು Replace Home ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ.</string>
-    <string name="remote_edit_button">ಬಟನ್ ಸಂಪಾದಿಸಿ</string>
-    <string name="remote_button_already_mapped">ಈ ಬಟನ್‌ಗೆ ಈಗಾಗಲೇ ಕ್ರಿಯೆಯನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ.</string>
     <string name="cloud_auth_use_phone">ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಬಳಸಿ</string>
     <string name="cloud_auth_phone_body">+ ಚಿಹ್ನೆಯಿಂದ ಪ್ರಾರಂಭಿಸಿ, ದೇಶದ ಕೋಡ್‌ನೊಂದಿಗೆ ನಿಮ್ಮ Telegram ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.</string>
     <string name="cloud_auth_code_body">Telegram ಕಳುಹಿಸಿದ ಸೈನ್-ಇನ್ ಕೋಡ್ ನಮೂದಿಸಿ. ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ Telegram ಸಂದೇಶಗಳನ್ನು ನೋಡಿ.</string>

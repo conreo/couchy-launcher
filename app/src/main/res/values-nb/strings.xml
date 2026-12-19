@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ikke kartlagt</string>
     <string name="remote_mapped_to">Kartlagt til %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Rediger knapp</string>
+    <string name="remote_button_already_mapped">Denne knappen er allerede tilordnet.</string>
     <string name="remote_remove_button">Fjern-knapp</string>
     <string name="remote_remove_button_confirm">Vil du fjerne %1$s og alle dens tilordninger?</string>
     <string name="remote_add_vendor">Legg til leverandør-knapp</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Rutenett</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fast dock</string>
+    <string name="fixed_dock_shows_apps">Vis apper-knappen</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nei</string>
     <string name="fixed_dock_overflow">Forhåndsvisning av rader ved den faste docken</string>
     <string name="mode_fixed_dock_desc">Flytt opp eller ned gjennom apprader nederst på skjermen.</string>
     <string name="mode_carousel_desc">Valget forblir fast – ikonene ruller under det</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
     <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
-    <string name="remote_edit_button">Rediger knapp</string>
-    <string name="remote_button_already_mapped">Denne knappen er allerede tilordnet.</string>
     <string name="cloud_auth_use_phone">Bruk telefonnummer</string>
     <string name="cloud_auth_phone_body">Skriv inn Telegram-telefonnummeret ditt med landskode, med + først.</string>
     <string name="cloud_auth_code_body">Skriv inn innloggingskoden Telegram sendte deg. Sjekk Telegram-meldingene på telefonen.</string>

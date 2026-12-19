@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Tidak dipetakan</string>
     <string name="remote_mapped_to">Dipetakan kepada %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edit butang</string>
+    <string name="remote_button_already_mapped">Butang ini sudah diperuntukkan.</string>
     <string name="remote_remove_button">Alih keluar butang</string>
     <string name="remote_remove_button_confirm">Alih keluar %1$s dan semua pemetaannya?</string>
     <string name="remote_add_vendor">Butang tambah vendor</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">dok</string>
     <string name="mode_fixed_dock">Dok tetap</string>
+    <string name="fixed_dock_shows_apps">Tunjukkan butang aplikasi</string>
+    <string name="option_yes">Ya</string>
+    <string name="option_no">Tidak</string>
     <string name="fixed_dock_overflow">Pratonton baris bersebelahan dok tetap</string>
     <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris apl di bahagian bawah skrin.</string>
     <string name="mode_carousel_desc">Pemilihan kekal tetap — ikon tatal di bawahnya</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
-    <string name="remote_edit_button">Edit butang</string>
-    <string name="remote_button_already_mapped">Butang ini sudah diperuntukkan.</string>
     <string name="cloud_auth_use_phone">Guna nombor telefon</string>
     <string name="cloud_auth_phone_body">Masukkan nombor telefon Telegram anda bersama kod negara, bermula dengan +.</string>
     <string name="cloud_auth_code_body">Masukkan kod log masuk yang dihantar oleh Telegram. Semak mesej Telegram pada telefon anda.</string>

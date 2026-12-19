@@ -1032,13 +1032,15 @@ private fun widgetTopShelf(packageName: String, tmdbCredential: String?): ImageB
                 val items = withContext(Dispatchers.IO) { TopShelf.programs(context, packageName, includeTrailers = false, includeFallback = true) }
                 if (items.isEmpty()) return@repeatOnLifecycle
                 var index = 0
+                var round = 0
                 while (true) {
                     val picture = withContext(Dispatchers.IO) {
-                        TopShelfArtwork.load(context, packageName, items[index], tmdbCredential)
+                        TopShelfArtwork.loadSlide(context, packageName, items[index], tmdbCredential, round)
                     }
-                    if (picture != null) value = picture.asImageBitmap()
-                    if (items.size == 1) break
+                    if (picture != null) value = picture.bitmap.asImageBitmap()
+                    if (items.size == 1 && picture?.canRotate != true) break
                     index = (index + 1) % items.size
+                    if (index == 0) round++
                     delay(WIDGET_SLIDE_INTERVAL_MS)
                 }
             } catch (cancelled: CancellationException) {

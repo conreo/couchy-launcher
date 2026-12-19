@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ไม่ได้แมป</string>
     <string name="remote_mapped_to">แมปกับ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">แก้ไขปุ่ม</string>
+    <string name="remote_button_already_mapped">ปุ่มนี้ถูกกำหนดไว้แล้ว</string>
     <string name="remote_remove_button">ปุ่มลบ</string>
     <string name="remote_remove_button_confirm">ลบ %1$s และการแมปทั้งหมดออกหรือไม่</string>
     <string name="remote_add_vendor">เพิ่มปุ่มผู้ขาย</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">แบบตาราง</string>
     <string name="mode_dock">แบบ dock</string>
     <string name="mode_fixed_dock">Dock แบบตรึง</string>
+    <string name="fixed_dock_shows_apps">แสดงปุ่มแอป</string>
+    <string name="option_yes">ใช่</string>
+    <string name="option_no">ไม่</string>
     <string name="fixed_dock_overflow">ตัวอย่างแถวที่อยู่ติดกับ Dock แบบตรึง</string>
     <string name="mode_fixed_dock_desc">เลื่อนขึ้นหรือลงตามแถวแอพที่ด้านล่างของหน้าจอ</string>
     <string name="mode_carousel_desc">ตำแหน่งที่เลือกคงที่ — ไอคอนเลื่อนอยู่ข้างใต้</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">กลับไปที่ตัวเรียกใช้งานดั้งเดิมของทีวี</string>
     <string name="wizard_fire_confirm_home">Launcher ตัวใดที่เปิดขึ้นเมื่อคุณกดปุ่มโฮมบนรีโมท</string>
     <string name="wizard_fire_return_stock_help">เปิด Home on Fire และปิดการใช้งาน Replace Home เพื่อใช้ Launcher ดั้งเดิมของทีวี</string>
-    <string name="remote_edit_button">แก้ไขปุ่ม</string>
-    <string name="remote_button_already_mapped">ปุ่มนี้ถูกกำหนดไว้แล้ว</string>
     <string name="cloud_auth_use_phone">ใช้หมายเลขโทรศัพท์</string>
     <string name="cloud_auth_phone_body">ป้อนหมายเลขโทรศัพท์ Telegram พร้อมรหัสประเทศ โดยเริ่มด้วยเครื่องหมาย +</string>
     <string name="cloud_auth_code_body">ป้อนรหัสเข้าสู่ระบบที่ Telegram ส่งให้ ตรวจสอบข้อความ Telegram บนโทรศัพท์ของคุณ</string>

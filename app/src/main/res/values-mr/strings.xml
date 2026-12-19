@@ -88,6 +88,8 @@
     <string name="remote_unassigned">मॅप न केलेले</string>
     <string name="remote_mapped_to">%1$s वर मॅप केले</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">बटण संपादित करा</string>
+    <string name="remote_button_already_mapped">हे बटण आधीच नियुक्त केले आहे.</string>
     <string name="remote_remove_button">बटण काढा</string>
     <string name="remote_remove_button_confirm">%1$s आणि त्याचे सर्व मॅपिंग काढायचे?</string>
     <string name="remote_add_vendor">विक्रेता बटण जोडा</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">ग्रिड</string>
     <string name="mode_dock">डॉक</string>
     <string name="mode_fixed_dock">स्थिर डॉक</string>
+    <string name="fixed_dock_shows_apps">अ‍ॅप्स बटण दाखवा</string>
+    <string name="option_yes">होय</string>
+    <string name="option_no">नाही</string>
     <string name="fixed_dock_overflow">स्थिर डॉकच्या शेजारच्या ओळींचे पूर्वावलोकन</string>
     <string name="mode_fixed_dock_desc">स्क्रीनच्या तळाशी असलेल्या ॲप पंक्तींमधून वर किंवा खाली हलवा.</string>
     <string name="mode_carousel_desc">निवड स्थिर राहते — त्याखालील चिन्ह स्क्रोल करतात</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
     <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
     <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
-    <string name="remote_edit_button">बटण संपादित करा</string>
-    <string name="remote_button_already_mapped">हे बटण आधीच नियुक्त केले आहे.</string>
     <string name="cloud_auth_use_phone">फोन नंबर वापरा</string>
     <string name="cloud_auth_phone_body">+ ने सुरुवात करून देश कोडसह तुमचा Telegram फोन नंबर टाका.</string>
     <string name="cloud_auth_code_body">Telegram ने पाठवलेला साइन-इन कोड टाका. तुमच्या फोनवरील Telegram संदेश तपासा.</string>

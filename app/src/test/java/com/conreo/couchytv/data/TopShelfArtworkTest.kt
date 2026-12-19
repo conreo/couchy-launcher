@@ -1,26 +1,26 @@
 package com.conreo.couchytv.data
 
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
-import org.junit.Rule
 import org.junit.Test
-import org.junit.rules.TemporaryFolder
 
 class TopShelfArtworkTest {
-    @get:Rule val temporary = TemporaryFolder()
-
-    @Test fun refreshKeepsSevenExistingFilesAndRemovesOnlyThreeStaleOnes() {
-        val app = temporary.newFolder("app")
-        val other = temporary.newFolder("other")
-        (1..10).forEach { app.resolve("$it.webp").writeText("existing $it") }
-        other.resolve("1.webp").writeText("other app")
-        val current = (4..13).map(Int::toString).toSet()
-        retainTopShelfFiles(app, current)
-        assertEquals((4..10).map { "$it.webp" }.toSet(), app.list().orEmpty().toSet())
-        assertEquals("existing 4", app.resolve("4.webp").readText())
-        (11..13).forEach { app.resolve("$it.webp").writeText("new $it") }
-        assertEquals(current, app.list().orEmpty().map { it.substringBefore('.') }.toSet())
-        assertEquals("other app", other.resolve("1.webp").readText())
+    @Test fun commonsBackdropsRequireAFullHdLandscapeAndEligibleLicense() {
+        val eligible = "https://upload.wikimedia.org/wikipedia/commons/a/ab/eligible.jpg"
+        fun page(url: String, width: Int = 1920, height: Int = 1080, license: String = "CC0 1.0") =
+            """{"imageinfo":[{"url":"$url","width":$width,"height":$height,
+                "extmetadata":{"LicenseShortName":{"value":"$license"}}}]}"""
+        val pages = listOf(
+            page(eligible),
+            page("https://upload.wikimedia.org/wikipedia/commons/a/ab/small.jpg", height = 720),
+            page("https://upload.wikimedia.org/wikipedia/commons/a/ab/portrait.jpg", width = 2000, height = 3000),
+            page("https://upload.wikimedia.org/wikipedia/commons/a/ab/licensed.jpg", license = "CC BY-SA 4.0"),
+            page("https://upload.wikimedia.org.example.net/wikipedia/commons/other.jpg"),
+        )
+        val response = Json.parseToJsonElement("""{"query":{"pages":[${pages.joinToString(",")}]}}""").jsonObject
+        assertEquals(listOf(eligible), commonsPreviewBackdrops(response))
     }
 
     @Test fun upgradesTheExactPublicTmdbAsset() {

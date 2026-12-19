@@ -24,7 +24,7 @@ The setup wizard demonstrates the feature with a sample launcher and three bundl
 
 ### Artwork and missing trailers
 
-Couchy prefers a landscape backdrop from the app at 1920 × 1080 or higher. For a smaller image or a portrait poster, it checks Cinemeta for a full-HD backdrop and title logo. It keeps the best available app artwork when it cannot find a suitable replacement. Couchy caches up to ten previews per app and removes items that leave the preview list.
+Couchy prefers a landscape backdrop from the app at 1920 × 1080 or higher. For a smaller image or a portrait poster, it checks Cinemeta for a full-HD backdrop and title logo. It keeps the best available app artwork when it cannot find a suitable replacement. The carousel shows up to ten titles per app. Couchy loads artwork from its URI and keeps a bounded cache in memory. As the carousel loops, it can rotate through other app-provided backdrops, a Cinemeta backdrop, and eligible public-domain or CC0 Wikimedia Commons images from a verified Wikidata match. If keyless sources leave no alternate, Couchy can check TMDB when you have added an API key.
 
 Enable **Find missing trailers** to search Cinemeta when the app supplies no playable trailer. Cinemeta uses an IMDb ID or an unambiguous listing match and works without an API key.
 

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapirano na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Uredi dugme</string>
+    <string name="remote_button_already_mapped">Ovo dugme je već dodijeljeno.</string>
     <string name="remote_remove_button">Ukloni dugme</string>
     <string name="remote_remove_button_confirm">Ukloniti %1$s i sva njegova mapiranja?</string>
     <string name="remote_add_vendor">Dugme za dodavanje dobavljača</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fiksna dok</string>
+    <string name="fixed_dock_shows_apps">Prikaži dugme za aplikacije</string>
+    <string name="option_yes">Da</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Pregled susjednih redova fiksne doke</string>
     <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz redove aplikacija na dnu ekrana.</string>
     <string name="mode_carousel_desc">Izbor ostaje fiksan — ikone se pomeraju ispod njega</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Vratite se na originalni pokretač TV-a</string>
     <string name="wizard_fire_confirm_home">Koji se pokretač otvara kada pritisnete tipku Home na daljinskom?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač TV-a.</string>
-    <string name="remote_edit_button">Uredi dugme</string>
-    <string name="remote_button_already_mapped">Ovo dugme je već dodijeljeno.</string>
     <string name="cloud_auth_use_phone">Koristi broj telefona</string>
     <string name="cloud_auth_phone_body">Unesite broj telefona za Telegram s pozivnim brojem države, počevši znakom +.</string>
     <string name="cloud_auth_code_body">Unesite kod za prijavu koji vam je Telegram poslao. Provjerite poruke u Telegramu na telefonu.</string>

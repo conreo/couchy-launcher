@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muuda nuppu</string>
+    <string name="remote_button_already_mapped">See nupp on juba määratud.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Kas eemaldada %1$s ja kõik selle kaardid?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Võre</string>
     <string name="mode_dock">Dokk</string>
     <string name="mode_fixed_dock">Fikseeritud dokk</string>
+    <string name="fixed_dock_shows_apps">Kuva rakenduste nupp</string>
+    <string name="option_yes">Jah</string>
+    <string name="option_no">Ei</string>
     <string name="fixed_dock_overflow">Fikseeritud doki naaberridade eelvaade</string>
     <string name="mode_fixed_dock_desc">Liikuge ekraani allosas olevate rakenduste ridade kaudu üles või alla.</string>
     <string name="mode_carousel_desc">Valik jääb fikseerituks – ikoonid kerivad selle all</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Naaske teleri algsesse käivitusprogrammi</string>
     <string name="wizard_fire_confirm_home">Milline käivitusprogramm avaneb, kui vajutate kaugjuhtimispuldi nuppu Kodu?</string>
     <string name="wizard_fire_return_stock_help">Teleri algse käivitusprogrammi kasutamiseks avage Home on Fire ja keelake Replace Home.</string>
-    <string name="remote_edit_button">Muuda nuppu</string>
-    <string name="remote_button_already_mapped">See nupp on juba määratud.</string>
     <string name="cloud_auth_use_phone">Kasuta telefoninumbrit</string>
     <string name="cloud_auth_phone_body">Sisesta oma Telegrami telefoninumber koos riigikoodiga, alustades märgiga +.</string>
     <string name="cloud_auth_code_body">Sisesta Telegrami saadetud sisselogimiskood. Vaata oma telefonist Telegrami sõnumeid.</string>

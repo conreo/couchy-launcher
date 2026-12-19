@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Несопоставленный</string>
     <string name="remote_mapped_to">Сопоставлено с %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Изменить кнопку</string>
+    <string name="remote_button_already_mapped">Эта кнопка уже назначена.</string>
     <string name="remote_remove_button">Кнопка «Удалить»</string>
     <string name="remote_remove_button_confirm">Удалить %1$s и все его сопоставления?</string>
     <string name="remote_add_vendor">Кнопка «Добавить поставщика»</string>
@@ -201,6 +203,9 @@
     <string name="mode_grid">Сетка</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фиксированный док</string>
+    <string name="fixed_dock_shows_apps">Показать кнопку приложений</string>
+    <string name="option_yes">Да</string>
+    <string name="option_no">Нет</string>
     <string name="fixed_dock_overflow">Предпросмотр соседних рядов фиксированного дока</string>
     <string name="mode_fixed_dock_desc">Перемещайтесь вверх или вниз по строкам приложений в нижней части экрана.</string>
     <string name="mode_carousel_desc">Выбор остаётся на месте — значки прокручиваются под ним</string>
@@ -736,8 +741,6 @@
     <string name="wizard_return_stock">Вернитесь к исходному лаунчеру телевизора</string>
     <string name="wizard_fire_confirm_home">Какой лаунчер открывается при нажатии кнопки «Домой» на пульте?</string>
     <string name="wizard_fire_return_stock_help">Откройте Home on Fire и отключите Replace Home, чтобы использовать исходную программу запуска телевизора.</string>
-    <string name="remote_edit_button">Изменить кнопку</string>
-    <string name="remote_button_already_mapped">Эта кнопка уже назначена.</string>
     <string name="cloud_auth_use_phone">Использовать номер телефона</string>
     <string name="cloud_auth_phone_body">Введите номер телефона для Telegram с кодом страны, начиная со знака +.</string>
     <string name="cloud_auth_code_body">Введите код входа, который отправил Telegram. Проверьте сообщения в Telegram на телефоне.</string>

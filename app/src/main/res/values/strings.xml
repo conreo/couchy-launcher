@@ -220,6 +220,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fixed dock</string>
+    <string name="fixed_dock_shows_apps">Shows apps button</string>
+    <string name="option_yes">Yes</string>
+    <string name="option_no">No</string>
     <string name="fixed_dock_overflow">Fixed dock overflow</string>
     <string name="mode_fixed_dock_desc">Move up or down through app rows at the bottom of the screen.</string>
     <string name="mode_carousel_desc">Selection stays fixed — the icons scroll under it</string>
